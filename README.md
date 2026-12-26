@@ -1,6 +1,6 @@
 <p align="center">
   <b>Sith: a Minecraft 1.20.1 pack where the mods need each other.</b><br>
-  283 mods, 24 chapters from Alpha to Omega, and 3,308 recipes that cross from one mod to the next.<br>
+  288 mods, 24 chapters from Alpha to Omega, and 3,377 recipes that cross from one mod to the next.<br>
   Four seals open the Holocron. The Holocron opens everything else.
 </p>
 

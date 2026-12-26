@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """TACZ guns through other mods. Rules, not a list: every gun smith recipe is rewritten from its original.
 
-`guns.py --dump` saves the original recipes from the research client to data/tacz.json.
+`guns.py --dump` adds the original recipes of new gun packs from the research client to data/tacz.json.
 """
 import json
 import re
@@ -14,12 +14,12 @@ DUMP = Path(__file__).parent.parent / "out/recipe_dump.json"  # from server_scri
 IRON, COPPER, POWDER = "forge:ingots/iron", "forge:ingots/copper", "forge:gunpowder"
 STARTER = 30  # iron; a gun at or below this keeps its vanilla recipe
 CLASSES = {  # class: (part, mod that makes it, guns). Every gun not named is a rifle
-    "pistol": ("botania:manasteel_ingot", "cz75 rhino357 taurus500 taurus943 m9a4 hk_mk23 m1911 deagle deagle_golden b93r glock_17 timeless50 p320"),
-    "smg": ("powah:dielectric_paste", "uzi p90 tec_9 ump45 hk_mp5a5 vector45 hk_mp7a1"),
-    "shotgun": ("evilcraft:dark_gem", "db_short db_long m870 m1014 m1897 spas_12 aa12"),
-    "sniper": ("ae2:charged_certus_quartz_crystal", "ai_awp m95 m107 hm50b mrad m700 kar98 spr15hb svd scar_mk20 mk14 springfield1873"),
-    "machine gun": ("bloodmagic:reinforcedslate", "rpk pkm m249 fn_evolys minigun"),
-    "launcher": ("ars_nouveau:fire_essence", "rpg7 m320"),
+    "pistol": ("botania:manasteel_ingot", "cz75 rhino357 taurus500 taurus943 m9a4 hk_mk23 m1911 deagle deagle_golden b93r glock_17 timeless50 p320 hk45 hk45_sup p99_hak p99_nohak taurus taurus2 welrod"),
+    "smg": ("powah:dielectric_paste", "uzi p90 tec_9 ump45 hk_mp5a5 vector45 hk_mp7a1 apacoba9 apacoba9_sup harpa9 makten_single makten_single_taktis mp5k nova9 pego pegont uji"),
+    "shotgun": ("evilcraft:dark_gem", "db_short db_long m870 m1014 m1897 spas_12 aa12 sgputer sgputer2 southeastmomssecretweapon2 spasi15"),
+    "sniper": ("ae2:charged_certus_quartz_crystal", "ai_awp m95 m107 hm50b mrad m700 kar98 spr15hb svd scar_mk20 mk14 springfield1873 nova6 sl8 southeastmomssecretweapon3 ssg69 ssg69s wawan2000 wawan20002"),
+    "machine gun": ("bloodmagic:reinforcedslate", "rpk pkm m249 fn_evolys minigun mg338 migraine3 pego762 rpd"),
+    "launcher": ("ars_nouveau:fire_essence", "rpg7 m320 m79 m79sohrt"),
     "rifle": ("mekanism:alloy_infused", ""),
 }
 TIERS = [  # iron up to, steel for each iron, extra parts
@@ -29,8 +29,31 @@ TIERS = [  # iron up to, steel for each iron, extra parts
 ]
 
 
+# LesRaisins Tactical: made from other mods, and always at least as many as before. "how many: parts"
+GEAR = {
+    "consumable/ai2": "2: 1 #forge:leather, 2 minecraft:paper, 1 minecraft:glistering_melon_slice, 1 ars_nouveau:magebloom",
+    "consumable/amoxycillin": "2: 2 #forge:mushrooms, 1 productivebees:honey_treat, 1 minecraft:glass_bottle",
+    "consumable/blood_pack": "2: 1 evilcraft:condensed_blood, 1 gtceu:rubber_plate",
+    "consumable/carfak": "2: 1 #forge:leather, 1 minecraft:paper, 1 #forge:dusts/redstone, 1 industrialforegoing:plastic",
+    "consumable/cms": "2: 2 #forge:leather, 2 minecraft:string, 1 gtceu:steel_plate",
+    "consumable/goldenstar": "2: 1 minecraft:honeycomb, 3 minecraft:gold_nugget, 1 ars_nouveau:source_gem, 1 minecraft:glass_bottle",
+    "consumable/ibuprofen": "2: 1 minecraft:nether_wart, 1 gtceu:sulfur_dust, 1 minecraft:sugar, 1 minecraft:glass_bottle",
+    "consumable/surv12": "2: 2 #forge:leather, 2 minecraft:paper, 2 ars_nouveau:magebloom_fiber, 1 gtceu:steel_plate",
+    "consumable/vaseline": "2: 1 industrialforegoing:pink_slime, 1 minecraft:honey_bottle",
+    "flash_shield": "1: 8 #forge:ingots/steel, 2 ae2:charged_certus_quartz_crystal, 1 minecraft:redstone_lamp",
+    "melee/baseball_bat": "1: 3 botania:livingwood_log, 1 #forge:leather, 2 #forge:ingots/iron",
+    "melee/dagger": "1: 2 botania:manasteel_ingot, 1 #forge:leather",
+    "melee/karambit": "1: 3 powah:steel_energized, 2 #forge:leather",
+    "throwable/flash_grenade": "4: 1 #forge:ingots/iron, 2 #forge:dusts/glowstone, 1 gtceu:magnesium_dust",
+    "throwable/m67": "4: 2 #forge:ingots/steel, 4 #forge:gunpowder, 1 mekanism:hdpe_sheet",
+    "throwable/molotov": "4: 4 minecraft:glass_bottle, 1 ars_nouveau:fire_essence",
+    "throwable/rgn": "4: 1 #forge:ingots/steel, 4 #forge:gunpowder, 1 powah:dielectric_paste",
+    "throwable/smoke_grenade": "4: 1 #forge:ingots/iron, 2 gtceu:saltpeter_dust, 2 minecraft:sugar",
+}
+
+
 def key(m):
-    return next(iter(m["item"].values()))
+    return m["item"].get("tag") or m["item"]["item"]
 
 
 def rewrite(rid, r):
@@ -41,6 +64,11 @@ def rewrite(rid, r):
     rest = [m for m in mats if key(m) != IRON]
     tag = lambda t, n: {"item": {"tag": t}, "count": n}
     item = lambda i, n: {"item": {"item": i}, "count": n}
+    if kind == "custom" and (gear := GEAR.get(rid.split(":")[1])):
+        n, parts = gear.split(": ")
+        parts = [p.split() for p in parts.split(", ")]
+        new = [(tag(i[1:], int(c)) if i[0] == "#" else item(i, int(c))) for c, i in parts]
+        return "gear", {**r, "materials": new, "result": {**r["result"], "item": {**r["result"]["item"], "count": int(n)}}}
     if kind == "gun" and iron > STARTER:
         cls = next((c for c, (_, g) in CLASSES.items() if name in g.split()), "rifle")
         tier = next(n for n, t in enumerate(TIERS) if iron <= t[0])
@@ -85,11 +113,11 @@ def script():
 
 if __name__ == "__main__":
     if "--dump" in sys.argv:
-        out = {}
+        out = json.loads(DATA.read_text()) if DATA.exists() else {}  # a client with our scripts shows our own versions
         for r in json.loads(DUMP.read_text())["recipes"]:
             if r["type"] == "tacz:gun_smith_table_crafting":
                 j = r["json"]
-                out[r["id"]] = json.loads(j) if isinstance(j, str) else j
+                out.setdefault(r["id"], json.loads(j) if isinstance(j, str) else j)
         DATA.write_text(json.dumps(out, indent=0, sort_keys=True))
         print(len(out), "recipes saved")
     else:
