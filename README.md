@@ -50,6 +50,8 @@ Six coins, nine of one for one of the next: bronze, silver, gold, platinum, kybe
 from torches and hats to an Infinity Ingot. A machine part goes on sale when you have made it once. Four bounty
 boards buy what your base makes. The first one wants wheat, the last one wants 409,600 potatoes.
 
+<img src="docs/images/items/bronze_coin.webp" width="96" alt="bronze coin"> <img src="docs/images/items/silver_coin.webp" width="96" alt="silver coin"> <img src="docs/images/items/gold_coin.webp" width="96" alt="gold coin"> <img src="docs/images/items/platinum_coin.webp" width="96" alt="platinum coin"> <img src="docs/images/items/kyber_coin.webp" width="96" alt="kyber coin"> <img src="docs/images/items/infinity_coin.webp" width="96" alt="infinity coin">
+
 ## The road
 
 ```mermaid
@@ -80,6 +82,8 @@ Three circuits carry the pack. Each one joins the mods of its stage, and the nex
 
 Four seals and four Lord Circuits around a dragon heart open the largest table and every creative item:
 
+<img src="docs/images/items/seal_battle.webp" width="96" alt="Seal of Battle"> <img src="docs/images/items/seal_harvest.webp" width="96" alt="Seal of Harvest"> <img src="docs/images/items/seal_machines.webp" width="96" alt="Seal of Machines"> <img src="docs/images/items/seal_magic.webp" width="96" alt="Seal of Magic">
+
 ![The Holocron](docs/images/items/holocron.webp) ![Four seals and four Lord Circuits around a dragon heart](docs/images/recipes/recipe-holocron.png)
 
 The other recipes are shortcuts between mods, and the originals still work. **[See them](docs/recipes.md)**, or point at
@@ -87,15 +91,18 @@ any item in the game and press **R** for its recipes or **U** for its uses. **H*
 
 ## Crafting without machines
 
-Drop things in the right place and the world does the work. You can automate all of it.
+Throw things on the ground and let something happen to them. 2,199 recipes work this way, nine ways in all, and you can
+automate every one.
 
-| An anvil falls | Lightning strikes | TNT goes off |
+| Lightning strikes | An anvil falls | A piston squeezes |
 |---|---|---|
-| ![Blaze rods become powder under an anvil](docs/images/anvil.webp) | ![Iron and gold become energized steel](docs/images/storm.webp) | ![An iron block and a coal block become twelve steel](docs/images/tnt.webp) |
-| Rods to powder, ingots to plates | Iron and gold to energized steel | Iron and coal to twelve steel |
+| ![A bolt hits a creeper head and gunpowder, and TNT is left](docs/images/ways/lightning.webp) | ![An anvil falls on plates and a rod, and a gear lies on top](docs/images/ways/anvil.webp) | ![A piston squeezes coal blocks, and a diamond pops out](docs/images/ways/piston.webp) |
+| Creeper head and gunpowder to 16 TNT | Four plates and a rod to a gear | Four coal blocks to a diamond |
+| **It falls out of the world** | **You feed a bee** | **Something explodes** |
+| ![An elytra and a diamond block fall into the void, and two elytra come back](docs/images/ways/void.webp) | ![A bee gets honeycomb and leaves a beehive](docs/images/ways/feed.webp) | ![TNT goes off and a budding amethyst is left](docs/images/ways/explosion.webp) |
+| One elytra goes in, two come back | Honeycomb to a beehive | Amethyst and a source gem block to a budding amethyst |
 
-Items can also soak in a pond, fall into the void and come back at a lodestone, be squeezed by a piston, or be fed to a
-cow. Plants grow faster when you dance.
+Water, a dance and the Matter Press are the other three. **[All nine, with recipes to try](docs/world-crafting.md)**
 
 ## Small joys
 
@@ -104,6 +111,11 @@ cow. Plants grow faster when you dance.
 The pack has a small mod of its own. A mailbox hands your items to the quests that want them. A fountain turns junk into
 levels. A cannon throws eggs. A card gives your living room a score, an Oops Button takes back the last block you broke,
 and a scrapbook writes down your first times. [All of it](mods/companion/README.md).
+
+Every chapter also hides a souvenir. They are silly, they have shapes of their own, and each one is good for something
+later.
+
+<img src="docs/images/items/golden_potato.webp" width="96" alt="Golden Potato"> <img src="docs/images/items/black_hole_in_a_jar.webp" width="96" alt="Black Hole in a Jar"> <img src="docs/images/items/flower_power_bouquet.webp" width="96" alt="Flower Power Bouquet"> <img src="docs/images/items/self_aware_toaster.webp" width="96" alt="Self-Aware Toaster"> <img src="docs/images/items/bee_union_card.webp" width="96" alt="Bee Union Card"> <img src="docs/images/items/chaos_snack.webp" width="96" alt="Chaos Snack"> <img src="docs/images/items/gregtech_tax_return.webp" width="96" alt="GregTech Tax Return"> <img src="docs/images/items/trophy_of_wasted_time.webp" width="96" alt="Trophy of Wasted Time">
 
 ## Install
 
