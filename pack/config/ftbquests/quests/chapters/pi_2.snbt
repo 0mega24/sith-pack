@@ -1,0 +1,807 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "pi_2"
+	group: "1254D4FEA1EE87CC"
+	icon: {
+		Count: 1b
+		id: "mysticalagriculture:awakening_altar"
+	}
+	id: "6DA73C6FAF32B7CF"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/pi_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "62DDCFB7051C2344"
+			title: "Soul Searching"
+			x: 1.433d
+			y: 4.75d
+			description: [
+				"Mine the big Soulstone veins in the Nether. Soulium Ore hides inside them."
+			]
+			rewards: [
+				{
+					id: "60CED6DF661F39EA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "47B3E2E362CF3FBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "08A0D702B154DE2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3D57B99B32143BA4"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+				{
+					id: "0CFAB56F8C3E7663"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulstone_cobble"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "073BF1C37E1AF767"
+			title: "Soul Metal"
+			x: 3.599d
+			y: 4.75d
+			description: [
+				"Combine 2 Soulium Dust with a Prosperity Ingot."
+			]
+			dependencies: [
+				"62DDCFB7051C2344"
+			]
+			rewards: [
+				{
+					id: "13891E0E805904BD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2B09EE3059F75E8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_dust"
+					}
+					count: 4
+				}
+				{
+					id: "2B566E42D20D0865"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "55344070239A3214"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "08A5312017BB23D4"
+			title: "Jar of Souls"
+			x: 3.599d
+			y: 6.35d
+			description: [
+				"Keep a Soul Jar in your inventory and kill mobs with the dagger to fill it with their souls. Like making jam, but spookier."
+			]
+			dependencies: [
+				"073BF1C37E1AF767"
+			]
+			rewards: [
+				{
+					id: "1F8F9283AFBE0B32"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "601E2A845EF54120"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_jar"
+					}
+				}
+				{
+					id: "678B2E92FF1F3EEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "33508AE4E76D1A8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_dagger"
+					}
+				}
+				{
+					id: "7EACD14DA5F04AE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "31C8728A9EA25D5D"
+			title: "Blaze Garden"
+			x: 1.433d
+			y: 6.35d
+			description: [
+				"Fill 4 Soul Jars with blaze souls and infuse them on the altar to make Blaze Seeds. Mob drops now grow on farmland, and the crops never shoot back."
+			]
+			dependencies: [
+				"08A5312017BB23D4"
+			]
+			rewards: [
+				{
+					id: "2DB54C65DB01D24B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4365E79BA30F98AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_jar"
+					}
+				}
+				{
+					id: "245CCE17C7F9A610"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5460FF7521A81A76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6CFC6997B6926CE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:blaze_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "7CC0BD84AA3897C0"
+			title: "Supreme Style"
+			x: 7.324d
+			y: 4.75d
+			description: [
+				"Upgrade Imperium armor. Each essence armor piece takes augments."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "1D3B1F5991581859"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "036FDF6B03BDEBA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:unattuned_augment"
+					}
+				}
+				{
+					id: "2B6D659DA10C3EA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4C8B52ABEC706DFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5EC4135602D97785"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "6DFAD63262E15E45"
+			title: "Take Off"
+			x: 7.324d
+			y: 6.35d
+			description: [
+				"Put the augment into a Supremium chestplate at the Tinkering Table and you can fly. Do not take the chestplate off in mid-air."
+			]
+			dependencies: [
+				"7CC0BD84AA3897C0"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "78155749B76719B6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "468403EE46AB54E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 8
+				}
+				{
+					id: "34F1AAFDD61AEEA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "57D62FAC7AD0F747"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4C6815D5124EF019"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "334A58AC5E540AC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:tinkering_table"
+					}
+				}
+				{
+					id: "6E09EA84C5E71E9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:flight_augment"
+					}
+				}
+			]
+		}
+		{
+			id: "79F68A85D9EA92FE"
+			title: "Smart Dust"
+			x: 11.048d
+			y: 4.75d
+			description: [
+				"Kill the Wither with a Mystical essence weapon that has Mystical Enlightenment. It drops Cognizant Dust."
+			]
+			rewards: [
+				{
+					id: "2D659BDB804BFE6A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "30567FE99E199F56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+					count: 2
+				}
+				{
+					id: "5E1CC36C57073902"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "314B1A21C6C3FF05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0A42D45BA344ED9E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7D697CBFEE6A926F"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither"}
+					}
+				}
+				{
+					id: "547DC50D94BDAFDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:cognizant_dust"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4C76623A7BDCBCAA"
+			title: "Elemental Gardening"
+			x: 13.214d
+			y: 4.75d
+			description: [
+				"Craft the four Agglomeratios, make their seeds and grow all four essences for the Awakening Altar. Weather now comes in crop form."
+			]
+			dependencies: [
+				"79F68A85D9EA92FE"
+			]
+			rewards: [
+				{
+					id: "3EB1D665791402CD"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6483A831B94A026C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 8
+				}
+				{
+					id: "691832C0ACAAAC0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "5FDD99560872154F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "77971CFF1D76CA6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:air_essence"
+					}
+					count: 40L
+				}
+				{
+					id: "5D51C1AC642D1790"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:earth_essence"
+					}
+					count: 40L
+				}
+				{
+					id: "439531F86B7EB80C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:water_essence"
+					}
+					count: 40L
+				}
+				{
+					id: "009F1C5AA7EF5DF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:fire_essence"
+					}
+					count: 40L
+				}
+			]
+		}
+		{
+			id: "60087577841C3D34"
+			title: "Wake the Altar"
+			x: 13.214d
+			y: 6.35d
+			description: [
+				"4 pedestals take the items and 4 Essence Vessels take the elements. It makes the best Mystical gear."
+			]
+			dependencies: [
+				"4C76623A7BDCBCAA"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "2348D5DEB6B80A0D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5E5ECBAD5F24D4CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 8
+				}
+				{
+					id: "450BD8A4F262D247"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "70B99F31E7035EC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "30EF4ACA3D867982"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakening_altar"
+					}
+				}
+				{
+					id: "15EFED0926473665"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakening_pedestal"
+					}
+					count: 4L
+				}
+				{
+					id: "7560E60103055E0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:essence_vessel"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7C29F32438D879CC"
+			title: "Fully Awake"
+			x: 11.048d
+			y: 6.35d
+			description: [
+				"Awaken a Supremium Block with Cognizant Dust and the elements, then uncraft it. No coffee involved."
+			]
+			dependencies: [
+				"60087577841C3D34"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "471ABEFE0D8CD173"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "112C2FB0E593A7F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "2164C2B1166AD122"
+					type: "choice"
+					table_id: 6727322115739547778L
+				}
+				{
+					id: "5150F1BBE5FEDDA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "49F3684186B590D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6C155656724D6EA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6D92012609BD7456"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_essence"
+					}
+					count: 9L
+				}
+			]
+		}
+		{
+			id: "7FDBC41513CC265E"
+			title: "Beyond Supreme"
+			x: 18.024d
+			y: 4.75d
+			description: [
+				"4 Supremium Essence and a crystal make one Insanium Essence, the Agradditions tier above Supremium. At least the name is honest."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "0B3E9736F67444EA"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "016E27B6A49B0D37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_farmland"
+					}
+					count: 4
+				}
+				{
+					id: "4F3AA28DA83E0AC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "55879A95C6FD32D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "232754096CD3C702"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "25B0384DDBF4EA04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "12C53A001E99EE23"
+			title: "Star Crop"
+			x: 18.024d
+			y: 6.35d
+			description: [
+				"Tier 6 crops grow only with their crux block under the farmland. Start with Nether Stars and enjoy farming boss loot."
+			]
+			dependencies: [
+				"7FDBC41513CC265E"
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5488C0CF6AD4DA5B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "1E6CDFD585E57669"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 8
+				}
+				{
+					id: "605801CB88856116"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 20
+				}
+				{
+					id: "3A7730CD4A54DB5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "4587CD6BEBEA54E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "064DF7EE418AE820"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:nether_star_crux"
+					}
+				}
+				{
+					id: "1D166FCB00F1C47F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:nether_star_seeds"
+					}
+				}
+			]
+		}
+	]
+	title: "Souls and Awakening"
+}

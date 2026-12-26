@@ -1,0 +1,21 @@
+# Rho | Bees | productivebees:honey_treat | #f0b429
+
+== Very Small Workers | productivebees:honey_treat | They make iron. Nobody told them not to
+-- First hive
+resources:nest | Mind the Bees | Look at a vanilla Bee Nest, then collect honeycombs with shears and honey with bottles. A campfire below keeps the bees calm. | observe:minecraft:bee_nest ; minecraft:honeycomb*3 | minecraft:shears ; minecraft:campfire | shape=gear size=1.5
+resources:cage | Bee Taxi | Right-click a bee to cage it. Right-click the ground to release it. | productivebees:bee_cage*2 | minecraft:honey_bottle*4 | xp=2
+resources:hive | Luxury Hive | The Advanced Beehive keeps resource combs in a GUI. An Expansion Box raises it from 3 to 5 bees and allows upgrades. | adv:productivebees:husbandry/advanced_beehive ; adv:productivebees:husbandry/advanced_beehive/expansion_box | productivebees:honey_treat*8 | xp=3
+resources:centrifuge | Spin Cycle | The Centrifuge spins combs into resources and honey. Pipe the honey out. | productivebees:centrifuge | minecraft:bucket*2 | xp=3
+resources:powered | Power Spin | The Powered Centrifuge runs on FE and works faster. It needs Mekanism circuits. | productivebees:powered_centrifuge | productivebees:upgrade_base | xp=4 optional
+resources:upgrades | Busier Bees | Hive upgrades start from the Upgrade Base. Productivity gives more combs and Speed shortens work. | productivebees:upgrade_base ; productivebees:upgrade_time | choice:resources:bee_loot | xp=5
+-- Family tree
+resources:quartz | Nether Bees | Quartz Nests in the Nether hold Crystalline Bees. Cage one and bring it home. | dim:minecraft:the_nether ; adv:productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee | productivebees:bee_cage*2 | xp=4
+resources:ironbee | Iron Buzz | Breed a Crystalline Bee with an Ashy Mining Bee, feeding each its breeding item. The baby makes iron, and nobody asks questions. | adv:productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee/breed_iron_bee | productivebees:advanced_oak_beehive | xp=6
+resources:breeder | Bee Nursery | The Breeding Chamber breeds bees safely with power, both parents, their breeding items and empty cages. | productivebees:breeding_chamber | productivebees:bee_cage*4 | xp=5
+resources:draconic | Dragon Bees | Draconic Bees live on the End pillars. The Dragon Egg Hive gets their combs, and in the End it needs no flower. | dim:minecraft:the_end ; productivebees:dragon_egg_hive | productivebees:bee_cage*4 | xp=8
+-- Modular hives
+resources:plank | Smelly Wood | Spin Honey Blocks into Honey Jelly, then add planks and wax. | modularbees:scented_plank*8 | minecraft:honey_block*4 | xp=4
+resources:modhive | Mega Hive | Build a 3x3x3 cube around the core. Bees go in Alvearies with cages and flowers go in a Modular Feeder. | modularbees:modular_beehive_core ; modularbees:modular_beehive_alveary ; modularbees:modular_beehive_feeder | modularbees:modular_beehive_part*8 ; choice:resources:bee_loot | xp=10 shape=hexagon size=1.5
+resources:overclock | Caffeinated Bees | The Overclocker needs power and an electrode. More bees wear the electrode faster. | modularbees:modular_beehive_overclocker ; modularbees:electrode_iron | modularbees:electrode_gold | xp=6 optional
+resources:modcent | Mega Spinner | Build a 3x3x3 centrifuge. Speed upgrades cut the time and productivity upgrades add parallel work. | modularbees:modular_centrifuge_core | modularbees:modular_centrifuge_part*8 | xp=10 shape=gear size=1.5
+resources:beelink | Comb Express | Link the hive and the centrifuge with the Link Wand. Combs then move up to 32 blocks with no pipes. | modularbees:beehive_link ; modularbees:centrifuge_link ; modularbees:link_wand | modularbees:modular_export | xp=6 optional

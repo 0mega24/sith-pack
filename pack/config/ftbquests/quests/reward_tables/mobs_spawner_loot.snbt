@@ -1,11 +1,29 @@
 {
 	id: "20CBD147A20A83C3"
 	loot_size: 1
-	order_index: 19
+	order_index: 40
 	rewards: [
-		{ count: 2, item: "mob_grinding_utils:spawner_upgrade_width" }
-		{ count: 2, item: "mob_grinding_utils:spawner_upgrade_height" }
-		{ count: 4, item: "mob_grinding_utils:solid_xp_block" }
+		{
+			item: {
+				Count: 1b
+				id: "mob_grinding_utils:spawner_upgrade_width"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mob_grinding_utils:spawner_upgrade_height"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mob_grinding_utils:solid_xp_block"
+			}
+			count: 4
+		}
 	]
 	title: "Spawner Loot"
 }

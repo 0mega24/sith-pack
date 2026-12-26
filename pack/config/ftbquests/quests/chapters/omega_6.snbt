@@ -1,0 +1,139 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "omega_6"
+	group: "5354B9603C2E7036"
+	icon: {
+		Count: 1b
+		id: "kubejs:trophy_of_wasted_time"
+	}
+	id: "7E1FDAF4CDE1AA1E"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/omega_6.png"
+			order: -1
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2FBA7AEE167B9CBB"
+			title: "Trophy of Wasted Time"
+			x: 9.2d
+			y: 4.75d
+			description: [
+				"Put it where visitors can see it. Tell them it was on sale."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "4EBA9829FDD34FDE"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					id: "3555A674FF2A0F81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 24
+				}
+				{
+					id: "7A6392119641663F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 100
+				}
+				{
+					id: "6BB7BFD3BF454377"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 20
+				}
+				{
+					id: "11C0B0681945B024"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 10
+				}
+			]
+			tasks: [
+				{
+					id: "526FEB1122876DE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:trophy_of_wasted_time"
+					}
+				}
+			]
+		}
+		{
+			id: "613D370E37F202BF"
+			title: "Go Outside"
+			x: 11.8d
+			y: 4.75d
+			description: [
+				"There is a sky there too. The draw distance is excellent."
+			]
+			dependencies: [
+				"2FBA7AEE167B9CBB"
+			]
+			shape: "heart"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "minecraft:sunflower"
+			}
+			rewards: [
+				{
+					id: "0AEC47177B2B6A24"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "270E8066831317D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sunflower"
+					}
+				}
+				{
+					id: "3B39342DC1998341"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42AC1E32327A6E8F"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "The Last Quest"
+}

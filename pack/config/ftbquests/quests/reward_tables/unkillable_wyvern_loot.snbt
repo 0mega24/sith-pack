@@ -1,12 +1,33 @@
 {
 	id: "3ACFEE4E78E70250"
 	loot_size: 1
-	order_index: 58
+	order_index: 66
 	rewards: [
-		{ item: "draconicevolution:wyvern_core" }
-		{ count: 16, item: "draconicevolution:draconium_ingot" }
-		{ item: "draconicevolution:item_wyvern_energy" }
-		{ item: "draconicevolution:item_wyvern_speed" }
+		{
+			item: {
+				Count: 1b
+				id: "draconicevolution:wyvern_core"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "draconicevolution:draconium_ingot"
+			}
+			count: 16
+		}
+		{
+			item: {
+				Count: 1b
+				id: "draconicevolution:item_wyvern_energy"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "draconicevolution:item_wyvern_speed"
+			}
+		}
 	]
 	title: "Wyvern Loot"
 }

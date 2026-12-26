@@ -1,0 +1,955 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "psi_3"
+	group: "6C47D32CF15B6366"
+	icon: {
+		Count: 1b
+		id: "extendedcrafting:ultimate_table"
+	}
+	id: "6BF6EA4C96E97EC3"
+	images: [
+		{
+			x: 10.5d
+			y: 4.7d
+			width: 24.5d
+			height: 10.967d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/psi_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "63D8406F4E494682"
+			title: "Back in Black"
+			x: 2.7d
+			y: 4.75d
+			description: [
+				"Mix iron and black dye. Black Iron is the frame of every Extended Crafting block."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "37B30AEE9B27C525"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3305FB6B83BFEA83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "70E3594F1C94DADB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "40C06A1AB40237A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:black_iron_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "15AD5AD13E404FF5"
+			title: "Glow Powder"
+			x: 5.3d
+			y: 4.75d
+			description: [
+				"Mix glowstone, redstone and gunpowder into Luminessence. Every component needs one."
+			]
+			dependencies: [
+				"63D8406F4E494682"
+			]
+			rewards: [
+				{
+					id: "25A6C6502C56BF07"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7641E6D2E8ECDDF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 16
+				}
+				{
+					id: "1E1521093E5F31AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0FC8C3D52A078194"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:luminessence"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6B759BA6478D6545"
+			title: "Table Manners"
+			x: 7.9d
+			y: 4.75d
+			description: [
+				"The Basic Table has a 3x3 grid. Each higher tier is built from two of the tier before it."
+			]
+			dependencies: [
+				"15AD5AD13E404FF5"
+			]
+			rewards: [
+				{
+					id: "3C4A73B1BA332892"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2D7AACDE24A26941"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_block"
+					}
+					count: 2
+				}
+				{
+					id: "5D1C015DE2264D89"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "448DDBC77F368ED2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:basic_table"
+					}
+				}
+			]
+		}
+		{
+			id: "3E094F8D321DAFCB"
+			title: "Bigger Table"
+			x: 10.5d
+			y: 4.75d
+			description: [
+				"The Advanced Table has a 5x5 grid. Gold is its material."
+			]
+			dependencies: [
+				"6B759BA6478D6545"
+			]
+			rewards: [
+				{
+					id: "0CF335C46F78638A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "69C5AD8098206B57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 8
+				}
+				{
+					id: "7B822ED116418662"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5D2B2AF071E907BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:advanced_table"
+					}
+				}
+			]
+		}
+		{
+			id: "6D2A5BACD7CB225B"
+			title: "Elite Seating"
+			x: 13.1d
+			y: 4.75d
+			description: [
+				"The Elite Table has a 7x7 grid. Diamonds are its material."
+			]
+			dependencies: [
+				"3E094F8D321DAFCB"
+			]
+			rewards: [
+				{
+					id: "18B2A17AF88C7465"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "557B44621127CD7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 16
+				}
+				{
+					id: "109A0F1B5E4275DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6B740F368A3E7B56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "36700940BB9E7C2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:elite_table"
+					}
+				}
+			]
+		}
+		{
+			id: "48391ED9534F4E21"
+			title: "Biggest Table"
+			x: 15.7d
+			y: 4.75d
+			description: [
+				"The Ultimate Table has a 9x9 grid, and Avaritia's big recipes also work here. That is a table for 81."
+			]
+			dependencies: [
+				"6D2A5BACD7CB225B"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1AAEE09960E6FA53"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "0F7D399D704838DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:black_iron_block"
+					}
+					count: 4
+				}
+				{
+					id: "636B0B63F7D62606"
+					type: "choice"
+					table_id: 282265862189527020L
+				}
+				{
+					id: "7791BEC84110AC07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "1CAEE1C57658C241"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "11FD75523F7C0F0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3C9C34358D81DB64"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:ultimate_table"
+					}
+				}
+			]
+		}
+		{
+			id: "2AF1D1DDC4335139"
+			title: "Hands Off"
+			x: 18.3d
+			y: 4.75d
+			description: [
+				"Lay out a recipe and shift-click one of the top right recipe slots to save it. Power the table, and a chest on top feeds it."
+			]
+			dependencies: [
+				"48391ED9534F4E21"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3017F5F481C74E42"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7EB5E7C48FC5D97F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:redstone_component"
+					}
+					count: 4
+				}
+				{
+					id: "75CBDBF24463FCF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "45F77E6E9C3E95B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42B964F41B28DAED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:ultimate_auto_table"
+					}
+				}
+			]
+		}
+		{
+			id: "25CA65D8E1134215"
+			title: "Slow Cooker"
+			x: 1.412d
+			y: 8.25d
+			description: [
+				"The Ender Crafter works over time. Alternators within 3 blocks speed it up."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "32B8D4C83935E4CD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "714CB5C51193E4CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_eye"
+					}
+					count: 4
+				}
+				{
+					id: "17620E2B2DED0593"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3FA862D259E1E61A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:ender_crafter"
+					}
+				}
+				{
+					id: "5FC929A447492512"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:ender_alternator"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7D256F8505C3D335"
+			title: "Pressure Cooker"
+			x: 3.537d
+			y: 8.25d
+			description: [
+				"Flux Crafting is like Ender Crafting, but the alternators need power. Make a Flux Star."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "6B2FC94E9B3E97C3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6C292373BECD7557"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:redstone_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "3E70DC2DF66398E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "626505A8E1C603E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "55BDE2986D4E1797"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:flux_crafter"
+					}
+				}
+				{
+					id: "7690929A60518F9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:flux_star"
+					}
+				}
+			]
+		}
+		{
+			id: "31B544E3E9C5E3F4"
+			title: "Pedestal Party"
+			x: 5.661d
+			y: 8.25d
+			description: [
+				"Power a Crafting Core and put pedestals on its level, up to 3 blocks away."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "68E39A5B9DAF3D87"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4917FD0289986F93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:black_iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "602ACC7628445E2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6BCC12BB0D22A74C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:crafting_core"
+					}
+				}
+				{
+					id: "5573F8C575D1D735"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:pedestal"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "74E128FEADBE3C1F"
+			title: "Squeeze Harder"
+			x: 8.762d
+			y: 8.25d
+			description: [
+				"The Quantum Compressor makes singularities from power, an Ultimate Catalyst and a very large stack. Breaking it destroys the items stored inside."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "3477F1476C2D8941"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6F72CAFB8041C574"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 16
+				}
+				{
+					id: "7EA3BE8676A384D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2060A6E496E94263"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3862240648333646"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:compressor"
+					}
+				}
+				{
+					id: "7A67C9625570200B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:ultimate_catalyst"
+					}
+				}
+			]
+		}
+		{
+			id: "5564E2B558ADE721"
+			title: "First Singularity"
+			x: 10.641d
+			y: 8.25d
+			description: [
+				"Most singularities need 10,000 of one material. Automate the input, unless clicking is your hobby."
+			]
+			dependencies: [
+				"74E128FEADBE3C1F"
+			]
+			rewards: [
+				{
+					id: "704A6CC203EA1B20"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "034CC267ACCF3CF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 32
+				}
+				{
+					id: "603B12A13D03398A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "2C30DE0EB94DD637"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "1186C9B5FF6D3382"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "72DA1BA7D42039E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:singularity"
+					}
+				}
+			]
+		}
+		{
+			id: "4967F5E87303FD19"
+			title: "All Together Now"
+			x: 12.519d
+			y: 8.25d
+			description: [
+				"Craft every material singularity in the EMI recipe together on the Ultimate Table. Autocrafting helps a lot."
+			]
+			dependencies: [
+				"5564E2B558ADE721"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "71227B51AA4F53AD"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "3A2AB9AB4F544362"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:crystaltine_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "7BC70FFBE3F6A5F7"
+					type: "choice"
+					table_id: 4635603521225463L
+				}
+				{
+					id: "77CBE79B326B490D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "5BEBF9D7BE77C580"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5C45834C85B32B17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "779170E89523BD74"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:ultimate_singularity"
+					}
+				}
+			]
+		}
+		{
+			id: "36691701102F7F0E"
+			title: "Forever Dense"
+			x: 14.397d
+			y: 8.25d
+			description: [
+				"In this pack the Eternal Singularity is the Ultimate Singularity put in a crafting grid. Enjoy the one easy step."
+			]
+			dependencies: [
+				"4967F5E87303FD19"
+			]
+			rewards: [
+				{
+					id: "45FB3ECAF1729A58"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1627E137E4C3AC1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:crystal_matrix_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "32F44E95129B1633"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "29190D20BE6E0188"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "710492413D961362"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0673F9757EB72679"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:eternal_singularity"
+					}
+				}
+			]
+		}
+		{
+			id: "2156BFA26C1AEE8C"
+			title: "Fancy Metal"
+			x: 17.49d
+			y: 8.25d
+			description: [
+				"Make Crystaltine on an Elite Table or bigger from diamonds, lapis, iron, gold and Nether Stars."
+			]
+			rewards: [
+				{
+					id: "38FF83F70AA2DDDA"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2611AC2E0D78585B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+				}
+				{
+					id: "35BA60CE769421F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7242EA91C5CB5187"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "10968AC1B0A9A1A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:crystaltine_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1A4162BACDC5675E"
+			title: "Catalyst Parts"
+			x: 19.597d
+			y: 8.25d
+			description: [
+				"Put Crystaltine Components around Black Iron to make the Crystaltine Catalyst."
+			]
+			dependencies: [
+				"2156BFA26C1AEE8C"
+			]
+			rewards: [
+				{
+					id: "65F9BC3D1660F530"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "7F5CA821AFBFE471"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:crystaltine_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "27800EEC12128415"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "7AECC12B816F2512"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2FBF26A09E34E2D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1BCA8E3F85B97C27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:crystaltine_component"
+					}
+					count: 4L
+				}
+			]
+		}
+	]
+	title: "Extended Tables"
+}

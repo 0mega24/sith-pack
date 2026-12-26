@@ -1,0 +1,52 @@
+# Omicron | Blood and Shadow | bloodmagic:altar | #b8323a
+
+== The Altar | bloodmagic:altar | It asks for blood. It is polite about it
+-- First drops
+blood:dagger | Small Sacrifice | The Sacrificial Dagger hurts you to fill the altar, so keep your health up. Bandages not included. | bloodmagic:sacrificialdagger | minecraft:cooked_beef*16
+blood:altar | Altar of Ouch | Stand next to the Blood Altar and use the dagger. Put an item in it to turn Life Essence into magic. | bloodmagic:altar | minecraft:diamond | xp=2 shape=hexagon size=1.5
+blood:orb | Orb Weaver | Put a diamond in the altar for a Weak Blood Orb. Bind it to yourself and put it back to fill your Soul Network. | bloodmagic:weakbloodorb | minecraft:stone*16 | xp=2
+blood:slate | Clean Slate | Put stone in the altar for Blank Slates, which are in almost every recipe. | bloodmagic:blankslate*4 | minecraft:stone*32 | xp=2
+-- Larger altars
+blood:tier2 | Eight More Runes | Put 8 runes around the block under the altar. Blank Runes count, and upgrade runes add bonuses. | bloodmagic:blankrune*8 | minecraft:redstone_block*2 | xp=4 size=1.5
+blood:appr | Apprentice Orb | Put a redstone block in a tier 2 altar. A better orb unlocks better recipes, and a smugger look. | bloodmagic:apprenticebloodorb | choice:blood:apprentice | xp=6 shape=gear size=1.5
+blood:reinf | Reinforced Resolve | Put a Blank Slate in a tier 2 altar. Better runes and ritual stones need the result. | bloodmagic:reinforcedslate*4 | minecraft:glowstone*4 | xp=3
+blood:tier3 | Altared State | Add a ring of 20 more runes one layer down, with four corner pillars capped in glowstone. Interior design, but ominous. | bloodmagic:blankrune*20 ; minecraft:glowstone*4 | minecraft:gold_block*2 | xp=6 size=1.5
+blood:mag | Magician Orb | Put a gold block in a tier 3 altar. Rabbit and hat sold separately. | bloodmagic:magicianbloodorb | choice:blood:magician | xp=9 shape=gear size=1.5
+blood:imbued | Soak the Slate | Put a Reinforced Slate in the tier 3 altar for an Imbued Slate. The reaction chamber and better runes need it. | bloodmagic:infusedslate*4 | minecraft:iron_block*2 | xp=5
+-~ Blood without the hurting
+blood:speed | Need for Speed | Swap side Blank Runes in the ring for Speed Runes to craft faster. The corners give no bonus until tier 3. | bloodmagic:speedrune*2 | bloodmagic:blankrune*2 | xp=3 optional
+blood:sacdagger | Volunteer Someone Else | The Dagger of Sacrifice kills mobs within 2 blocks of the altar and takes their blood instead of yours. Volunteers are not asked. | bloodmagic:daggerofsacrifice | bloodmagic:blankrune*4 | xp=4
+blood:sanguine | Virtual Bloodbath | The Virtual Sacrificer from Sanguine Networks turns a mob data model and power into Life Essence. Sneak right-click the altar, then the machine, with the Wrench. | sanguine_networks:virtual_sacrificer ; sanguine_networks:wrench | hostilenetworks:blank_data_model | xp=7
+blood:incense | Calm Before Cuts | Stand near the Incense Altar for much bigger gains from your dagger. A glowing dagger, held then released, takes 90% of your health at once. | bloodmagic:incensealtar | minecraft:charcoal*16 | xp=3 optional
+-~ Useful sigils
+blood:table | Ash and Dash | The Alchemy Table crafts with the LP of the orb inside it, including reagents and Arcane Ashes. | bloodmagic:alchemytable ; bloodmagic:arcaneashes | minecraft:gunpowder*16 | xp=4
+blood:divination | Blood Test | Draw an array with Arcane Ashes, add redstone, then a Blank Slate. The Divination Sigil reads the altar, no lab coat needed. | bloodmagic:divinationsigil | bloodmagic:blankslate*4 | xp=3
+blood:utility | Tap Water | The Water and Lava Sigils place liquids using your Soul Network. Aim the lava one with care. | bloodmagic:watersigil ; bloodmagic:lavasigil | bloodmagic:reinforcedslate*2 | xp=4 optional
+blood:air | Frequent Flyer | The Air Sigil launches you where you look and costs LP. It does not soften the landing. | bloodmagic:airsigil | minecraft:ghast_tear | xp=4 optional
+
+== Demon Will | bloodmagic:soulforge | A second kind of power, taken from monsters
+-- Will
+blood:snare | It's a Snare | Throw a Soul Snare at a hostile mob, then kill it for Demon Will. Rude, but effective. | bloodmagic:soulsnare*4 ; bloodmagic:basemonstersoul | bloodmagic:soulsnare*8 | xp=2
+blood:forge | Demon Workshop | The Hellfire Forge crafts with Demon Will, including gems, sentient tools and the crystal machines. | bloodmagic:soulforge | minecraft:lapis_lazuli*8 | xp=3
+blood:gem | Will Power | The Tartaric Gem stores Demon Will. Dropped Will near you goes into it. | bloodmagic:soulgempetty | minecraft:iron_sword | xp=3
+blood:sword | Sword with Feelings | The Sentient Sword collects Will from hostile mobs it kills and grows stronger with the Will you carry. It is very motivated. | bloodmagic:soulsword | bloodmagic:soulgemlesser | xp=4
+blood:crystals | Crystal Clear | The Demon Crucible burns Will into the chunk, and the Crystallizer grows crystals from it. | bloodmagic:demoncrucible ; bloodmagic:demoncrystallizer | minecraft:amethyst_shard*8 | xp=6
+blood:routing | Air Mail | Link input and output nodes to a Master Routing Node to move items through the air. Postage is free. | bloodmagic:masterroutingnode ; bloodmagic:inputroutingnode | bloodmagic:outputroutingnode*2 | xp=5 optional
+-- The dungeon
+blood:ritual | Circle Time | Place a Master Ritual Stone with ritual stones around it, then activate it with a bound Activation Crystal. The Diviner shows the shape. | bloodmagic:masterritualstone ; bloodmagic:ritualstone*8 ; bloodmagic:activationcrystalweak | bloodmagic:ritualdiviner | xp=9
+blood:arc | Ore Blender | The Alchemical Reaction Chamber triples ore blocks with cutting fluid, with less from raw ore. With a Sanguine Reverter it also makes blood shards. | bloodmagic:alchemicalreactionchamber | bloodmagic:sanguinereverter | xp=7
+blood:dungeon | Demon Vacation | Perform the Edge of the Hidden Realm ritual and use the pillar. Come prepared, because the locals are not friendly. | dim:bloodmagic:dungeon | minecraft:golden_apple*8 | xp=12 shape=octagon size=1.5
+blood:shard | Shard Work | Hydrate Tau from the realm with Life Essence in the chamber to get Saturated Tau. Run that with the Sanguine Reverter for a chance at a shard. | bloodmagic:weakbloodshard | bloodmagic:demonslate*2 | xp=10
+blood:master | Master Orb | Put a Weak Blood Shard in a tier 4 altar, which adds 28 more runes and tall pillars capped with Large Bloodstone Brick. Your architect would like a raise. | bloodmagic:masterbloodorb | choice:blood:master | xp=20 shape=diamond size=1.5
+
+== EvilCraft | evilcraft:dark_gem | A broom, a furnace and some unhappy ghosts
+-- Dark things
+blood:darkgem | Dark Dig | Mine Dark Ore underground for EvilCraft's Dark Gems. It likes the same depths as redstone. | evilcraft:dark_gem*4 | minecraft:iron_ingot*8 | xp=2
+blood:extractor | Blood Collector | Keep the Blood Extractor in your inventory, and it fills with blood when you kill mobs. Do not spill it on the carpet. | evilcraft:blood_extractor | evilcraft:dark_spike*16 | xp=2
+blood:infuser | Infusion Confusion | The Blood Infuser uses blood to craft, and its core needs shards. Break Hardened Blood with flint and steel to get them. | evilcraft:blood_infuser | evilcraft:dark_power_gem*2 | xp=4 shape=hexagon size=1.5
+blood:broom | Witch Way Up | The Broom needs crushed gems, so mine Dark Ore with Fortune. Keep it fed with blood, or your witch cruise slows to a crawl. | evilcraft:broom | evilcraft:blood_orb_empty | xp=5
+-- Darker things
+blood:undead | Dead Wood | Infuse a dead bush with blood to grow an Undead Tree. Its wood makes Dark Sticks. | evilcraft:undead_sapling ; evilcraft:dark_stick*4 | minecraft:bone_meal*16 | xp=3 optional
+blood:temple | Weather Bottling | Throw an empty Weather Container into the core of a Dark Temple to bottle the weather. Finally, rain in a jar. | structure:evilcraft:dark_temple | evilcraft:weather_container*2 | xp=5 optional
+blood:spirits | Ghost Hunting | Make a Vengeance Ring from Crushed Dark Gems to see the spirits of killed mobs. They can see you too, awkwardly. | evilcraft:vengeance_ring ; kill:evilcraft:vengeance_spirit*3 | evilcraft:dark_gem*8 | xp=6 optional
+blood:spirit_furnace | Soul Food | Wall in a mob-sized space with Dark Blood Bricks and this block, such as 3x4x3 for a zombie. It cooks captured spirits for drops. | evilcraft:spirit_furnace ; evilcraft:dark_blood_brick*33 | choice:blood:evil | xp=12 shape=gear size=1.5

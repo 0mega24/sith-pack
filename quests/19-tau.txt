@@ -1,0 +1,40 @@
+# Tau | Mobs on Tap | hostilenetworks:sim_chamber | #7fae5a
+
+== The Dark Room | mob_grinding_utils:saw | They fall in. Loot falls out
+-- The room
+mobs:tinted | Keep It Dark | Tinted Glass lets you see into the farm and lets no light in. Mobs need the dark. | mob_grinding_utils:tinted_glass*16 | minecraft:glass*16 | optional
+mobs:fan | Blow Them Away | A Mob Fan blows mobs into a kill zone. It needs a redstone signal. | mob_grinding_utils:fan | mob_grinding_utils:fan_upgrade_speed | xp=2
+mobs:spikes | Pointy Floor | Spikes kill mobs and keep their XP drops. They do not count as player kills. | mob_grinding_utils:spikes*4 | minecraft:iron_ingot*8 | xp=2
+mobs:saw | Meet the Masher | The Mob Masher needs redstone and takes enchant upgrades. Its kills count as player kills for drops, but not for kill quests. | mob_grinding_utils:saw | minecraft:redstone_block*2 ; choice:mobs:saw_loot | xp=5 shape=gear size=1.5
+mobs:conveyor | Mob Treadmill | The conveyor moves mobs and items sideways to the blades. Nobody gets to skip this workout. | mob_grinding_utils:entity_conveyor*8 | minecraft:slime_ball*8 | optional
+-~ Make it better
+mobs:fanup | Bigger Wind | Upgrades make the fan reach wider, higher and farther. | mob_grinding_utils:fan_upgrade_width ; mob_grinding_utils:fan_upgrade_height | mob_grinding_utils:fan_upgrade_speed*2 | xp=2 optional
+mobs:looting | Loot Booster | Each Looting upgrade in the Masher adds one level of Looting. | mob_grinding_utils:saw_upgrade_looting | mob_grinding_utils:saw_upgrade_sharpness | xp=3 optional
+mobs:behead | Heads Will Roll | With Beheading upgrades the Masher drops heads, Wither Skeleton skulls too. | mob_grinding_utils:saw_upgrade_beheading | minecraft:golden_helmet | xp=4 optional
+mobs:inhibit | Stay Put | The Ender Inhibitor stops teleports within 8 blocks. Endermen stay in your farm, whether they like it or not. | mob_grinding_utils:ender_inhibitor_on | minecraft:ender_pearl*8 | xp=3 optional
+-- Collect it
+mobs:hopper | Mob Vacuum | The Absorption Hopper collects drops and XP from a big area. Items go to chests and XP fluid to tanks. | mob_grinding_utils:absorption_hopper | minecraft:glass*8 | xp=3
+mobs:absup | Longer Reach | Each upgrade adds 1 to the hopper radius, up to 6. | mob_grinding_utils:absorption_upgrade | mob_grinding_utils:absorption_upgrade | xp=2 optional
+mobs:tank | XP Soup | Set the hopper to push fluid into a Singularity Tank next to it. | mob_grinding_utils:tank | minecraft:obsidian*4 | xp=2
+mobs:xp | XP on Tap | Put the XP Tap on the side of the tank. It turns the fluid back into XP orbs. | mob_grinding_utils:xp_tap | mob_grinding_utils:solid_xp_mould_blank | xp=3
+mobs:solid | Edible Experience | The XP Solidifier turns fluid XP and a mould into jelly babies you can eat. Studying has never tasted better. | mob_grinding_utils:xpsolidifier ; mob_grinding_utils:solid_xp_baby*4 | mob_grinding_utils:xp_solidifier_upgrade*2 | xp=4
+-- Spawn on demand
+mobs:feed | Chicken Science | Swab a mob, then craft the used swab with seeds and fluid XP. A chicken that eats it gives the mob egg, and that is the last thing it does. | mob_grinding_utils:mob_swab ; mob_grinding_utils:gm_chicken_feed | mob_grinding_utils:mob_swab*2 | xp=4
+mobs:spawner | Spawn on Demand | Give the Entity Spawner a mob egg and feed it XP jelly babies. It spawns that mob with no cage. | mob_grinding_utils:entity_spawner | mob_grinding_utils:solid_xp_baby*16 ; choice:mobs:spawner_loot | xp=10 shape=diamond size=1.5
+
+== Pretend Monsters | hostilenetworks:deep_learner | All of the loot and none of the teeth
+-- Learn
+mobs:farm | Hands-On Research | Kill 100 zombies yourself. Mob Masher kills do not count for this quest, so grab a sword. | kill:minecraft:zombie*100 | mob_grinding_utils:saw_upgrade_looting*3 | xp=8 optional
+mobs:learner | Study Hall | Kill mobs with a data model in your Deep Learner to train it. It is homework you do with a sword. | hostilenetworks:deep_learner | minecraft:clay_ball*8 | xp=2 shape=hexagon size=1.5
+mobs:model | Tune In | Right-click a mob with the Model Framework to tune it, then put it in the Deep Learner. | hostilenetworks:blank_data_model | minecraft:golden_apple | xp=2
+mobs:train | First Lessons | A Faulty model has 0% accuracy. Deliver the killing blow until it is Basic. | kill:minecraft:zombie*10 | hostilenetworks:prediction_matrix*16 | xp=3
+-- Simulate
+mobs:matrix | Matrix Stockpile | Every simulation uses up one Prediction Matrix. Make plenty. | hostilenetworks:prediction_matrix*16 | minecraft:clay_ball*16 | xp=2
+mobs:sim | Pretend Fighting | A trained model in the Simulation Chamber uses power to make predictions, and it also gains data. All the monsters stay imaginary. | hostilenetworks:sim_chamber | hostilenetworks:prediction_matrix*32 ; choice:mobs:model_loot | xp=8 shape=hexagon size=1.5
+mobs:fab | Loot Printer | The Loot Fabricator turns mob predictions into the drops you choose. | hostilenetworks:loot_fabricator | minecraft:redstone_block*4 | xp=6
+-~ Hotter and darker
+mobs:nether | Hotter Predictions | 4 Overworld Predictions around netherrack make a Nether Prediction. | hostilenetworks:nether_prediction*4 | minecraft:end_stone*4 | xp=5
+mobs:ender | Ender Matter | 4 Nether Predictions around End Stone make an Ender Prediction. Craft it into End materials. | hostilenetworks:end_prediction*4 | minecraft:shulker_shell*2 | xp=10 shape=octagon size=1.5
+-~ Industrial animals
+utility:mobfarm | Copy And Crush | The Mob Duplicator copies a mob held in the Imprisonment Tool, and the Crusher turns it into drops and essence. | industrialforegoing:mob_imprisonment_tool ; industrialforegoing:mob_duplicator ; industrialforegoing:mob_crusher | minecraft:ghast_tear*2 | xp=7
+utility:souls | Soul Searching | Build the Soul Laser with sculk parts from the Deep Dark. Walk softly there, because the Warden has excellent hearing. | biome:minecraft:deep_dark ; industrialforegoingsouls:soul_laser_base ; industrialforegoingsouls:soul_network_pipe*4 | industrialforegoingsouls:soul_surge | xp=12 optional

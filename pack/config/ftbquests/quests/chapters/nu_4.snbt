@@ -1,0 +1,308 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "nu_4"
+	group: "57595D2AC74AFF00"
+	icon: {
+		Count: 1b
+		id: "botanicalmachinery:mechanical_mana_pool"
+	}
+	id: "465804200B4E794E"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/nu_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1977E439CDD66764"
+			title: "Daisy Machine"
+			x: 5.3d
+			y: 4.75d
+			description: [
+				"The Mechanical Daisy is a machine Pure Daisy, built from a floating Pure Daisy and a Greater Band of Aura. The romance is gone, the livingrock remains."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "244927B821A962B7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "48D6720DC71F78B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingrock"
+					}
+					count: 32
+				}
+				{
+					id: "76B0E9E8DF949F53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "011CC5F03573FA37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7BEFF35A9A2965DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicalmachinery:mechanical_daisy"
+					}
+				}
+			]
+		}
+		{
+			id: "25ABDD4366DC275B"
+			title: "Automatic Dip"
+			x: 7.9d
+			y: 4.75d
+			description: [
+				"The Mechanical Mana Pool infuses whole stacks without any item throwing."
+			]
+			dependencies: [
+				"1977E439CDD66764"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3A2993D990ADC3A1"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "1EAA92941819946E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "0CF13E6B2A1F2BD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "0B3ABC9698F4F12A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "00AA394D517D6BF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicalmachinery:mechanical_mana_pool"
+					}
+				}
+			]
+		}
+		{
+			id: "51B5726E5D2868BC"
+			title: "Rune Factory"
+			x: 10.5d
+			y: 4.75d
+			description: [
+				"The Mechanical Runic Altar crafts runes by itself from its input slots. Your throwing arm can retire."
+			]
+			dependencies: [
+				"25ABDD4366DC275B"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0DFFD7264CDACEBC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6EDF5AFCAF8BDDD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_mana"
+					}
+				}
+				{
+					id: "4CABE4AA424FA347"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7CE5E0888B2B8FC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "302224DDAC19229E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicalmachinery:mechanical_runic_altar"
+					}
+				}
+			]
+		}
+		{
+			id: "30520B318B2A5B05"
+			title: "Terra Assembly Line"
+			x: 13.1d
+			y: 4.75d
+			description: [
+				"The Industrial Agglomeration Factory makes terrasteel without the checkerboard. Chess is cancelled."
+			]
+			dependencies: [
+				"51B5726E5D2868BC"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "1D049F77F039A122"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "7535938F8874117A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "139E781855AB0B92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7574A1D499A16A2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6E75E96B8F41335C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicalmachinery:industrial_agglomeration_factory"
+					}
+				}
+			]
+		}
+		{
+			id: "3C5DDD00E97F0352"
+			title: "Extra Extra"
+			x: 15.7d
+			y: 4.75d
+			description: [
+				"The Base Mana Pool starts the upgrade line of faster and bigger machines. Moderation was never the plan."
+			]
+			dependencies: [
+				"30520B318B2A5B05"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "6FB0CB13124F36D8"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "4718675FAF6DD211"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terrasteel_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "50606EB252F1CF19"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "30DDC3778A35B43E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "088CD3B5138BE9E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicalextramachinery:base_mana_pool"
+					}
+				}
+			]
+		}
+	]
+	title: "Machines in Bloom"
+}

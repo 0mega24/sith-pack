@@ -1,0 +1,683 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "zeta_2"
+	group: "4D413C49984E7DB3"
+	icon: {
+		Count: 1b
+		id: "artifacts:bunny_hoppers"
+	}
+	id: "4C19C04D742B08B5"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/zeta_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4F77A2A2499801B4"
+			title: "That Chest Bit Me"
+			x: 1.341d
+			y: 4.75d
+			description: [
+				"Underground campsites often hide a Mimic instead of a chest. Kill it for an artifact."
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "2D3E2AA420FC7AC6"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4596F4591FD23947"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_sword"
+					}
+				}
+				{
+					id: "33C86CF05878C912"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3CD73D50B6986FEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2C5E43A42C019E21"
+					type: "kill"
+					entity: "artifacts:mimic"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"artifacts:mimic"}
+					}
+				}
+			]
+		}
+		{
+			id: "05AB2D0952F28D6B"
+			title: "Hop to It"
+			x: 3.324d
+			y: 4.75d
+			description: [
+				"Bunny Hoppers go in a Curios slot, like other artifacts, and let you jump higher with no fall damage. Boing."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "1BB86D121AE89EB3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0DACA7D7263DCF00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rabbit_foot"
+					}
+					count: 2
+				}
+				{
+					id: "7A8551461DA4C2EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "66839B6688F00499"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "008C1A7EAC451953"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:bunny_hoppers"
+					}
+				}
+			]
+		}
+		{
+			id: "519DD8AA668227DC"
+			title: "Hands On"
+			x: 5.306d
+			y: 4.75d
+			description: [
+				"Digging Claws are a found artifact that lets bare hands mine faster and break harder blocks. Manicure not included."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "032048248FCDD69C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5EB0DCCE2FF0F27A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "57CAB126DB255CC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0EDF3AFA9B3FD599"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3595D3B80854657D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:digging_claws"
+					}
+				}
+			]
+		}
+		{
+			id: "44306B75D1332EB6"
+			title: "Dark Dust"
+			x: 7.289d
+			y: 4.75d
+			description: [
+				"Craft redstone, ender pearls and a diamond into Shadow Dust, which most crafted artifacts need. Try not to sneeze."
+			]
+			rewards: [
+				{
+					id: "1B1F30D4C7818E18"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "040FB5826617E83E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "3A4B6FFD9D581B24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0CF8A1C9AD71BFB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2870143A80F75521"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "moreartifacts:shadow_dust"
+					}
+				}
+			]
+		}
+		{
+			id: "3CA1A73D3566383A"
+			title: "Faster Feet"
+			x: 1.341d
+			y: 6.35d
+			description: [
+				"Craft Leather Treads, then upgrade them with Shadow Dust into Blazing Treads."
+			]
+			rewards: [
+				{
+					id: "4D6F7BE11AEB6F40"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "24E4B6742385E73D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 4
+				}
+				{
+					id: "5C4C27AD6B63DFCB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "23686950A2A27EDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2F2D9656BCC01908"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "moreartifacts:leather_treads"
+					}
+				}
+				{
+					id: "4310832757BA7BAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "moreartifacts:blazing_treads"
+					}
+				}
+			]
+		}
+		{
+			id: "7E9C229F1130C6F9"
+			title: "Iron Fist"
+			x: 3.324d
+			y: 6.35d
+			description: [
+				"The Mechanical Glove adds melee damage and is the base for stronger claws and gloves. High fives are now a hazard."
+			]
+			rewards: [
+				{
+					id: "328B1305A5E36482"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "48462B2329E59005"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "moreartifacts:shadow_dust"
+					}
+					count: 2
+				}
+				{
+					id: "14B7F0641A66FF01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "53EA37BEA2A5F181"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "75CC18B98F990810"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "moreartifacts:mechanical_glove"
+					}
+				}
+			]
+		}
+		{
+			id: "05C811AF789CA337"
+			title: "Immune System"
+			x: 5.306d
+			y: 6.35d
+			description: [
+				"The Ankh Charm blocks most debuffs. Combine the smaller charms step by step; EMI shows the tree."
+			]
+			shape: "gear"
+			size: 1.5d
+			optional: true
+			rewards: [
+				{
+					id: "669A0E7B433A9BD9"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "01377F843CAF8CDF"
+					type: "choice"
+					table_id: 4661328504072237990L
+				}
+				{
+					id: "52E52F04FF4121A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "29E378E11E964692"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "1C8067E125529835"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "26F52CFAE0BDED25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "moreartifacts:ankh_charm"
+					}
+				}
+			]
+		}
+		{
+			id: "4D5C5B4A28F36C24"
+			title: "Belt and Braces"
+			x: 11.225d
+			y: 4.75d
+			description: [
+				"Relics come from structure chests and level up as you use them. The Leather Belt adds relic slots."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "7D3C4731738953F5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2128A93FF79745BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 8
+				}
+				{
+					id: "1F902D7018691E47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1AC043EDB694C412"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5854EA43F9DDB406"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:leather_belt"
+					}
+				}
+			]
+		}
+		{
+			id: "580B67DA2ADC1749"
+			title: "Mirror, Mirror"
+			x: 11.225d
+			y: 6.35d
+			description: [
+				"Use it to return to your respawn point, if that is within its range; leveling it extends the range. It keeps its beauty opinions to itself."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "2EBA6C1A8ABC7DF2"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3F94AD1312208439"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_scroll"
+					}
+					count: 4
+				}
+				{
+					id: "16D24D06662CBE9E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3C365C4E3FA0630B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "440899074E1AE62C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:magic_mirror"
+					}
+				}
+			]
+		}
+		{
+			id: "56DE2DAFD8626E4E"
+			title: "Borrowed Powers"
+			x: 16.11d
+			y: 4.75d
+			description: [
+				"Ability Totems hide in dungeon, village and temple chests. Right-click one and move its ability to yourself."
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "31175143FCD51C76"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "51AFC660DFE6A7A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "2C825F362CDF9802"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6A765F53D5E2C79B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "79F34B006F466B0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "everlastingabilities:ability_totem"
+					}
+				}
+			]
+		}
+		{
+			id: "079BC6F6F0B6CDF3"
+			title: "Three Into One"
+			x: 18.71d
+			y: 4.75d
+			description: [
+				"Craft 3 totems together for a new random one. Active abilities make you hungry faster."
+			]
+			dependencies: [
+				"56DE2DAFD8626E4E"
+			]
+			shape: "circle"
+			rewards: [
+				{
+					id: "795DD310DF118404"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6F17AE017B949152"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 16
+				}
+				{
+					id: "4C43DF9EBA2558DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "317CAFA8556070E2"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "779A7E63C84BDC02"
+			title: "Powers to Go"
+			x: 18.71d
+			y: 6.35d
+			description: [
+				"An Ability Bottle also takes abilities back out of you, so you can store them or give them away. No receipt needed."
+			]
+			dependencies: [
+				"079BC6F6F0B6CDF3"
+			]
+			rewards: [
+				{
+					id: "6286EB3A2E5E31AF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "34DFA1958F07B3DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "7C3D22380F0AF28D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2FB3D11E8757C81F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F350E2B11A4C908"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "everlastingabilities:ability_bottle"
+					}
+				}
+			]
+		}
+	]
+	title: "Artifacts and Relics"
+}

@@ -1,0 +1,54 @@
+# Mu | Mekanism | mekanism:digital_miner | #58c2a0
+
+== Four Machines and Five Ingots | mekanism:metallurgic_infuser | One ore in, up to five ingots out
+-- The first machines
+power:osmium | Osmium Or Bust | Mine Osmium Ore, then build a Metallurgic Infuser. Mekanism runs on this stuff, so grab extra. | mekanism:ingot_osmium*8 | minecraft:iron_ingot*8
+power:infuser | Infuse To Amuse | Give it power and an infusion item, such as redstone or coal. It makes steel, alloys and circuits, like a very serious blender. | mekanism:metallurgic_infuser | minecraft:redstone*16 | xp=2
+power:circuit | Circuit Training | Infuse osmium with redstone. Almost every machine wants these, and they never say please. | mekanism:basic_control_circuit*4 | mekanism:ingot_osmium*8 | xp=2
+power:steel | Steel Yourself | Infuse iron with carbon to Enriched Iron, infuse again to Steel Dust, then smelt it. | mekanism:ingot_steel*16 | minecraft:coal*32 | xp=3
+power:casing | Case Closed | Craft steel, osmium and glass into the body of most Mekanism machines. Make several at once. | mekanism:steel_casing | choice:power:casing | xp=5 shape=hexagon size=1.5
+power:alloy | Alloy-Oop | Infuse iron with redstone. The next tier of machines and cables needs it. | mekanism:alloy_infused*8 | minecraft:redstone*32 | xp=2
+-- Ore multipliers
+power:enrich | Double Dipping | Ore in, 2 dust out. Smelt the dust in a furnace or an Energized Smelter. | mekanism:enrichment_chamber | mekanism:upgrade_speed | xp=3
+power:purify | Triple Threat | Feed the Purification Chamber oxygen from water split in an Electrolytic Separator. Send its clumps to a Crusher, then the Enrichment Chamber. | mekanism:purification_chamber ; mekanism:crusher | mekanism:basic_pressurized_tube*16 | xp=5
+power:inject | Four For One | The Chemical Injection Chamber needs hydrogen chloride. Split brine for chlorine, then mix it with hydrogen in a Chemical Infuser. | mekanism:chemical_injection_chamber | choice:power:inject | xp=10 shape=hexagon size=1.5
+power:crystal | Five Alive | Dissolve ore in sulfuric acid, wash the slurry, then crystallize it. Run the crystals down the 4x line and enjoy your absurd pile of dust. | mekanism:chemical_dissolution_chamber ; mekanism:chemical_washer ; mekanism:chemical_crystallizer | choice:power:crystal | xp=15 shape=gear size=1.5
+-- Better circuits
+power:advcircuit | Smarter Circuits | Combine a basic circuit with infused alloy. Next up is oxygen for triple ore, so get the separator ready. | mekanism:advanced_control_circuit*4 ; mekanism:electrolytic_separator | mekanism:alloy_infused*8 | xp=4
+power:elitecircuit | Elite Company | Infuse infused alloy with diamond for reinforced alloy. These open the next ore step and the big structures. | mekanism:alloy_reinforced*4 ; mekanism:elite_control_circuit*4 | minecraft:diamond*4 | xp=6
+power:ultcircuit | Ultimate Brainpower | Atomic alloy needs refined obsidian infusion. Make the refined obsidian ingots in an Osmium Compressor. | mekanism:osmium_compressor ; mekanism:alloy_atomic*4 ; mekanism:ultimate_control_circuit*4 | mekanism:ingot_refined_obsidian*8 | xp=9 shape=diamond size=1.5
+-- Faster
+power:factory | Factory Settings | A Tier Installer turns a machine into a factory in place. It works on many items at once and never asks for a break. | mekanism:basic_tier_installer ; mekanism:basic_enriching_factory | mekanism:basic_control_circuit*4 | xp=4
+power:upgrades | Need For Speed | Put upgrades in the side tab of a machine. Add energy upgrades with the speed ones, or the power bill explodes. | mekanism:upgrade_speed*8 ; mekanism:upgrade_energy*8 | minecraft:glowstone_dust*16 | xp=4 optional
+power:empowered | Ludicrous Speed | Put Empowered Speed on top of 8 normal speed upgrades for much more speed. The Empowered Energy upgrade cuts the cost. | mekanism_empowered:upgrade_empowered_speed ; mekanism_empowered:upgrade_empowered_energy | mekanism_empowered:upgrade_auto_inserter*2 | xp=7 optional
+
+== Fission, Fusion, Antimatter | mekanismgenerators:fission_reactor_casing | How to make a lot of power and keep the house
+-- Gas and brine
+power:gasburn | Gas Money | Burn hydrogen from an Electrolytic Separator, or ethylene for far more power. | mekanismgenerators:gas_burning_generator | mekanism:electrolytic_core | xp=5
+power:evap | Salty Tower | Build a solar-heated tower to turn water into brine, then a second one to turn brine into lithium. Any power source will do for your base. | mekanism:thermal_evaporation_controller ; mekanism:thermal_evaporation_valve*2 ; mekanism:thermal_evaporation_block*8 | mekanism:thermal_evaporation_block*16 | xp=5 one
+-- Fission, carefully
+power:radiation | Suit Up | Wear the full Hazmat Suit near anything radioactive. Do this before you touch the reactor. | mekanism:hazmat_mask ; mekanism:hazmat_gown ; mekanism:hazmat_pants ; mekanism:hazmat_boots ; mekanism:geiger_counter | mekanism:dosimeter | xp=4
+power:uranium | Yellow Cake Walk | Turn yellow cake into uranium oxide, then hexafluoride, and spin it in the Isotopic Centrifuge. Despite the name, do not serve it. | observe:#forge:ores/uranium ; mekanism:yellow_cake_uranium*4 ; mekanism:isotopic_centrifuge | mekanism:ingot_lead*16 | xp=8
+power:fission | Hot Topic | Never run it without coolant, or it melts down and poisons the area. Start at a low burn rate and give the waste an exit. | mekanismgenerators:fission_reactor_casing*32 ; mekanismgenerators:fission_fuel_assembly*4 ; mekanismgenerators:control_rod_assembly*4 ; mekanismgenerators:fission_reactor_port*4 | choice:power:fission | xp=12 shape=gear size=1.5
+power:turbine | Full Steam Ahead | Feed it the reactor steam for huge power. The condensers hand the water back, which is very polite of them. | mekanismgenerators:turbine_casing*16 ; mekanismgenerators:turbine_rotor*5 ; mekanismgenerators:turbine_blade*10 ; mekanismgenerators:rotational_complex ; mekanismgenerators:electromagnetic_coil*4 ; mekanismgenerators:saturating_condenser*8 | mekanism:pressure_disperser*16 | xp=10
+power:pellets | Waste Not | Turn nuclear waste into plutonium in the Centrifuge and polonium in the Solar Neutron Activator. | mekanism:solar_neutron_activator ; mekanism:pellet_plutonium ; mekanism:pellet_polonium | mekanism:hdpe_sheet*16 | xp=10
+-- Past fission
+power:fusion | Star In A Box | Fill a Hohlraum with D-T fuel and put it in the controller. Then fire a charged laser at the focus matrix to ignite. | mekanismgenerators:fusion_reactor_controller ; mekanismgenerators:fusion_reactor_frame*32 ; mekanismgenerators:laser_focus_matrix ; mekanismgenerators:hohlraum ; mekanism:laser_amplifier | choice:power:fusion | xp=25 shape=gear size=1.5
+power:antimatter | Anti Up | The SPS turns polonium into antimatter. It eats enormous power, so have the turbine and matrix ready. | mekanism:sps_casing*32 ; mekanism:sps_port*3 ; mekanism:supercharged_coil ; mekanism:pellet_antimatter ; adv:mekanism:antimatter | mekanism:pellet_polonium*4 | xp=20 shape=diamond size=1.5
+-~ Toys
+power:teleporter | Beam Me Over | Build a frame, set the same frequency on two teleporters, and give both power. Walking is now optional. | mekanism:teleporter ; mekanism:teleporter_frame*9 | mekanism:portable_teleporter | xp=6 optional
+power:qio | Cloud Storage | A Drive Array holds the drives and a Dashboard shows the items, linked by a frequency. No chest wall required. | mekanism:qio_drive_array ; mekanism:qio_drive_base ; mekanism:qio_dashboard | mekanism:qio_drive_base*2 | xp=8
+power:jetpack | Up And Away | Fill it with hydrogen and fly. Watch the tank before you cross a gap. | mekanism:jetpack ; adv:mekanism:hydrogen_powered_flight | mekanism:free_runners | xp=5 optional
+power:disassembler | Take It Apart | This powered multitool digs, chops and fights while it has charge. | mekanism:atomic_disassembler | mekanism:energy_tablet*4 | xp=7
+power:mekasuit | Dressed To Mek | Install modules in the armor at a Modification Station and keep it charged. It is the only outfit with a loading bar. | mekanism:mekasuit_helmet ; mekanism:mekasuit_bodyarmor ; mekanism:mekasuit_pants ; mekanism:mekasuit_boots ; mekanism:meka_tool ; mekanism:modification_station | choice:power:mekasuit | xp=20 shape=octagon size=1.5
+
+== Evolved and Extras | mekanism_extras:cosmic_control_circuit | The tiers after Ultimate
+-- Evolved Mekanism
+power:overclocked | Past The Redline | Infuse atomic alloy with uranium for hypercharged alloy. Evolved Mekanism starts here, because "Ultimate" was apparently a suggestion. | evolvedmekanism:alloy_hypercharged*4 ; evolvedmekanism:overclocked_control_circuit*2 | evolvedmekanism:overclocked_tier_installer*2 | xp=10
+power:quantum | Quantum Leap | Make subatomic alloy in the Antiprotonic Nucleosynthesizer. It costs antimatter, so check your wallet. | mekanism:antiprotonic_nucleosynthesizer ; evolvedmekanism:quantum_control_circuit*2 | evolvedmekanism:alloy_subatomic*4 | xp=15
+power:multiversal | Multiversal Pass | Singular alloy needs Better Gold from the APT. Exoversal alloy then needs Plaslitherite from the Chemixer. | evolvedmekanism:dense_control_circuit*2 ; evolvedmekanism:multiversal_control_circuit | choice:power:multiversal | xp=25 shape=gear size=1.5
+-- Mekanism Extras
+power:naquadah | Naquadah Day | Mine naquadah deep in the Overworld, or in the End where it is more common. It fuels the top reactor. | dim:minecraft:the_end ; observe:#forge:ores/naquadah ; mekanism_extras:naquadah_reactor_controller | mekanism_extras:ingot_naquadah*16 | xp=25 shape=octagon size=1.5
+power:absolute | Absolutely Radiant | Compress glowstone with uranium oxide, enrich it, and infuse atomic alloy. Mekanism Extras starts here, for people who found enough insufficient. | mekanism_extras:alloy_radiance*4 ; mekanism_extras:absolute_control_circuit*2 | mekanism_extras:absolute_tier_installer*2 | xp=10
+power:supreme | Supreme Heat | React a netherite ingot with lava and superheated sodium for molten thermonuclear gas. Then react that gas with lava and enriched radiance, and infuse radiance alloy with the result. | mekanism_extras:alloy_thermonuclear*4 ; mekanism_extras:supreme_control_circuit*2 | mekanism_extras:enriched_radiance*16 | xp=12
+power:infinite | To Infinity | Shining and spectrum alloy cost antimatter. Craft cosmic circuits first, then infinite ones. | mekanism_extras:cosmic_control_circuit*2 ; mekanism_extras:infinite_control_circuit | choice:power:infinite | xp=25 shape=gear size=1.5

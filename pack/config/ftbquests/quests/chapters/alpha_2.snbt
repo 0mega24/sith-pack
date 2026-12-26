@@ -1,0 +1,1156 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "alpha_2"
+	group: "6743EDAA82120443"
+	icon: {
+		Count: 1b
+		id: "minecraft:white_bed"
+	}
+	id: "20357F0BB24853B8"
+	images: [
+		{
+			x: 10.5d
+			y: 5.5d
+			width: 24.5d
+			height: 12.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/alpha_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0917C26EFE377344"
+			title: "Punch a Tree"
+			x: 1.222d
+			y: 4.75d
+			description: [
+				"Hold left-click on a trunk until it breaks. Your fist is a fine axe today."
+			]
+			rewards: [
+				{
+					id: "3A0E586E4B8125CC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3D15B426882ABC5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:apple"
+					}
+					count: 3
+				}
+				{
+					id: "027FE7A0FFDC6393"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "29071B55F65E13E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4C8E33B4463EE7DA"
+			title: "Planks"
+			x: 2.965d
+			y: 4.75d
+			description: [
+				"Open your bag with E. Put a log in the small grid and take four planks out. Any wood works."
+			]
+			dependencies: [
+				"0917C26EFE377344"
+			]
+			rewards: [
+				{
+					id: "48183D36A44F0273"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2AD75004FD7663B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stick"
+					}
+					count: 4
+				}
+				{
+					id: "36A1D3C83ADD863B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7179EBEED3DD6E67"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_planks"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1342F676FDB2B733"
+			title: "A Bigger Grid"
+			x: 4.708d
+			y: 4.75d
+			description: [
+				"Four planks in a square make a crafting table. Place it and right-click it. Now you have nine slots."
+			]
+			dependencies: [
+				"4C8E33B4463EE7DA"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "3E26FF25F5DC2985"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4B88790D201734B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "362B7506250CC8F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6F289A23D00E3BD9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:crafting_table"
+					}
+				}
+			]
+		}
+		{
+			id: "03D29E090A239E2B"
+			title: "First Pickaxe"
+			x: 6.452d
+			y: 4.75d
+			description: [
+				"Three planks across the top, two sticks below. Stone gives you nothing without one."
+			]
+			dependencies: [
+				"1342F676FDB2B733"
+			]
+			rewards: [
+				{
+					id: "589E6401E671A0C5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "75C7FFF3B8F3EFA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 2
+				}
+				{
+					id: "0479E4F5DA446D34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B00404BD97E18ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wooden_pickaxe"
+					}
+				}
+			]
+		}
+		{
+			id: "4C5A708301D0D7C1"
+			title: "Stone"
+			x: 8.195d
+			y: 4.75d
+			description: [
+				"Dig into the nearest grey hill. Never dig straight down."
+			]
+			dependencies: [
+				"03D29E090A239E2B"
+			]
+			rewards: [
+				{
+					id: "023B14BFF1CD3E97"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7F0CBD5ED0D605EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 4
+				}
+				{
+					id: "0B4844A929E1D2FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "745BF188D28F9A43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3FBD4F783F4E9132"
+			title: "A Better Pickaxe"
+			x: 8.195d
+			y: 6.35d
+			description: [
+				"The same shape in stone. It is faster, and it can mine iron."
+			]
+			dependencies: [
+				"4C5A708301D0D7C1"
+			]
+			rewards: [
+				{
+					id: "1D2538921E1D1503"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7F8AC49426010549"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "05992676A7E082B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "44BCFA4C09C1E791"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_pickaxe"
+					}
+				}
+			]
+		}
+		{
+			id: "1A7E43F2BAECCCD3"
+			title: "Coal"
+			x: 6.452d
+			y: 6.35d
+			description: [
+				"Black dots in stone. It burns, and it makes light."
+			]
+			dependencies: [
+				"3FBD4F783F4E9132"
+			]
+			rewards: [
+				{
+					id: "660FF5DCD1782782"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2560066524626998"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 4
+				}
+				{
+					id: "1D4579DD37914A59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "286113F8AA84A7B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5EE17F1D3F38B1EE"
+			title: "Let There Be Light"
+			x: 4.708d
+			y: 6.35d
+			description: [
+				"Coal on a stick makes four torches. Monsters do not appear where there is light."
+			]
+			dependencies: [
+				"1A7E43F2BAECCCD3"
+			]
+			rewards: [
+				{
+					id: "37D81CF02146BE77"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "70B03D3B8290FC86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "4DF8CC395D8A1A5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19311043E1D73A76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "494A8E1E07F10B90"
+			title: "The First Torch"
+			x: 2.965d
+			y: 6.35d
+			description: [
+				"Three torches, a glass bottle and a plank. Keep this one. It will help with something very silly, many hours from now."
+			]
+			dependencies: [
+				"5EE17F1D3F38B1EE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "31708588CA4EAE9F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "75079776EAD4CECF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "15BD035F7782D543"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3EAF251289DD429D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:first_torch"
+					}
+				}
+			]
+		}
+		{
+			id: "0681FE1DAA8D2F97"
+			title: "A Door"
+			x: 11.108d
+			y: 4.75d
+			description: [
+				"Four walls, a roof and a door are a house. Zombies knock, but they stay outside."
+			]
+			rewards: [
+				{
+					id: "7A3F325877EB8AF4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "012EEDD74B05E6C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_planks"
+					}
+					count: 16
+				}
+				{
+					id: "02F509797F9B3E14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "26E2ED87A9E8388D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_door"
+					}
+				}
+			]
+		}
+		{
+			id: "38B48AD70B0004F7"
+			title: "Three Wool"
+			x: 12.992d
+			y: 4.75d
+			description: [
+				"Find white sheep. Shears are kinder than a sword, but we have no iron yet."
+			]
+			dependencies: [
+				"0681FE1DAA8D2F97"
+			]
+			rewards: [
+				{
+					id: "7E1618C5C7A97D8F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "22AD398C56561068"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 2
+				}
+				{
+					id: "0D89186A4AA8AC2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7200802E29ABF924"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "53A6A9831361A3CD"
+			title: "A Bed"
+			x: 12.992d
+			y: 6.35d
+			description: [
+				"Three wool above three planks. Any color, as long as all three match."
+			]
+			dependencies: [
+				"38B48AD70B0004F7"
+			]
+			rewards: [
+				{
+					id: "06EF6807AEAE135E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6C1E667B01DDCD7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:red_carpet"
+					}
+					count: 4
+				}
+				{
+					id: "5626C37C61F3335F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "50F536DE607E2256"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_bed"
+					}
+				}
+			]
+		}
+		{
+			id: "252FDBE5FE397EEB"
+			title: "Skip the Night"
+			x: 11.108d
+			y: 6.35d
+			description: [
+				"Right-click the bed after sunset. Only one of you has to sleep. You also wake up here if you die."
+			]
+			dependencies: [
+				"53A6A9831361A3CD"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7221F8EF2A7E5777"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "556F2D7497C4504A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 4
+				}
+				{
+					id: "4FAAEC5EC700C54E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1E4CBB14C9859356"
+					type: "stat"
+					stat: "minecraft:sleep_in_bed"
+					value: 1
+					icon: {
+						Count: 1b
+						id: "minecraft:clock"
+					}
+				}
+			]
+		}
+		{
+			id: "1E741B214D3F67A7"
+			title: "A Chest"
+			x: 16.542d
+			y: 4.75d
+			description: [
+				"Eight planks in a ring. Put the good things in it before you go out."
+			]
+			rewards: [
+				{
+					id: "7EB8165C32CFF52A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1430BF4F47846FF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_planks"
+					}
+					count: 8
+				}
+				{
+					id: "667AB4B9D4002290"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "30F932EBF0C78116"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+				}
+			]
+		}
+		{
+			id: "33C0E61D41BD47F9"
+			title: "A Barrel"
+			x: 19.142d
+			y: 4.75d
+			description: [
+				"It holds as much as a chest, and it opens under a low roof."
+			]
+			dependencies: [
+				"1E741B214D3F67A7"
+			]
+			rewards: [
+				{
+					id: "10F4A37843317E56"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6E58F8C8DA9C30AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_slab"
+					}
+					count: 8
+				}
+				{
+					id: "3250592C568464C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "43DF3BFD3B350817"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:barrel"
+					}
+				}
+			]
+		}
+		{
+			id: "58685A66B7B633CA"
+			title: "Label It"
+			x: 19.142d
+			y: 6.35d
+			description: [
+				"Write on a sign what is inside. Future you says thanks."
+			]
+			dependencies: [
+				"33C0E61D41BD47F9"
+			]
+			rewards: [
+				{
+					id: "5A39D3D0E43152FA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "558B380693170F3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glow_ink_sac"
+					}
+					count: 2
+				}
+				{
+					id: "6593411003BB53CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "45DD774F861A86E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_sign"
+					}
+				}
+			]
+		}
+		{
+			id: "737F1E222EAD6DD6"
+			title: "A Shovel"
+			x: 1.725d
+			y: 9.85d
+			description: [
+				"For dirt, sand and gravel. One stone, two sticks."
+			]
+			rewards: [
+				{
+					id: "349FF119E7E3ECEE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "449BE160C22813C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clay_ball"
+					}
+					count: 8
+				}
+				{
+					id: "714CA2BCB69060F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7D71C6EDAA35E1BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_shovel"
+					}
+				}
+			]
+		}
+		{
+			id: "35AB81EAA45A7748"
+			title: "An Axe"
+			x: 4.325d
+			y: 9.85d
+			description: [
+				"Trees fall much faster. It also hits hard, but slowly."
+			]
+			dependencies: [
+				"737F1E222EAD6DD6"
+			]
+			rewards: [
+				{
+					id: "16C38E5186DFE04D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "27E5E802ED032014"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 16
+				}
+				{
+					id: "25C6B5F0F6247868"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7498F02B2B643B9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_axe"
+					}
+				}
+			]
+		}
+		{
+			id: "766EE80590D4BEF7"
+			title: "A Sword"
+			x: 6.925d
+			y: 9.85d
+			description: [
+				"Wait until the small bar under the crosshair is full before each swing. A full swing hurts far more."
+			]
+			dependencies: [
+				"35AB81EAA45A7748"
+			]
+			rewards: [
+				{
+					id: "0FFEE98E34661DA8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "18AAE2B2FD7BAEF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "7C9942D5FD97F420"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "008FDF66CDABE7A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "78A413648152650D"
+			title: "A Furnace"
+			x: 10.525d
+			y: 9.85d
+			description: [
+				"Eight cobblestone in a ring. Food goes on top, fuel goes below."
+			]
+			rewards: [
+				{
+					id: "4ABA02A965C168BD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "26BF7AB194A6F4E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 4
+				}
+				{
+					id: "6B7BD9BFB83A8071"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2B25AAD2EC69EE4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "1A831AB7549D477B"
+			title: "Dinner, Raw"
+			x: 12.775d
+			y: 9.85d
+			description: [
+				"A cow, a pig, a sheep or a chicken. You can eat it raw, but you will not enjoy it."
+			]
+			dependencies: [
+				"78A413648152650D"
+			]
+			rewards: [
+				{
+					id: "7ED02B9344B44466"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3A0F7BFF78222C5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 4
+				}
+				{
+					id: "592F2CFA622861A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0BC0C5E562DDF286"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:beef"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "12CC041565FC791A"
+			title: "Dinner, Cooked"
+			x: 15.025d
+			y: 9.85d
+			description: [
+				"One piece of coal cooks eight pieces of meat."
+			]
+			dependencies: [
+				"1A831AB7549D477B"
+			]
+			rewards: [
+				{
+					id: "7B1906BF1F31C711"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1AAE88AC7987D529"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:baked_potato"
+					}
+					count: 8
+				}
+				{
+					id: "6EE44670F8AD86AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "57E2F053FCC9866C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "65E1CAC5A65CDF17"
+			title: "No Coal? No Problem"
+			x: 17.275d
+			y: 9.85d
+			description: [
+				"Burn a log in the furnace. Charcoal does everything coal does."
+			]
+			dependencies: [
+				"12CC041565FC791A"
+			]
+			rewards: [
+				{
+					id: "5EF928FC4AA17D47"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5DBD96DB577A7EE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 8
+				}
+				{
+					id: "09607B89E885E47E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2FCC7DB6CE511D25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:charcoal"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "743EE7039AD5FF3D"
+			title: "A Campfire"
+			x: 19.525d
+			y: 9.85d
+			description: [
+				"It cooks four pieces at once and needs no fuel. Do not stand in it."
+			]
+			dependencies: [
+				"65E1CAC5A65CDF17"
+			]
+			rewards: [
+				{
+					id: "6AD07018E25A7864"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5B9764E820094807"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honeycomb"
+					}
+					count: 2
+				}
+				{
+					id: "2D437A3409C47CD9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "220EF44B47B286CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:campfire"
+					}
+				}
+			]
+		}
+	]
+	title: "First Night"
+}

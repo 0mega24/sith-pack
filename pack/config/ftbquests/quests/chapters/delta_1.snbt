@@ -1,0 +1,435 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "delta_1"
+	group: "143D94E2481055C2"
+	icon: {
+		Count: 1b
+		id: "mininggadgets:mininggadget_simple"
+	}
+	id: "3CD5567C914A37DF"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/delta_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1B38937B8A92305C"
+			title: "Serious Pickaxe"
+			x: 1.853d
+			y: 4.75d
+			description: [
+				"Only diamond or better mines obsidian and ancient debris. Your iron pick can sit this one out."
+			]
+			rewards: [
+				{
+					id: "5263C32817D0F9F3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "09F31BDF79A07E65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "3F5D9540AEC9E399"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2B324CE84F75F3B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_pickaxe"
+					}
+				}
+			]
+		}
+		{
+			id: "728E91A06EF73929"
+			title: "Three In One"
+			x: 4.453d
+			y: 4.75d
+			description: [
+				"A Mekanism Tools paxel is a pickaxe, axe and shovel in one. Your hotbar can breathe again."
+			]
+			dependencies: [
+				"1B38937B8A92305C"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "5B2886FC936F7FA4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "44034DF3A1653C90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "34F52A13D0C2ABBF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2228856AF71B52D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:osmium_paxel"
+					}
+				}
+			]
+		}
+		{
+			id: "69366B63D5A0EECF"
+			title: "Pew Pew Mining"
+			x: 7.053d
+			y: 4.75d
+			description: [
+				"Charge it with power and mine a big area at once."
+			]
+			dependencies: [
+				"728E91A06EF73929"
+			]
+			rewards: [
+				{
+					id: "02C13CC9F3DD794C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "263DF8C45FAA05F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+				}
+				{
+					id: "4D4EBAAD41FBED01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3EB1C7C10DEBE35F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:mininggadget_simple"
+					}
+				}
+			]
+		}
+		{
+			id: "30FEF87726268F7C"
+			title: "Dig It"
+			x: 10.755d
+			y: 4.75d
+			description: [
+				"Pick your ores and it mines them from a huge area. Very lazy, very good."
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "22EC0EB361621717"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2ADD14AF373EF31B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+					count: 8
+				}
+				{
+					id: "18C1F2D35309F97D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "08FBB7E6F85C7CA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "030D8880F3E5CAA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:digital_miner"
+					}
+				}
+			]
+		}
+		{
+			id: "36FD63C89F893ABE"
+			title: "Bob The Builder"
+			x: 12.954d
+			y: 4.75d
+			description: [
+				"The RFTools Builder can quarry, copy and move whole areas."
+			]
+			rewards: [
+				{
+					id: "564445FDBB4A340A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5DCF36032F262F53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:shape_card_def"
+					}
+				}
+				{
+					id: "3D96E687C5C9F15F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "428FE861117BA116"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:builder"
+					}
+				}
+			]
+		}
+		{
+			id: "3D35D59324592D0B"
+			title: "Quarry On"
+			x: 15.152d
+			y: 4.75d
+			description: [
+				"Set the area in the card, put it in the Builder, and give it a chest and power."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "74711E432F2E4641"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "295DF6A63375994A"
+					type: "choice"
+					table_id: 8828728907611072500L
+				}
+				{
+					id: "1DED625B99C21CED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "46DB0ABA44899221"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "624C0D0118EE0BF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:builder"
+					}
+				}
+				{
+					id: "045C2182BCBC11D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:shape_card_quarry"
+					}
+				}
+			]
+		}
+		{
+			id: "4F6A0BD31219328D"
+			title: "Something From Nothing"
+			x: 17.352d
+			y: 4.75d
+			description: [
+				"Power the Laser Drill and it makes ores from the void. The void has not complained yet."
+			]
+			rewards: [
+				{
+					id: "457160756134A258"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "36B019E6961DC340"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plastic"
+					}
+					count: 16
+				}
+				{
+					id: "1B95ED4B09E45F18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6F98556B97E8241C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7F89A49788AD3DB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:ore_laser_base"
+					}
+				}
+			]
+		}
+		{
+			id: "631C73C09132F451"
+			title: "Quantum Dig"
+			x: 19.55d
+			y: 4.75d
+			description: [
+				"Give it power and collect the mined resources from its top face. Opinium cores gate the recipe."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "66C75C92E9E30DB8"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "1CA2F1C81443735F"
+					type: "choice"
+					table_id: 2474356279143474520L
+				}
+				{
+					id: "485F9F39CC1C9BC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 18
+				}
+				{
+					id: "4D609063D4FD83B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "63036FCE749D8896"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5AB0FA4F2FA33074"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:quantum_quarry"
+					}
+				}
+			]
+		}
+	]
+	title: "Better Than a Pickaxe"
+}

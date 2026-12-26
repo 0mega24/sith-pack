@@ -1,20 +1,35 @@
 {
 	id: "7A78A32CB3493312"
 	loot_size: 1
-	order_index: 9
+	order_index: 21
 	rewards: [
 		{
 			item: {
-				Count: 1
+				Count: 1b
 				id: "waystones:warp_stone"
-				tag: {
-					Damage: 0
-				}
 			}
 		}
-		{ count: 8, item: "minecraft:diamond" }
-		{ count: 6, item: "minecraft:golden_apple" }
-		{ count: 16, item: "minecraft:ender_pearl" }
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:diamond"
+			}
+			count: 8
+		}
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:golden_apple"
+			}
+			count: 6
+		}
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:ender_pearl"
+			}
+			count: 16
+		}
 	]
 	title: "Explorer"
 }

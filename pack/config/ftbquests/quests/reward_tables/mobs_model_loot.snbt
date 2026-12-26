@@ -1,11 +1,28 @@
 {
 	id: "715274C0F9FF89DF"
 	loot_size: 1
-	order_index: 20
+	order_index: 41
 	rewards: [
-		{ count: 32, item: "hostilenetworks:prediction_matrix" }
-		{ count: 2, item: "hostilenetworks:blank_data_model" }
-		{ item: "minecraft:netherite_ingot" }
+		{
+			item: {
+				Count: 1b
+				id: "hostilenetworks:prediction_matrix"
+			}
+			count: 32
+		}
+		{
+			item: {
+				Count: 1b
+				id: "hostilenetworks:blank_data_model"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:netherite_ingot"
+			}
+		}
 	]
 	title: "Model Loot"
 }

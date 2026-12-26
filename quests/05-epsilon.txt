@@ -1,0 +1,34 @@
+# Epsilon | Weapons and Armor | minecraft:shield | #c4574b
+
+== Swing, Block, Shoot | tacz:ammo_box | Get ready first. Then get loud
+-~ Before a real fight
+bosses:gear | Suit Up | Hard difficulty punishes bare skin. Bring a diamond sword and chestplate or better before you pick a fight. | minecraft:diamond_sword ; minecraft:diamond_chestplate | minecraft:cooked_beef*32 | xp=3 shape=hexagon size=1.5
+bosses:ranged | Arm's Length | Some bosses fly or hit hard up close, so bring a bow and plenty of arrows. | minecraft:bow ; minecraft:arrow*64 | minecraft:spectral_arrow*32 | xp=2
+bosses:apples | Combat Snacks | Golden apples heal you and add extra hearts in the middle of a fight. Chew fast. | minecraft:golden_apple*4 | minecraft:golden_carrot*32 | xp=3
+-- Guns: first shots
+guns:bench | Gunsmith Starter | Craft the Gun Smith Table from logs, iron and an iron block. All guns are built there from raw materials. | tacz:gun_smith_table|tacz:gun_smith_table{BlockId:"tacz:gun_smith_table"} | minecraft:iron_ingot*16 ; minecraft:oak_log*8 | xp=3 shape=hexagon size=1.5
+guns:firstgun | Pew Beginnings | Start with a pistol or the short double barrel; they cost little iron. Check Controls for reload and fire mode keys. | tacz:modern_kinetic_gun|tacz:modern_kinetic_gun{GunId:"tacz:glock_17"} | minecraft:copper_ingot*20 ; minecraft:gunpowder*8 | xp=5
+guns:ammobench | Bullet Bakery | The Ammo Workbench recipe needs an ammo box. Each ammo type fits only its own guns, however hard you push. | tacz:ammo_box ; tacz:workbench_a|tacz:workbench_a{BlockId:"tacz:ammo_workbench"} | minecraft:copper_ingot*30 ; minecraft:gunpowder*12 | xp=4
+guns:ammo | Stock Up | Make a stack of rounds for your gun; copper and gunpowder make most of them. An empty gun is just an awkward club. | tacz:ammo*50|tacz:ammo{AmmoId:"tacz:9mm"} | minecraft:copper_ingot*32 ; minecraft:gunpowder*16 | xp=4
+guns:target | Bullseye Practice | A target shows your damage. Gunfire attracts monsters, so practice behind walls. | tacz:target | minecraft:copper_ingot*16 | xp=2 optional
+guns:hunt | Zombie Cleanup | Clear a night's worth of zombies; headshots do extra damage. They were not using those heads. | kill:minecraft:zombie*20 | minecraft:gunpowder*16 | xp=4 optional
+-- Guns: big trouble
+guns:attachbench | Bolt-On Shop | The Attachment Workbench builds sights, grips, magazines and silencers. | tacz:workbench_c|tacz:workbench_c{BlockId:"tacz:attachment_workbench"} | minecraft:redstone*16 ; minecraft:iron_ingot*8 | xp=4
+guns:attach | Custom Job | Fit an attachment in the gun's refit screen. A silencer makes you much harder to hear, and your neighbors approve. | tacz:attachment|tacz:attachment{AttachmentId:"tacz:grip_vertical_ranger"} | choice:guns:armory | xp=5 shape=hexagon size=1.5
+guns:storage | Ammo Pantry | Ammo Storage is a block that holds your spare rounds. Like a snack drawer, but louder. | tacz:ammo_storage | minecraft:copper_ingot*48 | xp=4 optional
+guns:pegboard | Trophy Wall | Hang your collection on a pegboard. Guests will have questions. | tacz:gun_pegboard | minecraft:item_frame*4 | xp=2 optional
+guns:bigbore | Big Bore | Take on a Ravager with a rifle or a shotgun. It will not wait politely. | kill:minecraft:ravager*1 | minecraft:gunpowder*32 | xp=8 optional
+
+== The Gun Factory | appliedtacz:gun_smith_table | Your network loads the magazines
+-- Guns on the network
+guns:terminal | Gun Blueprints | Once you have an ME network, this terminal encodes gun, ammo and attachment recipes into patterns. | appliedtacz:tacz_pattern_encoding_terminal | ae2:blank_pattern*16 | xp=6
+guns:metable | Networked Gunsmith | The ME Gun Smith Table takes materials from your network. Chest rummaging is cancelled. | appliedtacz:gun_smith_table | ae2:fluix_crystal*8 | xp=6
+guns:wirelessammo | Cable-Free Ammo | The Wireless Ammo Box feeds your gun straight from the ME network. Start with a diamond ammo box. | applied_ammo_box:ammo_box | choice:guns:network | xp=20 shape=gear size=1.5
+-- One of each
+guns:gunassembler | Gun Factory | Give the Gun Assembler patterns and a channel. Your network can now craft guns on request. | appliedtacz:tacz_assembler_gun | ae2:calculation_processor*4 | xp=8 shape=hexagon size=1.5
+guns:ammoassembler | Bullet Printer | The Ammo Assembler autocrafts ammo. Keep copper and gunpowder stocked in the network. | appliedtacz:tacz_assembler_ammo | minecraft:gunpowder*32 ; minecraft:copper_ingot*64 | xp=8
+guns:attachassembler | Accessory Factory | The Attachment Assembler autocrafts sights and grips. Same idea, smaller parts. | appliedtacz:tacz_assembler_attachment | ae2:calculation_processor*4 | xp=8
+-- Many of each
+guns:fastgun | Bigger Gun Factory | Craft eight gun assemblers around a calculation processor. Subtlety has left the building. | appliedtacz:extended_tacz_assembler_gun | choice:guns:network | xp=15 shape=gear size=1.5 optional
+guns:fastammo | Bigger Bullet Printer | Craft eight ammo assemblers around a calculation processor. | appliedtacz:extended_tacz_assembler_ammo | minecraft:gunpowder*64 | xp=12 optional
+guns:fastattach | Bigger Accessory Factory | Craft eight attachment assemblers around a calculation processor. | appliedtacz:extended_tacz_assembler_attachment | minecraft:redstone_block*8 | xp=12 optional

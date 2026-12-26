@@ -1,20 +1,33 @@
 {
 	id: "501E1BAD572D539A"
 	loot_size: 1
-	order_index: 47
+	order_index: 15
 	rewards: [
 		{
 			item: {
-				Count: 1
+				Count: 1b
 				id: "botania:terra_sword"
-				tag: {
-					Damage: 0
-				}
 			}
 		}
-		{ item: "botania:mana_ring" }
-		{ item: "botania:travel_belt" }
-		{ count: 4, item: "botania:dragonstone" }
+		{
+			item: {
+				Count: 1b
+				id: "botania:mana_ring"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "botania:travel_belt"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "botania:dragonstone"
+			}
+			count: 4
+		}
 	]
 	title: "Terra"
 }

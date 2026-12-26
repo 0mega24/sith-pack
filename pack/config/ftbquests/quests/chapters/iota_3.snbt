@@ -1,0 +1,394 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "iota_3"
+	group: "773F0C28C140F185"
+	icon: {
+		Count: 1b
+		id: "packagedauto:encoder"
+	}
+	id: "0EFF60A5878796C8"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/iota_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "304639D5F0414B5F"
+			title: "Packaged Deal"
+			x: 2.55d
+			y: 4.75d
+			description: [
+				"Packaged Auto crafts recipes too big for a pattern. The Encoder writes the recipe into a Recipe Holder."
+			]
+			rewards: [
+				{
+					id: "2A8BA92D4C250D17"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "75457C3DF14DBB8B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:recipe_holder"
+					}
+					count: 2
+				}
+				{
+					id: "60672A369915E8CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4591BA48D3491748"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:encoder"
+					}
+				}
+			]
+		}
+		{
+			id: "73CDA517FF24D519"
+			title: "Some Assembly Required"
+			x: 5.15d
+			y: 4.75d
+			description: [
+				"Put the holder in a Packager and an Unpackager: packages go through AE2, and the Unpackager rebuilds the recipe. Both need power."
+			]
+			dependencies: [
+				"304639D5F0414B5F"
+			]
+			rewards: [
+				{
+					id: "3133436FF479BA6B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "30D125C0A07B6D22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:me_package_component"
+					}
+				}
+				{
+					id: "4B44FC9BFDECBBF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6975640E461EE325"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "07CD74454B4FD438"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:packager"
+					}
+				}
+				{
+					id: "47523BCB7D722788"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:unpackager"
+					}
+				}
+			]
+		}
+		{
+			id: "179677856B4D6DD2"
+			title: "Place Settings"
+			x: 7.75d
+			y: 4.75d
+			description: [
+				"A Package Distributor puts each ingredient into its own inventory. Bind a marker to each target."
+			]
+			dependencies: [
+				"73CDA517FF24D519"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0AC576AA1AC4AD47"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "525DA6FC54AABA29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "386A9FDE6D06634D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2C02C54C7C6BE210"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B4ECF12EA9E7C60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:distributor"
+					}
+				}
+				{
+					id: "159EA0ACC2907B0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:distributor_marker"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2E53BA1A7F954662"
+			title: "Going Large"
+			x: 13.25d
+			y: 4.75d
+			description: [
+				"Packaged crafters make Extended Crafting recipes. Feed one from an Unpackager and connect power."
+			]
+			rewards: [
+				{
+					id: "099A2B4173B9793F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3EE379CC91809F11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:redstone_catalyst"
+					}
+					count: 2
+				}
+				{
+					id: "5DC65D67360CC47F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "528C43F91CF4D984"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0904A77D76A3D4DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:basic_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "061CC4F7700F8EFC"
+			title: "Nine by Nine"
+			x: 15.85d
+			y: 4.75d
+			description: [
+				"The ultimate crafter does 9x9 recipes. The Combination Crafter needs Marked Pedestals around it."
+			]
+			dependencies: [
+				"2E53BA1A7F954662"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "5320B7DDEE487A00"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "17D22D764BF4B7CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:marked_pedestal"
+					}
+					count: 4
+				}
+				{
+					id: "59EEF234A71D2F0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "2020E452D2075454"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6E40AE0908E5C3A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "042A79F6059D2ED2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:ultimate_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "69CB405CE3669411"
+			title: "Packaged Fusion"
+			x: 18.45d
+			y: 4.75d
+			description: [
+				"This crafter automates Draconic fusion. Place Marked Injectors at least 3 blocks away, facing the crafter, and power them."
+			]
+			dependencies: [
+				"061CC4F7700F8EFC"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "77DE946C46B3AA7A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "045F7001DFEEA919"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:recipe_holder"
+					}
+					count: 4
+				}
+				{
+					id: "4EF0E593C123B117"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "09A2C15F955E3EE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "589A6222B2DE584C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "763450D5CC879CFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packageddraconic:fusion_crafter"
+					}
+				}
+				{
+					id: "2A85DA4F7461FEC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packageddraconic:marked_draconium_injector"
+					}
+					count: 4L
+				}
+			]
+		}
+	]
+	title: "Autocrafting Without AE2"
+}

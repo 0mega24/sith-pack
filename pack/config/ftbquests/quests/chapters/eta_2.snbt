@@ -1,0 +1,484 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "eta_2"
+	group: "0A95FE9EA6DBF7D4"
+	icon: {
+		Count: 1b
+		id: "apotheosis:gem_cutting_table"
+	}
+	id: "0A40E943FA4977C2"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/eta_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3B3B1A8330C711A0"
+			title: "Fancy Loot"
+			x: 1.55d
+			y: 4.75d
+			description: [
+				"Gear from chests and bosses can carry Apothic affixes, so find one. Plain swords are so last dungeon."
+			]
+			rewards: [
+				{
+					id: "003EA2DA32899241"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5D07F4226D0C0C83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "0883DD0ED7511EE3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3ABDB6A095B05838"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "59AF8E727BCC9E55"
+					type: "advancement"
+					advancement: "apotheosis:affix/root"
+				}
+			]
+		}
+		{
+			id: "474FB0119D567C78"
+			title: "Reduce and Reuse"
+			x: 3.95d
+			y: 4.75d
+			description: [
+				"The Salvaging Table breaks unwanted affix gear into rarity materials. Nothing goes to waste."
+			]
+			dependencies: [
+				"3B3B1A8330C711A0"
+			]
+			rewards: [
+				{
+					id: "1D43D1476C10D78F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3D1308610E3A5146"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:smooth_stone"
+					}
+					count: 16
+				}
+				{
+					id: "0E655FF17DFE435C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6D5CFC3A9E90D6E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "481677ABFED8E82B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:salvaging_table"
+					}
+				}
+				{
+					id: "0FDF32D2DC3A28AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:common_material"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "45A58AE6FFEDE86F"
+			title: "Reroll the Dice"
+			x: 6.35d
+			y: 4.75d
+			description: [
+				"The Simple Reforging Table rolls new affixes, up to Rare. It costs levels, rarity materials and Sigils of Rebirth."
+			]
+			dependencies: [
+				"474FB0119D567C78"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "541F099FADB4F351"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0A915309EEADE4EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:sigil_of_rebirth"
+					}
+					count: 8
+				}
+				{
+					id: "79BD919E2FC136CB"
+					type: "choice"
+					table_id: 1723578602767655970L
+				}
+				{
+					id: "562464D56DA9BBE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "0892D252EA834843"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "09197539F84E60EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:simple_reforging_table"
+					}
+				}
+			]
+		}
+		{
+			id: "579403F246135BB8"
+			title: "Epic Upgrade"
+			x: 8.75d
+			y: 4.75d
+			description: [
+				"Epic and higher rarities need the full Reforging Table. Its recipe takes netherite and Arcane Sands."
+			]
+			dependencies: [
+				"45A58AE6FFEDE86F"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "52C5458182296122"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "5E8EBE2D277C831E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:epic_material"
+					}
+					count: 8
+				}
+				{
+					id: "5604FF40097ECF00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "775FD1AE132114BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0E1D27676A58A116"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "490D5E858716C98F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:reforging_table"
+					}
+				}
+			]
+		}
+		{
+			id: "58FFB1190C15D838"
+			title: "Rock Collection"
+			x: 12.25d
+			y: 4.75d
+			description: [
+				"Gems come from chests, bosses and sometimes mobs you kill yourself. Combine one with an item in a smithing table, and choose wisely, because removing it is costly."
+			]
+			rewards: [
+				{
+					id: "5EB190B54F8DCF07"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "23C79AD3E7BEB4B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:anvil"
+					}
+				}
+				{
+					id: "59CBFC8229B40DD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3B238B93DF6859C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5C6BE6AB81369EF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem"
+					}
+				}
+			]
+		}
+		{
+			id: "31C9306040F2F9F4"
+			title: "Anvil Crunch"
+			x: 14.65d
+			y: 4.75d
+			description: [
+				"Drop a spare gem on the ground and let a falling anvil crush it. Very scientific."
+			]
+			dependencies: [
+				"58FFB1190C15D838"
+			]
+			rewards: [
+				{
+					id: "74271BBC4E00A417"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "13EAE85AE84B0421"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "53756E78E8F03E25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6F9E62597D0570B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5EF01E91636C65F3"
+			title: "Gem Surgery"
+			x: 17.05d
+			y: 4.75d
+			description: [
+				"Raise a gem's rarity with Gem Dust, rarity materials and a second gem. The spare does not make it."
+			]
+			dependencies: [
+				"31C9306040F2F9F4"
+			]
+			rewards: [
+				{
+					id: "6ACFF1EAA4A23A8C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "10AB2A13035573CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 4
+				}
+				{
+					id: "10872FB36C7B561B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3C40B61BE747E484"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "109EEC1C31D05021"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_cutting_table"
+					}
+				}
+			]
+		}
+		{
+			id: "77FF166AD18AA2E5"
+			title: "Make Room"
+			x: 19.45d
+			y: 4.75d
+			description: [
+				"A Sigil of Socketing adds a gem slot to an item. Crafting it needs dragon breath, so somebody has to go bottle it."
+			]
+			dependencies: [
+				"5EF01E91636C65F3"
+			]
+			rewards: [
+				{
+					id: "5BD91AA1A641DA65"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "04C9CC255D37676B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_fused_slate"
+					}
+					count: 8
+				}
+				{
+					id: "3CD377FB7757921A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "0AB1C1354A2D4D02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62B8FCCDB668E756"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:sigil_of_socketing"
+					}
+				}
+			]
+		}
+	]
+	title: "Gems and Affixes"
+}

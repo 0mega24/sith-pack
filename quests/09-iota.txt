@@ -1,0 +1,43 @@
+# Iota | Moving and Thinking | computercraft:computer_normal | #4fb0c6
+
+== Pipes, Lasers, Nodes | laserio:laser_node | Things go where you want while you do something else
+-- Pipes
+utility:pipez | Easy Pipez-y | Simple pipes move your stuff. Use the Pipez wrench on a side to make it extract. | pipez:item_pipe*8 ; pipez:fluid_pipe*8 ; pipez:energy_pipe*8 ; pipez:wrench | pipez:basic_upgrade*2 | xp=2
+utility:pipez_up | Pipe Dreams | Put an upgrade on the extracting side to add speed and filters. | pipez:advanced_upgrade*2 | pipez:filter_destination_tool | xp=5 optional
+-- Lasers
+power:laserio | Laser Mail | Move items, fluids and power wirelessly between nodes. | laserio:laser_connector | laserio:laser_wrench | xp=3
+utility:lasercards | Deal The Cards | A node needs cards, one to extract and one to insert. Link nodes with the Laser Wrench. | laserio:laser_node*4 ; laserio:card_item*2 ; laserio:card_energy*2 | laserio:logic_chip*4 | xp=4
+utility:laserfast | Hurry Up Lasers | Overclocker cards and nodes make transfers much faster. | laserio:overclocker_card*2 ; laserio:overclocker_node | laserio:filter_basic*2 | xp=5 optional
+-- XNet
+utility:xnet | Xtra Connected | Use one controller, cables, and a connector on each inventory. Set up channels in the controller and give it power. | xnet:controller ; xnet:netcable_blue*16 ; xnet:connector_blue*4 | rftoolsbase:machine_frame*2 | xp=3
+utility:xrouter | Sharing Is Caring | Routers publish a channel so that two controllers can share it. | xnet:router*2 | xnet:advanced_connector_blue*2 | xp=4
+utility:xwireless | Cut The Cord | A wireless router and an antenna carry channels without cable. | xnet:wireless_router*2 ; xnet:antenna*2 | xnet:antenna_dish | xp=6 optional
+-- Logistics nodes
+utility:nodes | Node Problem | Put nodes on inventories to join them to a named network, with no pipes at all. | logisticsnetworks:logistics_node*4 ; logisticsnetworks:wrench | logisticsnetworks:iron_upgrade*2 | xp=4
+utility:nodes_dim | Interdimensional Delivery | Both ends need a Dimensional Upgrade to move things between dimensions. | logisticsnetworks:dimensional_upgrade*2 | logisticsnetworks:netherite_upgrade | xp=12 optional
+-- RFTools
+utility:rf_frame | Frame Of Mind | The Machine Frame is the base of RFTools. The Smart Wrench rotates and picks up machines. | rftoolsbase:machine_frame*2 ; rftoolsbase:smartwrench | minecraft:iron_ingot*16
+utility:rf_power | Starter Current | A coal generator and a power cell run your first machines. | rftoolspower:coalgenerator ; rftoolspower:cell1 | minecraft:coal*32 | xp=3
+utility:rf_shard | Shard Work | Craft the shards, then infuse diamonds with them for the better machines. | rftoolsbase:dimensionalshard*4 ; rftoolsbase:infused_diamond | minecraft:diamond*2 | xp=5
+utility:rf_storage | Where's My Stuff | It searches all nearby inventories from one screen. No more opening every chest in shame. | rftoolsstorage:storage_scanner ; rftoolsstorage:modular_storage | rftoolsstorage:storage_module0 | xp=3 optional
+utility:rf_porter | Instant Commute | Teleport between two places with a transmitter, a receiver and a Dialing Device. | rftoolsutility:matter_transmitter ; rftoolsutility:matter_receiver ; rftoolsutility:dialing_device | rftoolsutility:charged_porter | xp=6 optional
+
+== Hello, Turtle | computercraft:turtle_normal | Small programs that do large jobs
+-- Computers
+utility:computer | Hello World | Right-click it and type help. Programs are written in Lua, and disks carry them. | computercraft:computer_normal ; computercraft:disk_drive ; computercraft:disk | minecraft:gold_ingot*8 | xp=2
+utility:monitor | The Big Screen | Join advanced monitors into one big color screen. | computercraft:monitor_advanced*4 ; observe:computercraft:monitor_advanced | computercraft:speaker | xp=3 optional
+utility:modem | Dial Up | Right-click a wired modem to connect a block, or go wireless and skip the cable. | computercraft:wired_modem_full*2 ; computercraft:cable*8 ; computercraft:wireless_modem_normal | computercraft:computer_advanced | xp=3
+utility:turtle | Turtle Power | Give this robot fuel and a program, and it moves, digs and places. | computercraft:turtle_normal | minecraft:diamond_pickaxe | xp=5 shape=hexagon size=1.5
+-- More senses
+utility:peripheral | Sixth Sense | Advanced Peripherals lets your code read chat, find players and sense the world. | advancedperipherals:peripheral_casing*3 ; advancedperipherals:chat_box ; advancedperipherals:player_detector ; advancedperipherals:environment_detector | choice:utility:peripheral | xp=7 shape=diamond size=1.5
+utility:bridge | Bridge The Gap | Your code can now see and order from your AE2 network. | advancedperipherals:me_bridge | computercraft:monitor_advanced*8 | xp=9 optional
+
+== Autocrafting Without AE2 | packagedauto:encoder | Packages, unpackers and very large tables
+-- Packages
+storage:encoder | Packaged Deal | Packaged Auto crafts recipes too big for a pattern. The Encoder writes the recipe into a Recipe Holder. | packagedauto:encoder | packagedauto:recipe_holder*2 | xp=4
+storage:unpack | Some Assembly Required | Put the holder in a Packager and an Unpackager: packages go through AE2, and the Unpackager rebuilds the recipe. Both need power. | packagedauto:packager ; packagedauto:unpackager | packagedauto:me_package_component | xp=5
+storage:distributor | Place Settings | A Package Distributor puts each ingredient into its own inventory. Bind a marker to each target. | packagedauto:distributor ; packagedauto:distributor_marker*4 | minecraft:ender_pearl*8 | xp=5 optional
+-- Large recipes
+storage:pexc | Going Large | Packaged crafters make Extended Crafting recipes. Feed one from an Unpackager and connect power. | packagedexcrafting:basic_crafter | extendedcrafting:redstone_catalyst*2 | xp=6
+storage:ultimate | Nine by Nine | The ultimate crafter does 9x9 recipes. The Combination Crafter needs Marked Pedestals around it. | packagedexcrafting:ultimate_crafter | packagedexcrafting:marked_pedestal*4 | xp=12 optional
+storage:draconic | Packaged Fusion | This crafter automates Draconic fusion. Place Marked Injectors at least 3 blocks away, facing the crafter, and power them. | packageddraconic:fusion_crafter ; packageddraconic:marked_draconium_injector*4 | packagedauto:recipe_holder*4 | xp=12 optional

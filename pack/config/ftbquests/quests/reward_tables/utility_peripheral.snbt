@@ -1,12 +1,34 @@
 {
 	id: "0901AB56AC8E8413"
 	loot_size: 1
-	order_index: 36
+	order_index: 76
 	rewards: [
-		{ count: 2, item: "computercraft:turtle_advanced" }
-		{ item: "advancedperipherals:chunk_controller" }
-		{ item: "advancedperipherals:memory_card" }
-		{ count: 8, item: "computercraft:monitor_advanced" }
+		{
+			item: {
+				Count: 1b
+				id: "computercraft:turtle_advanced"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "advancedperipherals:chunk_controller"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "advancedperipherals:memory_card"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "computercraft:monitor_advanced"
+			}
+			count: 8
+		}
 	]
 	title: "Peripheral"
 }

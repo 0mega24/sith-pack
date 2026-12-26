@@ -1,0 +1,1032 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "chi_1"
+	group: "481C1D159629642A"
+	icon: {
+		Count: 1b
+		id: "draconicevolution:wyvern_core"
+	}
+	id: "1016D7EE91185CDA"
+	images: [
+		{
+			x: 10.5d
+			y: 4.7d
+			width: 24.5d
+			height: 10.967d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/chi_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "251821061CE43CAB"
+			title: "Pocket Insurance"
+			x: 1.475d
+			y: 4.75d
+			description: [
+				"Keep a totem in your Charm slot at all times. It is the one policy that always pays out."
+			]
+			shape: "heart"
+			size: 1.5d
+			rewards: [
+				{
+					id: "36D7BC78E5F5D097"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3E5B9FC97B1267C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "055010E577100690"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1F013DB4E0C99450"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+				}
+			]
+		}
+		{
+			id: "50917FC28548FC1B"
+			title: "Upgrade Your Chest"
+			x: 3.725d
+			y: 4.75d
+			description: [
+				"Upgrade a diamond chestplate at a Smithing Table with a netherite ingot and an upgrade template. Draconic armor needs netherite ingots later too."
+			]
+			rewards: [
+				{
+					id: "5042C179ADA56541"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "551CBB957747CD9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+				{
+					id: "5923E94B240AFBB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "125BE10A6840C67A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4386F087E75EC10B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "26DDA36059FD2168"
+			title: "Rocket Backpack"
+			x: 5.975d
+			y: 4.75d
+			description: [
+				"Fill the Jetpack with hydrogen for early flight. Gravity is now more of a suggestion."
+			]
+			rewards: [
+				{
+					id: "06981EA6960743F0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "366188AD00F0B7AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_chemical_tank"
+					}
+				}
+				{
+					id: "0BB6907C4646C60C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0AB31D9680D0447E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:jetpack"
+					}
+				}
+			]
+		}
+		{
+			id: "59947A6585755A51"
+			title: "Suit Up"
+			x: 8.225d
+			y: 4.75d
+			description: [
+				"The MekaSuit is modular power armor. Add modules for flight, auto-feeding and more."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "31A315B74F58AC65"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6C58F82691DA8082"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ultimate_control_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "50212177A26F4B9F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "168F0035A3499FE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3390B15524D6A43E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7B8A5659EEF0B79A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:mekasuit_bodyarmor"
+					}
+				}
+			]
+		}
+		{
+			id: "1883EFEA732C475B"
+			title: "Plug In Modules"
+			x: 10.475d
+			y: 4.75d
+			description: [
+				"The Modification Station installs modules. The Gravitational Modulating Unit gives flight."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "1CD667386A31C6DC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4C80A14DE8331D45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 8
+				}
+				{
+					id: "0FF7468F5BADCD40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "4848B62617C4AD00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "01E704BFB5B050A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "473B5FA66A5CDA07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:modification_station"
+					}
+				}
+				{
+					id: "128C458CDA8C9C48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:module_gravitational_modulating_unit"
+					}
+				}
+			]
+		}
+		{
+			id: "6057747A9519B2E7"
+			title: "Dig Draconium"
+			x: 14.075d
+			y: 4.75d
+			description: [
+				"Mine Draconium Ore deep down in the Overworld, in the Nether or in the End."
+			]
+			rewards: [
+				{
+					id: "6EEBFDC3BA28C96C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4CEABF814E4ADD05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "3B2C3542FA225A02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3ED420386033DF9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "7A0E95012DF14264"
+			title: "Core Values"
+			x: 16.675d
+			y: 4.75d
+			description: [
+				"4 draconium, 4 gold and a diamond make a Draconium Core. Almost every Draconic recipe uses it."
+			]
+			dependencies: [
+				"6057747A9519B2E7"
+			]
+			rewards: [
+				{
+					id: "2D489844CC55CCCC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6B063E6D5DE2F611"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_block"
+					}
+					count: 4
+				}
+				{
+					id: "4D79A7A3F8E229BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6D1912DDEE1360E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_core"
+					}
+				}
+			]
+		}
+		{
+			id: "4AC72030CA51C4D4"
+			title: "Wither Wrangling"
+			x: 19.275d
+			y: 4.75d
+			description: [
+				"Kill the Wither, because Wyvern Cores need its Nether Star. Summon it far from anything you love."
+			]
+			dependencies: [
+				"7A0E95012DF14264"
+			]
+			rewards: [
+				{
+					id: "6399139F41D624D6"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "70161499A2AFC63E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "69401245C024F433"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "201166ACFAFC5E66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "48FED5086BE15E98"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither"}
+					}
+				}
+				{
+					id: "5479C05DB095E845"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+				}
+			]
+		}
+		{
+			id: "2E547D22A8631136"
+			title: "Fusion Kitchen"
+			x: 1.242d
+			y: 8.25d
+			description: [
+				"Put injectors around the core, 2 to 16 blocks away and facing it. They need lots of power."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "02AEB2F67D988214"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3F74A0278986006A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_core"
+					}
+					count: 2
+				}
+				{
+					id: "4FEEB48E95298017"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5E2B258FCDF45FD1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7ED82A527B750177"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:crafting_core"
+					}
+				}
+				{
+					id: "7DAB663C0896156F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:basic_crafting_injector"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "29B294581B578C41"
+			title: "Wyvern Core"
+			x: 3.025d
+			y: 8.25d
+			description: [
+				"4 Draconium Cores, 4 draconium and a Nether Star make one."
+			]
+			dependencies: [
+				"2E547D22A8631136"
+			]
+			rewards: [
+				{
+					id: "5B1E489A01DB09AC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1858CA09388BFDF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "54BA13645AC2951A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "38A6AB18A2725AD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "763408380B447B08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_core"
+					}
+				}
+			]
+		}
+		{
+			id: "69B74A5070D38BFC"
+			title: "Injector Upgrade"
+			x: 4.808d
+			y: 8.25d
+			description: [
+				"Upgrade all your injectors, since each one must be at least the tier of the recipe. One slacker holds up the whole ring."
+			]
+			dependencies: [
+				"29B294581B578C41"
+			]
+			rewards: [
+				{
+					id: "21316AF2C99533D2"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1A0A0AB7277F1A0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_core"
+					}
+				}
+				{
+					id: "0773DD2CB896D2E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1635DDD18A15D9D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "69A82C90140595BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_crafting_injector"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3A219D4EF407024F"
+			title: "Power Crystals"
+			x: 6.592d
+			y: 8.25d
+			description: [
+				"Craft a Wyvern Energy Controller and Relay Crystals. Wyvern tools and armor need both."
+			]
+			dependencies: [
+				"69B74A5070D38BFC"
+			]
+			rewards: [
+				{
+					id: "7AAD30B63FDD2C67"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6C5574250CCA9F0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 8
+				}
+				{
+					id: "7F6DD3D6EE13EDB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "39DC83F01289834D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_energy_core"
+					}
+				}
+				{
+					id: "1FAE101A8F72365F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:basic_relay_crystal"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "16BDE1CED3B196DB"
+			title: "Shields Up"
+			x: 9.497d
+			y: 8.25d
+			description: [
+				"Wyvern Armor has a shield that soaks up damage. Upgrade it with modules."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "53C68D999AF7CBE4"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "68E1D58A42176427"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+					count: 2
+				}
+				{
+					id: "1103FE4FB6A92A28"
+					type: "choice"
+					table_id: 4237867795182191184L
+				}
+				{
+					id: "5C63FB96A39E349F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "7687EA4B579AEAF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "296AA4EEFDC7E686"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2C8567CDA00D5AF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_chestpiece"
+					}
+				}
+			]
+		}
+		{
+			id: "42D22F5C47AF5E6D"
+			title: "Pointy Power"
+			x: 11.325d
+			y: 8.25d
+			description: [
+				"The Wyvern Blade is a powered sword that takes damage and area modules."
+			]
+			dependencies: [
+				"16BDE1CED3B196DB"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "4ADE8E8B258014A9"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7DC05C59C2E65D32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_draconium_damage"
+					}
+				}
+				{
+					id: "5BF3AFDB85156DFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "184D63AFA9016D60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "442446613D28469C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "0D2708731E888A6B"
+			title: "Block Backpack"
+			x: 13.153d
+			y: 8.25d
+			description: [
+				"The Wyvern Harness from Draconic Additions picks up a block, and you carry it to a new spot."
+			]
+			dependencies: [
+				"42D22F5C47AF5E6D"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "188F6DCC32A0E085"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "58098E4F5A393341"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_speed"
+					}
+				}
+				{
+					id: "2E0C92195213F9BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3E857590B8284BE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0F9982DC569E09E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicadditions:wyvern_harness"
+					}
+				}
+			]
+		}
+		{
+			id: "6F83A96981B19726"
+			title: "Learn to Fly"
+			x: 16.081d
+			y: 8.25d
+			description: [
+				"The Flight Module needs a Module Core and an elytra. Install it in the module grid of your chestpiece."
+			]
+			rewards: [
+				{
+					id: "55B9CBD9A7388018"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "27FF59826D470869"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_energy"
+					}
+				}
+				{
+					id: "1F83FAD25C459B58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "11FAB63F3E61E25D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1E7BA7EF1650E999"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_flight"
+					}
+				}
+			]
+		}
+		{
+			id: "76CFD920F3D3EF75"
+			title: "Thicker Skin"
+			x: 17.908d
+			y: 8.25d
+			description: [
+				"Shield capacity modules raise the damage your armor can soak. Add energy modules as well."
+			]
+			rewards: [
+				{
+					id: "350644F4FD98E568"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "5CB5B7A6CD7133B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_shield_recovery"
+					}
+				}
+				{
+					id: "5CC77DB701E2BD12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "119E3D0FE28D0A27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "734359CE79D82FAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_shield_capacity"
+					}
+				}
+			]
+		}
+		{
+			id: "1B513A9CF721F3C2"
+			title: "Second Chances"
+			x: 19.736d
+			y: 8.25d
+			description: [
+				"The Undying Module saves you from a deadly hit and then has to recharge. Do not try your luck twice in a row."
+			]
+			rewards: [
+				{
+					id: "7477D9F45B1D56C8"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "79B44F8CB1A01939"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+				}
+				{
+					id: "7DECBF67D69E4C9B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6D71DEAF8CB8ABF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0FD3F1A8B7975689"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_undying"
+					}
+				}
+			]
+		}
+	]
+	title: "Wyvern"
+}

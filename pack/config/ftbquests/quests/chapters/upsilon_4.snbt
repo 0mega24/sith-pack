@@ -1,0 +1,699 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "upsilon_4"
+	group: "4C4A9ADB9D20E810"
+	icon: {
+		Count: 1b
+		id: "industrialforegoing:plastic"
+	}
+	id: "19389839CE951484"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/upsilon_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "074F58568E26DA16"
+			title: "Tree Tapper"
+			x: 1.279d
+			y: 4.75d
+			description: [
+				"Put a log in front of the Fluid Extractor to tap latex. The Latex Processing Unit needs water too."
+			]
+			rewards: [
+				{
+					id: "6323BCB4B48515CF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0E6BC445D2B8B30F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 32
+				}
+				{
+					id: "0761FC4A716624B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7794A8B97798DEFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:machine_frame_pity"
+					}
+				}
+				{
+					id: "2D240E953CA940EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:fluid_extractor"
+					}
+				}
+				{
+					id: "6FBC49F58C3E466A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:latex_processing_unit"
+					}
+				}
+			]
+		}
+		{
+			id: "0898D81A104CEFC2"
+			title: "Fantastic Plastic"
+			x: 3.136d
+			y: 4.75d
+			description: [
+				"Smelt dry rubber. Nearly every Foregoing machine wants plastic."
+			]
+			dependencies: [
+				"074F58568E26DA16"
+			]
+			rewards: [
+				{
+					id: "6CA5860AF29734F0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1DBDE905BB789E74"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:iron_gear"
+					}
+					count: 4
+				}
+				{
+					id: "06D9FB999C1FA09F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "50780D1991D1CD49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plastic"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "6203EFB05590B300"
+			title: "Dissolve And Evolve"
+			x: 3.136d
+			y: 6.35d
+			description: [
+				"It combines items with fluid. Use it with latex to make the Simple Machine Frame."
+			]
+			dependencies: [
+				"0898D81A104CEFC2"
+			]
+			rewards: [
+				{
+					id: "70885E285A96E24A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0A7F6F2922A59AA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:gold_gear"
+					}
+					count: 4
+				}
+				{
+					id: "0D11962D04521212"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "76C711DEEFCA8981"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "23C7B0D84121CCAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:dissolution_chamber"
+					}
+				}
+				{
+					id: "27B2B006CF6A8AC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:machine_frame_simple"
+					}
+				}
+			]
+		}
+		{
+			id: "3E15E2F998D12BA2"
+			title: "Frame And Fortune"
+			x: 1.279d
+			y: 6.35d
+			description: [
+				"Combine a Simple Frame with netherite scrap and pink slime fluid. It opens mob and laser machines."
+			]
+			dependencies: [
+				"6203EFB05590B300"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "759588D3B366B704"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "28B612EAFE745B34"
+					type: "choice"
+					table_id: 2893817631289521301L
+				}
+				{
+					id: "5614FF3B527234DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4B73AA9ADBDD1B97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6BC9A1231BD6FECF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:machine_frame_advanced"
+					}
+				}
+			]
+		}
+		{
+			id: "26734F5A1802DEC0"
+			title: "Laser Focus"
+			x: 6.324d
+			y: 4.75d
+			description: [
+				"Point powered Laser Drills at an ore or fluid base. A lens picks what comes out more often."
+			]
+			rewards: [
+				{
+					id: "53C568FA184379B1"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "15CF520B8BDFE704"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:laser_lens4"
+					}
+				}
+				{
+					id: "139972F41A127AF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "4FDAA54DB50A7217"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "31509E6F3F0A72A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:laser_drill"
+					}
+					count: 2L
+				}
+				{
+					id: "4B62E8342BED8719"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:laser_lens0"
+					}
+				}
+			]
+		}
+		{
+			id: "52BFB787C702D072"
+			title: "Bottomless Box"
+			x: 8.641d
+			y: 4.75d
+			description: [
+				"It holds a huge stack of one item. Just one, it is picky."
+			]
+			dependencies: [
+				"26734F5A1802DEC0"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0DC6AABEE82C5775"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "16D01603BFE24A58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 8
+				}
+				{
+					id: "119F58704AAE8754"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5AB5DAD666349A1F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:common_black_hole_unit"
+					}
+				}
+			]
+		}
+		{
+			id: "00E185C0CA8F386E"
+			title: "Infinity And Beyond"
+			x: 8.641d
+			y: 6.35d
+			description: [
+				"The Infinity Drill grows with power, so charge it in the Infinity Charger."
+			]
+			dependencies: [
+				"52BFB787C702D072"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5DDD18A2D8200E65"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "11583248E09E982D"
+					type: "choice"
+					table_id: 7543908049808661745L
+				}
+				{
+					id: "428577FF63CEF3CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 18
+				}
+				{
+					id: "7D2009BD3C871866"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "2D664E9114A60701"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "510161E0160EEAC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:machine_frame_supreme"
+					}
+				}
+				{
+					id: "2CE021B18CCD5E0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:infinity_charger"
+					}
+				}
+				{
+					id: "21C04ADEBAD05803"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:infinity_drill"
+					}
+				}
+			]
+		}
+		{
+			id: "6B9BE37E80F12421"
+			title: "Bottled Time"
+			x: 12.227d
+			y: 4.75d
+			description: [
+				"Time in a Bottle speeds up machines and crops. It works from a Curios slot."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "6417368ED8F3B7E9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "73765ADE3035B3C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clock"
+					}
+				}
+				{
+					id: "2E6EC72FD4AC6B27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "00BB770786C21517"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tiab:time_in_a_bottle"
+					}
+				}
+			]
+		}
+		{
+			id: "34B98AF91466D029"
+			title: "Save That Buff"
+			x: 14.827d
+			y: 4.75d
+			description: [
+				"Right-click a Potion Filter while a potion effect is active. It needs 1 hour of that effect in total, so brew in bulk."
+			]
+			rewards: [
+				{
+					id: "1B95598FCE44581D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2BF12F542259791C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald_block"
+					}
+				}
+				{
+					id: "2F309384E128E56B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7CABAD8569EC181D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pylons:potion_filter"
+					}
+				}
+			]
+		}
+		{
+			id: "3711CB6C6BF92C56"
+			title: "Forever Buffs"
+			x: 12.227d
+			y: 6.35d
+			description: [
+				"Put the filled filter in an Infusion Pylon. You get that potion effect forever."
+			]
+			rewards: [
+				{
+					id: "0D4E20A96D3F7038"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "06FDCF7828292D70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 8
+				}
+				{
+					id: "7904AA773A28A0C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 8
+				}
+				{
+					id: "7CEA1132830B1061"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "61678E68E7BF4C93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pylons:infusion_pylon"
+					}
+				}
+			]
+		}
+		{
+			id: "7D2B41311D83648D"
+			title: "Handle With Care"
+			x: 18.953d
+			y: 4.75d
+			description: [
+				"Craft it from a diamond, iron and a stick, and use it fast: after 10 seconds in your inventory it starts to hurt you. Never drop it, because that kills you."
+			]
+			rewards: [
+				{
+					id: "71A66F4429B6DFA4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "23F62F2B8FF22AE7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:destruction_pickaxe"
+					}
+				}
+				{
+					id: "114FDDB5D191E9EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "00B672D2276C51EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:unstable_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2C1F05AA54AAD15A"
+			title: "Earn Your Wings"
+			x: 18.953d
+			y: 6.35d
+			description: [
+				"Kill the Wither for the star, then craft creative flight in a ring. Pack your best gear for the fight."
+			]
+			dependencies: [
+				"7D2B41311D83648D"
+			]
+			shape: "heart"
+			size: 1.5d
+			rewards: [
+				{
+					id: "2F27C6D7F94C5D57"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "2C1211A9C4E88281"
+					type: "choice"
+					table_id: 8527461993332726426L
+				}
+				{
+					id: "1A082C5288DAC37F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 20
+				}
+				{
+					id: "7C241F37C2925F96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "55CA4782E3323DB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7229326EAD4F7CC3"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither"}
+					}
+				}
+				{
+					id: "1E8EE38EEEE21F46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:angel_ring"
+					}
+				}
+			]
+		}
+	]
+	title: "Industrial Foregoing"
+}

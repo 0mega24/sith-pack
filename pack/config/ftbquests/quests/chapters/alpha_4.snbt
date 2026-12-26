@@ -1,0 +1,1143 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "alpha_4"
+	group: "6743EDAA82120443"
+	icon: {
+		Count: 1b
+		id: "minecraft:iron_pickaxe"
+	}
+	id: "1F84A60C3099F0B4"
+	images: [
+		{
+			x: 10.5d
+			y: 5.5d
+			width: 24.5d
+			height: 12.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/alpha_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3ED85A104664A83D"
+			title: "Go Below"
+			x: 1.285d
+			y: 4.75d
+			description: [
+				"Iron has orange dots. Look in caves, or dig a stair down to height 16. Leave torches on one side, so you find the way back."
+			]
+			rewards: [
+				{
+					id: "53B078E94636C326"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3B096EB8026933AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "3B99B996232E4A99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3E9081D55EE3EA92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:raw_iron"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "59440B26BC43CFC8"
+			title: "Iron Ingots"
+			x: 3.155d
+			y: 4.75d
+			description: [
+				"Raw iron and coal in a furnace. Almost everything in this pack starts with this metal."
+			]
+			dependencies: [
+				"3ED85A104664A83D"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "57D00283F69050D1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6ED679F23C5E6104"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 32
+				}
+				{
+					id: "316A5422C99BEA41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "777824BBACB1B25B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "131F6EA3E281E53D"
+			title: "Iron Pickaxe"
+			x: 5.025d
+			y: 4.75d
+			description: [
+				"It mines gold, redstone, lapis and diamonds. Stone can't."
+			]
+			dependencies: [
+				"59440B26BC43CFC8"
+			]
+			rewards: [
+				{
+					id: "4BDBCF38395F6B5E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4702FC11DD026566"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 3
+				}
+				{
+					id: "29EFCD5698933F1B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6E3675373A467C24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_pickaxe"
+					}
+				}
+			]
+		}
+		{
+			id: "447D4A37384E7B2E"
+			title: "Gold"
+			x: 6.895d
+			y: 4.75d
+			description: [
+				"Soft, shiny, bad for tools. Good for apples, clocks and piglins."
+			]
+			dependencies: [
+				"131F6EA3E281E53D"
+			]
+			rewards: [
+				{
+					id: "51F58C0C83A7CC07"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2B332E00EAB4B9F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "4C8D2C08EBB1DD3C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1ABA5E0AB81BFB5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4C32FD28BD6A1D3A"
+			title: "Red Dust"
+			x: 6.895d
+			y: 6.35d
+			description: [
+				"Deep down, red dots that glow when you step on them. It moves doors, pistons and half of this book."
+			]
+			dependencies: [
+				"447D4A37384E7B2E"
+			]
+			rewards: [
+				{
+					id: "7C305F921978CB2F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "084C007BF5B0BD5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "64B5F51FC8C72E07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "58339AAFBBD976F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "15CEDF2C645F550E"
+			title: "Blue Stones"
+			x: 5.025d
+			y: 6.35d
+			description: [
+				"The enchanting table eats these. Keep a stack."
+			]
+			dependencies: [
+				"4C32FD28BD6A1D3A"
+			]
+			rewards: [
+				{
+					id: "3DB73CA40AD5712C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "19BA033F2A1D8475"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 8
+				}
+				{
+					id: "2AF3717B389A8962"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2B91DC7E403D001D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5E39E4BE8CDB2649"
+			title: "Ooh, Shiny"
+			x: 3.155d
+			y: 6.35d
+			description: [
+				"Very deep, near height -58. Never dig the block under your feet down there: that light is lava."
+			]
+			dependencies: [
+				"15CEDF2C645F550E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "38F394587670C2A4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4D0D7F7A06428560"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "31665AFA4AD078D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "487768CF244F26CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "2422DA98AB8D0911"
+			title: "Bucket of Water"
+			x: 9.902d
+			y: 4.75d
+			description: [
+				"It breaks your fall, puts out fire and turns lava into stone. Never leave home without it."
+			]
+			rewards: [
+				{
+					id: "6CE0C53FA27614BD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3CCC1AD60E9CAE8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 6
+				}
+				{
+					id: "51767501BE96A5EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "30167438DA710D6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "45F47DB7B029EEEC"
+			title: "Shears"
+			x: 11.845d
+			y: 4.75d
+			description: [
+				"Two iron. Wool from sheep, leaves from trees, and nobody gets hurt."
+			]
+			dependencies: [
+				"2422DA98AB8D0911"
+			]
+			rewards: [
+				{
+					id: "4BD67467DD087E61"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "25DB5AB3420652AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 8
+				}
+				{
+					id: "6A4056F62FDEC43E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1D677D7B211BC6B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shears"
+					}
+				}
+			]
+		}
+		{
+			id: "3E0DCE856DD7383F"
+			title: "Flint and Steel"
+			x: 13.788d
+			y: 4.75d
+			description: [
+				"Makes fire where you point. Fire does not spread here, so your house is safe from you."
+			]
+			dependencies: [
+				"45F47DB7B029EEEC"
+			]
+			rewards: [
+				{
+					id: "6C1CB8489D035983"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "308F223FE215D774"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 8
+				}
+				{
+					id: "57A9CF77A2CE82CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0080C8B828ECEBED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flint_and_steel"
+					}
+				}
+			]
+		}
+		{
+			id: "2932F256E90823A0"
+			title: "A Hopper"
+			x: 13.788d
+			y: 6.35d
+			description: [
+				"It carries items from the chest above into the box below. The first machine you own."
+			]
+			dependencies: [
+				"3E0DCE856DD7383F"
+			]
+			rewards: [
+				{
+					id: "0428C20D6F063E84"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5666A29F62F40F5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "1FDE1B73837C65A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "23DFFB50893A79EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+			]
+		}
+		{
+			id: "37B2ECEC58E27AC3"
+			title: "An Anvil"
+			x: 11.845d
+			y: 6.35d
+			description: [
+				"Repairs, names and joins. Also hurts, if it lands on you."
+			]
+			dependencies: [
+				"2932F256E90823A0"
+			]
+			rewards: [
+				{
+					id: "5BB86F2BEDE85B97"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "09DEA040D1FACB1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:name_tag"
+					}
+				}
+				{
+					id: "0C8BFDD91ED68011"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0DD74311CAF0B821"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:anvil"
+					}
+				}
+			]
+		}
+		{
+			id: "72D1809BAEA319EB"
+			title: "Helmet"
+			x: 17.057d
+			y: 4.75d
+			description: [
+				"Five iron."
+			]
+			rewards: [
+				{
+					id: "07AF057AA9A78CD2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "290EE5E5C75065AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "70EEAA0B1E96AD22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "009EB40627EB33F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_helmet"
+					}
+				}
+			]
+		}
+		{
+			id: "536175D0136D919B"
+			title: "Chestplate"
+			x: 19.452d
+			y: 4.75d
+			description: [
+				"Eight iron. If you make only one piece, make this one."
+			]
+			dependencies: [
+				"72D1809BAEA319EB"
+			]
+			rewards: [
+				{
+					id: "25974A6CBFC3C336"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6386BEF47E15C26C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_leggings"
+					}
+				}
+				{
+					id: "79EC5C6491072B7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6EDCC7D0FB28569A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "19AFF8A4381BDAED"
+			title: "Boots"
+			x: 19.452d
+			y: 6.35d
+			description: [
+				"Four iron. Now a zombie takes half of what it took before."
+			]
+			dependencies: [
+				"536175D0136D919B"
+			]
+			rewards: [
+				{
+					id: "0979E9C0DB583F44"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "50F20B17CDE71CE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hay_block"
+					}
+					count: 2
+				}
+				{
+					id: "1CA1929B6E54BFC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5C7CEF43C1A29DAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_boots"
+					}
+				}
+			]
+		}
+		{
+			id: "46E3FC9A9D78D400"
+			title: "Iron Sword"
+			x: 17.057d
+			y: 6.35d
+			description: [
+				"Two iron, one stick."
+			]
+			dependencies: [
+				"19AFF8A4381BDAED"
+			]
+			rewards: [
+				{
+					id: "31D1C6E43DADCD72"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1AFA59D1F8A6D27D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "6538345E03C85216"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2DA9B3D3100D6DF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "299C8A93AD14548C"
+			title: "Copper"
+			x: 1.634d
+			y: 9.85d
+			description: [
+				"Orange and green. Early machines want a lot of it."
+			]
+			rewards: [
+				{
+					id: "0C5A13D1CD24EAE6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "48F6C81362BF70B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "216261389A87AD4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3EA9F3259435B355"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "7303B373016BB618"
+			title: "Strange Ores"
+			x: 4.201d
+			y: 9.85d
+			description: [
+				"Most colors you do not know belong to a machine. Take a few of each. Delta tells you which one is which."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:raw_osmium"
+			}
+			rewards: [
+				{
+					id: "5AF6CC4B6AA3435E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "204FABE6AD116D02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+				}
+				{
+					id: "4C2026E783EE794A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42465EEF9D888F48"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "174D29898E7BAB90"
+			title: "Purple Room"
+			x: 6.769d
+			y: 9.85d
+			description: [
+				"A round cave full of crystals. Break the clusters and leave the blocks that grow them."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "00D3F501B130EE23"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "53A828E488446F19"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spyglass"
+					}
+				}
+				{
+					id: "6EAF84DB92CA5245"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1FEA51F87C1E59EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:amethyst_shard"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0B7E875A6B0217CC"
+			title: "Black Glass"
+			x: 9.336d
+			y: 9.85d
+			description: [
+				"Water on still lava. You need a diamond pickaxe, and patience."
+			]
+			rewards: [
+				{
+					id: "69F32E764739863A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6F1B19E938BE1A2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 2
+				}
+				{
+					id: "5831D54CFDFE3068"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "39EB5D3EDD39DE1B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1A45BFA7FEFB8D84"
+			title: "Windows"
+			x: 12.836d
+			y: 9.85d
+			description: [
+				"Sand in the furnace. A house with a window is a home."
+			]
+			rewards: [
+				{
+					id: "2450332E357A38FC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0DA2325D70E55F37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_pane"
+					}
+					count: 16
+				}
+				{
+					id: "2A0FC274FE2C6018"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "598FDF9D3CF8A957"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3092105A5F04AE07"
+			title: "Smoker"
+			x: 15.069d
+			y: 9.85d
+			description: [
+				"Cooks food twice as fast."
+			]
+			dependencies: [
+				"1A45BFA7FEFB8D84"
+			]
+			rewards: [
+				{
+					id: "69F9D17AED517B4D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2C4B2B48AD1E3B15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:beef"
+					}
+					count: 8
+				}
+				{
+					id: "40033C614E47C7F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5043EE9861DEF9F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:smoker"
+					}
+				}
+			]
+		}
+		{
+			id: "78D99EF96EF20F98"
+			title: "Blast Furnace"
+			x: 17.301d
+			y: 9.85d
+			description: [
+				"Melts ore twice as fast."
+			]
+			dependencies: [
+				"3092105A5F04AE07"
+			]
+			rewards: [
+				{
+					id: "68C72DDF17A19F64"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "51322DE850F00A7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "35E1A2D975224B90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "48828C8F473B93F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blast_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "3DBCEE9DF03125B4"
+			title: "Iron Furnace"
+			x: 19.534d
+			y: 9.85d
+			description: [
+				"Put an iron ring around a normal furnace. It gets better with every metal."
+			]
+			dependencies: [
+				"78D99EF96EF20F98"
+			]
+			rewards: [
+				{
+					id: "6C13019A670B99F0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "310E101AF707D41C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 2
+				}
+				{
+					id: "75733634B6E155A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "031DEB1E36BD4AE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:iron_furnace"
+					}
+				}
+			]
+		}
+	]
+	title: "Iron and Beyond"
+}

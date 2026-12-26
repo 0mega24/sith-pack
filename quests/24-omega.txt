@@ -1,0 +1,189 @@
+# Omega | Pointless Greatness | kubejs:trophy_of_wasted_time | #f2e6c8
+
+== Infinity | avaritia:infinity_ingot | There is a sword that ends the conversation
+-- Neutrons
+endgame:lattice | Diamond Weave | Put diamonds around netherite scrap. This starts Re-Avaritia. | avaritia:diamond_lattice*9 | minecraft:netherite_scrap*2 | xp=5 shape=gear size=1.5
+endgame:matrix | Matrix Math | Combine lattices and Nether Stars. Almost every Avaritia machine needs Crystal Matrix ingots. | avaritia:crystal_matrix_ingot*4 | minecraft:nether_star*2 | xp=8
+endgame:collector | Neutron Net | The Neutron Collector slowly collects Piles of Neutrons. Build several, because one gets lonely. | avaritia:neutron_collector | minecraft:quartz_block*16 ; minecraft:redstone_block*16 | xp=12
+endgame:neutron | Heavy Metal | 9 piles make a nugget and 9 nuggets make an ingot. That is 81 piles each, in case you wondered. | avaritia:neutron_ingot*4 | avaritia:neutron_nugget*4 | xp=12
+endgame:ncomp | Rock Bottom | The Neutron Compressor crushes huge amounts. 10,000 deepslate become the bedrock that the catalyst needs. | avaritia:neutron_compressor ; minecraft:bedrock | minecraft:deepslate*64 | xp=12
+-- The catalyst
+endgame:feast | Cosmic Dinner | Meatballs take every meat and fish, and the stew takes every fruit and vegetable. Check EMI before you go grocery shopping. | avaritia:cosmic_meatballs ; avaritia:ultimate_stew | minecraft:golden_carrot*16 | xp=10
+endgame:pearl | The Endest | You need the Endest Pearl and also a Record Fragment, made from a music disc and neutron piles. Yes, Endest is a word now. | avaritia:endest_pearl ; avaritia:record_fragment | minecraft:ender_pearl*16 ; minecraft:nether_star | xp=10
+endgame:catalyst | Infinity Shopping List | Combine bedrock, matrix, neutronium, both dishes, the pearl and the record fragment. Check your pockets twice. | avaritia:infinity_catalyst | avaritia:neutron_ingot*4 | xp=20 shape=octagon size=1.5
+-- Infinity
+endgame:infinity | Infinity Forge | The final metal is made on a 9x9 table from catalysts, neutronium and Crystal Matrix. | avaritia:infinity_ingot | avaritia:neutron_gear*2 ; choice:endgame:infinity_loot | xp=25 shape=diamond size=1.5
+endgame:sword | Cosmic Overkill | The Sword of the Cosmos kills almost anything in one hit. Maybe warn your friends. | avaritia:infinity_sword | avaritia:cosmic_meatballs*4 | xp=25 shape=heart size=1.5
+endgame:armor | Infinite Wardrobe | Start with the chestplate. It takes many ingots, so keep those collectors busy. | avaritia:infinity_chestplate | avaritia:ultimate_stew*4 | xp=25 shape=heart size=1.5
+-~ Also enormous
+endgame:atomic | Atomic Infusion | Infuse reinforced alloy with refined obsidian dust. | mekanism:alloy_atomic*16 | mekanism:dust_refined_obsidian*8 | xp=4
+endgame:ultcircuit | Peak Circuitry | Combine elite circuits with atomic alloy. | mekanism:ultimate_control_circuit*8 | mekanism:alloy_atomic*4 | xp=6
+endgame:energycore | Giant Battery | The Energy Core is Draconic's giant multiblock battery. Add 4 stabilizers around it and pylons for power in and out. | draconicevolution:energy_core ; draconicevolution:energy_core_stabilizer*4 ; draconicevolution:energy_pylon*2 | draconicevolution:draconium_block*4 | xp=15 shape=hexagon size=1.5
+
+== Coin Shop | kubejs:gold_coin | Coins in, snacks out | side
+-~ Welcome
+shop:welcome | Open for Business | Quests pay coins; spend them here. Click an offer, hand in the coins, claim the goods, repeat forever. Nine coins craft into one of the next tier, and back. Rows, top to bottom: survival, emergencies, materials, metals, tech and seeds, rare. | check | | xp=0 shape=gear size=1.5 optional
+-~ Food and luck
+shop:steak | Steak Night | | consume:kubejs:bronze_coin*2 | minecraft:cooked_beef*16 | xp=0 shape=heart icon=minecraft:cooked_beef optional repeat
+shop:fullheal | Full Heal | Full health and a full belly, right now. Cheaper than a funeral. | consume:kubejs:bronze_coin*3 | cmd:/effect give {p} minecraft:instant_health 1 10 ; cmd:/effect give {p} minecraft:saturation 1 20 | xp=0 shape=heart icon=minecraft:glistering_melon_slice optional repeat
+shop:gcarrot | Golden Carrots | | consume:kubejs:bronze_coin*4 | minecraft:golden_carrot*16 | xp=0 shape=heart icon=minecraft:golden_carrot optional repeat
+shop:gapples | Golden Apples | | consume:kubejs:bronze_coin*8 | minecraft:golden_apple*2 | xp=0 shape=heart icon=minecraft:golden_apple optional repeat
+shop:egcarrot | Shiny Carrot | An enchanted golden carrot. Rabbits would riot. | consume:kubejs:silver_coin*1 | midashunger:enchanted_golden_carrot | xp=0 shape=heart icon=midashunger:enchanted_golden_carrot optional repeat
+shop:totem | Second Chance | | consume:kubejs:gold_coin*1 | minecraft:totem_of_undying | xp=0 shape=heart icon=minecraft:totem_of_undying optional repeat
+shop:eternal | Eternal Steak | Food that never runs out. Never cook again. | consume:kubejs:gold_coin*3 | artifacts:eternal_steak | xp=0 shape=heart icon=artifacts:eternal_steak optional repeat
+-~ Out of torches
+shop:ladder | Ladders | | consume:kubejs:bronze_coin*1 | minecraft:ladder*32 | xp=0 icon=minecraft:ladder optional repeat
+shop:torch | Torches | | consume:kubejs:bronze_coin*1 | minecraft:torch*64 | xp=0 icon=minecraft:torch optional repeat
+shop:deepslate | Panic Blocks | A stack of stone to pillar up, wall off or bridge over. Creepers hate this trick. | consume:kubejs:bronze_coin*1 | minecraft:cobbled_deepslate*64 | xp=0 icon=minecraft:cobbled_deepslate optional repeat
+shop:water | Water Bucket | Puts out fire, breaks falls, ends arguments with lava. | consume:kubejs:bronze_coin*1 | minecraft:water_bucket | xp=0 icon=minecraft:water_bucket optional repeat
+shop:scaffold | Scaffolding | | consume:kubejs:bronze_coin*2 | minecraft:scaffolding*32 | xp=0 icon=minecraft:scaffolding optional repeat
+shop:glass | Glass | | consume:kubejs:bronze_coin*2 | minecraft:glass*32 | xp=0 icon=minecraft:glass optional repeat
+shop:pearl | Escape Pearls | Throw, teleport, regret nothing. | consume:kubejs:bronze_coin*4 | minecraft:ender_pearl*4 | xp=0 icon=minecraft:ender_pearl optional repeat
+-~ Materials
+shop:string | String | | consume:kubejs:bronze_coin*1 | minecraft:string*16 | xp=0 icon=minecraft:string optional repeat
+shop:wool | Wool | | consume:kubejs:bronze_coin*1 | minecraft:white_wool*16 | xp=0 icon=minecraft:white_wool optional repeat
+shop:coal | Coal | | consume:kubejs:bronze_coin*2 | minecraft:coal*32 | xp=0 icon=minecraft:coal optional repeat
+shop:leather | Leather | | consume:kubejs:bronze_coin*2 | minecraft:leather*16 | xp=0 icon=minecraft:leather optional repeat
+shop:redstone | Redstone | | consume:kubejs:bronze_coin*3 | minecraft:redstone*32 | xp=0 icon=minecraft:redstone optional repeat
+shop:lapis | Lapis | | consume:kubejs:bronze_coin*3 | minecraft:lapis_lazuli*32 | xp=0 icon=minecraft:lapis_lazuli optional repeat
+shop:slime | Slime Balls | | consume:kubejs:bronze_coin*3 | minecraft:slime_ball*8 | xp=0 icon=minecraft:slime_ball optional repeat
+shop:quartz | Nether Quartz | | consume:kubejs:bronze_coin*3 | minecraft:quartz*32 | xp=0 icon=minecraft:quartz optional repeat
+shop:iron | Iron | | consume:kubejs:bronze_coin*8 | minecraft:iron_ingot*16 | xp=0 shape=diamond icon=minecraft:iron_ingot optional repeat
+shop:osmium | Osmium | | consume:kubejs:silver_coin*2 | mekanism:ingot_osmium*16 | xp=0 shape=diamond icon=mekanism:ingot_osmium optional repeat
+shop:gold | Gold | | consume:kubejs:silver_coin*3 | minecraft:gold_ingot*16 | xp=0 shape=diamond icon=minecraft:gold_ingot optional repeat
+shop:infused | Infused Alloy | | consume:kubejs:silver_coin*3 | mekanism:alloy_infused*8 | xp=0 shape=diamond icon=mekanism:alloy_infused optional repeat
+shop:reinforced | Reinforced Alloy | | consume:kubejs:silver_coin*7 | mekanism:alloy_reinforced*4 | xp=0 shape=diamond icon=mekanism:alloy_reinforced optional repeat
+shop:diamond | Diamonds | | consume:kubejs:silver_coin*8 | minecraft:diamond*8 | xp=0 shape=diamond icon=minecraft:diamond optional repeat
+shop:ancient | Ancient Debris | | consume:kubejs:gold_coin*2 | minecraft:ancient_debris*4 | xp=0 shape=diamond icon=minecraft:ancient_debris optional repeat
+shop:atomic | Atomic Alloy | | consume:kubejs:gold_coin*2 | mekanism:alloy_atomic*4 | xp=0 shape=diamond icon=mekanism:alloy_atomic optional repeat
+-~ A head start
+shop:inferium | Inferium Seeds | | consume:kubejs:silver_coin*1 | mysticalagriculture:inferium_seeds | xp=0 icon=mysticalagriculture:inferium_seeds optional repeat
+shop:cell1k | 1k Cell | | consume:kubejs:silver_coin*3 | ae2:item_storage_cell_1k | xp=0 icon=ae2:item_storage_cell_1k optional repeat
+shop:cell4k | 4k Cell | | consume:kubejs:silver_coin*7 | ae2:item_storage_cell_4k | xp=0 icon=ae2:item_storage_cell_4k optional repeat
+shop:ironseed | Iron Seeds | | consume:kubejs:gold_coin*1 | mysticalagriculture:iron_seeds | xp=0 icon=mysticalagriculture:iron_seeds optional repeat
+shop:cell16k | 16k Cell | | consume:kubejs:gold_coin*2 | ae2:item_storage_cell_16k | xp=0 icon=ae2:item_storage_cell_16k optional repeat
+shop:goldseed | Gold Seeds | | consume:kubejs:gold_coin*2 | mysticalagriculture:gold_seeds | xp=0 icon=mysticalagriculture:gold_seeds optional repeat
+shop:cell64k | 64k Cell | | consume:kubejs:gold_coin*5 | ae2:item_storage_cell_64k | xp=0 icon=ae2:item_storage_cell_64k optional repeat
+shop:diaseed | Diamond Seeds | | consume:kubejs:gold_coin*5 | mysticalagriculture:diamond_seeds | xp=0 icon=mysticalagriculture:diamond_seeds optional repeat
+-~ Rare
+shop:xpbottle | Bottled XP | | consume:kubejs:silver_coin*1 | minecraft:experience_bottle*16 | xp=0 shape=octagon icon=minecraft:experience_bottle optional repeat
+shop:gapple | Notch Apple | The legendary snack. Eat it before the boss, not after. | consume:kubejs:gold_coin*3 | minecraft:enchanted_golden_apple | xp=0 shape=octagon icon=minecraft:enchanted_golden_apple optional repeat
+shop:star | Nether Star | A Wither's worth of loot, without the Wither. | consume:kubejs:gold_coin*4 | minecraft:nether_star | xp=0 shape=octagon icon=minecraft:nether_star optional repeat
+
+== Bounty Board | minecraft:writable_book | Small jobs that never run out | side
+-~ Welcome
+bounties:welcome | Help Wanted | Jobs that pay coins, as often as you like. Do the job, claim the coins, the job opens again. Rows, top to bottom: hunts, monsters, farm, deliveries, fluids, trades. | check | | xp=0 shape=gear size=1.5 optional
+-~ Hunt
+bounties:zombie | Zombie Cleanup | | kill:minecraft:zombie*20 | kubejs:bronze_coin*6 | xp=0 shape=hexagon optional repeat
+bounties:spider | Eight Legs Too Many | | kill:minecraft:spider*20 | kubejs:bronze_coin*6 | xp=0 shape=hexagon optional repeat
+bounties:drowned | Beach Patrol | | kill:minecraft:drowned*20 | kubejs:bronze_coin*6 | xp=0 shape=hexagon optional repeat
+bounties:phantom | Should Have Slept | | kill:minecraft:phantom*10 | kubejs:bronze_coin*6 | xp=0 shape=hexagon optional repeat
+bounties:skeleton | Bone Collector | | kill:minecraft:skeleton*20 | kubejs:bronze_coin*7 | xp=0 shape=hexagon optional repeat
+bounties:creeper | Hiss Off | Ten creepers, zero craters. Bows recommended. | kill:minecraft:creeper*10 | kubejs:bronze_coin*7 | xp=0 shape=hexagon optional repeat
+bounties:enderman | Don't Look Up | | kill:minecraft:enderman*10 | kubejs:silver_coin*1 | xp=0 shape=hexagon optional repeat
+bounties:blaze | Fire Brigade | | kill:minecraft:blaze*5 | kubejs:silver_coin*1 | xp=0 shape=hexagon optional repeat
+bounties:witch | Potion Confiscation | | kill:minecraft:witch*5 | kubejs:silver_coin*1 | xp=0 shape=hexagon optional repeat
+bounties:guardian | Fish Fry | | kill:minecraft:guardian*10 | kubejs:silver_coin*1 | xp=0 shape=hexagon optional repeat
+bounties:witherskel | Dark Bones | | kill:minecraft:wither_skeleton*5 | kubejs:silver_coin*2 | xp=0 shape=hexagon optional repeat
+-~ Hunt something large
+bounties:mzombie | Big Zombie Energy | It gets back up. Burn the body or keep hitting until it stays down. | kill:mutantmonsters:mutant_zombie | kubejs:silver_coin*5 | xp=0 shape=gear optional repeat
+bounties:mskeleton | Rib Cage Match | It shoots back with interest. Close the distance fast. | kill:mutantmonsters:mutant_skeleton | kubejs:silver_coin*5 | xp=0 shape=gear optional repeat
+bounties:mcreeper | Boom Boss | Jumps, charges and explodes. Do not fight it near your base. | kill:mutantmonsters:mutant_creeper | kubejs:silver_coin*5 | xp=0 shape=gear optional repeat
+bounties:menderman | Block Thrower | It throws your landscape at you. Pumpkin hat optional, courage required. | kill:mutantmonsters:mutant_enderman | kubejs:gold_coin*1 | xp=0 shape=gear optional repeat
+bounties:wither | Wither Again | Once was not enough. Fight it underground, far from home. | kill:minecraft:wither | kubejs:gold_coin*1 | xp=0 shape=gear optional repeat
+-~ Bring
+bounties:melon | Melon Slices | | consume:minecraft:melon_slice*64 | kubejs:bronze_coin*2 | xp=0 shape=heart optional repeat
+bounties:egg | Egg Basket | | consume:minecraft:egg*16 | kubejs:bronze_coin*2 | xp=0 shape=heart optional repeat
+bounties:carrot | Carrot Crate | | consume:minecraft:carrot*64 | kubejs:bronze_coin*3 | xp=0 shape=heart optional repeat
+bounties:potato | Potato Sack | | consume:minecraft:potato*64 | kubejs:bronze_coin*3 | xp=0 shape=heart optional repeat
+bounties:cane | Sugar Rush | | consume:minecraft:sugar_cane*64 | kubejs:bronze_coin*3 | xp=0 shape=heart optional repeat
+bounties:pumpkin | Pumpkin Patch | | consume:minecraft:pumpkin*32 | kubejs:bronze_coin*3 | xp=0 shape=heart optional repeat
+bounties:honey | Sticky Business | | consume:minecraft:honey_bottle*8 | kubejs:bronze_coin*3 | xp=0 shape=heart optional repeat
+bounties:wheat | Harvest Day | | consume:minecraft:wheat*64 | kubejs:bronze_coin*4 | xp=0 shape=heart optional repeat
+bounties:cobble | Rock Bottom Prices | A stack of cobble for a coin. Cheap on purpose: generators never sleep. | consume:minecraft:cobblestone*64 | kubejs:bronze_coin*1 | xp=0 optional repeat
+bounties:flesh | Zombie Leftovers | | consume:minecraft:rotten_flesh*16 | kubejs:bronze_coin*2 | xp=0 optional repeat
+bounties:logs | Timber! | | consume:minecraft:oak_log*64 | kubejs:bronze_coin*3 | xp=0 optional repeat
+bounties:bones | Bone Delivery | | consume:minecraft:bone*32 | kubejs:bronze_coin*3 | xp=0 optional repeat
+bounties:pearls | Sea Glass | | consume:minecraft:prismarine_shard*32 | kubejs:bronze_coin*4 | xp=0 optional repeat
+bounties:gunpowder | Handle With Care | | consume:minecraft:gunpowder*16 | kubejs:bronze_coin*4 | xp=0 optional repeat
+-~ By the bucket
+bounties:lava | Hot Delivery | Eight buckets of lava. Hand in buckets or a tank. Do not drink. | fluid:minecraft:lava*8000 | kubejs:bronze_coin*4 | xp=0 optional repeat
+bounties:latex | Latex Tap | | fluid:industrialforegoing:latex*4000 | kubejs:bronze_coin*5 | xp=0 optional repeat
+bounties:biofuel | Green Fuel | | fluid:industrialforegoing:biofuel*8000 | kubejs:silver_coin*1 | xp=0 optional repeat
+bounties:essence | Liquid XP | | fluid:industrialforegoing:essence*16000 | kubejs:silver_coin*1 | xp=0 optional repeat
+-~ Sell
+bounties:emeralds | Emerald Exchange | | consume:minecraft:emerald*16 | kubejs:silver_coin*1 | xp=0 shape=diamond optional repeat
+bounties:diamonds | Diamond Buyback | Spare diamonds for coins, at half the shop price. The house always wins. | consume:minecraft:diamond*4 | kubejs:silver_coin*2 | xp=0 shape=diamond optional repeat
+bounties:scrap | Scrap Dealer | | consume:minecraft:netherite_scrap | kubejs:silver_coin*2 | xp=0 shape=diamond optional repeat
+
+== Keepsake Shelf | kubejs:runner_up_crown | A souvenir from every chapter, each with a silly use
+-~ Alpha to Mu
+keep_first_torch | The First Torch | Made on day one, wanted again on the last day. // Helps with: Trophy of Wasted Time. It replaces one Ultimate Singularity. | kubejs:first_torch | kubejs:silver_coin | xp=2
+keep_front_door_key | Front Door Key | The key to a house worth filling. // Helps with: Hoarding License. It replaces four of the nine Million Furnaces. | kubejs:front_door_key | kubejs:silver_coin | xp=2
+keep_potato_sack | Blue-Ribbon Potato Sack | 64 potatoes in, worth 128 in the compressor. // Helps with: Golden Potato. It replaces half of the million potatoes. | kubejs:potato_sack | kubejs:silver_coin | xp=2
+keep_foreman_tag | Foreman's Tag | Proof of a proper hole in the ground. // Helps with: Monument to Dirt. It replaces three of the four terrasteel blocks. | kubejs:foreman_tag | kubejs:silver_coin | xp=2
+keep_range_card | Range Safety Card | Signed by nobody, laminated by hand. // Helps with: Gun Permit. It replaces three of the four diamond ammo crates. | kubejs:range_card | kubejs:silver_coin | xp=2
+keep_map_of_nowhere | Map of Nowhere | It shows every place you have not been. // Helps with: Bucket of Nothing. It replaces four large spatial cells. | kubejs:map_of_nowhere | kubejs:silver_coin | xp=2
+keep_bookmark | Librarian's Bookmark | Marks page 1 of far too many. // Helps with: Encyclopedia of Too Much. It replaces six of the eight echoing shelves. | kubejs:bookmark | kubejs:silver_coin | xp=2
+keep_ender_passport | Ender Passport | Stamped in two dimensions. // Helps with: Seal Battle.  | kubejs:ender_passport | kubejs:silver_coin | xp=2
+keep_breakfast_program | Breakfast Program | 10 PRINT TOAST. // Helps with: Self Aware Toaster. It replaces two of the four Self Aware models. | kubejs:breakfast_program | kubejs:silver_coin | xp=2
+keep_tongue_guard | Rubber Tongue Guard | Safety first, licking second. // Helps with: Do Not Lick Battery. It replaces six of the ten nitro cells. | kubejs:tongue_guard | kubejs:silver_coin | xp=2
+keep_receipt_shoebox | Shoebox of Receipts | Every bolt, in no order. // Helps with: Gregtech Tax Return. It replaces six computation arrays. | kubejs:receipt_shoebox | kubejs:silver_coin | xp=2
+keep_jar_lid | Containment Lid | Rated for one small singularity. // Helps with: Black Hole in a Jar. It replaces five of the eight infinite cells. | kubejs:jar_lid | kubejs:silver_coin | xp=2
+-~ Nu to Omega
+keep_florist_ribbon | Florist's Ribbon | Holds a bouquet too large for hands. // Helps with: Flower Power Bouquet. It replaces five gaiasteel blocks. | kubejs:florist_ribbon | kubejs:silver_coin | xp=2
+keep_hall_pass | Hall Pass, Signed by a Wixie | The signature is a small paw print. // Helps with: Arcane Homework. It replaces one of the two 256k source cells. | kubejs:hall_pass | kubejs:silver_coin | xp=2
+keep_red_pen | Pen That Writes in Red | The ink is not ink. // Helps with: Blood Contract. It replaces four of the five top capacity runes. | kubejs:red_pen | kubejs:silver_coin | xp=2
+keep_seed_apology | Apology Letter to a Seed | Dear Seed, we are sorry. // Helps with: Seed of Regret. It replaces four insanium gemstone blocks. | kubejs:seed_apology | kubejs:silver_coin | xp=2
+keep_picket_sign | Tiny Picket Sign | FAIR POLLEN NOW. // Helps with: Bee Union Card. It replaces two of the top hive upgrades. | kubejs:picket_sign | kubejs:silver_coin | xp=2
+keep_one_piece_of_paper | The One Piece of Paper | There is only one. In every timeline. // Helps with: Quantum Paperweight. It replaces eight data entanglers. | kubejs:one_piece_of_paper | kubejs:silver_coin | xp=2
+keep_exit_interview | Zombie Exit Interview | Reason for leaving: sunlight. // Helps with: Seal Harvest.  | kubejs:exit_interview | kubejs:silver_coin | xp=2
+keep_red_button | The Red Button | It does nothing. Everyone presses it. // Helps with: Seal Machines.  | kubejs:red_button | kubejs:silver_coin | xp=2
+keep_runner_up_crown | Runner-Up Crown | For everything that lost to you. // Helps with: Seal Battle.  | kubejs:runner_up_crown | kubejs:silver_coin | xp=2
+keep_chaos_salt | Pinch of Chaos Salt | Add to taste. Then run. // Helps with: Chaos Snack. It replaces four of the eight stable chaos. | kubejs:chaos_salt | kubejs:silver_coin | xp=2
+keep_casserole_lid | Casserole Lid | Heavier than the kitchen. // Helps with: Neutron Casserole. It replaces four neutron gears. | kubejs:casserole_lid | kubejs:silver_coin | xp=2
+keep_last_excuse | The Last Excuse | Just one more machine, then bed. // Helps with: Overkill Ingot. It replaces two of the four infinity blocks. | kubejs:last_excuse | kubejs:silver_coin | xp=2
+
+== Silly Goals | kubejs:golden_potato | Large, expensive, useless. The best things usually are
+-~ Singularities
+silly:void_singularity | Void Singularity | 10,000 empty glass bottles in the Quantum Compressor. | extendedcrafting:singularity{Id:"extendedcrafting:void"} | | xp=10
+silly:dirt_singularity | Dirt Singularity | 50,000 dirt. Yes, really. | extendedcrafting:singularity{Id:"extendedcrafting:dirt"} | | xp=10
+silly:cobblestone_singularity | Cobblestone Singularity | 50,000 cobblestone. Your cobble generator finally has a purpose. | extendedcrafting:singularity{Id:"extendedcrafting:cobblestone"} | | xp=10
+silly:rotten_flesh_singularity | Rotten Flesh Singularity | 20,000 rotten flesh. Mob farms, go. | extendedcrafting:singularity{Id:"extendedcrafting:rotten_flesh"} | | xp=10
+silly:infinity_singularity | Infinity Singularity | 64 Infinity Ingots, compressed. Peak wastefulness. | extendedcrafting:singularity{Id:"extendedcrafting:infinity"} | | xp=10
+-~ Creative items
+silly:creative_fluid_tank | Creative Fluid Tank | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | mekanism:creative_fluid_tank | | xp=50
+silly:creative_chemical_tank | Creative Chemical Tank | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | mekanism:creative_chemical_tank | | xp=50
+silly:creative_bin | Creative Bin | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | mekanism:creative_bin | | xp=50
+silly:the_everlasting_guilty_pool | The Everlasting Guilty Pool | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | botania:creative_pool | | xp=50
+silly:creative_mana_tablet | Creative Mana Tablet | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | botania:mana_tablet{creative:1b} | | xp=50
+silly:creative_capacitor | Creative Capacitor | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | draconicevolution:creative_capacitor | | xp=50
+silly:creative_power_source | Creative Power Source | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | draconicevolution:creative_op_capacitor | | xp=50
+silly:creative_energy_cell | Creative Energy Cell | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | ae2:creative_energy_cell | | xp=50
+silly:creative_energy_cube | Creative Energy Cube | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | mekanism:creative_energy_cube | | xp=50
+silly:creative_storage_upgrade | Creative Storage Upgrade | Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe). | storagedrawers:creative_storage_upgrade | | xp=50
+-~ Goals
+silly:self_aware_toaster | Self-Aware Toaster | It knows what you did to the Wither. Many, many times. // Made in: Advanced Table (5x5) // Needs: 6x Advanced Computer, 5x Advanced Monitor, 2x Loot Fabricator, 1x Self Aware Wither Data Model, 1x Self Aware Ender Dragon Data Model, 1x Self Aware Warden Data Model, 1x Simulation Chamber, 1x Self Aware Elder Guardian Data Model, 1x ME Bridge | kubejs:self_aware_toaster | | xp=25
+silly:encyclopedia_of_too_much | Encyclopedia of Too Much | Every enchantment, at levels nobody asked for. // Made in: Advanced Table (5x5) // Needs: 8x Echoing Sculkshelf, 5x Soul-Touched Sculkshelf, 4x Ender Book, 4x Enchanted Book (any enchant at level 64+), 3x Shelf of End-Fused Rectification, 1x Library of Alexandria | kubejs:encyclopedia_of_too_much | | xp=25
+silly:overdue_arcane_homework | Overdue Arcane Homework | The wixies ate the first draft. // Made in: Enchanting Apparatus, 10,000 source // Needs: 2x 256k ME Source Storage Cell, 2x Source Gem Block, 1x Archmage Spell Book, 1x Gliding, 1x Undying, 1x Enchanter's Shield, 1x Wilden Tribute | kubejs:arcane_homework | | xp=25
+silly:contract_signed_in_blood_yours | Contract Signed in Blood (Yours) | The fine print says you owe the altar forever. // Made in: Advanced Table (5x5) // Needs: 5x Reinforced Rune of Augmented Capacity, 5x Reinforced Acceleration Rune, 4x Ritual Diviner [Dusk], 3x Reinforced Rune of Capacity, 1x Greater Tartaric Gem, 1x Archmage's Blood Orb | kubejs:blood_contract | | xp=25
+silly:unnecessary_gun_permit | Unnecessary Gun Permit | Valid for one (1) minigun and all of your bad decisions. // Made in: Advanced Table (5x5) // Needs: 6x Ammo Box, 4x Diamond Ammo Storage, 4x Gun Smith Table, 1x MINIGUN (TACZ), 1x M107 (TACZ), 1x HM50B (TACZ), 1x M95 (TACZ), 1x AI_AWP (TACZ), 1x MRAD (TACZ) | kubejs:gun_permit | | xp=25
+silly:seed_of_regret | Seed of Regret | Grows nothing. Cost everything. // Made in: Elite Table (7x7) // Needs: 6x Insanium Gemstone Block, 5x Insanium Ingot Block, 5x Nether Star Crux, 1x Awakened Supremium Watering Can, 1x Awakened Machine Supremium Upgrade, 1x Neutronium Crux | kubejs:seed_of_regret | | xp=25
+silly:bee_union_membership_card | Bee Union Membership Card | Grants the right to negotiate with bees. They still say no. // Made in: Elite Table (7x7) // Needs: 4x Upgrade: Productivity Omega, 4x Beehive Stacker, 3x Centrifuge Heater, 2x Beehive Overclocker, 1x Modular Centrifuge, 1x Modular Beehive, 1x Beehive Upgrade Rack, 1x Upgrade: Speed II | kubejs:bee_union_card | | xp=25
+silly:licence_to_hoard | Licence to Hoard | Legally entitles you to keep all of it. Forever. // Made in: Elite Table (7x7) // Needs: 10x Rainbow Furnace, 9x Supreme Black Hole Unit, 7x Netherite Furnace, 5x Stack Upgrade Omega Tier, 5x Drawer Controller, 2x Rainbow Core, 1x The Final Opinium Core, 1x Stack Upgrade Omega Tier | kubejs:hoarding_license | | xp=25
+silly:very_powerful_battery_do_not_lick | Very Powerful Battery (Do Not Lick) | You licked it, did you not. // Made in: Elite Table (7x7) // Needs: 10x Energy Cell (Nitro), 8x Nitro Capacitor, 4x Gargantuan Flux Storage, 4x Reactor (Nitro), 3x Energizing Rod (Nitro), 2x Ultimate Flux Storage, 2x Solar Panel (Nitro) | kubejs:do_not_lick_battery | | xp=25
+silly:chaos_snack | Chaos Snack | Part of a balanced breakfast of pure entropy. // Made in: Elite Table (7x7) // Needs: 8x Stable Chaos Holder, 6x Chaotic Core, 6x Chaotic Energy Controller, 4x Unstable Chaos Holder, 4x Chaotic Shield Capacity Module, 4x Chaotic Harness, 1x Chaotic Large Shield Capacity Module | kubejs:chaos_snack | | xp=25
+silly:gregtech_tax_return_audited | GregTech Tax Return (Audited) | Itemized deduction: your sanity. // Made in: Elite Table (7x7) // Needs: 10x High Performance Computation Array (HPCA), 10x Energy Cluster, 5x Crystal Processor Mainframe, 4x Wetware Processor Mainframe, 3x Research Station, 2x Ultimate Battery, 2x UV Lapotronic Capacitor, 1x Network Switch, 1x Certificate of Not Being a Noob Anymore | kubejs:gregtech_tax_return | | xp=25
+silly:neutron_casserole | Neutron Casserole | Serves one. Weighs as much as a small moon. Place it, then right-click to eat. // Made in: Avaritia Extreme Crafting Table or Ultimate Table (9x9) // Needs: 10x Cosmic Meatballs, 9x Crystal Matrix Ingot, 9x Neutronium Gear, 8x Ultimate Stew, 7x Neutronium Block, 6x Neutronium Ingot, 2x Endless Cake, 2x Endest Pearl, 1x Densest Neutronium Compressor, 1x Infinity Catalyst, 1x Infinity Ingot | kubejs:neutron_casserole | | xp=25
+silly:bouquet_of_excessive_flower_power | Bouquet of Excessive Flower Power | Contains roughly a hundred mana pools worth of feelings. // Made in: Ultimate Table (9x9) // Needs: 8x Gaiasteel Block, 6x Block of Terrasteel, 4x Aureate Spark, 4x Floating Orechid, 4x Floating Shulk Me Not, 3x Livingwood Log, 1x Mazarine Spark, 1x Infinity Mana Catalyst, 1x Floating Loonium, 1x Block of Alfsteel | kubejs:flower_power_bouquet | | xp=25
+silly:black_hole_in_a_jar | Black Hole in a Jar | Do not open. Do not shake. Do not look. // Made in: Ultimate Table (9x9) // Needs: 10x SPS Casing, 10x Reactor Glass, 8x Infinite Induction Cell, 5x SPS Port, 5x Fusion Reactor Controller, 1x Black-Hole QIO Drive, 1x Singularity QIO Drive | kubejs:black_hole_in_a_jar | | xp=25
+silly:quantum_paperweight | Quantum Paperweight | Holds down exactly one piece of paper. In every timeline. // Made in: Ultimate Table (9x9) // Needs: 12x Quantum Data Entangler, 11x Vibrant Quartz Glass, 9x ME Quantum Ring, 5x 256M MEGA Storage Component, 5x 256M Quantum Computer Storage, 4x C-H716 Doll, 4x 256M ME Energy Storage Component, 4x ECO Computation Subsystem High-Energy Network Switch Module, 1x Long Quantum Core, 1x ECO - LE9 Storage Matrix (Quantum Omni) | kubejs:quantum_paperweight | | xp=25
+silly:the_golden_potato_of_mild_inconvenience | The Golden Potato of Mild Inconvenience | 1,000,000 potatoes went into this. Was it worth it? // Made in: Avaritia Neutron Compressor // Needs: 1,000,000x Potato | kubejs:golden_potato | | xp=25
+silly:certified_bucket_of_nothing | Certified Bucket of Nothing | Contains 0 mB of absolutely nothing. The empty slots are the point. // Made in: Ultimate Table (9x9) // Needs: 10x ME Infinity Cell, 9x 12800b3 Spatial Storage Cell, 7x Singularity, 4x Quantum Paperweight, 3x Spatial Anchor, 1x Creative Fluid Tank, 1x Creative Chemical Tank, 1x Void Singularity, 1x Creative Bin | kubejs:bucket_of_nothing | | xp=50 shape=hexagon size=1.5
+silly:monument_to_dirt | Monument to Dirt | Every magic mod, stacked on a mountain of dirt. Truly a work of art. // Made in: Ultimate Table (9x9) // Needs: 11x Dirt Singularity, 10x Cobblestone Singularity, 4x Block of Terrasteel, 1x Arcane Homework, 1x Blood Contract, 1x Flower Power Bouquet, 1x Seed Of Regret, 1x Encyclopedia Of Too Much, 1x The Everlasting Guilty Pool, 1x Gaia Spirit Ingot, 1x Creative Mana Tablet, 1x Alfsteel Ingot | kubejs:monument_to_dirt | | xp=50 shape=hexagon size=1.5
+silly:ingot_of_pure_overkill | Ingot of Pure Overkill | There was no reason to make this. // Made in: Avaritia Extreme Crafting Table or Ultimate Table (9x9) // Needs: 12x Infinity Ingot, 11x Neutronium Ingot, 5x Neutronium Gear, 4x Infinity Block, 2x Ultimate Singularity, 1x Black Hole In A Jar, 1x Gregtech Tax Return, 1x Chaos Snack, 1x Infinity Singularity, 1x Do Not Lick Battery, 1x Bucket Of Nothing, 1x Neutron Casserole, 1x Creative Power Source | kubejs:overkill_ingot | | xp=50 shape=hexagon size=1.5
+
+== The Last Quest | kubejs:trophy_of_wasted_time | You made it. Now go and show someone
+-- After everything
+trophy | Trophy of Wasted Time | Put it where visitors can see it. Tell them it was on sale. | kubejs:trophy_of_wasted_time | kubejs:gold_coin*24 | xp=100 shape=gear size=1.5
+outside | Go Outside | There is a sky there too. The draw distance is excellent. | check | minecraft:sunflower | shape=heart size=1.5 icon=minecraft:sunflower

@@ -1,0 +1,44 @@
+# Pi | Mystical Agriculture | mysticalagriculture:inferium_essence | #6fbf3a
+
+== Seeds of Everything | mysticalagriculture:inferium_essence | Grow iron. Water it. Harvest iron
+-- The first seed
+resources:ess | Magic Dirt Juice | Mine Inferium Ore or kill mobs for Inferium Essence. It is the base of everything here, so hoard it. | mysticalagriculture:inferium_essence*16 | minecraft:wheat_seeds*8 | shape=gear size=1.5
+resources:seeds | Seed Money | Craft Inferium Seeds from essence and wheat seeds. They grow more essence, which is a very good interest rate. | mysticalagriculture:inferium_seeds | mysticalagriculture:inferium_essence*8 | xp=2
+resources:shard | Digging for Prosperity | Mine Prosperity Ore deep underground. Shards make seed bases and crystals. | mysticalagriculture:prosperity_shard*4 | minecraft:wheat_seeds*4 | xp=2
+resources:base | Blank Seeds | Put 4 shards around wheat seeds. Every resource seed starts from this base, a humble seed with big dreams. | mysticalagriculture:prosperity_seed_base*2 | minecraft:gold_ingot*4 | xp=2
+resources:crystal | Crystal Combiner | Use it to combine essence into the next tier. It wears out after 1000 uses. | mysticalagriculture:infusion_crystal | mysticalagriculture:inferium_essence*16 | xp=3
+resources:altar | Raise the Altar | Put the altar in the middle and 8 pedestals around it. Start a craft with a Wand or redstone. | mysticalagriculture:infusion_altar ; mysticalagriculture:infusion_pedestal*8 | mysticalagriculture:infusion_pedestal ; choice:resources:altar_loot | xp=5 shape=hexagon size=1.5
+resources:ironseed | Iron Orchard | Infuse a seed base with iron and Tertium Essence on the altar. Your pickaxe can retire from iron duty. | mysticalagriculture:iron_seeds | mysticalagriculture:prosperity_seed_base | xp=3
+resources:diaseed | Diamond Garden | Infuse a seed base with diamonds and Supremium Essence. Yes, really, you are growing diamonds. | mysticalagriculture:diamond_seeds | minecraft:diamond*2 | xp=5
+-~ Faster fields
+resources:farmland | Fancy Dirt | Right-click farmland with essence. Resource crops give a second seed only on essence farmland. | mysticalagriculture:inferium_farmland*8 | minecraft:water_bucket | xp=2 optional
+resources:water | Splash Zone | Fill the can at a water source, then hold right-click on crops to speed them up. Your wrist is the engine. | mysticalagriculture:watering_can | minecraft:bone_meal*16 | optional
+resources:fert | Instant Crops | Bone meal does nothing on resource crops. This fertilizer grows them at once, for farmers who skip the waiting part. | mysticalagriculture:mystical_fertilizer*4 | minecraft:diamond | xp=2 optional
+resources:accel | Boost From Below | Put it below the farmland. It speeds up the first plant above it, and you can stack several. | mysticalagriculture:inferium_growth_accelerator*4 | mysticalagriculture:mystical_fertilizer*2 | xp=3 optional
+-- Hands off
+resources:frame | Frame Job | Craft the core of the Mystical machines, such as the reprocessor, harvester and soul extractor. | mysticalagriculture:machine_frame | minecraft:iron_ingot*8 | xp=2 optional
+resources:harvester | Robot Farmhand | The Harvester burns solid fuel, harvests grown crops and replants them. It never asks for a lunch break. | mysticalagriculture:harvester | minecraft:coal_block*8 | xp=4 optional
+-- Tiers
+resources:prud | Trade Up | Craft 4 lower essence with an Infusion Crystal in a crafting grid to get the next tier. | mysticalagriculture:prudentium_essence*32 | mysticalagriculture:prosperity_shard*8 | xp=3
+resources:tert | Third Tier's Charm | Make Tertium Essence for iron and many other metal seeds. | mysticalagriculture:tertium_essence*32 | mysticalagriculture:prudentium_essence*8 | xp=4
+resources:imp | Imperial Ambitions | Tier 4 essence unlocks seeds such as gold and blaze. | mysticalagriculture:imperium_essence*32 | mysticalagriculture:tertium_essence*8 | xp=6
+resources:sup | Supreme Juice | Supremium opens diamond seeds, the Master Crystal, Supremium gear and Awakening. It really does live up to the name. | mysticalagriculture:supremium_essence*32 | mysticalagriculture:imperium_essence*8 ; choice:resources:supremium_loot | xp=10 shape=diamond size=1.5
+resources:master | Forever Crystal | The Master Infusion Crystal never wears out. Finally, a lifetime warranty that means it. | mysticalagriculture:master_infusion_crystal | mysticalagriculture:supremium_essence*4 | xp=6
+
+== Souls and Awakening | mysticalagriculture:awakening_altar | Seeds that grow blazes, and what comes after Supremium
+-- Souls
+resources:soulstone | Soul Searching | Mine the big Soulstone veins in the Nether. Soulium Ore hides inside them. | dim:minecraft:the_nether ; mysticalagriculture:soulstone_cobble*16 | minecraft:golden_apple | xp=3
+resources:soulium | Soul Metal | Combine 2 Soulium Dust with a Prosperity Ingot. | mysticalagriculture:soulium_ingot*4 | mysticalagriculture:soulium_dust*4 | xp=4
+resources:dagger | Jar of Souls | Keep a Soul Jar in your inventory and kill mobs with the dagger to fill it with their souls. Like making jam, but spookier. | mysticalagriculture:soulium_dagger ; mysticalagriculture:soul_jar | mysticalagriculture:soul_jar | xp=4
+resources:mobseed | Blaze Garden | Fill 4 Soul Jars with blaze souls and infuse them on the altar to make Blaze Seeds. Mob drops now grow on farmland, and the crops never shoot back. | mysticalagriculture:blaze_seeds | mysticalagriculture:soul_jar | xp=6
+-- Armor
+resources:supgear | Supreme Style | Upgrade Imperium armor. Each essence armor piece takes augments. | mysticalagriculture:supremium_chestplate | mysticalagriculture:unattuned_augment | xp=8 optional
+resources:flight | Take Off | Put the augment into a Supremium chestplate at the Tinkering Table and you can fly. Do not take the chestplate off in mid-air. | mysticalagriculture:tinkering_table ; mysticalagriculture:flight_augment | mysticalagriculture:supremium_essence*8 | xp=10 optional
+-- Awakened
+resources:cognizant | Smart Dust | Kill the Wither with a Mystical essence weapon that has Mystical Enlightenment. It drops Cognizant Dust. | kill:minecraft:wither ; mysticalagriculture:cognizant_dust*4 | minecraft:wither_skeleton_skull*2 | xp=12
+resources:elements | Elemental Gardening | Craft the four Agglomeratios, make their seeds and grow all four essences for the Awakening Altar. Weather now comes in crop form. | mysticalagriculture:air_essence*40 ; mysticalagriculture:earth_essence*40 ; mysticalagriculture:water_essence*40 ; mysticalagriculture:fire_essence*40 | mysticalagriculture:mystical_fertilizer*8 | xp=8
+resources:awaken | Wake the Altar | 4 pedestals take the items and 4 Essence Vessels take the elements. It makes the best Mystical gear. | mysticalagriculture:awakening_altar ; mysticalagriculture:awakening_pedestal*4 ; mysticalagriculture:essence_vessel*4 | mysticalagriculture:supremium_essence*8 | xp=8 shape=gear size=1.5
+resources:awkess | Fully Awake | Awaken a Supremium Block with Cognizant Dust and the elements, then uncraft it. No coffee involved. | mysticalagriculture:awakened_supremium_essence*9 | mysticalagriculture:prosperity_ingot*8 ; choice:resources:awakened_loot | xp=15 shape=diamond size=1.5
+-- Past the top
+resources:ins | Beyond Supreme | 4 Supremium Essence and a crystal make one Insanium Essence, the Agradditions tier above Supremium. At least the name is honest. | mysticalagradditions:insanium_essence*16 | mysticalagradditions:insanium_farmland*4 | xp=12 shape=hexagon size=1.5
+resources:crux | Star Crop | Tier 6 crops grow only with their crux block under the farmland. Start with Nether Stars and enjoy farming boss loot. | mysticalagradditions:nether_star_crux ; mysticalagriculture:nether_star_seeds | mysticalagradditions:insanium_essence*8 | xp=20 shape=octagon size=1.5

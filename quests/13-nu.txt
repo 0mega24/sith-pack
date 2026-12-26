@@ -1,0 +1,70 @@
+# Nu | Botania | botania:mana_pool | #6fd07a
+
+== Petals and Mana | botania:mana_pool | Flowers that do the work
+-- First flowers
+botania:lexicon | Read the Leaves | The Lexica Botania is your guide to all of it, so put it in your Akashic Tome. Yes, there will be reading. | botania:lexicon | minecraft:bone_meal*16
+botania:petals | Petal Pusher | Pick Mystical Flowers and craft them into petals, starting with the white ones. Mother Nature will get over it. | botania:white_petal*4 | botania:fertilizer*8
+botania:apothecary | Flower Soup | Fill the Petal Apothecary with water, throw in petals, then throw in seeds to finish the flower. Do not drink the broth. | botania:apothecary_default | minecraft:wheat_seeds*16 | xp=2
+botania:daisy | Pure Daisy | Plant it, surround it with stone and logs, and give it a minute to make livingrock and livingwood. Flowers doing masonry. Nature is healing. | botania:pure_daisy | minecraft:oak_log*16 | xp=2 shape=hexagon size=1.5
+botania:wand | Stick with It | The Wand of the Forest reads mana, binds flowers and turns spreaders. Keep it on your hotbar. | botania:twig_wand | botania:white_petal*8 | optional
+botania:livingwood | Knock on Livingwood | Put logs in the eight blocks around the Pure Daisy. They come out alive, which raises questions. | botania:livingwood_log*8 | minecraft:copper_ingot*8
+botania:livingrock | Rock Alive | Put plain stone next to a Pure Daisy and wait for livingrock. It is the liveliest rock you will meet. | botania:livingrock*16 | minecraft:stone*32
+-- Mana
+botania:endo | Burn Baby Bloom | The Endoflame burns dropped fuel into mana, and in this pack it takes the fuel at once. Table manners were never on offer. | botania:endoflame | minecraft:coal*32 | xp=2
+botania:spreader | Spread the Love | The Mana Spreader fires mana in bursts. Sneak right-click it with the Wand of the Forest to aim it, because it will not guess. | botania:mana_spreader | minecraft:charcoal*32 | xp=2
+botania:pool | Pool Party | The Mana Pool stores mana from spreaders, and items dropped in get infused. Pools here hold far more than normal, so no swimsuit is big enough. | botania:mana_pool | choice:botania:first_mana | xp=5 shape=gear size=1.5
+botania:spark | Bright Sparks | Put one spark on a pool and one on the plate, and mana flows between them very fast. Faster than a spreader will ever admit. | botania:spark*2 | botania:spark*2 | xp=3
+-~ Dip it in the pool
+botania:manasteel | Steel Yourself | Throw iron ingots into a filled pool to make Manasteel, the base metal of Botania. It is iron after a spa day. | botania:manasteel_ingot*8 | minecraft:iron_ingot*16 | xp=3
+botania:powder | Magic Dust | Infuse gunpowder, redstone, glowstone dust or sugar into Mana Powder. The element runes need it. | botania:mana_powder*8 | minecraft:redstone*32 | xp=2
+botania:pearl | Shiny Upgrades | Infuse an ender pearl and a diamond in the pool. Both come out bluer and more expensive. | botania:mana_pearl*2 ; botania:mana_diamond*2 | minecraft:diamond*2 | xp=3
+botania:tablet | Mana to Go | The Mana Tablet carries mana, and tools and rings drain it from your inventory. It is a battery that never asks for a cable. | botania:mana_tablet | botania:mana_pearl*2 | xp=2 optional
+-~ Useful flowers
+botania:hydro | Thirsty Flower | Hydroangeas drink the water around them for passive mana. They wither after a few days, so plan on replacements. | botania:hydroangeas | minecraft:water_bucket | xp=2 optional
+botania:thermalily | Hot Flower | The Thermalily is a strong lava generator, and here it does not drink lava while it cools down. Keep the lava where it cannot reach you. | botania:thermalily | minecraft:lava_bucket | xp=4 optional
+botania:hopper | Tidy Petals | The Hopperhock is a functional flower that sucks dropped items into a chest next to it. Finally, a roommate who cleans. | botania:hopperhock | botania:open_crate*2 | xp=3 optional
+botania:orechid | Mine Your Garden | The Orechid turns nearby stone into ores for mana. Your pickaxe may feel replaced. | botania:orechid | minecraft:stone*64 | xp=6
+
+== Runes and Terrasteel | botania:rune_mana | Four elements, four seasons, seven sins
+-- Runes
+botania:runic | Altar Ego | Throw the ingredients on the Runic Altar and aim a spreader at it. Then add livingrock and tap it with the wand. | botania:runic_altar | botania:mana_powder*8 | xp=5 shape=hexagon size=1.5
+botania:elements | Elementary Runes | Make the runes of water, fire, earth and air. The altar returns any runes used as ingredients, a rare example of honest magic. | botania:rune_water ; botania:rune_fire ; botania:rune_earth ; botania:rune_air | botania:manasteel_ingot*5 | xp=6
+botania:manarune | Rune of Mana | Put five manasteel ingots and a mana pearl on the altar. It sits outside the usual rune family, like a favourite cousin. | botania:rune_mana | botania:mana_pearl*2 | xp=4
+botania:seasons | Season Tickets | Make the four season runes, the tier 2 set. Each one needs two element runes. | botania:rune_spring ; botania:rune_summer ; botania:rune_autumn ; botania:rune_winter | botania:rune_water*2 | xp=6
+botania:sins | Sinfully Useful | Craft Greed and Pride, two of the tier 3 runes. They feed the Orechid and the machines, so virtue can wait. | botania:rune_greed ; botania:rune_pride | botania:mana_diamond*4 | xp=6
+-- Terrasteel
+botania:terraplate | Checkmate Plate | Put the Terrestrial Agglomeration Plate on a 3x3 checkerboard of livingrock and lapis blocks. Chess skills not required. | botania:terra_plate | botania:mana_diamond*2 | xp=6
+botania:terrasteel | Terra Firma | Drop manasteel, a mana pearl and a mana diamond on the plate, then feed it lots of mana with sparks. Do not pick the items back up, or the mana is lost. | botania:terrasteel_ingot | choice:botania:terra | xp=10 shape=diamond size=1.5
+botania:terratools | Shatter Expectations | The Terra Shatterer breaks a bigger area the more mana you give it. Mind what is standing next to your target. | botania:terra_pick | botania:mana_tablet | xp=5 optional
+-~ A talking warehouse
+botania:corporea | Ask and Receive | Corporea is a mana item network, so type a request in chat next to a Corporea Index. Say please if you like. | botania:corporea_spark*4 ; botania:corporea_index | botania:corporea_spark*4 | xp=6 optional
+
+== Alfheim and Gaia | botania:gaia_ingot | Trade with elves, then argue with a goddess
+-- Elven trade
+botania:portal | Elf Express | Build the livingwood gateway with two Natura Pylons, each above a mana pool. Check the Lexica for the shape, then wand the core. | botania:alfheim_portal ; botania:natura_pylon*2 | minecraft:ender_pearl*8 | xp=7
+botania:elementium | Fair Trade | Trade two manasteel ingots through the portal for one elementium ingot. The elves call this a bargain. | botania:elementium_ingot*4 | botania:manasteel_ingot*8 | xp=5
+botania:pixie | Fairy Currency | Trade mana pearls through the portal for pixie dust. No pixies were consulted. | botania:pixie_dust*4 | botania:mana_pearl*4 | xp=4
+botania:dragonstone | Dragon Free | Trade mana diamonds through the portal for dragonstone. Disappointingly, no dragon is involved. | botania:dragonstone*4 | botania:mana_diamond*4 | xp=4
+botania:dreamwood | Dream Big | Trade livingwood through the portal for dreamwood. The elven spreader is made from it. | botania:dreamwood*8 ; botania:elven_spreader | botania:livingwood_log*16 | xp=4 optional
+-- Gaia
+botania:gaia_pylon | Pylon the Pressure | Place four Gaia Pylons around an active beacon to build the ritual of Gaia. It looks festive until something shows up. | botania:gaia_pylon*4 ; minecraft:beacon | minecraft:golden_apple*4 | xp=7
+botania:gaia_fight | Mother of Battles | Sneak right-click the beacon with a terrasteel ingot to start the boss fight. Bring elementium armor, because the beacon effect is disabled. | kill:botania:doppleganger | choice:botania:gaia | xp=15 shape=octagon size=1.5
+botania:gaia | Bottled Goddess | Craft four Gaia Spirits around a terrasteel ingot. She is not getting those back. | botania:gaia_ingot | botania:terrasteel_ingot*2 | xp=10 shape=diamond size=1.5
+botania:tiara | Fly Royal | The Flügel Tiara gives flight that runs on mana and is made with Gaia Spirits, feathers and ender air bottles. It overloads after about thirty seconds nonstop, so land first. | botania:flight_tiara | botania:mana_tablet | xp=10 shape=heart size=1.5
+-- Visit the elves
+botania:asgard | Viking Credentials | The Rune of Asgard is a tier 4 rune of the nine worlds. It needs netherite and the Rod of the Bifrost. | mythicbotany:asgard_rune | minecraft:netherite_scrap*2 | xp=7
+botania:infuser | Super Plate | The Mana Infuser is the upgraded plate and needs its own platform. Check the Lexica before you start stacking blocks. | mythicbotany:mana_infuser | botania:elementium_ingot*8 | xp=8
+botania:alfsteel | Elf Metal | Infuse elementium, dragonstone and pixie dust with a huge amount of mana. Your pools will notice. | mythicbotany:alfsteel_ingot | choice:botania:alf | xp=10 shape=diamond size=1.5
+botania:gaiasteel | Goddess Alloy | Infuse dragonstone, pixie dust and a Gaia Spirit Ingot to make Gaiasteel from Botanic Additions. | botanicadds:gaiasteel_ingot | botania:life_essence*4 | xp=12 optional
+botania:mimir | Drink and Know | Fill the Gjallarhorn at a Branch of Yggdrasil and drink it to understand rune rituals. Study has never been this easy. | adv:mythicbotany:mythicbotany/mimir | mythicbotany:rune_holder*8 | xp=7
+botania:kvasir | Mead Me There | A rune ritual makes Kvasir's blood and costs a wandering trader. Mix the blood with honey, and try not to think about it. | mythicbotany:kvasir_mead | minecraft:honey_bottle*4 | xp=10
+botania:alfheim | Elf Visit | Drink the mead, then step into your Elven Gateway. Watch for witches and illusioners after dark. | dim:mythicbotany:alfheim | choice:botania:alf | xp=15 shape=gear size=1.5
+botania:elf_house | Elvish House Call | Find a house of the elves in Alfheim. Wipe your boots. | structure:mythicbotany:elven_house | mythicbotany:dream_cherry*8 | xp=6 optional
+
+== Machines in Bloom | botanicalmachinery:mechanical_mana_pool | The same magic, with an inventory
+-- Botanical Machinery
+botania:mech_daisy | Daisy Machine | The Mechanical Daisy is a machine Pure Daisy, built from a floating Pure Daisy and a Greater Band of Aura. The romance is gone, the livingrock remains. | botanicalmachinery:mechanical_daisy | botania:livingrock*32 | xp=5 optional
+botania:mech_pool | Automatic Dip | The Mechanical Mana Pool infuses whole stacks without any item throwing. | botanicalmachinery:mechanical_mana_pool | botania:manasteel_ingot*16 | xp=7 optional
+botania:mech_runic | Rune Factory | The Mechanical Runic Altar crafts runes by itself from its input slots. Your throwing arm can retire. | botanicalmachinery:mechanical_runic_altar | botania:rune_mana | xp=6 optional
+botania:factory | Terra Assembly Line | The Industrial Agglomeration Factory makes terrasteel without the checkerboard. Chess is cancelled. | botanicalmachinery:industrial_agglomeration_factory | botania:mana_pearl*8 | xp=8 optional
+botania:extra | Extra Extra | The Base Mana Pool starts the upgrade line of faster and bigger machines. Moderation was never the plan. | botanicalextramachinery:base_mana_pool | botania:terrasteel_ingot*2 | xp=9 optional

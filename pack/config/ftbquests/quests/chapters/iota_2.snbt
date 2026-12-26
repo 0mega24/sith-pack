@@ -1,0 +1,396 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "iota_2"
+	group: "773F0C28C140F185"
+	icon: {
+		Count: 1b
+		id: "computercraft:turtle_normal"
+	}
+	id: "75199C53B3240F38"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/iota_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4C7C5B89AF063CD4"
+			title: "Hello World"
+			x: 1.922d
+			y: 4.75d
+			description: [
+				"Right-click it and type help. Programs are written in Lua, and disks carry them."
+			]
+			rewards: [
+				{
+					id: "14FC43FEC324D26E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "644C58539BD84756"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "34CA8A40F977B4EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3D00AE6AACA03157"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:computer_normal"
+					}
+				}
+				{
+					id: "62CC541043FD0C3E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:disk_drive"
+					}
+				}
+				{
+					id: "77D16F66DD163CD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:disk"
+					}
+				}
+			]
+		}
+		{
+			id: "3B76DB58FB2A42C1"
+			title: "The Big Screen"
+			x: 4.522d
+			y: 4.75d
+			description: [
+				"Join advanced monitors into one big color screen."
+			]
+			dependencies: [
+				"4C7C5B89AF063CD4"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "2A33823D12488F78"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "43BE46DB4CD1A398"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:speaker"
+					}
+				}
+				{
+					id: "18A622C0E0C02173"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0C7549AB462CDA2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:monitor_advanced"
+					}
+					count: 4L
+				}
+				{
+					id: "50E6FB27852A1ECE"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "computercraft:monitor_advanced"
+				}
+			]
+		}
+		{
+			id: "48C80F7EC9FCA1ED"
+			title: "Dial Up"
+			x: 7.122d
+			y: 4.75d
+			description: [
+				"Right-click a wired modem to connect a block, or go wireless and skip the cable."
+			]
+			dependencies: [
+				"3B76DB58FB2A42C1"
+			]
+			rewards: [
+				{
+					id: "2DB4238EFCB38391"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "46AD7DEB9EEA9A9B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:computer_advanced"
+					}
+				}
+				{
+					id: "73D7E837FBA53740"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1F360E99D3EE1B86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:wired_modem_full"
+					}
+					count: 2L
+				}
+				{
+					id: "740B4E5486E84D18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:cable"
+					}
+					count: 8L
+				}
+				{
+					id: "761714D788B8F479"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:wireless_modem_normal"
+					}
+				}
+			]
+		}
+		{
+			id: "32D95CECDD7B073E"
+			title: "Turtle Power"
+			x: 9.723d
+			y: 4.75d
+			description: [
+				"Give this robot fuel and a program, and it moves, digs and places."
+			]
+			dependencies: [
+				"48C80F7EC9FCA1ED"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "56478FDA9F820CAB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5F06B8DAABF9881A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_pickaxe"
+					}
+				}
+				{
+					id: "75E6D970FBDF1605"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "12059AC247528844"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "599DB12715FA667A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:turtle_normal"
+					}
+				}
+			]
+		}
+		{
+			id: "1CBA5C429FD176E5"
+			title: "Sixth Sense"
+			x: 15.223d
+			y: 4.75d
+			description: [
+				"Advanced Peripherals lets your code read chat, find players and sense the world."
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6DF09D067E9A8530"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "66AE7BB21E7A6B98"
+					type: "choice"
+					table_id: 648988210068620307L
+				}
+				{
+					id: "2092966B00271AC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "1FAA477B7393D5EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "55326EF3F61BF191"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:peripheral_casing"
+					}
+					count: 3L
+				}
+				{
+					id: "60E05DE85EBA79A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:chat_box"
+					}
+				}
+				{
+					id: "1DB1AFE59C6C0EA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:player_detector"
+					}
+				}
+				{
+					id: "69092556EDACCFC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:environment_detector"
+					}
+				}
+			]
+		}
+		{
+			id: "5BA8431C6B8213D0"
+			title: "Bridge The Gap"
+			x: 17.823d
+			y: 4.75d
+			description: [
+				"Your code can now see and order from your AE2 network."
+			]
+			dependencies: [
+				"1CBA5C429FD176E5"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "28CF5C4BCD9A2F6A"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "566AC130DCC57A21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:monitor_advanced"
+					}
+					count: 8
+				}
+				{
+					id: "63735AA50AB2E1D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "6495AD5133EDC5D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62691705738C9AFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:me_bridge"
+					}
+				}
+			]
+		}
+	]
+	title: "Hello, Turtle"
+}

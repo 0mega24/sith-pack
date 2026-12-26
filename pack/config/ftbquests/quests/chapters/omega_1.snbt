@@ -1,0 +1,955 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "omega_1"
+	group: "5354B9603C2E7036"
+	icon: {
+		Count: 1b
+		id: "avaritia:infinity_ingot"
+	}
+	id: "12C9F9406B15FABC"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/omega_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6F418503A828C45D"
+			title: "Diamond Weave"
+			x: 1.175d
+			y: 4.75d
+			description: [
+				"Put diamonds around netherite scrap. This starts Re-Avaritia."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "430887C2C089642B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6E20A0571CB0158A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+				{
+					id: "49EA0E015F75FBC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6D648A8B80930DCC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2FEB5B2420A57C34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:diamond_lattice"
+					}
+					count: 9L
+				}
+			]
+		}
+		{
+			id: "1B2F46887DC54384"
+			title: "Matrix Math"
+			x: 2.825d
+			y: 4.75d
+			description: [
+				"Combine lattices and Nether Stars. Almost every Avaritia machine needs Crystal Matrix ingots."
+			]
+			dependencies: [
+				"6F418503A828C45D"
+			]
+			rewards: [
+				{
+					id: "4CEA836A521C745E"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2E7D32E4214921A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+					count: 2
+				}
+				{
+					id: "51082672BD969855"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "610B405C5F05ACC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20C8DB0BE15691C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:crystal_matrix_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4058001806D7D7C8"
+			title: "Neutron Net"
+			x: 4.475d
+			y: 4.75d
+			description: [
+				"The Neutron Collector slowly collects Piles of Neutrons. Build several, because one gets lonely."
+			]
+			dependencies: [
+				"1B2F46887DC54384"
+			]
+			rewards: [
+				{
+					id: "30FDF1160C60E4D3"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "142C9BF237E8A5AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz_block"
+					}
+					count: 16
+				}
+				{
+					id: "34E956EC39AA091F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 16
+				}
+				{
+					id: "71A1B7E2508CB0DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "0DE76EE2F3BADD77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "237F41015FAEF4EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4F54FB05C6E9379A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_collector"
+					}
+				}
+			]
+		}
+		{
+			id: "0411EED8BCDA63E3"
+			title: "Heavy Metal"
+			x: 4.475d
+			y: 6.35d
+			description: [
+				"9 piles make a nugget and 9 nuggets make an ingot. That is 81 piles each, in case you wondered."
+			]
+			dependencies: [
+				"4058001806D7D7C8"
+			]
+			rewards: [
+				{
+					id: "2485977D08DBFAD0"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "33FFA54277D89004"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_nugget"
+					}
+					count: 4
+				}
+				{
+					id: "476E4F55E0F6ADB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "4A90C726B5EACC8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2526973DFBAE7C02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E91C6A6CFFF133B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2424F88A39F80F32"
+			title: "Rock Bottom"
+			x: 2.825d
+			y: 6.35d
+			description: [
+				"The Neutron Compressor crushes huge amounts. 10,000 deepslate become the bedrock that the catalyst needs."
+			]
+			dependencies: [
+				"0411EED8BCDA63E3"
+			]
+			rewards: [
+				{
+					id: "51E4759B9E2B21AA"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "6D33F2F33E4A7607"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:deepslate"
+					}
+					count: 64
+				}
+				{
+					id: "1FB97E7A18159D4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "684E3D046A51D181"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2CF558E9AD61A1C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F94EFFC1842724C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_compressor"
+					}
+				}
+				{
+					id: "379C48CDB78F94B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bedrock"
+					}
+				}
+			]
+		}
+		{
+			id: "6A93E6F2109EBC17"
+			title: "Cosmic Dinner"
+			x: 7.455d
+			y: 4.75d
+			description: [
+				"Meatballs take every meat and fish, and the stew takes every fruit and vegetable. Check EMI before you go grocery shopping."
+			]
+			rewards: [
+				{
+					id: "739B447BFB39273F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "09358724BE044A91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 16
+				}
+				{
+					id: "3E91402683B9206C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "7793B291B56E4D76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "76188C5C4DCA4C3D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "11348FD6B6F1AD28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:cosmic_meatballs"
+					}
+				}
+				{
+					id: "246D251CAF1E5746"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:ultimate_stew"
+					}
+				}
+			]
+		}
+		{
+			id: "5534D1B2B32FACEE"
+			title: "The Endest"
+			x: 9.565d
+			y: 4.75d
+			description: [
+				"You need the Endest Pearl and also a Record Fragment, made from a music disc and neutron piles. Yes, Endest is a word now."
+			]
+			dependencies: [
+				"6A93E6F2109EBC17"
+			]
+			rewards: [
+				{
+					id: "37C145A452B25702"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1814E51D236CDFA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 16
+				}
+				{
+					id: "1498B9EDA67F353B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+				}
+				{
+					id: "05BB3F101E3C53F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "14842BB036A7DCD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "669A72DC907A386B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0013F809CAB4D09A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:endest_pearl"
+					}
+				}
+				{
+					id: "6D193CAB73DE7F84"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:record_fragment"
+					}
+				}
+			]
+		}
+		{
+			id: "0743A9FB5932FE3B"
+			title: "Infinity Shopping List"
+			x: 9.565d
+			y: 6.35d
+			description: [
+				"Combine bedrock, matrix, neutronium, both dishes, the pearl and the record fragment. Check your pockets twice."
+			]
+			dependencies: [
+				"5534D1B2B32FACEE"
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "785BB20CD4F88A2D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "75FD800134129319"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "310148B7600B2DA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 20
+				}
+				{
+					id: "36ABD5A16F7FF7E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "76AD90B089D17C6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "30AA6BF47D5C453B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_catalyst"
+					}
+				}
+			]
+		}
+		{
+			id: "7D22DB6D2436C92B"
+			title: "Infinity Forge"
+			x: 12.545d
+			y: 4.75d
+			description: [
+				"The final metal is made on a 9x9 table from catalysts, neutronium and Crystal Matrix."
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7B78DE66F7112124"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "6732FD8C083EE279"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_gear"
+					}
+					count: 2
+				}
+				{
+					id: "46A99D97B215CDC2"
+					type: "choice"
+					table_id: 8641965546073814910L
+				}
+				{
+					id: "6C7DA2825009546F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "60B6F9B4642C2CB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "545F65FAF25E1484"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "70DA543D69664627"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "2BCAAEBE343A914A"
+			title: "Cosmic Overkill"
+			x: 14.195d
+			y: 4.75d
+			description: [
+				"The Sword of the Cosmos kills almost anything in one hit. Maybe warn your friends."
+			]
+			dependencies: [
+				"7D22DB6D2436C92B"
+			]
+			shape: "heart"
+			size: 1.5d
+			rewards: [
+				{
+					id: "279973BA65802707"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "3418AE68B640366E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:cosmic_meatballs"
+					}
+					count: 4
+				}
+				{
+					id: "03AEB208451089A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "78A9FFC2CE8A8926"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "11469D796FBB8665"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3A566DB37D2BC6B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "78CAC0ABFB6CB49D"
+			title: "Infinite Wardrobe"
+			x: 14.195d
+			y: 6.35d
+			description: [
+				"Start with the chestplate. It takes many ingots, so keep those collectors busy."
+			]
+			dependencies: [
+				"2BCAAEBE343A914A"
+			]
+			shape: "heart"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1A48D36C43ED19EE"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "64DEF403F94175C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:ultimate_stew"
+					}
+					count: 4
+				}
+				{
+					id: "1B9CEB5A6398AD32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "31D8D6ED7DB3DDCB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1292BC7A35AB931C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7217A33354D1AD2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "365D5F0539EF1852"
+			title: "Atomic Infusion"
+			x: 17.253d
+			y: 4.75d
+			description: [
+				"Infuse reinforced alloy with refined obsidian dust."
+			]
+			rewards: [
+				{
+					id: "5C434B2167E400BC"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7D42EE8C826DF282"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:dust_refined_obsidian"
+					}
+					count: 8
+				}
+				{
+					id: "5E0E00D55BEF9A90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1F339FA99AC92D87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "49CD7B3C01E7929C"
+			title: "Peak Circuitry"
+			x: 19.518d
+			y: 4.75d
+			description: [
+				"Combine elite circuits with atomic alloy."
+			]
+			rewards: [
+				{
+					id: "6D8943E6AA2BA43E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "68134A8D98AB4244"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 4
+				}
+				{
+					id: "47520E2E9A0847C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "2EBD1881374A8067"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3ADA51C10A7D880E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ultimate_control_circuit"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "03A41BAF52D46883"
+			title: "Giant Battery"
+			x: 17.253d
+			y: 6.35d
+			description: [
+				"The Energy Core is Draconic's giant multiblock battery. Add 4 stabilizers around it and pylons for power in and out."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "69B869F45B44D770"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "6D6ECBD08866DC41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_block"
+					}
+					count: 4
+				}
+				{
+					id: "78350DAB1D87A568"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "7666DAB90D6F1357"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "63D2454EDE5B5F8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1A7F7EEA4D5B9AE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:energy_core"
+					}
+				}
+				{
+					id: "748963E6EE4D509B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:energy_core_stabilizer"
+					}
+					count: 4L
+				}
+				{
+					id: "273A1911D0D81FEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:energy_pylon"
+					}
+					count: 2L
+				}
+			]
+		}
+	]
+	title: "Infinity"
+}

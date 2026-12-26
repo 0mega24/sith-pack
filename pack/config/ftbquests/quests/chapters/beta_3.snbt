@@ -1,0 +1,247 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "beta_3"
+	group: "7AB30ED7AD5F26E5"
+	icon: {
+		Count: 1b
+		id: "sithcompanion:party_cannon"
+	}
+	id: "22C77FE1C202EBA2"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/beta_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "30EBB31F71FD172B"
+			title: "Experience Fountain"
+			x: 5.3d
+			y: 4.75d
+			description: [
+				"Drop loot in it and it becomes levels. Crouch and click to put your own levels in, safe from every fall."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "188B23E1B0DCEB11"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1D9FF3C880C07D6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "468DFE608A68FD82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4D5D276DFCBFE358"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:experience_fountain"
+					}
+				}
+			]
+		}
+		{
+			id: "4249B99F35B6BB53"
+			title: "Party Cannon"
+			x: 7.9d
+			y: 4.75d
+			description: [
+				"Fill it with eggs, snowballs or fireworks. It throws them across the garden."
+			]
+			rewards: [
+				{
+					id: "45C2E010BD064592"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0431D3722D38A101"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 16
+				}
+				{
+					id: "4C4460F46F48E0DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5A42E3F7EB1A5532"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:party_cannon"
+					}
+				}
+			]
+		}
+		{
+			id: "02B13D249EE763BA"
+			title: "Fortune Cookie"
+			x: 10.5d
+			y: 4.75d
+			description: [
+				"One cookie, one very true sentence."
+			]
+			rewards: [
+				{
+					id: "3131C93D16EC3CBC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6DEAE0C07A7DDF13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 8
+				}
+				{
+					id: "72DA9470091FE49A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7A7A64F8A2443477"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:fortune_cookie"
+					}
+				}
+			]
+		}
+		{
+			id: "4BA2F38AEF97ACE6"
+			title: "Oops Button"
+			x: 13.1d
+			y: 4.75d
+			description: [
+				"It undoes the last thing you broke or placed, for thirty seconds."
+			]
+			rewards: [
+				{
+					id: "7A1C9C1C38753509"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "015E8E3DD0701197"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "0292072D0A5AFD65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3832E0AEB4E9471A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:oops_button"
+					}
+				}
+			]
+		}
+		{
+			id: "6FD7365367B39C4D"
+			title: "Front Door Key"
+			x: 15.7d
+			y: 4.75d
+			description: [
+				"It opens nothing. It is proof that you live here, and one silly goal wants it."
+			]
+			rewards: [
+				{
+					id: "4034EA89AA2219E9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0EEAFB6650972380"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "0223251EF961DB4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "113BB9F96A236DD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:front_door_key"
+					}
+				}
+			]
+		}
+	]
+	title: "Small Joys"
+}

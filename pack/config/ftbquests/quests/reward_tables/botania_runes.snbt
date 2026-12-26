@@ -1,12 +1,35 @@
 {
 	id: "09DB8CF6FD805BE5"
 	loot_size: 1
-	order_index: 46
+	order_index: 14
 	rewards: [
-		{ item: "botania:rune_mana" }
-		{ count: 12, item: "botania:manasteel_ingot" }
-		{ count: 4, item: "botania:mana_diamond" }
-		{ count: 6, item: "botania:mana_pearl" }
+		{
+			item: {
+				Count: 1b
+				id: "botania:rune_mana"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "botania:manasteel_ingot"
+			}
+			count: 12
+		}
+		{
+			item: {
+				Count: 1b
+				id: "botania:mana_diamond"
+			}
+			count: 4
+		}
+		{
+			item: {
+				Count: 1b
+				id: "botania:mana_pearl"
+			}
+			count: 6
+		}
 	]
 	title: "Runes"
 }

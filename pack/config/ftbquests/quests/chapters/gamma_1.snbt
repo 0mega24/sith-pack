@@ -1,0 +1,339 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "gamma_1"
+	group: "565C076B63C6F30D"
+	icon: {
+		Count: 1b
+		id: "botanypots:terracotta_hopper_botany_pot"
+	}
+	id: "6553FE8B7D2E0B2C"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/gamma_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2583A1CDEED23F45"
+			title: "Pot Luck"
+			x: 1.505d
+			y: 4.75d
+			description: [
+				"Put soil and a seed in a Botany Pot. It grows without any farmland or water."
+			]
+			rewards: [
+				{
+					id: "37B7D6B4763DAC0A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "37D525384D252CDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "5E2EFC0CD2CB62E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "65CF3B663E1A66AC"
+					type: "advancement"
+					advancement: "botanypots:husbandry/get_basic_pot"
+				}
+			]
+		}
+		{
+			id: "5829C727D1E11628"
+			title: "Lazy Farming"
+			x: 3.815d
+			y: 4.75d
+			description: [
+				"Put a seed and soil in a Hopper Botany Pot above a chest. It grows and drops the harvest into the chest, no hands needed."
+			]
+			dependencies: [
+				"2583A1CDEED23F45"
+			]
+			rewards: [
+				{
+					id: "298DBFD320A3C182"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "39926900F405E356"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 4
+				}
+				{
+					id: "06B7B21319FA0A3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "717E2F0B8F0B6043"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanypots:terracotta_hopper_botany_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "01BFB37D1E178D02"
+			title: "Pot Upgrade"
+			x: 6.125d
+			y: 4.75d
+			description: [
+				"The Elite pot grows twice as fast and gives twice the drops."
+			]
+			dependencies: [
+				"5829C727D1E11628"
+			]
+			rewards: [
+				{
+					id: "691878824DB15839"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "40C7097700544504"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 2
+				}
+				{
+					id: "4D263F4F2986170F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3C823B0B28B19516"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanypotstiers:elite_terracotta_botany_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "36E8E1990461299D"
+			title: "Overachieving Pot"
+			x: 8.435d
+			y: 4.75d
+			description: [
+				"The Ultra pot is six times faster with six times the drops. It costs a Nether Star, and it knows its worth."
+			]
+			dependencies: [
+				"01BFB37D1E178D02"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "308A451AFD284BC3"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "3A696587A3BF6498"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_block"
+					}
+				}
+				{
+					id: "425C068F62A5AD09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3F4463DF44E9E445"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "409900C197E907D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanypotstiers:ultra_terracotta_botany_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "0E7BE2AEFF643407"
+			title: "Hands-Free Farming"
+			x: 14.37d
+			y: 4.75d
+			description: [
+				"Use the Harvester for crops, the Forester for trees and the Collector for the drops."
+			]
+			rewards: [
+				{
+					id: "78DFF91A2BE4CEB1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6416C31B476936EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4
+				}
+				{
+					id: "0F107592AB220912"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "19A7BECBFBC8BE0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47BF64E122B1C8CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:harvester"
+					}
+				}
+				{
+					id: "7816729765F342AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:forester"
+					}
+				}
+				{
+					id: "78E6EFCE7F2DD07C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:collector"
+					}
+				}
+			]
+		}
+		{
+			id: "307394045DD39369"
+			title: "Green Thumb"
+			x: 16.97d
+			y: 4.75d
+			description: [
+				"The Sower plants and the Gatherer harvests the area in front of it."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "5BE8D8C63FDAE007"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "178EF0AE6B6AA3B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 32
+				}
+				{
+					id: "4252377DE3F39E42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2362504B2567F6B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plant_sower"
+					}
+				}
+				{
+					id: "621B52E91AD39C47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plant_gatherer"
+					}
+				}
+			]
+		}
+	]
+	title: "Pots That Farm"
+}

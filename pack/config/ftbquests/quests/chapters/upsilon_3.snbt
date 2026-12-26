@@ -1,0 +1,1280 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "upsilon_3"
+	group: "4C4A9ADB9D20E810"
+	icon: {
+		Count: 1b
+		id: "justdirethings:clickert1"
+	}
+	id: "0ABACB78C69D8B86"
+	images: [
+		{
+			x: 10.5d
+			y: 5.5d
+			width: 24.5d
+			height: 12.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/upsilon_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5FB1801309D818DD"
+			title: "Break Stuff"
+			x: 1.478d
+			y: 4.75d
+			description: [
+				"The Block Breaker breaks the block in front of it. Point it away from your house."
+			]
+			rewards: [
+				{
+					id: "4411ED0ED02C6627"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "49FAA82AE0F0B880"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:observer"
+					}
+					count: 4
+				}
+				{
+					id: "503E32EBB31F59A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "78E04304A0E21A52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blockbreakert1"
+					}
+				}
+			]
+		}
+		{
+			id: "2FDDEF2966C04F0C"
+			title: "Place Stuff"
+			x: 3.733d
+			y: 4.75d
+			description: [
+				"The Block Placer puts blocks down. Pair it with a breaker and you have a cobble farm, a tree farm, a lifestyle."
+			]
+			rewards: [
+				{
+					id: "53C6ED8CBDEFECE6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7D95FBB89F5A0110"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+					count: 4
+				}
+				{
+					id: "0A24C08204CAFC40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "31C549DC5F58F96C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blockplacert1"
+					}
+				}
+			]
+		}
+		{
+			id: "7FD6D53E2F8FABA6"
+			title: "Click Stuff"
+			x: 5.989d
+			y: 4.75d
+			description: [
+				"The Clicker right-clicks for you. Levers, cows, villagers. It does not get bored."
+			]
+			rewards: [
+				{
+					id: "05D1EEAA21FAE744"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "05EE1D6C920767C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lever"
+					}
+					count: 8
+				}
+				{
+					id: "0BD45BD3551CAB10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7A3CACE3C56FC3AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:clickert1"
+					}
+				}
+			]
+		}
+		{
+			id: "4695693C71C1760D"
+			title: "Watch Stuff"
+			x: 8.244d
+			y: 4.75d
+			description: [
+				"The Sensor sends a redstone signal when it sees a block or a mob it knows."
+			]
+			rewards: [
+				{
+					id: "69E90C0D7D2C4641"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "64B6567769E4BC8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 32
+				}
+				{
+					id: "73FF33755528F50B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "27B80B752566F0A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:sensort1"
+					}
+				}
+			]
+		}
+		{
+			id: "01F756672C33F965"
+			title: "Pick Up After Yourself"
+			x: 10.5d
+			y: 4.75d
+			description: [
+				"The Item Collector pulls dropped items in. Your mob farm floor will thank you."
+			]
+			rewards: [
+				{
+					id: "67BC9BEAD9A3018F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "05DD03DC066429BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 4
+				}
+				{
+					id: "579FF4E587C75A90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "67A6542AFB1D1AFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:itemcollector"
+					}
+				}
+			]
+		}
+		{
+			id: "1ACE4B982638CA12"
+			title: "Fluid Logistics"
+			x: 12.756d
+			y: 4.75d
+			description: [
+				"A Fluid Collector and a Fluid Placer. Drain the ocean, one bucket at a time. Very fast buckets."
+			]
+			rewards: [
+				{
+					id: "76EF22D954E24BAC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4210432BB1C5C930"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 4
+				}
+				{
+					id: "49A0223DE3550A7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "130D5B4B46C68B50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4D5C445E98B4F150"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:fluidcollectort1"
+					}
+				}
+				{
+					id: "162B58E406C00243"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:fluidplacert1"
+					}
+				}
+			]
+		}
+		{
+			id: "49322EDD3723ACDC"
+			title: "Smarter Machines"
+			x: 15.011d
+			y: 4.75d
+			description: [
+				"Tier 2 breaker, placer and clicker. They use power, act faster and reach farther. They also read filters."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "62B96C52A36806C3"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "62B0436454C24D2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:machinesettingscopier"
+					}
+				}
+				{
+					id: "76AD64ED81701608"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "238A61C0B043771A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "187BE43E12C4E2C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3E87FAB6B7B1EF4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blockbreakert2"
+					}
+				}
+				{
+					id: "26452CC57F83D3DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blockplacert2"
+					}
+				}
+				{
+					id: "0F30877B2D8E2535"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:clickert2"
+					}
+				}
+			]
+		}
+		{
+			id: "52B3BD81DC5D8055"
+			title: "Remote Inventory"
+			x: 17.267d
+			y: 4.75d
+			description: [
+				"The Player Accessor lets pipes reach into a player's inventory. Ask before you use it on a friend."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "527B6344AF4E1443"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "274B6943B8251815"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "40F5F8E230A63C0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1BC2309EDE90DDEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3BF56CCC41626337"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:playeraccessor"
+					}
+				}
+			]
+		}
+		{
+			id: "57C6E8E1114B3481"
+			title: "XP Piggy Bank"
+			x: 19.522d
+			y: 4.75d
+			description: [
+				"The Experience Holder stores your levels and gives them back. Enchanting without the grind."
+			]
+			rewards: [
+				{
+					id: "59301ACEA38EE207"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1FC0C0AAEE0DB4EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "4B0AB5F305ACBB37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "78B9C79C0A7F3C08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7A83589B9821EDCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:experienceholder"
+					}
+				}
+			]
+		}
+		{
+			id: "0D4E8A253B850CF9"
+			title: "Pokemob"
+			x: 1.9d
+			y: 8.25d
+			description: [
+				"The Creature Catcher holds one mob. Throw it again to let the mob out. Do not put a creeper in your pocket."
+			]
+			rewards: [
+				{
+					id: "54A2C3B47FC766B2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4A6D284F747D8AF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lead"
+					}
+					count: 4
+				}
+				{
+					id: "0D0572A8E1A5F990"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6329861D784C9D66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "690364B85990E6C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:creaturecatcher"
+					}
+				}
+			]
+		}
+		{
+			id: "24580AFEB355B8B1"
+			title: "Return to Sender"
+			x: 4.5d
+			y: 8.25d
+			description: [
+				"The Totem of Death Recall takes you back to where you died. Your stuff is still there. Probably."
+			]
+			rewards: [
+				{
+					id: "25F3548529FEB42D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "45AF91763DD74CC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+				}
+				{
+					id: "0CACD61CD85765CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "68727FD1859FCB09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "69957D90046556DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:totem_of_death_recall"
+					}
+				}
+			]
+		}
+		{
+			id: "118A624433A7F3AA"
+			title: "Rocket Stick"
+			x: 7.1d
+			y: 8.25d
+			description: [
+				"The Blazejet Wand throws you forward. Aim first. Then aim again."
+			]
+			shape: "diamond"
+			rewards: [
+				{
+					id: "3F4B7A7A6BB1601A"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6E56CFB8FAEAA4BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 16
+				}
+				{
+					id: "68AB04780D3269A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "379FB8734A6353F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E202F8C356473D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blazejet_wand"
+					}
+				}
+			]
+		}
+		{
+			id: "61341DEF05CA6E45"
+			title: "Walk Through Walls"
+			x: 1.9d
+			y: 9.85d
+			description: [
+				"The Voidshift Wand moves you through solid blocks. Walls are now a suggestion."
+			]
+			shape: "diamond"
+			rewards: [
+				{
+					id: "6647C29472E726D9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "0D036BB985D2704A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 16
+				}
+				{
+					id: "5C4B52D5CE77204C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "7CED7BC85F98625D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "38DF8BA9001588B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4CF49D2A15B78E25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:voidshift_wand"
+					}
+				}
+			]
+		}
+		{
+			id: "74A2889DD41C54E1"
+			title: "Make Your Own Door"
+			x: 4.5d
+			y: 9.85d
+			description: [
+				"The Eclipse Gate Wand opens a hole in a wall for a short time. Anyone can walk through it. Anyone."
+			]
+			shape: "diamond"
+			rewards: [
+				{
+					id: "18AC936EC5A8F244"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "38347EF4DF1D19E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shulker_shell"
+					}
+					count: 4
+				}
+				{
+					id: "57E076B32AE12900"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "30B3A29D659CD352"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "60FFD5815C440558"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "22FBBAFD06C3E8C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:eclipsegate_wand"
+					}
+				}
+			]
+		}
+		{
+			id: "53FECD7B4563BD15"
+			title: "Recolor Everything"
+			x: 7.1d
+			y: 9.85d
+			description: [
+				"The Polymorphic Wand changes the color of wool, glass and more. Interior design, now with magic."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "26128EE4E3BA506A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6FE40B8AABFBDAC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_dye"
+					}
+					count: 16
+				}
+				{
+					id: "3E4E5A8835532812"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5B7E1348D696C1CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "222817D027D435BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:polymorphic_wand"
+					}
+				}
+			]
+		}
+		{
+			id: "09605576D0AF2397"
+			title: "Now You're Thinking"
+			x: 10.975d
+			y: 8.25d
+			description: [
+				"Blazegold and an eye of ender make a Portal Gun. Shoot two portals and walk between them."
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "24AAE5E1CE701FB4"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6960C7A015DA2714"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_eye"
+					}
+					count: 4
+				}
+				{
+					id: "3E8E532CEB5BB80E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2F904EB54B26DFF6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "72F048A34E0C7337"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:portalgun"
+					}
+				}
+			]
+		}
+		{
+			id: "17DE8255E1AE2D2E"
+			title: "Thinking With Fluids"
+			x: 13.425d
+			y: 8.25d
+			description: [
+				"A Portal Fluid Catalyst in polymorphic fluid makes unstable portal fluid. Tier 3 Goo makes it stable."
+			]
+			dependencies: [
+				"09605576D0AF2397"
+			]
+			rewards: [
+				{
+					id: "794D79965E3647C5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "5A5E9434AD7D9917"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:portal_fluid_catalyst"
+					}
+					count: 2
+				}
+				{
+					id: "3A8C625E94A9957D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "08342B0065194271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2A377F8F80FAF044"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "439DCB3F73EAB9B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:portal_fluid_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "72026D123894DF85"
+			title: "Portal Gun Mk II"
+			x: 13.425d
+			y: 9.85d
+			description: [
+				"Fill its canister with portal fluid. Portals now reach far, far away."
+			]
+			dependencies: [
+				"17DE8255E1AE2D2E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "4DC6E4689D871913"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "151EF558B816DE62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 16
+				}
+				{
+					id: "783FCB6F075A75D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "50CDE5224070F948"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "5A4DE71907B1D7C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "48DAB7B4FE96C189"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:portalgun_v2"
+					}
+				}
+			]
+		}
+		{
+			id: "11810A7487DD5548"
+			title: "Time Is a Crystal"
+			x: 16.975d
+			y: 8.25d
+			description: [
+				"Tier 4 Goo turns Budding Amethyst into a Budding Time Crystal. Wait for it to grow. Patience is the irony here."
+			]
+			shape: "octagon"
+			rewards: [
+				{
+					id: "432A7E2909F05EAB"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "4C1B0F9DCEFE2E8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:amethyst_shard"
+					}
+					count: 32
+				}
+				{
+					id: "73AC9AA2C3FA29F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "1BDF0FD7CBC04961"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0EDAB23BF91BB05A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7A7FAED27B64CCFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:time_crystal"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "358B33F769EE4AEC"
+			title: "Speed It Up"
+			x: 19.425d
+			y: 8.25d
+			description: [
+				"The Time Wand makes crops, furnaces and machines go faster. Your farm is now on espresso."
+			]
+			dependencies: [
+				"11810A7487DD5548"
+			]
+			shape: "diamond"
+			rewards: [
+				{
+					id: "71BA3D7AC2004E0D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "526A87036CD6DA1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 64
+				}
+				{
+					id: "543008EB7A2515C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "585B2996A2F432EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6679AE459006AB32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B84A03E7F9339A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:time_wand"
+					}
+				}
+			]
+		}
+		{
+			id: "279CBED84EF0852F"
+			title: "Liquid Time"
+			x: 19.425d
+			y: 9.85d
+			description: [
+				"Throw a Time Crystal into polymorphic fluid. Do not drink it. You will be late."
+			]
+			dependencies: [
+				"358B33F769EE4AEC"
+			]
+			rewards: [
+				{
+					id: "7135B06D7DACD25D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "1A07567AF8BEBB6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:time_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "40A7BA92186BF73C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "12A0AA5CFEC41043"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0720E28F1CEF2C90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2105240D1920BCAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:time_fluid_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "4562EB9388146FBC"
+			title: "The Paradox Machine"
+			x: 16.975d
+			y: 9.85d
+			description: [
+				"Eclipse Alloy, time crystals and liquid time. It undoes things. Use it with care. Or with no care, then use it again."
+			]
+			dependencies: [
+				"279CBED84EF0852F"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1E024857AE5689DE"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "21E6D5752A837739"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+				}
+				{
+					id: "5FFD47DB261194B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "2083A1E0A6278AC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6DF633E4670989C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "197D317FD8E4D613"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:paradoxmachine"
+					}
+				}
+			]
+		}
+	]
+	title: "Click, Break, Place"
+}

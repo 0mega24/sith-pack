@@ -1,12 +1,35 @@
 {
 	id: "61033540D1B6542C"
 	loot_size: 1
-	order_index: 38
+	order_index: 59
 	rewards: [
-		{ count: 4, item: "ae2:pattern_provider" }
-		{ count: 4, item: "ae2:molecular_assembler" }
-		{ item: "ae2:64k_crafting_storage" }
-		{ count: 4, item: "ae2:speed_card" }
+		{
+			item: {
+				Count: 1b
+				id: "ae2:pattern_provider"
+			}
+			count: 4
+		}
+		{
+			item: {
+				Count: 1b
+				id: "ae2:molecular_assembler"
+			}
+			count: 4
+		}
+		{
+			item: {
+				Count: 1b
+				id: "ae2:64k_crafting_storage"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "ae2:speed_card"
+			}
+			count: 4
+		}
 	]
 	title: "Autocrafting"
 }

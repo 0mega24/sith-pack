@@ -1,0 +1,711 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "psi_1"
+	group: "6C47D32CF15B6366"
+	icon: {
+		Count: 1b
+		id: "kubejs:holocron"
+	}
+	id: "61EB190F51099D6E"
+	images: [
+		{
+			x: 10.5d
+			y: 4.7d
+			width: 24.5d
+			height: 10.967d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/psi_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4B4F951BF032716D"
+			title: "Acolyte Circuit"
+			x: 7.9d
+			y: 4.75d
+			description: [
+				"GregTech, Botania and Ars Nouveau agree on something for the first time. Make many: small versions of large machines want them."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "251908B2C6A96175"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "59EDB8C0C522CFEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:basic_electronic_circuit"
+					}
+					count: 4
+				}
+				{
+					id: "38F9B25E3A247E81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "676665C5D8463088"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "44EC6B687A9CCB3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:acolyte_circuit"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0FBEAF6509AB4FED"
+			title: "Adept Circuit"
+			x: 10.5d
+			y: 4.75d
+			description: [
+				"Mekanism, AE2, Powah, Blood Magic and Elementium, in one Enchanting Apparatus."
+			]
+			dependencies: [
+				"4B4F951BF032716D"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "77D65AA6186BCFD5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "32C687B51C5DEC09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:acolyte_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "451E2C298EDA427D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "430D818BDFFA2CCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4F5C0066D8A5B180"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "23E449696116FA69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:adept_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "753376FCB6FB7983"
+			title: "Lord Circuit"
+			x: 13.1d
+			y: 4.75d
+			description: [
+				"The late game of six mods, joined in Draconic fusion."
+			]
+			dependencies: [
+				"0FBEAF6509AB4FED"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1E1446DFFE7E4BEF"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "382A6B3A3CF63C6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:adept_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "0E7DAB7F09AB774A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 20
+				}
+				{
+					id: "23401851ECC348FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "6BAD80560305433C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "46B6268558943904"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:lord_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "4B0F0BC9B57719D0"
+			title: "The Red Button"
+			x: 1.268d
+			y: 8.25d
+			description: [
+				"It does nothing. Everyone presses it. The first seal needs one."
+			]
+			rewards: [
+				{
+					id: "2B0DB800EB868656"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2E3E20D8457910F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "573A86558AAFA2A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5491EC0F202D5DB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:red_button"
+					}
+				}
+			]
+		}
+		{
+			id: "432594E697998425"
+			title: "Runner-Up Crown"
+			x: 3.104d
+			y: 8.25d
+			description: [
+				"For everything that lost to you."
+			]
+			rewards: [
+				{
+					id: "09AB67959F58BC1C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3CF3B19D021AEE8B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "0D5ADB1F8BC71BC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "50EBD96198E7097C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:runner_up_crown"
+					}
+				}
+			]
+		}
+		{
+			id: "174C06A39B2156DA"
+			title: "Ender Passport"
+			x: 4.94d
+			y: 8.25d
+			description: [
+				"Stamped in two dimensions."
+			]
+			rewards: [
+				{
+					id: "002E3176E90155FC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "14927C62003CF1FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "76E70BC31AA0D57D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7C2EC81D52D64A31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:ender_passport"
+					}
+				}
+			]
+		}
+		{
+			id: "70C80D46180B75D2"
+			title: "Zombie Exit Interview"
+			x: 6.775d
+			y: 8.25d
+			description: [
+				"Reason for leaving: sunlight."
+			]
+			rewards: [
+				{
+					id: "21B17FF3AEE8CFC1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "783894936E069DEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "330E84B9E1EE4585"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2EA9A9EEC96161A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:exit_interview"
+					}
+				}
+			]
+		}
+		{
+			id: "11619FEEAD727CE0"
+			title: "Seal of Machines"
+			x: 9.711d
+			y: 8.25d
+			description: [
+				"GregTech, Mekanism, Powah and AE2."
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7606BCDC61D35B45"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "3E9E83E7A9611BDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "129A5BEBF4FF9541"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "10C2913D9FD7070C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6FAF4EB2ABF5CA69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0ACE30FBDF9D937E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:seal_machines"
+					}
+				}
+			]
+		}
+		{
+			id: "43DB6BC75745F0E1"
+			title: "Seal of Magic"
+			x: 11.547d
+			y: 8.25d
+			description: [
+				"Botania, Ars Nouveau, Blood Magic and EvilCraft."
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "10E8859A84A6970E"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "766837C5C8C387B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6EC14D19EE7B3376"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "7DDCAE4E494D331C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2E04E9E63B09BF08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "49661D9E885E1A3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:seal_magic"
+					}
+				}
+			]
+		}
+		{
+			id: "3A754C964412D56B"
+			title: "Seal of Battle"
+			x: 13.383d
+			y: 8.25d
+			description: [
+				"Bosses, mutants and one mythic drop."
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "34CDC18FD6C88ED2"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "6FDEE4ED29346DB1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6A25AFCD6881BF67"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "6FBCC962DAC90026"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7D3B80105EFE73CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "387D7639AC876A80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:seal_battle"
+					}
+				}
+			]
+		}
+		{
+			id: "2F6E97CFE688A53E"
+			title: "Seal of Harvest"
+			x: 15.219d
+			y: 8.25d
+			description: [
+				"Crops, bees and very good data about monsters."
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "362D534C1C2A04FD"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "1DE52E22C4054113"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3330726A00305EF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "323D2EFEF4FA2CCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1B5244A89CB5EC8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1782FE76547225E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:seal_harvest"
+					}
+				}
+			]
+		}
+		{
+			id: "01F5EC5D3F4699C4"
+			title: "The Holocron"
+			x: 18.943d
+			y: 8.25d
+			description: [
+				"Four seals around a dragon heart. The largest table and every creative item ask for it."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "739300A0C87E32C5"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "686CA74D1B419214"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5658AFC2974A338F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 50
+				}
+				{
+					id: "0ECC535E2B067CAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 10
+				}
+				{
+					id: "42FDDBE68EDD5DF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 5
+				}
+			]
+			tasks: [
+				{
+					id: "6377572055D1936D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:holocron"
+					}
+				}
+			]
+		}
+	]
+	title: "The Holocron"
+}

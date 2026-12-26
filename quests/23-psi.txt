@@ -1,0 +1,56 @@
+# Psi | Four Seals | kubejs:holocron | #e0a030
+
+== The Holocron | kubejs:holocron | Three circuits, four seals and one very important box
+-- Three circuits
+acolyte | Acolyte Circuit | GregTech, Botania and Ars Nouveau agree on something for the first time. Make many: small versions of large machines want them. | kubejs:acolyte_circuit*4 | gtceu:basic_electronic_circuit*4 | xp=5 shape=gear size=1.5
+adept | Adept Circuit | Mekanism, AE2, Powah, Blood Magic and Elementium, in one Enchanting Apparatus. | kubejs:adept_circuit*2 | kubejs:acolyte_circuit*2 | xp=10 shape=gear size=1.5
+lord | Lord Circuit | The late game of six mods, joined in Draconic fusion. | kubejs:lord_circuit*2 | kubejs:adept_circuit*2 | xp=20 shape=gear size=1.5
+-~ What the seals want
+redbutton | The Red Button | It does nothing. Everyone presses it. The first seal needs one. | kubejs:red_button | kubejs:silver_coin | xp=3
+crown | Runner-Up Crown | For everything that lost to you. | kubejs:runner_up_crown | kubejs:silver_coin | xp=3
+passport | Ender Passport | Stamped in two dimensions. | kubejs:ender_passport | kubejs:silver_coin | xp=3
+exit | Zombie Exit Interview | Reason for leaving: sunlight. | kubejs:exit_interview | kubejs:silver_coin | xp=3
+-~ Four seals
+machines | Seal of Machines | GregTech, Mekanism, Powah and AE2. | kubejs:seal_machines | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
+magic | Seal of Magic | Botania, Ars Nouveau, Blood Magic and EvilCraft. | kubejs:seal_magic | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
+battle | Seal of Battle | Bosses, mutants and one mythic drop. | kubejs:seal_battle | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
+harvest | Seal of Harvest | Crops, bees and very good data about monsters. | kubejs:seal_harvest | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
+-- Open it
+holocron | The Holocron | Four seals around a dragon heart. The largest table and every creative item ask for it. | kubejs:holocron | kubejs:gold_coin*5 | xp=50 shape=gear size=1.5
+
+== Pressed Flat | sithcompanion:matter_press | A place for the millionth cobblestone
+-- The press
+press | Matter Press | 160 of one thing go in, one comes out. It takes items by hand, hopper or pipe. A redstone signal makes it open them again. | sithcompanion:matter_press | minecraft:hopper*2 | xp=3 shape=gear size=1.5
+tier1 | Pressed | 160 cobblestone in one slot. Your chests can breathe. | sithcompanion:cobblestone_1 | minecraft:cobblestone*64 | xp=2
+tier2 | Dense | 160 of those: 25,600 in one item. It still opens again. | sithcompanion:cobblestone_2 | sithcompanion:cobblestone_1*4 | xp=10
+tier3 | Collapsed | 409,600, and there is no way back. This is what an endless ME cell is made of. | sithcompanion:cobblestone_3 | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
+-- While you dig
+compactor | Pocket Compactor | Right-click it with an item. It presses that item while you mine, and leaves one stack for building. | sithcompanion:compactor | minecraft:cobblestone*64 | xp=3 shape=hexagon
+compactor2 | Three Pockets | The same, for three kinds of item. | sithcompanion:compactor_2 | kubejs:silver_coin*2 | xp=5 shape=hexagon
+compactor3 | Seven Pockets | Seven pockets that never fill up. | sithcompanion:compactor_3 | kubejs:gold_coin | xp=15 shape=hexagon
+-~ What it is good for
+steel | Steel by the Block | Pressed iron and pressed coal, one TNT, 160 steel. | sithcompanion:steel_ingot_1 | minecraft:tnt*8 | xp=5
+twice | Two Singularities | Drop a dense metal and an AE2 singularity into the void. Two metal singularities come back. No power needed. | check | ae2:singularity | xp=15 icon=extendedcrafting:singularity
+levels | A Very Bad Smell | One dense rotten flesh in the Experience Fountain is about 230 levels. | sithcompanion:rotten_flesh_2 | minecraft:experience_bottle*32 | xp=10
+
+== Extended Tables | extendedcrafting:ultimate_table | When nine slots are not enough
+-- Tables
+endgame:blackiron | Back in Black | Mix iron and black dye. Black Iron is the frame of every Extended Crafting block. | extendedcrafting:black_iron_ingot*8 | minecraft:iron_ingot*16 | xp=2 shape=gear size=1.5
+endgame:lumin | Glow Powder | Mix glowstone, redstone and gunpowder into Luminessence. Every component needs one. | extendedcrafting:luminessence*8 | minecraft:glowstone_dust*16 | xp=2
+endgame:basic | Table Manners | The Basic Table has a 3x3 grid. Each higher tier is built from two of the tier before it. | extendedcrafting:basic_table | minecraft:gold_block*2 | xp=3
+endgame:advanced | Bigger Table | The Advanced Table has a 5x5 grid. Gold is its material. | extendedcrafting:advanced_table | minecraft:diamond*8 | xp=4
+endgame:elite | Elite Seating | The Elite Table has a 7x7 grid. Diamonds are its material. | extendedcrafting:elite_table | minecraft:emerald*16 | xp=6
+endgame:ultable | Biggest Table | The Ultimate Table has a 9x9 grid, and Avaritia's big recipes also work here. That is a table for 81. | extendedcrafting:ultimate_table | extendedcrafting:black_iron_block*4 ; choice:endgame:table_loot | xp=12 shape=hexagon size=1.5
+endgame:auto | Hands Off | Lay out a recipe and shift-click one of the top right recipe slots to save it. Power the table, and a chest on top feeds it. | extendedcrafting:ultimate_auto_table | extendedcrafting:redstone_component*4 | xp=6 optional
+-~ Special crafters
+endgame:ender | Slow Cooker | The Ender Crafter works over time. Alternators within 3 blocks speed it up. | extendedcrafting:ender_crafter ; extendedcrafting:ender_alternator*4 | minecraft:ender_eye*4 | xp=4 optional
+endgame:flux | Pressure Cooker | Flux Crafting is like Ender Crafting, but the alternators need power. Make a Flux Star. | extendedcrafting:flux_crafter ; extendedcrafting:flux_star | extendedcrafting:redstone_ingot*8 | xp=5 optional
+endgame:combination | Pedestal Party | Power a Crafting Core and put pedestals on its level, up to 3 blocks away. | extendedcrafting:crafting_core ; extendedcrafting:pedestal*8 | extendedcrafting:black_iron_ingot*8 | xp=4 optional
+-- Singularities
+endgame:compressor | Squeeze Harder | The Quantum Compressor makes singularities from power, an Ultimate Catalyst and a very large stack. Breaking it destroys the items stored inside. | extendedcrafting:compressor ; extendedcrafting:ultimate_catalyst | minecraft:redstone_block*16 | xp=8 shape=gear size=1.5
+endgame:onesing | First Singularity | Most singularities need 10,000 of one material. Automate the input, unless clicking is your hobby. | extendedcrafting:singularity | minecraft:iron_block*32 | xp=10
+endgame:singularity | All Together Now | Craft every material singularity in the EMI recipe together on the Ultimate Table. Autocrafting helps a lot. | extendedcrafting:ultimate_singularity | extendedcrafting:crystaltine_ingot*4 ; choice:endgame:singularity_loot | xp=25 shape=diamond size=1.5
+endgame:eternal | Forever Dense | In this pack the Eternal Singularity is the Ultimate Singularity put in a crafting grid. Enjoy the one easy step. | avaritia:eternal_singularity | avaritia:crystal_matrix_ingot*4 | xp=10
+-- Metals
+endgame:crystaltine | Fancy Metal | Make Crystaltine on an Elite Table or bigger from diamonds, lapis, iron, gold and Nether Stars. | extendedcrafting:crystaltine_ingot*4 | minecraft:nether_star | xp=6
+endgame:ultingot | Catalyst Parts | Put Crystaltine Components around Black Iron to make the Crystaltine Catalyst. | extendedcrafting:crystaltine_component*4 | extendedcrafting:crystaltine_ingot*2 | xp=10

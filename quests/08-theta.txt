@@ -1,0 +1,28 @@
+# Theta | Nether and End | minecraft:ender_eye | #e0683c
+
+== Ready for Fire | minecraft:blaze_rod | One gold boot, a shield and a way back
+-- Down there
+start:obsidian | Frame Job | Pour water on lava source blocks to make obsidian; a portal needs at least 10. Try not to join the lava. | minecraft:obsidian*10 | minecraft:flint_and_steel | xp=3
+start:nether | Hot Vacation | Light the frame with flint and steel, and wear one gold item so piglins leave you alone. Sunscreen will not help. | dim:minecraft:the_nether | choice:start:nether | xp=6 shape=hexagon size=1.5
+start:fortress | Blaze Real Estate | Blazes only spawn in fortresses. Mark your way back to the portal. | adv:minecraft:nether/find_fortress | minecraft:cooked_porkchop*16 | xp=5
+start:blaze | Hot Rods | Blazes shoot three fireballs in a row, and a shield blocks them. Wait your turn, then hit back. | kill:minecraft:blaze*6 ; minecraft:blaze_rod*6 | minecraft:blaze_powder*8 | xp=8 shape=hexagon size=1.5
+-- What to bring home
+start:wart | Wart Farm | Take Nether Wart from the fortress stairwells and grow it on soul sand. Gross, but useful. | minecraft:nether_wart*8 | minecraft:soul_sand*16 | xp=3
+start:brew | Local Brewery | Brew any potion; Nether Wart makes the base that most potions start from. Cheers. | minecraft:brewing_stand ; adv:minecraft:nether/brew_potion | minecraft:glass_bottle*12 | xp=5
+start:debris | Trash to Treasure | Mine ancient debris around Y 15 in the Nether. Blow it open with TNT or beds, from a safe distance. | minecraft:ancient_debris*4 | minecraft:gold_ingot*16 | xp=8
+start:netherite | Peak Metal | Smelt debris to scrap, then add gold. Upgrading gear also needs a smithing template from a bastion. | minecraft:netherite_ingot ; minecraft:netherite_upgrade_smithing_template | minecraft:diamond*8 | xp=12 shape=hexagon size=1.5
+
+== The First Dragon | minecraft:dragon_egg | Twelve eyes, one portal, one very large lizard
+-- The way in
+start:pearls | Pearl Diving | Hunt Endermen; warped forests are full of them. Stand under a 2-block roof so they cannot reach you. | kill:minecraft:enderman*8 ; minecraft:ender_pearl*12 | minecraft:ender_pearl*4 | xp=6
+start:eyes | Eye Spy | Craft ender pearls with blaze powder, then throw an eye and follow it. Some break, which is very rude. | minecraft:ender_eye*12 | choice:start:eyes | xp=10 shape=gear size=1.5
+start:stronghold | Where Eyes Sink | Dig down where the eyes sink, find the portal room and fill the empty frames. | adv:minecraft:story/follow_ender_eye | minecraft:golden_apple*4 | xp=8
+start:end | Point of No Return | There is no way back until the dragon dies. Bring blocks, a bow, food and a water bucket. | dim:minecraft:the_end | minecraft:cobblestone*64 ; choice:start:end | xp=12 shape=gear size=1.5
+-- The dragon
+bosses:dragon | Here Be Dragon | Destroy the crystals on the pillars first, or the dragon heals. The End portal is in the Square One chapter. | kill:minecraft:ender_dragon*1 | minecraft:elytra ; minecraft:shulker_shell*4 ; draconicevolution:dragon_heart ; choice:bosses:dragon | xp=25 shape=gear size=1.5
+bosses:breath | Bottled Breath | Scoop the purple cloud with glass bottles for enchanting and potions. Do not sniff to check freshness. | minecraft:dragon_breath*3 | minecraft:glass_bottle*8 | xp=5 optional
+bosses:respawn | Round Two | Craft 4 End Crystals and place them on the exit portal to bring the dragon back. It was not finished with you. | adv:minecraft:end/respawn_dragon | minecraft:ghast_tear*4 | xp=10 optional
+-- Beyond the gate
+start:endcity | Island Hopping | Kill the dragon, go through the small gateway portal and cross to the outer islands. The void does not do refunds. | adv:minecraft:end/find_end_city | minecraft:ender_pearl*8 | xp=10
+start:elytra | Free Bird | An End ship holds an elytra in a frame; boost with firework rockets. Gravity is now a suggestion. | minecraft:elytra | minecraft:firework_rocket*32 ; choice:start:wings | xp=15 shape=gear size=1.5
+start:shulker | Pack and Go | Two shulker shells and a chest make a box that keeps its items when broken. Moving day, solved. | minecraft:shulker_box | minecraft:shulker_shell*2 | xp=6

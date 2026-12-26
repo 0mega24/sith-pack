@@ -1,0 +1,483 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "theta_1"
+	group: "056526DD197EB852"
+	icon: {
+		Count: 1b
+		id: "minecraft:blaze_rod"
+	}
+	id: "432FAC4FA576CFE1"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/theta_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0972278DB120468C"
+			title: "Frame Job"
+			x: 1.55d
+			y: 4.75d
+			description: [
+				"Pour water on lava source blocks to make obsidian; a portal needs at least 10. Try not to join the lava."
+			]
+			rewards: [
+				{
+					id: "1D20CFC0238E7C14"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "018245C86DCE1790"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flint_and_steel"
+					}
+				}
+				{
+					id: "25BBFCE9C4F0EB8B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2E08CD3B6F6FDFF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 10L
+				}
+			]
+		}
+		{
+			id: "00A0D98DFFDB73E6"
+			title: "Hot Vacation"
+			x: 3.95d
+			y: 4.75d
+			description: [
+				"Light the frame with flint and steel, and wear one gold item so piglins leave you alone. Sunscreen will not help."
+			]
+			dependencies: [
+				"0972278DB120468C"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "533CCCE3FCE63FDB"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3D9607DBB5CC839A"
+					type: "choice"
+					table_id: 983259482078349104L
+				}
+				{
+					id: "5EB965E5ED239617"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "609B8629E15CC2FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "131A6F5FCAEDB350"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+		}
+		{
+			id: "3C82F5E43090ABF7"
+			title: "Blaze Real Estate"
+			x: 6.35d
+			y: 4.75d
+			description: [
+				"Blazes only spawn in fortresses. Mark your way back to the portal."
+			]
+			dependencies: [
+				"00A0D98DFFDB73E6"
+			]
+			rewards: [
+				{
+					id: "4B2327A9ACCC35B3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "79E32E3A54253E47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_porkchop"
+					}
+					count: 16
+				}
+				{
+					id: "3828D846FF350B45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5222E56AF610F11C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "27428AE89E1BF53A"
+					type: "advancement"
+					advancement: "minecraft:nether/find_fortress"
+				}
+			]
+		}
+		{
+			id: "3497016488543072"
+			title: "Hot Rods"
+			x: 8.75d
+			y: 4.75d
+			description: [
+				"Blazes shoot three fireballs in a row, and a shield blocks them. Wait your turn, then hit back."
+			]
+			dependencies: [
+				"3C82F5E43090ABF7"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "331C879FAE70DDA8"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "37233BFB0F51213A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 8
+				}
+				{
+					id: "4790D21BF8017C3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6BAE9C7E8AF46602"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "04007D4BAE252B1F"
+					type: "kill"
+					entity: "minecraft:blaze"
+					value: 6L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:blaze"}
+					}
+				}
+				{
+					id: "6CDACC6F6EFA3158"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 6L
+				}
+			]
+		}
+		{
+			id: "10FC9C81E3E83A52"
+			title: "Wart Farm"
+			x: 12.25d
+			y: 4.75d
+			description: [
+				"Take Nether Wart from the fortress stairwells and grow it on soul sand. Gross, but useful."
+			]
+			rewards: [
+				{
+					id: "6A82447E6379BF13"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "179405C8CD46C891"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 16
+				}
+				{
+					id: "2F05882E79F57AFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "51CF4D6E87CE2EA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3A6764AEF981D386"
+			title: "Local Brewery"
+			x: 14.65d
+			y: 4.75d
+			description: [
+				"Brew any potion; Nether Wart makes the base that most potions start from. Cheers."
+			]
+			dependencies: [
+				"10FC9C81E3E83A52"
+			]
+			rewards: [
+				{
+					id: "4AEF548F90AF055C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0683DAB850E8C7C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 12
+				}
+				{
+					id: "04F1DA2F11B4F1AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6FF572B415A9D973"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62BCC4DD3F43C006"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:brewing_stand"
+					}
+				}
+				{
+					id: "710BEBCA005BE407"
+					type: "advancement"
+					advancement: "minecraft:nether/brew_potion"
+				}
+			]
+		}
+		{
+			id: "7DDA8C792DC42859"
+			title: "Trash to Treasure"
+			x: 17.05d
+			y: 4.75d
+			description: [
+				"Mine ancient debris around Y 15 in the Nether. Blow it open with TNT or beds, from a safe distance."
+			]
+			dependencies: [
+				"3A6764AEF981D386"
+			]
+			rewards: [
+				{
+					id: "6BA3066DFBA0A5AE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "14DD5D57A0B8630F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "273E481AE48C72E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "5770D45792A982F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "75488B1158B4E299"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ancient_debris"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "60B109467167A853"
+			title: "Peak Metal"
+			x: 19.45d
+			y: 4.75d
+			description: [
+				"Smelt debris to scrap, then add gold. Upgrading gear also needs a smithing template from a bastion."
+			]
+			dependencies: [
+				"7DDA8C792DC42859"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "20B6CDB5455EA3F0"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "2D5D504E80C9ADC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 8
+				}
+				{
+					id: "4F721904D6284B6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "1E8F508369CB706D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "029791A983E6B899"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "475C8A11AAFE207F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_ingot"
+					}
+				}
+				{
+					id: "2587A1B924BC8B22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+				}
+			]
+		}
+	]
+	title: "Ready for Fire"
+}
