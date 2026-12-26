@@ -1,0 +1,18 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+modId = "devkit"
+version = "${version}"
+displayName = "Sithcraft Devkit"
+authors = "omega24"
+description = "Client commands that render items, recipes and builds to transparent pictures, and move the camera for recordings."
+displayTest = "IGNORE_ALL_VERSION"
+
+[[dependencies.devkit]]
+modId = "emi"
+mandatory = true
+versionRange = "[1.1,)"
+ordering = "AFTER"
+side = "CLIENT"

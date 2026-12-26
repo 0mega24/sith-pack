@@ -1,0 +1,26 @@
+// A tool for the pack's authors. It is not in pack/mods: players never get it.
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev.legacyforge'
+}
+
+version = '0.1.0'
+group = 'dev.omega'
+base { archivesName = 'devkit-1.20.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+}
+
+legacyForge.version = '1.20.1-47.4.0'
+
+dependencies { modCompileOnly 'maven.modrinth:fRiHVvU7:Axuu9I9R' }
+
+processResources {
+    inputs.property 'version', version
+    filesMatching('META-INF/mods.toml') { expand version: project.version }
+}

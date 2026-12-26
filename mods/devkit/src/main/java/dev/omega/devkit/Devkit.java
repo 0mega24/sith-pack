@@ -1,0 +1,154 @@
+package dev.omega.devkit;
+
+import com.mojang.brigadier.arguments.FloatArgumentType;
+import com.mojang.brigadier.arguments.IntegerArgumentType;
+import com.mojang.brigadier.arguments.StringArgumentType;
+import com.mojang.brigadier.context.CommandContext;
+import dev.emi.emi.EmiRenderHelper;
+import dev.emi.emi.api.EmiApi;
+import dev.emi.emi.api.recipe.EmiRecipe;
+import dev.emi.emi.runtime.EmiDrawContext;
+import net.minecraft.client.Minecraft;
+import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.Commands;
+import net.minecraft.commands.arguments.ResourceLocationArgument;
+import net.minecraft.commands.arguments.coordinates.BlockPosArgument;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.HitResult;
+import net.minecraft.world.phys.Vec3;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.client.event.RegisterClientCommandsEvent;
+import net.minecraftforge.event.TickEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+
+import java.util.ArrayDeque;
+import java.util.List;
+import java.util.Queue;
+
+/** The commands. A batch is a queue with one picture per tick, so the game stays usable. */
+@Mod(Devkit.ID)
+@Mod.EventBusSubscriber(modid = Devkit.ID, value = Dist.CLIENT)
+public class Devkit {
+    public static final String ID = "devkit";
+    private static final Queue<Runnable> JOBS = new ArrayDeque<>();
+    private static Orbit orbit;
+
+    /** A camera path: a circle around a block, from the place where the player stands. */
+    private record Orbit(Vec3 center, double radius, double height, double start, int ticks, int[] age) {}
+
+    @SubscribeEvent
+    static void commands(RegisterClientCommandsEvent e) {
+        var id = Commands.argument("id", ResourceLocationArgument.id());
+        var name = Commands.argument("name", StringArgumentType.word());
+        e.getDispatcher().register(Commands.literal(ID)
+            .then(Commands.literal("item").then(id.executes(c -> items(c, List.of(ResourceLocationArgument.getId(c, "id"))))))
+            .then(Commands.literal("items").then(Commands.argument("namespace", StringArgumentType.word()).executes(c -> {
+                String ns = StringArgumentType.getString(c, "namespace");
+                return items(c, BuiltInRegistries.ITEM.keySet().stream().filter(k -> k.getNamespace().equals(ns)).toList());
+            })))
+            .then(Commands.literal("recipe").then(Commands.argument("id", ResourceLocationArgument.id()).executes(Devkit::recipe)))
+            .then(Commands.literal("recipesfor").then(Commands.argument("id", ResourceLocationArgument.id()).executes(Devkit::recipesFor)))
+            .then(Commands.literal("scene").then(name.then(Commands.argument("from", BlockPosArgument.blockPos())
+                .then(Commands.argument("to", BlockPosArgument.blockPos())
+                    .then(Commands.argument("yaw", FloatArgumentType.floatArg()).then(Commands.argument("pitch", FloatArgumentType.floatArg())
+                        .executes(Devkit::scene)))))))
+            .then(Commands.literal("orbit").then(Commands.argument("seconds", IntegerArgumentType.integer(1, 600)).executes(Devkit::orbit))));
+    }
+
+    @SubscribeEvent
+    static void tick(TickEvent.ClientTickEvent e) {
+        if (e.phase == TickEvent.Phase.END && !JOBS.isEmpty()) {
+            JOBS.poll().run();
+            if (JOBS.isEmpty()) say("pictures done");
+        }
+    }
+
+    @SubscribeEvent
+    static void frame(TickEvent.RenderTickEvent e) {
+        if (e.phase != TickEvent.Phase.START || orbit == null) return;
+        var mc = Minecraft.getInstance();
+        if (mc.player == null) { orbit = null; return; }
+        double t = (mc.level.getGameTime() - orbit.age[0] + (mc.isPaused() ? 0 : e.renderTickTime)) / orbit.ticks;
+        if (t >= 1) { orbit = null; mc.options.hideGui = false; return; }
+        double a = orbit.start + t * 2 * Math.PI;
+        var eye = orbit.center.add(orbit.radius * Math.cos(a), orbit.height, orbit.radius * Math.sin(a));
+        var p = mc.player;
+        p.moveTo(eye.x, eye.y - p.getEyeHeight(), eye.z, (float) Math.toDegrees(a) + 90,
+            (float) Math.toDegrees(Math.atan2(orbit.height, orbit.radius)));
+        p.setDeltaMovement(Vec3.ZERO);
+    }
+
+    private static int items(CommandContext<CommandSourceStack> c, List<ResourceLocation> ids) {
+        for (var id : ids) {
+            var item = BuiltInRegistries.ITEM.getOptional(id);
+            if (item.isEmpty()) return fail(c, "no item " + id);
+            JOBS.add(() -> Picture.spin("items/" + file(id), item.get().getDefaultInstance()));
+        }
+        return ids.size();
+    }
+
+    private static int recipe(CommandContext<CommandSourceStack> c) {
+        var id = ResourceLocationArgument.getId(c, "id");
+        var recipe = EmiApi.getRecipeManager().getRecipe(id);
+        // Some mods show their recipes under another id, so the recipe itself is the second key.
+        if (recipe == null) recipe = EmiApi.getRecipeManager().getRecipes().stream()
+            .filter(r -> r.getBackingRecipe() != null && r.getBackingRecipe().getId().equals(id)
+                || r.getId() != null && r.getId().getPath().endsWith(id.getPath())).findFirst().orElse(null);
+        if (recipe == null) return fail(c, "no recipe " + id);
+        add(recipe, file(id));
+        return 1;
+    }
+
+    private static int recipesFor(CommandContext<CommandSourceStack> c) {
+        var id = ResourceLocationArgument.getId(c, "id");
+        int n = 0;
+        for (var r : EmiApi.getRecipeManager().getRecipes())
+            if (r.getOutputs().stream().anyMatch(o -> id.equals(o.getId()))) add(r, file(id) + "_" + n++);
+        return n > 0 ? n : fail(c, "nothing makes " + id);
+    }
+
+    private static void add(EmiRecipe r, String name) {
+        // EMI draws a panel with a border of 4 around the recipe.
+        JOBS.add(() -> Picture.save("recipes/" + name, r.getDisplayWidth() + 8, r.getDisplayHeight() + 8, 4,
+            g -> EmiRenderHelper.renderRecipe(r, EmiDrawContext.wrap(g), 0, 0, false, -1)));
+    }
+
+    private static int scene(CommandContext<CommandSourceStack> c) {
+        BlockPos a = c.getArgument("from", net.minecraft.commands.arguments.coordinates.Coordinates.class).getBlockPos(c.getSource());
+        BlockPos b = c.getArgument("to", net.minecraft.commands.arguments.coordinates.Coordinates.class).getBlockPos(c.getSource());
+        float yaw = FloatArgumentType.getFloat(c, "yaw"), pitch = FloatArgumentType.getFloat(c, "pitch");
+        String name = StringArgumentType.getString(c, "name");
+        JOBS.add(() -> Picture.scene("scenes/" + name, a, b, yaw, pitch));
+        return 1;
+    }
+
+    private static int orbit(CommandContext<CommandSourceStack> c) {
+        var mc = Minecraft.getInstance();
+        HitResult hit = mc.player.pick(64, 0, false);
+        if (!(hit instanceof BlockHitResult block) || hit.getType() == HitResult.Type.MISS) return fail(c, "look at a block first");
+        var center = Vec3.atCenterOf(block.getBlockPos());
+        var d = mc.player.getEyePosition().subtract(center);
+        orbit = new Orbit(center, Math.hypot(d.x, d.z), d.y, Math.atan2(d.z, d.x),
+            IntegerArgumentType.getInteger(c, "seconds") * 20, new int[] {(int) mc.level.getGameTime()});
+        mc.options.hideGui = true;
+        return 1;
+    }
+
+    static String file(ResourceLocation id) {
+        return (id.getNamespace() + "_" + id.getPath()).replace('/', '_');
+    }
+
+    static void say(String text) {
+        Minecraft.getInstance().gui.getChat().addMessage(Component.literal(text));
+    }
+
+    private static int fail(CommandContext<CommandSourceStack> c, String text) {
+        c.getSource().sendFailure(Component.literal(text));
+        return 0;
+    }
+}
