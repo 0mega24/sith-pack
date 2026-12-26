@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Every custom item that is an object. Usage: models.py ASSETS_DIR [SHEET.png]"""
+"""Every custom item that is an object. Usage: models.py KUBEJS_ASSETS [SHEET.png [MOD_ASSETS]]"""
 import sys
 from pathlib import Path
 
@@ -100,31 +100,38 @@ m.box(3, 1.5, 12.4, 4.5, 6, 13.4, "red").box(4.5, 9.5, 5, 9, 11, 10, "crimson", 
 
 m = new("golden_potato", "low")
 T = lambda: ("z", 22.5, (8, 8, 8))
-m.box(2.5, 5, 5, 13.5, 11, 11, "potato", rot=T(), n=["...........", "..n...KK...", ".......K...", ".......KK..", "...........", "....g......"]).box(1.5, 6, 6, 2.5, 10, 10, "potato", rot=T()).box(13.5, 5.8, 5.8, 14.8, 10, 10.2, "potato", rot=T())
-m.box(4, 11, 6, 13, 12, 10, "potato", rot=T(), u=["....n....", ".........", ".g.....n.", "........."]).box(4, 4, 6, 12, 5, 10, "potato@-1", rot=T()).box(4, 5.5, 4, 13, 10.5, 5, "potato", rot=T(), n=["..n......", ".KK...KK.", ".KK...KK.", ".........", "...KKKK.g"]).box(4, 5.5, 11, 13, 10.5, 12, "potato", rot=T())
+# a lumpy nugget of polished gold: a wide middle, a narrow end, dents for eyes and a tired face
+m.box(3, 5, 4.5, 13, 11, 11.5, "potato:metal", rot=T(), n=["..........", ".gg....gg.", "..K...K...", "..........", "...KKKK...", ".........."])
+m.box(1.5, 6, 5.5, 3, 10, 10.5, "potato", rot=T()).box(13, 5.6, 5.5, 14.6, 10.2, 10.5, "potato", rot=T(), e=[".....", "..g..", ".....", "...g.", "....."])
+m.box(4.5, 11, 5.5, 12, 12.2, 10.5, "potato", rot=T(), u=[".......", ".g...g.", ".......", "...g...", "......."]).box(4.5, 3.9, 5.5, 11.5, 5, 10.5, "potato@-1", rot=T()).box(4.5, 6, 11.5, 12, 10.5, 12.6, "potato", rot=T())
+for x, y, z in ((3.2, 13, 5), (13.6, 12.6, 6)):
+    m.box(x, y - 0.8, z, x + 0.6, y + 1.4, z + 0.6, "white:flat").box(x - 0.8, y, z, x + 1.4, y + 0.6, z + 0.6, "white:flat")
 
 m = new("overkill_ingot", "iso", 1.0)
-for i, c in enumerate(["red", "orange", "gold", "green", "cyan", "blue", "violet"]):
-    x = 1 + i * 2
-    m.box(x, 5, 4.5, x + 2, 7, 11.5, c + ":metal").box(x if i else x + 0.5, 7, 5.25, x + 2 if i < 6 else x + 1.5, 9, 10.75, c + ":metal")
-m.box(3, 9, 6, 13, 9.4, 10, "white:glass", alpha=110)
-for x, y, z in ((2.5, 11, 5), (12.5, 11.5, 8), (8, 12.5, 4)):
-    m.box(x, y - 1, z, x + 0.6, y + 1.6, z + 0.6, "white:flat").box(x - 1, y, z, x + 1.6, y + 0.6, z + 0.6, "white:flat")
+# one ingot poured from every metal in turn, the most precious on top
+for i, (c, y0, y1) in enumerate((("black", 3, 4.6), ("bronze", 4.6, 6.2), ("iron", 6.2, 7.8), ("gold", 7.8, 9.4), ("cyan", 9.4, 11))):
+    a = i * 0.45
+    m.box(0.5 + a, y0, 3.5 + a, 15.5 - a, y1, 12.5 - a, c + ":metal", u=["............", "...CWWWWC...", "...W....W...", "...CWWWWC...", "............"] if i == 4 else ["."])
 
 # ---- the pot, and its lid as its own keepsake
-def lid(m, y, mat="steel"):
-    m.box(2.5, y, 2.5, 13.5, y + 1, 13.5, mat + ":metal").box(3.5, y + 1, 3.5, 12.5, y + 2.5, 12.5, mat + ":metal").box(5, y + 2.5, 5, 11, y + 3.5, 11, mat + ":metal")
-    return m.box(7, y + 3.5, 7, 9, y + 4.25, 9, "black").box(6.5, y + 4.25, 6.5, 9.5, y + 5.5, 9.5, "cyan:glass")
+def lid(m, y, tag=False):
+    m.box(2.5, y, 3.5, 13.5, y + 1, 12.5, "silver:metal").box(3.5, y, 2.5, 12.5, y + 1, 13.5, "silver:metal")
+    m.box(3.5, y + 1, 4.5, 12.5, y + 2, 11.5, "red").box(4.5, y + 1, 3.5, 11.5, y + 2, 12.5, "red").box(5, y + 2, 5, 11, y + 3, 11, "red", u=["......", ".gggg.", ".g..g.", ".g..g.", ".gggg.", "......"])
+    return m.box(7.25, y + 3, 7.25, 8.75, y + 3.8, 8.75, "gold").box(6.5, y + 3.8, 6.5, 9.5, y + 5.2, 9.5, "gold:metal")
 
 
 m = new("neutron_casserole", "iso", 0.8)
-m.box(3, 0, 3, 13, 1, 13, "black").box(2, 1, 2, 14, 7, 14, "black:metal", **{f: ["............", "CcCcCcCcCcCc", "............"] for f in "nswe"})
-m.box(0.5, 4, 6, 2, 5.5, 10, "steel").box(14, 4, 6, 15.5, 5.5, 10, "steel")
+# red enamel, a cream rim, cut corners, two loop handles and an atom on the front
+m.box(3.5, 0, 3.5, 12.5, 1, 12.5, "black")
+m.box(2, 1, 3.5, 14, 6, 12.5, "red").box(3.5, 1, 2, 12.5, 6, 14, "red", n=[".........", "..W...W..", ".WGW.WGW.", "..W...W..", "........."], w=[".........", "..W...W..", ".WGW.WGW.", "..W...W..", "........."])
+m.box(1.8, 6, 3.3, 14.2, 7, 12.7, "paper").box(3.3, 6, 1.8, 12.7, 7, 14.2, "paper")
+for x0, x1, x2 in ((0, 1, 2), (15, 16, 14)):
+    m.box(x0, 4, 6, x1, 5, 10, "gold:metal").box(min(x1, x2) if x0 == 0 else 14, 4, 6, max(x1, x2) if x0 == 0 else 15, 5, 7, "gold").box(1 if x0 == 0 else 14, 4, 9, 2 if x0 == 0 else 15, 5, 10, "gold")
 lid(m, 7)
-m.box(4, 13, 7.5, 5, 15.5, 8.5, "white:flat", alpha=120, rot=("z", 22.5)).box(11, 12.5, 7.5, 12, 15, 8.5, "white:flat", alpha=120, rot=("z", -22.5))
 m = new("casserole_lid", "iso", 0.95)
-lid(m, 5, "iron")
-m.box(2, 4.25, 2, 14, 5, 14, "steel")
+lid(m, 4)
+# it still drips
+m.box(4.5, 2.5, 2.6, 5.5, 4, 3.4, "glow").box(9.5, 1.5, 2.6, 10.5, 4, 3.4, "glow").box(2.6, 2, 8, 3.4, 4, 9, "glow")
 
 m = new("monument_to_dirt", "iso", 0.78)
 m.box(2, 0, 2, 14, 1.5, 14, "stone").box(3, 1.5, 3, 13, 3, 13, "stone").box(5, 3, 5, 11, 5, 11, "white:metal", n=["GGGG"], w=["GGGG"])
@@ -255,7 +262,11 @@ m = new("picket_sign", "tilt", 1.0)
 m.box(7.25, 0, 7.5, 8.75, 8, 9, "wood:wood").box(1.5, 7, 6.5, 14.5, 15, 7.5, "paper", n=[".............", ".KGKG..RRRRR.", "WKGKGK.......", "WKGKGK.RRRR..", ".KGKG........", ".......RRRRR."])
 
 m = new("one_piece_of_paper", "tilt", 1.0)
-m.box(3.5, 1.5, 7.5, 12.5, 14.5, 8.25, "white", n=[".........", ".bbbbbb..", ".........", ".bbbbbbb.", ".bbbb....", ".........", ".bbbbbbb.", ".........", ".bbb..GG.", "......GG."]).box(8.9, 2.4, 7, 11.4, 4.9, 7.5, "gold:metal").box(9.4, 0.8, 7.2, 10.2, 2.6, 7.6, "red").box(10.4, 0.8, 7.2, 11.2, 2.6, 7.6, "red")
+# framed, of course
+m.box(1.5, 2, 8, 14.5, 14, 8.75, "white", n=[".............", "...GGGGGGG...", ".............", "...bbbbbbb...", "....bbbbb....", ".............", "...bbbbbbb...", ".............", "..bbb........", "............."])
+for x0, y0, x1, y1 in ((0.5, 13, 15.5, 14.5), (0.5, 1.5, 15.5, 3), (0.5, 3, 2, 13), (14, 3, 15.5, 13)):
+    m.box(x0, y0, 7.2, x1, y1, 9, "gold:metal")
+m.disc(11, 5.6, 1.5, 7.3, 8, "red").box(10.2, 2.6, 7.5, 10.9, 4.4, 7.9, "red").box(11.1, 2.6, 7.5, 11.8, 4.4, 7.9, "red")
 
 m = new("exit_interview", "tilt", 1.0)
 m.box(3, 1, 8, 13, 14, 9, "wood:wood").box(4, 1.75, 7.4, 12, 12.75, 8, "paper", n=[".EEEE...", ".EKEKE..", ".EEEEE..", ".EKKKE..", "........", ".KKKKKK.", ".KKKK...", "........", ".R.R.RR.", "..R....."]).box(5.5, 12.5, 7, 10.5, 14, 8.5, "steel:metal").box(7, 14, 7.4, 9, 15.25, 8.2, "steel")
@@ -276,29 +287,39 @@ m.box(6.75, 4, 2, 9.25, 6, 2.6, "red:glass").box(3.75, 4.25, 2.1, 5, 5.5, 2.6, "
 m = new("chaos_salt", "iso", 0.88)
 m.box(4.5, 1, 4.5, 11.5, 6, 11.5, "red:rough").box(4, 0, 4, 12, 1, 12, "glass").box(4, 1, 4, 12, 10, 12, "glass:glass", alpha=80).box(4, 10, 4, 12, 13, 12, "steel:metal").box(5, 13, 5, 11, 14, 11, "steel:metal", u=["......", ".K..K.", "......", ".K..K."])
 
-m = new("range_card", "tilt", 1.0)
-m.box(3, 1.5, 7.5, 13, 14.5, 8.5, "paper", n=["KKKKKKKKKK", "..........", "...RRRR...", "..RWWWWR..", ".RWWRRWWR.", ".RWRKKRWR.", ".RWWRRWWR.", "..RWWWWR..", "...RRRR...", "..........", ".KKKK.KK.."])
-for x, y in ((5, 10.4), (9.4, 6.6), (8.2, 8.2)):
-    m.box(x, y, 7.2, x + 0.9, y + 0.9, 7.5, "black:flat")
-m.box(6.5, 13.6, 7, 9.5, 15.4, 9, "steel:metal")
+m = new("range_card", "iso", 0.9)
+# a paper target on a wooden stand
+m.box(1.5, 0, 3, 3, 1.25, 13, "wood:wood").box(13, 0, 3, 14.5, 1.25, 13, "wood:wood").box(1.75, 1.25, 7.25, 2.75, 15, 8.75, "wood:wood").box(13.25, 1.25, 7.25, 14.25, 15, 8.75, "wood:wood").box(2.75, 13.5, 7.4, 13.25, 14.5, 8.6, "wood")
+m.box(3.5, 2.5, 7.5, 12.5, 13.5, 8.25, "white", n=["RRRRRRRRR", "R.......R", "R.RRRRR.R", "R.R...R.R", "R.R.K.R.R", "R.R...R.R", "R.RRRRR.R", "R.......R", "RRRRRRRRR"])
+for x, y in ((5, 10.4), (9.6, 5.6), (8.6, 8.8)):
+    m.box(x, y, 7.2, x + 1, y + 1, 7.5, "black:flat")
 
 m = new("last_excuse", "tilt", 1.0)
-m.box(2.5, 2, 8, 11.5, 15, 8.75, "paper", n=[".........", ".bbbbbb..", ".........", ".bbbb....", ".........", ".bbbbb...", ".........", ".bbb.....", "........."]).disc(10.5, 5, 4, 6.5, 8, "gold:metal").disc(10.5, 5, 3, 6.2, 6.5, "white:flat").box(10.1, 5, 5.9, 10.8, 7.4, 6.2, "black:flat").box(8.4, 4.6, 5.9, 10.8, 5.3, 6.2, "black:flat").box(9.9, 9, 6.8, 11.1, 10.2, 7.6, "gold")
+# an alarm clock with two bells, and the note that explains it
+m.disc(8, 7, 5.5, 6.5, 10.5, "red").disc(8, 7, 4.5, 6, 6.5, "white:flat")
+m.box(7.6, 7, 5.6, 8.4, 10.2, 6, "black:flat").box(8.4, 6.6, 5.6, 10.6, 7.4, 6, "black:flat").box(7.4, 10.8, 5.8, 8.6, 11.3, 6, "red:flat")
+for x in (3.2, 9.8):
+    m.box(x, 12, 7.2, x + 3, 13.5, 9.8, "gold:metal").box(x + 0.75, 13.5, 7.75, x + 2.25, 14.3, 9.25, "gold")
+m.box(7.4, 12.5, 8, 8.6, 15, 9, "steel").box(3.8, 0.3, 7.5, 5.2, 2.6, 9.5, "steel").box(10.8, 0.3, 7.5, 12.2, 2.6, 9.5, "steel")
+m.box(9, 1, 5, 14.5, 6, 5.4, "gold@1:flat", rot=("z", -22.5), n=[".....", ".kkk.", ".....", ".kk..", "....."])
 
 # ---- papers and cards: thin, but with real depth where it matters
-m = new("arcane_homework", "tilt")
-m.box(3, 1.5, 8, 12.5, 14.5, 8.5, "paper@-1").box(2.5, 1, 7.4, 12, 14, 8, "paper", n=["..........", ".PPPPPPP..", "..........", ".PPPPPP...", "..........", ".PPPP.....", "..........", ".PPPPP.RRR", ".......R..", ".PPP...RR.", ".......R..", ".........."])
-m.box(12, 5, 6.6, 13, 13, 7.3, "violet", rot=("z", -22.5)).box(12.8, 8, 6.7, 14.2, 13.5, 7.2, "violet@1", rot=("z", -22.5)).box(10.4, 2.6, 6.8, 11, 5.4, 7.3, "gold", rot=("z", -22.5))
+m = new("arcane_homework", "iso", 0.95)
+# an open exercise book, a quill in its ink, marks in red
+m.box(1, 1, 3, 15, 1.75, 14, "purple").box(1.75, 1.75, 3.6, 7.75, 3, 13.4, "paper", u=["......", ".PPPP.", "......", ".PPP..", "......", ".PPPP.", "......", ".PP..."]).box(8.25, 1.75, 3.6, 14.25, 3, 13.4, "paper", u=["......", ".PPPP.", "......", ".PPP..", "......", "..RRR.", "..R...", "..RR.."]).box(7.75, 1.75, 3.6, 8.25, 2.6, 13.4, "paper@-1")
+m.box(10.5, 1, 0.2, 14, 4, 2.8, "black:glass").box(11.2, 4, 0.7, 13.3, 4.8, 2.3, "gold").box(11.9, 4.8, 1.2, 12.5, 14.5, 1.8, "white", rot=("z", 22.5, (12.2, 4.8, 1.5))).box(12.5, 8.5, 1.3, 14, 14.2, 1.7, "violet", rot=("z", 22.5, (12.2, 4.8, 1.5))).box(11, 9.5, 1.3, 11.9, 13.4, 1.7, "violet@1", rot=("z", 22.5, (12.2, 4.8, 1.5)))
 m = new("blood_contract", "tilt")
 m.box(3, 3, 7.6, 13, 13, 8.2, "paper", n=["..........", ".XXXXXXX..", "..........", ".XXXX.XX..", "..........", ".XXXXXX...", "..........", ".XXX......"]).box(2, 13, 7, 14, 15, 9, "paper@-1:wood").box(2, 1, 7, 14, 3, 9, "paper@-1:wood")
 for x in (1, 14):
     m.box(x, 13.4, 7.4, x + 1, 14.6, 8.6, "dark").box(x, 1.4, 7.4, x + 1, 2.6, 8.6, "dark")
 m.disc(10.5, 5, 2, 6.6, 7.6, "red:metal").box(10, 0.5, 6.7, 11, 3.2, 7.3, "red").box(9.8, 4.5, 6.3, 11.2, 5.6, 6.6, "crimson:flat")
-m = new("gregtech_tax_return", "tilt")
-for i in range(4):
-    m.box(2.5 + (i % 2) * 0.7, 1 + (i % 3) * 0.3, 8 + i * 0.6, 12.5 + (i % 2) * 0.7, 14 + (i % 3) * 0.3, 8.5 + i * 0.6, "white@-1" if i % 2 else "white")
-m.box(2.5, 1, 7.4, 12.5, 14, 8, "white", n=["eeeeeeeeee", "eEEEEEEEEe", "..........", ".kkkk..kk.", "..........", ".kkk...kk.", "..........", ".kkkkk.kk.", "..........", "..........", "..........", ".kk....kk."])
-m.box(4, 3.5, 6.9, 11, 6.5, 7.4, "red", rot=("z", 22.5), n=["RRRRRRR", "RWRWRWR", "RRRRRRR"]).box(6, 13, 6.8, 9, 15, 10.5, "black:metal")
+m = new("gregtech_tax_return", "iso", 0.95)
+# a pile of forms that does not lie straight, with the stamp still on it
+for i, (dx, dz) in enumerate(((0, 0), (0.7, -0.4), (-0.5, 0.3), (0.4, 0.5), (-0.2, -0.3), (0.3, 0.1))):
+    top = ["eeeeeeeeee", "eEEEEEEEEe", "..........", ".kkkk..kk.", "..........", ".kkk...kk.", "..........", ".kkkkk.kk."] if i == 5 else ["."]
+    m.box(2.5 + dx, i * 1.1, 2 + dz, 13 + dx, i * 1.1 + 1.1, 14 + dz, "white" if i % 2 else "paper", u=top)
+m.box(8, 6.6, 8.5, 12, 7.8, 12, "red").box(9.2, 7.8, 9.5, 10.8, 10.5, 11, "wood:wood").box(8.6, 10.5, 8.9, 11.4, 12.5, 11.6, "wood:wood")
+m.box(3.5, 6.6, 3, 7.5, 6.72, 5, "red:flat", rot=("y", 22.5))
 m = new("bee_union_card", "tilt", 1)
 m.box(1, 3, 7.25, 15, 13, 8.5, "orange:metal").box(2, 4, 6.9, 14, 12, 7.25, "paper", n=["............", ".......KKKK.", "............", ".......kkk..", "............", ".......kk.R.", ".........RR.", "............"])
 m.box(3, 6, 5.8, 7.5, 9.5, 6.9, "gold", n=["GKGK.", "GKGKK", "GKGKK", "GKGK."]).box(3.5, 9.5, 5.9, 5.2, 11.2, 6.6, "white:glass").box(5.4, 9.5, 5.9, 7, 10.8, 6.6, "white:glass").box(7.4, 7, 6.2, 8, 8, 6.9, "black")
@@ -314,8 +335,63 @@ m = new("map_of_nowhere", "tilt")
 m.box(2, 2.5, 7.5, 14, 13.5, 8.3, "paper", n=["....ee......", ".eee....BB..", ".ee....BBBB.", "............", "...R........", "............", "....R.....h.", ".BB..R...hh.", "BBBB......h.", ".BB........."]).box(1, 2, 7, 2.5, 14, 9, "paper@-1:wood").box(13.5, 2, 7, 15, 14, 9, "paper@-1:wood")
 m.disc(8.5, 7.8, 2.5, 7.1, 7.5, "purple:flat").disc(8.5, 7.8, 1.5, 6.8, 7.1, "void:flat").box(8.2, 7.6, 6.6, 8.8, 8.2, 6.8, "white:flat")
 
+# ---- the companion mod: blocks fill their own 16 units, items work like the ones above
+MOD = []
+
+
+def mod(name, view="iso", **kw):
+    MOD.append(Model(name, view, ns="sithcompanion", **kw))
+    return MOD[-1]
+
+
+for flag in (False, True):
+    m = mod("quest_mailbox" + "_full" * flag, block=True)
+    m.box(6.5, 0, 6.5, 9.5, 6, 9.5, "wood:wood").box(3.5, 6, 2, 12.5, 7, 14, "steel:metal")
+    m.box(3.5, 7, 2, 12.5, 12, 14, "blue:metal", n=[".........", ".IIIIIII.", ".IKKKKKI.", ".IIIIIII.", "........."], e=["............", "...GG..GG...", "..G..GG..G..", "...GG..GG...", "............"], w=["............", "...GG..GG...", "..G..GG..G..", "...GG..GG...", "............"])
+    m.box(4.5, 12, 2, 11.5, 13.5, 14, "blue").box(5.5, 13.5, 2, 10.5, 14.25, 14, "blue@1")
+    if flag:
+        m.box(12.5, 8, 8, 13.2, 15, 9, "red:flat").box(12.5, 12.5, 4.5, 13.2, 15, 8, "red:flat").box(5, 8.6, 0.8, 11, 11, 2, "white", n=["iKKKKi", ".iRRi."])
+    else:
+        m.box(12.5, 8, 8, 13.2, 9, 14, "red:flat").box(12.5, 8, 11.5, 13.2, 11, 14, "red:flat")
+
+m = mod("experience_fountain", block=True)
+m.box(1, 0, 1, 15, 2, 15, "stone").box(2, 2, 2, 14, 3, 14, "stone@1").box(3, 3, 3, 13, 5, 13, "green:glass", u=["EEEEEEEEEE", "EeEEEEEEeE", "EEELLLLEEE", "EELLYYLLEE", "EELYYYYLEE", "EELYYYYLEE", "EELLYYLLEE", "EEELLLLEEE", "EeEEEEEEeE", "EEEEEEEEEE"])
+for x0, z0, x1, z1 in ((1, 1, 15, 3), (1, 13, 15, 15), (1, 3, 3, 13), (13, 3, 15, 13)):
+    m.box(x0, 3, z0, x1, 7, z1, "stone")
+for x in (0.5, 13.5):
+    for z in (0.5, 13.5):
+        m.box(x, 0, z, x + 2, 8, z + 2, "gold:metal")
+m = mod("party_cannon", block=True)
+m.box(2, 0, 5, 4, 7, 11, "wood:wood").box(12, 0, 5, 14, 7, 11, "wood:wood").box(4, 4, 3, 12, 12, 15, "violet:metal", u=["GG......", "..GG....", "....GG..", "......GG", "GG......", "..GG....", "....GG..", "......GG", "GG......", "..GG....", "....GG..", "......GG"])
+m.box(3.5, 3.5, 0.5, 12.5, 12.5, 3, "gold:metal", n=["GGGGGGGGG", "GKKKKKKKG", "GKKMKKCKG", "GKKKKKKKG", "GKLKKKKKG", "GKKKKEKKG", "GKBKKKKKG", "GKKKKKKKG", "GGGGGGGGG"]).box(6.5, 6.5, 15, 9.5, 9.5, 16, "gold")
+for x in (0.5, 14):
+    m.box(x, 1, 5.5, x + 1.5, 7, 10.5, "dark:wood", e=["..G..", ".....", "G.G.G", ".....", "..G.."], w=["..G..", ".....", "G.G.G", ".....", "..G.."])
+m = mod("honest_duplicator", block=True)
+face = ["............", ".WWWWWWWWWW.", ".WRRWWWRRWW.", ".WRRWWWRRWW.", ".WWWWWWWWWW.", "............", "..G......G..", "............"]
+m.box(1, 0, 1, 15, 2, 15, "steel:metal", d=["." * 14] * 4 + ["....KKKKKK...."] * 6 + ["." * 14] * 4).box(2, 2, 2, 14, 13, 14, "red", n=face, s=face, e=face, w=face).box(1, 13, 1, 15, 15, 15, "steel:metal", u=["." * 14] * 3 + ["...RRRRRRRR..."] * 8 + ["." * 14] * 3)
+for x in (1, 13.5):
+    for z in (1, 13.5):
+        m.box(x, 2, z, x + 1.5, 13, z + 1.5, "gold")
+
+m = mod("fortune_cookie", "low")
+m.box(2, 4, 5, 7, 8, 11, "cork@1", rot=("z", -22.5, (8, 6, 8))).box(9, 4, 5, 14, 8, 11, "cork@1", rot=("z", 22.5, (8, 6, 8))).box(5.5, 6, 5.6, 10.5, 10, 10.4, "cork").box(3.5, 3, 7, 12, 4.2, 9, "white", rot=("z", 22.5), n=["KK.KKK.."])
+m = mod("friend_compass", "tilt")
+m.disc(8, 8, 6, 6.8, 9.2, "gold:metal").disc(8, 8, 4.6, 6.2, 6.8, "white:flat")
+m.box(7.4, 8, 5.7, 8.6, 11.8, 6.2, "pink:flat", rot=("z", -22.5, (8, 8, 6))).box(7.4, 4.4, 5.7, 8.6, 8, 6.2, "blue:flat", rot=("z", -22.5, (8, 8, 6))).box(7.2, 7.2, 5.4, 8.8, 8.8, 5.7, "gold").box(7, 14, 7.2, 9, 15.6, 8.8, "gold")
+m = mod("oops_button", "iso")
+m.box(2, 0, 2, 14, 3, 14, "white", **{f: ["............", ".BB.BB.BB.B.", "............"] for f in "nswe"}).box(3, 3, 3, 13, 4, 13, "steel:metal").box(4, 4, 4, 12, 7, 12, "blue:metal", u=["........", "..WWW...", ".W...W..", ".....W..", ".W...W..", "WWWWW...", ".W......", "........"])
+m = mod("house_critic", "tilt")
+m.box(1.5, 2.5, 7.5, 14.5, 12, 8.5, "paper", n=[".............", ".KKKKK.......", ".............", ".kkkk........", ".............", ".GGGGG.......", "............."])
+m.box(3, 5, 6.6, 7, 9, 7.5, "potato@-1:flat", n=["....", "K..K", ".tt.", ".tt."]).box(2.6, 9, 6.2, 7.4, 10, 7.5, "red").box(3.6, 10, 6.4, 7.8, 11, 7.5, "red").box(5, 11, 6.7, 5.7, 11.7, 7.3, "red")
+m = mod("scrapbook", "iso")
+m.box(1.5, 3, 2.5, 14.5, 4, 13.5, "leather").box(2, 4, 3, 14, 7.5, 13, "paper:wood").box(1.5, 7.5, 2.5, 14.5, 8.5, 13.5, "leather", u=[".............", "..WWWWW......", "..WCCCW..RR..", "..WCECW.RRRR.", "..WEEEW.RRRR.", "..WWWWW..RR..", ".............", "...GGGGGGG...", "............."])
+m.box(14, 3, 2.5, 15, 8.5, 13.5, "leather@-1").box(5, 2.8, 2.2, 6, 8.8, 13.8, "red").box(4.5, 8.5, 1.8, 6.5, 9.2, 3.2, "red")
+
 if __name__ == "__main__":
-    shots = write(ALL, sys.argv[1])
+    root = Path(sys.argv[1])
+    shots = write(ALL, root)
+    if len(sys.argv) > 3:
+        shots |= write(MOD, sys.argv[3])
     if len(sys.argv) > 2:
         W, C = 9, 120
         im = Image.new("RGB", (W * C, (len(shots) + W - 1) // W * C), (139, 139, 139))

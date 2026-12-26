@@ -4,7 +4,7 @@
 1|short|shapeless|naturalist:antler minecraft:flint|minecraft:bone_meal*6|Shed antlers feed the first field
 1|short|shapeless|naturalist:fur*4|minecraft:leather|Leather for the first backpack without hunting cows
 1|short|grid|- minecraft:string - minecraft:leather minecraft:barrel minecraft:leather - minecraft:leather -|sophisticatedbackpacks:backpack|A barrel already in the base becomes a backpack
-1|short|shapeless|minecraft:charcoal quark:soul_bead minecraft:stick|minecraft:soul_torch*8|A use for the first Quark oddity she finds
+1|short|shapeless|minecraft:charcoal quark:soul_bead minecraft:stick|minecraft:soul_torch*8|A use for the first Quark oddity you find
 1|keep|grid|- minecraft:torch - minecraft:torch minecraft:glass_bottle minecraft:torch - minecraft:oak_planks -|kubejs:first_torch|Made on day one, wanted again on the last day
 2|short|shapeless|minecraft:ender_pearl waystones:warp_dust minecraft:paper*3|waystones:return_scroll*3|Cheaper trips home
 2|short|grid|minecraft:copper_ingot minecraft:chest minecraft:copper_ingot minecraft:chest minecraft:redstone minecraft:chest minecraft:copper_ingot minecraft:chest minecraft:copper_ingot|sophisticatedstorage:controller|Storage controller from copper, before gold is common
@@ -393,3 +393,14 @@
 13|short|daisy|minecraft:glass|botania:mana_glass|No pool needed
 18|short|daisy|minecraft:quartz_block|ae2:quartz_block|Quartz changes its mind
 15|short|daisy|minecraft:bricks|evilcraft:dark_brick|Even a pure flower has bad days
+
+# ---- the companion mod: its blocks and items, each from two or more mods
+1|new|shapeless|minecraft:cookie naturalist:snail_shell minecraft:paper|sithcompanion:fortune_cookie*4|A cookie with news in it
+1|new|shapeless|minecraft:book naturalist:fur minecraft:feather|sithcompanion:scrapbook|The world writes its own diary
+2|new|grid|minecraft:oak_planks minecraft:iron_ingot minecraft:oak_planks minecraft:blue_dye sophisticatedstorage:upgrade_base minecraft:red_dye - minecraft:oak_fence -|sithcompanion:quest_mailbox|Quests by mail: items in, rewards out
+2|new|grid|- naturalist:antler - minecraft:gold_ingot minecraft:compass minecraft:gold_ingot - waystones:warp_dust -|sithcompanion:friend_compass|It points at your favorite person
+2|new|grid|- minecraft:paper - minecraft:emerald minecraft:painting minecraft:emerald - quark:soul_bead -|sithcompanion:house_critic|He comes with the card
+3|new|grid|- minecraft:stone_button - minecraft:lapis_lazuli evilcraft:dark_gem minecraft:lapis_lazuli - minecraft:clock -|sithcompanion:oops_button|For the block you did not mean to break
+4|new|grid|minecraft:iron_ingot minecraft:firework_rocket minecraft:iron_ingot minecraft:purple_dye minecraft:dispenser minecraft:yellow_dye minecraft:iron_ingot botania:mana_powder minecraft:iron_ingot|sithcompanion:party_cannon|Birthdays, weddings, chickens
+5|new|grid|gtceu:steel_plate minecraft:tnt gtceu:steel_plate minecraft:slime_ball mekanism:alloy_infused minecraft:slime_ball gtceu:steel_plate minecraft:dispenser gtceu:steel_plate|sithcompanion:honest_duplicator|The famous bug, sold as a machine
+7|new|grid|minecraft:gold_ingot minecraft:experience_bottle minecraft:gold_ingot minecraft:stone_bricks industrialforegoing:machine_frame_pity minecraft:stone_bricks minecraft:gold_ingot evilcraft:dark_tank minecraft:gold_ingot|sithcompanion:experience_fountain|A bank for levels, open all night

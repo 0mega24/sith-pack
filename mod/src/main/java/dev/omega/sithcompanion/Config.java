@@ -1,0 +1,69 @@
+package dev.omega.sithcompanion;
+
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.enchantment.Enchantment;
+import net.minecraftforge.common.ForgeConfigSpec;
+import net.minecraftforge.registries.ForgeRegistries;
+
+/** config/sithcompanion-common.toml */
+public final class Config {
+    private static final ForgeConfigSpec.Builder B = new ForgeConfigSpec.Builder();
+
+    public static final ForgeConfigSpec.IntValue FLAT_XP_FROM = B
+        .comment("From this level on, every level costs the same. Vanilla makes level 300 cost 11 times level 100. -1: vanilla")
+        .defineInRange("flatExperienceFrom", 30, -1, 10000);
+    public static final ForgeConfigSpec.ConfigValue<List<? extends String>> CAPS = B
+        .comment("Highest level of an enchantment, where its effect stops growing: \"id=level\".", "One that has a single level in its own mod keeps that, unless it is listed here.")
+        .defineList("enchantmentCaps", List.of(
+            "minecraft:depth_strider=3",
+            "minecraft:quick_charge=5", "minecraft:swift_sneak=5", "minecraft:lure=10",
+            "minecraft:protection=9", "minecraft:fire_protection=10", "minecraft:blast_protection=10",
+            "minecraft:projectile_protection=10", "minecraft:feather_falling=7", "minecraft:frost_walker=14"), o -> o instanceof String s && s.contains("="));
+    public static final ForgeConfigSpec.ConfigValue<List<? extends String>> GUN_TIERS = B
+        .comment("Items that tune a gun in an anvil, in order. Each one multiplies its damage by gunTierPower")
+        .defineList("gunTiers", List.of(
+            "mekanism:alloy_infused", "botania:manasteel_block", "bloodmagic:infusedslate", "mekanism:alloy_atomic",
+            "botania:terrasteel_block", "gtceu:nano_processor_mainframe", "draconicevolution:wyvern_core", "gtceu:neutronium_ingot",
+            "draconicevolution:awakened_core", "avaritia:infinity_ingot"), o -> o instanceof String);
+    public static final ForgeConfigSpec.DoubleValue GUN_TIER_POWER = B.defineInRange("gunTierPower", 1.7, 1, 10);
+    public static final ForgeConfigSpec.IntValue FOUNTAIN_RATE = B
+        .comment("Experience points a second from an Experience Fountain")
+        .defineInRange("fountainPointsPerSecond", 2000, 1, 1000000);
+    public static final ForgeConfigSpec SPEC = B.build();
+
+    private static List<? extends String> parsed;
+    private static Map<Enchantment, Integer> caps = Map.of();
+
+    /** The highest level of an enchantment, or 0 for no cap. One that never had a second level does not get one. */
+    public static int cap(Enchantment ench) {
+        int listed = listed(ench);
+        return listed == 0 && ench.getMaxLevel() == 1 ? 1 : listed;
+    }
+
+    /** What the table says, or 0. */
+    public static int listed(Enchantment ench) {
+        if (!SPEC.isLoaded()) return 0;
+        List<? extends String> now = CAPS.get();
+        if (now != parsed) {
+            Map<Enchantment, Integer> m = new HashMap<>();
+            for (String s : now) {
+                String[] p = s.split("=", 2);
+                Enchantment e = ForgeRegistries.ENCHANTMENTS.getValue(ResourceLocation.tryParse(p[0].trim()));
+                if (e != null) m.put(e, Integer.parseInt(p[1].trim()));
+            }
+            caps = m;
+            parsed = now;
+        }
+        return caps.getOrDefault(ench, 0);
+    }
+
+    /** Vanilla points from a level to the next one. */
+    public static int levelCost(int level) {
+        return level >= 30 ? 112 + (level - 30) * 9 : level >= 15 ? 37 + (level - 15) * 5 : 7 + level * 2;
+    }
+
+    private Config() {}
+}

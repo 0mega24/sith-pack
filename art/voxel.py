@@ -18,7 +18,7 @@ RAMP = dict(
     violet="2b1745 4a2b70 6d469b 9468c2 bd97e2", blue="0f1c3f 1c3468 2d5093 4877ba 7ca9dc", cyan="0b3033 135357 1f7b7c 38a8a2 7fdacb",
     teal="071f22 0d3338 164a4e 236468 3d8788", green="10300f 1f5020 357335 54974b 82bd6b", glass="4d6f86 7fa3b8 a6c6d6 c8e0ea eef8fc",
     orange="5a2206 8f3d0c c25f16 e5862d f8b562", pink="4a1533 7c2a57 ad467c d2709f eda5c3", void="020104 07040d 0f0a1b 1b1430 2d2350",
-    potato="5e3c0f 9a6a1c c99431 e6b950 f8dc88", sack="4d3a22 77603c 9a7f55 b89c70 d3ba90", cork="4a2f18 744d29 966a3d b48653 cfa574",
+    potato="6b3f06 b87a12 ecae2a ffd34f fff3a8", sack="4d3a22 77603c 9a7f55 b89c70 d3ba90", cork="4a2f18 744d29 966a3d b48653 cfa574",
     glow="b8400c e8701c ffa53a ffd36c fff3c4", plum="1b0826 35104a 511b6e 722f95 9b54bf", stone="3a3a3d 565659 717175 8c8c90 a8a8ac",
     leather="2f1a10 4c2b1a 6a3f28 87553a a47153",
 )
@@ -42,6 +42,35 @@ def frame(f, a, b):
     }[f]
 
 
+GAP = 0.06  # model units between two faces that would share a plane
+
+
+def overlap(p, q, n):
+    """Shared area of two flat convex shapes that lie in one plane."""
+    x = np.array(p[1]) - p[0]
+    x = x / np.linalg.norm(x)
+    y = np.cross(n, x)
+    flat = lambda c: [((v - p[0]) @ x, (v - p[0]) @ y) for v in c]
+    a, b = flat(p), flat(q)
+    area = lambda c: sum(c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1] for i in range(len(c))) / 2
+    a, b = (c if area(c) > 0 else c[::-1] for c in (a, b))
+    for i in range(len(b)):
+        (x0, y0), (x1, y1) = b[i - 1], b[i]
+        side = lambda v: (x1 - x0) * (v[1] - y0) - (y1 - y0) * (v[0] - x0)
+        out = []
+        for j in range(len(a)):
+            s0, s1 = side(a[j - 1]), side(a[j])
+            if s0 * s1 < 0:
+                t = s0 / (s0 - s1)
+                out.append(tuple(a[j - 1][d] + t * (a[j][d] - a[j - 1][d]) for d in (0, 1)))
+            if s1 >= 0:
+                out.append(a[j])
+        a = out
+        if len(a) < 3:
+            return 0
+    return abs(area(a))
+
+
 def rnd(*v):
     h = 2166136261
     for x in v:
@@ -50,8 +79,8 @@ def rnd(*v):
 
 
 class Model:
-    def __init__(self, name, view="iso", scale=None):
-        self.name, self.view, self.scale, self.boxes = name, view, scale, []
+    def __init__(self, name, view="iso", scale=None, ns="kubejs", block=False):
+        self.name, self.view, self.scale, self.boxes, self.ns, self.block = name, view, scale, [], ns, block
 
     def box(self, x0, y0, z0, x1, y1, z1, mat, rot=None, alpha=255, look=None, **decal):
         """rot=(axis, angle[, origin]). decal: n/s/w/e/u/d or all = rows of INK letters, centred."""
@@ -83,25 +112,38 @@ class Model:
         return self
 
     def paint(self, bx, f, w, h):
+        """Shade like hand-made pixel art: light from the top left, a clean edge, and marks that say what it is made of."""
         px = np.zeros((h, w, 4), np.uint8)
         ramp, s = RAMP[bx["m"]], bx["surf"]
+        side = f not in ("up", "down")
         for v in range(h):
             for u in range(w):
                 t = 2.0 + bx["tone"]
-                n = rnd(u + bx["a"][0], v + bx["a"][1], FACES.index(f), bx["b"][2])
-                if s == "wood":
-                    t += (-1 if v % 4 == 3 else 0) + (0.6 if n > 0.8 else -0.6 if n < 0.2 else 0)
-                elif s == "metal":
-                    t += (1 if (u + v) % 11 in (2, 3) else 0) - (0.6 if v > h * 0.7 else 0)
-                elif s == "rough":
-                    t += 1.2 if n > 0.82 else -1.2 if n < 0.2 else 0.6 if n > 0.62 else -0.6 if n < 0.38 else 0
-                elif s != "flat":
-                    t += 0.6 if n > 0.94 else -0.6 if n < 0.06 else 0
-                if s != "flat" and w > 2 and h > 1:
-                    t += 0.8 if v == 0 else -0.8 if v == h - 1 else 0
-                    t += 0.4 if u == 0 else -0.4 if u == w - 1 else 0
+                edge = s != "flat" and w > 2 and h > 1
+                if s == "wood":  # planks of four rows with a seam, and one long grain line in each
+                    row, plank = v % 4, v // 4
+                    if row == 3 and h > 4:
+                        t -= 1
+                    elif row == 1 and (u + plank * 5) % 9 < 5:
+                        t -= 0.6
+                    elif row == 0:
+                        t += 0.6
+                elif s == "metal":  # one band of light across the face, darker towards the ground
+                    band = u + v - (w + h) * 0.32
+                    t += 1 if 0 <= band < 2 and min(w, h) > 3 else 0
+                    t -= 0.6 if side and h > 4 and v >= h * 0.72 else 0
+                elif s == "rough":  # clumps, never single dots
+                    n = rnd((u + (v // 2) % 2) // 2 + bx["a"][0], v // 2 + bx["a"][1], FACES.index(f))
+                    t += 1 if n > 0.8 else -1 if n < 0.22 else 0
+                elif s != "flat" and s != "glass" and side and h > 5 and v >= h * 0.6:
+                    t -= 0.6
+                if edge:
+                    if v == 0 or u == 0:
+                        t += 1 if v == 0 else 0.6
+                    if v == h - 1 or u == w - 1:
+                        t -= 1 if v == h - 1 else 0.6
                 if s == "glass":
-                    t += 1.5 if (u - v) in (0, -1) else 0
+                    t += 1.5 if (u - v) in (1, 2) and min(w, h) > 3 else 0
                 px[v, u] = (*ramp[int(min(4, max(0, round(t))))], bx["alpha"])
         art = bx["d"].get(f[0]) or bx["d"].get("all")
         if art:
@@ -115,15 +157,60 @@ class Model:
                         px[v + oy, u + ox] = (*RAMP[m][t], 255)
         return px
 
+    def quads(self):
+        """Every face as (box, face, axis of the box it moves along, four corners, normal) in model space."""
+        for k, bx in enumerate(self.boxes):
+            m, o = np.eye(3), np.zeros(3)
+            if bx["rot"]:
+                ax, an, *at = bx["rot"]
+                m, o = turn(ax, an), np.array(at[0] if at else [(a + b) / 2 for a, b in zip(bx["a"], bx["b"])], float)
+            for f in FACES:
+                p, u, v, w, h = frame(f, bx["a"], bx["b"])
+                if w > 0 and h > 0:
+                    p, u, v = np.array(p, float), np.array(u, float) * w, np.array(v, float) * h
+                    c = [m @ (q - o) + o for q in (p, p + u, p + u + v, p + v)]
+                    n = np.cross(v, u)
+                    yield k, f, c, m @ (n / np.linalg.norm(n))
+
+    def fights(self):
+        """Pairs of faces that look the same way from the same plane and overlap: these flicker."""
+        qs, out = list(self.quads()), []
+        for i, (k, f, c, n) in enumerate(qs):
+            for kk, ff, cc, nn in qs[i + 1:]:
+                if kk != k and n @ nn > 0.9999 and abs(n @ (cc[0] - c[0])) < GAP * 0.6 and overlap(c, cc, n) > 0.02:
+                    out.append((k, f, kk, ff))
+        return out
+
+    def settle(self):
+        """Lift the smaller face of each such pair a little, until none is left."""
+        for _ in range(40):
+            bad = self.fights()
+            if not bad:
+                return self
+            done = set()
+            for k, f, kk, ff in bad:
+                area = lambda i, g: (lambda r: r[3] * r[4])(frame(g, self.boxes[i]["a"], self.boxes[i]["b"]))
+                i, g = (k, f) if area(k, f) < area(kk, ff) else (kk, ff)
+                if (i, g) in done:
+                    continue
+                done.add((i, g))
+                ax, hi = dict(north=(2, 0), south=(2, 1), west=(0, 0), east=(0, 1), up=(1, 1), down=(1, 0))[g]
+                end = "b" if hi else "a"
+                v = list(self.boxes[i][end])
+                v[ax] = round(v[ax] + (GAP if hi else -GAP), 3)
+                self.boxes[i][end] = tuple(v)
+        raise SystemExit(f"{self.name}: faces still fight: {self.fights()[:4]}")
+
     def build(self):
         """Paint every face, pack them in one square texture, return (texture, elements)."""
+        self.settle()
         tiles, seen = [], {}
         for k, bx in enumerate(self.boxes):
             for f in FACES:
                 _, _, _, w, h = frame(f, bx["a"], bx["b"])
                 if w <= 0 or h <= 0:
                     continue
-                px = self.paint(bx, f, max(1, math.ceil(w)), max(1, math.ceil(h)))
+                px = self.paint(bx, f, max(1, math.ceil(w - 0.2)), max(1, math.ceil(h - 0.2)))
                 key = px.tobytes() + bytes(px.shape[:2])
                 tiles.append((k, f, seen.setdefault(key, px), key))
         for size in (16, 32, 64, 128):
@@ -181,8 +268,12 @@ class Model:
         disp = dict(gui=dict(rotation=rot, translation=[*mid, 0], scale=[sc] * 3), ground=dict(translation=[0, 3, 0], scale=[0.4] * 3), fixed=dict(rotation=[0, 0, 0], scale=[0.8] * 3),
                     thirdperson_righthand=dict(rotation=[10, turn[1], 0], translation=[0, 3, 1], scale=[x * 0.8 for x in hand]),
                     firstperson_righthand=dict(rotation=[5, turn[1] + 10, 0], translation=[0, 4.5, 0], scale=hand))
-        return dict(credit="art/models.py", render_type="minecraft:translucent" if any(b["alpha"] < 255 for b in self.boxes) else "minecraft:cutout",
-                    textures={"0": f"kubejs:item/model/{self.name}", "particle": f"kubejs:item/model/{self.name}"}, gui_light="side" if self.view == "iso" else "front", elements=els, display=disp)
+        tex = f"{self.ns}:{'block' if self.block else 'item'}/model/{self.name}"
+        base = dict(parent="block/block") if self.block else {}
+        if self.block:
+            disp = dict(gui=dict(rotation=[30, 225, 0], translation=[0, 0, 0], scale=[0.625] * 3))
+        return dict(**base, credit="art/models.py", render_type="minecraft:translucent" if any(b["alpha"] < 255 for b in self.boxes) else "minecraft:cutout",
+                    textures={"0": tex, "particle": tex}, gui_light="side" if self.view == "iso" else "front", elements=els, display=disp)
 
     def render(self, tex, els, size=96):
         """What the inventory slot shows."""
@@ -240,12 +331,13 @@ VIEWS = {"iso": ([30, 225, 0], 0.72), "front": ([14, 206, 0], 0.98), "tilt": ([1
 
 def write(models, root):
     root = Path(root)
-    for d in ("models/item", "textures/item/model"):
-        (root / d).mkdir(parents=True, exist_ok=True)
     out = {}
     for m in models:
+        kind = "block" if m.block else "item"
+        for d in (f"models/{kind}", f"textures/{kind}/model"):
+            (root / d).mkdir(parents=True, exist_ok=True)
         tex, els = m.build()
-        Image.fromarray(tex).save(root / f"textures/item/model/{m.name}.png", optimize=True)
-        (root / f"models/item/{m.name}.json").write_text(json.dumps(m.json(els), separators=(",", ":")))
+        Image.fromarray(tex).save(root / f"textures/{kind}/model/{m.name}.png", optimize=True)
+        (root / f"models/{kind}/{m.name}.json").write_text(json.dumps(m.json(els), separators=(",", ":")))
         out[m.name] = m.render(tex, els)
     return out
