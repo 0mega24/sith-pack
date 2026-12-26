@@ -2,6 +2,7 @@ package dev.omega.sithcompanion.block;
 
 import dev.omega.sithcompanion.Companion;
 import dev.omega.sithcompanion.Config;
+import dev.omega.sithcompanion.item.CompressedItem;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
@@ -38,9 +39,11 @@ import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.common.util.LazyOptional;
 import net.minecraftforge.fluids.FluidStack;
 import net.minecraftforge.fluids.capability.IFluidHandler;
+import net.minecraftforge.items.IItemHandler;
+import net.minecraftforge.items.ItemStackHandler;
 import org.jetbrains.annotations.Nullable;
 
-/** A bank of experience points. Stand on it to get them, crouch and click to put yours in. */
+/** A bank of experience points. Stand on it to get them, crouch and click to put yours in. It also eats compressed items. */
 public class FountainBlock extends BaseEntityBlock {
     private static final VoxelShape SHAPE = Block.box(1, 0, 1, 15, 8, 15);
     private static final TagKey<Fluid> EXPERIENCE = TagKey.create(Registries.FLUID, new ResourceLocation("forge", "experience"));
@@ -66,8 +69,8 @@ public class FountainBlock extends BaseEntityBlock {
         if (!(level.getBlockEntity(pos) instanceof Tile t)) return InteractionResult.PASS;
         if (level.isClientSide) return InteractionResult.SUCCESS;
         ItemStack held = player.getItemInHand(hand);
-        if (held.is(Items.EXPERIENCE_BOTTLE)) {
-            t.add(7L * held.getCount());
+        if (worth(held) > 0) {
+            t.add(worth(held) * held.getCount());
             if (!player.getAbilities().instabuild) held.setCount(0);
         } else if (player.isShiftKeyDown() && held.isEmpty()) {
             t.add(points(player));
@@ -76,6 +79,11 @@ public class FountainBlock extends BaseEntityBlock {
         }
         player.displayClientMessage(Component.translatable("sithcompanion.fountain.stored", String.format("%,d", t.points)), true);
         return InteractionResult.CONSUME;
+    }
+
+    /** Points for one of these, or 0. */
+    private static long worth(ItemStack s) {
+        return s.is(Items.EXPERIENCE_BOTTLE) ? 7 : s.getItem() instanceof CompressedItem c ? c.points() : 0;
     }
 
     /** What the levels of a player are worth, by the same rule that hands them out. */
@@ -139,6 +147,20 @@ public class FountainBlock extends BaseEntityBlock {
             }
         });
 
+        private final LazyOptional<IItemHandler> items = LazyOptional.of(() -> new ItemStackHandler(1) {
+            @Override
+            public ItemStack insertItem(int slot, ItemStack s, boolean simulate) {
+                if (worth(s) <= 0) return s;
+                if (!simulate) add(worth(s) * s.getCount());
+                return ItemStack.EMPTY;
+            }
+
+            @Override
+            public boolean isItemValid(int slot, ItemStack s) {
+                return worth(s) > 0;
+            }
+        });
+
         public Tile(BlockPos p, BlockState s) {
             super(Companion.FOUNTAIN_TILE.get(), p, s);
         }
@@ -178,13 +200,14 @@ public class FountainBlock extends BaseEntityBlock {
 
         @Override
         public <T> LazyOptional<T> getCapability(Capability<T> cap, @Nullable Direction side) {
-            return cap == ForgeCapabilities.FLUID_HANDLER ? fluid.cast() : super.getCapability(cap, side);
+            return cap == ForgeCapabilities.FLUID_HANDLER ? fluid.cast() : cap == ForgeCapabilities.ITEM_HANDLER ? items.cast() : super.getCapability(cap, side);
         }
 
         @Override
         public void invalidateCaps() {
             super.invalidateCaps();
             fluid.invalidate();
+            items.invalidate();
         }
     }
 }

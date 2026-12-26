@@ -373,6 +373,18 @@ for x in (1, 13.5):
     for z in (1, 13.5):
         m.box(x, 2, z, x + 1.5, 13, z + 1.5, "gold")
 
+m = mod("matter_press", block=True)
+m.box(0, 0, 0, 16, 3, 16, "steel:metal").box(3, 3, 3, 13, 4, 13, "dark:metal").box(5, 4, 5, 11, 8, 11, "purple:glass", u=["CCCCCC", "CWWWWC", "CWCCWC", "CWCCWC", "CWWWWC", "CCCCCC"])
+m.box(4, 8, 4, 12, 10, 12, "gold:metal").box(6.5, 10, 6.5, 9.5, 13, 9.5, "steel@1:metal").box(1, 13, 1, 15, 16, 15, "steel:metal", u=["." * 14] * 4 + ["....KKKKKK...."] * 6 + ["." * 14] * 4)
+for x in (0.5, 13.5):
+    for z in (0.5, 13.5):
+        m.box(x, 3, z, x + 2, 13, z + 2, "gold:metal")
+
+for name, shell, gem in [("compactor", "bronze", "blue"), ("compactor_2", "gold", "orange"), ("compactor_3", "violet", "pink")]:
+    m = mod(name, "iso")
+    m.box(3, 2, 4, 13, 5, 12, shell + ":metal").box(4, 5, 5, 12, 7, 11, gem + ":glass").box(3, 7, 4, 13, 10, 12, shell + ":metal")
+    m.box(6, 10, 6, 10, 11, 10, "steel:metal").box(5, 11, 7, 11, 12, 9, "steel@1:metal").box(2, 3, 6, 3, 9, 10, "steel:metal").box(13, 3, 6, 14, 9, 10, "steel:metal")
+
 m = mod("fortune_cookie", "low")
 m.box(2, 4, 5, 7, 8, 11, "cork@1", rot=("z", -22.5, (8, 6, 8))).box(9, 4, 5, 14, 8, 11, "cork@1", rot=("z", 22.5, (8, 6, 8))).box(5.5, 6, 5.6, 10.5, 10, 10.4, "cork").box(3.5, 3, 7, 12, 4.2, 9, "white", rot=("z", 22.5), n=["KK.KKK.."])
 m = mod("friend_compass", "tilt")

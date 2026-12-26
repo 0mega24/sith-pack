@@ -10,6 +10,7 @@ import dev.emi.emi.api.stack.EmiIngredient;
 import dev.emi.emi.api.stack.EmiStack;
 import dev.emi.emi.api.widget.WidgetHolder;
 import dev.omega.sithcompanion.Companion;
+import dev.omega.sithcompanion.PressRecipe;
 import dev.omega.sithcompanion.WorldRecipe;
 import dev.omega.sithcompanion.WorldRecipe.How;
 import java.util.EnumMap;
@@ -22,7 +23,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.SpawnEggItem;
 import net.minecraftforge.registries.ForgeRegistries;
 
-/** One recipe page for each way to craft in the world. */
+/** One recipe page for each way to craft in the world, and one for the press. */
 @EmiEntrypoint
 public class EmiWorld implements EmiPlugin {
     private static final Map<How, EmiRecipeCategory> PAGES = new EnumMap<>(How.class);
@@ -48,6 +49,54 @@ public class EmiWorld implements EmiPlugin {
             reg.addWorkstation(page, icon);
         }
         reg.getRecipeManager().getAllRecipesFor(Companion.WORLD.get()).forEach(r -> reg.addRecipe(new Page(r)));
+        EmiStack press = EmiStack.of(Companion.PRESS_BLOCK.get());
+        EmiRecipeCategory page = new EmiRecipeCategory(Companion.id("press"), press);
+        reg.addCategory(page);
+        for (var i : List.of(Companion.PRESS_BLOCK, Companion.COMPACTOR, Companion.COMPACTOR_2, Companion.COMPACTOR_3)) reg.addWorkstation(page, EmiStack.of(i.get()));
+        for (PressRecipe r : reg.getRecipeManager().getAllRecipesFor(Companion.PRESS.get())) {
+            reg.addRecipe(new Press(page, r.id(), EmiIngredient.of(r.item(), r.count()), EmiStack.of(r.result()), r.back().isEmpty() ? "final" : "pack"));
+            if (!r.back().isEmpty()) reg.addRecipe(new Press(page, new ResourceLocation(r.id().getNamespace(), "/open/" + r.id().getPath()), EmiStack.of(r.result()), EmiStack.of(r.back(), r.back().getCount()), "signal"));
+        }
+    }
+
+    private record Press(EmiRecipeCategory page, ResourceLocation id, EmiIngredient in, EmiStack out, String note) implements EmiRecipe {
+        @Override
+        public EmiRecipeCategory getCategory() {
+            return page;
+        }
+
+        @Override
+        public ResourceLocation getId() {
+            return id;
+        }
+
+        @Override
+        public List<EmiIngredient> getInputs() {
+            return List.of(in);
+        }
+
+        @Override
+        public List<EmiStack> getOutputs() {
+            return List.of(out);
+        }
+
+        @Override
+        public int getDisplayWidth() {
+            return 150;
+        }
+
+        @Override
+        public int getDisplayHeight() {
+            return 44;
+        }
+
+        @Override
+        public void addWidgets(WidgetHolder w) {
+            w.addSlot(in, 24, 4);
+            w.addTexture(EmiTexture.EMPTY_ARROW, 54, 5);
+            w.addSlot(out, 90, 0).large(true).recipeContext(this);
+            w.addText(Component.translatable("sithcompanion.press.note." + note), 0, 32, 0x555555, false);
+        }
     }
 
     private record Page(WorldRecipe r) implements EmiRecipe {

@@ -4,6 +4,8 @@ import dev.omega.sithcompanion.block.CannonBlock;
 import dev.omega.sithcompanion.block.DuplicatorBlock;
 import dev.omega.sithcompanion.block.FountainBlock;
 import dev.omega.sithcompanion.block.MailboxBlock;
+import dev.omega.sithcompanion.block.PressBlock;
+import dev.omega.sithcompanion.item.CompactorItem;
 import dev.omega.sithcompanion.item.CompassItem;
 import dev.omega.sithcompanion.item.CookieItem;
 import dev.omega.sithcompanion.item.CriticItem;
@@ -51,20 +53,28 @@ public class Companion {
     public static final RegistryObject<RecipeType<WorldRecipe>> WORLD = TYPES.register("world", () -> RecipeType.simple(id("world")));
     public static final RegistryObject<RecipeSerializer<WorldRecipe>> WORLD_SERIALIZER = SERIALIZERS.register("world", WorldRecipe.Serializer::new);
 
+    public static final RegistryObject<RecipeType<PressRecipe>> PRESS = TYPES.register("press", () -> RecipeType.simple(id("press")));
+    public static final RegistryObject<RecipeSerializer<PressRecipe>> PRESS_SERIALIZER = SERIALIZERS.register("press", PressRecipe.Serializer::new);
+
     public static final RegistryObject<Block> MAILBOX = block("quest_mailbox", () -> new MailboxBlock(solid(SoundType.WOOD)));
     public static final RegistryObject<Block> FOUNTAIN = block("experience_fountain", () -> new FountainBlock(solid(SoundType.STONE).lightLevel(s -> 12)));
     public static final RegistryObject<Block> CANNON = block("party_cannon", () -> new CannonBlock(solid(SoundType.METAL)));
     public static final RegistryObject<Block> DUPLICATOR = block("honest_duplicator", () -> new DuplicatorBlock(solid(SoundType.METAL)));
+    public static final RegistryObject<Block> PRESS_BLOCK = block("matter_press", () -> new PressBlock(solid(SoundType.METAL)));
 
     public static final RegistryObject<Item> COOKIE = ITEMS.register("fortune_cookie", CookieItem::new);
     public static final RegistryObject<Item> COMPASS = ITEMS.register("friend_compass", CompassItem::new);
     public static final RegistryObject<Item> OOPS = ITEMS.register("oops_button", OopsItem::new);
     public static final RegistryObject<Item> CRITIC = ITEMS.register("house_critic", CriticItem::new);
     public static final RegistryObject<Item> SCRAPBOOK = ITEMS.register("scrapbook", ScrapbookItem::new);
+    public static final RegistryObject<Item> COMPACTOR = ITEMS.register("compactor", () -> new CompactorItem(1, 1));
+    public static final RegistryObject<Item> COMPACTOR_2 = ITEMS.register("compactor_2", () -> new CompactorItem(3, 2));
+    public static final RegistryObject<Item> COMPACTOR_3 = ITEMS.register("compactor_3", () -> new CompactorItem(7, 2));
 
     public static final RegistryObject<BlockEntityType<MailboxBlock.Tile>> MAILBOX_TILE = tile("quest_mailbox", MailboxBlock.Tile::new, MAILBOX);
     public static final RegistryObject<BlockEntityType<FountainBlock.Tile>> FOUNTAIN_TILE = tile("experience_fountain", FountainBlock.Tile::new, FOUNTAIN);
     public static final RegistryObject<BlockEntityType<CannonBlock.Tile>> CANNON_TILE = tile("party_cannon", CannonBlock.Tile::new, CANNON);
+    public static final RegistryObject<BlockEntityType<PressBlock.Tile>> PRESS_TILE = tile("matter_press", PressBlock.Tile::new, PRESS_BLOCK);
 
     static {
         TABS.register("main", () -> CreativeModeTab.builder()
@@ -76,6 +86,7 @@ public class Companion {
 
     public Companion() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+        Compression.register(ITEMS);
         for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, TILES, TYPES, SERIALIZERS, TABS)) r.register(bus);
         HighFive.register();
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);

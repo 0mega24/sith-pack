@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev.legacyforge'
 }
 
-version = '0.1.0'
+version = '0.2.0'
 group = 'dev.omega'
 base { archivesName = 'sithcompanion-1.20.1' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -49,6 +49,9 @@ dependencies {
     modImplementation 'curse.maven:ftb-teams-404468:7499810'
     modImplementation 'curse.maven:ftb-library-404465:8226927'
     modImplementation 'curse.maven:architectury-419699:5137938'
+    modCompileOnly 'curse.maven:quark-243121:6427817'
+    modCompileOnly 'curse.maven:zeta-968868:7335229'
+    modImplementation 'curse.maven:curios-309927:6418456'
     modRuntimeOnly 'curse.maven:apothic-attributes-898963:5634071'
     modRuntimeOnly 'curse.maven:apothic-infinite-1494222:8569361'
     modCompileOnly 'maven.modrinth:fRiHVvU7:Axuu9I9R'
@@ -58,5 +61,12 @@ dependencies {
 processResources {
     inputs.property 'version', version
     filesMatching('META-INF/mods.toml') { expand version: project.version }
+    // An empty model for each compressed item. The game borrows the real one, see CompressedLook.
+    doLast {
+        def models = new File(destinationDir, 'assets/sithcompanion/models/item')
+        new groovy.json.JsonSlurper().parse(file('src/main/resources/compression.json')).each { c ->
+            (1..c.ratios.size()).each { new File(models, "${c.id}_${it}.json").text = '{"parent": "minecraft:item/generated"}' }
+        }
+    }
 }
 jar.manifest.attributes('MixinConfigs': 'sithcompanion.mixins.json')

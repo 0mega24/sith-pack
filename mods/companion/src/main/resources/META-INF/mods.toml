@@ -7,7 +7,7 @@ modId = "sithcompanion"
 version = "${version}"
 displayName = "Sith Companion"
 authors = "omega24"
-description = "Crafting in the world, a quest mailbox, sane enchantment caps, flat experience levels and small joys for the Sith pack."
+description = "Crafting in the world, compressed items, a quest mailbox, sane enchantment caps, flat experience levels and small joys for the Sith pack."
 
 [[dependencies.sithcompanion]]
 modId = "minecraft"
@@ -48,5 +48,19 @@ side = "BOTH"
 modId = "tacz"
 mandatory = true
 versionRange = "[1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.sithcompanion]]
+modId = "quark"
+mandatory = false
+versionRange = "[4,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.sithcompanion]]
+modId = "curios"
+mandatory = true
+versionRange = "[5,)"
 ordering = "AFTER"
 side = "BOTH"

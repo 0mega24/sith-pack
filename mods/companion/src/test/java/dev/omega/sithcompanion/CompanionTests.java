@@ -12,6 +12,7 @@ import dev.ftb.mods.ftbquests.quest.task.ItemTask;
 import dev.ftb.mods.ftbteams.api.FTBTeamsAPI;
 import dev.omega.sithcompanion.block.FountainBlock;
 import dev.omega.sithcompanion.block.MailboxBlock;
+import dev.omega.sithcompanion.item.CompactorItem;
 import dev.omega.sithcompanion.item.CompassItem;
 import dev.omega.sithcompanion.item.CriticItem;
 import dev.omega.sithcompanion.item.OopsItem;
@@ -381,6 +382,72 @@ public class CompanionTests {
         check(h, CompassItem.arrow(o, 0, new Vec3(-9, 0, 0)).equals("\u2192"), "west is right of south");
         check(h, CompassItem.arrow(o, 90, new Vec3(0, 0, 9)).equals("\u2190"), "south is left of west");
         check(h, CompassItem.arrow(o, 180, new Vec3(0, 0, 9)).equals("\u2193"), "behind");
+        h.succeed();
+    }
+
+    private static Item cobble(int tier) {
+        return tier == 0 ? Items.COBBLESTONE : BuiltInRegistries.ITEM.get(Companion.id("cobblestone_" + tier));
+    }
+
+    private static IItemHandler press(GameTestHelper h) {
+        h.setBlock(MID, Companion.PRESS_BLOCK.get());
+        return h.getBlockEntity(MID).getCapability(ForgeCapabilities.ITEM_HANDLER).orElseThrow(IllegalStateException::new);
+    }
+
+    @GameTest(template = "box")
+    public static void pressCountsAndKeepsTheRest(GameTestHelper h) {
+        IItemHandler p = press(h);
+        for (int i = 0; i < 5; i++) check(h, p.insertItem(0, new ItemStack(Items.COBBLESTONE, 62), false).isEmpty(), "takes cobblestone");
+        var tag = h.getBlockEntity(MID).saveWithoutMetadata();
+        h.getBlockEntity(MID).load(tag); // 150 wait inside, more than a saved stack can hold
+        check(h, p.getStackInSlot(1).is(cobble(1)) && p.getStackInSlot(1).getCount() == 1, "310 make one, got " + p.getStackInSlot(1));
+        ItemStack named = new ItemStack(Items.COBBLESTONE).setHoverName(net.minecraft.network.chat.Component.literal("Rocky"));
+        check(h, p.insertItem(0, named, false).getCount() == 1, "leaves Rocky alone");
+        h.setBlock(MID, Blocks.AIR);
+        check(h, count(h, Items.COBBLESTONE) == 150 && count(h, cobble(1)) == 1, "drops " + count(h, Items.COBBLESTONE) + " and " + count(h, cobble(1)));
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
+    public static void pressOpensWithRedstone(GameTestHelper h) {
+        IItemHandler p = press(h);
+        h.setBlock(MID.east(), Blocks.REDSTONE_BLOCK);
+        check(h, p.insertItem(0, new ItemStack(cobble(3)), false).getCount() == 1, "the last tier stays closed");
+        check(h, p.insertItem(0, new ItemStack(cobble(2)), false).isEmpty(), "takes a dense one");
+        int n = 0;
+        for (ItemStack s = p.extractItem(1, 64, false); !s.isEmpty(); s = p.extractItem(1, 64, false)) n += s.is(cobble(1)) ? s.getCount() : 1000;
+        check(h, n == 160, "160 pressed, got " + n);
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
+    public static void compactorKeepsAStack(GameTestHelper h) {
+        Player p = h.makeMockPlayer();
+        CompactorItem small = (CompactorItem) Companion.COMPACTOR.get(), large = (CompactorItem) Companion.COMPACTOR_2.get();
+        ItemStack a = new ItemStack(small), b = new ItemStack(large);
+        check(h, small.choose(a, h.getLevel(), new ItemStack(Items.COBBLESTONE)), "chooses");
+        check(h, !small.choose(a, h.getLevel(), new ItemStack(cobble(1))), "one filter, first tier only");
+        check(h, large.choose(b, h.getLevel(), new ItemStack(Items.COBBLESTONE)) && !large.choose(b, h.getLevel(), new ItemStack(Items.STICK)), "a stick has no tiers");
+        for (int i = 0; i < 4; i++) p.getInventory().add(new ItemStack(Items.COBBLESTONE, 60));
+        for (int i = 0; i < 3; i++) p.getInventory().add(new ItemStack(cobble(1), i < 2 ? 64 : 31));
+        small.run(p, a);
+        check(h, p.getInventory().countItem(Items.COBBLESTONE) == 80 && p.getInventory().countItem(cobble(1)) == 160, "presses 160 of 240, got " + p.getInventory().countItem(cobble(1)));
+        large.run(p, b);
+        check(h, p.getInventory().countItem(cobble(1)) == 0 && p.getInventory().countItem(cobble(2)) == 1, "then a dense one");
+        large.run(p, b);
+        check(h, p.getInventory().countItem(Items.COBBLESTONE) == 80 && p.getInventory().countItem(cobble(2)) == 1, "never the one-way step");
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
+    public static void fountainEatsCompressedItems(GameTestHelper h) {
+        h.setBlock(MID, Companion.FOUNTAIN.get());
+        IItemHandler f = h.getBlockEntity(MID).getCapability(ForgeCapabilities.ITEM_HANDLER).orElseThrow(IllegalStateException::new);
+        check(h, f.insertItem(0, new ItemStack(Items.COBBLESTONE), false).getCount() == 1, "no plain cobblestone");
+        f.insertItem(0, new ItemStack(BuiltInRegistries.ITEM.get(Companion.id("rotten_flesh_2")), 2), false);
+        f.insertItem(0, new ItemStack(Items.EXPERIENCE_BOTTLE, 3), false);
+        long n = ((FountainBlock.Tile) h.getBlockEntity(MID)).points();
+        check(h, n == 2 * 160 * 160 + 21, "points " + n);
         h.succeed();
     }
 }
