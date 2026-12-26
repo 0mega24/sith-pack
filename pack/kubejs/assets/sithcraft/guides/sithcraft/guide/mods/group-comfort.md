@@ -14,6 +14,7 @@ Small things that make each day easier, and the things made for this pack.
 - <ItemImage id="quark:pipe" scale="0.7" /> [Quark](quark.md): The normal game, but nicer
 - <ItemImage id="medieval_deco:barrel_water" scale="0.7" /> [Things that look good](decoration.md): Barrels, hats, collars, plastic
 - <ItemImage id="sithcompanion:experience_fountain" scale="0.7" /> [Experience, stored and spent](experience.md): Levels, stored and spent
+- <ItemImage id="minecraft:lightning_rod" scale="0.7" /> [Crafting without a Table](world-crafting.md): Lightning, anvils, bees and a dance
 - <ItemImage id="sithcompanion:matter_press" scale="0.7" /> [Sith Companion and the matter press](sith-companion.md): The mod made for this pack
 - <ItemImage id="kubejs:holocron" scale="0.7" /> [Coins, circuits, seals and keepsakes](keepsakes.md): Coins, circuits, seals and keepsakes
 

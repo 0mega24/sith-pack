@@ -65,7 +65,7 @@ The pocket compactor does the same while you mine: in your bag, right-click it w
 What for? Large recipes take pressed items. Dense ones make singularities. Collapsed ones become a network cell that never runs out.
 
 ## Crafting without a machine
-Many recipes of this pack happen in the world: throw the items on the floor, then use TNT, water, lava, lightning, a falling anvil or a dance next to them. EMI shows them with a small picture of what to do.
+Many recipes of this pack happen in the world: throw the items on the floor, then use TNT, water, lightning, a falling anvil, a piston, the void, an animal or a dance. EMI shows them with a small picture of what to do. All ways with pictures: [Crafting without a Table](world-crafting.md).
 
 ## Only in this pack
 <Row>

@@ -62,6 +62,7 @@ You know the name? Find it here. You know only what you want to do? The rows in 
 - [Cooking for Blockheads](cooking.md): the kitchen
 - [Cosmetic Armor](decoration.md): wear one, show another
 - [Crafting Station](little-helpers.md): a table that remembers
+- [Crafting without a Table](world-crafting.md): lightning, anvils, the void
 - [Curios](artifacts-relics.md): the extra slots
 - [Cyclic](cyclic.md): a box of small machines
 

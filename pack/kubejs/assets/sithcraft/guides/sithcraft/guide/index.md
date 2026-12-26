@@ -78,4 +78,6 @@ Short pages for everything that needs a structure, a side or a setting. Every mo
   </Column>
 </Row>
 
+**No table, no machine:** [lightning, a falling anvil, the void or a dance](mods/world-crafting.md) make 2,199 recipes.
+
 **All other mods by topic:** [Magic](mods/group-magic.md), [Machines](mods/group-machines.md), [Power and Endgame](mods/group-power.md), [Storage and Transport](mods/group-storage.md), [Farming and Animals](mods/group-farming.md), [Fighting](mods/group-fighting.md), [Exploring](mods/group-exploring.md), [Comfort and Helpers](mods/group-comfort.md).
