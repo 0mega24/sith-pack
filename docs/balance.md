@@ -88,5 +88,8 @@ python3 recipes/balance.py          # --all for the complete lists
 ```
 
 It lists loops with a gain, parts from later chapters, recipes that are too cheap, mods and chapters with few recipes,
-and trades that pay too much. It is a list of questions, not of errors: power and time are not in its numbers. A loop
-that needs a lot of power, or that only makes sand and dye, can stay.
+and trades that pay too much. It is a list of questions, not of errors: power and time are not in its numbers.
+
+A crafting loop with a gain needs a reason to stay, such as "this is the ore doubling of the mod" or "it only makes dye".
+The reasons are in `recipes/loops.txt`, one line for each group of recipes. A loop with no reason shows at the top of the
+list: write its reason, or remove a recipe in `pack/kubejs/server_scripts/no_loops.js`.

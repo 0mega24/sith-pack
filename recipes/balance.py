@@ -276,7 +276,13 @@ def main():
         for x in rows[:show]:
             print("  ", x)
 
-    section("(a) loops with gain", [f"x{g:.2f} {n}\n        back to {t} by {' > '.join(p)}" for g, n, t, p in loops(own, orig, value)])
+    reasons = [line.split("|")[0] for line in (ROOT / "recipes/loops.txt").read_text().splitlines() if line and line[0] != "#"]
+    found = loops(own, orig, value)
+    bare = [f for f in found if not any(r in f[1] for r in reasons)]
+    section("(a) loops with gain and without a reason in loops.txt", [f"x{g:.2f} {n}\n        back to {t} by {' > '.join(p)}" for g, n, t, p in bare])
+    print("   and with a reason:", len(found) - len(bare))
+    if old := [r for r in reasons if not any(r in f[1] for f in found)]:
+        print("   reasons without a loop:", old)
 
     home = homes(own)
     late = []
