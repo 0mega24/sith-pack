@@ -38,14 +38,14 @@ The strongest armor before infinity, a battery the size of a house, and **fusion
 <Recipe id="draconicevolution:machines/basic_crafting_injector" />
 
 ## Fusion crafting
-- Core in the middle. Injectors around it, **at least two blocks away, all looking at the core**.
+- Core in the middle. Injectors around it, **at least three blocks away, all looking at the core**.
 - One item in each injector (right-click). The main item goes in the core.
 - Each injector needs power by itself.
-- Every injector must be as good as the recipe. One basic injector in a wyvern recipe stops it.
+- Every injector must be as good as the recipe. One basic injector with an item in it stops a wyvern recipe.
 - Open the core and press the button. A redstone signal works too.
 
 ## The energy core
-Place the <ItemLink id="draconicevolution:energy_core" />, four stabilizers around it, and open it: it shows the shape as ghost blocks. A pylon with a glass block on top moves power in, a second one moves it out.
+Place the <ItemLink id="draconicevolution:energy_core" />, four stabilizers around it, and open it: it shows the shape as ghost blocks. A pylon below it with a glass block on top moves power in, a second one moves it out. Click the glowing ball to switch.
 
 ## Only in this pack
 **GregTech Assembler, EV:** 4x <ItemImage id="draconicevolution:draconium_dust" scale="0.7" /> <ItemLink id="draconicevolution:draconium_dust" /> + <ItemImage id="kubejs:adept_circuit" scale="0.7" /> <ItemLink id="kubejs:adept_circuit" /> + 4x <ItemImage id="minecraft:gold_ingot" scale="0.7" /> <ItemLink id="minecraft:gold_ingot" /> = 2x <ItemImage id="draconicevolution:draconium_core" scale="0.7" /> <ItemLink id="draconicevolution:draconium_core" />

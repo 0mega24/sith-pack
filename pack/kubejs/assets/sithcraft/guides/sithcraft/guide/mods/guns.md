@@ -26,7 +26,7 @@ item_ids:
   <ItemImage id="tacz:target" scale="2" />
 </Row>
 
-Real guns with recoil, sights and loud noises. You build them at a table from iron and copper. Several gun packs add more models and hand weapons.
+Real guns with recoil, sights and loud noises. You build them at a table, mostly from iron. The rounds are copper and gunpowder. Several gun packs add more models and hand weapons.
 Good for people who do not like to stand next to a zombie.
 
 ## Start here

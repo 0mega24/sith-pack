@@ -31,7 +31,7 @@ Nothing on this page makes you stronger. A base that you like to look at is stil
 | strong colors, light in the wall | [Mekanism Additions](mekanism-tools.md): plastic and glow panels |
 | sourcestone and archwood | [Ars Nouveau](ars-nouveau.md) |
 | livingrock, elf wood | [Botania](botania.md) |
-| a hat | Animal Hats. There are forty |
+| a hat | Animal Hats. There are twenty-five |
 | armor that you do not see | the armor buttons in your inventory (Cosmetic Armor): wear one, show another |
 
 ## Start here

@@ -61,7 +61,7 @@ A new villager can change his job as long as you have not traded with him. Take 
 
 **GregTech Assembler, LV:** 2x <ItemImage id="minecraft:glass_pane" scale="0.7" /> <ItemLink id="minecraft:glass_pane" /> + <ItemImage id="gtceu:steel_plate" scale="0.7" /> <ItemLink id="gtceu:steel_plate" /> + <ItemImage id="evilcraft:dark_gem" scale="0.7" /> <ItemLink id="evilcraft:dark_gem" /> + 4x <ItemImage id="minecraft:gold_ingot" scale="0.7" /> <ItemLink id="minecraft:gold_ingot" /> = <ItemImage id="easy_piglins:barterer" scale="0.7" /> <ItemLink id="easy_piglins:barterer" />
 
-The auto trader normally wants netherite. Not here.
+The normal auto trader wants netherite. This second way does not.
 
 ## Where it leads
 Quest chapter **Beta**, page "Villagers at Work". The piglin box is on "Friends of Gold" in chapter **Theta**.

@@ -61,4 +61,4 @@ Quest chapter **Xi**. Marks of mastery open the greater foci, and two of them go
 Next: [Blood Magic](blood-magic.md), [artifacts and relics](artifacts-relics.md), [Mystical Agriculture](mystical-agriculture.md) for cheap elemental essence.
 
 ## Let it run by itself
-The <ItemLink id="starbunclemania:fluid_sourcelink" /> turns liquids into source, so one pipe of fuel keeps all jars full. More ways: [automation](../auto/index.md).
+The <ItemLink id="starbunclemania:fluid_sourcelink" /> turns Liquefied Source from a pipe back into source for the jars next to it. More ways: [automation](../auto/index.md).

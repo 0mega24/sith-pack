@@ -44,7 +44,7 @@ Hungry goo turns metal blocks into better ore. From those four metals you make t
 | 4 | netherite block | Eclipse Alloy |
 
 Each goo is made from the one before. The goo has six sides, so it can work on several blocks at once.
-**A goo gets tired and stops** (it is then called "Exhausted"). Wake it with a right-click: goo 1 wants sugar or rotten flesh, goo 2 nether wart or blaze powder, goo 3 chorus fruit or an ender pearl, goo 4 sculk.
+**A goo gets tired and stops** (it is then called "Exhausted"). Wake it with a right-click: goo 1 wants sugar or rotten flesh, goo 2 nether wart or blaze powder, goo 3 chorus fruit or an ender pearl, goo 4 sculk or a sculk catalyst. A new goo sleeps too, so wake it first.
 
 A machine such as the <ItemLink id="justdirethings:clickert1" /> works on the block **in front of it**. Turn it with the <ItemLink id="justdirethings:ferricore_wrench" />. Inside, set how often it works and what redstone does.
 
@@ -62,4 +62,4 @@ Quest chapter **Upsilon**, the first three pages. The <ItemLink id="kubejs:red_b
 Next: [gadgets](gadgets.md), [RFTools](rftools.md), [Powah](powah.md).
 
 ## Let it run by itself
-A placer puts an iron block next to the goo. A breaker on the other side mines the ore. Pipes do the rest. More ways: [automation](../auto/index.md).
+A placer puts an iron block next to the goo. A breaker on the other side, with a pickaxe inside, mines the ore. Pipes do the rest. More ways: [automation](../auto/index.md).

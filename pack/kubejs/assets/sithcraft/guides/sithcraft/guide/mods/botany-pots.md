@@ -46,7 +46,7 @@ Better soil is faster. Inferium farmland and its big sisters work as soil too.
   <Recipe id="kubejs:cross/ultra_terracotta_botany_pot_1" />
 </Row>
 
-The Elite pot is twice as fast with twice the harvest. The Ultra pot is six times as fast with six times the harvest.
+The Elite pot is 8 times as fast with 8 times the harvest. The Ultra pot is 24 times as fast with 24 times the harvest.
 
 ## Where it leads
 Quest chapter **Gamma**, page "Pots That Farm". The golden potato in chapter Omega wants a million potatoes. This is how people do it.

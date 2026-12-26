@@ -40,7 +40,7 @@ It is slow at first and then never stops. The best base for people who like farm
 
 ## The altar
 Place the altar first. **It shows you in the world where the eight pedestals go.** Put the seed base on the altar and the eight other items on the pedestals, in any order.
-Then give the altar a redstone signal, for example a button on its side. Nothing happens without the signal. This is what people forget.
+Then click the altar with the <ItemLink id="mysticalagriculture:wand" />, or give it a redstone signal, for example a button on its side. Nothing happens without that. This is what people forget.
 
 | Tier | Essence |
 |---|---|
@@ -71,4 +71,4 @@ Next: [awakening and beyond](mystical-beyond.md), [botany pots](botany-pots.md) 
 See it built, block by block: [Infusion Altar](../build/infusion-altar.md).
 
 ## Let it run by itself
-A <ItemLink id="mysticalagriculture:harvester" /> cuts the field and replants. A hopper pot is smaller and needs no field at all. More ways: [farm and pots](../auto/farm.md), [automation](../auto/index.md).
+A <ItemLink id="mysticalagriculture:harvester" /> cuts the 3x3 field in front of its face and replants. It wants two Soulium Ingots from the Nether. A hopper pot is smaller and needs no field at all, but it wants essence farmland of the seed's tier. More ways: [farm and pots](../auto/farm.md), [automation](../auto/index.md).

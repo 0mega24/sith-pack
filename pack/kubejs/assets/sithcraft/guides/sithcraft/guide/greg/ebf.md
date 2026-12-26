@@ -56,7 +56,7 @@ This furnace makes aluminium, stainless steel and every better metal after that.
 2. Connect power to both energy hatches.
 3. Put a programmed circuit in the input bus when the recipe shows one.
 
-Try steel first: iron ingots, and oxygen in the input hatch.
+Try steel first: wrought iron ingots, and oxygen in the input hatch.
 
 ## If it does not start
 

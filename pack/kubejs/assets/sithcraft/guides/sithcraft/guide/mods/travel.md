@@ -31,8 +31,8 @@ Never walk the same way twice. Waystones are doors between places, two compasses
 ## Start here
 1. **In a village, click the waystone.** Now it is on your list, for ever.
 2. Make your own <ItemLink id="waystones:waystone" /> at home and click it.
-3. Click any waystone and choose where to go. It costs a few levels.
-4. Take <ItemLink id="waystones:return_scroll" /> with you. One click and you are home.
+3. Click any waystone and choose where to go. It is free in this pack.
+4. Take <ItemLink id="waystones:return_scroll" /> with you. One click brings you to the nearest waystone you know.
 5. Press <KeyBind id="key.journeymap.map_toggle_alt" /> for the big map. Double-click a place to save it.
 
 <Row>
@@ -50,7 +50,7 @@ Never walk the same way twice. Waystones are doors between places, two compasses
 | Nature's Compass | find a biome: jungle, snow, cherry trees |
 | Explorer's Compass | find a building: village, fortress, temple |
 
-`/sethome` and `/home` work too, and they cost nothing. Pets travel with you if they stand close or on a lead.
+`/sethome` and `/home` work too, and they cost nothing. Tame pets that stand close travel with you, if they do not sit. Other animals need a lead.
 
 ## Only in this pack
 <Row>

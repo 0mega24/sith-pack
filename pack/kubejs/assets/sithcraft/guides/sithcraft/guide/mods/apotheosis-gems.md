@@ -40,7 +40,7 @@ It is the cheapest way to get strong before you have machines.
 ## Good to know
 - Rarity goes common, uncommon, rare, epic, mythic. The simple table stops at rare. The <ItemLink id="apotheosis:reforging_table" /> goes on.
 - Two equal gems and dust make one better gem in the <ItemLink id="apotheosis:gem_cutting_table" />.
-- To take a gem out again, you lose either the gem or the item. Choose well.
+- To take gems out again, use a <ItemLink id="apotheosis:sigil_of_withdrawal" /> on a smithing table.
 - A **boss** can wake up near you. The chat tells you. It drops very good gear and it hits hard.
 - Break a monster spawner with a Silk Touch pickaxe to move it. Right-click it with items to change how it works. EMI lists them.
 
@@ -49,7 +49,7 @@ It is the cheapest way to get strong before you have machines.
 
 **Enchanting Apparatus (first item in the middle):** <ItemImage id="minecraft:totem_of_undying" scale="0.7" /> <ItemLink id="minecraft:totem_of_undying" /> + 2x <ItemImage id="minecraft:rotten_flesh" scale="0.7" /> <ItemLink id="minecraft:rotten_flesh" /> + 2x <ItemImage id="minecraft:bone" scale="0.7" /> <ItemLink id="minecraft:bone" /> + 4,000 source = <ItemImage id="apotheosis:boss_summoner" scale="0.7" /> <ItemLink id="apotheosis:boss_summoner" />
 
-Four junk affixes away from a rare material: a TNT blast does it too. Look up <ItemLink id="apotheosis:rare_material" />.
+A chest, a fur and a Dark Gem next to TNT give two rare materials. Look up <ItemLink id="apotheosis:rare_material" />.
 
 ## Where it leads
 Quest chapter **Eta**, then **Phi** for bosses. Mythic material goes into the <ItemLink id="kubejs:seal_battle" />.

@@ -36,11 +36,11 @@ You find this mod only here. It has small joys, a mailbox for quests, and a pres
 | Thing | What it does |
 |---|---|
 | <ItemLink id="sithcompanion:quest_mailbox" /> | give it items and it hands them to every quest that wants them. Rewards come back |
-| <ItemLink id="sithcompanion:party_cannon" /> | throws eggs, snowballs and fireworks |
-| <ItemLink id="sithcompanion:friend_compass" /> | points at your friend, or at your bed |
-| <ItemLink id="sithcompanion:oops_button" /> | takes back the last block, for thirty seconds |
+| <ItemLink id="sithcompanion:party_cannon" /> | a dispenser that throws anything you put in, far and with confetti. An egg comes out as a chicken |
+| <ItemLink id="sithcompanion:friend_compass" /> | an arrow to your nearest friend. Crouch, and it points at your bed |
+| <ItemLink id="sithcompanion:oops_button" /> | takes back the last block you broke or placed, for thirty seconds. Five times, then you must sleep |
 | <ItemLink id="sithcompanion:scrapbook" /> | writes down your first times |
-| <ItemLink id="sithcompanion:honest_duplicator" /> | TNT and power in, more TNT out |
+| <ItemLink id="sithcompanion:honest_duplicator" /> | TNT on top, a button on the side: a lit copy drops out below, each time |
 
 Hold <KeyBind id="key.sithcompanion.explain" /> on any item to see which quest wants it.
 
@@ -57,10 +57,10 @@ Make the <ItemLink id="sithcompanion:matter_press" />.
 |---|---|---|
 | Pressed | 160 | yes |
 | Dense | 25,600 | yes |
-| Collapsed | 409,600 | **no** |
+| Collapsed | 409,600 | **no**. Not every item has one |
 
 Put items in by hand, hopper or pipe. Give it a redstone signal and it opens them instead.
-The pocket compactor does the same while you mine: right-click it with the item once.
+The pocket compactor does the same while you mine: in your bag, right-click it with the item on your mouse.
 
 What for? Large recipes take pressed items. Dense ones make singularities. Collapsed ones become a network cell that never runs out.
 

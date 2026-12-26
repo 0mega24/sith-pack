@@ -52,6 +52,8 @@ Green squares on the floor show the **working area**. Range addons make it large
 
 **Dissolution Chamber:** <ItemImage id="sithcompanion:slime_ball_1" scale="0.7" /> <ItemLink id="sithcompanion:slime_ball_1" /> + 4x <ItemImage id="minecraft:pink_dye" scale="0.7" /> <ItemLink id="minecraft:pink_dye" /> + 1,000 mB lava = 64x <ItemImage id="industrialforegoing:pink_slime" scale="0.7" /> <ItemLink id="industrialforegoing:pink_slime" />
 
+These are items. The Advanced Machine Frame wants **liquid** pink slime, which only the <ItemLink id="industrialforegoing:mob_slaughter_factory" /> makes, from mobs in front of it.
+
 **Dissolution Chamber:** 4x <ItemImage id="minecraft:amethyst_block" scale="0.7" /> <ItemLink id="minecraft:amethyst_block" /> + 4x <ItemImage id="minecraft:lapis_block" scale="0.7" /> <ItemLink id="minecraft:lapis_block" /> + 250 mB ether gas = 16x <ItemImage id="ars_nouveau:source_gem_block" scale="0.7" /> <ItemLink id="ars_nouveau:source_gem_block" />
 
 The dissolution chamber also makes [enchanting shelves](apotheosis.md) and draconium.

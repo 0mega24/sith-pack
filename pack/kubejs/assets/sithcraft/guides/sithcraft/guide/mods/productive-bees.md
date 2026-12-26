@@ -39,12 +39,12 @@ There is a bee for iron, one for diamonds, one for slime. They make combs, a cen
 </Row>
 
 ## Why the bees do nothing
-- **It is night or it rains.** Most bees stay at home. Upgrades and genes change that.
+- **It is night or it rains.** Most bees stay at home. Genes change that.
 - The flower is missing or too far. For a metal bee the "flower" is often a block of that metal.
-- The hive is full. An expansion box gives more room and holds upgrades.
+- The hive is full. Take the combs out. An expansion box makes room for five bees in place of three, and only with it does the hive take upgrades.
 - The front of the hive is blocked. They need one free block to fly out.
 
-An iron bee comes from a Crystalline Bee (quartz nests in the Nether) and an Ashy Mining Bee. Each parent wants its own treat. EMI lists them under "bee breeding".
+An iron bee comes from a Crystalline Bee (quartz nests in the Nether) and an Ashy Mining Bee (nests of sand, gravel or coarse dirt). Most bees pair for any flower. EMI shows it under "Bee Breeding".
 
 ## Only in this pack
 **On the floor, with a lit TNT:** <ItemImage id="minecraft:honeycomb_block" scale="0.7" /> <ItemLink id="minecraft:honeycomb_block" /> + <ItemImage id="minecraft:gunpowder" scale="0.7" /> <ItemLink id="minecraft:gunpowder" /> = 6x <ItemImage id="productivebees:honey_treat" scale="0.7" /> <ItemLink id="productivebees:honey_treat" />

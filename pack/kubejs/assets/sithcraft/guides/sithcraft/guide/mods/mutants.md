@@ -42,7 +42,7 @@ The skeleton armor needs limbs, ribs and shoulder pads. Craft them into arms and
 1. Elder Guardian, with a door or potion for air.
 2. A raid. Win it and a totem of undying is yours.
 3. The four mutants.
-4. The Wither. Three skulls, four soul sand in a T. **Deep underground, far from home.**
+4. The Wither. Three skulls on four soul sand in a T. **Deep underground, far from home.**
 5. The Ender Dragon. Shoot the crystals first.
 6. The Warden. From far away, or not at all.
 7. Guardian of Gaia ([Botania](botania.md)), Wilden Chimera ([Ars Nouveau](ars-nouveau.md)).

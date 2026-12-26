@@ -51,7 +51,11 @@ A hopper does not know a finished potion from a bottle of water. Without the lev
 
 Put an <ItemLink id="ae2:pattern_provider" /> on the stand for each step, and one processing pattern for each: 3 water bottles and 1 nether wart in, 3 awkward potions out. The next pattern uses the awkward potion. Order the last one, and the network does all steps in order.
 
-* Ingredients must go in at the top, and bottles at the side. One provider touches only one side, so many people put the stand behind two storage buses. Try it with one potion first.
+* Ingredients must go in at the top, and bottles at the side, but one provider touches only one side. The way around it is a tiny second network:
+  1. Put the provider against an <ItemLink id="ae2:interface" /> that is **not** on your main network.
+  2. On the cable of that interface, put two <ItemLink id="ae2:storage_bus" />: one on top of the stand, with the ingredients in its filter, and one on its side, with the bottles in its filter.
+  3. An <ItemLink id="ae2:import_bus" /> of the main network takes the finished potions out. Filter it to the finished potion.
+* Try it with one potion first.
 
 ## If it does not brew
 

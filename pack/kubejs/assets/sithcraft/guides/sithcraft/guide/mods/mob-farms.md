@@ -28,8 +28,8 @@ A dark room where monsters appear, a wind that pushes them, and a saw at the end
 
 ## Start here
 1. Build a closed room, 9 x 9 inside and 3 high. No light. Stay at least 24 blocks away while it works, or nothing spawns.
-2. Put a <ItemLink id="mob_grinding_utils:fan" /> in one wall. It blows to the other wall.
-3. Put <ItemLink id="mob_grinding_utils:spikes" /> or a <ItemLink id="mob_grinding_utils:saw" /> at that other wall.
+2. Put a <ItemLink id="mob_grinding_utils:fan" /> in one wall. Without upgrades it blows one row, about five blocks far. Width, height and distance upgrades make it sweep the room; more fans work too.
+3. Put <ItemLink id="mob_grinding_utils:spikes" /> or a <ItemLink id="mob_grinding_utils:saw" /> (the saw) at that other wall.
 4. Give the fan and the saw a **redstone signal**: a lever is enough.
 5. Put an <ItemLink id="mob_grinding_utils:absorption_hopper" /> near the saw with a chest next to it.
 

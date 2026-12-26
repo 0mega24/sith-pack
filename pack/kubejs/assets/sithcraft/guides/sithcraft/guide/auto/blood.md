@@ -37,7 +37,7 @@ A hopper above puts items in. It does not stop at one: a whole stack goes in, an
 ## Pipes
 
 1. A pipe that pulls stone from a chest into the altar, slow, without upgrades.
-2. A second pipe that pulls out of the altar, with a whitelist filter: <ItemLink id="bloodmagic:blankslate" />.
+2. A second pipe that pulls out of the altar, with a whitelist filter: <ItemLink id="bloodmagic:blankslate" />. A Pipez pipe needs an Advanced Upgrade or better before it can filter.
 
 ## AE2 keeps a stock
 

@@ -47,7 +47,7 @@ A pipe carries items between any number of blocks. Two mods make the most common
 3. Every other end only gives. So the ore goes into the machines.
 4. Do the same below the machines with a new pipe: pull at each machine, and let it end at a chest.
 
-Click a thick end to open its settings: filters, and the order in which it fills. It fills the nearest machine first. Set it to "Round Robin" to give every machine a share.
+Click a thick end with an empty hand to open its settings. It fills the nearest machine first. To give every machine a share, put in an <ItemLink id="pipez:improved_upgrade" /> and set it to "Round Robin". Filters want an <ItemLink id="pipez:advanced_upgrade" />.
 
 ## Mekanism
 

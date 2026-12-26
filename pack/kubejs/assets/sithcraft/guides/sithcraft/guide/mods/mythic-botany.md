@@ -28,8 +28,8 @@ Two add-ons that start where Botania stops. Mythic Botany brings Norse runes, a 
 ## Start here
 1. Finish terrasteel and the elf portal in [Botania](botania.md).
 2. Make **Alfsteel**. It is better than terrasteel for tools and armor, and other mods ask for it.
-3. Fight the Guardian of Gaia for Gaia Spirit ingots, then make **Gaiasteel**.
-4. Use a <ItemLink id="mythicbotany:alfsteel_template" /> in a smithing table to turn terrasteel gear into alfsteel gear.
+3. Turn four Natura Pylons into <ItemLink id="mythicbotany:alfsteel_pylon" />, then into Gaia Pylons: in this pack the fight needs alfsteel first. Fight the Guardian of Gaia for Gaia Spirit ingots, then make **Gaiasteel**.
+4. Use a <ItemLink id="mythicbotany:alfsteel_template" /> in a smithing table to turn terrasteel gear into alfsteel gear. Witches and evokers killed with an elementium sword drop it now and then.
 
 <Recipe id="mythicbotany:mana_infuser" />
 

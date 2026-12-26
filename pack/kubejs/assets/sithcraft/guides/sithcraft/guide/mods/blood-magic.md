@@ -26,7 +26,7 @@ Good for this pack because its **slates** go into circuits, and its Alchemical R
 
 ## Start here
 1. Make the <ItemLink id="bloodmagic:altar" /> and the <ItemLink id="bloodmagic:sacrificialdagger" />.
-2. Stand next to the altar and right-click the air with the dagger. Each use takes one heart and gives 200 LP (blood) to the altar.
+2. Stand next to the altar and right-click the air with the knife. Each use takes one heart and gives 200 LP (blood) to the altar.
 3. Right-click the altar with a stone. It becomes a <ItemLink id="bloodmagic:blankslate" />. Right-click with an empty hand to take it.
 4. Put a diamond in for the <ItemLink id="bloodmagic:weakbloodorb" />. Right-click with the orb once, so it knows you. Then leave it in the altar to fill your own blood account.
 5. Make eight blank runes and place them around the altar, one block lower. Now it is tier two.
@@ -37,7 +37,7 @@ Good for this pack because its **slates** go into circuits, and its Alchemical R
 </Row>
 
 ## What goes wrong
-- **Eat first.** Never use the dagger with less than three hearts.
+- **Eat first.** Never use the knife with less than three hearts.
 - Do not put a full stack of stone in. The altar makes all of it at once, wants 64 times the blood, and loses progress when it runs dry.
 - Tier two is a flat ring of runes one block below the altar. For the higher tiers, the guide book of the mod shows a ghost picture.
 - Demon will is a second thing. Throw a <ItemLink id="bloodmagic:soulsnare" /> at a monster before you kill it, and use the drops in the <ItemLink id="bloodmagic:soulforge" />.

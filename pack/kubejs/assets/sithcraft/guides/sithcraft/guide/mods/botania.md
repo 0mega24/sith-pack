@@ -38,7 +38,7 @@ mana is the cheap road to magic metals, to nicer ores and to one half of the fir
 **Flower -> spreader -> pool.** Nothing else moves mana, and most beginners forget the middle part.
 
 - Plant a mana flower such as <ItemLink id="botania:endoflame" /> a few blocks from the spreader. It burns coal that lies on the floor next to it.
-- Make a **Wand of the Forest**. Sneak and right-click the spreader, then right-click the pool. Now the spreader aims at the pool.
+- Make a **Wand of the Forest**. In bind mode, sneak and right-click the spreader, then sneak and right-click the pool. Now the spreader aims at the pool.
 - Throw iron into the pool. If there is enough mana, it comes back as <ItemLink id="botania:manasteel_ingot" />.
 
 The <ItemLink id="botania:runic_altar" /> needs a spreader that aims at it. Add the parts, wait until it is full, put one livingrock on top, then right-click with the wand.

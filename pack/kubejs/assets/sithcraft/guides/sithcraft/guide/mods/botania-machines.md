@@ -39,7 +39,7 @@ Use them as soon as you are tired of throwing things into pools.
 | Machine | It replaces |
 |---|---|
 | Mechanical Mana Pool | throwing items into a pool |
-| Mechanical Daisy | walking around a pure daisy |
+| Mechanical Daisy (needs elementium) | walking around a pure daisy |
 | Mechanical Runic Altar | the runic altar and the wand |
 | Mechanical Apothecary | water, petals and seed |
 | Alfheim Market | the elf portal |

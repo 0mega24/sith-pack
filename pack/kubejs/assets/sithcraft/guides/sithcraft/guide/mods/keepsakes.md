@@ -29,7 +29,7 @@ All mods of this pack meet in a few items. If you ask "what should I do now", th
 2. **Adept Circuit.** Mekanism, AE2, Powah, Blood Magic and Botania in one [Ars](ars-nouveau.md) craft.
 3. **Lord Circuit.** Fusion crafting with [Draconic Evolution](draconic.md).
 4. **Four seals.** One for each way to play.
-5. **The Holocron.** Four seals around a dragon heart. The largest table and every creative item ask for it.
+5. **The Holocron.** Four seals around a dragon heart. The largest table and most creative items ask for it.
 
 <Row>
   <Recipe id="kubejs:cross/acolyte_circuit_1" />
@@ -41,7 +41,7 @@ All mods of this pack meet in a few items. If you ask "what should I do now", th
 |---|---|---|
 | <ItemLink id="kubejs:seal_machines" /> | titanium, nitro crystal, AE2 controller, the red button | [Powah](powah.md), [Just Dire Things](just-dire-things.md) |
 | <ItemLink id="kubejs:seal_magic" /> | terrasteel, Gaia, demon slate, dark power gem, wilden tribute | [Botania](botania.md), [Blood Magic](blood-magic.md), [EvilCraft](evilcraft.md) |
-| <ItemLink id="kubejs:seal_battle" /> | nether star, mythic material, endersoul hand | [mutants](mutants.md), [gems](apotheosis-gems.md) |
+| <ItemLink id="kubejs:seal_battle" /> | echo shards, nether star, mythic material, endersoul hand, two keepsakes | [mutants](mutants.md), [gems](apotheosis-gems.md) |
 | <ItemLink id="kubejs:seal_harvest" /> | supremium, end prediction, royal treat, fertilizer | [farming](mystical-agriculture.md), [bees](modular-bees.md), [neural networks](neural-networks.md) |
 
 <Row>
@@ -50,7 +50,7 @@ All mods of this pack meet in a few items. If you ask "what should I do now", th
 </Row>
 
 ## Keepsakes
-Every chapter has one small souvenir with its own recipe, such as <ItemLink id="kubejs:first_torch" /> or <ItemLink id="kubejs:potato_sack" />. **Keep them.** Each one saves you a very expensive part in a silly goal of the last chapter.
+Every chapter has one small souvenir with its own recipe, such as <ItemLink id="kubejs:first_torch" /> or <ItemLink id="kubejs:potato_sack" />. **Keep them.** Chapter Omega wants them all on a shelf. The seals eat four of them: the red button, the runner-up crown, the ender passport and the zombie exit interview. Make a second one of those. Each keepsake can also be traded for something small: look at its uses (U).
 
 ## Coins
 Quests and bounties pay in coins. Nine of one make one of the next: bronze, silver, gold, platinum, kyber, infinity. The shop is the last chapter of the quest book.

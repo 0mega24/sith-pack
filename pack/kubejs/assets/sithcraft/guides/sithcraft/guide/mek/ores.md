@@ -63,7 +63,7 @@ Oxygen comes from an <ItemLink id="mekanism:electrolytic_separator" /> with wate
 * A gas tank is full. Open the machine and set the gas you do not want to "Dumping excess".
 * Raw ore gives a little less than an ore block. Mine with Silk Touch to get the block.
 
-One machine that does many at once: use a tier installer on it, and it becomes a factory.
+One machine that does many at once: sneak and click it with a tier installer, and it becomes a factory.
 
 Prefer GregTech? It gives fewer ingots and more by-products: [the Big Line](../auto/ore-line.md).
 

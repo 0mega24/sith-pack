@@ -44,7 +44,7 @@ Three furnaces, three chests. All steps are on [the hopper page](hoppers.md). Us
   <IsometricCamera yaw="210" pitch="22" />
 </GameScene>
 
-Electric smelters need no coal, so there is one thing less to carry. Give the pipe "Round Robin" and all four work at once. Steps: [pipes](pipes.md).
+Electric smelters need no coal, so there is one thing less to carry. Give the pipe an <ItemLink id="pipez:improved_upgrade" />, set it to "Round Robin", and all four work at once. Steps: [pipes](pipes.md).
 
 ## AE2 keeps a stock
 

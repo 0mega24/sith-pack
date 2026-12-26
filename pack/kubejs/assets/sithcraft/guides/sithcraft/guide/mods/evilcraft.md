@@ -31,7 +31,7 @@ The **dark gem** is useful in this pack long before the rest is.
 1. Mine <ItemLink id="evilcraft:dark_ore" /> deep down. It drops <ItemLink id="evilcraft:dark_gem" />.
 2. Make a <ItemLink id="evilcraft:blood_extractor" /> and keep it with you. Monsters that you kill fill it with blood.
 3. Make a <ItemLink id="evilcraft:dark_tank" /> to store the blood.
-4. Make a <ItemLink id="evilcraft:blood_infuser" />. Blood in, item in, better item out. Its core needs a <ItemLink id="evilcraft:dark_power_gem" />: see our recipe below.
+4. Make a <ItemLink id="evilcraft:blood_infuser" />. Blood in, item in, better item out. Its core needs eight <ItemLink id="evilcraft:hardened_blood_shard" /> and a <ItemLink id="evilcraft:dark_power_gem" />: see our recipe below.
 5. Read <ItemLink id="evilcraft:origins_of_darkness" /> for the broom. Broom parts of different materials fly differently.
 
 <Row>

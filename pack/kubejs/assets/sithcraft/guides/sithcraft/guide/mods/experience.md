@@ -25,8 +25,8 @@ item_ids:
 Green orbs are money for magic. Here is how to get them, keep them and spend them.
 
 ## Start here
-1. Make the <ItemLink id="sithcompanion:experience_fountain" /> of this pack. Drop loot into it and it becomes levels.
-2. **Crouch and click it** to put your own levels in. Click to take them out. They are safe there.
+1. Make the <ItemLink id="sithcompanion:experience_fountain" /> of this pack. Right-click it with bottles of enchanting or pressed items, or let a hopper do it.
+2. **Crouch and click it** with an empty hand to put your own levels in. Stand on it to get them back. They are safe there.
 3. For the road, make an <ItemLink id="xpbook:xp_tome" />. It holds levels like a wallet.
 
 <Row>
@@ -41,7 +41,7 @@ Green orbs are money for magic. Here is how to get them, keep them and spend the
 | any essence farm: essence and glass bottles | [Mystical Agriculture](mystical-agriculture.md) |
 | predictions and glass bottles | [neural networks](neural-networks.md) |
 | books and gems, blown up with TNT | [Apotheosis](apotheosis.md) |
-| one dense rotten flesh in the fountain: about 230 levels | [matter press](sith-companion.md) |
+| one dense rotten flesh in the fountain: about 245 levels | [matter press](sith-companion.md) |
 
 ## Only in this pack
 **GregTech Assembler, LV:** 8x <ItemImage id="mysticalagriculture:inferium_essence" scale="0.7" /> <ItemLink id="mysticalagriculture:inferium_essence" /> + 8x <ItemImage id="minecraft:glass_bottle" scale="0.7" /> <ItemLink id="minecraft:glass_bottle" /> = 8x <ItemImage id="minecraft:experience_bottle" scale="0.7" /> <ItemLink id="minecraft:experience_bottle" />
@@ -50,7 +50,7 @@ Green orbs are money for magic. Here is how to get them, keep them and spend the
 
 **GregTech Assembler, MV:** <ItemImage id="minecraft:egg" scale="0.7" /> <ItemLink id="minecraft:egg" /> + 8x <ItemImage id="minecraft:experience_bottle" scale="0.7" /> <ItemLink id="minecraft:experience_bottle" /> + <ItemImage id="minecraft:emerald" scale="0.7" /> <ItemLink id="minecraft:emerald" /> = 4x <ItemImage id="miniutilities:experience_pearl" scale="0.7" /> <ItemLink id="miniutilities:experience_pearl" />
 
-A bottle of enchanting can be thrown on the floor, or dropped into the fountain with less mess.
+A bottle of enchanting can be thrown on the floor, or put into the fountain with less mess.
 
 ## Where it leads
 Quest chapter **Eta**, and every anvil after it.

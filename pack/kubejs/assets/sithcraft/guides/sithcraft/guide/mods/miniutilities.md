@@ -40,7 +40,7 @@ A small copy of an old favorite, Extra Utilities. Odd blocks, spikes, drums for 
 <Recipe id="miniutilities:unstable_ingot" />
 
 ## Danger, a little
-An <ItemLink id="miniutilities:unstable_ingot" /> starts to hurt you ten seconds after you make it. Have the other parts of the recipe ready **before** you craft it. Do not drop it.
+An <ItemLink id="miniutilities:unstable_ingot" /> explodes ten seconds after you make it. Have the other parts of the recipe ready **before** you craft it. Do not drop it.
 
 <ItemLink id="miniutilities:cursed_earth" /> makes monsters in the dark, many and fast. It is good under a [mob farm](mob-farms.md) and bad near your bed.
 

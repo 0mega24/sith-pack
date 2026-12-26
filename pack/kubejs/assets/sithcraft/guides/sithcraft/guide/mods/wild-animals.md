@@ -25,10 +25,10 @@ item_ids:
 </Row>
 
 Naturalist fills the world with bears, deer, lions, ducks, snails and butterflies. Animal Hats gives you hats that look like them.
-In this pack the small things that they drop are worth money.
+In this pack the small things that they give are useful.
 
 ## Start here
-1. Walk in a forest. **Pick up** antlers and fur from the ground. You do not need to hunt.
+1. Walk in a forest. **Shear a bear** while it sleeps: that is fur. **Drop 8 apples next to a deer**: that is two antlers. Deer drop none by themselves.
 2. Make a <ItemLink id="naturalist:bug_net" /> and catch a butterfly.
 3. Put a snail in a bucket. It is happy anywhere.
 
@@ -56,4 +56,4 @@ Quest chapters **Gamma** ("Animals") and **Zeta**.
 Next: [travel](travel.md), [backpacks](backpacks.md), [farm helpers](farm-helpers.md).
 
 ## Let it run by itself
-Not really. That is the nice part. Fur also comes in with an item collector near a bear, if you dare.
+Not really. That is the nice part.

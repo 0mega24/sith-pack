@@ -42,14 +42,14 @@ You need [Productive Bees](productive-bees.md) first, with a centrifuge that wor
 </Row>
 
 ## The cube
-**3 x 3 x 3 blocks.** The core sits in the middle of one side, all other places are hive parts. Then replace some parts:
+**3 x 3 x 3 blocks.** The core sits in the middle of one side, all other places are hive parts, also the one in the very middle. Then replace some parts:
 
-- <ItemLink id="modularbees:modular_beehive_alveary" />: the bees live here. Put them in with their cages.
+- <ItemLink id="modularbees:modular_beehive_alveary" />: the bees live here. Put them in with their cages, five in each. Bees that live alone, like the Ashy Mining Bee, cannot move in.
 - <ItemLink id="modularbees:modular_beehive_feeder" />: the flowers go in here.
 - An export block: the combs come out here.
 
 Right-click the core. If it does not open, one block is wrong or missing.
-The <ItemLink id="modularbees:modular_centrifuge_core" /> is a second cube of the same size. Join the two with a link block on each and the <ItemLink id="modularbees:link_wand" />. The combs then jump over with no pipe.
+The <ItemLink id="modularbees:modular_centrifuge_core" /> is a second cube of the same size, but its bottom layer has only the four corners. Join the two with a link block in each and the <ItemLink id="modularbees:link_wand" />: click the hive link first, then the other, at most 32 blocks apart. The combs then jump over with no pipe.
 
 ## Only in this pack
 <Recipe id="kubejs:cross/royal_treat_1" />

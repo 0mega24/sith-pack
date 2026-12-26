@@ -48,7 +48,7 @@ Small mods that make a field and a barn less work.
 - Right-click a ripe plant: you get the harvest and it plants itself again.
 - Leaves fall quickly after you cut a tree.
 - Crouch up and down next to young plants. It helps them. Yes, really.
-- Jumping does not ruin the farmland as it does in the normal game.
+- Jumping does not ruin wet farmland as it does in the normal game. Dry farmland still turns to dirt.
 
 ## Only in this pack
 <Row>
