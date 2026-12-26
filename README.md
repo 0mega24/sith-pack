@@ -7,7 +7,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 291 | 1,045 in 24 chapters | 3,612 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
+| 291 | 1,565 in 24 chapters and a market | 3,612 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
@@ -21,17 +21,26 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 ## The quest book
 
-24 chapters, Alpha to Omega, easy to absurd. Each page has frames with a title. Follow the line inside a frame, or
-pick a frame with no line and go in any order. Quests pay in levels, items and coins, and the coins buy things in the
-shop.
+24 chapters, Alpha to Omega, easy to absurd. Every quest has its name under it, so you can read a page like a map.
+Arrows beside a title mean: follow the line. A square means: any order. Quests pay in levels, items and coins.
 
 ![The first page of the book: walking, using your hands, reading the screens](docs/images/book.jpg)
 
 | One quest | GregTech, page one |
 |---|---|
 | ![A quest about creepers: green, quiet, explodes](docs/images/book-quest.jpg) | ![Bronze, steel and rubber in separate frames](docs/images/book-gregtech.jpg) |
+| **A kitchen that is one big machine** | **The shop, with prices** |
+| ![Fridge, oven, sink and counters around a cooking table](docs/images/book-kitchen.jpg) | ![Food, tools and blocks with a price in coins](docs/images/book-shop.jpg) |
 | **Three circuits, four seals, one Holocron** | **Goals for people who are done** |
 | ![The page that leads to the Holocron](docs/images/book-holocron.jpg) | ![Creative items, singularities and a self-aware toaster](docs/images/book-silly.jpg) |
+
+### Coins, a shop and jobs that never run out
+
+Six coins, nine of one for one of the next: bronze, silver, gold, platinum, kyber, infinity. The shop has five pages,
+from torches and hats to an Infinity Ingot. A machine part goes on sale when you have made it once. Four bounty
+boards buy what your base makes. The first one wants wheat, the last one wants 409,600 potatoes.
+
+![A bounty board that pays gold and platinum for circuits, alloys and boss fights](docs/images/book-bounties.jpg)
 
 <details>
 <summary><b>All 24 chapters</b></summary>
