@@ -22,6 +22,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.RegisterClientCommandsEvent;
+import net.minecraftforge.client.event.ViewportEvent;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -37,6 +38,7 @@ public class Devkit {
     public static final String ID = "devkit";
     private static final Queue<Runnable> JOBS = new ArrayDeque<>();
     private static Orbit orbit;
+    private static float lens;
 
     /** A camera path: a circle around a block, from the place where the player stands. */
     private record Orbit(Vec3 center, double radius, double height, double start, int ticks, int[] age) {}
@@ -58,6 +60,10 @@ public class Devkit {
                     .then(Commands.argument("yaw", FloatArgumentType.floatArg()).then(Commands.argument("pitch", FloatArgumentType.floatArg())
                         .executes(Devkit::scene)))))))
             .then(Commands.literal("book").executes(c -> Book.shoot(JOBS)))
+            .then(Commands.literal("lens").then(Commands.argument("degrees", FloatArgumentType.floatArg(0, 120)).executes(c -> {
+                lens = FloatArgumentType.getFloat(c, "degrees");
+                return 1;
+            })))
             .then(Commands.literal("orbit").then(Commands.argument("seconds", IntegerArgumentType.integer(1, 600)).executes(Devkit::orbit))));
     }
 
@@ -67,6 +73,12 @@ public class Devkit {
             JOBS.poll().run();
             if (JOBS.isEmpty()) say("pictures done");
         }
+    }
+
+    /** A long lens from far away takes the perspective out of a picture. 0: the setting of the game. */
+    @SubscribeEvent
+    static void lens(ViewportEvent.ComputeFov e) {
+        if (lens > 0) e.setFOV(lens);
     }
 
     @SubscribeEvent
