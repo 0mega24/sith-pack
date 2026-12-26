@@ -72,7 +72,7 @@ public class ScrapbookScreen extends Screen {
 
     @Override
     protected void init() {
-        left = (width - W) / 2;
+        left = Math.min((width - W) / 2, width - W - 22); // the tabs stay on a narrow screen
         top = Math.max(4, (height - H - 28) / 2);
         String typed = line == null ? "" : line.getValue();
         line = addRenderableWidget(new EditBox(font, left + 24, top + H + 8, W - 92, 16, Component.translatable("sithcompanion.scrap.write")));

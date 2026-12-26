@@ -121,6 +121,7 @@ public final class WorldCrafting {
         boolean down = p.isShiftKeyDown();
         if (Boolean.valueOf(down).equals(WAS_DOWN.put(p, down)) || !down) return;
         crouched(p, p.level().getGameTime());
+        Fun.greet(p);
     }
 
     static void crouched(ServerPlayer p, long now) {

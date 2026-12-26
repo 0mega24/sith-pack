@@ -47,6 +47,11 @@ public class CompressedItem extends Item {
 
     @Override
     public Component getName(ItemStack s) {
+        return getDescription();
+    }
+
+    @Override
+    public Component getDescription() {
         return Component.translatable("sithcompanion.tier." + Math.min(tier, 3), base().getDescription());
     }
 

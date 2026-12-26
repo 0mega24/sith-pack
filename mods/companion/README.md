@@ -7,18 +7,18 @@ The mod that belongs to Sithcraft. Forge 1.20.1.
 | Thing | What it does |
 |---|---|
 | Quest Mailbox | Gives items to every quest that wants them, by hand, hopper or pipe. Rewards arrive in it |
-| Experience Fountain | Turns loot, bottles and compressed items into levels, and stores yours |
-| Party Cannon | Throws eggs, snowballs and fireworks |
+| Experience Fountain | Turns bottles and compressed items into levels, and stores yours. It keeps them when you move it |
+| Party Cannon | Throws eggs, snowballs, fireworks and all else you put in. An egg lands as a chicken |
 | Honest TNT Duplicator | TNT and power in, more TNT out |
 | Matter Press | Packs 160 items into one. With a redstone signal it opens them again |
 | Pocket Compactor | The press for your pocket: right-click it with an item, and it presses that item while you mine |
 | Scrapbook | Writes down your first times |
 | House Critic's Card | Scores the room you stand in |
-| Oops Button | Takes back the last block you broke or placed |
+| Oops Button | Takes back the last block you broke or placed. A broken one costs what it dropped. Five times, then sleep |
 | Friend Compass | Points at your friend, or at your bed |
 | Fortune Cookie | Says something true |
 
-Crouch at a friend for a high five. Hold **H** on an item to see which quest wants it.
+Crouch at a friend with an empty hand for a high five. Hold **H** on an item to see which quest wants it.
 
 The quest book opens each page in the middle, as large as it fits, with the name of every quest under its icon. A quest
 that repeats shows its price or its pay.

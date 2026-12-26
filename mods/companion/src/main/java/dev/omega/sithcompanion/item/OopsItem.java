@@ -1,6 +1,7 @@
 package dev.omega.sithcompanion.item;
 
 import dev.omega.sithcompanion.Companion;
+import dev.omega.sithcompanion.block.FountainBlock;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -14,6 +15,7 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -25,6 +27,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DoublePlantBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.AABB;
 import net.minecraftforge.event.entity.player.PlayerWakeUpEvent;
 import net.minecraftforge.event.level.BlockEvent;
@@ -40,9 +43,9 @@ public class OopsItem extends Item {
 
     /**
      * What to put back, and what the player owes for it. The world pays nothing twice: an undo of a broken
-     * block takes its drops, an undo of a placed block returns that one item.
+     * block takes its drops and its experience, an undo of a placed block returns that one item.
      */
-    private record Step(ResourceKey<Level> dim, BlockPos pos, BlockState now, BlockState back, List<ItemStack> owe, ItemStack refund, long at) {}
+    private record Step(ResourceKey<Level> dim, BlockPos pos, BlockState now, BlockState back, boolean placed, List<ItemStack> owe, int xp, ItemStack refund, long at) {}
 
     private static final Map<Player, Step> LAST = new WeakHashMap<>();
 
@@ -59,8 +62,18 @@ public class OopsItem extends Item {
             LAST.remove(p);
             return;
         }
-        List<ItemStack> owe = p.isCreative() ? List.of() : Block.getDrops(s, level, e.getPos(), null, p, p.getMainHandItem());
-        LAST.put(p, new Step(level.dimension(), e.getPos().immutable(), s.getFluidState().createLegacyBlock(), s, owe, ItemStack.EMPTY, level.getGameTime()));
+        boolean free = p.isCreative() || !s.canHarvestBlock(level, e.getPos(), p);
+        // a guess, for mods that hand out the drops in their own way; dropped() knows better
+        List<ItemStack> owe = free ? List.of() : Block.getDrops(s, level, e.getPos(), null, p, p.getMainHandItem());
+        LAST.put(p, new Step(level.dimension(), e.getPos().immutable(), s.getFluidState().createLegacyBlock(), s, false, owe, p.isCreative() ? 0 : e.getExpToDrop(), ItemStack.EMPTY, level.getGameTime()));
+    }
+
+    /** What a block really drops. Loot is random, so a second roll can say something else. */
+    public static void dropped(Entity by, ServerLevel level, BlockPos pos, List<ItemStack> drops) {
+        if (!(by instanceof ServerPlayer p)) return;
+        Step s = LAST.get(p);
+        if (s == null || s.placed || s.at != level.getGameTime() || s.dim != level.dimension() || !s.pos.equals(pos)) return;
+        LAST.put(p, new Step(s.dim, s.pos, s.now, s.back, false, drops.stream().map(ItemStack::copy).toList(), s.xp, s.refund, s.at));
     }
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
@@ -76,12 +89,18 @@ public class OopsItem extends Item {
             LAST.remove(p);
             return;
         }
-        LAST.put(p, new Step(level.dimension(), e.getPos().immutable(), s, e.getBlockSnapshot().getReplacedBlock(), List.of(),
+        LAST.put(p, new Step(level.dimension(), e.getPos().immutable(), s, e.getBlockSnapshot().getReplacedBlock(), true, List.of(), 0,
             p.isCreative() ? ItemStack.EMPTY : used, level.getGameTime()));
     }
 
     private static boolean twoBlocks(BlockState s) {
         return s.hasProperty(BlockStateProperties.DOUBLE_BLOCK_HALF) || s.hasProperty(BlockStateProperties.BED_PART) || s.getBlock() instanceof DoublePlantBlock;
+    }
+
+    /** The placed block is still whole: no slice eaten, no layer added. Numbers that neighbours set do not count. */
+    private static boolean untouched(BlockState was, BlockState now) {
+        return now.getBlock() == was.getBlock() && was.getProperties().stream().allMatch(x -> !(x instanceof IntegerProperty)
+            || x == BlockStateProperties.POWER || x == BlockStateProperties.DISTANCE || now.getValue(x).equals(was.getValue(x)));
     }
 
     /** Undoes the last step. Returns the key of the message. */
@@ -90,7 +109,7 @@ public class OopsItem extends Item {
         ServerLevel level = p.serverLevel();
         if (s == null || s.dim != level.dimension() || level.getGameTime() - s.at > TICKS) return "nothing";
         BlockState now = level.getBlockState(s.pos);
-        if (s.refund.isEmpty() ? !now.canBeReplaced() : now.getBlock() != s.now.getBlock()) return "changed";
+        if (s.placed ? !untouched(s.now, now) : !now.canBeReplaced()) return "changed";
         if (!s.back.canSurvive(level, s.pos)) return "changed";
         if (!pay(p, s)) return "drops";
         LAST.remove(p);
@@ -102,6 +121,7 @@ public class OopsItem extends Item {
 
     /** Takes the drops back, from the pockets and from the ground. Takes nothing when some are missing. */
     private static boolean pay(ServerPlayer p, Step s) {
+        if (FountainBlock.points(p) < s.xp) return false;
         List<ItemStack> from = new ArrayList<>();
         Inventory inv = p.getInventory();
         for (int i = 0; i < inv.getContainerSize(); i++) from.add(inv.getItem(i));
@@ -126,6 +146,7 @@ public class OopsItem extends Item {
             else g.setItem(g.getItem().copy());
         });
         inv.setChanged();
+        if (s.xp > 0) p.giveExperiencePoints(-s.xp);
         return true;
     }
 
@@ -142,7 +163,7 @@ public class OopsItem extends Item {
 
     @SubscribeEvent
     public static void slept(PlayerWakeUpEvent e) {
-        if (e.getEntity().level().isClientSide || e.wakeImmediately()) return;
+        if (e.getEntity().level().isClientSide || e.wakeImmediately() || e.updateLevel()) return; // got up before the morning
         Inventory inv = e.getEntity().getInventory();
         for (int i = 0; i < inv.getContainerSize(); i++) if (inv.getItem(i).is(Companion.OOPS.get())) inv.getItem(i).setDamageValue(0);
     }

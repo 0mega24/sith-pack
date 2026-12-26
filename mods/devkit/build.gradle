@@ -14,11 +14,22 @@ repositories {
         forRepository { maven { url = 'https://api.modrinth.com/maven' } }
         filter { includeGroup 'maven.modrinth' }
     }
+    exclusiveContent {
+        forRepository { maven { url = 'https://cursemaven.com' } }
+        filter { includeGroup 'curse.maven' }
+    }
 }
 
 legacyForge.version = '1.20.1-47.4.0'
 
-dependencies { modCompileOnly 'maven.modrinth:fRiHVvU7:Axuu9I9R' }
+// The same files as in pack/mods.
+dependencies {
+    modCompileOnly 'maven.modrinth:fRiHVvU7:Axuu9I9R'
+    modCompileOnly 'curse.maven:ftb-quests-289412:8078538'
+    modCompileOnly 'curse.maven:ftb-teams-404468:7499810'
+    modCompileOnly 'curse.maven:ftb-library-404465:8226927'
+    modCompileOnly 'curse.maven:architectury-419699:5137938'
+}
 
 processResources {
     inputs.property 'version', version

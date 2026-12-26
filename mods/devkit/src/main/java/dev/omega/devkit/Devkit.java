@@ -57,6 +57,7 @@ public class Devkit {
                 .then(Commands.argument("to", BlockPosArgument.blockPos())
                     .then(Commands.argument("yaw", FloatArgumentType.floatArg()).then(Commands.argument("pitch", FloatArgumentType.floatArg())
                         .executes(Devkit::scene)))))))
+            .then(Commands.literal("book").executes(c -> Book.shoot(JOBS)))
             .then(Commands.literal("orbit").then(Commands.argument("seconds", IntegerArgumentType.integer(1, 600)).executes(Devkit::orbit))));
     }
 

@@ -35,6 +35,7 @@ legacyForge {
 mixin {
     add sourceSets.main, 'sithcompanion.refmap.json'
     config 'sithcompanion.mixins.json'
+    config 'sithcompanion.screens.mixins.json' // only looks: an update of another mod must not stop the game
 }
 
 configurations.testImplementation.extendsFrom configurations.implementation
@@ -69,4 +70,4 @@ processResources {
         }
     }
 }
-jar.manifest.attributes('MixinConfigs': 'sithcompanion.mixins.json')
+jar.manifest.attributes('MixinConfigs': 'sithcompanion.mixins.json,sithcompanion.screens.mixins.json')
