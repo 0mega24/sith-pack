@@ -63,11 +63,17 @@ final class Picture {
     }
 
     private static void write(String name, TextureTarget target) {
-        var file = Minecraft.getInstance().gameDirectory.toPath().resolve("screenshots/devkit/" + name + ".png");
         try (var image = new NativeImage(target.width, target.height, false)) {
             RenderSystem.bindTexture(target.getColorTextureId());
             image.downloadTexture(0, false);
             image.flipY();
+            write(name, image);
+        }
+    }
+
+    static void write(String name, NativeImage image) {
+        var file = Minecraft.getInstance().gameDirectory.toPath().resolve("screenshots/devkit/" + name + ".png");
+        try {
             Files.createDirectories(file.getParent());
             image.writeToFile(file);
         } catch (IOException e) {

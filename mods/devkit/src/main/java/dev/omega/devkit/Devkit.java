@@ -60,6 +60,11 @@ public class Devkit {
                     .then(Commands.argument("yaw", FloatArgumentType.floatArg()).then(Commands.argument("pitch", FloatArgumentType.floatArg())
                         .executes(Devkit::scene)))))))
             .then(Commands.literal("book").executes(c -> Book.shoot(JOBS)))
+            .then(Commands.literal("cut").then(Commands.argument("name", StringArgumentType.word())
+                .then(Commands.argument("blocks", FloatArgumentType.floatArg(1)).executes(c -> {
+                    Cutout.next("cut/" + StringArgumentType.getString(c, "name"), FloatArgumentType.getFloat(c, "blocks"));
+                    return 1;
+                }))))
             .then(Commands.literal("lens").then(Commands.argument("degrees", FloatArgumentType.floatArg(0, 120)).executes(c -> {
                 lens = FloatArgumentType.getFloat(c, "degrees");
                 return 1;

@@ -44,6 +44,8 @@ it, put it into the `mods` folder of a test game, and type:
 | `/devkit item ID` | one full turn of an item, 48 frames, transparent |
 | `/devkit recipe ID` | a recipe as EMI shows it |
 | `/devkit scene NAME from to yaw pitch` | the blocks between two corners, transparent |
+| `/devkit cut NAME BLOCKS` | what you see now, shaders included, without all that is farther away than BLOCKS; cut by depth, so no backdrop leaks into glass or water |
+| `/devkit lens DEGREES` | not a picture: a longer lens for the next ones, 0 turns it off |
 | `/devkit orbit SECONDS` | a camera flight around the block you look at, for a recording |
 | `/devkit book` | every page of the quest book. `python3 tools/gallery.py GAME` turns them into [the gallery](docs/quest-book.md) |
 

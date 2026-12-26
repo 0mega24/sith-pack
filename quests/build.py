@@ -31,6 +31,7 @@ the order of tasks and rewards.
 
 import hashlib
 import json
+import itertools
 import math
 import random
 import re
@@ -393,8 +394,14 @@ def layout(page, number):
         q["x"], q["y"] = x, y
     hang(road, rest, slots)
     at = {q["id"]: (q["x"], q["y"]) for q in road + rest}
-    for q in road + rest:  # a line across the page helps nobody; the quest itself names what it waits for
-        q["hide"] |= any(math.dist(at[q["id"]], at[d]) > 7.5 for d in q["deps"] if d in at)
+    lines = [(d, q["id"]) for q in road + rest if not q["hide"] for d in q["deps"] if d in at]
+    # a line across the page or through another one helps nobody; the quest itself names what it waits for
+    gone = {i for d, i in lines if math.dist(at[d], at[i]) > 7.5}
+    for pair in crossings([x for x in lines if x[1] not in gone], at):
+        if not gone & {x[1] for x in pair}:
+            gone.add(max(pair, key=lambda x: (x[1] in {q["id"] for q in rest}, math.dist(at[x[0]], at[x[1]])))[1])
+    for q in road + rest:
+        q["hide"] |= q["id"] in gone
     return height
 
 
@@ -403,15 +410,13 @@ def spread(a, b, n):
 
 
 def snake(n, x0, x1, y, rows):
-    """A road from left to right, and back below it."""
-    first = math.ceil(n / rows)
-    line = [(x, y) for x in spread(x0, x1, max(first, 2))][:first]
-    return line + [(x, y + 2.15) for x in spread(x0, x1, max(first, 2))[::-1]][: n - first]
+    """A road from left to right. In two rows it goes up and down, so that what hangs on the upper row has a way out below."""
+    return [(x, y + 2.15 * (k % 2) * (rows - 1)) for k, x in enumerate(spread(x0, x1, max(n, 2))[:n])]
 
 
 def hang(road, rest, slots):
     """Each quest beside the road takes a free place near the quest it hangs on. Then swaps, as long as they make the lines
-    shorter, or free of other lines and other quests."""
+    shorter, or free of other lines and other quests. A line that crosses another costs as much as a very long one."""
     spot = {q["id"]: (q["x"], q["y"]) for q in road}
     for q in rest:
         q["on"] = q["opts"].get("from") or next((d for d in q["deps"]), None)
@@ -429,13 +434,13 @@ def hang(road, rest, slots):
         a, b = spot[line[0]], spot[line[1]]
         hits = sum(cross(a, b, spot[c], spot[d]) for c, d in lines if not {c, d} & {*line})
         over = sum(near(p, a, b) < 0.75 for i, p in spot.items() if i not in line)
-        return math.dist(a, b) ** 3 / 3 + 9 * hits + 25 * over
+        return math.dist(a, b) ** 3 / 3 + 60 * hits + 40 * over
 
     def around_it(*ids):
         return {x for i in ids for x in ends[i]}
 
     dice, best = random.Random(1), (math.inf, {})
-    for _ in range(12):  # each try starts from another order, always the same twelve
+    for go in range(40):  # each try starts from another order, always the same ones
         for _ in range(4):
             moved = False
             for i in beside:
@@ -454,12 +459,19 @@ def hang(road, rest, slots):
             if not moved:
                 break
         best = min(best, (sum(map(cost, lines)), dict(spot)), key=lambda b: b[0])
+        if go > 10 and not crossings(lines, best[1]):
+            break
         some = dice.sample([*beside], len(beside) // 2)
         for i, where in zip(some, dice.sample([spot[i] for i in some], len(some))):
             spot[i] = where
     spot = best[1]
     for q in rest:
         q["x"], q["y"] = spot[q["id"]]
+
+
+def crossings(lines, at):
+    """Pairs of lines that cross. Lines that start at the same quest do not count."""
+    return [(a, b) for a, b in itertools.combinations(sorted(lines), 2) if not {*a} & {*b} and cross(*(at[i] for i in a + b))]
 
 
 def cross(a, b, c, d):
