@@ -20,6 +20,9 @@ The mod that belongs to Sithcraft. Forge 1.20.1.
 
 Crouch at a friend for a high five. Hold **H** on an item to see which quest wants it.
 
+The quest book opens each page in the middle, as large as it fits, with the name of every quest under its icon. A quest
+that repeats shows its price or its pay.
+
 ## Compressed items
 
 47 materials have tiers: stone, crops, mob drops, metals and gems.
