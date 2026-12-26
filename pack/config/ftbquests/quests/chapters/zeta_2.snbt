@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 3.75d
+			y: 4.425d
 			width: 24.5d
-			height: 8.75d
+			height: 10.325d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/zeta_2.png"
 			order: -1
@@ -25,13 +25,13 @@
 		{
 			id: "4F77A2A2499801B4"
 			title: "That Chest Bit Me"
-			x: 1.341d
-			y: 4.75d
+			x: 1.575d
+			y: 4.3d
 			description: [
 				"Underground campsites often hide a Mimic instead of a chest. Kill it for an artifact."
 			]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "2D3E2AA420FC7AC6"
@@ -82,8 +82,8 @@
 		{
 			id: "05AB2D0952F28D6B"
 			title: "Hop to It"
-			x: 3.324d
-			y: 4.75d
+			x: 4.125d
+			y: 4.3d
 			description: [
 				"Bunny Hoppers go in a Curios slot, like other artifacts, and let you jump higher with no fall damage. Boing."
 			]
@@ -136,8 +136,8 @@
 		{
 			id: "519DD8AA668227DC"
 			title: "Hands On"
-			x: 5.306d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"Digging Claws are a found artifact that lets bare hands mine faster and break harder blocks. Manicure not included."
 			]
@@ -190,8 +190,8 @@
 		{
 			id: "44306B75D1332EB6"
 			title: "Dark Dust"
-			x: 7.289d
-			y: 4.75d
+			x: 9.225d
+			y: 4.3d
 			description: [
 				"Craft redstone, ender pearls and a diamond into Shadow Dust, which most crafted artifacts need. Try not to sneeze."
 			]
@@ -243,8 +243,8 @@
 		{
 			id: "3CA1A73D3566383A"
 			title: "Faster Feet"
-			x: 1.341d
-			y: 6.35d
+			x: 2.85d
+			y: 6.55d
 			description: [
 				"Craft Leather Treads, then upgrade them with Shadow Dust into Blazing Treads."
 			]
@@ -304,8 +304,8 @@
 		{
 			id: "7E9C229F1130C6F9"
 			title: "Iron Fist"
-			x: 3.324d
-			y: 6.35d
+			x: 5.4d
+			y: 6.55d
 			description: [
 				"The Mechanical Glove adds melee damage and is the base for stronger claws and gloves. High fives are now a hazard."
 			]
@@ -357,13 +357,13 @@
 		{
 			id: "05C811AF789CA337"
 			title: "Immune System"
-			x: 5.306d
-			y: 6.35d
+			x: 7.95d
+			y: 6.55d
 			description: [
 				"The Ankh Charm blocks most debuffs. Combine the smaller charms step by step; EMI shows the tree."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			optional: true
 			rewards: [
 				{
@@ -375,15 +375,6 @@
 					id: "01377F843CAF8CDF"
 					type: "choice"
 					table_id: 4661328504072237990L
-				}
-				{
-					id: "52E52F04FF4121A0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
 				}
 				{
 					id: "29E378E11E964692"
@@ -401,7 +392,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -418,8 +409,8 @@
 		{
 			id: "4D5C5B4A28F36C24"
 			title: "Belt and Braces"
-			x: 11.225d
-			y: 4.75d
+			x: 12.412d
+			y: 4.3d
 			description: [
 				"Relics come from structure chests and level up as you use them. The Leather Belt adds relic slots."
 			]
@@ -472,8 +463,8 @@
 		{
 			id: "580B67DA2ADC1749"
 			title: "Mirror, Mirror"
-			x: 11.225d
-			y: 6.35d
+			x: 12.412d
+			y: 6.55d
 			description: [
 				"Use it to return to your respawn point, if that is within its range; leveling it extends the range. It keeps its beauty opinions to itself."
 			]
@@ -526,13 +517,13 @@
 		{
 			id: "56DE2DAFD8626E4E"
 			title: "Borrowed Powers"
-			x: 16.11d
-			y: 4.75d
+			x: 15.919d
+			y: 4.3d
 			description: [
 				"Ability Totems hide in dungeon, village and temple chests. Right-click one and move its ability to yourself."
 			]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "31175143FCD51C76"
@@ -581,8 +572,8 @@
 		{
 			id: "079BC6F6F0B6CDF3"
 			title: "Three Into One"
-			x: 18.71d
-			y: 4.75d
+			x: 19.106d
+			y: 4.3d
 			description: [
 				"Craft 3 totems together for a new random one. Active abilities make you hungry faster."
 			]
@@ -625,8 +616,8 @@
 		{
 			id: "779A7E63C84BDC02"
 			title: "Powers to Go"
-			x: 18.71d
-			y: 6.35d
+			x: 17.512d
+			y: 6.55d
 			description: [
 				"An Ability Bottle also takes abilities back out of you, so you can store them or give them away. No receipt needed."
 			]

@@ -1,0 +1,1111 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "gamma_3"
+	group: "565C076B63C6F30D"
+	icon: {
+		Count: 1b
+		id: "cookingforblockheads:cooking_table"
+	}
+	id: "76DBEE8C69B88215"
+	images: [
+		{
+			x: 10.5d
+			y: 7.175d
+			width: 24.5d
+			height: 16.742d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/gamma_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0F5E88B8B5629130"
+			title: "A Cook Book"
+			x: 1.575d
+			y: 4.3d
+			description: [
+				"It shows only the food that you can make right now, with what you carry."
+			]
+			rewards: [
+				{
+					id: "22B8F324B0A512CA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1D36DAA958F3004F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "0B902CA38ABB0A35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7AD7D79AED568362"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:recipe_book"
+					}
+				}
+			]
+		}
+		{
+			id: "14B6409B74347BDE"
+			title: "Now It Cooks"
+			x: 4.125d
+			y: 4.3d
+			description: [
+				"The second edition also makes the food. Click it."
+			]
+			dependencies: [
+				"0F5E88B8B5629130"
+			]
+			rewards: [
+				{
+					id: "0E0E185DAC352676"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3E715C296F7D420C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "19B0FA93FB5CDC1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4940312E087C315F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:crafting_book"
+					}
+				}
+			]
+		}
+		{
+			id: "3755B648FB5986F5"
+			title: "The Cooking Table"
+			x: 2.85d
+			y: 6.55d
+			description: [
+				"The book, as furniture. Every kitchen block that touches it joins in."
+			]
+			dependencies: [
+				"14B6409B74347BDE"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "1C5213ADC4CFEFA1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "17140AEDEFDB2255"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:counter"
+					}
+					count: 2
+				}
+				{
+					id: "4D09DDD16EEFF6F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4701C228A8A35A12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:cooking_table"
+					}
+				}
+			]
+		}
+		{
+			id: "30DCAF4B6BC2D23B"
+			title: "A Fridge"
+			x: 6.675d
+			y: 4.3d
+			description: [
+				"The table takes food out of it. Put a second one on top, and it is one tall fridge."
+			]
+			rewards: [
+				{
+					id: "7B92FAD331A4485F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "37E5F68951A0ACF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "0F23A4186504F750"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3734954F05E34742"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:fridge"
+					}
+				}
+			]
+		}
+		{
+			id: "38CA70260705CC9D"
+			title: "An Oven"
+			x: 9.225d
+			y: 4.3d
+			description: [
+				"The table puts food in, and the oven cooks it. It wants coal."
+			]
+			rewards: [
+				{
+					id: "24DBA2508D0548CC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0756891D7118628A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "18434278384B492D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7D882A9C94CC069B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:oven"
+					}
+				}
+			]
+		}
+		{
+			id: "27DCD0A1C44B577F"
+			title: "A Sink"
+			x: 11.775d
+			y: 4.3d
+			description: [
+				"Water that never ends, for every recipe that needs a bucket."
+			]
+			rewards: [
+				{
+					id: "546E95BA5066F971"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2B7C515153CA7391"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+				{
+					id: "00A36BE59CF80A98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "28FB37B75369369C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:sink"
+					}
+				}
+			]
+		}
+		{
+			id: "75428A07B6B5AAF2"
+			title: "A Counter"
+			x: 14.325d
+			y: 4.3d
+			description: [
+				"A chest that looks like a kitchen."
+			]
+			rewards: [
+				{
+					id: "20594D1F153A0AB7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "67B787B4D272DF11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:white_kitchen_floor"
+					}
+					count: 8
+				}
+				{
+					id: "5FD47119084D91BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "405259AA8EEFFB47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:counter"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7290985095D798EE"
+			title: "A Cabinet"
+			x: 16.875d
+			y: 4.3d
+			description: [
+				"The same, but on the wall."
+			]
+			rewards: [
+				{
+					id: "1F3C9946F4858F90"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2C14AD3931EC774E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sugar"
+					}
+					count: 16
+				}
+				{
+					id: "368E9237070300F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "132FCA520A1C03A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:cabinet"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "60E2C168EF4436AC"
+			title: "The Corner"
+			x: 19.425d
+			y: 4.3d
+			description: [
+				"So the counter goes around."
+			]
+			rewards: [
+				{
+					id: "22455F7222FDAD49"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "44071A9EFEA018D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:cabinet"
+					}
+				}
+				{
+					id: "7325DE438630034C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4A5FBEA88F9D5C10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:corner"
+					}
+				}
+			]
+		}
+		{
+			id: "7FD3076F26132488"
+			title: "A Tool Rack"
+			x: 7.95d
+			y: 6.55d
+			description: [
+				"Two hooks for two things."
+			]
+			rewards: [
+				{
+					id: "4F83A614B67C3F3B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "730235F74FB7DC63"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_axe"
+					}
+				}
+				{
+					id: "21E314C33D8B4DB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "10FFEA8AA2ACB85F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:tool_rack"
+					}
+				}
+			]
+		}
+		{
+			id: "297D6CCD481E7C11"
+			title: "A Spice Rack"
+			x: 10.5d
+			y: 6.55d
+			description: [
+				"For the small things on the wall."
+			]
+			rewards: [
+				{
+					id: "120788E99AEA510E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0E5DCB0CBF3217DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cocoa_beans"
+					}
+					count: 8
+				}
+				{
+					id: "61FE65B36D49BEA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6EE77B139BEF831A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:spice_rack"
+					}
+				}
+			]
+		}
+		{
+			id: "319E172EDD0244E9"
+			title: "A Fruit Basket"
+			x: 13.05d
+			y: 6.55d
+			description: [
+				"It shows the fruit that is in it."
+			]
+			rewards: [
+				{
+					id: "1FD91D0113C19E8A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3D87F9FC859DE640"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:apple"
+					}
+					count: 8
+				}
+				{
+					id: "01B56CCDE6B1606E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7F47E860A8F0B432"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:fruit_basket"
+					}
+				}
+			]
+		}
+		{
+			id: "670C07E7D5B89051"
+			title: "A Milk Jar"
+			x: 15.6d
+			y: 6.55d
+			description: [
+				"It holds milk for the table."
+			]
+			rewards: [
+				{
+					id: "177B344BD5AA713E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0F984B77253BE04E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "195042B136F49371"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05898130A9E07593"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:milk_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "412ACD4CF402CC15"
+			title: "A Checkered Floor"
+			x: 18.15d
+			y: 6.55d
+			description: [
+				"Kitchen blocks that stand apart still work together when this floor joins them."
+			]
+			rewards: [
+				{
+					id: "5B8F5A4B62BEF7BD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5EE3A21991F1893B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 16
+				}
+				{
+					id: "379503ECF5B8471D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6CE9CD9FE788EA16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:black_kitchen_floor"
+					}
+					count: 8L
+				}
+				{
+					id: "38A3EF330421DDD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:white_kitchen_floor"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1CE28F675B39D18F"
+			title: "A Toaster"
+			x: 2.0d
+			y: 9.8d
+			description: [
+				"Bread in, toast out. It is not self-aware. Not this one."
+			]
+			rewards: [
+				{
+					id: "03F05F2EA85724EF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "102B0428BA30DBAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "0AFB3F85A8C0009D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5B7535A61DC49A4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:toaster"
+					}
+				}
+			]
+		}
+		{
+			id: "0B1BB1568C6EC755"
+			title: "No More Coal"
+			x: 5.4d
+			y: 9.8d
+			description: [
+				"A heating unit makes the oven run on power."
+			]
+			dependencies: [
+				"1CE28F675B39D18F"
+			]
+			rewards: [
+				{
+					id: "23C7F0FCDA6DA734"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "049529D3697206F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "37AD114EFB3E6AA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "79F8B759B3FB6E6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:heating_unit"
+					}
+				}
+			]
+		}
+		{
+			id: "2E0EDFCF78305C68"
+			title: "Ice Cubes"
+			x: 8.8d
+			y: 9.8d
+			description: [
+				"An ice unit in the fridge makes snow and ice for recipes."
+			]
+			dependencies: [
+				"0B1BB1568C6EC755"
+			]
+			rewards: [
+				{
+					id: "0403EFAE65B4FB72"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "71A63EA02A26F39A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:snowball"
+					}
+					count: 16
+				}
+				{
+					id: "58EDCC5EB9AF06F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "77F22621504D6F63"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:ice_unit"
+					}
+				}
+			]
+		}
+		{
+			id: "03E72C0F51C6AEE3"
+			title: "The Last Ingredient"
+			x: 7.1d
+			y: 12.05d
+			description: [
+				"With this in the fridge, the table never takes the last one of a thing."
+			]
+			dependencies: [
+				"2E0EDFCF78305C68"
+			]
+			rewards: [
+				{
+					id: "7197839DA82DC887"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3B6737E1DC6FC4D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+				{
+					id: "2F94E39EB09B4281"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1D01B566F7C5DDEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:preservation_chamber"
+					}
+				}
+			]
+		}
+		{
+			id: "49F8280E044245CD"
+			title: "A Cow in a Jar"
+			x: 3.7d
+			y: 12.05d
+			description: [
+				"Drop an anvil on a cow that stands on a milk jar. We are so sorry. She is fine, and the milk never ends."
+			]
+			dependencies: [
+				"03E72C0F51C6AEE3"
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "000F65E793CE8FE6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5E58EBD51892A896"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 3
+				}
+				{
+					id: "33828D576ACF7D38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "715AF90F1BB24A70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:cow_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "1CBBBC37DF5F05F1"
+			title: "Four on the Fire"
+			x: 12.2d
+			y: 9.8d
+			description: [
+				"A campfire needs no fuel."
+			]
+			rewards: [
+				{
+					id: "5A626FDF9BB7D4D9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5BD0142E1F5446F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_porkchop"
+					}
+					count: 4
+				}
+				{
+					id: "03A7890BA962D1B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7C7B9A231E352A9F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:campfire"
+					}
+				}
+			]
+		}
+		{
+			id: "68B402C1BE480B8A"
+			title: "A Smoker"
+			x: 15.6d
+			y: 9.8d
+			description: [
+				"It cooks food twice as fast as a furnace, and nothing else."
+			]
+			rewards: [
+				{
+					id: "42084262CC01BFE9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "59AB9F0097B75B9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_mutton"
+					}
+					count: 8
+				}
+				{
+					id: "2BA2B64906C0C775"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5AD3744A7D8A86F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:smoker"
+					}
+				}
+			]
+		}
+		{
+			id: "7C4C0B87B20B65B6"
+			title: "Fast Food"
+			x: 19.0d
+			y: 9.8d
+			description: [
+				"A potato, a stick and TNT. Eight baked potatoes, some of them near you."
+			]
+			rewards: [
+				{
+					id: "135FDAB16429B288"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5A350338200779F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+				}
+				{
+					id: "4A1182021C1276B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "48579AEBA7C9ED0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:baked_potato"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1AB4C58924AA3700"
+			title: "Never Hungry"
+			x: 13.9d
+			y: 12.05d
+			description: [
+				"A feeding upgrade in your backpack eats from what you cook here."
+			]
+			rewards: [
+				{
+					id: "568D1FA0E215184F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "74580E22BF1A0D82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "155F87A7F7C79A1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "47F439DC6D978EE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "2D83C540CBD2C035"
+			title: "Breakfast Program"
+			x: 17.3d
+			y: 12.05d
+			description: [
+				"10 PRINT TOAST. A keepsake for much later. The Iota chapter explains the computer."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "2E9689B169BA75A8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "377BFD0D3A39A87F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "04E880291B986F2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "72C1B402126F307B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:breakfast_program"
+					}
+				}
+			]
+		}
+	]
+	title: "The Kitchen"
+}

@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 5.5d
+			y: 7.675d
 			width: 24.5d
-			height: 12.833d
+			height: 17.908d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/lambda_2.png"
 			order: -1
@@ -25,13 +25,13 @@
 		{
 			id: "58E0CFC0C8ED7242"
 			title: "Hello, LV"
-			x: 2.165d
-			y: 4.75d
+			x: 1.575d
+			y: 4.3d
 			description: [
 				"Every LV machine starts from this hull, so make several and build a generator next. Low voltage is 32 EU/t, and the electric age begins here."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "71DC988AA4CBC1F4"
@@ -51,15 +51,6 @@
 					id: "0BC1E038E122AA57"
 					type: "choice"
 					table_id: 4643390587110544047L
-				}
-				{
-					id: "674C8F2A672E751F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 11
 				}
 				{
 					id: "23255785CC0E438C"
@@ -94,8 +85,8 @@
 		{
 			id: "7789D9BA08040EB5"
 			title: "Volts and Jolts"
-			x: 2.165d
-			y: 6.35d
+			x: 4.125d
+			y: 4.3d
 			description: [
 				"A machine fed more voltage than its tier EXPLODES, and a cable over its voltage or amps burns. Cables do not always connect, so use wire cutters on the side. Rain and fire do not blow machines up in this pack, so don't blame the weather."
 			]
@@ -138,8 +129,8 @@
 		{
 			id: "68984ED2EC94CF17"
 			title: "Some Assembly Required"
-			x: 6.74d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"Make resistors, resin circuit boards and vacuum tubes (glass tubes come from an alloy smelter with a ball mold). Together with steel plates and red alloy cable they become the LV circuit."
 			]
@@ -201,8 +192,8 @@
 		{
 			id: "708E561E34961197"
 			title: "First Circuits"
-			x: 6.74d
-			y: 6.35d
+			x: 9.225d
+			y: 4.3d
 			description: [
 				"The LV circuit goes into nearly every LV machine. Make spares, then build the processing machines below."
 			]
@@ -249,8 +240,8 @@
 		{
 			id: "10D1198E9424DFE2"
 			title: "Motor Skills"
-			x: 10.64d
-			y: 4.75d
+			x: 11.775d
+			y: 4.3d
 			description: [
 				"Motors are the base of pistons, pumps, conveyors and robot arms. Magnetize an iron rod with redstone dust for the core."
 			]
@@ -294,8 +285,8 @@
 		{
 			id: "2596D0A3D30D2A74"
 			title: "Push, Carry, Pump"
-			x: 12.92d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"Conveyors move items and pumps move fluids when you use them as covers on a machine. Make a piston too, because the robot arm needs it."
 			]
@@ -359,8 +350,8 @@
 		{
 			id: "06D17FA7C0C384D3"
 			title: "Lend a Hand"
-			x: 12.92d
-			y: 6.35d
+			x: 16.875d
+			y: 4.3d
 			description: [
 				"The robot arm is the last part the assembler needs. Keep the circuit recipe at hand, because the arm uses one."
 			]
@@ -406,8 +397,8 @@
 		{
 			id: "16AFBB59CD57E992"
 			title: "Assemble!"
-			x: 10.64d
-			y: 6.35d
+			x: 19.425d
+			y: 4.3d
 			description: [
 				"The assembler builds casings, hulls and cables from fewer parts. When a recipe shows a circuit number, set it in the machine's circuit slot."
 			]
@@ -415,7 +406,7 @@
 				"06D17FA7C0C384D3"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1756298803C3B70F"
@@ -464,8 +455,8 @@
 		{
 			id: "317166A3C79688C1"
 			title: "Steam Spinner"
-			x: 16.605d
-			y: 4.75d
+			x: 2.85d
+			y: 7.55d
 			description: [
 				"Choice 1: burn your boiler steam in a turbine. It is the easiest start; add more boilers when machines starve."
 			]
@@ -508,8 +499,8 @@
 		{
 			id: "489053EA1A3C1695"
 			title: "Liquid Lunch"
-			x: 19.205d
-			y: 4.75d
+			x: 6.675d
+			y: 7.55d
 			description: [
 				"Choice 2: burn liquid fuel such as ethanol, naphtha or light fuel. Creosote does not work here; burn it in a liquid boiler."
 			]
@@ -552,8 +543,8 @@
 		{
 			id: "609D6FE21D62FA61"
 			title: "Gas Money"
-			x: 16.605d
-			y: 6.35d
+			x: 2.85d
+			y: 9.8d
 			description: [
 				"Choice 3: burn gases such as methane. It pays off once your centrifuge or distillery makes gas."
 			]
@@ -596,8 +587,8 @@
 		{
 			id: "0B09F5F6ECF095C2"
 			title: "Battery Buffer"
-			x: 19.205d
-			y: 6.35d
+			x: 6.675d
+			y: 9.8d
 			description: [
 				"Put a battery buffer between generators and machines to ride out spikes. It outputs 1 amp for each battery inside, so an empty buffer powers nothing."
 			]
@@ -641,8 +632,8 @@
 		{
 			id: "0F9663B61DB8821D"
 			title: "Wire and Flat"
-			x: 1.31d
-			y: 9.85d
+			x: 11.137d
+			y: 7.55d
 			description: [
 				"The wiremill doubles the wire you get from an ingot, and the bender makes plates and foils without hammer wear. Your hammer has earned a holiday."
 			]
@@ -693,8 +684,8 @@
 		{
 			id: "55754E45C31FC1A4"
 			title: "Wash and Crush"
-			x: 3.23d
-			y: 9.85d
+			x: 14.962d
+			y: 7.55d
 			description: [
 				"Macerate ore, wash the crushed ore, then macerate or centrifuge it again. Washing gives byproducts you need in later tiers."
 			]
@@ -745,8 +736,8 @@
 		{
 			id: "0FCCA5A8B27CAB09"
 			title: "Electric Upgrades"
-			x: 5.15d
-			y: 9.85d
+			x: 18.787d
+			y: 7.55d
 			description: [
 				"These are electric versions of the steam machines. Use the extractor for raw rubber and the alloy smelter for rubber ingots and alloys."
 			]
@@ -798,8 +789,8 @@
 		{
 			id: "7DAE3580C627F80C"
 			title: "Split Decisions"
-			x: 7.07d
-			y: 9.85d
+			x: 13.05d
+			y: 9.8d
 			description: [
 				"The electrolyzer splits dusts into elements. Sapphire and green sapphire dust give your first aluminium dust at LV power."
 			]
@@ -842,8 +833,8 @@
 		{
 			id: "349214285810D798"
 			title: "Chemistry Set"
-			x: 8.99d
-			y: 9.85d
+			x: 16.875d
+			y: 9.8d
 			description: [
 				"The centrifuge, mixer and chemical reactor make the fluids and alloy dusts that circuits and plastics need."
 			]
@@ -902,8 +893,8 @@
 		{
 			id: "7B90AE5EDA467687"
 			title: "Auto Builder"
-			x: 12.01d
-			y: 9.85d
+			x: 2.85d
+			y: 13.05d
 			description: [
 				"Shift and right-click a multiblock controller with the terminal to build it from the blocks in your inventory. Your back will thank you."
 			]
@@ -947,8 +938,8 @@
 		{
 			id: "19D405238D0B8C71"
 			title: "Buses and Hatches"
-			x: 13.93d
-			y: 9.85d
+			x: 6.675d
+			y: 13.05d
 			description: [
 				"Make 2 LV energy hatches: together they run MV recipes, which aluminium needs. Keep one air block before the muffler hatch."
 			]
@@ -1027,8 +1018,8 @@
 		{
 			id: "6D0406934822F7BF"
 			title: "Coil Up"
-			x: 15.85d
-			y: 9.85d
+			x: 10.5d
+			y: 13.05d
 			description: [
 				"The coils set the furnace heat, and cupronickel gives 1800 K. The furnace is 3x3x4 with two rings of 8 coils and heatproof casings below and above."
 			]
@@ -1084,8 +1075,8 @@
 		{
 			id: "57482C7526034F12"
 			title: "Electric Blast Furnace"
-			x: 17.77d
-			y: 9.85d
+			x: 14.325d
+			y: 13.05d
 			description: [
 				"Form it, then fix every maintenance problem: carry the tools shown and click the hatch slot with an empty hand. It stops with 'Coil Temperature Too Low' if a recipe needs more heat."
 			]
@@ -1093,7 +1084,7 @@
 				"6D0406934822F7BF"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "06E255D3449969A4"
@@ -1115,22 +1106,13 @@
 					table_id: 4643390587110544047L
 				}
 				{
-					id: "24E76A744EB16A3B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "403908B05C111FB8"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "0F0BE849849BC361"
@@ -1139,7 +1121,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -1156,8 +1138,8 @@
 		{
 			id: "7E419AAFE1B0C52B"
 			title: "Light Metal"
-			x: 19.69d
-			y: 9.85d
+			x: 18.15d
+			y: 13.05d
 			description: [
 				"Blast aluminium dust in the furnace. It is the MV bottleneck, since hulls, casings and rotors all use it."
 			]

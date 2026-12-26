@@ -1,0 +1,1215 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "beta_4"
+	group: "7AB30ED7AD5F26E5"
+	icon: {
+		Count: 1b
+		id: "minecraft:emerald"
+	}
+	id: "41346334F4362197"
+	images: [
+		{
+			x: 10.5d
+			y: 7.175d
+			width: 24.5d
+			height: 16.742d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/beta_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1944D085342252A9"
+			title: "Meet the Neighbors"
+			x: 2.212d
+			y: 4.3d
+			description: [
+				"The Explorer's Compass finds a village fast. Trade with the villagers you meet; they love a haggle."
+			]
+			rewards: [
+				{
+					id: "5B36BF6C23421CCE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "41E4EC74B6377814"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "06E7D13F9E806A9F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1442B0A46B9B4A87"
+					type: "structure"
+					structure: "#minecraft:village"
+				}
+			]
+		}
+		{
+			id: "43C42884EBB74D42"
+			title: "Pocket Villager"
+			x: 6.037d
+			y: 4.3d
+			description: [
+				"Sneak and right-click a villager to pick it up as an item. Nobody asked how they feel about it."
+			]
+			dependencies: [
+				"1944D085342252A9"
+			]
+			rewards: [
+				{
+					id: "157124AD0682F631"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "415E357ADD04D034"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_pane"
+					}
+					count: 16
+				}
+				{
+					id: "2D414A78B98E5DFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "69EF88545AA2AB6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:villager"
+					}
+				}
+			]
+		}
+		{
+			id: "0A9332FF004C4448"
+			title: "Desk Job"
+			x: 9.862d
+			y: 4.3d
+			description: [
+				"Put a villager and its job block in a Trader. It trades from the block and never wanders off."
+			]
+			dependencies: [
+				"43C42884EBB74D42"
+			]
+			rewards: [
+				{
+					id: "3B76382703B60FBF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "233E0534035C08BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lectern"
+					}
+				}
+				{
+					id: "4B737C9444ABE047"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "5069680C9DA34239"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0652F101CDF03F69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:trader"
+					}
+				}
+			]
+		}
+		{
+			id: "4332792B8DA3670B"
+			title: "Baby Boom"
+			x: 7.95d
+			y: 6.55d
+			description: [
+				"Give a Breeder two villagers and food, and it makes baby villagers. No further questions."
+			]
+			dependencies: [
+				"0A9332FF004C4448"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "2B91BD5A394CF7F5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "01E4DE982A384D4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 64
+				}
+				{
+					id: "67C55391E28B3D99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "475741DB14F18B88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:breeder"
+					}
+				}
+			]
+		}
+		{
+			id: "01CF41F6FCC29A5A"
+			title: "Grow Up"
+			x: 4.125d
+			y: 6.55d
+			description: [
+				"Babies become adults in here, fast. Nobody has to hear about their dreams."
+			]
+			dependencies: [
+				"4332792B8DA3670B"
+			]
+			rewards: [
+				{
+					id: "08A2FB4994F7C30B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "726A7C25E88F4925"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "346B556FD2E9DA15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0ACFC8B0729A3DAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:incubator"
+					}
+				}
+			]
+		}
+		{
+			id: "64715EF8FD14536D"
+			title: "Bargain Fever"
+			x: 14.325d
+			y: 4.3d
+			description: [
+				"The Converter infects and cures a villager for big discounts. Feed it golden apples and weakness potions."
+			]
+			rewards: [
+				{
+					id: "4461F7794ECA9DA1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7A0661E2F7A3E8E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "65115840037ACC7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5524FA0DFDB0431F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "380A0CE06200BDC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:converter"
+					}
+				}
+			]
+		}
+		{
+			id: "7E2CC404D6224F53"
+			title: "Trade While Sleeping"
+			x: 18.15d
+			y: 4.3d
+			description: [
+				"The Auto Trader trades by itself from its inventory. It costs a netherite ingot, so it had better work hard."
+			]
+			dependencies: [
+				"64715EF8FD14536D"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "62DB9186DD2A7BD0"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2CCF5BA30EE7790F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald_block"
+					}
+					count: 4
+				}
+				{
+					id: "0725DE6EA07FD6C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1F52E552C2DF659E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5077344C1BE4679A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:auto_trader"
+					}
+				}
+			]
+		}
+		{
+			id: "56030DE6DF585177"
+			title: "Free Iron"
+			x: 18.15d
+			y: 6.55d
+			description: [
+				"The Iron Farm takes one villager and makes iron forever. Forever is a very good price."
+			]
+			dependencies: [
+				"7E2CC404D6224F53"
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "4B9E61F894140F6B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "75D2DE2E24BCD18A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 4
+				}
+				{
+					id: "6BBFEA3FEC59D1CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "22ED8821843DC500"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "107A07E7CB086504"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:iron_farm"
+					}
+				}
+			]
+		}
+		{
+			id: "2456B333CDF635E1"
+			title: "Free Bread"
+			x: 14.325d
+			y: 6.55d
+			description: [
+				"A Farmer block with a villager and seeds. It plants, harvests and never complains."
+			]
+			dependencies: [
+				"56030DE6DF585177"
+			]
+			rewards: [
+				{
+					id: "07F2E0ACDCE430D8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2D2F145B16961D5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hay_block"
+					}
+					count: 4
+				}
+				{
+					id: "0775070BB0ECBFAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "47C160CC588DC12F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:farmer"
+					}
+				}
+			]
+		}
+		{
+			id: "3910940637AFE86B"
+			title: "Every Job Has a Block"
+			x: 1.575d
+			y: 9.8d
+			description: [
+				"Place one of these next to a villager without a job. Break it before you trade once, and they choose again."
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "0AA77238B65A1E40"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1AABECC24175751D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4
+				}
+				{
+					id: "5C486413451AC5CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2816C6F5F23C2BFB"
+					type: "stat"
+					stat: "minecraft:talked_to_villager"
+					value: 5
+					icon: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+				}
+			]
+		}
+		{
+			id: "1004180CE829142E"
+			title: "Farmer"
+			x: 4.125d
+			y: 9.8d
+			description: [
+				"Buys what you grow: wheat, potatoes, pumpkins. The easiest first emeralds."
+			]
+			dependencies: [
+				"3910940637AFE86B"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "238958D3C200ADE0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4858ED9868BF9B34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potato"
+					}
+					count: 32
+				}
+				{
+					id: "1A2D4625B2EB0CC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7D09B666B79F56CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:composter"
+					}
+				}
+			]
+		}
+		{
+			id: "09158433E53A9AD2"
+			title: "Librarian"
+			x: 6.675d
+			y: 9.8d
+			description: [
+				"Sells enchanted books. Break and place the lectern until the first book is the one you want."
+			]
+			dependencies: [
+				"3910940637AFE86B"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "1C494DEEA0845640"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "13A62619CCCF7BCF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 8
+				}
+				{
+					id: "701B085DAA78533E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "48AE283DDB55B042"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lectern"
+					}
+				}
+			]
+		}
+		{
+			id: "1208129BE7562468"
+			title: "Cleric"
+			x: 9.225d
+			y: 9.8d
+			description: [
+				"Takes rotten flesh and pays for it. Really."
+			]
+			dependencies: [
+				"3910940637AFE86B"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "2C7781A911B432CF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "61E3C49351D78AED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rotten_flesh"
+					}
+					count: 32
+				}
+				{
+					id: "7A43DCD1D4D8983A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0192F9E0F8A59143"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:brewing_stand"
+					}
+				}
+			]
+		}
+		{
+			id: "342E64E9628AB1F5"
+			title: "Fletcher"
+			x: 11.775d
+			y: 9.8d
+			description: [
+				"Thirty-two sticks for an emerald. You own a forest."
+			]
+			dependencies: [
+				"3910940637AFE86B"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "6DEFABA5A1042A52"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "29E8284CD8AA6B0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stick"
+					}
+					count: 64
+				}
+				{
+					id: "5806EF48AF2B430D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "67CFD08A65FDF565"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:fletching_table"
+					}
+				}
+			]
+		}
+		{
+			id: "7839BD4BBC33A810"
+			title: "Toolsmith"
+			x: 2.85d
+			y: 12.05d
+			description: [
+				"Later this one sells diamond tools."
+			]
+			dependencies: [
+				"3910940637AFE86B"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3BCEC0ABF997719B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2CED3A5154E50399"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "42E898302A90F03C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3A7630CC5561F186"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:smithing_table"
+					}
+				}
+			]
+		}
+		{
+			id: "0A6FF7BCED44DC05"
+			title: "Armorer"
+			x: 5.4d
+			y: 12.05d
+			description: [
+				"Sells diamond armor when you know each other better."
+			]
+			dependencies: [
+				"3910940637AFE86B"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3C80ABD09023D42B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7734B26AB54BE097"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "5867E199E5F2E2EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "310EC81CC82BBB56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blast_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "4B807511313648AA"
+			title: "Mason"
+			x: 7.95d
+			y: 12.05d
+			description: [
+				"Clay in, emeralds out."
+			]
+			dependencies: [
+				"3910940637AFE86B"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "11DACA6C054158B8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "564C0BA85896B822"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clay_ball"
+					}
+					count: 32
+				}
+				{
+					id: "11E9DAE02B0CC2BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0B3EE6744C344CA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stonecutter"
+					}
+				}
+			]
+		}
+		{
+			id: "52FF53446F252852"
+			title: "Cartographer"
+			x: 10.5d
+			y: 12.05d
+			description: [
+				"Sells maps to mansions and monuments."
+			]
+			dependencies: [
+				"3910940637AFE86B"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "528A4CD3D13174D6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4E6584A8CB48DF08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 24
+				}
+				{
+					id: "30DC75C472101CD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "14C75F3C09AA78D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cartography_table"
+					}
+				}
+			]
+		}
+		{
+			id: "63734942A2861DB3"
+			title: "A Regular"
+			x: 14.325d
+			y: 9.8d
+			description: [
+				"Ten trades. They start to give you a better look at the shelf."
+			]
+			rewards: [
+				{
+					id: "4EEEAE33DE4481B0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6CA995DD44CD4220"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "5BFAE8322B828A3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2E34EFBF51138EC7"
+					type: "stat"
+					stat: "minecraft:traded_with_villager"
+					value: 10
+					icon: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+				}
+			]
+		}
+		{
+			id: "0BA2E8E8BE0EAE60"
+			title: "A Friend of the House"
+			x: 16.875d
+			y: 9.8d
+			description: [
+				"One hundred trades."
+			]
+			rewards: [
+				{
+					id: "4945006435D74EEE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "181BB0D89DC8C9F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald_block"
+					}
+					count: 2
+				}
+				{
+					id: "126044F24B59B9EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "576C96D7A2C5BEAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "180B34DFA4F5A53D"
+					type: "stat"
+					stat: "minecraft:traded_with_villager"
+					value: 100
+					icon: {
+						Count: 1b
+						id: "minecraft:emerald_block"
+					}
+				}
+			]
+		}
+		{
+			id: "110F20F0B3B9547A"
+			title: "The Best Book"
+			x: 19.425d
+			y: 9.8d
+			description: [
+				"Mending repairs a tool with experience. A librarian sells it, if you are stubborn."
+			]
+			rewards: [
+				{
+					id: "622C7863175B35EA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "61327D871EE830BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "6155E4386C6B376E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "18F8FE532AB58BC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7AEA5D9066017F80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_book"
+						tag: {StoredEnchantments:[{id:"minecraft:mending",lvl:1s}]}
+					}
+				}
+			]
+		}
+		{
+			id: "423DEEFDED066D68"
+			title: "The Big Quiet One"
+			x: 14.325d
+			y: 12.05d
+			description: [
+				"Four iron blocks and a carved pumpkin. It guards the village and gives flowers to children."
+			]
+			rewards: [
+				{
+					id: "1598372B8534E0A1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3EAC193FCB4D41FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 8
+				}
+				{
+					id: "4572C56140AE7ABE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5C391EB8A080B3CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 4L
+				}
+				{
+					id: "244CC700FEE92932"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carved_pumpkin"
+					}
+				}
+			]
+		}
+		{
+			id: "26CB77517DC35EAF"
+			title: "The Man with Two Llamas"
+			x: 16.875d
+			y: 12.05d
+			description: [
+				"He sells strange plants. Click him, he does not stay long."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:llama_spawn_egg"
+			}
+			rewards: [
+				{
+					id: "0411D5339F83B57B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "504B30E3D958AB07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lead"
+					}
+					count: 2
+				}
+				{
+					id: "236D9697510E5B4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6BE91EEF0B4DF334"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "227D27009427E8C8"
+			title: "Hero"
+			x: 19.425d
+			y: 12.05d
+			description: [
+				"Leave the man with the banner alone until you are ready. Win a raid and every price falls."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "2DDB84AE440CF721"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "15FA0A1DCF58FC44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald_block"
+					}
+					count: 4
+				}
+				{
+					id: "24528DC5A18CB10B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "64796E92DF284849"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "634E96AEB1968282"
+					type: "advancement"
+					advancement: "minecraft:adventure/hero_of_the_village"
+				}
+			]
+		}
+	]
+	title: "Villagers at Work"
+}

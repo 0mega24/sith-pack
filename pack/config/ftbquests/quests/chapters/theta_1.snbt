@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 2.95d
+			y: 3.3d
 			width: 24.5d
-			height: 6.883d
+			height: 7.7d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/theta_1.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "0972278DB120468C"
 			title: "Frame Job"
-			x: 1.55d
-			y: 4.75d
+			x: 1.575d
+			y: 4.3d
 			description: [
 				"Pour water on lava source blocks to make obsidian; a portal needs at least 10. Try not to join the lava."
 			]
@@ -69,8 +69,8 @@
 		{
 			id: "00A0D98DFFDB73E6"
 			title: "Hot Vacation"
-			x: 3.95d
-			y: 4.75d
+			x: 4.125d
+			y: 4.3d
 			description: [
 				"Light the frame with flint and steel, and wear one gold item so piglins leave you alone. Sunscreen will not help."
 			]
@@ -78,7 +78,7 @@
 				"0972278DB120468C"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "533CCCE3FCE63FDB"
@@ -120,8 +120,8 @@
 		{
 			id: "3C82F5E43090ABF7"
 			title: "Blaze Real Estate"
-			x: 6.35d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"Blazes only spawn in fortresses. Mark your way back to the portal."
 			]
@@ -173,8 +173,8 @@
 		{
 			id: "3497016488543072"
 			title: "Hot Rods"
-			x: 8.75d
-			y: 4.75d
+			x: 9.225d
+			y: 4.3d
 			description: [
 				"Blazes shoot three fireballs in a row, and a shield blocks them. Wait your turn, then hit back."
 			]
@@ -182,7 +182,7 @@
 				"3C82F5E43090ABF7"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "331C879FAE70DDA8"
@@ -243,8 +243,8 @@
 		{
 			id: "10FC9C81E3E83A52"
 			title: "Wart Farm"
-			x: 12.25d
-			y: 4.75d
+			x: 11.775d
+			y: 4.3d
 			description: [
 				"Take Nether Wart from the fortress stairwells and grow it on soul sand. Gross, but useful."
 			]
@@ -288,8 +288,8 @@
 		{
 			id: "3A6764AEF981D386"
 			title: "Local Brewery"
-			x: 14.65d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"Brew any potion; Nether Wart makes the base that most potions start from. Cheers."
 			]
@@ -349,8 +349,8 @@
 		{
 			id: "7DDA8C792DC42859"
 			title: "Trash to Treasure"
-			x: 17.05d
-			y: 4.75d
+			x: 16.875d
+			y: 4.3d
 			description: [
 				"Mine ancient debris around Y 15 in the Nether. Blow it open with TNT or beds, from a safe distance."
 			]
@@ -406,8 +406,8 @@
 		{
 			id: "60B109467167A853"
 			title: "Peak Metal"
-			x: 19.45d
-			y: 4.75d
+			x: 19.425d
+			y: 4.3d
 			description: [
 				"Smelt debris to scrap, then add gold. Upgrading gear also needs a smithing template from a bastion."
 			]
@@ -415,7 +415,7 @@
 				"7DDA8C792DC42859"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "20B6CDB5455EA3F0"
@@ -432,22 +432,13 @@
 					count: 8
 				}
 				{
-					id: "4F721904D6284B6F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "1E8F508369CB706D"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "029791A983E6B899"
@@ -456,7 +447,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [

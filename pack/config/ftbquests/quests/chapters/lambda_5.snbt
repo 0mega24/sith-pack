@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 4.7d
+			y: 4.925d
 			width: 24.5d
-			height: 10.967d
+			height: 11.492d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/lambda_5.png"
 			order: -1
@@ -25,13 +25,13 @@
 		{
 			id: "3E30C5B95898FDD5"
 			title: "Insane Voltage"
-			x: 1.602d
-			y: 4.75d
+			x: 1.734d
+			y: 4.3d
 			description: [
 				"Hulls at this tier also need PTFE, and the goal is the assembly line. Insane voltage is 8192 EU/t."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "6DCBDF835D627C23"
@@ -53,22 +53,13 @@
 					table_id: 838890248916059656L
 				}
 				{
-					id: "2551BC81E66948DD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 19
-				}
-				{
 					id: "3550A04394ED038E"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 3
+					count: 4
 				}
 				{
 					id: "0C4901EEE1E38FEC"
@@ -77,7 +68,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -94,8 +85,8 @@
 		{
 			id: "27ED18D973C7C2F6"
 			title: "Big Engine Energy"
-			x: 4.106d
-			y: 4.75d
+			x: 4.603d
+			y: 4.3d
 			description: [
 				"The large combustion engine burns refined fuel and has a large output. Add an EV transformer to feed EV lines."
 			]
@@ -158,8 +149,8 @@
 		{
 			id: "5EA53235898AF6D7"
 			title: "IV Circuits"
-			x: 6.609d
-			y: 4.75d
+			x: 7.472d
+			y: 4.3d
 			description: [
 				"The mainframe is built in the cleanroom from two EV computers. The assembly line and LuV parts need IV circuits."
 			]
@@ -215,8 +206,8 @@
 		{
 			id: "685A2701E4AA4558"
 			title: "Hotter Coils"
-			x: 9.113d
-			y: 4.75d
+			x: 10.341d
+			y: 4.3d
 			description: [
 				"RTM coils give 4500 K for HSS-G, rhodium plated palladium and niobium titanium. Swap all 16 coils."
 			]
@@ -271,8 +262,8 @@
 		{
 			id: "290D8A6592E5EACC"
 			title: "Line Parts"
-			x: 13.458d
-			y: 4.75d
+			x: 13.263d
+			y: 4.3d
 			description: [
 				"Make the casings, units and gratings. The EMI multiblock preview shows how many each length needs."
 			]
@@ -343,8 +334,8 @@
 		{
 			id: "08D401292CA71282"
 			title: "Assembly Line"
-			x: 16.058d
-			y: 4.75d
+			x: 16.238d
+			y: 4.3d
 			description: [
 				"Put each ingredient in its own input bus or hatch, in recipe order, or nothing happens. Most recipes also need research data. It is a very picky eater."
 			]
@@ -352,7 +343,7 @@
 				"290D8A6592E5EACC"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "5948283F9FEA665B"
@@ -374,22 +365,13 @@
 					table_id: 838890248916059656L
 				}
 				{
-					id: "1BB56A0E18DF552A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 18
-				}
-				{
 					id: "00E0E406658C9021"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 3
+					count: 4
 				}
 				{
 					id: "613D6FB414638EBD"
@@ -398,7 +380,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -415,8 +397,8 @@
 		{
 			id: "021D847ED38EFC39"
 			title: "Homework Time"
-			x: 18.658d
-			y: 4.75d
+			x: 19.213d
+			y: 4.3d
 			description: [
 				"Scan one finished part onto a data stick in the EV scanner, then put the stick in the data access hatch of the assembly line. Start with the IV motor."
 			]
@@ -487,8 +469,8 @@
 		{
 			id: "35A7598C908A7B1C"
 			title: "Super Steel"
-			x: 1.55d
-			y: 8.25d
+			x: 1.575d
+			y: 7.55d
 			description: [
 				"Blast HSS-G with RTM coils and freeze it. It becomes the next coil."
 			]
@@ -541,8 +523,8 @@
 		{
 			id: "3443CECE95779F75"
 			title: "HSS-G Coils"
-			x: 3.95d
-			y: 8.25d
+			x: 4.125d
+			y: 7.55d
 			description: [
 				"HSS-G coils give 5400 K, enough for naquadah. You can wait until LuV to swap them in."
 			]
@@ -597,8 +579,8 @@
 		{
 			id: "71D441AC69C276BD"
 			title: "Fancy Palladium"
-			x: 6.35d
-			y: 8.25d
+			x: 6.675d
+			y: 7.55d
 			description: [
 				"Rhodium plated palladium is the LuV hull material, made from platinum group processing. The blast recipe is IV class, so use 2 EV energy hatches on RTM coils."
 			]
@@ -653,8 +635,8 @@
 		{
 			id: "70C0F645B8B69E5C"
 			title: "Niobium Titanium"
-			x: 8.75d
-			y: 8.25d
+			x: 9.225d
+			y: 7.55d
 			description: [
 				"LuV cables are niobium titanium. Blast it with RTM coils, draw wire, then insulate it."
 			]
@@ -719,13 +701,13 @@
 		{
 			id: "5FB65F75CC9B54B5"
 			title: "Ludicrous Voltage"
-			x: 12.25d
-			y: 8.25d
+			x: 11.775d
+			y: 7.55d
 			description: [
 				"From here the parts come from the assembly line, and the target is fusion. Ludicrous voltage is 32768 EU/t."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "320CE39EEFCAF026"
@@ -747,22 +729,13 @@
 					table_id: 48541125370951732L
 				}
 				{
-					id: "0762645CA53F69A9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 21
-				}
-				{
 					id: "62B0DA998893229C"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 4
+					count: 5
 				}
 				{
 					id: "5A79408DEA9C2135"
@@ -788,8 +761,8 @@
 		{
 			id: "62B1E9DF91E4CEC7"
 			title: "Extreme Combustion"
-			x: 14.65d
-			y: 8.25d
+			x: 14.325d
+			y: 7.55d
 			description: [
 				"This engine runs on high grade fuel and oxidizer. You need serious power before the fusion reactor can charge."
 			]
@@ -852,8 +825,8 @@
 		{
 			id: "50F7C8786A61BFA0"
 			title: "LuV Motor"
-			x: 17.05d
-			y: 8.25d
+			x: 16.875d
+			y: 7.55d
 			description: [
 				"Research the IV motor, then build the LuV motor in the assembly line. Every later part follows this chain."
 			]
@@ -908,8 +881,8 @@
 		{
 			id: "6DB22A5D36B315C2"
 			title: "LuV Circuits"
-			x: 19.45d
-			y: 8.25d
+			x: 19.425d
+			y: 7.55d
 			description: [
 				"Build the nanoprocessor mainframe in the cleanroom circuit assembler. The ZPM tier builds on it."
 			]

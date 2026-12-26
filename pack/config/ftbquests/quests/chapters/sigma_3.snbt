@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 4.55d
+			y: 6.05d
 			width: 24.5d
-			height: 10.617d
+			height: 14.117d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/sigma_3.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "3ECC65C766AC096E"
 			title: "Liquid Assets"
-			x: 1.265d
-			y: 4.75d
+			x: 1.734d
+			y: 4.3d
 			description: [
 				"Fluid cells work like item cells and go in the same drive. Add-ons follow the same idea for other resources."
 			]
@@ -68,8 +68,8 @@
 		{
 			id: "5BBCB7DA59F724A8"
 			title: "Bottled Lightning"
-			x: 3.096d
-			y: 4.75d
+			x: 4.603d
+			y: 4.3d
 			description: [
 				"Make insulating resin and redstone crystal, then an FE cell to store FE in drives."
 			]
@@ -121,8 +121,8 @@
 		{
 			id: "7EE335EE5BB4E8D0"
 			title: "Grid Network"
-			x: 4.927d
-			y: 4.75d
+			x: 7.472d
+			y: 4.3d
 			description: [
 				"The Flux Accessor moves the FE of your cells into the machines next to it, so the network becomes your power grid. An Induction Card gives AE devices the same power link."
 			]
@@ -181,8 +181,8 @@
 		{
 			id: "739F113FF31E7384"
 			title: "Two for One"
-			x: 1.265d
-			y: 6.35d
+			x: 10.341d
+			y: 4.3d
 			description: [
 				"Expanded AE dual cells hold items and fluids in one disk."
 			]
@@ -224,8 +224,8 @@
 		{
 			id: "27BD2B01A0F37449"
 			title: "Gas Storage"
-			x: 3.096d
-			y: 6.35d
+			x: 3.169d
+			y: 6.55d
 			description: [
 				"Applied Mekanistics keeps Mekanism gases and other chemicals in cells. The housing needs osmium."
 			]
@@ -269,8 +269,8 @@
 		{
 			id: "743F71EE91E2864C"
 			title: "Mana Drive"
-			x: 4.927d
-			y: 6.35d
+			x: 6.037d
+			y: 6.55d
 			description: [
 				"Applied Botanics keeps mana in cells, and a Fluix Mana Pool connects it to Botania. The cell housing needs Gaia Spirit, so the Gaia Guardian comes first."
 			]
@@ -331,8 +331,8 @@
 		{
 			id: "40DF5B116542CEC6"
 			title: "Source Code"
-			x: 1.265d
-			y: 7.95d
+			x: 8.906d
+			y: 6.55d
 			description: [
 				"Ars Energistique keeps Source in cells and in the ME Source Jar. Craft the jar and the cell housing with the Enchanting Apparatus."
 			]
@@ -393,8 +393,8 @@
 		{
 			id: "1D426F7A5FD1830A"
 			title: "Go Wireless"
-			x: 8.056d
-			y: 4.75d
+			x: 13.263d
+			y: 4.3d
 			description: [
 				"Put a wireless terminal in the Wireless Access Point to pair them. You must stay in range of an access point."
 			]
@@ -445,13 +445,13 @@
 		{
 			id: "69297E22FD4D4830"
 			title: "One Remote"
-			x: 10.282d
-			y: 4.75d
+			x: 16.238d
+			y: 4.3d
 			description: [
 				"Craft two wireless terminals together to get one that does both jobs. Add more terminals the same way."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "0933561D384CE8C0"
@@ -505,8 +505,8 @@
 		{
 			id: "5507C94B15C6EB3C"
 			title: "Infinite Range"
-			x: 8.056d
-			y: 6.35d
+			x: 19.213d
+			y: 4.3d
 			description: [
 				"Put an Infinity Card in the access point for unlimited range, or a Dimension Card to reach other dimensions. Both drain power all the time."
 			]
@@ -526,22 +526,13 @@
 					count: 2
 				}
 				{
-					id: "3F29293FFD24DC82"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "785257DDA67E5F5E"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "2E8B8F2516F24806"
@@ -550,7 +541,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -575,8 +566,8 @@
 		{
 			id: "05E413EEEAD7ACE8"
 			title: "Wireless Ammo"
-			x: 10.282d
-			y: 6.35d
+			x: 13.263d
+			y: 6.55d
 			description: [
 				"The Wireless Ammo Box feeds your guns from the network. Reloading is now a logistics problem."
 			]
@@ -628,8 +619,8 @@
 		{
 			id: "73E84508E6CD4B75"
 			title: "Card Tricks"
-			x: 8.056d
-			y: 7.95d
+			x: 16.238d
+			y: 6.55d
 			description: [
 				"A Magnet Card picks up drops into the network. Insert and Export Cards move items between your inventory and the network."
 			]
@@ -680,8 +671,8 @@
 		{
 			id: "0E44E51F92D48A69"
 			title: "Watch the Flow"
-			x: 10.282d
-			y: 7.95d
+			x: 19.213d
+			y: 6.55d
 			description: [
 				"AE Monitor Net shows how fast each item enters and leaves your storage. Finally, proof of who eats all the iron."
 			]
@@ -724,8 +715,8 @@
 		{
 			id: "565D5AFE5108CD7D"
 			title: "Tunnel Vision"
-			x: 14.101d
-			y: 4.75d
+			x: 1.787d
+			y: 9.8d
 			description: [
 				"A P2P tunnel links two block faces. Link them with a Memory Card, then right-click with a hopper for items, a bucket for fluids or a cable for ME."
 			]
@@ -777,8 +768,8 @@
 		{
 			id: "296416C1CE90E6CF"
 			title: "Tunnel Management"
-			x: 14.101d
-			y: 6.35d
+			x: 4.762d
+			y: 9.8d
 			description: [
 				"The Better P2P card shows all tunnels in one screen and binds them there. The other Advanced Memory Card binds many devices at once."
 			]
@@ -833,8 +824,8 @@
 		{
 			id: "4C5A404B05624499"
 			title: "Sharing Is Caring"
-			x: 14.101d
-			y: 7.95d
+			x: 7.737d
+			y: 9.8d
 			description: [
 				"Right-click a P2P tunnel with a Pattern Provider to make a Pattern P2P Tunnel, then upgrade it. Multi tunnels take several inputs, so providers can share a wall of machines."
 			]
@@ -890,8 +881,8 @@
 		{
 			id: "47A0D616BAF118D6"
 			title: "It's Complicated"
-			x: 17.768d
-			y: 4.75d
+			x: 10.659d
+			y: 9.8d
 			description: [
 				"Drop a singularity and ender pearl dust, then set off an explosion next to them. You get a linked pair."
 			]
@@ -944,8 +935,8 @@
 		{
 			id: "081F8EA0FCBCE50A"
 			title: "Quantum Bridge"
-			x: 19.689d
-			y: 4.75d
+			x: 13.528d
+			y: 9.8d
 			description: [
 				"Build 8 rings around a Link Chamber on each side, one singularity of the pair in each. Both sides must stay chunk loaded, then go visit the Nether."
 			]
@@ -953,7 +944,7 @@
 				"47A0D616BAF118D6"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "5C4392DE26D6D82E"
@@ -974,22 +965,13 @@
 					table_id: 8666484893541874100L
 				}
 				{
-					id: "6A4E443B1999A1E8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "198F5F08B94D85FE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "3A318952ABC268EC"
@@ -998,7 +980,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -1030,8 +1012,8 @@
 		{
 			id: "47431EDBEE64A3A8"
 			title: "Broadcast Tower"
-			x: 19.689d
-			y: 6.35d
+			x: 16.397d
+			y: 9.8d
 			description: [
 				"One master Wireless Transceiver sends the network to many slaves, even across dimensions. A Channel Card makes a single device a slave."
 			]
@@ -1052,15 +1034,6 @@
 						id: "ae2:quantum_ring"
 					}
 					count: 4
-				}
-				{
-					id: "4D93C1E92E92D910"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "1FA0B9AA7689D492"
@@ -1104,8 +1077,8 @@
 		{
 			id: "122FD68EAD8621F3"
 			title: "Pack the House"
-			x: 17.768d
-			y: 6.35d
+			x: 19.266d
+			y: 9.8d
 			description: [
 				"Pylons mark a box of blocks, and the IO Port swaps it into a cell. It moves even Flawless budding certus, the ultimate moving service."
 			]

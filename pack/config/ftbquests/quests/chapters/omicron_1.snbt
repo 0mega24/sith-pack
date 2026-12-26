@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 4.7d
+			y: 6.05d
 			width: 24.5d
-			height: 10.967d
+			height: 14.117d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omicron_1.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "406344DD2A141259"
 			title: "Small Sacrifice"
-			x: 1.344d
-			y: 4.75d
+			x: 2.85d
+			y: 4.3d
 			description: [
 				"The Sacrificial Dagger hurts you to fill the altar, so keep your health up. Bandages not included."
 			]
@@ -69,8 +69,8 @@
 		{
 			id: "665EE6E99C9EB33A"
 			title: "Altar of Ouch"
-			x: 3.331d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"Stand next to the Blood Altar and use the dagger. Put an item in it to turn Life Essence into magic."
 			]
@@ -78,7 +78,7 @@
 				"406344DD2A141259"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "42209DAC8E19880D"
@@ -117,8 +117,8 @@
 		{
 			id: "166F5B65E3697692"
 			title: "Orb Weaver"
-			x: 5.319d
-			y: 4.75d
+			x: 6.675d
+			y: 6.55d
 			description: [
 				"Put a diamond in the altar for a Weak Blood Orb. Bind it to yourself and put it back to fill your Soul Network."
 			]
@@ -164,8 +164,8 @@
 		{
 			id: "63B8FA39E2F44471"
 			title: "Clean Slate"
-			x: 7.306d
-			y: 4.75d
+			x: 2.85d
+			y: 6.55d
 			description: [
 				"Put stone in the altar for Blank Slates, which are in almost every recipe."
 			]
@@ -212,12 +212,12 @@
 		{
 			id: "78FB811D98868902"
 			title: "Eight More Runes"
-			x: 10.338d
-			y: 4.75d
+			x: 11.137d
+			y: 4.3d
 			description: [
 				"Put 8 runes around the block under the altar. Blank Runes count, and upgrade runes add bonuses."
 			]
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "00BBBC3DE58AB560"
@@ -258,8 +258,8 @@
 		{
 			id: "1BFE9730DD3AA71B"
 			title: "Apprentice Orb"
-			x: 12.213d
-			y: 4.75d
+			x: 14.962d
+			y: 4.3d
 			description: [
 				"Put a redstone block in a tier 2 altar. A better orb unlocks better recipes, and a smugger look."
 			]
@@ -267,7 +267,7 @@
 				"78FB811D98868902"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1648352BBB9F33ED"
@@ -312,8 +312,8 @@
 		{
 			id: "44E3A3C70EA76157"
 			title: "Reinforced Resolve"
-			x: 14.088d
-			y: 4.75d
+			x: 18.787d
+			y: 4.3d
 			description: [
 				"Put a Blank Slate in a tier 2 altar. Better runes and ritual stones need the result."
 			]
@@ -360,15 +360,15 @@
 		{
 			id: "082992E6908C1F1C"
 			title: "Altared State"
-			x: 15.963d
-			y: 4.75d
+			x: 18.787d
+			y: 6.55d
 			description: [
 				"Add a ring of 20 more runes one layer down, with four corner pillars capped in glowstone. Interior design, but ominous."
 			]
 			dependencies: [
 				"44E3A3C70EA76157"
 			]
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "66CFD2EFB03E40EC"
@@ -427,8 +427,8 @@
 		{
 			id: "796B91F7D48F51A1"
 			title: "Magician Orb"
-			x: 17.838d
-			y: 4.75d
+			x: 14.962d
+			y: 6.55d
 			description: [
 				"Put a gold block in a tier 3 altar. Rabbit and hat sold separately."
 			]
@@ -436,7 +436,7 @@
 				"082992E6908C1F1C"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "121A12BE704F624C"
@@ -481,8 +481,8 @@
 		{
 			id: "296406B6716CFB69"
 			title: "Soak the Slate"
-			x: 19.713d
-			y: 4.75d
+			x: 11.137d
+			y: 6.55d
 			description: [
 				"Put a Reinforced Slate in the tier 3 altar for an Imbued Slate. The reaction chamber and better runes need it."
 			]
@@ -538,8 +538,8 @@
 		{
 			id: "3D75525CFFFCB4BC"
 			title: "Need for Speed"
-			x: 1.662d
-			y: 8.25d
+			x: 1.575d
+			y: 9.8d
 			description: [
 				"Swap side Blank Runes in the ring for Speed Runes to craft faster. The corners give no bonus until tier 3."
 			]
@@ -584,8 +584,8 @@
 		{
 			id: "1BB4012F882CE8B5"
 			title: "Volunteer Someone Else"
-			x: 4.262d
-			y: 8.25d
+			x: 4.125d
+			y: 9.8d
 			description: [
 				"The Dagger of Sacrifice kills mobs within 2 blocks of the altar and takes their blood instead of yours. Volunteers are not asked."
 			]
@@ -628,8 +628,8 @@
 		{
 			id: "72F74A3AA1CA9340"
 			title: "Virtual Bloodbath"
-			x: 6.862d
-			y: 8.25d
+			x: 6.675d
+			y: 9.8d
 			description: [
 				"The Virtual Sacrificer from Sanguine Networks turns a mob data model and power into Life Essence. Sneak right-click the altar, then the machine, with the Wrench."
 			]
@@ -688,8 +688,8 @@
 		{
 			id: "61A635DF0BCFBF8E"
 			title: "Calm Before Cuts"
-			x: 9.463d
-			y: 8.25d
+			x: 9.225d
+			y: 9.8d
 			description: [
 				"Stand near the Incense Altar for much bigger gains from your dagger. A glowing dagger, held then released, takes 90% of your health at once."
 			]
@@ -733,8 +733,8 @@
 		{
 			id: "5724F4BA53D124B8"
 			title: "Ash and Dash"
-			x: 12.972d
-			y: 8.25d
+			x: 11.775d
+			y: 9.8d
 			description: [
 				"The Alchemy Table crafts with the LP of the orb inside it, including reagents and Arcane Ashes."
 			]
@@ -785,8 +785,8 @@
 		{
 			id: "67C10EED86AB5A76"
 			title: "Blood Test"
-			x: 15.166d
-			y: 8.25d
+			x: 14.325d
+			y: 9.8d
 			description: [
 				"Draw an array with Arcane Ashes, add redstone, then a Blank Slate. The Divination Sigil reads the altar, no lab coat needed."
 			]
@@ -829,8 +829,8 @@
 		{
 			id: "5B19BAD316FDED62"
 			title: "Tap Water"
-			x: 17.359d
-			y: 8.25d
+			x: 16.875d
+			y: 9.8d
 			description: [
 				"The Water and Lava Sigils place liquids using your Soul Network. Aim the lava one with care."
 			]
@@ -882,8 +882,8 @@
 		{
 			id: "13F3200A8C19A954"
 			title: "Frequent Flyer"
-			x: 19.553d
-			y: 8.25d
+			x: 19.425d
+			y: 9.8d
 			description: [
 				"The Air Sigil launches you where you look and costs LP. It does not soften the landing."
 			]

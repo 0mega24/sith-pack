@@ -19,8 +19,8 @@ inventory | Your Bag | E opens your inventory. Shift+click sends a stack where i
 search | What Is This? | Point at an item: R shows how to make it, U shows what it is good for. Type a name in the box at the bottom to find anything. | check | minecraft:book*2 | icon=minecraft:knowledge_book
 explain | Who Wants This? | Hold H on an item. It tells you which quest is looking for it. | check | minecraft:paper*4 | icon=minecraft:name_tag
 map | Where Am I? | J opens the map. It fills in as you walk. | check | minecraft:map | icon=minecraft:filled_map
-reward | Presents | A finished quest shimmers. Click it, then click each reward to take it. Coins are for the shop, in chapter Omega. | check | kubejs:bronze_coin*5 | icon=kubejs:gold_coin
-book | This Book | Letters go from Alpha to Omega, easy to absurd. Inside a frame, follow the line. A frame with no lines goes in any order. | check | akashictome:tome | shape=gear size=1.5 icon=akashictome:tome xp=2
+reward | Presents | A finished quest shimmers. Click it, then click each reward to take it. Coins are money: the shop is at the end of the list. // [[Take me to the shop|shop:welcome]] | check | kubejs:bronze_coin*5 | icon=kubejs:gold_coin
+book | This Book | Letters go from Alpha to Omega, easy to absurd. Look at the title of a frame: // Arrows: follow the line. // A gem: do the first one, then pick what you like. // A square: any order. | check | akashictome:tome | shape=gear size=1.5 icon=akashictome:tome xp=2
 -~ Good to know
 zoom | Look Closer | Hold C to zoom in. | check | minecraft:carrot*4 | icon=minecraft:spyglass
 camera | Say Cheese | F2 takes a picture. F1 hides everything but the world. F5 shows your own face. | check | minecraft:painting | icon=minecraft:painting
@@ -138,8 +138,8 @@ saddle | A Horse | Sit on it until it stops saying no. Then you need a saddle, f
 sleepbag | A Sleeping Bag | Sleep anywhere and keep your bed at home as the place you wake up. | sleeping_bags:red_sleeping_bag | minecraft:cooked_beef*8
 start:compass | Nature's Compass | Pick a biome from the list and follow the needle. | naturescompass:naturescompass | explorerscompass:explorerscompass | xp=2
 -- How this book works
-coins | Coins | Bronze, silver, gold: nine of one make one of the next. Harder quests pay more. | kubejs:silver_coin | kubejs:bronze_coin*3
-shop | The Coin Shop | Chapter Omega has a shop. Steak, torches, diamonds, a second life. | check | kubejs:silver_coin | icon=kubejs:gold_coin
+coins | Coins | Bronze, silver, gold, and three more after that. Nine of one make one of the next. Harder quests pay more. | kubejs:silver_coin | kubejs:bronze_coin*3
+shop | The Coin Shop | Steak, torches, pets, hats, diamonds, a second life. It is the last chapter in the list. // [[Take me to the shop|shop:welcome]] // [[I need more coins|bounties:welcome]] | check | kubejs:silver_coin | icon=kubejs:gold_coin
 mailbox | A Mailbox | Put items in and it gives them to every quest that wants them. Your rewards come by mail. | sithcompanion:quest_mailbox | kubejs:silver_coin*2 | xp=3 shape=hexagon size=1.5
 together | Better Together | Open the team screen from your inventory and invite a friend. Quests then count for both of you. | check | minecraft:cake | icon=minecraft:cake
 -~ Things to see once

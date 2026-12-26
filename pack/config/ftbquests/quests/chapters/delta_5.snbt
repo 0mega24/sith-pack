@@ -1,0 +1,1147 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "delta_5"
+	group: "143D94E2481055C2"
+	icon: {
+		Count: 1b
+		id: "minecraft:anvil"
+	}
+	id: "61C6398D6EEEC612"
+	images: [
+		{
+			x: 10.5d
+			y: 7.175d
+			width: 24.5d
+			height: 16.742d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/delta_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "76A2592C07AD11D1"
+			title: "One Big Bang"
+			x: 1.757d
+			y: 4.3d
+			description: [
+				"Drop an iron block and a coal block, light TNT next to them and stand back. Twelve steel."
+			]
+			shape: "gear"
+			size: 1.35d
+			icon: {
+				Count: 1b
+				id: "minecraft:tnt"
+			}
+			rewards: [
+				{
+					id: "0B86BE25E65CB989"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "07CB81A159364A0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 4
+				}
+				{
+					id: "71DCCD2B25FF6478"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "713514F67CBEE1F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_ingot"
+					}
+					count: 12L
+				}
+			]
+		}
+		{
+			id: "112257654B3704BE"
+			title: "Too Hot for a Furnace"
+			x: 4.671d
+			y: 4.3d
+			description: [
+				"Sandstone and coal under TNT. Sixteen glass."
+			]
+			dependencies: [
+				"76A2592C07AD11D1"
+			]
+			rewards: [
+				{
+					id: "100DC13497C385D6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "63ECD8A8AB57A32F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2
+				}
+				{
+					id: "646FBC4C490B58A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "137B80FE28D7F736"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "422414AB493BA167"
+			title: "TNT From TNT"
+			x: 7.586d
+			y: 4.3d
+			description: [
+				"One TNT and one gunpowder in a blast give four TNT. It is official now."
+			]
+			dependencies: [
+				"112257654B3704BE"
+			]
+			rewards: [
+				{
+					id: "395BF1E56F49B711"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3319646D9475BD5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "6BF5C3BB62219959"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "624EEC7E51FF0274"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "16AE024C63DA62DA"
+			title: "Pressure Makes Diamonds"
+			x: 10.5d
+			y: 4.3d
+			description: [
+				"A coal block and one gunpowder. Two diamonds, some of them in the wall."
+			]
+			dependencies: [
+				"422414AB493BA167"
+			]
+			rewards: [
+				{
+					id: "32AA82A8ED01F262"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "47D4A10B938A0925"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 2
+				}
+				{
+					id: "23249173D43D8687"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "03AF269E114C5E52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "510DE08317A8CC49"
+			title: "A Book Bursts"
+			x: 13.414d
+			y: 4.3d
+			description: [
+				"A book, lapis and glowstone in a blast: eight bottles of experience."
+			]
+			dependencies: [
+				"16AE024C63DA62DA"
+			]
+			rewards: [
+				{
+					id: "10EA6C92DC505030"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2E60921C8EBD6911"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 4
+				}
+				{
+					id: "3CEB54906AAF5319"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3FEFE38E9F46FEC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "084E57E04C654B79"
+			title: "A Chest From Everywhere"
+			x: 16.329d
+			y: 4.3d
+			description: [
+				"One obsidian, one pearl, one TNT. An ender chest lies in the hole."
+			]
+			dependencies: [
+				"510DE08317A8CC49"
+			]
+			rewards: [
+				{
+					id: "0FE475D6CB0824C1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3E04CD654B286AD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 4
+				}
+				{
+					id: "522A2B0AD6FC2734"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0246AC37F17B7C8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "6D15390AA28FA462"
+			title: "The Honest Duplicator"
+			x: 19.243d
+			y: 4.3d
+			description: [
+				"TNT and power in, more TNT out. No glitch, no shame."
+			]
+			dependencies: [
+				"084E57E04C654B79"
+			]
+			rewards: [
+				{
+					id: "4C7CC4CCC5B31461"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "099B5FD42DAEC450"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 8
+				}
+				{
+					id: "10761C7DA8494DBC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "000C27234986715F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:honest_duplicator"
+					}
+				}
+			]
+		}
+		{
+			id: "1EF6BA0D52E27C05"
+			title: "Falling Anvil"
+			x: 2.212d
+			y: 7.55d
+			description: [
+				"Drop an anvil on ingots and they become plates. Three blocks up is plenty."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:anvil"
+			}
+			rewards: [
+				{
+					id: "27AFC5AC100002A2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "31AD30C2417F157B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "4184F67F7A2BD7F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2597691DB9937095"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_plate"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "6620285AC1C878A0"
+			title: "Piston and Obsidian"
+			x: 2.212d
+			y: 9.8d
+			description: [
+				"A piston that pushes items against obsidian squeezes them together."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:piston"
+			}
+			rewards: [
+				{
+					id: "75022BD73DEB4F83"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4470E5AFC552B59A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:piston"
+					}
+					count: 2
+				}
+				{
+					id: "17939A79A7EE3436"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "46260790108E0B90"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "080A02A7B0B3E4FD"
+			title: "Mind Your Head"
+			x: 2.212d
+			y: 12.05d
+			description: [
+				"The anvil does not care who stands below."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:iron_helmet"
+			}
+			rewards: [
+				{
+					id: "5BE6A190E3699883"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1B2A83879EF4E1FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_helmet"
+					}
+				}
+				{
+					id: "4A32AA3FB1D3C873"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "304919A498AB916F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5BD3B6243222B518"
+			title: "Leave It in the Pond"
+			x: 5.719d
+			y: 7.55d
+			description: [
+				"Dirt and wheat seeds in water become grass. Gravel and bone meal become clay."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:water_bucket"
+			}
+			rewards: [
+				{
+					id: "5F600E39D080E45B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "54B8569F21D02159"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clay_ball"
+					}
+					count: 32
+				}
+				{
+					id: "79CA9DDA4CE4ECE0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6AF0128D9ADC1904"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clay"
+					}
+				}
+			]
+		}
+		{
+			id: "7BA23298FD4131DB"
+			title: "Grass, Please"
+			x: 8.906d
+			y: 7.55d
+			description: [
+				"Dirt and seeds in a pond. Wait a little."
+			]
+			rewards: [
+				{
+					id: "305CB1AF6A370391"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "65B56C6D9D52374D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dirt"
+					}
+					count: 32
+				}
+				{
+					id: "08BB0E01F11C7B8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3BA15735F4F249D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:grass_block"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "21BE2CED7A2240EE"
+			title: "Washed Up"
+			x: 5.719d
+			y: 9.8d
+			description: [
+				"An iron nugget and prismarine crystals. The water gives you a shell."
+			]
+			rewards: [
+				{
+					id: "608344793E618070"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1A6C820AB2D6B59C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_crystals"
+					}
+					count: 4
+				}
+				{
+					id: "558E1FAB29FEC1B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4F578DC35442798D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nautilus_shell"
+					}
+				}
+			]
+		}
+		{
+			id: "72E82FFBD7576C8C"
+			title: "Cold Lava"
+			x: 8.906d
+			y: 9.8d
+			description: [
+				"Cobblestone and a dark gem in water make eight obsidian."
+			]
+			rewards: [
+				{
+					id: "0F49FAB09478FC6A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "570F1CDB881D6581"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:crying_obsidian"
+					}
+					count: 2
+				}
+				{
+					id: "139DFF455C783C30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "57C4BC35D72C7B58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5D03DF69B4C8E7A9"
+			title: "Bottle a Storm"
+			x: 11.775d
+			y: 7.55d
+			description: [
+				"Lightning hits a rod and mixes what lies below it."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:lightning_rod"
+			}
+			rewards: [
+				{
+					id: "1465DC7C29C877FD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "76698868E71F3C45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lightning_rod"
+					}
+					count: 2
+				}
+				{
+					id: "36E3F1394E7BCCCC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19E183B4EA15B30E"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1E9FA7944A11931A"
+			title: "Lost and Found"
+			x: 14.325d
+			y: 7.55d
+			description: [
+				"Some things that fall out of the world come back changed, at the nearest lodestone."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:lodestone"
+			}
+			rewards: [
+				{
+					id: "67157355ADE76EB7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "45EFDAB72AA9838A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lodestone"
+					}
+				}
+				{
+					id: "12F447A62F0F40A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "17DAEC38DC10A856"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4A3EE8E1C34743EF"
+			title: "Feed It"
+			x: 11.775d
+			y: 9.8d
+			description: [
+				"Animals eat what you drop next to them. Some give something back."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:golden_carrot"
+			}
+			rewards: [
+				{
+					id: "3F0373EB35B85ADA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0F393F0471041237"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 4
+				}
+				{
+					id: "147D0BE02904BA74"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4AF4527B64A37FEA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5B792B898D07CBC2"
+			title: "Dance for the Plants"
+			x: 14.325d
+			y: 9.8d
+			description: [
+				"Crouch five times near the items, or play a record. More dancers, more result."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:jukebox"
+			}
+			rewards: [
+				{
+					id: "534F60229CD33CC9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3F2EE48218A1AC94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:jukebox"
+					}
+				}
+				{
+					id: "776DA52F0CD43A04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47A70E6CFE1CF94F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0D4A48F557B0687F"
+			title: "It Is All in EMI"
+			x: 13.05d
+			y: 12.05d
+			description: [
+				"Search the thing you want. A recipe with TNT, a drop of water or a bolt in it needs no machine."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:knowledge_book"
+			}
+			rewards: [
+				{
+					id: "57BAB5001EF5BC59"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "50E6F1E5800EC835"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+				{
+					id: "23CCC0DEDA4AA888"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "25CF5FAD7A1B06E0"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "05CA7D06AF0C8E2A"
+			title: "Foreman's Tag"
+			x: 16.875d
+			y: 7.55d
+			description: [
+				"Proof of a proper hole in the ground. Keep it."
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "3E2952252D34D0EB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "09607345919B7C6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "16AA3F2BD3426C86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "57AEBB1F1261A707"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:foreman_tag"
+					}
+				}
+			]
+		}
+		{
+			id: "1A5735F929525E1E"
+			title: "Too Much Stone?"
+			x: 19.425d
+			y: 7.55d
+			description: [
+				"The Matter Press packs 160 cobblestone into one. You can open it again."
+			]
+			rewards: [
+				{
+					id: "7C8CCC078010C52F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3AC51B91EC33EF3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 64
+				}
+				{
+					id: "50CFA276D79F2BBB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "296E4D72F9EB53F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:matter_press"
+					}
+				}
+			]
+		}
+		{
+			id: "3B260C7E53BC3A49"
+			title: "Pressed Cobblestone"
+			x: 16.875d
+			y: 9.8d
+			description: [
+				"One hundred and sixty in one slot."
+			]
+			rewards: [
+				{
+					id: "31EBF0DDDBA8E8BE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "13E1F51CC5440A77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "53267A52F53AF9A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0BF706079F639E4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:cobblestone_1"
+					}
+				}
+			]
+		}
+		{
+			id: "01541230660DB7E5"
+			title: "The Press in Your Pocket"
+			x: 19.425d
+			y: 9.8d
+			description: [
+				"Click it with an item. It packs that item while you mine."
+			]
+			rewards: [
+				{
+					id: "5327EE722FD92F7D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "21C839573364316D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 2
+				}
+				{
+					id: "61163B057450E779"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2CCF60347AC45FA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0C73128DC54F6D07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:compactor"
+					}
+				}
+			]
+		}
+		{
+			id: "37F3B52AD18B5813"
+			title: "One Bang, 160 Steel"
+			x: 18.15d
+			y: 12.05d
+			description: [
+				"One pressed iron, one pressed coal, one TNT. Take a step back. Then another one."
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "7EC2D3E161159E02"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "57C22BAC748F41E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 8
+				}
+				{
+					id: "1D9E8C86C1C46F24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6BDB240E418A0830"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1FF5E563244135E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:steel_ingot_1"
+					}
+				}
+			]
+		}
+	]
+	title: "No Machine Needed"
+}

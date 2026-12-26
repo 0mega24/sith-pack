@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 3.75d
+			y: 4.925d
 			width: 24.5d
-			height: 8.75d
+			height: 11.492d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/lambda_3.png"
 			order: -1
@@ -25,13 +25,13 @@
 		{
 			id: "12B51F209B6052E8"
 			title: "Medium Voltage"
-			x: 1.776d
-			y: 4.75d
+			x: 3.487d
+			y: 4.3d
 			description: [
 				"Never wire MV straight into LV machines: build a transformer and a new generator first. Medium voltage is 128 EU/t, well past what LV can stomach."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "0F96FE474DB53E37"
@@ -53,22 +53,13 @@
 					table_id: 4006654789927659836L
 				}
 				{
-					id: "5C93B051AD7BDB0B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 13
-				}
-				{
 					id: "13D1386ABE595544"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "0B2951CF12C2D7BB"
@@ -77,7 +68,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -94,8 +85,8 @@
 		{
 			id: "3BFD73BF35D693E0"
 			title: "Step Down"
-			x: 1.776d
-			y: 6.35d
+			x: 7.312d
+			y: 4.3d
 			description: [
 				"The front face is the high voltage side: 1 amp MV in, 4 amps LV out on the other faces. A screwdriver switches between step down and step up, so check the mode."
 			]
@@ -151,8 +142,8 @@
 		{
 			id: "6EC237CFE76A2DD3"
 			title: "Bigger Spinner"
-			x: 6.969d
-			y: 4.75d
+			x: 13.688d
+			y: 4.3d
 			description: [
 				"Choice 1: an MV gas turbine runs on gas fuels. An MV steam turbine also works if you have steam to spare."
 			]
@@ -195,8 +186,8 @@
 		{
 			id: "3624B0BEAA1FEAD3"
 			title: "Compact Combustion"
-			x: 6.969d
-			y: 6.35d
+			x: 17.512d
+			y: 4.3d
 			description: [
 				"Choice 2: refine liquid fuel and burn it. It is compact and easy to scale."
 			]
@@ -239,8 +230,8 @@
 		{
 			id: "65DBB86A973CEF1F"
 			title: "Good Circuits"
-			x: 12.101d
-			y: 4.75d
+			x: 1.575d
+			y: 7.55d
 			description: [
 				"The good electronic circuit upgrades two LV circuits on a phenolic board with diodes. Every MV machine needs it."
 			]
@@ -293,8 +284,8 @@
 		{
 			id: "3FA5056BF779A1A3"
 			title: "Circuit Assembler"
-			x: 14.701d
-			y: 4.75d
+			x: 4.125d
+			y: 7.55d
 			description: [
 				"It makes circuits faster and cheaper than the crafting grid. Feed it soldering alloy or tin."
 			]
@@ -349,8 +340,8 @@
 		{
 			id: "4BEC4A026912F7BF"
 			title: "Silicon Wafers"
-			x: 14.701d
-			y: 6.35d
+			x: 6.675d
+			y: 7.55d
 			description: [
 				"Blast silicon dust with gallium arsenide into a boule (cupronickel coils are enough), then cut it with water."
 			]
@@ -414,8 +405,8 @@
 		{
 			id: "4A35B06BD5CFA017"
 			title: "Laser Focus"
-			x: 12.101d
-			y: 6.35d
+			x: 9.225d
+			y: 7.55d
 			description: [
 				"The engraver prints chips on wafers through a colored lens that it keeps. HV circuits need these chips."
 			]
@@ -488,8 +479,8 @@
 		{
 			id: "4A4AF05F163E10D3"
 			title: "Sulfur Run"
-			x: 18.038d
-			y: 4.75d
+			x: 11.775d
+			y: 7.55d
 			description: [
 				"Go to the Nether and mine sulfur veins, because plastic circuit boards need sulfuric acid. The Nether also has molybdenum. Breathe through your mouth."
 			]
@@ -538,8 +529,8 @@
 		{
 			id: "484E3F8788FD4821"
 			title: "Plastic Fantastic"
-			x: 19.779d
-			y: 4.75d
+			x: 14.325d
+			y: 7.55d
 			description: [
 				"Make ethylene in a chemical reactor and polymerize it. HV hulls and many pipes need polyethylene."
 			]
@@ -595,8 +586,8 @@
 		{
 			id: "08E10EA656EC8A49"
 			title: "Hot Coils"
-			x: 19.779d
-			y: 6.35d
+			x: 16.875d
+			y: 7.55d
 			description: [
 				"Blast kanthal with 2 MV energy hatches, then swap all 16 coils to reach 2700 K for titanium and silicon. Cool hot kanthal ingots in a chemical bath with water, and do not hold them bare-handed."
 			]
@@ -659,8 +650,8 @@
 		{
 			id: "0671E93111DA5E5F"
 			title: "Stain Free"
-			x: 18.038d
-			y: 6.35d
+			x: 19.425d
+			y: 7.55d
 			description: [
 				"Stainless steel is the HV bottleneck. The recipe is HV class, so give the blast furnace 2 MV energy hatches."
 			]

@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 3.75d
+			y: 6.05d
 			width: 24.5d
-			height: 8.75d
+			height: 14.117d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/upsilon_2.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "40C0DC514AE7DB39"
 			title: "Ferricore Tools"
-			x: 1.188d
-			y: 4.75d
+			x: 1.575d
+			y: 4.3d
 			description: [
 				"Pick and shovel. They auto-repair from power, and upgrades slot into them later."
 			]
@@ -77,8 +77,8 @@
 		{
 			id: "1C11DD4CADD2794C"
 			title: "Blazegold Tools"
-			x: 2.862d
-			y: 4.75d
+			x: 4.125d
+			y: 4.3d
 			description: [
 				"They smelt, they fell trees, they hammer. Ask a Blazegold pick to do less. It will not."
 			]
@@ -141,8 +141,8 @@
 		{
 			id: "4FBEDD6B43C2740A"
 			title: "The Paxel"
-			x: 2.862d
-			y: 6.35d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"A pickaxe, an axe and a shovel had a baby. It is beautiful and it is made of Celestigem."
 			]
@@ -164,15 +164,6 @@
 						id: "minecraft:experience_bottle"
 					}
 					count: 16
-				}
-				{
-					id: "2E016C69CD6731EF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "19E72ED42802321B"
@@ -207,8 +198,8 @@
 		{
 			id: "53441B9FC987DCD6"
 			title: "The Final Paxel"
-			x: 1.188d
-			y: 6.35d
+			x: 9.225d
+			y: 4.3d
 			description: [
 				"Eclipse Alloy paxel. Instabreak, X-ray, teleport drops. Mining is now a formality."
 			]
@@ -231,22 +222,13 @@
 					}
 				}
 				{
-					id: "0719627A08AFD3B7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 18
-				}
-				{
 					id: "78CBAAB75A3AF41F"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 3
+					count: 4
 				}
 				{
 					id: "10C644F9530CFC2D"
@@ -255,7 +237,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -272,8 +254,8 @@
 		{
 			id: "64A28F97687F9114"
 			title: "Ferricore Armor"
-			x: 5.637d
-			y: 4.75d
+			x: 11.775d
+			y: 4.3d
 			description: [
 				"Full set. You now clank when you walk. That is a feature."
 			]
@@ -349,8 +331,8 @@
 		{
 			id: "392EB43D2D1AF58A"
 			title: "Blazegold Armor"
-			x: 7.312d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"Full set. It puts you out when you are on fire. Good, because you will be."
 			]
@@ -429,8 +411,8 @@
 		{
 			id: "5D52F317E893F56E"
 			title: "Celestigem Armor"
-			x: 7.312d
-			y: 6.35d
+			x: 16.875d
+			y: 4.3d
 			description: [
 				"Full set. It can grow wings later. Not real wings. Well. Sort of real."
 			]
@@ -452,22 +434,13 @@
 					}
 				}
 				{
-					id: "2B16D6D624FE695B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "5974AA47E217FB62"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "7D13291EC732DD76"
@@ -476,7 +449,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -517,8 +490,8 @@
 		{
 			id: "38C869F0F052EFC1"
 			title: "Eclipse Armor"
-			x: 5.637d
-			y: 6.35d
+			x: 19.425d
+			y: 4.3d
 			description: [
 				"Full set. Flight, lava immunity, death protection. Gravity sends its regards."
 			]
@@ -526,7 +499,7 @@
 				"5D52F317E893F56E"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "57B66885362A3EA0"
@@ -542,31 +515,22 @@
 					}
 				}
 				{
-					id: "47D142F3F84AAEE2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 25
-				}
-				{
-					id: "5DB8CE2068203F7B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
 					id: "304F0A08C0EF06A2"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "5ED294B91B4928DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
@@ -607,8 +571,8 @@
 		{
 			id: "6101B58E6DDFAE12"
 			title: "Blank Slate"
-			x: 10.081d
-			y: 4.75d
+			x: 2.053d
+			y: 7.55d
 			description: [
 				"An Upgrade Blank. Every ability starts as one of these."
 			]
@@ -654,8 +618,8 @@
 		{
 			id: "5169D0C42B25A432"
 			title: "Vein Miner"
-			x: 11.744d
-			y: 4.75d
+			x: 5.559d
+			y: 7.55d
 			description: [
 				"Ore Miner upgrade: break one ore, get the whole vein. The cave will be fine."
 			]
@@ -702,8 +666,8 @@
 		{
 			id: "15FBBC83713E8035"
 			title: "Timber!"
-			x: 13.406d
-			y: 4.75d
+			x: 9.066d
+			y: 7.55d
 			description: [
 				"Tree Feller upgrade: chop one log, the tree falls. Shout the title as you do it."
 			]
@@ -751,8 +715,8 @@
 		{
 			id: "17CCF4DDF7FA4243"
 			title: "Pre-Cooked"
-			x: 15.069d
-			y: 4.75d
+			x: 12.572d
+			y: 7.55d
 			description: [
 				"Smelter upgrade: tools smelt what they mine. Your furnaces feel left out."
 			]
@@ -809,8 +773,8 @@
 		{
 			id: "37684D0474FDBBA6"
 			title: "Big Holes"
-			x: 10.081d
-			y: 6.35d
+			x: 2.053d
+			y: 9.8d
 			description: [
 				"Hammer upgrade: dig 3x3 or more. Tunnels were never this wide."
 			]
@@ -867,8 +831,8 @@
 		{
 			id: "22DCF8D615B2EE83"
 			title: "Wings Included"
-			x: 11.744d
-			y: 6.35d
+			x: 5.559d
+			y: 9.8d
 			description: [
 				"Elytra upgrade for a Celestigem chestplate. No more swapping armor before a jump."
 			]
@@ -891,15 +855,6 @@
 						id: "minecraft:firework_rocket"
 					}
 					count: 64
-				}
-				{
-					id: "523F78E2B7B115D3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "69D210FE328A6231"
@@ -934,8 +889,8 @@
 		{
 			id: "4BE164D7639248CF"
 			title: "Creative-ish Flight"
-			x: 13.406d
-			y: 6.35d
+			x: 9.066d
+			y: 9.8d
 			description: [
 				"Flight upgrade for an Eclipse chestplate. It eats power, so feed it."
 			]
@@ -944,7 +899,7 @@
 			]
 			hide_dependency_lines: true
 			shape: "pentagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "302ABDCE3B807265"
@@ -959,15 +914,6 @@
 						id: "minecraft:phantom_membrane"
 					}
 					count: 8
-				}
-				{
-					id: "5C2618763AD95CE4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
 				}
 				{
 					id: "0B8A624F06297609"
@@ -985,7 +931,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -1002,8 +948,8 @@
 		{
 			id: "26C53F94D59AB196"
 			title: "Template Copier"
-			x: 15.069d
-			y: 6.35d
+			x: 12.572d
+			y: 9.8d
 			description: [
 				"Craft a Ferricore template. Templates move a tool up a tier and keep its upgrades."
 			]
@@ -1051,8 +997,8 @@
 		{
 			id: "7B143D680B0003D9"
 			title: "Turn It Around"
-			x: 18.825d
-			y: 4.75d
+			x: 17.512d
+			y: 7.55d
 			description: [
 				"The Ferricore Wrench rotates dire machines. Everyone needs a wrench."
 			]
@@ -1094,8 +1040,8 @@
 		{
 			id: "714D346A24A41A67"
 			title: "Arrows, But Smart"
-			x: 18.825d
-			y: 6.35d
+			x: 17.512d
+			y: 9.8d
 			description: [
 				"Any dire bow. Later bows home in on targets and pass through walls. Fair play is optional."
 			]

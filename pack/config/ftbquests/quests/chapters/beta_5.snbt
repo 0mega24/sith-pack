@@ -1,0 +1,1140 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "beta_5"
+	group: "7AB30ED7AD5F26E5"
+	icon: {
+		Count: 1b
+		id: "sithcompanion:party_cannon"
+	}
+	id: "43B36B7F32774A82"
+	images: [
+		{
+			x: 10.5d
+			y: 7.175d
+			width: 24.5d
+			height: 16.742d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/beta_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "30EBB31F71FD172B"
+			title: "Experience Fountain"
+			x: 2.0d
+			y: 4.3d
+			description: [
+				"Drop loot in it and it becomes levels. Crouch and click to put your own levels in, safe from every fall."
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "188B23E1B0DCEB11"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1D9FF3C880C07D6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "468DFE608A68FD82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4D5D276DFCBFE358"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:experience_fountain"
+					}
+				}
+			]
+		}
+		{
+			id: "4249B99F35B6BB53"
+			title: "Party Cannon"
+			x: 5.4d
+			y: 4.3d
+			description: [
+				"Fill it with eggs, snowballs or fireworks. It throws them across the garden."
+			]
+			rewards: [
+				{
+					id: "45C2E010BD064592"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0431D3722D38A101"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 16
+				}
+				{
+					id: "4C4460F46F48E0DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5A42E3F7EB1A5532"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:party_cannon"
+					}
+				}
+			]
+		}
+		{
+			id: "02B13D249EE763BA"
+			title: "Fortune Cookie"
+			x: 8.8d
+			y: 4.3d
+			description: [
+				"One cookie, one very true sentence."
+			]
+			rewards: [
+				{
+					id: "3131C93D16EC3CBC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6DEAE0C07A7DDF13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 8
+				}
+				{
+					id: "72DA9470091FE49A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7A7A64F8A2443477"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:fortune_cookie"
+					}
+				}
+			]
+		}
+		{
+			id: "4BA2F38AEF97ACE6"
+			title: "Oops Button"
+			x: 3.7d
+			y: 6.55d
+			description: [
+				"It undoes the last thing you broke or placed, for thirty seconds."
+			]
+			rewards: [
+				{
+					id: "7A1C9C1C38753509"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "015E8E3DD0701197"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "0292072D0A5AFD65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3832E0AEB4E9471A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:oops_button"
+					}
+				}
+			]
+		}
+		{
+			id: "6FD7365367B39C4D"
+			title: "Front Door Key"
+			x: 7.1d
+			y: 6.55d
+			description: [
+				"It opens nothing. It is proof that you live here, and one silly goal wants it."
+			]
+			rewards: [
+				{
+					id: "4034EA89AA2219E9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0EEAFB6650972380"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "0223251EF961DB4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "113BB9F96A236DD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:front_door_key"
+					}
+				}
+			]
+		}
+		{
+			id: "01037BCD626F5F61"
+			title: "A Dog"
+			x: 12.2d
+			y: 4.3d
+			description: [
+				"Feed bones to a wolf until hearts appear. Click it to make it sit."
+			]
+			rewards: [
+				{
+					id: "4EBF2EA9CAC0B3D5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "099A44BFD53ACDD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 8
+				}
+				{
+					id: "49C2D8490F078F60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4D309604CB7490E3"
+					type: "advancement"
+					advancement: "minecraft:husbandry/tame_an_animal"
+				}
+			]
+		}
+		{
+			id: "41F913FE853B9EF6"
+			title: "A Nice Collar"
+			x: 15.6d
+			y: 4.3d
+			description: [
+				"Click your pet with a dye."
+			]
+			dependencies: [
+				"01037BCD626F5F61"
+			]
+			rewards: [
+				{
+					id: "56D192EC7BC050AD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3A00EA794555D687"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "1875B0A2E2DC0089"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "71658E41994E184F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:light_blue_dye"
+					}
+				}
+			]
+		}
+		{
+			id: "0FB1489C407BDA30"
+			title: "Puppies"
+			x: 19.0d
+			y: 4.3d
+			description: [
+				"Two pets, some food, a third pet. Works for almost every animal."
+			]
+			dependencies: [
+				"41F913FE853B9EF6"
+			]
+			rewards: [
+				{
+					id: "1B102943E2E9AEBD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "53884B666993E586"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lead"
+					}
+					count: 2
+				}
+				{
+					id: "22B54076C68A6C6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "13C1A4299ACD8C34"
+					type: "stat"
+					stat: "minecraft:animals_bred"
+					value: 2
+					icon: {
+						Count: 1b
+						id: "minecraft:wheat"
+					}
+				}
+			]
+		}
+		{
+			id: "5188A9F6ABB3F270"
+			title: "A Name"
+			x: 17.3d
+			y: 6.55d
+			description: [
+				"Write it on an anvil, then click the animal. Now it never disappears."
+			]
+			dependencies: [
+				"0FB1489C407BDA30"
+			]
+			rewards: [
+				{
+					id: "2DA4A8B22CB2DE0F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "28618F7B18DA3EB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "4B81FDE08CC584F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "28C7102C0E95167C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:name_tag"
+					}
+				}
+			]
+		}
+		{
+			id: "2BC871FE6CD0BB32"
+			title: "A Hat with Ears"
+			x: 13.9d
+			y: 6.55d
+			description: [
+				"There are forty hats in here. This one is a fox."
+			]
+			dependencies: [
+				"5188A9F6ABB3F270"
+			]
+			rewards: [
+				{
+					id: "56D98B7B74B58715"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "477317A0E45A0A23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sweet_berries"
+					}
+					count: 8
+				}
+				{
+					id: "18633FDB3100D20A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3321A0E1EC5E2FFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeuderaposa_1_helmet"
+					}
+				}
+			]
+		}
+		{
+			id: "5DE85C4DC4852C17"
+			title: "One Note"
+			x: 1.575d
+			y: 9.8d
+			description: [
+				"Click to change the note, hit to play it. The block below is the instrument."
+			]
+			rewards: [
+				{
+					id: "205D8EABA1BFEE66"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0C4C4310CBCB1763"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:note_block"
+					}
+					count: 4
+				}
+				{
+					id: "7D1BF6FD8FF17964"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5F2457B3E48AABD4"
+					type: "stat"
+					stat: "minecraft:play_noteblock"
+					value: 5
+					icon: {
+						Count: 1b
+						id: "minecraft:note_block"
+					}
+				}
+			]
+		}
+		{
+			id: "7EDAAA13118F28D1"
+			title: "A Jukebox"
+			x: 4.125d
+			y: 9.8d
+			description: [
+				"A diamond in eight planks. Things on the floor near it can change while it plays. More about that in Delta."
+			]
+			dependencies: [
+				"5DE85C4DC4852C17"
+			]
+			rewards: [
+				{
+					id: "4807CBA9D1FD465C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "466E68B5C8C8FBEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:music_disc_cat"
+					}
+				}
+				{
+					id: "2084169A13A9EA51"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "35B4EC533DD9BE47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:jukebox"
+					}
+				}
+			]
+		}
+		{
+			id: "68CC194198646B25"
+			title: "Put a Record On"
+			x: 4.125d
+			y: 12.05d
+			description: [
+				"Creepers drop records when a skeleton shoots them. Or buy one in the shop."
+			]
+			dependencies: [
+				"7EDAAA13118F28D1"
+			]
+			rewards: [
+				{
+					id: "33A25506B445F690"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1D7252AA44431900"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:music_disc_wait"
+					}
+				}
+				{
+					id: "4B997780BC70BD97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "29F66298485B8AB8"
+					type: "stat"
+					stat: "minecraft:play_record"
+					value: 1
+					icon: {
+						Count: 1b
+						id: "minecraft:music_disc_cat"
+					}
+				}
+			]
+		}
+		{
+			id: "1DDD9C20978883DD"
+			title: "Dance"
+			x: 1.575d
+			y: 12.05d
+			description: [
+				"Parrots dance next to a jukebox. So do you."
+			]
+			dependencies: [
+				"68CC194198646B25"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:parrot_spawn_egg"
+			}
+			rewards: [
+				{
+					id: "28B7025551A2957D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0AE95003D9CF1CAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "028D65A40B4E834A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42444F4CA40B51A4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7BF98CA95988FDDC"
+			title: "Go Fishing"
+			x: 6.675d
+			y: 9.8d
+			description: [
+				"Cast, wait for the splash, click. Rain makes fish hungry."
+			]
+			rewards: [
+				{
+					id: "6702F9A17593C8A8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7D622C71163C7D4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_salmon"
+					}
+					count: 8
+				}
+				{
+					id: "58061F8D6A413AB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "54621C79358BFCF4"
+					type: "stat"
+					stat: "minecraft:fish_caught"
+					value: 3
+					icon: {
+						Count: 1b
+						id: "minecraft:fishing_rod"
+					}
+				}
+			]
+		}
+		{
+			id: "46F26BA80E363916"
+			title: "A Good Catch"
+			x: 9.225d
+			y: 9.8d
+			description: [
+				"Twenty-five. Somewhere in there is a saddle or an old boot."
+			]
+			dependencies: [
+				"7BF98CA95988FDDC"
+			]
+			rewards: [
+				{
+					id: "7C7A970F9D55BE48"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "248DBEA139AD9F00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nautilus_shell"
+					}
+					count: 2
+				}
+				{
+					id: "7EDA2B3132832CEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "760CB94B7124FE66"
+					type: "stat"
+					stat: "minecraft:fish_caught"
+					value: 25
+					icon: {
+						Count: 1b
+						id: "minecraft:cod"
+					}
+				}
+			]
+		}
+		{
+			id: "7040C5A099A32388"
+			title: "An Aquarium"
+			x: 7.95d
+			y: 12.05d
+			description: [
+				"Glass, water and a fish from a bucket."
+			]
+			dependencies: [
+				"46F26BA80E363916"
+			]
+			rewards: [
+				{
+					id: "5FBF53109F645C6E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7C52D26FAF9E17C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:brain_coral_block"
+					}
+					count: 4
+				}
+				{
+					id: "7538AE208793A175"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "29069ACE2FA6BADB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tropical_fish_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "20B2BCA50B63B2F5"
+			title: "Snowball Fight"
+			x: 11.775d
+			y: 9.8d
+			description: [
+				"Four snowballs make a snow block. This is not what they are for."
+			]
+			rewards: [
+				{
+					id: "1DD31714B037897C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2F72D74A82604571"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carved_pumpkin"
+					}
+					count: 2
+				}
+				{
+					id: "50426F236F61B8CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62F51A585F7BB038"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:snowball"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "0C3BCADCCF5F08C7"
+			title: "Do You Want To"
+			x: 14.325d
+			y: 9.8d
+			description: [
+				"Two snow blocks and a carved pumpkin. Not in the desert."
+			]
+			rewards: [
+				{
+					id: "77054F99E87A81DD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5F9F5ABB3EEF47C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carrot"
+					}
+					count: 8
+				}
+				{
+					id: "327A9C827528450B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5704B2B2B003BF84"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:snow_block"
+					}
+					count: 2L
+				}
+				{
+					id: "64A93BBCC5CFE68C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carved_pumpkin"
+					}
+				}
+			]
+		}
+		{
+			id: "0828A3CE7311BECB"
+			title: "Boat Race"
+			x: 16.875d
+			y: 9.8d
+			description: [
+				"On ice a boat is faster than a horse."
+			]
+			rewards: [
+				{
+					id: "51CBBC753B4E40B4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "15D2E490739D1762"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:packed_ice"
+					}
+					count: 32
+				}
+				{
+					id: "243964C1B4653913"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "026B43638B81B8C0"
+					type: "stat"
+					stat: "minecraft:boat_one_cm"
+					value: 50000
+					icon: {
+						Count: 1b
+						id: "minecraft:oak_boat"
+					}
+				}
+			]
+		}
+		{
+			id: "7A75A29843C15A53"
+			title: "Fireworks"
+			x: 19.425d
+			y: 9.8d
+			description: [
+				"Paper, gunpowder and a firework star. The dye sets the color."
+			]
+			rewards: [
+				{
+					id: "4A4E981738AEDC58"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "38EB6FBD71B2E5C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 16
+				}
+				{
+					id: "6E95A6EC82E37314"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "37ACCA012C788154"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_star"
+					}
+				}
+				{
+					id: "050E37F06A8DCC4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "4F249704EEA56290"
+			title: "Where Are You?"
+			x: 13.05d
+			y: 12.05d
+			description: [
+				"The Friend Compass points at your friend, or at your bed when you play alone."
+			]
+			rewards: [
+				{
+					id: "33CC53668BB977C5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "048E4A398B8AF6D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "4C19E690984B21CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "117AED8035BAB80D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:friend_compass"
+					}
+				}
+			]
+		}
+		{
+			id: "269FBBCF25DF7EDD"
+			title: "Our Scrapbook"
+			x: 15.6d
+			y: 12.05d
+			description: [
+				"It writes down your first times, with the day. Read it together in half a year."
+			]
+			shape: "heart"
+			size: 1.35d
+			rewards: [
+				{
+					id: "666B9BA5FFCFCEC2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "72272128971F549B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:writable_book"
+					}
+					count: 2
+				}
+				{
+					id: "627A8E7F8859CD2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "61DA0928D2A172A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:scrapbook"
+					}
+				}
+			]
+		}
+		{
+			id: "6D1325F950BA98F1"
+			title: "A Picnic"
+			x: 18.15d
+			y: 12.05d
+			description: [
+				"A cake, a carpet, a view. The next chapter waits."
+			]
+			rewards: [
+				{
+					id: "3A740DA1489DB9AC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "68A86551F1DF3F6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "7F2A17D5C9F0EB4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1FF7AAFB66FC1A85"
+					type: "stat"
+					stat: "minecraft:eat_cake_slice"
+					value: 2
+					icon: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+			]
+		}
+	]
+	title: "Small Joys"
+}

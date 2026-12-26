@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 5.5d
+			y: 7.175d
 			width: 24.5d
-			height: 12.833d
+			height: 16.742d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/upsilon_3.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "5FB1801309D818DD"
 			title: "Break Stuff"
-			x: 1.478d
-			y: 4.75d
+			x: 2.212d
+			y: 4.3d
 			description: [
 				"The Block Breaker breaks the block in front of it. Point it away from your house."
 			]
@@ -69,8 +69,8 @@
 		{
 			id: "2FDDEF2966C04F0C"
 			title: "Place Stuff"
-			x: 3.733d
-			y: 4.75d
+			x: 6.037d
+			y: 4.3d
 			description: [
 				"The Block Placer puts blocks down. Pair it with a breaker and you have a cobble farm, a tree farm, a lifestyle."
 			]
@@ -113,8 +113,8 @@
 		{
 			id: "7FD6D53E2F8FABA6"
 			title: "Click Stuff"
-			x: 5.989d
-			y: 4.75d
+			x: 9.862d
+			y: 4.3d
 			description: [
 				"The Clicker right-clicks for you. Levers, cows, villagers. It does not get bored."
 			]
@@ -157,8 +157,8 @@
 		{
 			id: "4695693C71C1760D"
 			title: "Watch Stuff"
-			x: 8.244d
-			y: 4.75d
+			x: 2.212d
+			y: 6.55d
 			description: [
 				"The Sensor sends a redstone signal when it sees a block or a mob it knows."
 			]
@@ -201,8 +201,8 @@
 		{
 			id: "01F756672C33F965"
 			title: "Pick Up After Yourself"
-			x: 10.5d
-			y: 4.75d
+			x: 6.037d
+			y: 6.55d
 			description: [
 				"The Item Collector pulls dropped items in. Your mob farm floor will thank you."
 			]
@@ -245,8 +245,8 @@
 		{
 			id: "1ACE4B982638CA12"
 			title: "Fluid Logistics"
-			x: 12.756d
-			y: 4.75d
+			x: 9.862d
+			y: 6.55d
 			description: [
 				"A Fluid Collector and a Fluid Placer. Drain the ocean, one bucket at a time. Very fast buckets."
 			]
@@ -306,13 +306,13 @@
 		{
 			id: "49322EDD3723ACDC"
 			title: "Smarter Machines"
-			x: 15.011d
-			y: 4.75d
+			x: 2.212d
+			y: 8.8d
 			description: [
 				"Tier 2 breaker, placer and clicker. They use power, act faster and reach farther. They also read filters."
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "62B96C52A36806C3"
@@ -328,22 +328,13 @@
 					}
 				}
 				{
-					id: "76AD64ED81701608"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "238A61C0B043771A"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "187BE43E12C4E2C0"
@@ -352,7 +343,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -385,8 +376,8 @@
 		{
 			id: "52B3BD81DC5D8055"
 			title: "Remote Inventory"
-			x: 17.267d
-			y: 4.75d
+			x: 6.037d
+			y: 8.8d
 			description: [
 				"The Player Accessor lets pipes reach into a player's inventory. Ask before you use it on a friend."
 			]
@@ -439,8 +430,8 @@
 		{
 			id: "57C6E8E1114B3481"
 			title: "XP Piggy Bank"
-			x: 19.522d
-			y: 4.75d
+			x: 9.862d
+			y: 8.8d
 			description: [
 				"The Experience Holder stores your levels and gives them back. Enchanting without the grind."
 			]
@@ -492,8 +483,8 @@
 		{
 			id: "0D4E8A253B850CF9"
 			title: "Pokemob"
-			x: 1.9d
-			y: 8.25d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"The Creature Catcher holds one mob. Throw it again to let the mob out. Do not put a creeper in your pocket."
 			]
@@ -545,8 +536,8 @@
 		{
 			id: "24580AFEB355B8B1"
 			title: "Return to Sender"
-			x: 4.5d
-			y: 8.25d
+			x: 18.15d
+			y: 4.3d
 			description: [
 				"The Totem of Death Recall takes you back to where you died. Your stuff is still there. Probably."
 			]
@@ -597,8 +588,8 @@
 		{
 			id: "118A624433A7F3AA"
 			title: "Rocket Stick"
-			x: 7.1d
-			y: 8.25d
+			x: 14.325d
+			y: 6.55d
 			description: [
 				"The Blazejet Wand throws you forward. Aim first. Then aim again."
 			]
@@ -651,8 +642,8 @@
 		{
 			id: "61341DEF05CA6E45"
 			title: "Walk Through Walls"
-			x: 1.9d
-			y: 9.85d
+			x: 18.15d
+			y: 6.55d
 			description: [
 				"The Voidshift Wand moves you through solid blocks. Walls are now a suggestion."
 			]
@@ -671,15 +662,6 @@
 						id: "minecraft:ender_pearl"
 					}
 					count: 16
-				}
-				{
-					id: "5C4B52D5CE77204C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "7CED7BC85F98625D"
@@ -714,8 +696,8 @@
 		{
 			id: "74A2889DD41C54E1"
 			title: "Make Your Own Door"
-			x: 4.5d
-			y: 9.85d
+			x: 14.325d
+			y: 8.8d
 			description: [
 				"The Eclipse Gate Wand opens a hole in a wall for a short time. Anyone can walk through it. Anyone."
 			]
@@ -736,15 +718,6 @@
 					count: 4
 				}
 				{
-					id: "57E076B32AE12900"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
-				}
-				{
 					id: "30B3A29D659CD352"
 					type: "item"
 					item: {
@@ -760,7 +733,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -777,8 +750,8 @@
 		{
 			id: "53FECD7B4563BD15"
 			title: "Recolor Everything"
-			x: 7.1d
-			y: 9.85d
+			x: 18.15d
+			y: 8.8d
 			description: [
 				"The Polymorphic Wand changes the color of wool, glass and more. Interior design, now with magic."
 			]
@@ -831,8 +804,8 @@
 		{
 			id: "09605576D0AF2397"
 			title: "Now You're Thinking"
-			x: 10.975d
-			y: 8.25d
+			x: 1.787d
+			y: 12.05d
 			description: [
 				"Blazegold and an eye of ender make a Portal Gun. Shoot two portals and walk between them."
 			]
@@ -885,8 +858,8 @@
 		{
 			id: "17DE8255E1AE2D2E"
 			title: "Thinking With Fluids"
-			x: 13.425d
-			y: 8.25d
+			x: 4.762d
+			y: 12.05d
 			description: [
 				"A Portal Fluid Catalyst in polymorphic fluid makes unstable portal fluid. Tier 3 Goo makes it stable."
 			]
@@ -907,15 +880,6 @@
 						id: "justdirethings:portal_fluid_catalyst"
 					}
 					count: 2
-				}
-				{
-					id: "3A8C625E94A9957D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "08342B0065194271"
@@ -950,8 +914,8 @@
 		{
 			id: "72026D123894DF85"
 			title: "Portal Gun Mk II"
-			x: 13.425d
-			y: 9.85d
+			x: 7.737d
+			y: 12.05d
 			description: [
 				"Fill its canister with portal fluid. Portals now reach far, far away."
 			]
@@ -959,7 +923,7 @@
 				"17DE8255E1AE2D2E"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "4DC6E4689D871913"
@@ -974,15 +938,6 @@
 						id: "minecraft:ender_pearl"
 					}
 					count: 16
-				}
-				{
-					id: "783FCB6F075A75D7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
 				}
 				{
 					id: "50CDE5224070F948"
@@ -1000,7 +955,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -1017,8 +972,8 @@
 		{
 			id: "11810A7487DD5548"
 			title: "Time Is a Crystal"
-			x: 16.975d
-			y: 8.25d
+			x: 10.659d
+			y: 12.05d
 			description: [
 				"Tier 4 Goo turns Budding Amethyst into a Budding Time Crystal. Wait for it to grow. Patience is the irony here."
 			]
@@ -1039,22 +994,13 @@
 					count: 32
 				}
 				{
-					id: "73AC9AA2C3FA29F8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "1BDF0FD7CBC04961"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "0EDAB23BF91BB05A"
@@ -1063,7 +1009,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -1081,8 +1027,8 @@
 		{
 			id: "358B33F769EE4AEC"
 			title: "Speed It Up"
-			x: 19.425d
-			y: 8.25d
+			x: 13.528d
+			y: 12.05d
 			description: [
 				"The Time Wand makes crops, furnaces and machines go faster. Your farm is now on espresso."
 			]
@@ -1106,22 +1052,13 @@
 					count: 64
 				}
 				{
-					id: "543008EB7A2515C7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "585B2996A2F432EA"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "6679AE459006AB32"
@@ -1130,7 +1067,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -1147,8 +1084,8 @@
 		{
 			id: "279CBED84EF0852F"
 			title: "Liquid Time"
-			x: 19.425d
-			y: 9.85d
+			x: 16.397d
+			y: 12.05d
 			description: [
 				"Throw a Time Crystal into polymorphic fluid. Do not drink it. You will be late."
 			]
@@ -1171,22 +1108,13 @@
 					count: 4
 				}
 				{
-					id: "40A7BA92186BF73C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "12A0AA5CFEC41043"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "0720E28F1CEF2C90"
@@ -1195,7 +1123,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -1212,8 +1140,8 @@
 		{
 			id: "4562EB9388146FBC"
 			title: "The Paradox Machine"
-			x: 16.975d
-			y: 9.85d
+			x: 19.266d
+			y: 12.05d
 			description: [
 				"Eclipse Alloy, time crystals and liquid time. It undoes things. Use it with care. Or with no care, then use it again."
 			]
@@ -1221,7 +1149,7 @@
 				"279CBED84EF0852F"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1E024857AE5689DE"
@@ -1237,31 +1165,22 @@
 					}
 				}
 				{
-					id: "5FFD47DB261194B0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 25
-				}
-				{
-					id: "2083A1E0A6278AC0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
 					id: "6DF633E4670989C3"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "626C4A9A78D85286"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [

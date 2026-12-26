@@ -1,0 +1,1060 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "market_6"
+	group: "3663FEC8F877E8AA"
+	icon: {
+		Count: 1b
+		id: "minecraft:writable_book"
+	}
+	id: "6B1B2420D197799F"
+	images: [
+		{
+			x: 10.5d
+			y: 8.8d
+			width: 24.5d
+			height: 20.533d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/market_6.png"
+			order: -1
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2D73A7AB891E2A95"
+			title: "Help Wanted"
+			x: 3.487d
+			y: 4.3d
+			description: [
+				"Do the job, take the coins, and the job opens again."
+				"The number below a name is the pay."
+				"Later pages pay better. Their jobs open as you get further in the book."
+			]
+			shape: "gear"
+			size: 1.35d
+			icon: {
+				Count: 1b
+				id: "minecraft:writable_book"
+			}
+			optional: true
+			rewards: [ ]
+			tasks: [
+				{
+					id: "0D9D1E13109FF7DA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2E8832C2F8E3001A"
+			title: "Lazy Is Good"
+			x: 3.487d
+			y: 6.55d
+			description: [
+				"A farm that works while you sleep earns coins while you sleep."
+				"A Quest Mailbox takes the goods from a hopper or a pipe, so you never carry a thing."
+				"{\"text\": \"Show me the mailbox\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3C36737F7B8D455A\"}}"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "sithcompanion:quest_mailbox"
+			}
+			optional: true
+			rewards: [ ]
+			tasks: [
+				{
+					id: "361400AF39522FE4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "03EE07E87ECB242F"
+			title: "Zombie Cleanup"
+			x: 8.078d
+			y: 4.3d
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "5CA6782E868E1175"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5772A12F08C9F173"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 20L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:zombie"}
+					}
+				}
+			]
+		}
+		{
+			id: "6B607DA2537A8DE7"
+			title: "Too Many Legs"
+			x: 10.883d
+			y: 4.3d
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "350C657A9EB6B710"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "71C458752BE8D0AB"
+					type: "kill"
+					entity: "minecraft:spider"
+					value: 20L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:spider"}
+					}
+				}
+			]
+		}
+		{
+			id: "2124AC645901AA0B"
+			title: "Beach Patrol"
+			x: 13.688d
+			y: 4.3d
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "6ED15545649B2CAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5318C07624ABF7B6"
+					type: "kill"
+					entity: "minecraft:drowned"
+					value: 20L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:drowned"}
+					}
+				}
+			]
+		}
+		{
+			id: "482CAE956C9D161E"
+			title: "Bone Collector"
+			x: 16.492d
+			y: 4.3d
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "53724905C164BD81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2DDA6F8D6AA135B4"
+					type: "kill"
+					entity: "minecraft:skeleton"
+					value: 20L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:skeleton"}
+					}
+				}
+			]
+		}
+		{
+			id: "3300FD51BB751C46"
+			title: "Hiss Off"
+			x: 19.297d
+			y: 4.3d
+			description: [
+				"Ten creepers, zero craters. Bows recommended."
+			]
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "7FC60DD8FF239B39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "21E25703B632A11F"
+					type: "kill"
+					entity: "minecraft:creeper"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:creeper"}
+					}
+				}
+			]
+		}
+		{
+			id: "3F2F5ACBED63B492"
+			title: "No Sleep"
+			x: 9.48d
+			y: 6.55d
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "4677C7C57C71A734"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "24520A719AF84670"
+					type: "kill"
+					entity: "minecraft:phantom"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:phantom"}
+					}
+				}
+			]
+		}
+		{
+			id: "369BCD7A9FBBBB4A"
+			title: "Sticky Shoes"
+			x: 12.285d
+			y: 6.55d
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0EAFA7B2392F33C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "75AB3DDE1B0A0A71"
+					type: "kill"
+					entity: "minecraft:slime"
+					value: 15L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:slime"}
+					}
+				}
+			]
+		}
+		{
+			id: "4E6FDD4C33CB83B7"
+			title: "Potion Police"
+			x: 15.09d
+			y: 6.55d
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1B8FFB6183376B21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "07632908E649E78F"
+					type: "kill"
+					entity: "minecraft:witch"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:witch"}
+					}
+				}
+			]
+		}
+		{
+			id: "3A5AFAD22AAC9938"
+			title: "Do Not Look"
+			x: 17.895d
+			y: 6.55d
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "722131BC333BC4DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "794489BFDD949344"
+					type: "kill"
+					entity: "minecraft:enderman"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:enderman"}
+					}
+				}
+			]
+		}
+		{
+			id: "28546AD0E42E5A96"
+			title: "Harvest Day"
+			x: 1.575d
+			y: 9.8d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1C303D205E631E61"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1C9B6708522770D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7FD8793B0FF7B813"
+			title: "Carrot Crate"
+			x: 4.125d
+			y: 9.8d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "4A5D986CDDF1019D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "62C72258AF6D52E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carrot"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "41233389C12972BC"
+			title: "Potato Sack"
+			x: 6.675d
+			y: 9.8d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "55390BD1ECA1A8C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "09466E563E1B077F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potato"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "038327EF88AD21FD"
+			title: "Melon Slices"
+			x: 9.225d
+			y: 9.8d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "16786A1A982D3794"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "79388531B3E792E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:melon_slice"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "1F02B0FFDE04BC54"
+			title: "Pumpkin Patch"
+			x: 11.775d
+			y: 9.8d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "3C44167B005B1DCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5F64AC2C2999F9A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:pumpkin"
+					}
+					count: 32L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "30315E5148A7DE19"
+			title: "Sugar Rush"
+			x: 2.85d
+			y: 12.05d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "725B8D9BACC43F5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "347FD2B0372DA979"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sugar_cane"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "50DD3316C6007F78"
+			title: "Egg Basket"
+			x: 5.4d
+			y: 12.05d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "4D11084BC43298D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "63598AB26F4E6D59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:egg"
+					}
+					count: 16L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7B7DA49C5CB3FBBB"
+			title: "Bear Trap"
+			x: 7.95d
+			y: 12.05d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "09AA98A3C6E94A4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "396AB534FC9AE80A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+					count: 8L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "4033C8E5C8275D0B"
+			title: "Bakery Order"
+			x: 10.5d
+			y: 12.05d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0AC4AC9617048B26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "19DCA03586B8A3F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 32L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "509A76FA860C170D"
+			title: "Rock Bottom"
+			x: 14.325d
+			y: 9.8d
+			description: [
+				"A stack of cobble for a coin. Cheap on purpose: generators never sleep."
+			]
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "39B4DB0881D63E10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "33D3E35EDCBB382F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "5A2714554EFC1354"
+			title: "Timber!"
+			x: 16.875d
+			y: 9.8d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1A858D53D58A4348"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "62022C25C7DFC2CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "688C595DE8E09CE2"
+			title: "Sandbox"
+			x: 19.425d
+			y: 9.8d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "034D2E2D0A4D9CA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1C006EB69F4B4842"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sand"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7A89BB103F6C58AF"
+			title: "Clay Day"
+			x: 14.325d
+			y: 12.05d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0F7D3D5FEC97623E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "02A8DE790C98D6D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clay_ball"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "14F5DDEA3DE6DDE6"
+			title: "Copper Kettle"
+			x: 16.875d
+			y: 12.05d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "3F65498C43DA6503"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "50601CE9827CBB20"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 32L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "6C1C32F5B37CAF89"
+			title: "Winter Coal"
+			x: 19.425d
+			y: 12.05d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "318F7D9C34E8913D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5171D7EDA1347866"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7A93E8EC6D60EC33"
+			title: "Leftovers"
+			x: 2.0d
+			y: 15.3d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "102551FBD418D207"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "7E4F67A1F328AF64"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rotten_flesh"
+					}
+					count: 16L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "33F2F894F657A8BD"
+			title: "Bone Delivery"
+			x: 5.4d
+			y: 15.3d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "20D25223F581702D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "45E51FA29D2519C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 32L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "6072BF7AFF12B65A"
+			title: "Loose Ends"
+			x: 8.8d
+			y: 15.3d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "2FB4C5EDAFE0813D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5C2DD572E2EEBFA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 32L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7375804C15E978C4"
+			title: "With Care"
+			x: 12.2d
+			y: 15.3d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "12F07FB6EC985A2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5FDFD6A45DEA45E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "0EE18D8102CFAD32"
+			title: "Sea Glass"
+			x: 15.6d
+			y: 15.3d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "7B252CFD019DEE8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "65E7B2C18C0DE468"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_shard"
+					}
+					count: 32L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "451B6C649FC8AAB8"
+			title: "Ink for the Pen"
+			x: 19.0d
+			y: 15.3d
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0966C33A7743B671"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "275E4C1B2A0F9F02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ink_sac"
+					}
+					count: 16L
+					consume_items: true
+				}
+			]
+		}
+	]
+	title: "Bounties: Odd Jobs"
+}

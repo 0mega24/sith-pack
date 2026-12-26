@@ -1,0 +1,1483 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "market_4"
+	group: "3663FEC8F877E8AA"
+	icon: {
+		Count: 1b
+		id: "mekanism:advanced_control_circuit"
+	}
+	id: "444B058635D6A1F6"
+	images: [
+		{
+			x: 10.5d
+			y: 8.3d
+			width: 24.5d
+			height: 19.367d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/market_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7879F0CBE6EA162E"
+			title: "Osmium"
+			x: 1.734d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "mekanism:ingot_osmium"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "769B39B27D7C5F68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_osmium"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2E172C9E1ED00796"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "4FAD6296C4A8CFA5"
+			title: "Gold"
+			x: 4.603d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:gold_ingot"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "70C8C9AA8D3722BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "36ED0D28B2AE7684"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "291E616977E0603A"
+			title: "Steel"
+			x: 7.472d
+			y: 4.3d
+			dependencies: [
+				"21342C1801BB98A6"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:steel_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6D128415FCF4AE6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_ingot"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0B13EE366C07871F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "76314301439E0358"
+			title: "Diamonds"
+			x: 10.341d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:diamond"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "6D8B5E31C88E63E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "574FC015F0257588"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 8L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2EA72C80E6D742C6"
+			title: "Ancient Debris"
+			x: 1.734d
+			y: 6.55d
+			dependencies: [
+				"60B109467167A853"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "minecraft:ancient_debris"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "45575D7EE53FD83D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ancient_debris"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "4CAA45644D65172C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "20283DEF2C4B2687"
+			title: "Aluminium"
+			x: 4.603d
+			y: 6.55d
+			dependencies: [
+				"7E419AAFE1B0C52B"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:aluminium_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "7EC7FF68864A138C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:aluminium_ingot"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1AFB8EF4D6C7E096"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 8L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "53C14BE87E4BD916"
+			title: "Stainless Steel"
+			x: 7.472d
+			y: 6.55d
+			dependencies: [
+				"0671E93111DA5E5F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:stainless_steel_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "22CFD429BCC25B31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:stainless_steel_ingot"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "35D591406B4EB660"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2597BA8F0487270B"
+			title: "Titanium"
+			x: 10.341d
+			y: 6.55d
+			dependencies: [
+				"2EB0CDB108434FE2"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:titanium_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "70DDF775A606B28B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:titanium_ingot"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0317EAC7D2F17604"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2D0AD4E01CA821D9"
+			title: "Infused Alloy"
+			x: 13.263d
+			y: 4.3d
+			dependencies: [
+				"17C2126159C3CAAB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "mekanism:alloy_infused"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "0660C8BF7D8A0AB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6131A9F1960B43EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "25F8E5A9C084A8FE"
+			title: "Reinforced Alloy"
+			x: 16.238d
+			y: 4.3d
+			dependencies: [
+				"5950C25C5517346F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "mekanism:alloy_reinforced"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "12B059AAEB290FA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_reinforced"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "3673D54A2ACAC1B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 7L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2D24B6BBC4EDE52F"
+			title: "Atomic Alloy"
+			x: 19.213d
+			y: 4.3d
+			dependencies: [
+				"365D5F0539EF1852"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "mekanism:alloy_atomic"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2B420B3CF71416FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "7E447C9532A6657D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "33BFAC272F6BDA25"
+			title: "Basic Circuits"
+			x: 13.263d
+			y: 6.55d
+			dependencies: [
+				"0E4CBF5469563129"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "mekanism:basic_control_circuit"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "1D38886C53363F32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_control_circuit"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2CE552689B2E1537"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "58515AD6DEC230F3"
+			title: "Advanced Circuits"
+			x: 16.238d
+			y: 6.55d
+			dependencies: [
+				"619EF3743433441D"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "mekanism:advanced_control_circuit"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "0294600B742F9701"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:advanced_control_circuit"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "64F3A6C99A7AF5D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 8L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "74264EBFB9DBD78B"
+			title: "Speed Upgrades"
+			x: 19.213d
+			y: 6.55d
+			dependencies: [
+				"7D0ED742DE8C1986"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "mekanism:upgrade_speed"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2F1DE6A4D995C2CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "03EDCE6C184D81F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2E8A94F5D71E1FAB"
+			title: "LV Circuits"
+			x: 1.575d
+			y: 9.8d
+			dependencies: [
+				"708E561E34961197"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:basic_electronic_circuit"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "31CEF6278FAA3A99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:basic_electronic_circuit"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "666C63D78EECB090"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "5D31FAD5B9585085"
+			title: "LV Motors"
+			x: 4.125d
+			y: 9.8d
+			dependencies: [
+				"10D1198E9424DFE2"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:lv_electric_motor"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "7BCA1D0859AF84E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_electric_motor"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6E259DF08BD66F16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "35AC3F7D9F5D7ADF"
+			title: "LV Robot Arms"
+			x: 6.675d
+			y: 9.8d
+			dependencies: [
+				"06D17FA7C0C384D3"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:lv_robot_arm"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "163DA89C84CCDAB1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_robot_arm"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "4541AE725F8DD991"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "73669A7527C6EA4C"
+			title: "MV Circuits"
+			x: 1.575d
+			y: 12.05d
+			dependencies: [
+				"65DBB86A973CEF1F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:good_electronic_circuit"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "50FFD41908BE1982"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:good_electronic_circuit"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6738A5B0EE6CCA79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2B6A19F3C3F4D808"
+			title: "MV Motors"
+			x: 4.125d
+			y: 12.05d
+			dependencies: [
+				"12B51F209B6052E8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:mv_electric_motor"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6D185F9FB8ABE927"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_electric_motor"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2D8DF68295C99CEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7DDC814CA7B84D7B"
+			title: "HV Circuits"
+			x: 6.675d
+			y: 12.05d
+			dependencies: [
+				"44BA98999D8961C0"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:micro_processor_assembly"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2DC0FB481F6ABECB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:micro_processor_assembly"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "4EAFBE9E5F05B3B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2CBBBCCFB25AEB1A"
+			title: "HV Motors"
+			x: 2.85d
+			y: 14.3d
+			dependencies: [
+				"47F0B5D0BC55E77D"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:hv_electric_motor"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2F8EEAEB9B3BF48B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_electric_motor"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "4026544BF9BC0682"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "67DC5AFCC13525B9"
+			title: "EV Circuits"
+			x: 5.4d
+			y: 14.3d
+			dependencies: [
+				"0D8AE66441ED2C88"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "gtceu:micro_processor_computer"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2649D88FD4BF0AC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:micro_processor_computer"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6AC27215B7A65D0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "553DFEFC574C8E8C"
+			title: "1k Cell"
+			x: 9.225d
+			y: 9.8d
+			dependencies: [
+				"44C39A13C2F15E6C"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "ae2:item_storage_cell_1k"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "69952375AFCFD469"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_1k"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "50FE88A5DC30E621"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "53F0AF150C77400A"
+			title: "4k Cell"
+			x: 11.775d
+			y: 9.8d
+			dependencies: [
+				"44C39A13C2F15E6C"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "ae2:item_storage_cell_4k"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6F903F52C68A0F3C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_4k"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "413875D683D5C59A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 7L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "144411AE5B327242"
+			title: "16k Cell"
+			x: 14.325d
+			y: 9.8d
+			dependencies: [
+				"44C39A13C2F15E6C"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "ae2:item_storage_cell_16k"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "5641C63DB4650DBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_16k"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "05F5F05797CFCD58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "1935D2E6200F86EF"
+			title: "64k Cell"
+			x: 9.225d
+			y: 12.05d
+			dependencies: [
+				"651EE0B666DD2BD7"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "ae2:item_storage_cell_64k"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "1B945C9968A6478B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_64k"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5928ADD8DF0E12D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 5L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "6674EEE00FB5D8A9"
+			title: "Logic Processors"
+			x: 11.775d
+			y: 12.05d
+			dependencies: [
+				"262E2990656CFE56"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "ae2:logic_processor"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2F019B0A783BBF4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:logic_processor"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2A037935A629B756"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 6L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "65478EE98424A2CD"
+			title: "Engineering Processors"
+			x: 14.325d
+			y: 12.05d
+			dependencies: [
+				"5F8B30E59B216500"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "ae2:engineering_processor"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "193752ED5253A1BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:engineering_processor"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "59CB845769BD99F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "56A5D24C36E81947"
+			title: "Flux Dust"
+			x: 10.5d
+			y: 14.3d
+			dependencies: [
+				"2D029B06C20E976B"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "fluxnetworks:flux_dust"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "0E45255520D135FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_dust"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5ECD158AB23FE993"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7B24B857A33D263D"
+			title: "Niotic Crystals"
+			x: 13.05d
+			y: 14.3d
+			dependencies: [
+				"7998633360BE2485"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "powah:crystal_niotic"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "271673EE80156C11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_niotic"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0EF60E769993CEA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "779E8D8CE606F55B"
+			title: "Manasteel"
+			x: 16.875d
+			y: 9.8d
+			dependencies: [
+				"3B10FA0932C01B8B"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "botania:manasteel_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "0A541FE653503F28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "18598DE57665C867"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 6L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "18B63CAF96BA4E7C"
+			title: "Mana Pearls"
+			x: 19.425d
+			y: 9.8d
+			dependencies: [
+				"6B0AC2CB4E91B9C8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "botania:mana_pearl"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "21E1376D0358F1FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "53101DAA2793F195"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "4DD9F313A9DE1798"
+			title: "Terrasteel"
+			x: 16.875d
+			y: 12.05d
+			dependencies: [
+				"15DED650A920D586"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "botania:terrasteel_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "654DE4493BBE05ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terrasteel_ingot"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "4AEE613EB120CE60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "50E5BCD29CFEC081"
+			title: "Source Gems"
+			x: 19.425d
+			y: 12.05d
+			dependencies: [
+				"1BD2E8E27C01043A"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "ars_nouveau:source_gem"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "1CC6CCB51FD6DD15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "7ABCB97A78ECA43E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "1FC1E1BB364E4A7C"
+			title: "Imbued Slates"
+			x: 16.875d
+			y: 14.3d
+			dependencies: [
+				"296406B6716CFB69"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "bloodmagic:infusedslate"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "728F9599DAC196A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:infusedslate"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "3F94C38B64310D52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "25B6B7B1674DBCF0"
+			title: "Supremium"
+			x: 19.425d
+			y: 14.3d
+			dependencies: [
+				"54E61A7DFA27C38A"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:supremium_essence"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "70E6D6097D929718"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "67ED680A109F3315"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+	]
+	title: "Machine Parts"
+}

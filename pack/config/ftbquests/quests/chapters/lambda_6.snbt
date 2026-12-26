@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 4.7d
+			y: 6.05d
 			width: 24.5d
-			height: 10.967d
+			height: 14.117d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/lambda_6.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "064C18746C1E3766"
 			title: "No Resistance"
-			x: 1.31d
-			y: 4.75d
+			x: 2.85d
+			y: 4.3d
 			description: [
 				"Get trinium from enriched naquadah processing and blast it with naquadah coils. Extract it to a fluid for the superconducting coil blocks that hold the fusion plasma."
 			]
@@ -88,8 +88,8 @@
 		{
 			id: "11358D12555F191E"
 			title: "Fusion Shell"
-			x: 3.23d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"Fusion casings and fusion glass surround the coils. Check the EMI preview for the full ring."
 			]
@@ -154,8 +154,8 @@
 		{
 			id: "6858A735C7045F9F"
 			title: "Power Reserves"
-			x: 5.15d
-			y: 4.75d
+			x: 10.5d
+			y: 4.3d
 			description: [
 				"Each LuV energy hatch adds 10M EU of reactor storage. Europium needs 150M EU to start, so install at least 15."
 			]
@@ -211,8 +211,8 @@
 		{
 			id: "2A9D5A5B79CF33FE"
 			title: "Tiny Sun"
-			x: 7.07d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"The Mk 1 reactor fuses light elements into heavy ones. Fuse neodymium with hydrogen into molten europium."
 			]
@@ -220,7 +220,7 @@
 				"6858A735C7045F9F"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "572BECAD79C2BE4F"
@@ -242,22 +242,13 @@
 					table_id: 8336485425348428825L
 				}
 				{
-					id: "149B99F5BE5B07E6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 23
-				}
-				{
 					id: "79792C593E999CCE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 4
+					count: 5
 				}
 				{
 					id: "10FD4BF495BF491D"
@@ -283,8 +274,8 @@
 		{
 			id: "629403D594C00B8F"
 			title: "Eureka Europium"
-			x: 8.99d
-			y: 4.75d
+			x: 18.15d
+			y: 4.3d
 			description: [
 				"Cast the reactor's molten europium into ingots with a fluid solidifier. Fusion coils and ZPM motors use it."
 			]
@@ -340,8 +331,8 @@
 		{
 			id: "4975B207E822A7F3"
 			title: "Naquadah Coils"
-			x: 12.01d
-			y: 4.75d
+			x: 1.575d
+			y: 7.55d
 			description: [
 				"Blast End naquadah with HSS-G coils, then build naquadah coils (7200 K). Trinium and naquadah alloy need them."
 			]
@@ -394,8 +385,8 @@
 		{
 			id: "4D46DEC3BF8A5321"
 			title: "Super Plastic"
-			x: 13.93d
-			y: 4.75d
+			x: 4.125d
+			y: 7.55d
 			description: [
 				"Polybenzimidazole is the plastic of fusion casings and of the ZPM and UV hulls. Its long chemical chain is best run in large chemical reactors."
 			]
@@ -451,8 +442,8 @@
 		{
 			id: "2719A93A5D340A93"
 			title: "Alloy of Legends"
-			x: 15.85d
-			y: 4.75d
+			x: 6.675d
+			y: 7.55d
 			description: [
 				"Naquadah alloy needs 7200 K, 2 IV energy hatches, and liquid helium in the freezer. It is the ZPM bottleneck."
 			]
@@ -508,8 +499,8 @@
 		{
 			id: "1FCF37622B92978A"
 			title: "ZPM Tier"
-			x: 17.77d
-			y: 4.75d
+			x: 5.4d
+			y: 9.8d
 			description: [
 				"The Mk 2 reactor and UV parts need research data orbs, so build the research station next. ZPM voltage is 131072 EU/t."
 			]
@@ -517,7 +508,7 @@
 				"2719A93A5D340A93"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1F929B41E8D65C98"
@@ -539,22 +530,13 @@
 					table_id: 1561033660924145924L
 				}
 				{
-					id: "5649E01FE45C43AF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 23
-				}
-				{
 					id: "31E2748E237DFE1C"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 4
+					count: 5
 				}
 				{
 					id: "0C758B8FFFD1AD26"
@@ -580,8 +562,8 @@
 		{
 			id: "3FA59844BA9144EE"
 			title: "ZPM Circuits"
-			x: 19.69d
-			y: 4.75d
+			x: 2.85d
+			y: 9.8d
 			description: [
 				"The Mk 1 reactor controller needs the quantum processor mainframe. Keep your cleanroom circuit line fed with SMD parts."
 			]
@@ -637,13 +619,13 @@
 		{
 			id: "5AFEA1AEDD7AB80E"
 			title: "Research Station"
-			x: 1.393d
-			y: 8.25d
+			x: 9.225d
+			y: 7.55d
 			description: [
 				"It scans onto data orbs and needs computation to run. Its controller comes from the assembly line."
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "398E7FC35B895EEE"
@@ -708,8 +690,8 @@
 		{
 			id: "0F9ABCF00A0E3389"
 			title: "Number Cruncher"
-			x: 3.478d
-			y: 8.25d
+			x: 11.775d
+			y: 7.55d
 			description: [
 				"The HPCA supplies computation: add computation and cooling parts, then link it to the research station with optical pipe."
 			]
@@ -782,8 +764,8 @@
 		{
 			id: "7E876C8247D484E5"
 			title: "Fusion Coils"
-			x: 5.562d
-			y: 8.25d
+			x: 14.325d
+			y: 7.55d
 			description: [
 				"Europium plates and superconductors make the fusion coil block. The Mk 2 reactor is built around it."
 			]
@@ -838,8 +820,8 @@
 		{
 			id: "549CFBDE3B5AF96D"
 			title: "Bigger Sun"
-			x: 7.647d
-			y: 8.25d
+			x: 13.05d
+			y: 9.8d
 			description: [
 				"Each ZPM energy hatch adds 20M EU, and darmstadtium needs 200M EU to start, so install at least 10."
 			]
@@ -847,7 +829,7 @@
 				"7E876C8247D484E5"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "3B6C984836A46D43"
@@ -869,22 +851,13 @@
 					table_id: 1561033660924145924L
 				}
 				{
-					id: "22DD9428A8DBB42D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 22
-				}
-				{
 					id: "42D9A30CB30017CA"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 4
+					count: 5
 				}
 				{
 					id: "2C89EB5BE2613460"
@@ -919,8 +892,8 @@
 		{
 			id: "0BDCF60F589F6AA9"
 			title: "Say Darmstadtium"
-			x: 9.732d
-			y: 8.25d
+			x: 10.5d
+			y: 9.8d
 			description: [
 				"Fuse arsenic with ruthenium in the Mk 2 reactor, then cast the molten metal into ingots. This is the UV bottleneck, and a spelling test."
 			]
@@ -976,8 +949,8 @@
 		{
 			id: "67F412726150671B"
 			title: "Crystal Clear"
-			x: 12.972d
-			y: 8.25d
+			x: 16.875d
+			y: 7.55d
 			description: [
 				"The crystal processor mainframe is an assembly line recipe researched on a data orb."
 			]
@@ -1028,8 +1001,8 @@
 		{
 			id: "610D0DEE6CA7F26B"
 			title: "UV Cable"
-			x: 15.166d
-			y: 8.25d
+			x: 19.425d
+			y: 7.55d
 			description: [
 				"Yttrium barium cuprate carries UV power and goes into the UV hull."
 			]
@@ -1085,8 +1058,8 @@
 		{
 			id: "705918FD9BA7B8E6"
 			title: "Ultimate Voltage"
-			x: 17.359d
-			y: 8.25d
+			x: 19.425d
+			y: 9.8d
 			description: [
 				"This is the last tier of this pack, at 524288 EU/t. You beat GregTech (mostly)."
 			]
@@ -1094,7 +1067,7 @@
 				"610D0DEE6CA7F26B"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "6E21286FD76CAF3B"
@@ -1116,31 +1089,22 @@
 					table_id: 6559067120558192392L
 				}
 				{
-					id: "59605639102B5B4D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 25
-				}
-				{
-					id: "1F7A0B7185BEB25B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
 					id: "2021CE8CE52A4837"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "196C111C1054C7B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
@@ -1157,8 +1121,8 @@
 		{
 			id: "00983D6184C6DD24"
 			title: "Victory Lap"
-			x: 19.553d
-			y: 8.25d
+			x: 16.875d
+			y: 9.8d
 			description: [
 				"The largest reactor is fed only by UV hatches. Its controller needs UHV circuits."
 			]
@@ -1166,7 +1130,7 @@
 				"705918FD9BA7B8E6"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			optional: true
 			rewards: [
 				{
@@ -1189,31 +1153,22 @@
 					table_id: 6559067120558192392L
 				}
 				{
-					id: "3DE18F6CAF2C6A75"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 25
-				}
-				{
-					id: "0EBE3F29086C5BD2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
 					id: "4F71EFF7876113E8"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "5063664F995048CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [

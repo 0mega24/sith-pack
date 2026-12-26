@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 2.95d
+			y: 4.925d
 			width: 24.5d
-			height: 6.883d
+			height: 11.492d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/epsilon_2.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "222C58BB037AAE3C"
 			title: "Gun Blueprints"
-			x: 1.516d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"Once you have an ME network, this terminal encodes gun, ammo and attachment recipes into patterns."
 			]
@@ -78,8 +78,8 @@
 		{
 			id: "20FE048627E5EF9F"
 			title: "Networked Gunsmith"
-			x: 3.847d
-			y: 4.75d
+			x: 10.5d
+			y: 4.3d
 			description: [
 				"The ME Gun Smith Table takes materials from your network. Chest rummaging is cancelled."
 			]
@@ -134,8 +134,8 @@
 		{
 			id: "78DD2E37D649C513"
 			title: "Cable-Free Ammo"
-			x: 6.178d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"The Wireless Ammo Box feeds your gun straight from the ME network. Start with a diamond ammo box."
 			]
@@ -143,7 +143,7 @@
 				"20FE048627E5EF9F"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "316B3AF17B95241D"
@@ -156,22 +156,13 @@
 					table_id: 5022767072614568282L
 				}
 				{
-					id: "0D2123B925616CF1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 20
-				}
-				{
 					id: "7A9678300DD80C1E"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 4
+					count: 5
 				}
 				{
 					id: "644D3ED74CC68B55"
@@ -197,13 +188,13 @@
 		{
 			id: "2B54793250FB91EE"
 			title: "Gun Factory"
-			x: 9.369d
-			y: 4.75d
+			x: 2.0d
+			y: 7.55d
 			description: [
 				"Give the Gun Assembler patterns and a channel. Your network can now craft guns on request."
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "7B8FC6CA10BFAB4C"
@@ -252,8 +243,8 @@
 		{
 			id: "6ED4BDB7233A323E"
 			title: "Bullet Printer"
-			x: 11.22d
-			y: 4.75d
+			x: 5.4d
+			y: 7.55d
 			description: [
 				"The Ammo Assembler autocrafts ammo. Keep copper and gunpowder stocked in the network."
 			]
@@ -317,8 +308,8 @@
 		{
 			id: "1279FE306223A07B"
 			title: "Accessory Factory"
-			x: 13.071d
-			y: 4.75d
+			x: 8.8d
+			y: 7.55d
 			description: [
 				"The Attachment Assembler autocrafts sights and grips. Same idea, smaller parts."
 			]
@@ -373,13 +364,13 @@
 		{
 			id: "228442D10A69F767"
 			title: "Bigger Gun Factory"
-			x: 16.022d
-			y: 4.75d
+			x: 12.2d
+			y: 7.55d
 			description: [
 				"Craft eight gun assemblers around a calculation processor. Subtlety has left the building."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			optional: true
 			rewards: [
 				{
@@ -391,15 +382,6 @@
 					id: "4B66C8F07F2C413A"
 					type: "choice"
 					table_id: 5022767072614568282L
-				}
-				{
-					id: "3161C061F76A07AC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
 				}
 				{
 					id: "46D5416A7B602B0F"
@@ -417,7 +399,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -434,8 +416,8 @@
 		{
 			id: "52F654581F8C6B8C"
 			title: "Bigger Bullet Printer"
-			x: 17.873d
-			y: 4.75d
+			x: 15.6d
+			y: 7.55d
 			description: [
 				"Craft eight ammo assemblers around a calculation processor."
 			]
@@ -459,22 +441,13 @@
 					count: 64
 				}
 				{
-					id: "35F0A12B169BAA5D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "6843DB4F0E50D4B4"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "1A28514F79E9B835"
@@ -483,7 +456,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -500,8 +473,8 @@
 		{
 			id: "7DF944132E6FB860"
 			title: "Bigger Accessory Factory"
-			x: 19.724d
-			y: 4.75d
+			x: 19.0d
+			y: 7.55d
 			description: [
 				"Craft eight attachment assemblers around a calculation processor."
 			]
@@ -525,22 +498,13 @@
 					count: 8
 				}
 				{
-					id: "0E1FCDC6E9CC315F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "0AC681572553ED7C"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "66E791FF7F4A074F"
@@ -549,7 +513,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [

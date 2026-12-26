@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 3.75d
+			y: 4.425d
 			width: 24.5d
-			height: 8.75d
+			height: 10.325d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/rho_1.png"
 			order: -1
@@ -25,13 +25,13 @@
 		{
 			id: "075FC891734BC5F8"
 			title: "Mind the Bees"
-			x: 1.413d
-			y: 4.75d
+			x: 1.575d
+			y: 4.3d
 			description: [
 				"Look at a vanilla Bee Nest, then collect honeycombs with shears and honey with bottles. A campfire below keeps the bees calm."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "7A188682C8DE084F"
@@ -86,8 +86,8 @@
 		{
 			id: "4B99E4AF835451CE"
 			title: "Bee Taxi"
-			x: 3.54d
-			y: 4.75d
+			x: 4.125d
+			y: 4.3d
 			description: [
 				"Right-click a bee to cage it. Right-click the ground to release it."
 			]
@@ -134,8 +134,8 @@
 		{
 			id: "0E52DF4F0D2998CF"
 			title: "Luxury Hive"
-			x: 5.667d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"The Advanced Beehive keeps resource combs in a GUI. An Expansion Box raises it from 3 to 5 bees and allows upgrades."
 			]
@@ -183,8 +183,8 @@
 		{
 			id: "57DDBEEECD00B4BF"
 			title: "Spin Cycle"
-			x: 5.667d
-			y: 6.35d
+			x: 6.675d
+			y: 6.55d
 			description: [
 				"The Centrifuge spins combs into resources and honey. Pipe the honey out."
 			]
@@ -230,8 +230,8 @@
 		{
 			id: "6A1F61DB3925D665"
 			title: "Power Spin"
-			x: 3.54d
-			y: 6.35d
+			x: 4.125d
+			y: 6.55d
 			description: [
 				"The Powered Centrifuge runs on FE and works faster. It needs Mekanism circuits."
 			]
@@ -277,8 +277,8 @@
 		{
 			id: "02D458FB41F7EAF8"
 			title: "Busier Bees"
-			x: 1.413d
-			y: 6.35d
+			x: 1.575d
+			y: 6.55d
 			description: [
 				"Hive upgrades start from the Upgrade Base. Productivity gives more combs and Speed shortens work."
 			]
@@ -337,8 +337,8 @@
 		{
 			id: "7EFC0EB445AE19E0"
 			title: "Nether Bees"
-			x: 9.2d
-			y: 4.75d
+			x: 9.225d
+			y: 4.3d
 			description: [
 				"Quartz Nests in the Nether hold Crystalline Bees. Cage one and bring it home."
 			]
@@ -383,8 +383,8 @@
 		{
 			id: "3D71C4308A2F7541"
 			title: "Iron Buzz"
-			x: 11.8d
-			y: 4.75d
+			x: 11.775d
+			y: 4.3d
 			description: [
 				"Breed a Crystalline Bee with an Ashy Mining Bee, feeding each its breeding item. The baby makes iron, and nobody asks questions."
 			]
@@ -435,8 +435,8 @@
 		{
 			id: "0F967138AFD8A3D1"
 			title: "Bee Nursery"
-			x: 11.8d
-			y: 6.35d
+			x: 11.775d
+			y: 6.55d
 			description: [
 				"The Breeding Chamber breeds bees safely with power, both parents, their breeding items and empty cages."
 			]
@@ -491,8 +491,8 @@
 		{
 			id: "208DE4410187446C"
 			title: "Dragon Bees"
-			x: 9.2d
-			y: 6.35d
+			x: 9.225d
+			y: 6.55d
 			description: [
 				"Draconic Bees live on the End pillars. The Dragon Egg Hive gets their combs, and in the End it needs no flower."
 			]
@@ -552,8 +552,8 @@
 		{
 			id: "49C238EA17ED8B7E"
 			title: "Smelly Wood"
-			x: 15.333d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"Spin Honey Blocks into Honey Jelly, then add planks and wax."
 			]
@@ -597,8 +597,8 @@
 		{
 			id: "33F1F7A479162506"
 			title: "Mega Hive"
-			x: 17.46d
-			y: 4.75d
+			x: 16.875d
+			y: 4.3d
 			description: [
 				"Build a 3x3x3 cube around the core. Bees go in Alvearies with cages and flowers go in a Modular Feeder."
 			]
@@ -606,7 +606,7 @@
 				"49C238EA17ED8B7E"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1216E9A9797DEE0D"
@@ -626,15 +626,6 @@
 					id: "4497493571206F65"
 					type: "choice"
 					table_id: 1490489862947335401L
-				}
-				{
-					id: "5213DEA0A3616F25"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "47C8C58FB945657E"
@@ -685,8 +676,8 @@
 		{
 			id: "3279DFDAFAE78F78"
 			title: "Caffeinated Bees"
-			x: 19.587d
-			y: 4.75d
+			x: 19.425d
+			y: 4.3d
 			description: [
 				"The Overclocker needs power and an electrode. More bees wear the electrode faster."
 			]
@@ -749,8 +740,8 @@
 		{
 			id: "56DABB5918F707B6"
 			title: "Mega Spinner"
-			x: 19.587d
-			y: 6.35d
+			x: 18.15d
+			y: 6.55d
 			description: [
 				"Build a 3x3x3 centrifuge. Speed upgrades cut the time and productivity upgrades add parallel work."
 			]
@@ -758,7 +749,7 @@
 				"3279DFDAFAE78F78"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1B5E9A2826AF5A73"
@@ -773,15 +764,6 @@
 						id: "modularbees:modular_centrifuge_part"
 					}
 					count: 8
-				}
-				{
-					id: "3D2A01BD5371191B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "17805CD427267223"
@@ -816,8 +798,8 @@
 		{
 			id: "4D29CE23DCA218D5"
 			title: "Comb Express"
-			x: 17.46d
-			y: 6.35d
+			x: 15.6d
+			y: 6.55d
 			description: [
 				"Link the hive and the centrifuge with the Link Wand. Combs then move up to 32 blocks with no pipes."
 			]
