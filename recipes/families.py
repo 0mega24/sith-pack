@@ -1,6 +1,6 @@
 """Recipes that follow a rule instead of a line in recipes.txt: one rule, every material that has the parts.
 
-Item ids and tags come from the running game (data/items.json, out/recipe_dump.json), so a rule never names
+Item ids and tags come from the running game (recipes/data/items.json, out/recipe_dump.json), so a rule never names
 an item that is not there. Each entry: way, inputs [(item or #tag or [items], count)], output (item, count), animal, why.
 """
 import json
@@ -321,13 +321,13 @@ def to_json(r):
 
 
 def load(root):
-    f = Families(json.loads((root / "data/items.json").read_text()), json.loads((root / "out/recipe_dump.json").read_text()))
+    f = Families(json.loads((root / "data/items.json").read_text()), json.loads((root.parent / "out/recipe_dump.json").read_text()))
     return f.make(), f.missing
 
 
 if __name__ == "__main__":
     from pathlib import Path
-    rs, missing = load(Path(__file__).parent.parent)
+    rs, missing = load(Path(__file__).parent)
     print(len(rs), Counter(r["way"] for r in rs))
     for k, v in Counter(r["rule"] for r in rs).most_common():
         print(f"{v:5} {k}")

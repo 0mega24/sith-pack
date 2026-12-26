@@ -13,7 +13,7 @@ import tomllib
 from pathlib import Path
 
 HERE = Path(__file__).parent
-PACK = HERE / "pack"
+PACK = HERE.parent / "pack"
 # Caches, dumps and the settings each player picks for themselves.
 SKIP = shutil.ignore_patterns("cache", "__pycache__", "exported", "*.bak", "*.log", "jei", "spark", "oculus.properties", "embeddium-*", "resourceful-config-web.json", "README.txt")
 

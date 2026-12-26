@@ -9,7 +9,7 @@ from pathlib import Path
 import build
 
 HERE = Path(__file__).parent
-NAMES = json.loads((HERE.parent / "data/items.json").read_text())
+NAMES = json.loads((HERE / "data/items.json").read_text())
 DUMP = Path(__file__).parent.parent / "out/recipe_dump.json"  # from server_scripts/recipe_dump.js in pack/kubejs
 
 

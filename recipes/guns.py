@@ -9,7 +9,7 @@ import sys
 from math import ceil
 from pathlib import Path
 
-DATA = Path(__file__).parent.parent / "data/tacz.json"
+DATA = Path(__file__).parent / "data/tacz.json"
 DUMP = Path(__file__).parent.parent / "out/recipe_dump.json"  # from server_scripts/recipe_dump.js in pack/kubejs
 IRON, COPPER, POWDER = "forge:ingots/iron", "forge:ingots/copper", "forge:gunpowder"
 STARTER = 30  # iron; a gun at or below this keeps its vanilla recipe
