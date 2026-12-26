@@ -3,15 +3,14 @@
 
     python -I kubejs/silly_goals.py
 
-It writes startup_scripts/silly_items.js, server_scripts/silly_recipes.js, the
-"Silly Goals" quest chapter and one texture per item. Each recipe is drawn as a picture of
+It writes startup_scripts/silly_items.js, server_scripts/silly_recipes.js
+and one texture per item. Each recipe is drawn as a picture of
 its item; the texture is that picture with every slot coloured like its ingredient.
 """
 import glob
 import json
 import os
 import re
-import secrets
 import struct
 import sys
 import zipfile
@@ -703,98 +702,6 @@ def write_textures(assets):
         png_write(os.path.join(folder, g['id'] + '.png'), 16, 16, art[g['id']])
 
 
-def write_quests(assets):
-    path = os.path.join(GAME, 'config', 'ftbquests', 'quests', 'chapters', 'silly.snbt')
-    old = open(path).read() if os.path.exists(path) else ''
-    m = re.search(r'^\tid: "([0-9A-F]{16})"', old, re.M)
-    used = set()
-
-    def nid():
-        while True:
-            i = secrets.token_hex(8).upper()
-            if i not in used:
-                used.add(i)
-                return i
-    chapter = m.group(1) if m else nid()
-    qid = {('sing', s): nid() for s, _, _ in SINGULARITIES}
-    qid.update({g['id']: nid() for g in GOALS})
-    qid.update({c: nid() for c, _ in CREATIVE})
-    creative = {c for c, _ in CREATIVE}
-    quests = []
-
-    def quest(key, title, desc, item, x, y, deps, xp, size=None):
-        d = ' '.join(f'"{qid[k]}"' for k in deps)
-        sz = f'\n\t\t\tsize: {size}d' if size else ''
-        quests.append(f'''\t\t{{
-\t\t\tid: "{qid[key]}"
-\t\t\ttitle: {json.dumps(title)}
-\t\t\tdescription: {json.dumps(desc)}
-\t\t\tx: {x}d
-\t\t\ty: {y}d
-\t\t\tdependencies: [{d}]{sz}
-\t\t\trewards: [{{ id: "{nid()}", type: "xp_levels", xp_levels: {xp} }}]
-\t\t\ttasks: [{{ id: "{nid()}", type: "item", item: {item}{', weak_nbt_match: true' if 'creative: 1b' in item else ''} }}]
-\t\t}}''')
-    for i, (s, title, desc) in enumerate(SINGULARITIES):
-        quest(('sing', s), title, [desc], f'{{ Count: 1b, id: "extendedcrafting:singularity", tag: {{ Id: "extendedcrafting:{s}" }} }}',
-              0, i * 1.5, [], 10)
-    for i, (c, need) in enumerate(CREATIVE):
-        tag = ', tag: { creative: 1b }' if c == 'botania:mana_tablet' else ''
-        name = 'Creative Mana Tablet' if c == 'botania:mana_tablet' else assets.name(c)
-        quest(c, name, ['Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe).'],
-              f'{{ Count: 1b, id: "{c}"{tag} }}', 9, i * 0.9, [need] if need else [], 50)
-    tier1 = [g for g in GOALS if g['tier'] == 1]
-    where = {2: [], 3: []}
-    for g in GOALS:
-        c = counts(g)
-        if g['table'][0] in ('ec', 'av'):
-            parts = [f"{n}x {ing_label(g['key'][ch], assets)}" for ch, n in c.most_common()]
-            table = {2: 'Advanced Table (5x5)', 3: 'Elite Table (7x7)', 4: 'Ultimate Table (9x9)'}[g['table'][1]] \
-                if g['table'][0] == 'ec' else 'Avaritia Extreme Crafting Table or Ultimate Table (9x9)'
-        elif g['table'][0] == 'ars':
-            parts = [f"{n}x {assets.name(i)}" for i, n in c.most_common()]
-            table = f"Enchanting Apparatus, {g['source']:,} source"
-        else:
-            parts = [f"{g['table'][2]:,}x {assets.name(g['table'][1])}"]
-            table = 'Avaritia Neutron Compressor'
-        desc = [g['tip'], '', f'Made in: {table}', 'Needs: ' + ', '.join(parts)]
-        deps = []
-        if g['table'][0] in ('ec', 'av'):
-            for v in g['key'].values():
-                if isinstance(v, str) and v.startswith('kubejs:'):
-                    deps.append(v[7:])
-                elif isinstance(v, dict) and 'sing' in v:
-                    deps.append(('sing', v['sing']))
-                elif ing_id(v) in creative:
-                    deps.append(ing_id(v))
-        item = f'{{ Count: 1b, id: "kubejs:{g["id"]}" }}'
-        if g['tier'] == 1:
-            i = tier1.index(g)
-            x, y = 2.5 + (i % 4) * 1.5, (i // 4) * 1.5
-            quest(g['id'], g['name'], desc, item, x, y, deps, 25)
-        elif g['tier'] == 2:
-            quest(g['id'], g['name'], desc, item, 11, 0.75 + len(where[2]) * 2.75, deps, 50, 1.5)
-            where[2].append(g['id'])
-        else:
-            quest(g['id'], g['name'], desc, item, 13.5, 3.5, deps, 100, 2)
-    body = '\n'.join(quests)
-    open(path, 'w').write(f'''{{
-\tdefault_hide_dependency_lines: false
-\tdefault_quest_shape: ""
-\tfilename: "silly"
-\tgroup: ""
-\ticon: {{ Count: 1b, id: "kubejs:trophy_of_wasted_time" }}
-\tid: "{chapter}"
-\torder_index: 99
-\tquest_links: [ ]
-\tquests: [
-{body}
-\t]
-\ttitle: "Silly Goals"
-}}
-''')
-
-
 def main():
     errors = validate(known_items())
     if errors:
@@ -804,8 +711,7 @@ def main():
     write_recipes()
     write_textures(assets)
     write_models(os.path.join(HERE, 'assets', 'kubejs', 'models', 'block', 'model'), assets)
-    write_quests(assets)
-    print(f'{len(GOALS)} goals written: items, recipes, textures, quests')
+    print(f'{len(GOALS)} goals written: items, recipes, textures')
 
 
 if __name__ == '__main__':
