@@ -1,128 +1,67 @@
-"""How a page looks: a frame of real blocks, dark rooms, and builds photographed in the game.
+"""How a page looks: a wall and a build, both made of blocks in the game and photographed with shaders.
 
-The block textures come from the game folder (its mods and the 1.20.1 client). They are not in this repo. The builds are
-in art/scenes, cut out of screenshots.
+art/walls has one wall for each chapter: 23 blocks wide and 22 high, seen from the front. art/scenes has the builds, cut out.
 """
 
-import io
-import json
-import random
-import zipfile
 from functools import lru_cache
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageStat
 
 HERE = Path(__file__).resolve().parent
-SCENES = HERE.parent / "art/scenes"
-PX, TILE = 64, 16  # art pixels for one step, and for one block of the first, small picture
+ART = HERE.parent / "art"
+PX, TILE = 64, 32  # pixels of a block in the page, and in the photograph of the wall
+JOINT = 31.1  # pixels from one joint of the wall to the next: it stands a little behind the frame
 INK, PALE = (14, 8, 10), (243, 232, 210)
-
-# side = the posts, wall = behind everything, top = behind the title, room = the back wall of a room. grow = plants on the frame, crown = leaves on the title board
-THEMES = {line.split()[0]: dict(p.split("=") for p in line.split()[1:]) for line in (HERE / "themes.txt").read_text().splitlines() if line and line[0] != "#"}
-
-
-class Textures:
-    def __init__(self, game):
-        self.zips = {}
-        for jar in sorted(Path(game).glob("mods/*.jar")) + sorted(Path(game).glob("client*.jar")):
-            z = zipfile.ZipFile(jar)
-            for name in z.namelist():
-                if name.startswith("assets/") and "/textures/" in name and name.endswith(".png"):
-                    self.zips.setdefault(name, z)
-
-    @lru_cache(None)
-    def tile(self, name):
-        """botania:livingwood_log or, for a deeper path, gtceu:casings/solid/x. "~" at the end turns it by 90 degrees."""
-        mod, _, path = name.rstrip("~").partition(":")
-        full = f"assets/{mod}/textures/block/{path}.png"
-        im = Image.open(io.BytesIO(self.zips[full].read(full))).convert("RGBA")
-        im = im.crop((0, 0, im.width, im.width)).resize((TILE, TILE), 0)
-        if path in ("vine", "grass_block_top") or path.endswith("oak_leaves"):
-            im = Image.composite(Image.blend(im, Image.new("RGBA", im.size, (84, 140, 64, 255)), 0.6), im, im.getchannel("A"))
-        return im.rotate(90) if name.endswith("~") else im
-
 
 @lru_cache(None)
 def scene(name):
-    return Image.open(SCENES / f"{name}.webp").convert("RGBA")
+    return Image.open(ART / f"scenes/{name}.webp").convert("RGBA")
 
 
-def dim(im, box, k):
-    im.paste(ImageEnhance.Brightness(im.crop(box)).enhance(k), box[:2])
+def wall(name, width, height, banner):
+    """The wall of a chapter for one page. A page that is smaller loses rows and columns from the middle, at the joints."""
+    im = Image.open(ART / f"walls/{name}.webp").convert("RGB")
+    for size in (int(width), int(-(-height // 1))):  # columns, then rows
+        im = im.transpose(Image.Transpose.TRANSPOSE)
+        cut = round((im.height / TILE - size) * JOINT)
+        h = im.height - cut
+        fade = Image.linear_gradient("L").resize((im.width, h // 2))  # both halves lie joint on joint, so one can melt into the other
+        mask = Image.new("L", (im.width, h), 255)
+        mask.paste(0, (0, 0, im.width, h // 4))
+        mask.paste(fade, (0, h // 4))
+        out = Image.composite(im.crop((0, cut, *im.size)), im.crop((0, 0, im.width, h)), mask)
+        im = out.resize((im.width, size * TILE), Image.LANCZOS)
+    # one color all over the wall: a patch of other blocks stays, but quiet. The frame keeps its colors
+    m = Image.new("L", im.size, 0)
+    ImageDraw.Draw(m).rectangle((TILE * 2, TILE * (banner + 1.5), im.width - TILE * 2, im.height - TILE * 2), 140)
+    m = m.filter(ImageFilter.GaussianBlur(TILE))
+    mean = Image.new("RGB", im.size, tuple(int(v) for v in ImageStat.Stat(im, m).mean))
+    im.paste(ImageChops.subtract(ImageChops.add(im, mean), im.filter(ImageFilter.GaussianBlur(TILE))), (0, 0), m)
+    # calm behind the quests and the title, bright at the frame. A bright wall gets darker than a dark one
+    calm = min(145, int(145 * 62 / ImageStat.Stat(im.convert("L"), m).mean[0]))
+    m = Image.new("L", im.size, 255)
+    d = ImageDraw.Draw(m)
+    d.rectangle((TILE * 2, TILE * (banner + 1.5), im.width - TILE * 2, im.height - TILE * 2), calm)
+    d.rectangle((TILE * 2, TILE * 0.9, im.width - TILE * 2, TILE * (banner - 0.2)), 150)
+    m = m.filter(ImageFilter.GaussianBlur(TILE))
+    return ImageChops.multiply(im, Image.merge("RGB", (m, m, m)))
 
 
-def shade(im, box, n=6, k=0.5):
-    """The soft shadow that blocks have next to a wall."""
-    x0, y0, x1, y1 = box
-    o = Image.new("L", im.size, 0)
-    d = ImageDraw.Draw(o)
-    for i in range(n):
-        d.rectangle((x0 + i, y0 + i, x1 - i - 1, y1 - i - 1), None, int(330 * k * (1 - i / n)))
-    im.paste((0, 0, 0), (0, 0), o)
-
-
-def fill(im, tex, box, names, seed=1):
-    r, tiles = random.Random(seed), [tex.tile(n) for n in names.split(",")]
-    for y in range(int(box[1]), int(-(-box[3] // 1))):
-        for x in range(int(box[0]), int(-(-box[2] // 1))):
-            t = tiles[0] if r.random() < 0.8 else r.choice(tiles)
-            im.paste(t, (x * TILE, y * TILE), t)
-
-
-def wall(tex, theme, width, height, banner):
-    """The whole page in small pixels: posts, beam, title board and the dark wall."""
-    w, h = int(width), int(-(-height // 1))
-    im = Image.new("RGB", (w * TILE, h * TILE))
-    fill(im, tex, (0, 0, w, h), theme["wall"], 2)
-    dim(im, (0, 0, *im.size), 0.36)
-    fill(im, tex, (1, 0, w - 1, banner), theme["top"], 1)
-    board = (TILE, 0, (w - 1) * TILE, banner * TILE)
-    dim(im, board, 0.52)
-    shade(im, board)
-    for y in range(h):
-        for x in (0, w - 1):
-            im.paste(tex.tile(theme["side"]), (x * TILE, y * TILE))
-    for x in range(1, w - 1):
-        im.paste(tex.tile(theme["side"] + "~"), (x * TILE, (h - 1) * TILE))
-    for x, y in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1)):
-        im.paste(tex.tile(theme["corner"]), (x * TILE, y * TILE))
-    shade(im, (TILE, banner * TILE, (w - 1) * TILE, (h - 1) * TILE), 8, 0.6)
-    if "crown" in theme:
-        for x in (1, 2, w - 3, w - 2):
-            im.paste(tex.tile(theme["crown"]), (x * TILE, 0), tex.tile(theme["crown"]))
-    if "grow" in theme:
-        r, plants = random.Random(8), [tex.tile(n) for n in theme["grow"].split(",")]
-        for x in range(1, w - 1):
-            if r.random() < 0.6:
-                im.paste(plants[0], (x * TILE, banner * TILE), plants[0])
-        for y in range(1, h - 1):
-            for x in (0, w - 1):
-                if r.random() < 0.35:
-                    im.paste(plants[0], (x * TILE, y * TILE), plants[0])
-        for x in range(1, w - 1):
-            if len(plants) > 1 and min(x, w - 1 - x) < 5 and r.random() < 0.7:
-                p = r.choice(plants[1:])
-                im.paste(p, (x * TILE, (h - 2) * TILE), p)
-    return im
-
-
-def room(im, tex, theme, box, light=True):
-    """A place for a build: a wall with light on it. Without light it is a calm board for quests."""
+def room(im, color, box):
+    """A calm board for quests: darker glass on the wall."""
     x0, y0, x1, y1 = (round(v * TILE) for v in box)
-    w, h = x1 - x0, y1 - y0
-    r = Image.new("RGB", (w + TILE, h + TILE))
-    fill(r, tex, (0, 0, w / TILE + 1, h / TILE + 1), theme["room"], 3)
-    r = r.crop((0, 0, w, h))
-    if light:
-        m = Image.new("L", (w, h), 20)
-        ImageDraw.Draw(m).ellipse((w * 0.1, -h * 0.1, w * 0.9, h * 1.05), fill=130)
-        m = m.filter(ImageFilter.GaussianBlur(min(w, h) // 5))
-    else:
-        m = Image.new("L", (w, h), 34)
-    im.paste(Image.composite(r, Image.new("RGB", (w, h), (11, 10, 14)), m), (x0, y0))
-    edge = tuple(int(c * 0.55) for c in color(theme["color"]))
-    ImageDraw.Draw(im).rectangle((x0, y0, x1 - 1, y1 - 1), None, edge)
+    im.paste(ImageEnhance.Brightness(im.crop((x0, y0, x1, y1))).enhance(0.5), (x0, y0))
+    ImageDraw.Draw(im).rectangle((x0, y0, x1 - 1, y1 - 1), None, tuple(int(c * 0.55) for c in color))
+
+
+def shade(im, spots):
+    """A lamp or a bright block behind a quest goes dim, so that the name stays readable. A dark wall does not change."""
+    m = Image.new("L", im.size, 0)
+    for x, y in spots:
+        ImageDraw.Draw(m).rectangle([int(v * TILE) for v in (x - 1.1, y - 0.6, x + 1.1, y + 1.2)], 255)
+    light = im.convert("L").filter(ImageFilter.GaussianBlur(TILE / 3)).point(lambda v: min(255, 60 * 255 // max(v, 60)))
+    im.paste(ImageChops.multiply(im, Image.merge("RGB", (light,) * 3)), (0, 0), m.filter(ImageFilter.GaussianBlur(TILE / 2)))
 
 
 def glow(im, box):
@@ -148,6 +87,17 @@ def place(im, name, box, px):
     shadow.paste(cut.getchannel("A").point(lambda v: v * 160 // 255), (x, y + px // 5))
     im.paste((4, 4, 6), (0, 0), shadow.filter(ImageFilter.GaussianBlur(px / 4)))
     im.paste(cut, (x, y), cut)
+
+
+def few_colors(im, boxes):
+    """A page with 256 colors. The builds count four times: they are small, and have most of the colors."""
+    crops = [im.crop(tuple(int(v * PX) for v in box)) for box in boxes] * 3
+    sample = Image.new("RGB", (im.width, im.height + sum(c.height for c in crops)))
+    y = 0
+    for c in [im, *crops]:
+        sample.paste(c, (0, y))
+        y += c.height
+    return im.quantize(palette=sample.quantize(256, kmeans=1), dither=Image.Dither.NONE)
 
 
 @lru_cache(None)

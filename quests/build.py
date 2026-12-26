@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write the quest book: quests/*.txt in, FTB Quests files and page art out.
 
-Usage: python3 quests/build.py pack GAME     (needs Pillow; GAME has mods/ and client.jar, for the block textures)
+Usage: python3 quests/build.py pack     (needs Pillow)
 
 One file is one chapter, 01-alpha.txt to 24-omega.txt, and 25-market.txt with the shop and the bounties:
 
@@ -35,6 +35,7 @@ import math
 import random
 import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from PIL import Image, ImageDraw
@@ -45,7 +46,6 @@ HERE = Path(__file__).resolve().parent
 SHAPES = "circle square diamond rsquare pentagon hexagon octagon heart gear".split()
 COLS, COL, ROW = 8, 2.6, 2.2  # columns on a page; one column and one row in steps, the name below the icon included
 WIDTH, HEIGHT, SIDE, BANNER, HEAD = 23, 16, 1.1, 3, 0.95  # the page in blocks, the posts, the title board, the title of a frame
-COLORS = 256
 ICON = 7 / 6  # FTB Quests puts a gap of a sixth between quests, and measures pictures without it
 
 
@@ -292,6 +292,12 @@ def rows_of(quests, box, cols, path):
             q["x"], q["y"] = left + k * step, y0 + ROW * row + 0.75
 
 
+def laid_out(page, number):
+    page["full"] = ""
+    page["height"] = layout(page, number)
+    return page
+
+
 def layout(page, number):
     """Give each quest its place. Returns the height of the page.
 
@@ -375,7 +381,10 @@ def layout(page, number):
     else:
         sys.exit(f"{page['title']}: no shape {shape}")
     if len(slots) < len(rest):
-        sys.exit(f"{page['title']}: {len(rest)} quests beside the road, room for {len(slots)}")
+        page["full"] = f"{page['title']}: {len(rest)} quests beside the road, room for {len(slots)}"
+        for q in road + rest:
+            q["x"] = q["y"] = 0
+        return height
     for q, (x, y) in zip(road, places):
         q["x"], q["y"] = x, y
     hang(road, rest, slots)
@@ -492,18 +501,17 @@ def link(page):
             q["deps"] += after
 
 
-def art(chapter, number, page, height, out, after, tex):
-    theme = look.THEMES[chapter["name"]] | {"color": chapter["color"]}
-    im = look.wall(tex, theme, WIDTH, height, BANNER)
+def art(chapter, number, page, height, out, after):
+    px, main = look.PX, look.color(chapter["color"])
+    im = look.wall(chapter["name"], WIDTH, height, BANNER)
     for sec in page["sections"]:
         if "box" in sec:
-            look.room(im, tex, theme, sec["box"], light=False)
-    for _, box, *wall in page["rooms"]:
-        if wall:
-            look.room(im, tex, theme, box)
-        else:
-            look.glow(im, box)
-    px, main = look.PX, look.color(chapter["color"])
+            look.room(im, main, sec["box"])
+    for _, box, *framed in page["rooms"]:
+        if framed:
+            look.room(im, main, box)
+        look.glow(im, box)
+    look.shade(im, [(q["x"], q["y"]) for sec in page["sections"] for q in sec["quests"]] + link_places(page))
     im = im.resize((im.width * px // look.TILE, im.height * px // look.TILE), 0)
     for names, (x0, y0, x1, y1), *_ in page["rooms"]:
         w = (x1 - x0) / len(names)
@@ -532,7 +540,7 @@ def art(chapter, number, page, height, out, after, tex):
             for k in (-1, 1):  # what the frame is: an arrow for a path, a gem for a choice, a dot for any order
                 mark(d, center + k * (half + 0.4 * px), y, sec["kind"], main)
     look.text(d, (mid, im.height - px / 2), f"{after}   {number}/{len(chapter['pages'])}", 18, line=3)
-    im.quantize(COLORS, dither=Image.Dither.NONE).save(out, optimize=True)
+    look.few_colors(im, [box for _, box, *_ in page["rooms"]]).save(out, optimize=True)
     out.with_suffix(".png.mcmeta").write_text('{"texture": {"blur": true}}\n')
 
 
@@ -613,8 +621,7 @@ def traders(quests):
     return [f"{i}: the shop sells it for less than a bounty pays" for i in price if pay.get(i, 0) >= price[i]]
 
 
-def main(pack, game):
-    tex = look.Textures(game)
+def main(pack):
     book = Book(known_items())
     tables = [line.split(" | ") for line in (HERE / "tables.txt").read_text().splitlines() if " | " in line]
     book.tables = {name: entries.split(" ; ") for name, entries in tables}
@@ -629,9 +636,17 @@ def main(pack, game):
             if len(page["sub"]) > 55:
                 book.errors.append(f"{page['title']}: the subtitle is longer than the banner")
             link(page)
+    with ProcessPoolExecutor() as pool:  # the search for good places takes a second for each page
+        laid = pool.map(laid_out, [page for c in chapters for page in c["pages"]], [n for c in chapters for n, _ in enumerate(c["pages"], 1)])
+        for c in chapters:
+            c["pages"] = [next(laid) for _ in c["pages"]]
+    for c in chapters:
+        for n, page in enumerate(c["pages"], 1):
             needs |= {d for sec in page["sections"] for q in sec["quests"] for d in q["deps"]} | {*page["links"]}
             quests_of += [q for sec in page["sections"] for q in sec["quests"]]
-            height = layout(page, n)
+            height = page["height"]
+            if page["full"]:
+                book.errors.append(page["full"])
             name = f"{c['name'].lower()}_{n}"
             quests = [q for sec in page["sections"] for q in sec["quests"]]
             for q in quests:
@@ -716,11 +731,11 @@ def main(pack, game):
         (out / name).parent.mkdir(parents=True, exist_ok=True)
         (out / name).write_text(snbt(content) + "\n")
     images.mkdir(parents=True, exist_ok=True)
-    for page in pages:
-        art(*page, tex)
+    with ProcessPoolExecutor() as pool:
+        list(pool.map(art, *zip(*pages)))
     print(f"{len(chapters)} chapters, {len(pages)} pages, {len(seen)} quests")
     print(f"{len(short)} pages under 24 quests: {', '.join(short)}")
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]), Path(sys.argv[2]))
+    main(Path(sys.argv[1]))

@@ -31,7 +31,7 @@ and the build finds the place where the lines are short and do not cross. An ite
 link to it. The build stops when an item does not exist. The top of `quests/build.py` lists every kind of task and option.
 
 ```sh
-make book GAME=~/path/to/a/game/with/the/mods     # needs Pillow; block textures come from the mods of that game
+make book     # needs Pillow
 ```
 
 ## A picture

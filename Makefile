@@ -7,8 +7,6 @@ SHELL := bash
 .SUFFIXES:
 MAKEFLAGS += --warn-undefined-variables --no-builtin-rules --no-print-directory
 
-# A game folder with the mods: the book takes its block textures from there.
-GAME ?= $(HOME)/.local/share/PrismLauncher/instances/Sithcraft/minecraft
 VERSION := $(shell sed -n 's/^version = "\(.*\)"/\1/p' pack/pack.toml)
 LAST := $(shell git describe --tags --match 'v*' --abbrev=0 2>/dev/null || true)
 N ?=
@@ -21,8 +19,8 @@ help: ## Show this help
 
 ##@ Build
 .PHONY: book instance
-book: ## Write the quest book from quests/ (GAME=game folder)
-	python3 quests/build.py pack "$(GAME)"
+book: ## Write the quest book from quests/
+	python3 quests/build.py pack
 	cd pack && packwiz refresh
 
 instance: ## Write out/Sithcraft.zip, the file that players import
