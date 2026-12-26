@@ -10,7 +10,7 @@ import build
 
 HERE = Path(__file__).parent
 NAMES = json.loads((HERE / "data/items.json").read_text())
-DUMP = Path(__file__).parent.parent / "out/recipe_dump.json"  # from server_scripts/recipe_dump.js in pack/kubejs
+DUMP = Path(__file__).parent.parent / "out/recipe_dump.json"  # written by recipes/recipe_dump.js, see CONTRIBUTING.md
 
 
 def outputs(j):
