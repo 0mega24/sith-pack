@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.omega.sithcompanion.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "sithcompanion.refmap.json",
+  "mixins": [
+    "CapsMixin", "EnchHooksMixin", "EnchantTableMixin", "EntityMixin", "FallingBlockMixin", "JukeboxMixin", "LibraryMixin",
+    "LibraryShiftMixin", "PlayerMixin", "WorldDestroyerMixin"
+  ],
+  "client": ["LibraryScreenMixin"],
+  "injectors": {"defaultRequire": 1}
+}
