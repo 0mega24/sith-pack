@@ -201,7 +201,12 @@ public class CompanionTests {
 
     // ---- quests
 
-    private static void withQuest(GameTestHelper h, Consumer<Object[]> then) {
+    /** Two tests share one quest file, so each wants its own item. */
+    private static net.minecraft.world.item.Item wanted(dev.ftb.mods.ftblibrary.config.Tristate consumes) {
+        return consumes.isTrue() ? Items.APPLE : Items.BREAD;
+    }
+
+    private static void withQuest(GameTestHelper h, dev.ftb.mods.ftblibrary.config.Tristate consumes, Consumer<Object[]> then) {
         ServerQuestFile f = ServerQuestFile.INSTANCE;
         ServerPlayer p = player(h);
         var team = FTBTeamsAPI.api().getManager().getTeamForPlayerID(p.getUUID()).orElse(null);
@@ -215,8 +220,8 @@ public class CompanionTests {
         Quest q = new Quest(f.newID(), c);
         q.onCreated();
         ItemTask t = new ItemTask(f.newID(), q);
-        t.setStackAndCount(new ItemStack(Items.APPLE), 5);
-        t.setConsumeItems(dev.ftb.mods.ftblibrary.config.Tristate.TRUE);
+        t.setStackAndCount(new ItemStack(wanted(consumes)), 5);
+        t.setConsumeItems(consumes);
         t.onCreated();
         q.addReward(new ItemReward(f.newID(), q, new ItemStack(Items.EMERALD), 3));
         f.clearCachedData();
@@ -229,7 +234,17 @@ public class CompanionTests {
 
     @GameTest(template = "box")
     public static void mailboxHandsInAndPaysOnce(GameTestHelper h) {
-        withQuest(h, o -> {
+        mailbox(h, dev.ftb.mods.ftblibrary.config.Tristate.TRUE);
+    }
+
+    /** Most quests only look into the pockets. A pipe has none, so the mailbox takes the items. */
+    @GameTest(template = "box")
+    public static void mailboxHandsInForQuestsThatOnlyLook(GameTestHelper h) {
+        mailbox(h, dev.ftb.mods.ftblibrary.config.Tristate.FALSE);
+    }
+
+    private static void mailbox(GameTestHelper h, dev.ftb.mods.ftblibrary.config.Tristate consumes) {
+        withQuest(h, consumes, o -> {
             ServerPlayer p = (ServerPlayer) o[0];
             for (BlockPos b : new BlockPos[] {MID, MID.east()}) {
                 h.setBlock(b, Companion.MAILBOX.get());
@@ -237,8 +252,8 @@ public class CompanionTests {
             }
             IItemHandler a = h.getBlockEntity(MID).getCapability(ForgeCapabilities.ITEM_HANDLER).orElseThrow(IllegalStateException::new);
             check(h, a.insertItem(0, new ItemStack(Items.DIRT, 5), false).getCount() == 5, "refuses what no quest wants");
-            check(h, a.insertItem(0, new ItemStack(Items.APPLE, 8), true).getCount() == 3, "simulation: " + a.insertItem(0, new ItemStack(Items.APPLE, 8), true));
-            check(h, a.insertItem(0, new ItemStack(Items.APPLE, 8), false).getCount() == 3, "takes 5 of 8 apples");
+            check(h, a.insertItem(0, new ItemStack(wanted(consumes), 8), true).getCount() == 3, "simulation: " + a.insertItem(0, new ItemStack(wanted(consumes), 8), true));
+            check(h, a.insertItem(0, new ItemStack(wanted(consumes), 8), false).getCount() == 3, "takes 5 of 8 items");
             check(h, ((TeamData) o[1]).isCompleted((Quest) o[2]), "the quest is done");
             ((MailboxBlock.Tile) h.getBlockEntity(MID)).collect();
             ((MailboxBlock.Tile) h.getBlockEntity(MID.east())).collect();

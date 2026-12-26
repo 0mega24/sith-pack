@@ -202,11 +202,19 @@ public class MailboxBlock extends BaseEntityBlock {
             if (team == null || team.isLocked() || stack.isEmpty()) return stack;
             for (Task t : ServerQuestFile.INSTANCE.getAllTasks()) {
                 if (t instanceof ItemTask i && i.test(stack) && team.canStartTasks(t.getQuest()) && inOrder(team, t)) {
-                    stack = i.insert(team, stack, simulate);
+                    stack = take(team, i, stack, simulate);
                     if (stack.isEmpty()) return ItemStack.EMPTY;
                 }
             }
             return stack;
+        }
+
+        /** Like ItemTask.insert, which refuses every quest that only looks into the pockets of the player. */
+        private static ItemStack take(TeamData team, ItemTask t, ItemStack stack, boolean simulate) {
+            int n = (int) Math.min(stack.getCount(), t.getMaxProgress() - team.getProgress(t));
+            if (n <= 0) return stack;
+            if (!simulate) team.addProgress(t, n);
+            return stack.copyWithCount(stack.getCount() - n);
         }
 
         /** Some quests take their tasks only one after the other. */
