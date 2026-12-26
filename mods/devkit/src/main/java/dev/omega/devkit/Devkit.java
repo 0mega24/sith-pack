@@ -27,8 +27,11 @@ import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
+import java.time.DateTimeException;
+import java.time.LocalDate;
 import java.util.ArrayDeque;
 import java.util.List;
+import java.util.Optional;
 import java.util.Queue;
 
 /** The commands. A batch is a queue with one picture per tick, so the game stays usable. */
@@ -60,6 +63,8 @@ public class Devkit {
                     .then(Commands.argument("yaw", FloatArgumentType.floatArg()).then(Commands.argument("pitch", FloatArgumentType.floatArg())
                         .executes(Devkit::scene)))))))
             .then(Commands.literal("book").executes(c -> Book.shoot(JOBS)))
+            .then(Commands.literal("missing").executes(c -> Missing.list()))
+            .then(Commands.literal("day").then(Commands.argument("date", StringArgumentType.greedyString()).executes(Devkit::day)))
             .then(Commands.literal("cut").then(Commands.argument("name", StringArgumentType.word())
                 .then(Commands.argument("blocks", FloatArgumentType.floatArg(1)).executes(c -> {
                     Cutout.next("cut/" + StringArgumentType.getString(c, "name"), FloatArgumentType.getFloat(c, "blocks"));
@@ -143,6 +148,22 @@ public class Devkit {
         String name = StringArgumentType.getString(c, "name");
         JOBS.add(() -> Picture.scene("scenes/" + name, a, b, yaw, pitch));
         return 1;
+    }
+
+    /** Sith Companion dresses its chests as on this date, until tomorrow. */
+    private static int day(CommandContext<CommandSourceStack> c) {
+        try {
+            var season = Class.forName("dev.omega.sithcompanion.Season");
+            Object look = season.getMethod("of", LocalDate.class).invoke(null, LocalDate.parse(StringArgumentType.getString(c, "date")));
+            for (var entry : java.util.Map.of("read", LocalDate.now(), "look", Optional.ofNullable(look)).entrySet()) {
+                var field = season.getDeclaredField(entry.getKey());
+                field.setAccessible(true);
+                field.set(null, entry.getValue() instanceof Optional<?> o ? o.orElse(null) : entry.getValue());
+            }
+            return 1;
+        } catch (ReflectiveOperationException | DateTimeException e) {
+            return fail(c, e.toString());
+        }
     }
 
     private static int orbit(CommandContext<CommandSourceStack> c) {
