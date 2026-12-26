@@ -1,0 +1,876 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "octagon"
+	filename: "guns"
+	group: ""
+	icon: {
+		Count: 1
+		id: "tacz:gun_smith_table"
+		tag: {
+			BlockId: "tacz:gun_smith_table"
+		}
+	}
+	id: "79CAFAC0CDCB5651"
+	order_index: 3
+	quest_links: [
+		{
+			id: "22E142D5FDB138DE"
+			linked_quest: "54C5449C2481810B"
+			x: 10.2d
+			y: 2.55d
+		}
+		{
+			id: "02E97D1E9D314F28"
+			linked_quest: "05243CD8264AD601"
+			x: 11.9d
+			y: 2.55d
+		}
+	]
+	quests: [
+		{
+			description: ["Craft the Gun Smith Table from logs, iron and an iron block. All guns are built there from raw materials."]
+			id: "65E87680C2F7EE00"
+			rewards: [
+				{
+					id: "36BE77ADADECD7A5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "19E8EACD60BD76A6"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6388B5BBF4BB91F5"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5DEE8562BE7CE92A"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "tacz:gun_smith_table"
+					tag: {
+						BlockId: "tacz:gun_smith_table"
+					}
+				}
+				id: "421C1A75B95EC976"
+				item: "tacz:gun_smith_table"
+				type: "item"
+			}]
+			title: "Gunsmith Starter"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65E87680C2F7EE00"]
+			description: ["Start with a pistol or the short double barrel; they cost little iron. Check Controls for reload and fire mode keys."]
+			id: "4F863AD6A07C34FD"
+			rewards: [
+				{
+					id: "79CF5BEFB3C13581"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 20
+					id: "31050092025BDFC7"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "228E9137653D59CF"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3939074A9DACA576"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "01346105EE360AA1"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "tacz:modern_kinetic_gun"
+					tag: {
+						GunId: "tacz:glock_17"
+					}
+				}
+				id: "56C6EEE181890794"
+				item: "tacz:modern_kinetic_gun"
+				type: "item"
+			}]
+			title: "Pew Beginnings"
+			x: 1.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F863AD6A07C34FD"]
+			description: ["The Ammo Workbench recipe needs an ammo box. Each ammo type fits only its own guns, however hard you push."]
+			id: "69E9DD7DC82B499C"
+			rewards: [
+				{
+					id: "30348EFC3174C35A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 30
+					id: "34376D226ACBBA7C"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "0700115C6D0C5B7F"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6BD79542A4613A4F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6AE3D0F8E688B35D"
+					item: "tacz:ammo_box"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "tacz:workbench_a"
+						tag: {
+							BlockId: "tacz:ammo_workbench"
+						}
+					}
+					id: "2162E82D81FB0655"
+					item: "tacz:workbench_a"
+					type: "item"
+				}
+			]
+			title: "Bullet Bakery"
+			x: 3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69E9DD7DC82B499C"]
+			description: ["Make a stack of rounds for your gun; copper and gunpowder make most of them. An empty gun is just an awkward club."]
+			id: "5249B072CCAAEF14"
+			rewards: [
+				{
+					id: "22BBC40A4BFBD1F6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 32
+					id: "05EDDF6754B51BFE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "26DBEC324081954D"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5974368CDBE5A5BB"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 50L
+				icon: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:9mm"
+					}
+				}
+				id: "4C7C24B75CFC5D30"
+				item: "tacz:ammo"
+				type: "item"
+			}]
+			title: "Stock Up"
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F863AD6A07C34FD"]
+			description: ["A target shows your damage. Gunfire attracts monsters, so practice behind walls."]
+			id: "24F3C751DAEF88CA"
+			optional: true
+			rewards: [
+				{
+					id: "6FBB39948B75FAF1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 16
+					id: "4F71BF80303DABDF"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6EEA2C0BF927B835"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "244EC170CF7501EA"
+				item: "tacz:target"
+				type: "item"
+			}]
+			title: "Bullseye Practice"
+			x: 3.4d
+			y: -1.7d
+		}
+		{
+			dependencies: ["5249B072CCAAEF14"]
+			description: ["Clear a night's worth of zombies; headshots do extra damage. They were not using those heads."]
+			id: "062CF27446C4FD6C"
+			optional: true
+			rewards: [
+				{
+					id: "1AE11D935EDE5A7F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 16
+					id: "10EE713BA9BA9382"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "606EA4E91AE3F86F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					Count: 1
+					id: "draconicevolution:mob_soul"
+					tag: {
+						EntityName: "minecraft:zombie"
+					}
+				}
+				id: "6DD9C479C94D3AEC"
+				type: "kill"
+				value: 20L
+			}]
+			title: "Zombie Cleanup"
+			x: 5.1d
+			y: -1.7d
+		}
+		{
+			dependencies: ["5249B072CCAAEF14"]
+			description: ["The Attachment Workbench builds sights, grips, magazines and silencers."]
+			id: "73613767AE3C2185"
+			rewards: [
+				{
+					id: "61A1EAA250408C7F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 16
+					id: "0DE1E13865E083C1"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "50BBBA2F8172BEF5"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5ECB91E848B3C27F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "tacz:workbench_c"
+					tag: {
+						BlockId: "tacz:attachment_workbench"
+					}
+				}
+				id: "765C35CD1C7CBD62"
+				item: "tacz:workbench_c"
+				type: "item"
+			}]
+			title: "Bolt-On Shop"
+			x: 6.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73613767AE3C2185"]
+			description: ["Fit an attachment in the gun's refit screen. A silencer makes you much harder to hear, and your neighbors approve."]
+			id: "004C23FCC2D1BC75"
+			rewards: [
+				{
+					id: "2AB345DB3E7CC595"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "01BE0490B6186D06"
+					table_id: 2689721626760205418L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "46EECB70F44A347E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "5BE741E395FF586E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "tacz:attachment"
+					tag: {
+						AttachmentId: "tacz:grip_vertical_ranger"
+					}
+				}
+				id: "1623DAC26FEE29F3"
+				item: "tacz:attachment"
+				type: "item"
+			}]
+			title: "Custom Job"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5249B072CCAAEF14"]
+			description: ["Ammo Storage is a block that holds your spare rounds. Like a snack drawer, but louder."]
+			id: "631BA33FC528575F"
+			optional: true
+			rewards: [
+				{
+					id: "47946D3BA993E79E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 48
+					id: "39A3CD039568E8CE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7E923D02BC571C65"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "0C1024B4B9215C88"
+				item: "tacz:ammo_storage"
+				type: "item"
+			}]
+			title: "Ammo Pantry"
+			x: 6.8d
+			y: -1.7d
+		}
+		{
+			dependencies: ["004C23FCC2D1BC75"]
+			description: ["Hang your collection on a pegboard. Guests will have questions."]
+			id: "5AEFC3CEB053525B"
+			optional: true
+			rewards: [
+				{
+					id: "31D795C05BD18203"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "201F9C92D5037871"
+					item: "minecraft:item_frame"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1B87E8CDD2051CB8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "0644C11926C8A044"
+				item: "tacz:gun_pegboard"
+				type: "item"
+			}]
+			title: "Trophy Wall"
+			x: 8.5d
+			y: -1.7d
+		}
+		{
+			dependencies: ["004C23FCC2D1BC75"]
+			description: ["Take on a Ravager with a rifle or a shotgun. It will not wait politely."]
+			id: "2385AF0B3D549736"
+			optional: true
+			rewards: [
+				{
+					id: "15A7D499A75C2CAA"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 32
+					id: "347493A48703ADC2"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2A5D68A6853AC8A6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3133E8033F8C1FA3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ravager"
+				icon: {
+					Count: 1
+					id: "draconicevolution:mob_soul"
+					tag: {
+						EntityName: "minecraft:ravager"
+					}
+				}
+				id: "05D1EDB417162C7F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Big Bore"
+			x: 10.2d
+			y: -1.7d
+		}
+		{
+			dependencies: ["004C23FCC2D1BC75"]
+			description: ["Once you have an ME network, this terminal encodes gun, ammo and attachment recipes into patterns."]
+			id: "222C58BB037AAE3C"
+			rewards: [
+				{
+					id: "279283357A95F407"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 16
+					id: "16E4CA0899FB94DA"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "07A69E372328DBB6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "4CCEA16F3F777C92"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "492663629BDF7ABF"
+				item: "appliedtacz:tacz_pattern_encoding_terminal"
+				type: "item"
+			}]
+			title: "Gun Blueprints"
+			x: 10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["222C58BB037AAE3C"]
+			description: ["The ME Gun Smith Table takes materials from your network. Chest rummaging is cancelled."]
+			id: "20FE048627E5EF9F"
+			rewards: [
+				{
+					id: "3B83E73718EC4A30"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 8
+					id: "1472878333FABDC9"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "78C8A056E693237B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "7D3E41386EF28D4A"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "120FF2A37F442A2C"
+				item: "appliedtacz:gun_smith_table"
+				type: "item"
+			}]
+			title: "Networked Gunsmith"
+			x: 11.9d
+			y: -1.7d
+		}
+		{
+			dependencies: ["222C58BB037AAE3C"]
+			description: ["Give the Gun Assembler patterns and a channel. Your network can now craft guns on request."]
+			id: "2B54793250FB91EE"
+			rewards: [
+				{
+					id: "7B8FC6CA10BFAB4C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "2370EE228232EAA3"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "39EA59F6A55BF8C6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "56FBC71B9AF1C5A3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0767A2CCAFB425A4"
+				item: "appliedtacz:tacz_assembler_gun"
+				type: "item"
+			}]
+			title: "Gun Factory"
+			x: 11.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B54793250FB91EE"]
+			description: ["The Ammo Assembler autocrafts ammo. Keep copper and gunpowder stocked in the network."]
+			id: "6ED4BDB7233A323E"
+			rewards: [
+				{
+					id: "1D140597F0241F5F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 32
+					id: "2D1109EB596C642D"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "0DC9273618C9CCCD"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "31F91097323176E7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "7FF7C777D24E9EC3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "18FF5E7DB12C600E"
+				item: "appliedtacz:tacz_assembler_ammo"
+				type: "item"
+			}]
+			title: "Bullet Printer"
+			x: 13.6d
+			y: -1.7d
+		}
+		{
+			dependencies: ["2B54793250FB91EE"]
+			description: ["The Attachment Assembler autocrafts sights and grips. Same idea, smaller parts."]
+			id: "1279FE306223A07B"
+			rewards: [
+				{
+					id: "03CBA1736FDFA147"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "2DAD949B5E7B8B1D"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "53208E927DE5756F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "4FE1F80DB9A8275C"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "732FC06BBAEEBCE9"
+				item: "appliedtacz:tacz_assembler_attachment"
+				type: "item"
+			}]
+			title: "Accessory Factory"
+			x: 13.6d
+			y: 1.7d
+		}
+		{
+			dependencies: ["2B54793250FB91EE"]
+			description: ["Craft eight gun assemblers around a calculation processor. Subtlety has left the building."]
+			id: "228442D10A69F767"
+			optional: true
+			rewards: [
+				{
+					id: "4C9AF7FA6EF07B15"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "4B66C8F07F2C413A"
+					table_id: 5022767072614568282L
+					type: "choice"
+				}
+				{
+					count: 15
+					id: "3161C061F76A07AC"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "46D5416A7B602B0F"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "539C4FD3D1C17DB8"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "24F2EB302367CE32"
+				item: "appliedtacz:extended_tacz_assembler_gun"
+				type: "item"
+			}]
+			title: "Bigger Gun Factory"
+			x: 15.299999999999999d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ED4BDB7233A323E"]
+			description: ["Craft eight ammo assemblers around a calculation processor."]
+			id: "52F654581F8C6B8C"
+			optional: true
+			rewards: [
+				{
+					id: "29EDC6281CAFE6DF"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 64
+					id: "2CBA6C5467E4F675"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "35F0A12B169BAA5D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6843DB4F0E50D4B4"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "1A28514F79E9B835"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "687F131EBEA10C88"
+				item: "appliedtacz:extended_tacz_assembler_ammo"
+				type: "item"
+			}]
+			title: "Bigger Bullet Printer"
+			x: 15.299999999999999d
+			y: -1.7d
+		}
+		{
+			dependencies: ["1279FE306223A07B"]
+			description: ["Craft eight attachment assemblers around a calculation processor."]
+			id: "7DF944132E6FB860"
+			optional: true
+			rewards: [
+				{
+					id: "545B08C3ADE68206"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 8
+					id: "1D671E968F8260D7"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "0E1FCDC6E9CC315F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0AC681572553ED7C"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "66E791FF7F4A074F"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "176B9ABC531EA340"
+				item: "appliedtacz:extended_tacz_assembler_attachment"
+				type: "item"
+			}]
+			title: "Bigger Accessory Factory"
+			x: 15.299999999999999d
+			y: 1.7d
+		}
+		{
+			dependencies: ["6ED4BDB7233A323E"]
+			description: ["The Wireless Ammo Box feeds your gun straight from the ME network. Start with a diamond ammo box."]
+			id: "78DD2E37D649C513"
+			rewards: [
+				{
+					id: "316B3AF17B95241D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "7CD33C54E51C41F2"
+					table_id: 5022767072614568282L
+					type: "choice"
+				}
+				{
+					count: 20
+					id: "0D2123B925616CF1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7A9678300DD80C1E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "644D3ED74CC68B55"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "5A95AAF7F1AB3166"
+				item: "applied_ammo_box:ammo_box"
+				type: "item"
+			}]
+			title: "Cable-Free Ammo"
+			x: 17.0d
+			y: 0.0d
+		}
+	]
+	title: "Lock and Load"
+}

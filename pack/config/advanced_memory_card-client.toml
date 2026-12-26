@@ -1,0 +1,138 @@
+
+#Advanced Memory Card - 客户端配置
+[client]
+
+	#高亮行为设置
+	[client.highlight]
+		#高亮 P2P 设备时是否自动转头面向该设备
+		rotateHeadOnHighlight = true
+		#P2P 设备高亮渲染的持续时间（秒），默认 5
+		#Range: 1 ~ 60
+		p2pHighlightDurationSec = 5
+
+	#P2P 树控件布局设置
+	[client.treeLayout]
+		#每级缩进像素
+		#Range: 0 ~ 40
+		indentWidth = 10
+		#每行高度（像素）
+		#Range: 10 ~ 32
+		rowHeight = 14
+		#频道剩余数低于此值显示黄色警告
+		#Range: 0 ~ 128
+		channelWarningThreshold = 8
+		#P2P 设备名称最大显示长度（超出截断）
+		#Range: 4 ~ 64
+		nameMaxLength = 14
+
+	#GUI 语义色（ARGB）。默认值已在 SINK #ADB0C4 / CARD #CBCCD4 上验证对比度 >= 4.5:1
+	[client.palette]
+		#主文本（名称、取值）
+		#Range: > -2147483648
+		textPrimary = -15328993
+		#次要文本（频段、计数、表头）
+		#Range: > -2147483648
+		textSecondary = -12893870
+		#辅助文本（属性标签、占位提示）
+		#Range: > -2147483648
+		textTertiary = -11906459
+		#强调色（主按钮底、当前可编辑字段）
+		#Range: > -2147483648
+		accent = -14990205
+		#强调色上的文字
+		#Range: > -2147483648
+		accentText = -1
+		#选中行底色
+		#Range: > -2147483648
+		rowSelected = -13742202
+		#悬停行底色
+		#Range: > -2147483648
+		rowHover = -4275244
+		#输入框 / 槽位底色
+		#Range: > -2147483648
+		surface = -2235926
+		#输入框 / 槽位悬停底色
+		#Range: > -2147483648
+		surfaceHover = -1512462
+		#分隔线 / 细描边
+		#Range: > -2147483648
+		divider = -7564378
+		#状态：连通
+		#Range: > -2147483648
+		statusOk = -16233188
+		#状态：降级 / 未连通
+		#Range: > -2147483648
+		statusWarn = -10733568
+		#状态：异常 / 破坏性操作
+		#Range: > -2147483648
+		statusDanger = -8777969
+		#chip 底色：正常
+		#Range: > -2147483648
+		chipOkBg = -2692902
+		#chip 底色：强调
+		#Range: > -2147483648
+		chipAccentBg = -2760462
+		#chip 底色：警告
+		#Range: > -2147483648
+		chipWarnBg = -1187124
+		#chip 底色：危险
+		#Range: > -2147483648
+		chipDangerBg = -860964
+		#浮层底色（频段下拉）
+		#Range: > -2147483648
+		overlayBg = -1577997
+		#浮层描边
+		#Range: > -2147483648
+		overlayBorder = -10590600
+		#浮层投影（含透明度）
+		#Range: > -2147483648
+		overlayShadow = 1073741824
+
+	#复制模式选择框颜色 (RGB)
+	[client.copyColors]
+		#起始位置方块渲染颜色
+		#Range: 0 ~ 16777215
+		startPos = 16711680
+		#结束位置方块渲染颜色
+		#Range: 0 ~ 16777215
+		endPos = 16776960
+		#目标位置方块渲染颜色
+		#Range: 0 ~ 16777215
+		targetedPos = 65280
+		#超过体积限制时渲染颜色
+		#Range: 0 ~ 16777215
+		overLimit = 16711680
+
+		#选择框状态颜色
+		[client.copyColors.selection]
+			#准备粘贴状态颜色
+			#Range: 0 ~ 16777215
+			ready = 65280
+			#选择第一个点状态颜色
+			#Range: 0 ~ 16777215
+			first = 16711680
+			#选择第二个点状态颜色
+			#Range: 0 ~ 16777215
+			second = 16777215
+
+	#P2P 高亮渲染颜色 (RGB)
+	[client.highlightColors]
+		#自身 P2P 渲染颜色
+		#Range: 0 ~ 16777215
+		self = 16711680
+		#输入端 P2P 渲染颜色
+		#Range: 0 ~ 16777215
+		input = 65280
+		#输出端 P2P 渲染颜色
+		#Range: 0 ~ 16777215
+		output = 255
+
+	#物品颜色设置 (RGB)
+	[client.itemColors]
+		#物品主颜色
+		#Range: 0 ~ 16777215
+		color = 16711680
+		#物品着色颜色
+		#Range: 0 ~ 16777215
+		tintColor = 16777215
+

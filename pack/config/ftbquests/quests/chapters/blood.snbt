@@ -1,0 +1,1457 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "blood"
+	group: ""
+	icon: "bloodmagic:altar"
+	id: "65A1FEEBF965524D"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["The Sacrificial Dagger hurts you to fill the altar, so keep your health up. Bandages not included."]
+			id: "406344DD2A141259"
+			rewards: [
+				{
+					id: "2CA41A54792FBE68"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 16
+					id: "6738867F1DB010A0"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "345CF8B015151B71"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0AC57EB553B2DEC6"
+				item: "bloodmagic:sacrificialdagger"
+				type: "item"
+			}]
+			title: "Small Sacrifice"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["406344DD2A141259"]
+			description: ["Stand next to the Blood Altar and use the dagger. Put an item in it to turn Life Essence into magic."]
+			id: "665EE6E99C9EB33A"
+			rewards: [
+				{
+					id: "42209DAC8E19880D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "35C566C520CFAB54"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "04E6BED0D52D7B83"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1B9034FE3D56650C"
+				item: "bloodmagic:altar"
+				type: "item"
+			}]
+			title: "Altar of Ouch"
+			x: 1.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["665EE6E99C9EB33A"]
+			description: ["Put a diamond in the altar for a Weak Blood Orb. Bind it to yourself and put it back to fill your Soul Network."]
+			id: "166F5B65E3697692"
+			rewards: [
+				{
+					id: "0886D51936FE92E1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 16
+					id: "049944B6417740AF"
+					item: "minecraft:stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "53B11827E9FE6570"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "27D5832146B211B4"
+				item: "bloodmagic:weakbloodorb"
+				type: "item"
+			}]
+			title: "Orb Weaver"
+			x: 3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["166F5B65E3697692"]
+			description: ["Put stone in the altar for Blank Slates, which are in almost every recipe."]
+			id: "63B8FA39E2F44471"
+			rewards: [
+				{
+					id: "2621E153932D3DFE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 32
+					id: "280EB99CBBDD976F"
+					item: "minecraft:stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0EA3333EDB4C6108"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "5BCABE1893ABF238"
+				item: "bloodmagic:blankslate"
+				type: "item"
+			}]
+			title: "Clean Slate"
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["63B8FA39E2F44471"]
+			description: ["Put 8 runes around the block under the altar. Blank Runes count, and upgrade runes add bonuses."]
+			id: "78FB811D98868902"
+			rewards: [
+				{
+					id: "00BBBC3DE58AB560"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "2B2A68D3830B3BF5"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "057B0AB8FA4C4921"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "208BCB1E861B0B56"
+				item: "bloodmagic:blankrune"
+				type: "item"
+			}]
+			title: "Eight More Runes"
+			x: 6.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78FB811D98868902"]
+			description: ["Put a redstone block in a tier 2 altar. A better orb unlocks better recipes, and a smugger look."]
+			id: "1BFE9730DD3AA71B"
+			rewards: [
+				{
+					id: "1648352BBB9F33ED"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "06467D91B7EC006A"
+					table_id: 8250901823420374548L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "0D22F31ED6AF61BF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "1FEA283054F23DC5"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "22F18537FF383F64"
+				item: "bloodmagic:apprenticebloodorb"
+				type: "item"
+			}]
+			title: "Apprentice Orb"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BFE9730DD3AA71B"]
+			description: ["Put a Blank Slate in a tier 2 altar. Better runes and ritual stones need the result."]
+			id: "44E3A3C70EA76157"
+			rewards: [
+				{
+					id: "5F153C66901EA410"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 4
+					id: "075D11DE1FF15256"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "079EE236B06B3E3D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "768BE87E753B908F"
+				item: "bloodmagic:reinforcedslate"
+				type: "item"
+			}]
+			title: "Reinforced Resolve"
+			x: 10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44E3A3C70EA76157"]
+			description: ["Add a ring of 20 more runes one layer down, with four corner pillars capped in glowstone. Interior design, but ominous."]
+			id: "082992E6908C1F1C"
+			rewards: [
+				{
+					id: "66CFD2EFB03E40EC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 2
+					id: "278493A47E638EB9"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1C66D1A71E98DB18"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "5F3B5A3484DBE440"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					count: 20L
+					id: "4F95A099FC907AAA"
+					item: "bloodmagic:blankrune"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "170AB203E712200B"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+			]
+			title: "Altared State"
+			x: 11.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["082992E6908C1F1C"]
+			description: ["Put a gold block in a tier 3 altar. Rabbit and hat sold separately."]
+			id: "796B91F7D48F51A1"
+			rewards: [
+				{
+					id: "121A12BE704F624C"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "73F118E3523B63C4"
+					table_id: 6876381952005009654L
+					type: "choice"
+				}
+				{
+					count: 9
+					id: "60F9BC0763BDFF6A"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3CFBEB1E0AFA9D11"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6963C1A975742333"
+				item: "bloodmagic:magicianbloodorb"
+				type: "item"
+			}]
+			title: "Magician Orb"
+			x: 13.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["796B91F7D48F51A1"]
+			description: ["Put a Reinforced Slate in the tier 3 altar for an Imbued Slate. The reaction chamber and better runes need it."]
+			id: "296406B6716CFB69"
+			rewards: [
+				{
+					id: "38E54809A08CEE0C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "1582078F8A8AED64"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "75B83AAA036F2A37"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "18761B0F9E4B25A0"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "17C48DCF54A0E2A5"
+				item: "bloodmagic:infusedslate"
+				type: "item"
+			}]
+			title: "Soak the Slate"
+			x: 15.299999999999999d
+			y: 0.0d
+		}
+		{
+			dependencies: ["296406B6716CFB69"]
+			description: ["The Alchemical Reaction Chamber triples ore blocks with cutting fluid, with less from raw ore. With a Sanguine Reverter it also makes blood shards."]
+			id: "3B25DD13BCB4D5A7"
+			rewards: [
+				{
+					id: "337DFEA9D3FCC392"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "596472573E31FE07"
+					item: {
+						Count: 1
+						id: "bloodmagic:sanguinereverter"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "352AFB6B82A4EFF7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "61095AB911B68AC4"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "03B486B7AC679429"
+				item: "bloodmagic:alchemicalreactionchamber"
+				type: "item"
+			}]
+			title: "Ore Blender"
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3B25DD13BCB4D5A7"
+				"57EA389FDD07D8DF"
+			]
+			description: ["Perform the Edge of the Hidden Realm ritual and use the pillar. Come prepared, because the locals are not friendly."]
+			hide_until_deps_complete: true
+			id: "7FB0098F79D9B0A0"
+			rewards: [
+				{
+					id: "6D18B27485958B38"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 8
+					id: "084C5FE6586D7EBF"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "43D2F818AF2E2863"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4A0E820E0CDF9941"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "486DD592438A6A42"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "bloodmagic:dungeon"
+				id: "26A7204F97208922"
+				type: "dimension"
+			}]
+			title: "Demon Vacation"
+			x: 18.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7FB0098F79D9B0A0"]
+			description: ["Hydrate Tau from the realm with Life Essence in the chamber to get Saturated Tau. Run that with the Sanguine Reverter for a chance at a shard."]
+			id: "6984831B428806B3"
+			rewards: [
+				{
+					id: "07CECDDC4162E436"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 2
+					id: "3162B4D674DFE350"
+					item: "bloodmagic:demonslate"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "7745277181F44117"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "02EA7114FF5DD5B9"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "43F8348C75F0A5FE"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "770DBB027799B588"
+				item: "bloodmagic:weakbloodshard"
+				type: "item"
+			}]
+			title: "Shard Work"
+			x: 20.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6984831B428806B3"]
+			description: ["Put a Weak Blood Shard in a tier 4 altar, which adds 28 more runes and tall pillars capped with Large Bloodstone Brick. Your architect would like a raise."]
+			id: "6FC8D9587EB62933"
+			rewards: [
+				{
+					id: "598A93A9945C8B80"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "2A4E9EF2CB595219"
+					table_id: 5810119079173807177L
+					type: "choice"
+				}
+				{
+					count: 20
+					id: "04D218B3E1512375"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5E826CD868025FE2"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6F3EB63A132909D0"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "4C3C5F1EE863F9FC"
+				item: "bloodmagic:masterbloodorb"
+				type: "item"
+			}]
+			title: "Master Orb"
+			x: 22.099999999999998d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78FB811D98868902"]
+			description: ["Swap side Blank Runes in the ring for Speed Runes to craft faster. The corners give no bonus until tier 3."]
+			id: "3D75525CFFFCB4BC"
+			optional: true
+			rewards: [
+				{
+					id: "08C61EBBBDA16679"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "0B0B7C443A955812"
+					item: "bloodmagic:blankrune"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "007018BBD29BCE2F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				count: 2L
+				id: "2FB59BD3F0ECF867"
+				item: "bloodmagic:speedrune"
+				type: "item"
+			}]
+			title: "Need for Speed"
+			x: 8.5d
+			y: -1.7d
+		}
+		{
+			dependencies: ["1BFE9730DD3AA71B"]
+			description: ["The Dagger of Sacrifice kills mobs within 2 blocks of the altar and takes their blood instead of yours. Volunteers are not asked."]
+			id: "1BB4012F882CE8B5"
+			rewards: [
+				{
+					id: "61D72DFBD5EC2DC6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "03EE4636A2534CCE"
+					item: "bloodmagic:blankrune"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0CA0F44F064B86DA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "75017E35CE9BDF6E"
+				item: "bloodmagic:daggerofsacrifice"
+				type: "item"
+			}]
+			title: "Volunteer Someone Else"
+			x: 10.2d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"1BB4012F882CE8B5"
+				"296406B6716CFB69"
+			]
+			description: ["The Virtual Sacrificer from Sanguine Networks turns a mob data model and power into Life Essence. Sneak right-click the altar, then the machine, with the Wrench."]
+			id: "72F74A3AA1CA9340"
+			rewards: [
+				{
+					id: "02F835BFCDCF42FD"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "32BF595544D967DC"
+					item: "hostilenetworks:blank_data_model"
+					type: "item"
+				}
+				{
+					count: 7
+					id: "01719A33A5B63F23"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "76E838F5835C6742"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0F3A2E78891EFFCD"
+					item: "sanguine_networks:virtual_sacrificer"
+					type: "item"
+				}
+				{
+					id: "6D3A8E1631CF2BAE"
+					item: "sanguine_networks:wrench"
+					type: "item"
+				}
+			]
+			title: "Virtual Bloodbath"
+			x: 17.0d
+			y: -1.7d
+		}
+		{
+			dependencies: ["78FB811D98868902"]
+			description: ["Stand near the Incense Altar for much bigger gains from your dagger. A glowing dagger, held then released, takes 90% of your health at once."]
+			id: "61A635DF0BCFBF8E"
+			optional: true
+			rewards: [
+				{
+					id: "4A3241C188B201AD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "6F8BD516F2F49B60"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2AD791A3E3F4C198"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "133F629D9067DF4C"
+				item: "bloodmagic:incensealtar"
+				type: "item"
+			}]
+			title: "Calm Before Cuts"
+			x: 8.5d
+			y: 1.7d
+		}
+		{
+			dependencies: ["1BFE9730DD3AA71B"]
+			description: ["The Alchemy Table crafts with the LP of the orb inside it, including reagents and Arcane Ashes."]
+			id: "5724F4BA53D124B8"
+			rewards: [
+				{
+					id: "6715FE2A6925DB2E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 16
+					id: "1E04767BB366B697"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "60E9F1A005E97F15"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B003E8863A784F1"
+					item: "bloodmagic:alchemytable"
+					type: "item"
+				}
+				{
+					id: "22694E5A792DD4D4"
+					item: {
+						Count: 1
+						id: "bloodmagic:arcaneashes"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ash and Dash"
+			x: 10.2d
+			y: 1.7d
+		}
+		{
+			dependencies: ["5724F4BA53D124B8"]
+			description: ["Draw an array with Arcane Ashes, add redstone, then a Blank Slate. The Divination Sigil reads the altar, no lab coat needed."]
+			id: "67C10EED86AB5A76"
+			rewards: [
+				{
+					id: "5D745F5F092F517F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 4
+					id: "6361B8BF349BA8D6"
+					item: "bloodmagic:blankslate"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "53DFAC80613421E4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7F57303124CD1643"
+				item: "bloodmagic:divinationsigil"
+				type: "item"
+			}]
+			title: "Blood Test"
+			x: 11.9d
+			y: 1.7d
+		}
+		{
+			dependencies: ["67C10EED86AB5A76"]
+			description: ["The Water and Lava Sigils place liquids using your Soul Network. Aim the lava one with care."]
+			id: "5B19BAD316FDED62"
+			optional: true
+			rewards: [
+				{
+					id: "2B218C603B7FCDC3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "2FF7CBB02DF9E9A9"
+					item: "bloodmagic:reinforcedslate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3A6A00C3F834FB4C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [
+				{
+					id: "2C7D9A14D9777F16"
+					item: "bloodmagic:watersigil"
+					type: "item"
+				}
+				{
+					id: "3D402ED336158558"
+					item: "bloodmagic:lavasigil"
+					type: "item"
+				}
+			]
+			title: "Tap Water"
+			x: 13.6d
+			y: 1.7d
+		}
+		{
+			dependencies: ["5B19BAD316FDED62"]
+			description: ["The Air Sigil launches you where you look and costs LP. It does not soften the landing."]
+			id: "13F3200A8C19A954"
+			optional: true
+			rewards: [
+				{
+					id: "0B3C324AC45016A5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3E6D5C710971A03B"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5521147C5AC23EFF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "2734BC24D49348A2"
+				item: "bloodmagic:airsigil"
+				type: "item"
+			}]
+			title: "Frequent Flyer"
+			x: 15.299999999999999d
+			y: 1.7d
+		}
+		{
+			dependencies: ["166F5B65E3697692"]
+			description: ["Throw a Soul Snare at a hostile mob, then kill it for Demon Will. Rude, but effective."]
+			id: "1877ACF5DEA4CB63"
+			rewards: [
+				{
+					id: "2DA48493D9D43599"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "04A397AFA14EB378"
+					item: "bloodmagic:soulsnare"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1066687632A02775"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "22B3A0CB6CDC0E8D"
+					item: "bloodmagic:soulsnare"
+					type: "item"
+				}
+				{
+					id: "37C11F863F23D3F0"
+					item: "bloodmagic:basemonstersoul"
+					type: "item"
+				}
+			]
+			title: "It's a Snare"
+			x: 5.1d
+			y: 3.4d
+		}
+		{
+			dependencies: ["1877ACF5DEA4CB63"]
+			description: ["The Hellfire Forge crafts with Demon Will, including gems, sentient tools and the crystal machines."]
+			id: "5DE6AF90AD7EA390"
+			rewards: [
+				{
+					id: "0ABB4ED1A8CDE261"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "667410A773702115"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "52997E946CE6307B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5525DE39C7A0D08B"
+				item: "bloodmagic:soulforge"
+				type: "item"
+			}]
+			title: "Demon Workshop"
+			x: 6.8d
+			y: 3.4d
+		}
+		{
+			dependencies: ["5DE6AF90AD7EA390"]
+			description: ["The Tartaric Gem stores Demon Will. Dropped Will near you goes into it."]
+			id: "43B266CE5C796F44"
+			rewards: [
+				{
+					id: "7287ECBDDE74261B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0650A40A21C538B3"
+					item: {
+						Count: 1
+						id: "minecraft:iron_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "481DAE1ECE4EBF22"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "507355419A080FD3"
+				item: "bloodmagic:soulgempetty"
+				type: "item"
+			}]
+			title: "Will Power"
+			x: 8.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["43B266CE5C796F44"]
+			description: ["The Sentient Sword collects Will from hostile mobs it kills and grows stronger with the Will you carry. It is very motivated."]
+			id: "784E6E7A67AE216E"
+			rewards: [
+				{
+					id: "4C8A55F04B58B213"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4BBDAD8F1B445576"
+					item: "bloodmagic:soulgemlesser"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2F6B3EB698E13916"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "66F1E757CA21F52D"
+				item: {
+					Count: 1
+					id: "bloodmagic:soulsword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Sword with Feelings"
+			x: 10.2d
+			y: 3.4d
+		}
+		{
+			dependencies: ["784E6E7A67AE216E"]
+			description: ["The Demon Crucible burns Will into the chunk, and the Crystallizer grows crystals from it."]
+			id: "3BE5B5D8167BF496"
+			rewards: [
+				{
+					id: "104FD48EDF9BAC5B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 8
+					id: "6760C530F3AADDC4"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5C38A82612EB1DD6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "68B8AACD234A3974"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "180EAB1FB4F82EA7"
+					item: "bloodmagic:demoncrucible"
+					type: "item"
+				}
+				{
+					id: "2110337B276E8896"
+					item: "bloodmagic:demoncrystallizer"
+					type: "item"
+				}
+			]
+			title: "Crystal Clear"
+			x: 11.9d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"3BE5B5D8167BF496"
+				"296406B6716CFB69"
+			]
+			description: ["Link input and output nodes to a Master Routing Node to move items through the air. Postage is free."]
+			id: "40F5814442FF1226"
+			optional: true
+			rewards: [
+				{
+					id: "5EA88351B5CDFD42"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "62D36D85436B65DE"
+					item: "bloodmagic:outputroutingnode"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "011088B5A5F09366"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "61119DA4098260C5"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [
+				{
+					id: "5E0D6A4172CF1233"
+					item: "bloodmagic:masterroutingnode"
+					type: "item"
+				}
+				{
+					id: "2B7115D6806E985E"
+					item: "bloodmagic:inputroutingnode"
+					type: "item"
+				}
+			]
+			title: "Air Mail"
+			x: 17.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["296406B6716CFB69"]
+			description: ["Place a Master Ritual Stone with ritual stones around it, then activate it with a bound Activation Crystal. The Diviner shows the shape."]
+			id: "57EA389FDD07D8DF"
+			rewards: [
+				{
+					id: "6F1ABC0E686B2306"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "5BA020875E9CFA70"
+					item: "bloodmagic:ritualdiviner"
+					type: "item"
+				}
+				{
+					count: 9
+					id: "2B84BD6B94FCA7C2"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "02C1BDF45006A6C0"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0B9121E413EF5D7C"
+					item: "bloodmagic:masterritualstone"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "32BAB86D590EF6F4"
+					item: "bloodmagic:ritualstone"
+					type: "item"
+				}
+				{
+					id: "68CA2634A910E048"
+					item: "bloodmagic:activationcrystalweak"
+					type: "item"
+				}
+			]
+			title: "Circle Time"
+			x: 17.0d
+			y: 1.7d
+		}
+		{
+			description: ["Mine Dark Ore underground for EvilCraft's Dark Gems. It likes the same depths as redstone."]
+			id: "4B107504D4ED39BD"
+			rewards: [
+				{
+					id: "05FFD1556143F6D1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "30DFC2E609A1BEAA"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "68FE2B2E940851B1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "7D516FFC83397502"
+				item: "evilcraft:dark_gem"
+				type: "item"
+			}]
+			title: "Dark Dig"
+			x: 0.0d
+			y: 6.8d
+		}
+		{
+			dependencies: ["4B107504D4ED39BD"]
+			description: ["Keep the Blood Extractor in your inventory, and it fills with blood when you kill mobs. Do not spill it on the carpet."]
+			id: "72439433E40259F4"
+			rewards: [
+				{
+					id: "6C4C8711845CA705"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 16
+					id: "1F18A63C634C30DD"
+					item: "evilcraft:dark_spike"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4BD1E132C996CF1D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0402119F9C31A4E8"
+				item: "evilcraft:blood_extractor"
+				type: "item"
+			}]
+			title: "Blood Collector"
+			x: 1.7d
+			y: 6.8d
+		}
+		{
+			dependencies: ["72439433E40259F4"]
+			description: ["The Blood Infuser uses blood to craft, and its core needs shards. Break Hardened Blood with flint and steel to get them."]
+			id: "07C2A5505155B799"
+			rewards: [
+				{
+					id: "588829D53A218A45"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "634D7C28D4DE2739"
+					item: "evilcraft:dark_power_gem"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "403ECF611C3AB141"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1C9E19A94ADC6B6B"
+				item: "evilcraft:blood_infuser"
+				type: "item"
+			}]
+			title: "Infusion Confusion"
+			x: 3.4d
+			y: 6.8d
+		}
+		{
+			dependencies: ["07C2A5505155B799"]
+			description: ["The Broom needs crushed gems, so mine Dark Ore with Fortune. Keep it fed with blood, or your witch cruise slows to a crawl."]
+			id: "1BE7FD75592D4A4E"
+			rewards: [
+				{
+					id: "333B6E78ED6DADC5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "185D3016F5CBC1C5"
+					item: "evilcraft:blood_orb_empty"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "04B590041AD8B0EA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "6B82D9AE385F7AF8"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2A3B8BE4733D3775"
+				item: "evilcraft:broom"
+				type: "item"
+			}]
+			title: "Witch Way Up"
+			x: 6.8d
+			y: 6.8d
+		}
+		{
+			dependencies: ["07C2A5505155B799"]
+			description: ["Infuse a dead bush with blood to grow an Undead Tree. Its wood makes Dark Sticks."]
+			id: "5987755326A5DD25"
+			optional: true
+			rewards: [
+				{
+					id: "36D4D2A6565DD9B9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "41E1F2EAB76A29FF"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "357E2838F0502A28"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [
+				{
+					id: "033325C336A3715E"
+					item: "evilcraft:undead_sapling"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5C1D18C2E3045C5B"
+					item: "evilcraft:dark_stick"
+					type: "item"
+				}
+			]
+			title: "Dead Wood"
+			x: 5.1d
+			y: 8.5d
+		}
+		{
+			dependencies: ["07C2A5505155B799"]
+			description: ["Throw an empty Weather Container into the core of a Dark Temple to bottle the weather. Finally, rain in a jar."]
+			id: "64F538010C159930"
+			optional: true
+			rewards: [
+				{
+					id: "15053B595D4F1A10"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "554A1B34C8D344B3"
+					item: "evilcraft:weather_container"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "594D45E4F06169AA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "68C060755AC47F8E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "50A27FACE562FDE7"
+				structure: "evilcraft:dark_temple"
+				type: "structure"
+			}]
+			title: "Weather Bottling"
+			x: 5.1d
+			y: 5.1d
+		}
+		{
+			dependencies: ["07C2A5505155B799"]
+			description: ["Make a Vengeance Ring from Crushed Dark Gems to see the spirits of killed mobs. They can see you too, awkwardly."]
+			id: "5C262EB122FEB8B4"
+			optional: true
+			rewards: [
+				{
+					id: "32A5E8A7EFB6B1BF"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 8
+					id: "53983000117B30BE"
+					item: "evilcraft:dark_gem"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6940D682028DBE98"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "17E584D4CC4F8E4E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [
+				{
+					id: "6E2B1FDEFBFA498B"
+					item: "evilcraft:vengeance_ring"
+					type: "item"
+				}
+				{
+					entity: "evilcraft:vengeance_spirit"
+					icon: {
+						Count: 1
+						id: "draconicevolution:mob_soul"
+						tag: {
+							EntityName: "evilcraft:vengeance_spirit"
+						}
+					}
+					id: "3EC3EC2C78A34EE9"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "Ghost Hunting"
+			x: 8.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1BE7FD75592D4A4E"]
+			description: ["Wall in a mob-sized space with Dark Blood Bricks and this block, such as 3x4x3 for a zombie. It cooks captured spirits for drops."]
+			id: "24CC8A937BAD2D5A"
+			rewards: [
+				{
+					id: "00611938F20C5AF6"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "62F1BA469F424390"
+					table_id: 3583678924170993602L
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "3BA2B05C889CC6A8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C39CC0FB4B403A3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "0A3E202CE581C6FF"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F1A89EC887E1B3F"
+					item: "evilcraft:spirit_furnace"
+					type: "item"
+				}
+				{
+					count: 33L
+					id: "2A3894413D9664CA"
+					item: "evilcraft:dark_blood_brick"
+					type: "item"
+				}
+			]
+			title: "Soul Food"
+			x: 10.2d
+			y: 6.8d
+		}
+	]
+	title: "Blood, Sweat and Evil"
+}

@@ -1,0 +1,94 @@
+
+[general]
+	#Overclocker energy usage. (FE/t)
+	#Range: 0 ~ 20000
+	overclocker_energy_usage = 100
+	#Stacker slot size multiplier.
+	#Range: 2 ~ 10
+	stacker_multiplier = 3
+
+[hive]
+	#Tick interval for export hatch auto output.
+	#Range: 1 ~ 1000
+	auto_output_interval = 8
+	#Tick interval for import hatch auto input.
+	#Range: 1 ~ 1000
+	auto_input_interval = 8
+	#The base honey output amount for every bee.
+	#Range: 0 ~ 1000
+	honey_base = 300
+	#The base dragon breath output amount for draconic bee.
+	#Range: 0 ~ 1000
+	dragon_breath_base = 400
+	#Ticks between two breeding attempts of a beehive breeding chamber.
+	#Range: 20 ~ 72000
+	breeding_interval = 1200
+
+[centrifuge]
+	#The wax amount centrifuge gearbox needs to run.
+	#Range: 0 ~ 200
+	gearbox_wax = 40
+	#The boost centrifuge gearbox gives.
+	#Range: 1.0 ~ 2.0
+	gearbox_boost = 1.5
+	#Extra chance boost for each stability upgrade in the centrifuge.
+	#Range: 0.0 ~ 1.0
+	stability_chance_increase = 0.1
+
+[machine]
+	#Bee extractor process time. (ticks)
+	#Range: 1 ~ 1000
+	bee_extractor_time = 100
+	#Bee extractor energy usage. (FE/t)
+	#Range: 1 ~ 10000
+	bee_extractor_energy_usage = 500
+
+[ae2]
+	#Tick interval for ME export hatch check network status
+	#Range: 1 ~ 1000
+	me_output_interval = 20
+	#Tick interval for ME import hatch pull from network
+	#Range: 1 ~ 1000
+	me_input_interval = 3
+
+[upgrades]
+	#Strength of upgrades in upgrade racks, one entry for each rack. The list size is the maximum rack count.
+	rack_strength = [0.6, 0.4, 0.25]
+
+[frames]
+	#Comb output multiplier for each Honey Frame.
+	#Range: 0.0 ~ 1.0
+	honey_comb_multiplier = 0.5
+	#Honey output multiplier for each Honey Frame (extra frames add up).
+	#Range: 1.0 ~ 100.0
+	honey_multiplier = 3.0
+	#Share of normal comb output that bees without a bound flower make, for each Resilient Frame (max 1).
+	#Range: 0.0 ~ 1.0
+	resilient_unbound = 0.3
+	#Chance per working bee and cycle that a Mutation Frame swaps its combs for an offspring's combs.
+	#Range: 0.0 ~ 1.0
+	mutation_chance = 0.02
+	#Overclocker electrode wear multiplier for each Insulated Frame.
+	#Range: 0.0 ~ 1.0
+	insulated_wear = 0.5
+	#Lowest total electrode wear multiplier that Insulated Frames can reach.
+	#Range: 0.0 ~ 1.0
+	insulated_floor = 0.25
+	#Overclocker power use multiplier for each Efficient Frame.
+	#Range: 0.0 ~ 1.0
+	efficient_power = 0.7
+	#Lowest total overclocker power use multiplier that Efficient Frames can reach.
+	#Range: 0.0 ~ 1.0
+	efficient_floor = 0.25
+	#Treater food use multiplier for each Thrifty Frame.
+	#Range: 0.0 ~ 1.0
+	thrifty_food = 0.5
+	#Lowest total treater food use multiplier that Thrifty Frames can reach.
+	#Range: 0.0 ~ 1.0
+	thrifty_floor = 0.25
+
+[link]
+	#Max distance between a paired hive link and centrifuge link. (blocks)
+	#Range: 1 ~ 1024
+	range = 32
+

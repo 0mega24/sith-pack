@@ -1,0 +1,951 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "pentagon"
+	filename: "mobs"
+	group: ""
+	icon: "mob_grinding_utils:saw"
+	id: "0CB84F5C364FCB08"
+	order_index: 5
+	quest_links: [{
+		id: "5087628C9DEA0B24"
+		linked_quest: "31C8728A9EA25D5D"
+		x: 10.2d
+		y: 4.25d
+	}]
+	quests: [
+		{
+			description: ["A Mob Fan blows mobs into a kill zone. It needs a redstone signal."]
+			id: "66405816272DAAD1"
+			rewards: [
+				{
+					id: "664E77144A164ADF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "46BC483BAFFA6805"
+					item: "mob_grinding_utils:fan_upgrade_speed"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "754441357A8EBDC4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "605693FE7A5F88BB"
+				item: "mob_grinding_utils:fan"
+				type: "item"
+			}]
+			title: "Blow Them Away"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Spikes kill mobs and keep their XP drops. They do not count as player kills."]
+			id: "3D7F3E2F412326D8"
+			rewards: [
+				{
+					id: "7DECE896E36F2DD3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "189A7B6B50E2218B"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "472B9AC1E705AF28"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "780B6870A6FCF88E"
+				item: "mob_grinding_utils:spikes"
+				type: "item"
+			}]
+			title: "Pointy Floor"
+			x: 0.0d
+			y: -1.7d
+		}
+		{
+			dependencies: ["3D7F3E2F412326D8"]
+			description: ["Tinted Glass lets you see into the farm and lets no light in. Mobs need the dark."]
+			id: "1EE009D0CE739DBA"
+			optional: true
+			rewards: [
+				{
+					id: "4D2B85F9E213C76A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 16
+					id: "71218E3F35A0CFB0"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "18AC1C316B0EB5D0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				count: 16L
+				id: "3BE63D3747F9A701"
+				item: "mob_grinding_utils:tinted_glass"
+				type: "item"
+			}]
+			title: "Keep It Dark"
+			x: 1.7d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"66405816272DAAD1"
+				"3D7F3E2F412326D8"
+			]
+			description: ["The Mob Masher needs redstone and takes enchant upgrades. Its kills count as player kills for drops, but not for kill quests."]
+			id: "0CEB5294057AD860"
+			rewards: [
+				{
+					id: "31597B2809BBCEC7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "3AC38ACCECC37F5B"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "2802A2FF0AF2C694"
+					table_id: 1012775899782605181L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "78A512880AE2C944"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "5CD238874262170A"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "143694F48FC88DCB"
+				item: "mob_grinding_utils:saw"
+				type: "item"
+			}]
+			title: "Meet the Masher"
+			x: 1.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66405816272DAAD1"]
+			description: ["The conveyor moves mobs and items sideways to the blades. Nobody gets to skip this workout."]
+			id: "623D8617DBCB226B"
+			optional: true
+			rewards: [
+				{
+					id: "4A22AA4C193E4D35"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 8
+					id: "4040EF95D04F6801"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "1D1923045352140A"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				count: 8L
+				id: "354809C657EA2B54"
+				item: "mob_grinding_utils:entity_conveyor"
+				type: "item"
+			}]
+			title: "Mob Treadmill"
+			x: 1.7d
+			y: 1.7d
+		}
+		{
+			dependencies: ["623D8617DBCB226B"]
+			description: ["Upgrades make the fan reach wider, higher and farther."]
+			id: "0522EAD84306D17A"
+			optional: true
+			rewards: [
+				{
+					id: "24FD308A44B06F19"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "3BCDC57315BCCE11"
+					item: "mob_grinding_utils:fan_upgrade_speed"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5F331DB5330EEE9F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [
+				{
+					id: "12387F45A5721B9E"
+					item: "mob_grinding_utils:fan_upgrade_width"
+					type: "item"
+				}
+				{
+					id: "7BD2CA5ED4FCF954"
+					item: "mob_grinding_utils:fan_upgrade_height"
+					type: "item"
+				}
+			]
+			title: "Bigger Wind"
+			x: 3.4d
+			y: 1.7d
+		}
+		{
+			dependencies: ["0CEB5294057AD860"]
+			description: ["Each Looting upgrade in the Masher adds one level of Looting."]
+			id: "7A24155902988C50"
+			optional: true
+			rewards: [
+				{
+					id: "33AD80E8831923DA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1AB81A7A3035C852"
+					item: "mob_grinding_utils:saw_upgrade_sharpness"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "301C05AF89FF54B4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3D6D352B85E77512"
+				item: "mob_grinding_utils:saw_upgrade_looting"
+				type: "item"
+			}]
+			title: "Loot Booster"
+			x: 3.4d
+			y: -2.55d
+		}
+		{
+			dependencies: ["7A24155902988C50"]
+			description: ["With Beheading upgrades the Masher drops heads, Wither Skeleton skulls too."]
+			id: "4D51CE0ECB476F28"
+			optional: true
+			rewards: [
+				{
+					id: "72583F08A1073BDE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "27B9102FDFD1214F"
+					item: {
+						Count: 1
+						id: "minecraft:golden_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "075CC703C1BFCD5D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0EAAF46148042EA2"
+				item: "mob_grinding_utils:saw_upgrade_beheading"
+				type: "item"
+			}]
+			title: "Heads Will Roll"
+			x: 5.1d
+			y: -2.55d
+		}
+		{
+			dependencies: ["4D51CE0ECB476F28"]
+			description: ["The Ender Inhibitor stops teleports within 8 blocks. Endermen stay in your farm, whether they like it or not."]
+			id: "6861BA4025A25662"
+			optional: true
+			rewards: [
+				{
+					id: "5E236174BB762B92"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "3B0CAA5F09F9B20B"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "19CB3983DCD0E033"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "2EF35249BE28D561"
+				item: "mob_grinding_utils:ender_inhibitor_on"
+				type: "item"
+			}]
+			title: "Stay Put"
+			x: 6.8d
+			y: -2.55d
+		}
+		{
+			dependencies: ["0CEB5294057AD860"]
+			description: ["The Absorption Hopper collects drops and XP from a big area. Items go to chests and XP fluid to tanks."]
+			id: "4DF0668371DD7644"
+			rewards: [
+				{
+					id: "65DC3E687C04651C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "788157F0C66430A4"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "27FB2A618B7601FC"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "737FAB3237952D0F"
+				item: "mob_grinding_utils:absorption_hopper"
+				type: "item"
+			}]
+			title: "Mob Vacuum"
+			x: 3.4d
+			y: -0.85d
+		}
+		{
+			dependencies: ["4DF0668371DD7644"]
+			description: ["Each upgrade adds 1 to the hopper radius, up to 6."]
+			id: "5E9463CF34602613"
+			optional: true
+			rewards: [
+				{
+					id: "1F43D0C66F11A9FD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "565CDC41CD2DF937"
+					item: "mob_grinding_utils:absorption_upgrade"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "546B7FD2819C6514"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "4E775340ED579DB1"
+				item: "mob_grinding_utils:absorption_upgrade"
+				type: "item"
+			}]
+			title: "Longer Reach"
+			x: 5.1d
+			y: -1.275d
+		}
+		{
+			dependencies: ["4DF0668371DD7644"]
+			description: ["Set the hopper to push fluid into a Singularity Tank next to it."]
+			id: "13943D255E368C56"
+			rewards: [
+				{
+					id: "1D5798FC2F06256F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "4CFA4990D627F4F2"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4C311407246DC464"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "49319313DA166088"
+				item: "mob_grinding_utils:tank"
+				type: "item"
+			}]
+			title: "XP Soup"
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13943D255E368C56"]
+			description: ["Put the XP Tap on the side of the tank. It turns the fluid back into XP orbs."]
+			id: "4C9C01FDC55E45D2"
+			rewards: [
+				{
+					id: "1A29317E80D75BA0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "01204C69749D7910"
+					item: "mob_grinding_utils:solid_xp_mould_blank"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "275E19B848917BC5"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4B6F7962D708C7E0"
+				item: "mob_grinding_utils:xp_tap"
+				type: "item"
+			}]
+			title: "XP on Tap"
+			x: 6.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C9C01FDC55E45D2"]
+			description: ["The XP Solidifier turns fluid XP and a mould into jelly babies you can eat. Studying has never tasted better."]
+			id: "28BE3A7B0997FDAE"
+			rewards: [
+				{
+					id: "6755549785B81425"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "60D01BBBBBF0818D"
+					item: "mob_grinding_utils:xp_solidifier_upgrade"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "235E74FF77744F58"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "363F16CE46608C9D"
+					item: "mob_grinding_utils:xpsolidifier"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "13AF17FD304DA318"
+					item: "mob_grinding_utils:solid_xp_baby"
+					type: "item"
+				}
+			]
+			title: "Edible Experience"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C9C01FDC55E45D2"]
+			description: ["Swab a mob, then craft the used swab with seeds and fluid XP. A chicken that eats it gives the mob egg, and that is the last thing it does."]
+			id: "6EA684E45B18E23E"
+			rewards: [
+				{
+					id: "40EC58D314AF39C6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "71E9BE275334A003"
+					item: "mob_grinding_utils:mob_swab"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0B90EF9810F07C5E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "420029CE9C4D7460"
+					item: "mob_grinding_utils:mob_swab"
+					type: "item"
+				}
+				{
+					id: "382C4295B7C7C46B"
+					item: "mob_grinding_utils:gm_chicken_feed"
+					type: "item"
+				}
+			]
+			title: "Chicken Science"
+			x: 8.5d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"28BE3A7B0997FDAE"
+				"6EA684E45B18E23E"
+			]
+			description: ["Give the Entity Spawner a mob egg and feed it XP jelly babies. It spawns that mob with no cage."]
+			id: "0259FD7C7EF9DAA2"
+			rewards: [
+				{
+					id: "602DDB4A57F3F683"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "17891C8BE79FC06D"
+					item: "mob_grinding_utils:solid_xp_baby"
+					type: "item"
+				}
+				{
+					id: "0CF2C898BE7EF24B"
+					table_id: 2363212535077438403L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "083675BC78FA35E6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "288CEE4A169D43C3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "7636E62A19E91F2D"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "605B01B3837C3833"
+				item: "mob_grinding_utils:entity_spawner"
+				type: "item"
+			}]
+			title: "Spawn on Demand"
+			x: 10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0259FD7C7EF9DAA2"]
+			description: ["Kill 100 zombies yourself. Mob Masher kills do not count for this quest, so grab a sword."]
+			id: "286CD5CCB172C49D"
+			optional: true
+			rewards: [
+				{
+					id: "0E5509E00C034859"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 3
+					id: "60EFF4810611E0BD"
+					item: "mob_grinding_utils:saw_upgrade_looting"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "040C7765932CCDC4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "7C3E59E15262DE0C"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					Count: 1
+					id: "draconicevolution:mob_soul"
+					tag: {
+						EntityName: "minecraft:zombie"
+					}
+				}
+				id: "69F057A7E62920E8"
+				type: "kill"
+				value: 100L
+			}]
+			title: "Hands-On Research"
+			x: 11.9d
+			y: 0.0d
+		}
+		{
+			description: ["Kill mobs with a data model in your Deep Learner to train it. It is homework you do with a sword."]
+			id: "4B8B82822CC9B702"
+			rewards: [
+				{
+					id: "1296472C4C4FD899"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "00FEC0778A0B6357"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7A34F21781837737"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "33C7645AAE23CE5F"
+				item: "hostilenetworks:deep_learner"
+				type: "item"
+			}]
+			title: "Study Hall"
+			x: 0.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["4B8B82822CC9B702"]
+			description: ["Right-click a mob with the Model Framework to tune it, then put it in the Deep Learner."]
+			id: "536F68C8FEFD9DE1"
+			rewards: [
+				{
+					id: "1E46E336E2AF81C9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0A25898DF2D31144"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "15E81E92CE308478"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "434EF62CBEA85BE2"
+				item: "hostilenetworks:blank_data_model"
+				type: "item"
+			}]
+			title: "Tune In"
+			x: 1.7d
+			y: 4.25d
+		}
+		{
+			dependencies: ["536F68C8FEFD9DE1"]
+			description: ["A Faulty model has 0% accuracy. Deliver the killing blow until it is Basic."]
+			id: "0AE68E5E3F34790E"
+			rewards: [
+				{
+					id: "130357CC4118764E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "02378DEC193453C5"
+					item: "hostilenetworks:prediction_matrix"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "793EBC88ECDD9378"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					Count: 1
+					id: "draconicevolution:mob_soul"
+					tag: {
+						EntityName: "minecraft:zombie"
+					}
+				}
+				id: "240A3E6B272E3EB5"
+				type: "kill"
+				value: 10L
+			}]
+			title: "First Lessons"
+			x: 3.4d
+			y: 4.25d
+		}
+		{
+			dependencies: ["536F68C8FEFD9DE1"]
+			description: ["Every simulation uses up one Prediction Matrix. Make plenty."]
+			id: "5E754B12349A0F41"
+			rewards: [
+				{
+					id: "383D10FEAC8C8E0B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 16
+					id: "12D580AE0B839703"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2A47E315AFBFB333"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "5DF008A22ADDA624"
+				item: "hostilenetworks:prediction_matrix"
+				type: "item"
+			}]
+			title: "Matrix Stockpile"
+			x: 3.4d
+			y: 5.95d
+		}
+		{
+			dependencies: [
+				"0AE68E5E3F34790E"
+				"5E754B12349A0F41"
+			]
+			description: ["A trained model in the Simulation Chamber uses power to make predictions, and it also gains data. All the monsters stay imaginary."]
+			id: "58498AB77A80FBB8"
+			rewards: [
+				{
+					id: "64380E955A69B80B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 32
+					id: "694964DB2DAE268E"
+					item: "hostilenetworks:prediction_matrix"
+					type: "item"
+				}
+				{
+					id: "5B3E428B05BA57E3"
+					table_id: 8165717446552947167L
+					type: "choice"
+				}
+				{
+					count: 8
+					id: "60D2870670BDB5BE"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "25EF39C09A0B7BE1"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7985B4AA107B8487"
+				item: "hostilenetworks:sim_chamber"
+				type: "item"
+			}]
+			title: "Pretend Fighting"
+			x: 5.1d
+			y: 4.25d
+		}
+		{
+			dependencies: ["58498AB77A80FBB8"]
+			description: ["The Loot Fabricator turns mob predictions into the drops you choose."]
+			id: "0E3545A8A116356C"
+			rewards: [
+				{
+					id: "2711B5D216074DEA"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 4
+					id: "244C5C935456A27B"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0EB73A3615A9F900"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "2C488DEABEEBB126"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "17AB448652EC4791"
+				item: "hostilenetworks:loot_fabricator"
+				type: "item"
+			}]
+			title: "Loot Printer"
+			x: 6.8d
+			y: 4.25d
+		}
+		{
+			dependencies: ["58498AB77A80FBB8"]
+			description: ["4 Overworld Predictions around netherrack make a Nether Prediction."]
+			id: "4F8068072E2BE336"
+			rewards: [
+				{
+					id: "751B90C64F9955BF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "646B2273F9D0FEB4"
+					item: "minecraft:end_stone"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "06B4A98CB7AF2D06"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "7E424F1ED1E98655"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "640CBAEA93D00B4B"
+				item: "hostilenetworks:nether_prediction"
+				type: "item"
+			}]
+			title: "Hotter Predictions"
+			x: 6.8d
+			y: 5.95d
+		}
+		{
+			dependencies: ["4F8068072E2BE336"]
+			description: ["4 Nether Predictions around End Stone make an Ender Prediction. Craft it into End materials."]
+			id: "29675C2BDE0D2254"
+			rewards: [
+				{
+					id: "32C8B423B0905D45"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 2
+					id: "565ED036752C00AC"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "46213EB5ECC6CAA1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "739351EB049FAADF"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "3EEA70950EE18C95"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "239CCE024C639122"
+				item: "hostilenetworks:end_prediction"
+				type: "item"
+			}]
+			title: "Ender Matter"
+			x: 8.5d
+			y: 5.95d
+		}
+	]
+	title: "Farm-Fresh Mobs"
+}

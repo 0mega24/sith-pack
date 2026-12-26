@@ -1,0 +1,25 @@
+# Alpha, page 2: First Night. One quest a line: key|x,y|after|title|text|task|reward
+tree|0,0||Punch a Tree|Hold left click on a trunk until it breaks. Your fist is a fine axe today.|minecraft:oak_log*4|minecraft:apple*3
+planks|1,0|tree|Planks|Press E. Put one log in the small grid and take four planks out.|minecraft:oak_planks*8|minecraft:stick*4
+table|2,0|planks|A Bigger Grid|Four planks in a square make a crafting table. Place it and right-click it.|minecraft:crafting_table|minecraft:bread*4
+wpick|3,0|table|First Pickaxe|Three planks across the top, two sticks below. Stone only drops if you use a pickaxe.|minecraft:wooden_pickaxe|minecraft:bread*2
+cobble|4,0|wpick|Stone|Dig into the nearest grey hill. Don't dig straight down, ever.|minecraft:cobblestone*16|minecraft:torch*4
+spick|5,0|cobble|Better Pickaxe|Same shape, with cobblestone. It is faster and it can mine iron.|minecraft:stone_pickaxe|minecraft:cobblestone*16
+coal|6,0|spick|Coal|Black dots in stone. It burns, and it makes light.|minecraft:coal*8|minecraft:coal*4
+torch|7,0|coal|Let There Be Light|Coal on top of a stick makes four torches. Monsters can't appear in the light.|minecraft:torch*16|minecraft:torch*16
+first|8,0|torch|The First Torch|Three torches, a bottle and a plank. Keep this one. It helps with a very silly goal much later.|kubejs:first_torch|kubejs:silver_coin
+door|2,-1|table|A Door|Four walls, a roof and a door are a house. Zombies knock, but they rarely get in.|minecraft:oak_door|minecraft:oak_planks*16
+wool|3,-1|door|Three Wool|Find white sheep. Shears are kinder, but we don't have iron yet.|minecraft:white_wool*3|minecraft:white_wool*2
+bed|4,-1|wool|A Bed|Three wool above three planks. Any color works if all three match.|minecraft:white_bed|minecraft:red_carpet*4
+sleep|5,-1|bed|Skip the Night|Right-click the bed after sunset. This is now the place you wake up after you die.|check|minecraft:bread*4
+chest|2,-2|door|A Chest|Eight planks in a ring. Put the good things in it before you go out.|minecraft:chest|minecraft:oak_planks*8
+barrel|3,-2|chest|A Barrel|Holds as much as a chest and opens under a low roof.|minecraft:barrel|minecraft:oak_slab*8
+sign|4,-2|barrel|Label It|Write on a sign what is inside. Future you says thanks.|minecraft:oak_sign|minecraft:glow_ink_sac*2
+shovel|6,-1|spick|Shovel|For dirt, sand and gravel. One stone and two sticks.|minecraft:stone_shovel|minecraft:clay_ball*8
+sword|7,-1|shovel|Sword|Wait for the bar under the crosshair to fill before each swing. A full swing hurts far more.|minecraft:stone_sword|minecraft:cooked_beef*4
+axe|8,-1|sword|Axe|Cuts trees fast. It also hits hard, but slowly.|minecraft:stone_axe|minecraft:oak_log*16
+furnace|4,1|cobble|Furnace|Eight cobblestone in a ring. Food goes on top, fuel goes below.|minecraft:furnace|minecraft:coal*4
+meat|5,1|furnace|Dinner, Raw|Cow, pig, sheep or chicken. Eating it raw works, but it fills you very little.|minecraft:beef*4|minecraft:leather*4
+cooked|6,1|meat|Dinner, Cooked|One coal cooks eight pieces. A full food bar heals you by itself.|minecraft:cooked_beef*4|minecraft:baked_potato*8
+charcoal|7,1|cooked|No Coal? No Problem|Burn a log in the furnace. Charcoal does everything coal does.|minecraft:charcoal*4|minecraft:oak_log*8
+campfire|8,1|charcoal|Campfire|Cooks four pieces at once and needs no fuel. Don't stand in it.|minecraft:campfire|minecraft:honeycomb*2

@@ -1,0 +1,2728 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "jdt"
+	group: ""
+	icon: "justdirethings:gooblock_tier4"
+	id: "2BB0CA488F6CABDD"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Craft a Tier 1 Goo Block, then craft it with a book for the guide. Yes, the guide is made of goo. Do not lick it."]
+			id: "6E3E93EC1428222E"
+			rewards: [
+				{
+					id: "6A9CF8365CFD7449"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0EABD7ABF05F4E8C"
+					table_id: 468700204381650629L
+					type: "choice"
+				}
+				{
+					count: 2
+					id: "1DC544F0CF6D9C93"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "68FF52AA8CC038EF"
+				item: "justdirethings:gooblock_tier1"
+				type: "item"
+			}]
+			title: "Dire Reading"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E3E93EC1428222E"]
+			description: ["Put an Iron Block next to a Tier 1 Goo and wait. The goo turns it into Ferricore ore. Mine it, smelt it, feel smug."]
+			id: "4CBD92CD7B6D5041"
+			rewards: [
+				{
+					id: "4D36161E1F85C49A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "4B0A6658F02B34ED"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "72E0F4AAF14D88B0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "791D48CAB66AA9FA"
+				item: "justdirethings:ferricore_ingot"
+				type: "item"
+			}]
+			title: "Iron, But Hungrier"
+			x: 1.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4CBD92CD7B6D5041"]
+			description: ["Wrap a Tier 1 Goo in blaze powder, redstone and nether wart. It is now Tier 2 and slightly warm."]
+			id: "0AD838B9DB99B763"
+			rewards: [
+				{
+					id: "76FA0530A3C6AA21"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "74EF758BCBB04F78"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2CBFFCB0E54AAB0F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "07A7B5EA714737C5"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "7DBDC21B564E77E6"
+				item: "justdirethings:gooblock_tier2"
+				type: "item"
+			}]
+			title: "Goo, Now Spicier"
+			x: 3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0AD838B9DB99B763"]
+			description: ["Tier 2 Goo turns Gold Blocks into Blazegold ore. Handle it with oven mitts."]
+			id: "167C3DE797AA82CB"
+			rewards: [
+				{
+					id: "53079E11A6CC7E73"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 2
+					id: "2A1671CB6BCCD5F3"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0C17B43BD3B4BAD2"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "44B921F94FBCA440"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "436ECCCFDAF26672"
+				item: "justdirethings:blazegold_ingot"
+				type: "item"
+			}]
+			title: "Gold With a Temper"
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["167C3DE797AA82CB"]
+			description: ["Ender pearls, end stone and dragon's breath around a Tier 2 Goo. Yes, you must bottle the dragon's breath. Yes, the dragon must be home."]
+			id: "59617055E9A70CFF"
+			rewards: [
+				{
+					id: "7FEB44D1073654C6"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "410AE99D0FA239F9"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "42FE27D06AD7BE36"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "584C5B194AFF2D49"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "6795567A50389B08"
+				item: "justdirethings:gooblock_tier3"
+				type: "item"
+			}]
+			title: "Goo From the End"
+			x: 6.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59617055E9A70CFF"]
+			description: ["Tier 3 Goo turns Diamond Blocks into Celestigem ore. It takes a while. Bring a snack."]
+			id: "6867D6411DA66DC1"
+			rewards: [
+				{
+					id: "14278E5213456790"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "54A962AD4C6F3B97"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "3C6FBD7DBE94B0EB"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1EE9392A2D08DA5A"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "255E28BE3C1EC6F3"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "6CC3C44423057928"
+				item: "justdirethings:celestigem"
+				type: "item"
+			}]
+			title: "Diamonds Were a Phase"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6867D6411DA66DC1"]
+			description: ["Sculk, a shrieker and echo shards around a Tier 3 Goo. Visit an Ancient City. Quietly."]
+			id: "5BBE1C056C222604"
+			rewards: [
+				{
+					id: "6017074649EAD9DB"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 4
+					id: "4832CB2DC9EF16DE"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "59E0E8332ADC4D46"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "29949E2D4CB2E88C"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "7DE08C15472F510C"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "41F9B1B0E8C9B738"
+				item: "justdirethings:gooblock_tier4"
+				type: "item"
+			}]
+			title: "Goo That Listens"
+			x: 10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BBE1C056C222604"]
+			description: ["Tier 4 Goo eats a Netherite Block and gives back Eclipse Alloy. The most expensive snack in the game."]
+			id: "3E8993250146504C"
+			rewards: [
+				{
+					id: "33E5DD5C0A0F6E4E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "7A5749935E8E377B"
+					table_id: 4442901999444716721L
+					type: "choice"
+				}
+				{
+					count: 20
+					id: "07B2FC0D2B310822"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "68FBDFA333163555"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "11AA0C4DAA99D543"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "23468991AD73BFBD"
+				item: "justdirethings:eclipsealloy_ingot"
+				type: "item"
+			}]
+			title: "Eclipse Alloy"
+			x: 11.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E8993250146504C"]
+			description: ["One storage block of each dire metal. Place them where your friends must walk past."]
+			id: "3A66E9B7B06427F4"
+			optional: true
+			rewards: [
+				{
+					id: "230331D1519A32FE"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "2074560B3C649150"
+					table_id: 580535640301674658L
+					type: "choice"
+				}
+				{
+					count: 15
+					id: "72B69A508EE702F8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "61F05F8A4D350931"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "5AE4816BA0F53AA9"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "6042A3B10B447DAB"
+					item: "justdirethings:ferricore_block"
+					type: "item"
+				}
+				{
+					id: "40CBA4AA6E701586"
+					item: "justdirethings:blazegold_block"
+					type: "item"
+				}
+				{
+					id: "169CBBDAE5E1C7B7"
+					item: "justdirethings:celestigem_block"
+					type: "item"
+				}
+				{
+					id: "0027B67265C64461"
+					item: "justdirethings:eclipsealloy_block"
+					type: "item"
+				}
+			]
+			title: "Show Off"
+			x: 13.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E3E93EC1428222E"]
+			description: ["Tier 1 Goo turns a Coal Block into ore for Tier 1 coal. It burns longer. That is the whole joke."]
+			id: "77B2C262606727B5"
+			rewards: [
+				{
+					id: "18F5D709FB88C966"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 4
+					id: "14D213477CC3E886"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0FA2524AD3A30874"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "5074E30CB921361B"
+				item: "justdirethings:coal_t1"
+				type: "item"
+			}]
+			title: "Coal, Improved"
+			x: 1.7d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"77B2C262606727B5"
+				"0AD838B9DB99B763"
+			]
+			description: ["Feed a Tier 1 coal block to Tier 2 Goo."]
+			id: "7C2688CF0F0B8EB1"
+			rewards: [
+				{
+					id: "461D9EA07DCF24BF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "74604AB499D2D290"
+					item: "justdirethings:coalblock_t1"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5E8C232618E5A4C1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "47CC7ABF1C64E99D"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "0823CDA2D0D4E45D"
+				item: "justdirethings:coal_t2"
+				type: "item"
+			}]
+			title: "Coal, Improved Again"
+			x: 5.1d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"7C2688CF0F0B8EB1"
+				"59617055E9A70CFF"
+			]
+			description: ["Feed a Tier 2 coal block to Tier 3 Goo."]
+			id: "176EE51858D87DCF"
+			rewards: [
+				{
+					id: "4D9831AD0C9EDAD2"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 2
+					id: "4C92FB883A0871E6"
+					item: "justdirethings:coalblock_t2"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5F664A54DE7BE126"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "64619D4EC1C3B49E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "11657660EED0D836"
+				item: "justdirethings:coal_t3"
+				type: "item"
+			}]
+			title: "Coal, Now With Ambition"
+			x: 8.5d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"176EE51858D87DCF"
+				"5BBE1C056C222604"
+			]
+			description: ["Feed a Tier 3 coal block to Tier 4 Goo. One piece smelts more than your whole base did last week."]
+			id: "3177FBCE744E00D3"
+			rewards: [
+				{
+					id: "4D570E1D665CBF9A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 2
+					id: "7D374FA4A8FD8B3D"
+					item: "justdirethings:coalblock_t3"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "19196ED31CF0A5A0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2528A6DA40783689"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "20DB9451F5D67146"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "702A773AEA15B88D"
+				item: "justdirethings:coal_t4"
+				type: "item"
+			}]
+			title: "The Final Coal"
+			x: 11.9d
+			y: -1.7d
+		}
+		{
+			dependencies: ["77B2C262606727B5"]
+			description: ["A furnace in your pocket that charges your gear. Your pants are now a power plant."]
+			id: "2519799DB87F1813"
+			rewards: [
+				{
+					id: "775786549DD3CD88"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 16
+					id: "7C642F4BCA005436"
+					item: "justdirethings:coal_t1"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "00835CFE6430CA29"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7412E100349212BA"
+				item: "justdirethings:pocket_generator"
+				type: "item"
+			}]
+			title: "Battery Not Included"
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			dependencies: ["77B2C262606727B5"]
+			description: ["The Tier 1 Generator burns anything that burns. Dire coal burns best."]
+			id: "50397C56A2AA6DEB"
+			rewards: [
+				{
+					id: "5B7F7409F0AFF7FA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 32
+					id: "4E199B93C3D0B515"
+					item: "justdirethings:coal_t1"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4B5631B11D13B5BB"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "072878AE96BEF5DF"
+				item: "justdirethings:generatort1"
+				type: "item"
+			}]
+			title: "Burn It"
+			x: 1.7d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"50397C56A2AA6DEB"
+				"167C3DE797AA82CB"
+			]
+			description: ["The fluid generator burns refined dire fuel. Each fuel tier burns longer than the last."]
+			id: "70AFD276A8D69BF7"
+			rewards: [
+				{
+					id: "359FF71A9FE89092"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 4
+					id: "0FA6CE6FDE1753F9"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "39E9EB62BAAA42E1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "2AD2A004A26ED5F9"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "6310ED4AE9941A28"
+				item: "justdirethings:generatorfluidt1"
+				type: "item"
+			}]
+			title: "Burn It, But Wet"
+			x: 5.1d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"70AFD276A8D69BF7"
+				"6867D6411DA66DC1"
+			]
+			description: ["The Energy Transmitter sends power to machines and to other transmitters nearby. No cables. No questions."]
+			id: "7DB1CBE4564D9272"
+			rewards: [
+				{
+					id: "51B775430276280A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 8
+					id: "23BE346B54BB28CA"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0C52F5426C454D15"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "33BB7012120E8D49"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "71EFC4A8E6A41B0E"
+				item: "justdirethings:energytransmitter"
+				type: "item"
+			}]
+			title: "Wireless, Somehow"
+			x: 8.5d
+			y: -3.4d
+		}
+		{
+			dependencies: ["167C3DE797AA82CB"]
+			description: ["Throw a Polymorphic Catalyst into a water source. The water is now something else. Science has no comment."]
+			id: "078D7DE29156E485"
+			rewards: [
+				{
+					id: "5DAFB1C1FCDAA149"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "3840F2CE8C147979"
+					item: "justdirethings:polymorphic_catalyst"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "258BA7CDCB81724F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "321C105C4DB0B604"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "641F52CDF8C60B91"
+				item: "justdirethings:polymorphic_fluid_bucket"
+				type: "item"
+			}]
+			title: "Shapeshifting Water"
+			x: 5.1d
+			y: -5.1d
+		}
+		{
+			dependencies: [
+				"078D7DE29156E485"
+				"7C2688CF0F0B8EB1"
+			]
+			description: ["Throw Tier 2 coal into polymorphic fluid, then let Tier 2 Goo refine it. Generator fuel, freshly squeezed."]
+			id: "3F30DC88E4AE923A"
+			rewards: [
+				{
+					id: "4EE834FAD7B4D658"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 2
+					id: "565909382AC58B5A"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "63DB58AEF7E9357E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "298660D585702E91"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "31CEB9E5871AE87C"
+				item: "justdirethings:refined_t2_fluid_bucket"
+				type: "item"
+			}]
+			title: "Refined Taste"
+			x: 6.8d
+			y: -5.1d
+		}
+		{
+			dependencies: [
+				"3F30DC88E4AE923A"
+				"176EE51858D87DCF"
+			]
+			description: ["Tier 3 coal into refined Tier 2 fuel, then Tier 3 Goo to finish it."]
+			id: "5405457AB75F6CD2"
+			rewards: [
+				{
+					id: "2A88E79FDE17C823"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 8
+					id: "6C44F22A29B2DAB3"
+					item: "justdirethings:coal_t3"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "53556773B86816DA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "127F5B50910FBB42"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "224F70D35AD84DDA"
+				item: "justdirethings:refined_t3_fluid_bucket"
+				type: "item"
+			}]
+			title: "More Refined"
+			x: 8.5d
+			y: -5.1d
+		}
+		{
+			dependencies: [
+				"5405457AB75F6CD2"
+				"3177FBCE744E00D3"
+			]
+			description: ["Tier 4 coal, refined Tier 3 fuel, Tier 4 Goo. Your generator will write you a thank-you note."]
+			id: "33E9857078C8754F"
+			rewards: [
+				{
+					id: "39415B65BEAE8DC1"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 8
+					id: "432F9541C410E843"
+					item: "justdirethings:coal_t4"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "6F52E26723A04EEA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0D680300F2A87A65"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "1429B806593E3C0F"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "2985B362275792F1"
+				item: "justdirethings:refined_t4_fluid_bucket"
+				type: "item"
+			}]
+			title: "Most Refined"
+			x: 11.9d
+			y: -5.1d
+		}
+		{
+			dependencies: ["4CBD92CD7B6D5041"]
+			description: ["Pick and shovel. They auto-repair from power, and upgrades slot into them later."]
+			id: "40C0DC514AE7DB39"
+			rewards: [
+				{
+					id: "12CDAA3145698AEF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 64
+					id: "26E14DBDB8F09250"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "71AED43547FFA557"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "016357F9EA995970"
+					item: {
+						Count: 1
+						id: "justdirethings:ferricore_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1254DC8DBDAC7316"
+					item: {
+						Count: 1
+						id: "justdirethings:ferricore_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ferricore Tools"
+			x: 1.7d
+			y: 1.7d
+		}
+		{
+			dependencies: ["40C0DC514AE7DB39"]
+			description: ["Full set. You now clank when you walk. That is a feature."]
+			id: "64A28F97687F9114"
+			rewards: [
+				{
+					id: "4F3C799F48201D0C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 32
+					id: "288B7D61D59BA14E"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "45938226165A3CC6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "00DED65A946BFDB2"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1110652B573E1DE4"
+					item: {
+						Count: 1
+						id: "justdirethings:ferricore_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0FBF5892CB4A973A"
+					item: {
+						Count: 1
+						id: "justdirethings:ferricore_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "24449D0831DF8A4D"
+					item: {
+						Count: 1
+						id: "justdirethings:ferricore_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "277F1FFF9F691190"
+					item: {
+						Count: 1
+						id: "justdirethings:ferricore_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ferricore Armor"
+			x: 1.7d
+			y: 3.4d
+		}
+		{
+			dependencies: ["4CBD92CD7B6D5041"]
+			description: ["The Ferricore Wrench rotates dire machines. Everyone needs a wrench."]
+			id: "7B143D680B0003D9"
+			rewards: [
+				{
+					id: "4980F3C398D54CE9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "14484337FD6574D0"
+					item: "justdirethings:machinesettingscopier"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4826A1435ADEA836"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "259AACF14E616021"
+				item: "justdirethings:ferricore_wrench"
+				type: "item"
+			}]
+			title: "Turn It Around"
+			x: 0.0d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"167C3DE797AA82CB"
+				"40C0DC514AE7DB39"
+			]
+			description: ["They smelt, they fell trees, they hammer. Ask a Blazegold pick to do less. It will not."]
+			id: "1C11DD4CADD2794C"
+			rewards: [
+				{
+					id: "31A1234445A141DD"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 8
+					id: "7F461DA59865E6CE"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7A18E36E89C66C83"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "4B1299189F703CED"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "623F074330639635"
+					item: {
+						Count: 1
+						id: "justdirethings:blazegold_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "60B1FB7F831891DD"
+					item: {
+						Count: 1
+						id: "justdirethings:blazegold_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Blazegold Tools"
+			x: 5.1d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"1C11DD4CADD2794C"
+				"64A28F97687F9114"
+			]
+			description: ["Full set. It puts you out when you are on fire. Good, because you will be."]
+			id: "392EB43D2D1AF58A"
+			rewards: [
+				{
+					id: "57543BE004E8CF6D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 2
+					id: "54CB230B075E2CE7"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2E239B251962908D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "50ABC53FD96F9C1D"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "2B1ADF89FFE2DADB"
+					item: {
+						Count: 1
+						id: "justdirethings:blazegold_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0248BC2F6A37D917"
+					item: {
+						Count: 1
+						id: "justdirethings:blazegold_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "643D536572428AB5"
+					item: {
+						Count: 1
+						id: "justdirethings:blazegold_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "73F026EC1F37F8B3"
+					item: {
+						Count: 1
+						id: "justdirethings:blazegold_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Blazegold Armor"
+			x: 5.1d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"6867D6411DA66DC1"
+				"1C11DD4CADD2794C"
+			]
+			description: ["A pickaxe, an axe and a shovel had a baby. It is beautiful and it is made of Celestigem."]
+			id: "4FBEDD6B43C2740A"
+			rewards: [
+				{
+					id: "62DAAD269FC16E60"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "04AA6B42C8B64C0D"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "2E016C69CD6731EF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "19E72ED42802321B"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "14AEBF57F68A1358"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "75C0103ABFD0F9DF"
+				item: {
+					Count: 1
+					id: "justdirethings:celestigem_paxel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "The Paxel"
+			x: 8.5d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"4FBEDD6B43C2740A"
+				"392EB43D2D1AF58A"
+			]
+			description: ["Full set. It can grow wings later. Not real wings. Well. Sort of real."]
+			id: "5D52F317E893F56E"
+			rewards: [
+				{
+					id: "5BD8F74891FEBF80"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "6296FD5E4F7AA3B8"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "2B16D6D624FE695B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5974AA47E217FB62"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "7D13291EC732DD76"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "2A6BBCBB19A85057"
+					item: {
+						Count: 1
+						id: "justdirethings:celestigem_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2FDBCD97312EED67"
+					item: {
+						Count: 1
+						id: "justdirethings:celestigem_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4AB31511CA9F1D6A"
+					item: {
+						Count: 1
+						id: "justdirethings:celestigem_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4B48685984F844D2"
+					item: {
+						Count: 1
+						id: "justdirethings:celestigem_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Celestigem Armor"
+			x: 8.5d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"3E8993250146504C"
+				"4FBEDD6B43C2740A"
+			]
+			description: ["Eclipse Alloy paxel. Instabreak, X-ray, teleport drops. Mining is now a formality."]
+			id: "53441B9FC987DCD6"
+			rewards: [
+				{
+					id: "0612980D7B40EB90"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "06A585F2C7B44923"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "0719627A08AFD3B7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "78CBAAB75A3AF41F"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "10C644F9530CFC2D"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "7DBBF049538DB160"
+				item: {
+					Count: 1
+					id: "justdirethings:eclipsealloy_paxel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "The Final Paxel"
+			x: 11.9d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"53441B9FC987DCD6"
+				"5D52F317E893F56E"
+			]
+			description: ["Full set. Flight, lava immunity, death protection. Gravity sends its regards."]
+			id: "38C869F0F052EFC1"
+			rewards: [
+				{
+					id: "57B66885362A3EA0"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "645D6A55C52091A3"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					count: 25
+					id: "47D142F3F84AAEE2"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5DB8CE2068203F7B"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "304F0A08C0EF06A2"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "74F17CD181942991"
+					item: {
+						Count: 1
+						id: "justdirethings:eclipsealloy_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "320B6DDA9CAEA522"
+					item: {
+						Count: 1
+						id: "justdirethings:eclipsealloy_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5FBA3B26738E2ACE"
+					item: {
+						Count: 1
+						id: "justdirethings:eclipsealloy_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7B7EF8E878BC419F"
+					item: {
+						Count: 1
+						id: "justdirethings:eclipsealloy_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Eclipse Armor"
+			x: 11.9d
+			y: 3.4d
+		}
+		{
+			dependencies: ["40C0DC514AE7DB39"]
+			description: ["Any dire bow. Later bows home in on targets and pass through walls. Fair play is optional."]
+			id: "714D346A24A41A67"
+			optional: true
+			rewards: [
+				{
+					id: "2A5157B0930C57EF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 64
+					id: "4EB67CA4A35E6A18"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2FC87EF1CA9B0C20"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5342403BEE4334F9"
+				item: {
+					Count: 1
+					id: "justdirethings:bow_ferricore"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Arrows, But Smart"
+			x: 13.6d
+			y: 2.55d
+		}
+		{
+			dependencies: ["4CBD92CD7B6D5041"]
+			description: ["An Upgrade Blank. Every ability starts as one of these."]
+			id: "6101B58E6DDFAE12"
+			rewards: [
+				{
+					id: "69C208C3CE5D60D3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "17B05B3612AD2E58"
+					item: "justdirethings:ferricore_ingot"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5B27ADCE188DC336"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				count: 4L
+				id: "6DA2E9E6DED8BA9D"
+				item: "justdirethings:upgrade_blank"
+				type: "item"
+			}]
+			title: "Blank Slate"
+			x: 0.0d
+			y: 5.1d
+		}
+		{
+			dependencies: ["6101B58E6DDFAE12"]
+			description: ["Ore Miner upgrade: break one ore, get the whole vein. The cave will be fine."]
+			id: "5169D0C42B25A432"
+			rewards: [
+				{
+					id: "776E1190273D0220"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3D4B1964DE78EA37"
+					item: {
+						Count: 1
+						id: "minecraft:iron_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0379B798E5E75DDC"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "317F033C9FF57D63"
+				item: "justdirethings:upgrade_oreminer"
+				type: "item"
+			}]
+			title: "Vein Miner"
+			x: 1.7d
+			y: 5.1d
+		}
+		{
+			dependencies: ["6101B58E6DDFAE12"]
+			description: ["Tree Feller upgrade: chop one log, the tree falls. Shout the title as you do it."]
+			id: "15FBBC83713E8035"
+			rewards: [
+				{
+					id: "71BD42C09FECC3DA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 16
+					id: "52367BA750EFE460"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "235EB47B8903CC70"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "4ED5648E667526DC"
+				item: "justdirethings:upgrade_treefeller"
+				type: "item"
+			}]
+			title: "Timber!"
+			x: 3.4d
+			y: 5.1d
+		}
+		{
+			dependencies: [
+				"6101B58E6DDFAE12"
+				"167C3DE797AA82CB"
+			]
+			description: ["Smelter upgrade: tools smelt what they mine. Your furnaces feel left out."]
+			id: "17CCF4DDF7FA4243"
+			rewards: [
+				{
+					id: "73B7930A618E53CC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "7BF20340766060D6"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2CE090FA18BCDD97"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "621DE54330147CD9"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "2F968AF8EB2D683D"
+				item: "justdirethings:upgrade_smelter"
+				type: "item"
+			}]
+			title: "Pre-Cooked"
+			x: 5.1d
+			y: 5.1d
+		}
+		{
+			dependencies: [
+				"6101B58E6DDFAE12"
+				"167C3DE797AA82CB"
+			]
+			description: ["Hammer upgrade: dig 3x3 or more. Tunnels were never this wide."]
+			id: "37684D0474FDBBA6"
+			rewards: [
+				{
+					id: "584650079A56C6D4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 64
+					id: "11ED90AC85F201E0"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "119BE20F3F57B7DD"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3FEFCA0D2989BC71"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "6A3EDFAAE3AD46B3"
+				item: "justdirethings:upgrade_hammer"
+				type: "item"
+			}]
+			title: "Big Holes"
+			x: 6.8d
+			y: 5.1d
+		}
+		{
+			dependencies: [
+				"6101B58E6DDFAE12"
+				"6867D6411DA66DC1"
+			]
+			description: ["Elytra upgrade for a Celestigem chestplate. No more swapping armor before a jump."]
+			id: "22DCF8D615B2EE83"
+			rewards: [
+				{
+					id: "5603E0D2815B2BB3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 64
+					id: "553EF06300E5B5E6"
+					item: "minecraft:firework_rocket"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "523F78E2B7B115D3"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "69D210FE328A6231"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "229F1659E5B1157F"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "27BD9F3C527B8F31"
+				item: "justdirethings:upgrade_elytra"
+				type: "item"
+			}]
+			title: "Wings Included"
+			x: 8.5d
+			y: 5.1d
+		}
+		{
+			dependencies: [
+				"6101B58E6DDFAE12"
+				"3E8993250146504C"
+			]
+			description: ["Flight upgrade for an Eclipse chestplate. It eats power, so feed it."]
+			id: "4BE164D7639248CF"
+			rewards: [
+				{
+					id: "302ABDCE3B807265"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 8
+					id: "1F0F2E907BBF0D05"
+					item: "minecraft:phantom_membrane"
+					type: "item"
+				}
+				{
+					count: 15
+					id: "5C2618763AD95CE4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0B8A624F06297609"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "30965057547A274D"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "0DC09CB50882D694"
+				item: "justdirethings:upgrade_flight"
+				type: "item"
+			}]
+			title: "Creative-ish Flight"
+			x: 11.9d
+			y: 5.1d
+		}
+		{
+			dependencies: ["6101B58E6DDFAE12"]
+			description: ["Craft a Ferricore template. Templates move a tool up a tier and keep its upgrades."]
+			id: "26C53F94D59AB196"
+			optional: true
+			rewards: [
+				{
+					id: "6E7F112CE8094EEE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "2A4521AF2E29C974"
+					item: "justdirethings:upgrade_blank"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7DB5C2A118446FA4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3450E4254E98686E"
+				item: "justdirethings:template_ferricore"
+				type: "item"
+			}]
+			title: "Template Copier"
+			x: 13.6d
+			y: 5.1d
+		}
+		{
+			dependencies: ["4CBD92CD7B6D5041"]
+			description: ["The Block Breaker breaks the block in front of it. Point it away from your house."]
+			id: "5FB1801309D818DD"
+			rewards: [
+				{
+					id: "4411ED0ED02C6627"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "49FAA82AE0F0B880"
+					item: "minecraft:observer"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "503E32EBB31F59A1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "78E04304A0E21A52"
+				item: "justdirethings:blockbreakert1"
+				type: "item"
+			}]
+			title: "Break Stuff"
+			x: 0.0d
+			y: 6.8d
+		}
+		{
+			dependencies: ["5FB1801309D818DD"]
+			description: ["The Block Placer puts blocks down. Pair it with a breaker and you have a cobble farm, a tree farm, a lifestyle."]
+			id: "2FDDEF2966C04F0C"
+			rewards: [
+				{
+					id: "53C6ED8CBDEFECE6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "7D95FBB89F5A0110"
+					item: "minecraft:hopper"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0A24C08204CAFC40"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "31C549DC5F58F96C"
+				item: "justdirethings:blockplacert1"
+				type: "item"
+			}]
+			title: "Place Stuff"
+			x: 1.7d
+			y: 6.8d
+		}
+		{
+			dependencies: ["5FB1801309D818DD"]
+			description: ["The Clicker right-clicks for you. Levers, cows, villagers. It does not get bored."]
+			id: "7FD6D53E2F8FABA6"
+			rewards: [
+				{
+					id: "05D1EEAA21FAE744"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 8
+					id: "05EE1D6C920767C2"
+					item: "minecraft:lever"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0BD45BD3551CAB10"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "7A3CACE3C56FC3AB"
+				item: "justdirethings:clickert1"
+				type: "item"
+			}]
+			title: "Click Stuff"
+			x: 3.4d
+			y: 6.8d
+		}
+		{
+			dependencies: ["5FB1801309D818DD"]
+			description: ["The Sensor sends a redstone signal when it sees a block or a mob it knows."]
+			id: "4695693C71C1760D"
+			rewards: [
+				{
+					id: "69E90C0D7D2C4641"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 32
+					id: "64B6567769E4BC8F"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "73FF33755528F50B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "27B80B752566F0A3"
+				item: "justdirethings:sensort1"
+				type: "item"
+			}]
+			title: "Watch Stuff"
+			x: 5.1d
+			y: 6.8d
+		}
+		{
+			dependencies: ["5FB1801309D818DD"]
+			description: ["The Item Collector pulls dropped items in. Your mob farm floor will thank you."]
+			id: "01F756672C33F965"
+			rewards: [
+				{
+					id: "67BC9BEAD9A3018F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "05DD03DC066429BD"
+					item: "minecraft:chest"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "579FF4E587C75A90"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "67A6542AFB1D1AFB"
+				item: "justdirethings:itemcollector"
+				type: "item"
+			}]
+			title: "Pick Up After Yourself"
+			x: 6.8d
+			y: 6.8d
+		}
+		{
+			dependencies: ["5FB1801309D818DD"]
+			description: ["A Fluid Collector and a Fluid Placer. Drain the ocean, one bucket at a time. Very fast buckets."]
+			id: "1ACE4B982638CA12"
+			rewards: [
+				{
+					id: "76EF22D954E24BAC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "4210432BB1C5C930"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "49A0223DE3550A7D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "130D5B4B46C68B50"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4D5C445E98B4F150"
+					item: "justdirethings:fluidcollectort1"
+					type: "item"
+				}
+				{
+					id: "162B58E406C00243"
+					item: "justdirethings:fluidplacert1"
+					type: "item"
+				}
+			]
+			title: "Fluid Logistics"
+			x: 8.5d
+			y: 6.8d
+		}
+		{
+			dependencies: [
+				"2FDDEF2966C04F0C"
+				"7FD6D53E2F8FABA6"
+				"6867D6411DA66DC1"
+			]
+			description: ["Tier 2 breaker, placer and clicker. They use power, act faster and reach farther. They also read filters."]
+			id: "49322EDD3723ACDC"
+			rewards: [
+				{
+					id: "62B96C52A36806C3"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "62B0436454C24D2F"
+					item: "justdirethings:machinesettingscopier"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "76AD64ED81701608"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "238A61C0B043771A"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "187BE43E12C4E2C0"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3E87FAB6B7B1EF4C"
+					item: "justdirethings:blockbreakert2"
+					type: "item"
+				}
+				{
+					id: "26452CC57F83D3DF"
+					item: "justdirethings:blockplacert2"
+					type: "item"
+				}
+				{
+					id: "0F30877B2D8E2535"
+					item: "justdirethings:clickert2"
+					type: "item"
+				}
+			]
+			title: "Smarter Machines"
+			x: 3.4d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"01F756672C33F965"
+				"167C3DE797AA82CB"
+			]
+			description: ["The Player Accessor lets pipes reach into a player's inventory. Ask before you use it on a friend."]
+			id: "52B3BD81DC5D8055"
+			optional: true
+			rewards: [
+				{
+					id: "527B6344AF4E1443"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 8
+					id: "274B6943B8251815"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "40F5F8E230A63C0C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "1BC2309EDE90DDEA"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3BF56CCC41626337"
+				item: "justdirethings:playeraccessor"
+				type: "item"
+			}]
+			title: "Remote Inventory"
+			x: 6.8d
+			y: 8.5d
+		}
+		{
+			dependencies: ["167C3DE797AA82CB"]
+			description: ["The Experience Holder stores your levels and gives them back. Enchanting without the grind."]
+			id: "57C6E8E1114B3481"
+			rewards: [
+				{
+					id: "59301ACEA38EE207"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 16
+					id: "1FC0C0AAEE0DB4EA"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4B0AB5F305ACBB37"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "78B9C79C0A7F3C08"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7A83589B9821EDCA"
+				item: "justdirethings:experienceholder"
+				type: "item"
+			}]
+			title: "XP Piggy Bank"
+			x: 8.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["167C3DE797AA82CB"]
+			description: ["The Creature Catcher holds one mob. Throw it again to let the mob out. Do not put a creeper in your pocket."]
+			id: "0D4E8A253B850CF9"
+			rewards: [
+				{
+					id: "54A2C3B47FC766B2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "4A6D284F747D8AF0"
+					item: "minecraft:lead"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0D0572A8E1A5F990"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "6329861D784C9D66"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "690364B85990E6C3"
+				item: "justdirethings:creaturecatcher"
+				type: "item"
+			}]
+			title: "Pokemob"
+			x: 0.0d
+			y: 10.2d
+		}
+		{
+			dependencies: ["167C3DE797AA82CB"]
+			description: ["The Totem of Death Recall takes you back to where you died. Your stuff is still there. Probably."]
+			id: "24580AFEB355B8B1"
+			rewards: [
+				{
+					id: "25F3548529FEB42D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "45AF91763DD74CC6"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0CACD61CD85765CF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "68727FD1859FCB09"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "69957D90046556DC"
+				item: "justdirethings:totem_of_death_recall"
+				type: "item"
+			}]
+			title: "Return to Sender"
+			x: 1.7d
+			y: 10.2d
+		}
+		{
+			dependencies: ["167C3DE797AA82CB"]
+			description: ["The Blazejet Wand throws you forward. Aim first. Then aim again."]
+			id: "118A624433A7F3AA"
+			rewards: [
+				{
+					id: "3F4B7A7A6BB1601A"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 16
+					id: "6E56CFB8FAEAA4BB"
+					item: "minecraft:feather"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "68AB04780D3269A4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "379FB8734A6353F2"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "5E202F8C356473D6"
+				item: {
+					Count: 1
+					id: "justdirethings:blazejet_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Rocket Stick"
+			x: 3.4d
+			y: 10.2d
+		}
+		{
+			dependencies: [
+				"118A624433A7F3AA"
+				"6867D6411DA66DC1"
+			]
+			description: ["The Voidshift Wand moves you through solid blocks. Walls are now a suggestion."]
+			id: "61341DEF05CA6E45"
+			rewards: [
+				{
+					id: "6647C29472E726D9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "0D036BB985D2704A"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "5C4B52D5CE77204C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7CED7BC85F98625D"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "38DF8BA9001588B5"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "4CF49D2A15B78E25"
+				item: {
+					Count: 1
+					id: "justdirethings:voidshift_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Walk Through Walls"
+			x: 5.1d
+			y: 10.2d
+		}
+		{
+			dependencies: [
+				"61341DEF05CA6E45"
+				"3E8993250146504C"
+			]
+			description: ["The Eclipse Gate Wand opens a hole in a wall for a short time. Anyone can walk through it. Anyone."]
+			id: "74A2889DD41C54E1"
+			rewards: [
+				{
+					id: "18AC936EC5A8F244"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 4
+					id: "38347EF4DF1D19E4"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+				{
+					count: 15
+					id: "57E076B32AE12900"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "30B3A29D659CD352"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "60FFD5815C440558"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "22FBBAFD06C3E8C1"
+				item: {
+					Count: 1
+					id: "justdirethings:eclipsegate_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Make Your Own Door"
+			x: 6.8d
+			y: 10.2d
+		}
+		{
+			dependencies: ["078D7DE29156E485"]
+			description: ["The Polymorphic Wand changes the color of wool, glass and more. Interior design, now with magic."]
+			id: "53FECD7B4563BD15"
+			optional: true
+			rewards: [
+				{
+					id: "26128EE4E3BA506A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "6FE40B8AABFBDAC6"
+					item: "minecraft:white_dye"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3E4E5A8835532812"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "5B7E1348D696C1CE"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "222817D027D435BA"
+				item: {
+					Count: 1
+					id: "justdirethings:polymorphic_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Recolor Everything"
+			x: 8.5d
+			y: 10.2d
+		}
+		{
+			dependencies: ["167C3DE797AA82CB"]
+			description: ["Blazegold and an eye of ender make a Portal Gun. Shoot two portals and walk between them."]
+			id: "09605576D0AF2397"
+			rewards: [
+				{
+					id: "24AAE5E1CE701FB4"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "6960C7A015DA2714"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3E8E532CEB5BB80E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "2F904EB54B26DFF6"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "72F048A34E0C7337"
+				item: "justdirethings:portalgun"
+				type: "item"
+			}]
+			title: "Now You're Thinking"
+			x: 10.2d
+			y: 10.2d
+		}
+		{
+			dependencies: [
+				"09605576D0AF2397"
+				"078D7DE29156E485"
+				"59617055E9A70CFF"
+			]
+			description: ["A Portal Fluid Catalyst in polymorphic fluid makes unstable portal fluid. Tier 3 Goo makes it stable."]
+			id: "17DE8255E1AE2D2E"
+			rewards: [
+				{
+					id: "794D79965E3647C5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 2
+					id: "5A5E9434AD7D9917"
+					item: "justdirethings:portal_fluid_catalyst"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "3A8C625E94A9957D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "08342B0065194271"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "2A377F8F80FAF044"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "439DCB3F73EAB9B8"
+				item: "justdirethings:portal_fluid_bucket"
+				type: "item"
+			}]
+			title: "Thinking With Fluids"
+			x: 11.9d
+			y: 10.2d
+		}
+		{
+			dependencies: [
+				"17DE8255E1AE2D2E"
+				"6867D6411DA66DC1"
+			]
+			description: ["Fill its canister with portal fluid. Portals now reach far, far away."]
+			id: "72026D123894DF85"
+			rewards: [
+				{
+					id: "4DC6E4689D871913"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 16
+					id: "151EF558B816DE62"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 15
+					id: "783FCB6F075A75D7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "50CDE5224070F948"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "5A4DE71907B1D7C3"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "48DAB7B4FE96C189"
+				item: "justdirethings:portalgun_v2"
+				type: "item"
+			}]
+			title: "Portal Gun Mk II"
+			x: 13.6d
+			y: 10.2d
+		}
+		{
+			dependencies: ["5BBE1C056C222604"]
+			description: ["Tier 4 Goo turns Budding Amethyst into a Budding Time Crystal. Wait for it to grow. Patience is the irony here."]
+			id: "11810A7487DD5548"
+			rewards: [
+				{
+					id: "432A7E2909F05EAB"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 32
+					id: "4C1B0F9DCEFE2E8C"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "73AC9AA2C3FA29F8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1BDF0FD7CBC04961"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "0EDAB23BF91BB05A"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				count: 8L
+				id: "7A7FAED27B64CCFB"
+				item: "justdirethings:time_crystal"
+				type: "item"
+			}]
+			title: "Time Is a Crystal"
+			x: 13.6d
+			y: 6.8d
+		}
+		{
+			dependencies: ["11810A7487DD5548"]
+			description: ["The Time Wand makes crops, furnaces and machines go faster. Your farm is now on espresso."]
+			id: "358B33F769EE4AEC"
+			rewards: [
+				{
+					id: "71BA3D7AC2004E0D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 64
+					id: "526A87036CD6DA1E"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "543008EB7A2515C7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "585B2996A2F432EA"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "6679AE459006AB32"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "1B84A03E7F9339A2"
+				item: "justdirethings:time_wand"
+				type: "item"
+			}]
+			title: "Speed It Up"
+			x: 15.299999999999999d
+			y: 5.95d
+		}
+		{
+			dependencies: [
+				"11810A7487DD5548"
+				"078D7DE29156E485"
+			]
+			description: ["Throw a Time Crystal into polymorphic fluid. Do not drink it. You will be late."]
+			id: "279CBED84EF0852F"
+			rewards: [
+				{
+					id: "7135B06D7DACD25D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 4
+					id: "1A07567AF8BEBB6A"
+					item: "justdirethings:time_crystal"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "40A7BA92186BF73C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "12A0AA5CFEC41043"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "0720E28F1CEF2C90"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2105240D1920BCAD"
+				item: "justdirethings:time_fluid_bucket"
+				type: "item"
+			}]
+			title: "Liquid Time"
+			x: 15.299999999999999d
+			y: 7.6499999999999995d
+		}
+		{
+			dependencies: [
+				"358B33F769EE4AEC"
+				"279CBED84EF0852F"
+				"3E8993250146504C"
+			]
+			description: ["Eclipse Alloy, time crystals and liquid time. It undoes things. Use it with care. Or with no care, then use it again."]
+			id: "4562EB9388146FBC"
+			rewards: [
+				{
+					id: "1E024857AE5689DE"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "21E6D5752A837739"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					count: 25
+					id: "5FFD47DB261194B0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2083A1E0A6278AC0"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6DF633E4670989C3"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "197D317FD8E4D613"
+				item: "justdirethings:paradoxmachine"
+				type: "item"
+			}]
+			title: "The Paradox Machine"
+			x: 17.0d
+			y: 6.8d
+		}
+	]
+	title: "Just Dire Things"
+}

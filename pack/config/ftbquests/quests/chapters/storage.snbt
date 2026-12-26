@@ -1,0 +1,4339 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "storage"
+	group: ""
+	icon: "ae2:controller"
+	id: "34560F2FAB74139C"
+	order_index: 8
+	quest_links: [
+		{
+			id: "3EBBB5EB0162EB0E"
+			linked_quest: "48391ED9534F4E21"
+			x: 20.4d
+			y: 13.6d
+		}
+		{
+			id: "7F4DC984AD89CF11"
+			linked_quest: "5E6646DDD27AAF80"
+			x: 18.7d
+			y: -6.375d
+		}
+		{
+			id: "24A7208498023CB0"
+			linked_quest: "12C83801A4DE645B"
+			x: 22.099999999999998d
+			y: -5.1d
+		}
+	]
+	quests: [
+		{
+			description: ["AE2 starts at a meteorite: look for a crater, or charge a compass into a Meteorite Compass. Mine certus and budding certus, but leave Flawless budding blocks where they are. The sky delivers, but only once."]
+			id: "12078B503DD2C28F"
+			rewards: [
+				{
+					id: "31B481253616EA4C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7DF5F4280356DE04"
+					item: "minecraft:compass"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2A8670B7829B1A83"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "572FC11C7BD05BD3"
+				structure: "ae2:meteorite"
+				type: "structure"
+			}]
+			title: "Fallen Sky"
+			x: -3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12078B503DD2C28F"]
+			description: ["Break the Mysterious Cube in the middle of a meteorite without Silk Touch. It drops all 4 presses, and the Inscriber needs them. Mystery solved with a pickaxe."]
+			id: "48975C2D0D345D16"
+			rewards: [
+				{
+					id: "650446795A58FCE9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "2731BEEC7990261F"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5735BD2D9A476A6D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2FAAAA4E62C1CD63"
+					item: "ae2:silicon_press"
+					type: "item"
+				}
+				{
+					id: "0BA91EDF5C1155D5"
+					item: "ae2:logic_processor_press"
+					type: "item"
+				}
+				{
+					id: "3079D301712932F8"
+					item: "ae2:calculation_processor_press"
+					type: "item"
+				}
+				{
+					id: "659E8EC930010462"
+					item: "ae2:engineering_processor_press"
+					type: "item"
+				}
+			]
+			title: "Cube Breaker"
+			x: -1.7d
+			y: -1.7d
+		}
+		{
+			dependencies: ["12078B503DD2C28F"]
+			description: ["Mine certus clusters in meteorites. A fully grown cluster drops 4 crystals, an unfinished bud only dust, so patience pays in rocks."]
+			id: "342B319E2C1F972E"
+			rewards: [
+				{
+					id: "73746903A21E0734"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 16
+					id: "00F9BF65CFFE3EC1"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "053A81313AD189C8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4894291E2B34BE78"
+				item: "ae2:certus_quartz_crystal"
+				type: "item"
+			}]
+			title: "Certus-fied"
+			x: -1.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["342B319E2C1F972E"]
+			description: ["Power the Charger from the top or bottom with FE or AE cable. With no power yet, put a Crank on it and right-click: you are the generator now."]
+			id: "2B00216DF5CE395A"
+			rewards: [
+				{
+					id: "17D46B5144CD3CFC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2A3463C4880C5A66"
+					item: "ae2:crank"
+					type: "item"
+				}
+				{
+					id: "6F4D3F4753F92A8E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1D2E670BEB36CEF9"
+				item: "ae2:charger"
+				type: "item"
+			}]
+			title: "Charge It"
+			x: 0.0d
+			y: -1.7d
+		}
+		{
+			dependencies: ["342B319E2C1F972E"]
+			description: ["Smelt certus quartz dust into silicon. Every processor needs it, so consider this your startup."]
+			id: "648A517D44F56E09"
+			rewards: [
+				{
+					id: "3AE5AC9A6B203503"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 16
+					id: "15F7736B1D86778F"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "135DD389F3C7C57F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "6F06A787A871DC53"
+				item: "ae2:silicon"
+				type: "item"
+			}]
+			title: "Silicon Valley"
+			x: 0.0d
+			y: 1.7d
+		}
+		{
+			dependencies: ["2B00216DF5CE395A"]
+			description: ["Charge certus in a Charger. Next, make Fluix with it."]
+			id: "3713F9F02B9FF33B"
+			rewards: [
+				{
+					id: "47983F182BFD1FE1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "21CB8BFDBA857542"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "38E3682E991102B6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0545D0ABB696AB70"
+				item: "ae2:charged_certus_quartz_crystal"
+				type: "item"
+			}]
+			title: "Static Cling"
+			x: 1.7d
+			y: -1.7d
+		}
+		{
+			dependencies: ["3713F9F02B9FF33B"]
+			description: ["Throw charged certus, redstone and nether quartz together into water. Out comes Fluix for cables and machine cores, purple and very pleased with itself."]
+			id: "4AB40D1999DEFD87"
+			rewards: [
+				{
+					id: "2064C174A1C1EFA0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "773CB3756F240EE0"
+					item: "minecraft:sticky_piston"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "28AB0F93F89A08C8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "55A62D5E1A8BA831"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			title: "Bath Time"
+			x: 3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3713F9F02B9FF33B"]
+			description: ["Throw a certus block and charged certus into water to get budding certus. It wears out as it grows; repair it the same way."]
+			id: "31624319895B4708"
+			rewards: [
+				{
+					id: "6050B1BB1B26992F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 4
+					id: "4F7AD829FA344CD0"
+					item: "ae2:charged_certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1B11AFBE40C0AE6C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "374E48BBCF7C6D8C"
+				item: "ae2:damaged_budding_quartz"
+				type: "item"
+			}]
+			title: "Grow Your Own"
+			x: 3.4d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"31624319895B4708"
+				"4AB40D1999DEFD87"
+			]
+			description: ["Place powered accelerators against the budding block; cables connect only to the two ends with the pink marks. Then look at a fully grown cluster and feel like a proud farmer."]
+			id: "7410299F98263C77"
+			rewards: [
+				{
+					id: "27BEA526FAFBAA7B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "323CBB55F3ED8FC2"
+					item: "ae2:quartz_glass"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "400D7FFD9B2AFDA2"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "0C1983CACECD2E44"
+					item: "ae2:growth_accelerator"
+					type: "item"
+				}
+				{
+					id: "320F96B9A2294883"
+					observe_type: 0
+					timer: 0L
+					to_observe: "ae2:quartz_cluster"
+					type: "observation"
+				}
+			]
+			title: "Speed Gardening"
+			x: 5.1d
+			y: -1.7d
+		}
+		{
+			dependencies: ["7410299F98263C77"]
+			description: ["Higher tiers of accelerator tick the crystals more often and use more power. The crystals did not ask for this."]
+			id: "1EF99FCB1F5519CA"
+			optional: true
+			rewards: [
+				{
+					id: "621E1A216C2D06B1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "7D0353931F61AD9C"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "172C4A5775180219"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "114AC8EBE9207E78"
+				item: "ae2growthtiers:advanced_growth_accelerator"
+				type: "item"
+			}]
+			title: "Miracle Gro"
+			x: 6.8d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"4AB40D1999DEFD87"
+				"648A517D44F56E09"
+				"48975C2D0D345D16"
+			]
+			description: ["The press goes in the top or bottom slot, material in the middle. Pipes fill the slot of the side they touch, so give the Inscriber a certus wrench to turn it."]
+			id: "0EEE42F39085F283"
+			rewards: [
+				{
+					id: "59CA543F76B0FA38"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "765E7AA21E20ED99"
+					item: "ae2:certus_quartz_wrench"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7B2434B7B523C39C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4EC3D343541F21A8"
+				item: "ae2:inscriber"
+				type: "item"
+			}]
+			title: "Press Gang"
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0EEE42F39085F283"]
+			description: ["Print a gold circuit and a silicon circuit. Then press them with redstone: printed circuit on top, redstone in the middle, silicon below, like a very nerdy sandwich."]
+			id: "262E2990656CFE56"
+			rewards: [
+				{
+					id: "5ABE94D6BABB3F8E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "72E96E323C3944F0"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5F476F48C893E3B6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "734C8FD720D03E06"
+				item: "ae2:logic_processor"
+				type: "item"
+			}]
+			title: "Pure Logic"
+			x: 6.8d
+			y: -1.7d
+		}
+		{
+			dependencies: ["0EEE42F39085F283"]
+			description: ["The same steps as the logic processor, with certus quartz and the calculation press."]
+			id: "4166CC4E36DCB550"
+			rewards: [
+				{
+					id: "557EFAFED649FC46"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "2516B7F1C18F1D42"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7ECC2BD33E325744"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "1D18C12540F7FF45"
+				item: "ae2:calculation_processor"
+				type: "item"
+			}]
+			title: "Do the Math"
+			x: 6.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0EEE42F39085F283"]
+			description: ["The same steps again, with diamond and the engineering press. With all three you can build a network, and brag about it."]
+			id: "5F8B30E59B216500"
+			rewards: [
+				{
+					id: "730B5B18A7E00D2C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "47186C467F72D93B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "180B5FF3CA76D5A4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "6C7DA1419042A443"
+				item: "ae2:engineering_processor"
+				type: "item"
+			}]
+			title: "Diamond Engineering"
+			x: 6.8d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"262E2990656CFE56"
+				"4166CC4E36DCB550"
+				"5F8B30E59B216500"
+			]
+			description: ["The ME Controller takes FE directly and holds a small power buffer. Only one controller structure per network: there can be only one boss."]
+			id: "54C5449C2481810B"
+			rewards: [
+				{
+					id: "03E62A7ED21E021F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 16
+					id: "0F0ACE228C3FB62C"
+					item: "ae2:fluix_glass_cable"
+					type: "item"
+				}
+				{
+					id: "6254D89611C32733"
+					table_id: 4090579823139365599L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "0647EADEE2404DF3"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "064F5E9E4024342D"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "11E2B4FED31F8302"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			title: "Mission Control"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54C5449C2481810B"]
+			description: ["Elsewhere in AE2 a cable carries 8 channels and a dense cable 32, but in this pack channels are unlimited, so never count them. Colored cables do not connect to each other; Fluix connects to all."]
+			id: "7DDBE69C822F4EF8"
+			rewards: [
+				{
+					id: "716BEEF2AEA3E0A6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "7E9C227A8FED2497"
+					item: "ae2:fluix_covered_dense_cable"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "33A18ABBC7B8A8B7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7539F7E832BC721F"
+					item: "ae2:fluix_smart_cable"
+					type: "item"
+				}
+				{
+					id: "55BD9140ECABC88B"
+					type: "checkmark"
+				}
+			]
+			title: "Channel Surfing"
+			x: 10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54C5449C2481810B"]
+			description: ["The Energy Acceptor turns FE into AE, 2 FE for 1 AE. A Vibration Chamber burns fuel, but a real generator is far better."]
+			id: "640BC8FEB33F2C2A"
+			rewards: [
+				{
+					id: "649EBE2CF82919C8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4B880C1A89F1D610"
+					item: "ae2:vibration_chamber"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "073F0B1E8E846027"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0F75E47D483E53F7"
+				item: "ae2:energy_acceptor"
+				type: "item"
+			}]
+			title: "Plug It In"
+			x: 10.2d
+			y: -1.7d
+		}
+		{
+			dependencies: ["640BC8FEB33F2C2A"]
+			description: ["Without storage, one large insert can drain the network and make it reboot. One Energy Cell fixes that, and your blood pressure."]
+			id: "2DA6D9240C0276BB"
+			rewards: [
+				{
+					id: "4205E5A84999BD21"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "7DF2B6E6143F437B"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7DE86B216D643493"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "235759A35AFCC229"
+				item: "ae2:energy_cell"
+				type: "item"
+			}]
+			title: "Surge Protection"
+			x: 11.9d
+			y: -1.7d
+		}
+		{
+			dependencies: ["7DDBE69C822F4EF8"]
+			description: ["The ME Drive holds up to 10 storage cells. Next, make a cell for it."]
+			id: "70F064B3CC852AFC"
+			rewards: [
+				{
+					id: "3F9107E6960B9659"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7A13C0F4F39DD50D"
+					item: "ae2:item_cell_housing"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0F954F83320AC3DF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4C37214EE2EE5D4C"
+				item: "ae2:drive"
+				type: "item"
+			}]
+			title: "Drive Time"
+			x: 11.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70F064B3CC852AFC"]
+			description: ["Put the cell in the drive. It has bytes and only 63 types, so a junk drawer of different items fills it fast."]
+			id: "44C39A13C2F15E6C"
+			rewards: [
+				{
+					id: "1B2BCA79E8F2A474"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "606BE26807EF1D40"
+					item: "ae2:cell_component_4k"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0772CF154598F9B0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0F4D3D5E179D66B7"
+				item: "ae2:item_storage_cell_1k"
+				type: "item"
+			}]
+			title: "First Cell"
+			x: 13.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44C39A13C2F15E6C"]
+			description: ["ExtendedAE Infinity Cells give water or cobblestone with no limit. Great for autocrafting, terrible for the cobble generator's self-esteem."]
+			id: "3F2421ABBC7329F8"
+			optional: true
+			rewards: [
+				{
+					id: "3CBD3A5AEBA90972"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3C4A669531DE0A8A"
+					item: "ae2:cell_component_16k"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1AE0A50AEDAD0E2F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "6F93F7260D1E4CD5"
+				item: "expatternprovider:infinity_cell"
+				type: "item"
+			}]
+			title: "Endless Water"
+			x: 15.299999999999999d
+			y: -1.7d
+		}
+		{
+			dependencies: ["44C39A13C2F15E6C"]
+			description: ["Each step needs three of the tier below. Make a 64k cell, and a spare 64k component for the Condenser."]
+			id: "651EE0B666DD2BD7"
+			rewards: [
+				{
+					id: "51BDA8ACA8C6DF59"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6365875E42232926"
+					item: "ae2:condenser"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "08F740D5171E5C8D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5E4B07C24E53C663"
+					item: "ae2:item_storage_cell_64k"
+					type: "item"
+				}
+				{
+					id: "3440A48C379DB0FC"
+					item: "ae2:cell_component_64k"
+					type: "item"
+				}
+			]
+			title: "Size Matters"
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["651EE0B666DD2BD7"]
+			description: ["Set a Matter Condenser to singularity mode and put a 64k component in its top slot. It eats 256,000 items for each singularity, so feed it your cobblestone regrets."]
+			id: "5119D40D7DC55A5C"
+			rewards: [
+				{
+					id: "25BC8B70319D4138"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "6811A9B371A37E34"
+					item: "ae2:singularity"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4760FC4DD66B5564"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "6B30CDC9B37C2639"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "47BEB2EC391FC1FE"
+					item: "ae2:condenser"
+					type: "item"
+				}
+				{
+					id: "4C057037D3B4B581"
+					item: "ae2:singularity"
+					type: "item"
+				}
+			]
+			title: "Matter Muncher"
+			x: 20.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70F064B3CC852AFC"]
+			description: ["The Crafting Terminal lets you see and craft with everything in the network. Middle-click an item you already have to order more of it."]
+			id: "5E27EFD58F20FDE3"
+			rewards: [
+				{
+					id: "3E5C838F69F34282"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "4F7C6F57EB5625BF"
+					item: "ae2:formation_core"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "229915AB7F3AEFA1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "047B6B7C156FD5FC"
+				item: "ae2:crafting_terminal"
+				type: "item"
+			}]
+			title: "Window Shopping"
+			x: 13.6d
+			y: 1.7d
+		}
+		{
+			dependencies: ["5E27EFD58F20FDE3"]
+			description: ["An Import Bus pulls items into the network, an Export Bus pushes a chosen item out. Put them on a cable against a machine."]
+			id: "115BBB2C1C096225"
+			rewards: [
+				{
+					id: "7709EF7D321983EA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "13867526A3762186"
+					item: "ae2:annihilation_core"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "30B83E013C42E246"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "79CFDCDDCC9C30B1"
+					item: "ae2:import_bus"
+					type: "item"
+				}
+				{
+					id: "06313000CA6C985F"
+					item: "ae2:export_bus"
+					type: "item"
+				}
+			]
+			title: "Bus Stop"
+			x: 15.299999999999999d
+			y: 1.7d
+		}
+		{
+			dependencies: ["115BBB2C1C096225"]
+			description: ["A Storage Bus makes a chest, drawer or tank part of your network storage. Set its priority so items go to the right place."]
+			id: "2FFCF0331225D512"
+			rewards: [
+				{
+					id: "795306365255BE37"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "5E417A03E495C212"
+					item: "minecraft:piston"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6E6FBF731CE52341"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7F6FD80E4E599B20"
+				item: "ae2:storage_bus"
+				type: "item"
+			}]
+			title: "Adopted Chests"
+			x: 17.0d
+			y: 1.7d
+		}
+		{
+			dependencies: ["2FFCF0331225D512"]
+			description: ["The ME Interface keeps a set stock of items or fluids inside itself, so pipes and machines can take them or push into the network."]
+			id: "49FE2C84EAC96384"
+			rewards: [
+				{
+					id: "31D7EBC7E1F12C19"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "2EDC2A923892B087"
+					item: "ae2:basic_card"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "40C4206F36D07A0B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "53C3704709AC3A48"
+				item: "ae2:interface"
+				type: "item"
+			}]
+			title: "Stock Broker"
+			x: 18.7d
+			y: 1.7d
+		}
+		{
+			dependencies: ["115BBB2C1C096225"]
+			description: ["Speed cards make buses and machines faster. Capacity cards give more filter slots."]
+			id: "6816DE9922DF2DF8"
+			rewards: [
+				{
+					id: "7A4EB16F7D87E981"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "1895B8348CCD7114"
+					item: "ae2:advanced_card"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "415A402B73174911"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6B9003B3BD4796A6"
+					item: "ae2:speed_card"
+					type: "item"
+				}
+				{
+					id: "7C8C34A901C2EB9B"
+					item: "ae2:capacity_card"
+					type: "item"
+				}
+			]
+			title: "Deal Me In"
+			x: 17.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["5E27EFD58F20FDE3"]
+			description: ["Write a recipe onto a Blank Pattern in the Pattern Encoding Terminal. Crafting patterns are for the crafting grid, processing patterns for machines."]
+			id: "05243CD8264AD601"
+			rewards: [
+				{
+					id: "23085891ACB832DE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "354251CF6C44F241"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "70E7240E0624D740"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1E0E77A271C7D58D"
+				item: "ae2:pattern_encoding_terminal"
+				type: "item"
+			}]
+			title: "Pattern Recognition"
+			x: 15.299999999999999d
+			y: 5.1d
+		}
+		{
+			dependencies: ["05243CD8264AD601"]
+			description: ["The Pattern Provider pushes a pattern's ingredients into the block next to it. It sends all of them at once or nothing, so the target needs room for the whole recipe."]
+			id: "30E49E6098D4578E"
+			rewards: [
+				{
+					id: "5390FFC5DEA4EAAD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "48F3F41905CDD430"
+					item: "ae2:formation_core"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0F4FBAB2895BC366"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "47DCE81D95AC8BEF"
+				item: "ae2:pattern_provider"
+				type: "item"
+			}]
+			title: "Special Delivery"
+			x: 17.0d
+			y: 5.1d
+		}
+		{
+			dependencies: ["30E49E6098D4578E"]
+			description: ["Place a Molecular Assembler against a Pattern Provider with crafting patterns and give it network power. The result goes back by itself, which beats clicking."]
+			id: "57ACD8AB04D37D0F"
+			rewards: [
+				{
+					id: "2416F52FC795165F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "79B832BDA641C0E0"
+					item: "ae2:crafting_unit"
+					type: "item"
+				}
+				{
+					id: "190AAF1D41FBADB0"
+					table_id: 6990489599121708076L
+					type: "choice"
+				}
+				{
+					count: 8
+					id: "075B351B3F171826"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "07B84E3A648CC74F"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "05ACA67F2668AB6D"
+				item: "ae2:molecular_assembler"
+				type: "item"
+			}]
+			title: "Robot Hands"
+			x: 18.7d
+			y: 5.1d
+		}
+		{
+			dependencies: ["30E49E6098D4578E"]
+			description: ["Nothing autocrafts without a Crafting CPU. Build a solid box of crafting blocks with at least one Crafting Storage; each CPU runs one job at a time."]
+			id: "13B27FC2D2FD8330"
+			rewards: [
+				{
+					id: "5CA996778C5CED44"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2C1DE91E48A42866"
+					item: "ae2:cell_component_4k"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "395EDB63EC39FCE2"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "23106C7164000CF8"
+					item: "ae2:crafting_unit"
+					type: "item"
+				}
+				{
+					id: "55C392A1E304886D"
+					item: "ae2:1k_crafting_storage"
+					type: "item"
+				}
+			]
+			title: "Big Brain"
+			x: 18.7d
+			y: 6.8d
+		}
+		{
+			dependencies: ["13B27FC2D2FD8330"]
+			description: ["Storage sets how large a job can be, and Co-Processing Units let the CPU push more ingredients at once. Build a second CPU too."]
+			id: "3E3780776EBDEA77"
+			rewards: [
+				{
+					id: "559A2FD065748C33"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5B022E00C0C3C6E0"
+					item: "ae2:crafting_monitor"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2DDD10F304BC2DD3"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0D846587FDFD96AB"
+					item: "ae2:16k_crafting_storage"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2726DE499E440D86"
+					item: "ae2:crafting_accelerator"
+					type: "item"
+				}
+			]
+			title: "Bigger Jobs"
+			x: 20.4d
+			y: 6.8d
+		}
+		{
+			dependencies: [
+				"57ACD8AB04D37D0F"
+				"13B27FC2D2FD8330"
+			]
+			description: ["For a furnace or any machine, the output must enter the network as an item: use an Import Bus, an Interface, or pipe it back into the provider. A Storage Bus on the output chest does not count."]
+			id: "164BC5B19FE13294"
+			rewards: [
+				{
+					id: "0AB956C4F33F4434"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 16
+					id: "31E213A45DEFD846"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0338833BF80175BA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "095796811712D14C"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+				{
+					id: "7475833D7F2C7DA3"
+					type: "checkmark"
+				}
+			]
+			title: "Return to Sender"
+			x: 20.4d
+			y: 5.1d
+		}
+		{
+			dependencies: ["164BC5B19FE13294"]
+			description: ["The Pattern Access Terminal edits the patterns of every provider from one screen. Your legs can retire."]
+			id: "1A2CDAE0F70E33EA"
+			optional: true
+			rewards: [
+				{
+					id: "6CD262CA8DCE5D37"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "01E49A1C151ED3BE"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1F6EF3E50E205913"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "472F9F2A2AB100DC"
+				item: "ae2:pattern_access_terminal"
+				type: "item"
+			}]
+			title: "Remote Editing"
+			x: 22.099999999999998d
+			y: 3.4d
+		}
+		{
+			dependencies: ["164BC5B19FE13294"]
+			description: ["A Crafting Card in an Export Bus or Interface orders the item by itself when stock runs out."]
+			id: "35C83FD02D15A864"
+			rewards: [
+				{
+					id: "2B008C7402DC91E1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "6B454C6ABFB76D5F"
+					item: "ae2:level_emitter"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0691D939F51EA735"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4EEF28C6991B24BC"
+				item: "ae2:crafting_card"
+				type: "item"
+			}]
+			title: "Never Run Out"
+			x: 22.099999999999998d
+			y: 5.1d
+		}
+		{
+			dependencies: ["35C83FD02D15A864"]
+			description: ["Set an item, an amount and a batch size in the ME Requester, and it keeps that stock. The item needs a crafting pattern."]
+			id: "068C642D71C87165"
+			rewards: [
+				{
+					id: "37040F01ED3F88BA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "64358549726B48B4"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2CA6D7799ECACE37"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "0965F6EDEA8F9376"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "32ED7D5ACBCF5085"
+					item: "merequester:requester"
+					type: "item"
+				}
+				{
+					id: "0C5260CEB9C6D00D"
+					item: "merequester:requester_terminal"
+					type: "item"
+				}
+			]
+			title: "Standing Order"
+			x: 23.8d
+			y: 5.1d
+		}
+		{
+			dependencies: ["3E3780776EBDEA77"]
+			description: ["ExtendedAE Plus, Expanded AE and Modern AE2 Additions pack many co-processors into one block."]
+			id: "59DBB0410912F502"
+			rewards: [
+				{
+					id: "71EDBBD223339022"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "72F117BBDB3BFD65"
+					item: "ae2:cell_component_16k"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "22B43520F3CA508B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "59DC5FE4F18679BD"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3BA3EEB907A751E9"
+				item: "extendedae_plus:4x_crafting_accelerator"
+				type: "item"
+			}]
+			title: "Parallel Parking"
+			x: 23.8d
+			y: 6.8d
+		}
+		{
+			dependencies: ["164BC5B19FE13294"]
+			description: ["The state controller switches blocking mode on every provider at once. A Mirror Pattern Provider copies the patterns of a master provider."]
+			id: "4A19C2BF8B8F4BED"
+			rewards: [
+				{
+					id: "381E358A9395F4C5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "773D7A3E4013F256"
+					item: "ae2:pattern_provider"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4838028CC2BB467E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "6049BDBB481A2A96"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3710BE88EE66123F"
+					item: "extendedae_plus:network_pattern_controller"
+					type: "item"
+				}
+				{
+					id: "3C15453A47103986"
+					item: "extendedae_plus:mirror_pattern_provider"
+					type: "item"
+				}
+			]
+			title: "Herding Providers"
+			x: 25.5d
+			y: 6.8d
+		}
+		{
+			dependencies: ["4A19C2BF8B8F4BED"]
+			description: ["Bind a machine with the Pattern Binder and its recipes appear as virtual patterns, with no encoding."]
+			id: "6978313A1A857550"
+			optional: true
+			rewards: [
+				{
+					id: "06E2E0E95D49D486"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "7355AF7C6928AFBA"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "06EC1F949A22B6C5"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "34CCCED60C3D8B2F"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5C2F6B00E4DDB553"
+					item: "aeallpattern:pattern_binder"
+					type: "item"
+				}
+				{
+					id: "7C40471C1062C921"
+					item: "aeallpattern:all_pattern_generator"
+					type: "item"
+				}
+			]
+			title: "Skip the Paperwork"
+			x: 27.2d
+			y: 6.8d
+		}
+		{
+			dependencies: ["164BC5B19FE13294"]
+			description: ["The Extended Pattern Provider has four times the pattern slots of the basic provider, in the same space."]
+			id: "1C8EE7D2BDC331F3"
+			rewards: [
+				{
+					id: "01728D3DFFE3981B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "5D201FE9C8831CE8"
+					item: "ae2:capacity_card"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3051C8F26F3C24BF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7AF55601718306A1"
+				item: "expatternprovider:ex_pattern_provider"
+				type: "item"
+			}]
+			title: "Roomier Providers"
+			x: 22.099999999999998d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1C8EE7D2BDC331F3"]
+			description: ["The Assembler Matrix is a multiblock that replaces rows of assemblers. It needs frame and wall blocks, pattern cores for recipes and craft cores to run them."]
+			id: "2081FA90713CD35E"
+			rewards: [
+				{
+					id: "4F5CFE913A0128C1"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5A2728A6CF10060A"
+					item: "expatternprovider:assembler_matrix_speed"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "22407AFD8A855473"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "71A503B6B6656259"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 8L
+					id: "71C21D456489373C"
+					item: "expatternprovider:assembler_matrix_frame"
+					type: "item"
+				}
+				{
+					id: "7545BCBFC0F1E7F3"
+					item: "expatternprovider:assembler_matrix_pattern"
+					type: "item"
+				}
+				{
+					id: "0655A9B386B3DA45"
+					item: "expatternprovider:assembler_matrix_crafter"
+					type: "item"
+				}
+			]
+			title: "Matrix Assembled"
+			x: 23.8d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2081FA90713CD35E"]
+			description: ["Build a sealed box from 3x3x3 to 9x9x9: super frames on every edge, super walls or matrix glass on the faces, plus cores inside."]
+			id: "6968C6ABF1ABA369"
+			optional: true
+			rewards: [
+				{
+					id: "62DB5ECEDC28A089"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "65FC6B137FE6FBDF"
+					item: "expatternprovider:assembler_matrix_glass"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "6787EF8A96279AF5"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3AF9297D4516A228"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "13667858DBC1E5CC"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					count: 8L
+					id: "4E514BCB579976C5"
+					item: "extendedae_plus:super_assembler_matrix_frame"
+					type: "item"
+				}
+				{
+					id: "4382B15231682FC7"
+					item: "extendedae_plus:assembler_matrix_hybrid_plus"
+					type: "item"
+				}
+			]
+			title: "Super Matrix"
+			x: 25.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["164BC5B19FE13294"]
+			description: ["The ME Caner fills and empties buckets and fluid cells for recipes that need them."]
+			id: "1D2AF253C3D7A937"
+			rewards: [
+				{
+					id: "14895F7AD5F259C2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 4
+					id: "6BA0113B11229E48"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3DB1032CB199A304"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2AA7B94F8424FA56"
+				item: "expatternprovider:caner"
+				type: "item"
+			}]
+			title: "Yes We Can"
+			x: 22.099999999999998d
+			y: 10.2d
+		}
+		{
+			dependencies: ["1C8EE7D2BDC331F3"]
+			description: ["Advanced AE providers can send each ingredient to a chosen face of the machine. Mark the pattern in the Advanced Pattern Encoder first."]
+			id: "6F9C12B21FDAA257"
+			rewards: [
+				{
+					id: "550E743D9FA4C14E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "28DA5A8F8A16FAC5"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "70282E93A7AF6CBD"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "39A1B9FC78DD7EC0"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5605570FAE885C4B"
+					item: "advanced_ae:adv_pattern_encoder"
+					type: "item"
+				}
+				{
+					id: "1176CB3584BE30D0"
+					item: "advanced_ae:small_adv_pattern_provider"
+					type: "item"
+				}
+			]
+			title: "Pick a Side"
+			x: 23.8d
+			y: 10.2d
+		}
+		{
+			dependencies: ["1C8EE7D2BDC331F3"]
+			description: ["The Expanded AE provider holds 72 patterns. Upgrade items turn old providers into new ones in place."]
+			id: "77243650AFAC9798"
+			rewards: [
+				{
+					id: "53F837184E39519D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6A08A4FFCCF3EA2C"
+					item: "expandedae:exp_pattern_provider_upgrade"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3054AF62CBC26582"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "5E48D2119037739B"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2AA3E691FD903994"
+				item: "expandedae:exp_pattern_provider"
+				type: "item"
+			}]
+			title: "Seventy-Two Slots"
+			x: 25.5d
+			y: 10.2d
+		}
+		{
+			dependencies: ["57ACD8AB04D37D0F"]
+			description: ["Extended Crafting tables go up to 9x9 for the biggest recipes. AE2 patterns cannot hold more than 3x3, no matter how nicely you ask."]
+			id: "757076FAE21481A0"
+			rewards: [
+				{
+					id: "45E70FFF67054DF4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "0E8479429E92B57D"
+					item: "extendedcrafting:black_iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5D5BB0EC364AD46F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "33AF5BAE7FD1371F"
+				item: "extendedcrafting:basic_table"
+				type: "item"
+			}]
+			title: "Supersized Crafting"
+			x: 18.7d
+			y: 11.9d
+		}
+		{
+			dependencies: ["57ACD8AB04D37D0F"]
+			description: ["Packaged Auto crafts recipes too big for a pattern. The Encoder writes the recipe into a Recipe Holder."]
+			id: "304639D5F0414B5F"
+			rewards: [
+				{
+					id: "2A8BA92D4C250D17"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "75457C3DF14DBB8B"
+					item: "packagedauto:recipe_holder"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "60672A369915E8CB"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4591BA48D3491748"
+				item: "packagedauto:encoder"
+				type: "item"
+			}]
+			title: "Packaged Deal"
+			x: 20.4d
+			y: 11.9d
+		}
+		{
+			dependencies: ["304639D5F0414B5F"]
+			description: ["Put the holder in a Packager and an Unpackager: packages go through AE2, and the Unpackager rebuilds the recipe. Both need power."]
+			id: "73CDA517FF24D519"
+			rewards: [
+				{
+					id: "3133436FF479BA6B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "30D125C0A07B6D22"
+					item: "packagedauto:me_package_component"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4B44FC9BFDECBBF3"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "6975640E461EE325"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "07CD74454B4FD438"
+					item: "packagedauto:packager"
+					type: "item"
+				}
+				{
+					id: "47523BCB7D722788"
+					item: "packagedauto:unpackager"
+					type: "item"
+				}
+			]
+			title: "Some Assembly Required"
+			x: 22.099999999999998d
+			y: 11.9d
+		}
+		{
+			dependencies: ["73CDA517FF24D519"]
+			description: ["A Package Distributor puts each ingredient into its own inventory. Bind a marker to each target."]
+			id: "179677856B4D6DD2"
+			optional: true
+			rewards: [
+				{
+					id: "0AC576AA1AC4AD47"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "525DA6FC54AABA29"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "386A9FDE6D06634D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "2C02C54C7C6BE210"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1B4ECF12EA9E7C60"
+					item: "packagedauto:distributor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "159EA0ACC2907B0B"
+					item: "packagedauto:distributor_marker"
+					type: "item"
+				}
+			]
+			title: "Place Settings"
+			x: 23.8d
+			y: 11.9d
+		}
+		{
+			dependencies: [
+				"73CDA517FF24D519"
+				"757076FAE21481A0"
+			]
+			description: ["Packaged crafters make Extended Crafting recipes. Feed one from an Unpackager and connect power."]
+			id: "2E53BA1A7F954662"
+			rewards: [
+				{
+					id: "099A2B4173B9793F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 2
+					id: "3EE379CC91809F11"
+					item: "extendedcrafting:redstone_catalyst"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5DC65D67360CC47F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "528C43F91CF4D984"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0904A77D76A3D4DB"
+				item: "packagedexcrafting:basic_crafter"
+				type: "item"
+			}]
+			title: "Going Large"
+			x: 23.8d
+			y: 13.6d
+		}
+		{
+			dependencies: ["2E53BA1A7F954662"]
+			description: ["The ultimate crafter does 9x9 recipes. The Combination Crafter needs Marked Pedestals around it."]
+			hide_until_deps_complete: true
+			id: "061CC4F7700F8EFC"
+			optional: true
+			rewards: [
+				{
+					id: "5320B7DDEE487A00"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 4
+					id: "17D22D764BF4B7CE"
+					item: "packagedexcrafting:marked_pedestal"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "59EEF234A71D2F0E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2020E452D2075454"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "6E40AE0908E5C3A9"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "042A79F6059D2ED2"
+				item: "packagedexcrafting:ultimate_crafter"
+				type: "item"
+			}]
+			title: "Nine by Nine"
+			x: 25.5d
+			y: 13.6d
+		}
+		{
+			dependencies: ["179677856B4D6DD2"]
+			description: ["This crafter automates Draconic fusion. Place Marked Injectors at least 3 blocks away, facing the crafter, and power them."]
+			hide_until_deps_complete: true
+			id: "69CB405CE3669411"
+			optional: true
+			rewards: [
+				{
+					id: "77DE946C46B3AA7A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 4
+					id: "045F7001DFEEA919"
+					item: "packagedauto:recipe_holder"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "4EF0E593C123B117"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "09A2C15F955E3EE6"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "589A6222B2DE584C"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "763450D5CC879CFE"
+					item: "packageddraconic:fusion_crafter"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2A85DA4F7461FEC4"
+					item: "packageddraconic:marked_draconium_injector"
+					type: "item"
+				}
+			]
+			title: "Packaged Fusion"
+			x: 25.5d
+			y: 11.9d
+		}
+		{
+			dependencies: ["05243CD8264AD601"]
+			description: ["Applied TaCZ adds a pattern encoding terminal for gun smith table recipes."]
+			id: "2923C67803AF2B09"
+			optional: true
+			rewards: [
+				{
+					id: "7A419C2659505174"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 8
+					id: "7DC4F82D7A0A845C"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "316A5501B2BC6442"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "6F0DDDC162CEBFDB"
+				item: "appliedtacz:tacz_pattern_encoding_terminal"
+				type: "item"
+			}]
+			title: "Armed Autocrafting"
+			x: 17.0d
+			y: 6.8d
+		}
+		{
+			dependencies: ["44C39A13C2F15E6C"]
+			description: ["Fluid cells work like item cells and go in the same drive. Add-ons follow the same idea for other resources."]
+			id: "3ECC65C766AC096E"
+			rewards: [
+				{
+					id: "13E6964D0672AEBC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "139B827D75D8DE95"
+					item: "ae2:fluid_cell_housing"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5ABD876CD143ABA7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1929E7F6FA3815E1"
+				item: "ae2:fluid_storage_cell_4k"
+				type: "item"
+			}]
+			title: "Liquid Assets"
+			x: 15.299999999999999d
+			y: -3.4d
+		}
+		{
+			dependencies: ["3ECC65C766AC096E"]
+			description: ["Make insulating resin and redstone crystal, then an FE cell to store FE in drives."]
+			id: "5BBCB7DA59F724A8"
+			rewards: [
+				{
+					id: "2D42A935C418D645"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "50337E84A82B032E"
+					item: "appflux:insulating_resin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E2B685CD6CC2A76"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4620B0B9925B8FE5"
+					item: "appflux:charged_redstone"
+					type: "item"
+				}
+				{
+					id: "42F1E545F6C5ED25"
+					item: "appflux:fe_1k_cell"
+					type: "item"
+				}
+			]
+			title: "Bottled Lightning"
+			x: 17.0d
+			y: -3.4d
+		}
+		{
+			dependencies: ["5BBCB7DA59F724A8"]
+			description: ["The Flux Accessor moves the FE of your cells into the machines next to it, so the network becomes your power grid. An Induction Card gives AE devices the same power link."]
+			id: "7EE335EE5BB4E8D0"
+			rewards: [
+				{
+					id: "36320763FDBE8236"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "73F816517CD1A37A"
+					item: "appflux:fe_4k_cell"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3678BE2E9BD153AE"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3DF270AA1801CC59"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "05A4E8EB70BD6632"
+					item: "appflux:flux_accessor"
+					type: "item"
+				}
+				{
+					id: "6683BEE7D655BDFB"
+					item: "appflux:induction_card"
+					type: "item"
+				}
+			]
+			title: "Grid Network"
+			x: 18.7d
+			y: -3.4d
+		}
+		{
+			dependencies: ["3ECC65C766AC096E"]
+			description: ["Expanded AE dual cells hold items and fluids in one disk."]
+			id: "739F113FF31E7384"
+			rewards: [
+				{
+					id: "773BE246D68286CE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "44100AE0802AE863"
+					item: "ae2:cell_component_4k"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1E983CF4B57C1BB7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2E58B1A39345AF6C"
+				item: "expandedae:dual_storage_cell_4k"
+				type: "item"
+			}]
+			title: "Two for One"
+			x: 20.4d
+			y: -3.4d
+		}
+		{
+			dependencies: ["3ECC65C766AC096E"]
+			description: ["Applied Mekanistics keeps Mekanism gases and other chemicals in cells. The housing needs osmium."]
+			id: "27BD2B01A0F37449"
+			optional: true
+			rewards: [
+				{
+					id: "400C4F97913D215A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 8
+					id: "35D2D3E1C4FB0F78"
+					item: "mekanism:ingot_osmium"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "20F096455C40DB23"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "7813C008CCA8FCFA"
+				item: "appmek:chemical_storage_cell_4k"
+				type: "item"
+			}]
+			title: "Gas Storage"
+			x: 17.0d
+			y: -5.1d
+		}
+		{
+			dependencies: ["3ECC65C766AC096E"]
+			description: ["Applied Botanics keeps mana in cells, and a Fluix Mana Pool connects it to Botania. The cell housing needs Gaia Spirit, so the Gaia Guardian comes first."]
+			id: "743F71EE91E2864C"
+			optional: true
+			rewards: [
+				{
+					id: "1F781DC5D5DA550D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 8
+					id: "1CAF950C2BF308FF"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "24BA9FEC9F328FAC"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "646730DDF4780E32"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4C9F447652BF86ED"
+					item: "appbot:fluix_mana_pool"
+					type: "item"
+				}
+				{
+					id: "2D90D429B11872BB"
+					item: "appbot:mana_storage_cell_4k"
+					type: "item"
+				}
+			]
+			title: "Mana Drive"
+			x: 18.7d
+			y: -5.1d
+		}
+		{
+			dependencies: ["3ECC65C766AC096E"]
+			description: ["Ars Energistique keeps Source in cells and in the ME Source Jar. Craft the jar and the cell housing with the Enchanting Apparatus."]
+			id: "40DF5B116542CEC6"
+			optional: true
+			rewards: [
+				{
+					id: "5C5D7743B66B9CDA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "5CDE26F736D86B62"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "194810B9EE47ED7B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "7E44D07FEB5828B2"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5AAC528B45E6DD03"
+					item: "arseng:me_source_jar"
+					type: "item"
+				}
+				{
+					id: "2C285533B9ED2B9A"
+					item: "arseng:source_storage_cell_4k"
+					type: "item"
+				}
+			]
+			title: "Source Code"
+			x: 20.4d
+			y: -5.1d
+		}
+		{
+			dependencies: ["5119D40D7DC55A5C"]
+			description: ["The Wireless Ammo Box feeds your guns from the network. Reloading is now a logistics problem."]
+			id: "05E413EEEAD7ACE8"
+			optional: true
+			rewards: [
+				{
+					id: "5D44DB737401F53F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "22B50DFD845D4F6B"
+					item: "ae2:dense_energy_cell"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0D61D27D9C23376D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "43E18249AB6D4AC9"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "76E9465ED3C382BE"
+				item: "applied_ammo_box:ammo_box"
+				type: "item"
+			}]
+			title: "Wireless Ammo"
+			x: 23.8d
+			y: -3.4d
+		}
+		{
+			dependencies: ["5E27EFD58F20FDE3"]
+			description: ["Put a wireless terminal in the Wireless Access Point to pair them. You must stay in range of an access point."]
+			id: "1D426F7A5FD1830A"
+			rewards: [
+				{
+					id: "09764DD45C3770A3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "1D6718C997BEE030"
+					item: "ae2:wireless_booster"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3D52C18BD4B1C19D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "733A3EB594072F87"
+					item: "ae2:wireless_access_point"
+					type: "item"
+				}
+				{
+					id: "1CA50039EF46F408"
+					item: "ae2:wireless_crafting_terminal"
+					type: "item"
+				}
+			]
+			title: "Go Wireless"
+			x: 15.299999999999999d
+			y: -7.6499999999999995d
+		}
+		{
+			dependencies: ["1D426F7A5FD1830A"]
+			description: ["Craft two wireless terminals together to get one that does both jobs. Add more terminals the same way."]
+			id: "69297E22FD4D4830"
+			rewards: [
+				{
+					id: "0933561D384CE8C0"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 4
+					id: "4C5F9347ED55ED7A"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+				{
+					id: "10CB0C7E2FF073E5"
+					table_id: 2175726279304068246L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "71381D103CD62E96"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "71F6E42B352802AC"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2E4CAF6F3474975B"
+				item: "ae2wtlib:wireless_universal_terminal"
+				type: "item"
+			}]
+			title: "One Remote"
+			x: 17.0d
+			y: -7.6499999999999995d
+		}
+		{
+			dependencies: ["69297E22FD4D4830"]
+			description: ["Put an Infinity Card in the access point for unlimited range, or a Dimension Card to reach other dimensions. Both drain power all the time."]
+			hide_until_deps_complete: true
+			id: "5507C94B15C6EB3C"
+			rewards: [
+				{
+					id: "2C088D4517A80F38"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 2
+					id: "1F2B4F6FDB32A4D4"
+					item: "ae2:dense_energy_cell"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "3F29293FFD24DC82"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "785257DDA67E5F5E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "2E8B8F2516F24806"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1793819CB3DBD249"
+					item: "aeinfinitybooster:infinity_card"
+					type: "item"
+				}
+				{
+					id: "3ED3275E7D8A43D5"
+					item: "aeinfinitybooster:dimension_card"
+					type: "item"
+				}
+			]
+			title: "Infinite Range"
+			x: 18.7d
+			y: -7.6499999999999995d
+		}
+		{
+			dependencies: ["69297E22FD4D4830"]
+			description: ["A Magnet Card picks up drops into the network. Insert and Export Cards move items between your inventory and the network."]
+			id: "73E84508E6CD4B75"
+			optional: true
+			rewards: [
+				{
+					id: "1289CBD2E88AD0A4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "72E7FD93432E63E8"
+					item: "ae2insertexportcard:export_card"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3A65870FE66E7A0E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1D91DD27764B63DC"
+					item: "ae2wtlib:magnet_card"
+					type: "item"
+				}
+				{
+					id: "0A0E3DD67FF73042"
+					item: "ae2insertexportcard:insert_card"
+					type: "item"
+				}
+			]
+			title: "Card Tricks"
+			x: 18.7d
+			y: -9.35d
+		}
+		{
+			dependencies: ["69297E22FD4D4830"]
+			description: ["AE Monitor Net shows how fast each item enters and leaves your storage. Finally, proof of who eats all the iron."]
+			id: "0E44E51F92D48A69"
+			optional: true
+			rewards: [
+				{
+					id: "7E3645F57C491DAB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "05A144DBBA8D6A7E"
+					item: "ae_monitornet:throughput_monitor_configurator"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "43744DC651184211"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "1174FC3A51A214F6"
+				item: "ae_monitornet:throughput_terminal"
+				type: "item"
+			}]
+			title: "Watch the Flow"
+			x: 20.4d
+			y: -9.35d
+		}
+		{
+			dependencies: ["7DDBE69C822F4EF8"]
+			description: ["A P2P tunnel links two block faces. Link them with a Memory Card, then right-click with a hopper for items, a bucket for fluids or a cable for ME."]
+			id: "565D5AFE5108CD7D"
+			rewards: [
+				{
+					id: "00AE2268F167EB3C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "69C35A1D373F47AF"
+					item: "ae2:me_p2p_tunnel"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "381B34D4BDDE4BA3"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "0481C5BD7677237E"
+					item: "ae2:me_p2p_tunnel"
+					type: "item"
+				}
+				{
+					id: "6F170F2F5D30D23C"
+					item: "ae2:memory_card"
+					type: "item"
+				}
+			]
+			title: "Tunnel Vision"
+			x: 11.9d
+			y: -11.9d
+		}
+		{
+			dependencies: ["565D5AFE5108CD7D"]
+			description: ["The Better P2P card shows all tunnels in one screen and binds them there. The other Advanced Memory Card binds many devices at once."]
+			id: "296416C1CE90E6CF"
+			optional: true
+			rewards: [
+				{
+					id: "0087FA407689CC60"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "76B7F7FA0342FCC1"
+					item: "ae2:me_p2p_tunnel"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "477529560B1A2306"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "712B182DE2A5107D"
+					item: "betterp2p:advanced_memory_card"
+					type: "item"
+				}
+				{
+					id: "0E596064DFC868DE"
+					item: "advanced_memory_card:advanced_memory_card"
+					type: "item"
+				}
+			]
+			title: "Tunnel Management"
+			x: 13.6d
+			y: -11.9d
+		}
+		{
+			dependencies: ["565D5AFE5108CD7D"]
+			description: ["Right-click a P2P tunnel with a Pattern Provider to make a Pattern P2P Tunnel, then upgrade it. Multi tunnels take several inputs, so providers can share a wall of machines."]
+			id: "4C5A404B05624499"
+			optional: true
+			rewards: [
+				{
+					id: "4512EA07BD0E8D32"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "0F7F260EE3658261"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0A9E011AAFF0B1C6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "1BC709CA0EE49472"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "6EB5BB6F99D6B273"
+				item: "mae2:pattern_multi_p2p_tunnel"
+				type: "item"
+			}]
+			title: "Sharing Is Caring"
+			x: 15.299999999999999d
+			y: -11.9d
+		}
+		{
+			dependencies: ["565D5AFE5108CD7D"]
+			description: ["Pylons mark a box of blocks, and the IO Port swaps it into a cell. It moves even Flawless budding certus, the ultimate moving service."]
+			id: "122FD68EAD8621F3"
+			optional: true
+			rewards: [
+				{
+					id: "0720759553323174"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3CC0B7D4080ED5E4"
+					item: "ae2:spatial_cell_component_2"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5D6013A2F37C3F70"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "7DD4886F5062CDFD"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5F47FE8690639794"
+					item: "ae2:spatial_io_port"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "71CA60C643576CCD"
+					item: "ae2:spatial_pylon"
+					type: "item"
+				}
+				{
+					id: "34527C7848E360B3"
+					item: "ae2:spatial_storage_cell_2"
+					type: "item"
+				}
+			]
+			title: "Pack the House"
+			x: 13.6d
+			y: -13.6d
+		}
+		{
+			dependencies: ["5119D40D7DC55A5C"]
+			description: ["Drop a singularity and ender pearl dust, then set off an explosion next to them. You get a linked pair."]
+			id: "47A0D616BAF118D6"
+			rewards: [
+				{
+					id: "4AF26B727E5DEDFC"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "63CD4CCF17A5C240"
+					item: "minecraft:tnt"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7B8968EEC7D3496E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "4186A59E9B63065B"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "7E477A4C599F10DD"
+				item: "ae2:quantum_entangled_singularity"
+				type: "item"
+			}]
+			title: "It's Complicated"
+			x: 22.099999999999998d
+			y: -11.9d
+		}
+		{
+			dependencies: ["47A0D616BAF118D6"]
+			description: ["Build 8 rings around a Link Chamber on each side, one singularity of the pair in each. Both sides must stay chunk loaded, then go visit the Nether."]
+			id: "081F8EA0FCBCE50A"
+			rewards: [
+				{
+					id: "5C4392DE26D6D82E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "39F2467017C2274D"
+					item: "ae2:spatial_anchor"
+					type: "item"
+				}
+				{
+					id: "0537574091EE3B47"
+					table_id: 8666484893541874100L
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "6A4E443B1999A1E8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "198F5F08B94D85FE"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "3A318952ABC268EC"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "01F64B87ACC18D59"
+					item: "ae2:quantum_ring"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "549C515A44EEB131"
+					item: "ae2:quantum_link"
+					type: "item"
+				}
+				{
+					dimension: "minecraft:the_nether"
+					id: "7F56F9DA8F0E905F"
+					type: "dimension"
+				}
+			]
+			title: "Quantum Bridge"
+			x: 23.8d
+			y: -11.9d
+		}
+		{
+			dependencies: ["081F8EA0FCBCE50A"]
+			description: ["One master Wireless Transceiver sends the network to many slaves, even across dimensions. A Channel Card makes a single device a slave."]
+			id: "47431EDBEE64A3A8"
+			rewards: [
+				{
+					id: "40D4B5104A99E9ED"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 4
+					id: "1B7C6431C1ADDB34"
+					item: "ae2:quantum_ring"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "4D93C1E92E92D910"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1FA0B9AA7689D492"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "798657F46F2BD7E6"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "54E1ED561C615484"
+					item: "extendedae_plus:wireless_transceiver"
+					type: "item"
+				}
+				{
+					id: "78E81263B840D15E"
+					item: "extendedae_plus:channel_card"
+					type: "item"
+				}
+			]
+			title: "Broadcast Tower"
+			x: 25.5d
+			y: -11.9d
+		}
+		{
+			dependencies: ["5119D40D7DC55A5C"]
+			description: ["Press a singularity between the calculation and engineering presses to get the MEGA press."]
+			id: "1F6DF2C9E553E115"
+			rewards: [
+				{
+					id: "6E8B18D97A1FFBFA"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 2
+					id: "525EDB361035635E"
+					item: "ae2:singularity"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "697B9715BC869B8A"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3D2D1DB566D26D5E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1709C59596994903"
+					item: "megacells:accumulation_processor_press"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2EF4392AA428A7FC"
+					item: "megacells:accumulation_processor"
+					type: "item"
+				}
+			]
+			title: "Mega Press"
+			x: 22.099999999999998d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F6DF2C9E553E115"]
+			description: ["Throw charged certus, an iron ingot and a sky stone block into lava. MEGA cell housings need the Sky Steel, and yes, lava really is the recipe."]
+			id: "274C550F37789E2F"
+			rewards: [
+				{
+					id: "7AAB6D7A402F7B85"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "6FB653FDD082210C"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "488EDB9E56F62499"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "04653041686EBDE9"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "55F48978ABF2409C"
+				item: "megacells:sky_steel_ingot"
+				type: "item"
+			}]
+			title: "Lava Forging"
+			x: 23.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["274C550F37789E2F"]
+			description: ["The 1M cell holds about a thousand times what a 1k cell does. You will fill it anyway."]
+			id: "2AC35AAA190A49FD"
+			rewards: [
+				{
+					id: "06F1572CDC135F9C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6F4D6B85DFC551D0"
+					item: "megacells:mega_item_cell_housing"
+					type: "item"
+				}
+				{
+					id: "05C9802FC53164EB"
+					table_id: 6820104296214681071L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "40B6FFC747ABAFBA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6C93E8E6E9A6CD6E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "0716311497E34FC2"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "214D8D5E9E7A8717"
+				item: "megacells:item_storage_cell_1m"
+				type: "item"
+			}]
+			title: "Go MEGA"
+			x: 25.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AC35AAA190A49FD"]
+			description: ["MEGA crafting storage holds jobs of millions of items. Build it as its own CPU box."]
+			id: "0F6C5627A7FD104E"
+			rewards: [
+				{
+					id: "5E32CDCFAFF58D50"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0C744DA0AEEABC70"
+					item: "megacells:mega_crafting_unit"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "318A2209BD65E05E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "0AEF49A0738436C1"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "76B0F44931278211"
+					item: "megacells:1m_crafting_storage"
+					type: "item"
+				}
+				{
+					id: "3D32D6EE2BF8543D"
+					item: "megacells:mega_crafting_accelerator"
+					type: "item"
+				}
+			]
+			title: "Mega Brain"
+			x: 27.2d
+			y: -1.7d
+		}
+		{
+			dependencies: ["2AC35AAA190A49FD"]
+			description: ["The MEGA Pattern Provider takes processing patterns only. The Superdense Energy Cell keeps big setups fed."]
+			id: "617E2BA8AA52636A"
+			rewards: [
+				{
+					id: "62C2C5FB12F02D00"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "746C706532F47A0D"
+					item: "megacells:greater_energy_card"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1D3966C13A11575E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "55F68E1B89188281"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0182DDE4B221FFB4"
+					item: "megacells:mega_pattern_provider"
+					type: "item"
+				}
+				{
+					id: "7C426618AECCA9F9"
+					item: "megacells:mega_energy_cell"
+					type: "item"
+				}
+			]
+			title: "Heavy Duty"
+			x: 25.5d
+			y: -1.7d
+		}
+		{
+			dependencies: ["2AC35AAA190A49FD"]
+			description: ["The Bulk Cell stores a huge amount of one item. The Compression Card also shows its ingots and blocks."]
+			id: "1D79D2854E1E7251"
+			optional: true
+			rewards: [
+				{
+					id: "2896AADD6B30426C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "0CFA2996A6272985"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "58B3206B2E05B2C9"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "6A8C1DC6F7B509AD"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "62A864264A633D26"
+					item: "megacells:bulk_item_cell"
+					type: "item"
+				}
+				{
+					id: "7D29AD710B863008"
+					item: "megacells:compression_card"
+					type: "item"
+				}
+			]
+			title: "Bulk Buying"
+			x: 27.2d
+			y: 1.7d
+		}
+		{
+			dependencies: ["651EE0B666DD2BD7"]
+			description: ["Inscribe certus dust, iron and ender pearl dust into Ender Ingots. Omni cells mix items, fluids and more, up to 63 types."]
+			id: "5E909518BABB5DBB"
+			rewards: [
+				{
+					id: "2F88DA2BE377262E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1D2A255AD7612E30"
+					item: "ae2omnicells:omni_cell_housing"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4F168ED26980CA34"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "54A877229A8C52D4"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "6FB67B6052A4D97F"
+					item: "ae2omnicells:ender_ingot"
+					type: "item"
+				}
+				{
+					id: "6E57529AF04A6BD0"
+					item: "ae2omnicells:omni_cell_64k"
+					type: "item"
+				}
+			]
+			title: "Omni-vore"
+			x: 18.7d
+			y: -1.7d
+		}
+		{
+			dependencies: ["5E909518BABB5DBB"]
+			description: ["Complex Omni cells hold more types as they grow. Quantum Omni cells have no type limit at all."]
+			id: "7057BDDC7135DCE7"
+			rewards: [
+				{
+					id: "13836C4CC29133FF"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					count: 4
+					id: "76603C38E365DAE9"
+					item: "ae2omnicells:charged_ender_ingot"
+					type: "item"
+				}
+				{
+					count: 9
+					id: "3080400511E55EA5"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "097B4E95B99E5444"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5BD38FF4A6B59FB5"
+					item: "ae2omnicells:complex_omni_cell_64k"
+					type: "item"
+				}
+				{
+					id: "143F4B468A631789"
+					item: "ae2omnicells:quantum_omni_cell_64k"
+					type: "item"
+				}
+			]
+			title: "Type Casting"
+			x: 20.4d
+			y: -1.7d
+		}
+		{
+			dependencies: ["5119D40D7DC55A5C"]
+			description: ["The Reaction Chamber takes items plus a fluid and a lot of power. Give the network a Dense Energy Cell or it flickers like a haunted house."]
+			id: "546165D5EBA2DB0E"
+			rewards: [
+				{
+					id: "1FD975E966D2F471"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 16
+					id: "49AA02336567EC7F"
+					item: "ae2:sky_dust"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "26C7A29044C868F7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "0C8EA53DDF929101"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7E9A16910BEF7993"
+					item: "advanced_ae:reaction_chamber"
+					type: "item"
+				}
+				{
+					id: "3F5D73DC6B86C24F"
+					item: "ae2:dense_energy_cell"
+					type: "item"
+				}
+			]
+			title: "Chain Reaction"
+			x: 28.9d
+			y: 3.4d
+		}
+		{
+			dependencies: ["546165D5EBA2DB0E"]
+			description: ["Make Shattered Singularities in the chamber, press them into Quantum Infused Dust, and react that with water. Alloy forms in that fluid."]
+			id: "05742B7A594DD702"
+			rewards: [
+				{
+					id: "4320C867EDAA1E47"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "71D0ACE494CC31F3"
+					item: "advanced_ae:quantum_infused_dust"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3A9B59D699F4DFCE"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "62705FC54838DB99"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4A49C7524D43C8F3"
+					item: "advanced_ae:shattered_singularity"
+					type: "item"
+				}
+				{
+					id: "2DE8D6A93156A410"
+					item: "advanced_ae:quantum_alloy"
+					type: "item"
+				}
+			]
+			title: "Shatter Matter"
+			x: 30.599999999999998d
+			y: 3.4d
+		}
+		{
+			dependencies: ["05742B7A594DD702"]
+			description: ["Press a shattered singularity between the logic and engineering presses for the Quantum press."]
+			id: "1A1294EC6D4F511D"
+			rewards: [
+				{
+					id: "15935C206111523A"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					count: 8
+					id: "7CFEC9713182A1B2"
+					item: "advanced_ae:shattered_singularity"
+					type: "item"
+				}
+				{
+					count: 9
+					id: "3862AD71230F49C3"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3FF75E2A883FA151"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "067AE51D649F29E4"
+					item: "advanced_ae:quantum_processor_press"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1BDFE0E369B62FA2"
+					item: "advanced_ae:quantum_processor"
+					type: "item"
+				}
+			]
+			title: "Quantum Press"
+			x: 32.3d
+			y: 3.4d
+		}
+		{
+			dependencies: ["1A1294EC6D4F511D"]
+			description: ["The Quantum Core is a whole CPU in one block: power it from top or bottom. It runs any number of jobs while its storage lasts."]
+			id: "724EACE8AEB158C4"
+			rewards: [
+				{
+					id: "63819DE36E7AA489"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "6A776D301C9D099F"
+					item: "advanced_ae:quantum_storage_component"
+					type: "item"
+				}
+				{
+					id: "6E0B62B2FF6B94F2"
+					table_id: 8701901586089334738L
+					type: "choice"
+				}
+				{
+					count: 18
+					id: "4AF9A6264565E588"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7828A39FAA60732F"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "74D3A8F5942E2934"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "24469B0172326136"
+				item: "advanced_ae:quantum_core"
+				type: "item"
+			}]
+			title: "Quantum Leap"
+			x: 34.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["724EACE8AEB158C4"]
+			description: ["Build a Quantum Structure shell with one core and no holes, up to 7x7x7; 5x3x3 holds the core, an accelerator and a storage. One Data Entangler and one Multi-Threader each multiply by 4."]
+			id: "70BF1DBDD2AC0E7C"
+			rewards: [
+				{
+					id: "108861BDCDB6A9B3"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "6B91E51E7235A6B1"
+					item: "advanced_ae:data_entangler"
+					type: "item"
+				}
+				{
+					count: 15
+					id: "700617692FB93A66"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "003D5F63B6BF24FC"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "3F51B0577ED272CA"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 42L
+					id: "08A8557588424855"
+					item: "advanced_ae:quantum_structure"
+					type: "item"
+				}
+				{
+					id: "2A09738DEA36A099"
+					item: "advanced_ae:quantum_accelerator"
+					type: "item"
+				}
+				{
+					id: "25BF4F7EE0E90D01"
+					item: "advanced_ae:quantum_storage_256"
+					type: "item"
+				}
+			]
+			title: "Quantum Sprawl"
+			x: 35.699999999999996d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"70BF1DBDD2AC0E7C"
+				"7057BDDC7135DCE7"
+			]
+			description: ["Advanced Quantum Engineering cores replace the Quantum Core with a far stronger one. Only one core per computer."]
+			hide_until_deps_complete: true
+			id: "20893C01510E278B"
+			optional: true
+			rewards: [
+				{
+					id: "059C62E8656C2EEC"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					count: 4
+					id: "0F062242ED3DAAF0"
+					item: "advanced_ae:quantum_accelerator"
+					type: "item"
+				}
+				{
+					count: 25
+					id: "5E26A8083C829288"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1ABAA8371889FE97"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "47BF9CC730B1D333"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "670776AD51F04305"
+				item: "advanced_quantum_engineering:modified_quantum_core"
+				type: "item"
+			}]
+			title: "Beyond Quantum"
+			x: 37.4d
+			y: 3.4d
+		}
+		{
+			dependencies: ["724EACE8AEB158C4"]
+			description: ["The Quantum Crafter runs chosen crafting patterns for as long as the ingredients and your stock limits allow."]
+			id: "121B1419F8D934DF"
+			optional: true
+			rewards: [
+				{
+					id: "050130DA17F7CBFE"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "19F3370FDB5C56AD"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "226B695DFD0F365D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "36FCAB3BAC5AC6EC"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "4B0087F85C6F13BF"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "4053FF881C6A97E9"
+				item: "advanced_ae:quantum_crafter"
+				type: "item"
+			}]
+			title: "Autopilot"
+			x: 35.699999999999996d
+			y: 5.1d
+		}
+		{
+			dependencies: ["724EACE8AEB158C4"]
+			description: ["Quantum armor is a powered suit that takes upgrade cards, such as flight. Link each piece in a Wireless Access Point."]
+			id: "0C569867C8AE0C51"
+			optional: true
+			rewards: [
+				{
+					id: "7BB6EE6F15E77027"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "7219E64C3FF2ED12"
+					item: "advanced_ae:night_vision_card"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "17E6E3B6368C898B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "67B7BDAC65C46CD3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3886C46DFCDBC007"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "28D06B8A0BA44E86"
+					item: {
+						Count: 1
+						id: "advanced_ae:quantum_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3945E8036E83E509"
+					item: "advanced_ae:flight_card"
+					type: "item"
+				}
+			]
+			title: "Wear Your Network"
+			x: 34.0d
+			y: 5.1d
+		}
+		{
+			dependencies: [
+				"2AC35AAA190A49FD"
+				"47A0D616BAF118D6"
+			]
+			description: ["Press an entangled singularity between the logic press and the MEGA press. Insane parts start here, and the name is fair warning."]
+			hide_until_deps_complete: true
+			id: "5855CFA6E8797A74"
+			rewards: [
+				{
+					id: "7CBECA0BC47594AD"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 4
+					id: "0D5F5D41814781AD"
+					item: "megacells:accumulation_processor"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "2A52A074BEAF24E8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "042FEC04DC0C07A7"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "462EF7B7B618D179"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1B00AB7BF5B0AFE8"
+					item: "insaneae:insane_processor_press"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "20CFAAFBEA94B22A"
+					item: "insaneae:insane_processor"
+					type: "item"
+				}
+			]
+			title: "Going Insane"
+			x: 28.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5855CFA6E8797A74"]
+			description: ["A 1G component takes three 256M MEGA components, matter balls and an Accumulation Processor. Each higher step takes three of the step below."]
+			id: "23F6586289D5A194"
+			rewards: [
+				{
+					id: "7AB8A18014DD8F72"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "67B1FD5570E2C225"
+					item: "megacells:mega_item_cell_housing"
+					type: "item"
+				}
+				{
+					id: "625E0E7AB78BBD92"
+					table_id: 895238297980979843L
+					type: "choice"
+				}
+				{
+					count: 15
+					id: "38B4995FD5783E45"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6E43495AEC1B24E3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "03393F158B91C295"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "210395AAD6E24EA0"
+				item: "insaneae:item_storage_cell_1g"
+				type: "item"
+			}]
+			title: "Gigabyte Club"
+			x: 30.599999999999998d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5855CFA6E8797A74"]
+			description: ["Insane crafting storage and co-processors come in sizes far past MEGA."]
+			id: "56FEE3C76E8B4454"
+			rewards: [
+				{
+					id: "0E70819C820AECA0"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 4
+					id: "0C952B9745368CC7"
+					item: "insaneae:insane_processor"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "5E63436F198562D8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A00E75A8034F38B"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "3661EA1CE39D5C07"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "151E31F9AD0376D6"
+					item: "insaneae:1g_crafting_storage"
+					type: "item"
+				}
+				{
+					id: "6F1D93A9DC20377F"
+					item: "insaneae:1k_crafting_accelerator"
+					type: "item"
+				}
+			]
+			title: "Absurd CPUs"
+			x: 30.599999999999998d
+			y: 1.7d
+		}
+		{
+			dependencies: ["56FEE3C76E8B4454"]
+			description: ["The Quantum CPU holds 1620 crafting-table patterns and crafts them itself at enormous speed. The Insane Pattern Provider is for the rest."]
+			id: "7795D35C5C1285C3"
+			rewards: [
+				{
+					id: "51DA21D943C059EA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 8
+					id: "581762733FB7160C"
+					item: "ae2:singularity"
+					type: "item"
+				}
+				{
+					count: 15
+					id: "4A26DDE96036939F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3F7E9902AA32BFDC"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "142DA6FDCD7F9CCE"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5382174345A201AD"
+					item: "insaneae:insane_pattern_provider"
+					type: "item"
+				}
+				{
+					id: "58148A00CE11910B"
+					item: "insaneae:quantum_cpu"
+					type: "item"
+				}
+			]
+			title: "Pattern Overload"
+			x: 32.3d
+			y: 1.7d
+		}
+		{
+			dependencies: ["5855CFA6E8797A74"]
+			description: ["Hyperdense Energy Cells hold the power these parts drain. AE Solar Panels work in direct sky light."]
+			id: "170CB2C97427841B"
+			rewards: [
+				{
+					id: "2B6D1B59A78A3684"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "5FC80C16B5A94834"
+					item: "insaneae:fluix_compressed_dense_cable"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "5AF1D004C882160E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5E417B173951190E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "594263FCB578E1C4"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "03BC8FE9616D5C12"
+					item: "insaneae:hyperdense_energy_cell"
+					type: "item"
+				}
+				{
+					id: "59D50997C99E3C90"
+					item: "insaneae:solar_panel"
+					type: "item"
+				}
+			]
+			title: "Power Hungry"
+			x: 30.599999999999998d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"23F6586289D5A194"
+				"1D59E7AAC19FA0CD"
+			]
+			dependency_requirement: "one_completed"
+			description: ["The Devourer of Cosmic Silence is ExtendedAE Plus's last disk, with no limit on types or amount. Its Oblivion Singularity comes from a singularity, nether star and netherite block in an explosion."]
+			hide_until_deps_complete: true
+			id: "0CAE98EB6DED4E48"
+			rewards: [
+				{
+					id: "02633B6B03AC2C0A"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					count: 2
+					id: "2E06434CCE8055AB"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					count: 25
+					id: "34A65A92A3AA0E49"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0EF7EFF89DEE5DB0"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6B7EBE10806C7A54"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "04D1E0823DCCD864"
+				item: "extendedae_plus:infinity_biginteger_cell"
+				type: "item"
+			}]
+			title: "Cosmic Appetite"
+			x: 35.699999999999996d
+			y: 0.0d
+		}
+		{
+			dependencies: ["546165D5EBA2DB0E"]
+			description: ["Lightning that hits AE2 budding certus can turn it into energized budding crystal. A lightning rod aims it, which beats flying a kite."]
+			id: "657E3C56C5DEF019"
+			rewards: [
+				{
+					id: "6B19B6BFE865E411"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 2
+					id: "4B5F691ADD306873"
+					item: "minecraft:lightning_rod"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "00B2D4EA2E3D670E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "35D0534BB979BBDD"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "407FDA785329C880"
+				item: "neoecoae:energized_crystal"
+				type: "item"
+			}]
+			title: "Struck Lucky"
+			x: 28.9d
+			y: -5.95d
+		}
+		{
+			dependencies: ["657E3C56C5DEF019"]
+			description: ["Aluminium and tungsten come from GregTech here. Crystal ingots and the first superconductive ingots form in an explosion."]
+			id: "38036BBE8D7C089D"
+			rewards: [
+				{
+					id: "0249C52DF70D657C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "6D24EAC5D2E253AE"
+					item: "neoecoae:energized_crystal"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "4D06524FC5E29283"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "389C28FE6BC5A238"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "27A2FBDC4A19DA07"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "49DF293CC40DFC4B"
+					item: "neoecoae:aluminum_alloy_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4A6F3E4F226283DB"
+					item: "neoecoae:energized_superconductive_ingot"
+					type: "item"
+				}
+			]
+			title: "Explosive Alloys"
+			x: 30.599999999999998d
+			y: -5.95d
+		}
+		{
+			dependencies: ["38036BBE8D7C089D"]
+			description: ["Print and press the superconducting processor, then build the Integrated Working Station. It makes most Neo ECO parts."]
+			id: "1A343CD8F3B98B18"
+			rewards: [
+				{
+					id: "69BAF78D7687FF14"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "27F438C5DA53DEAD"
+					item: "neoecoae:structure_terminal"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "2D1AAC847C73A3FD"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "302B3E210032CD08"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "0F79C3D8B39D7A57"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "4572B6F7952D080E"
+					item: "neoecoae:superconducting_processor"
+					type: "item"
+				}
+				{
+					id: "6EA8D5FCC3FD56A3"
+					item: "neoecoae:integrated_working_station"
+					type: "item"
+				}
+			]
+			title: "Work Station"
+			x: 32.3d
+			y: -5.95d
+		}
+		{
+			dependencies: ["1A343CD8F3B98B18"]
+			description: ["This multiblock holds drives, energy cells and matrices from 16M. To auto-build it, right-click its controller with the Structure Terminal, select Build, close the panel, then Shift-right-click the controller."]
+			hide_until_deps_complete: true
+			id: "453E63FAD35ACED9"
+			rewards: [
+				{
+					id: "7A5294B593340981"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "6F65B574310E56AE"
+					item: "neoecoae:energy_cell_l4"
+					type: "item"
+				}
+				{
+					id: "7CE4093ECD8C270F"
+					table_id: 3287327693675307884L
+					type: "choice"
+				}
+				{
+					count: 18
+					id: "4440515200B0A8F4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "72F840925CC3DFE6"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "125567BC53D6DFE6"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1EBC1097C9A43E1C"
+					item: "neoecoae:storage_system_l4"
+					type: "item"
+				}
+				{
+					id: "5F58B4D8141FDBA2"
+					item: "neoecoae:eco_drive"
+					type: "item"
+				}
+				{
+					id: "79557941194393C6"
+					item: "neoecoae:eco_item_storage_cell_16m"
+					type: "item"
+				}
+			]
+			title: "ECO Storage"
+			x: 34.0d
+			y: -7.6499999999999995d
+		}
+		{
+			dependencies: ["1A343CD8F3B98B18"]
+			description: ["One multiblock runs many crafting jobs and replaces your wall of CPUs. The wall had a good run."]
+			hide_until_deps_complete: true
+			id: "77802A6AA30E6D68"
+			rewards: [
+				{
+					id: "52450EA7B020F4EB"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					count: 8
+					id: "181EB7D9218DBC11"
+					item: "neoecoae:computation_casing"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "752C504B3B805CFE"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "42DA62715F0448B8"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "56B0F7D14F5CD121"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "149D06C4E72A0395"
+					item: "neoecoae:computation_system_l4"
+					type: "item"
+				}
+				{
+					id: "0B9DD00F685F25C8"
+					item: "neoecoae:computation_drive"
+					type: "item"
+				}
+				{
+					id: "46539AF80839D544"
+					item: "neoecoae:eco_computation_cell_l4"
+					type: "item"
+				}
+			]
+			title: "ECO Computing"
+			x: 34.0d
+			y: -5.95d
+		}
+		{
+			dependencies: ["1A343CD8F3B98B18"]
+			description: ["This multiblock pattern provider uses pattern buses to hold recipes and worker cores to run them in large batches."]
+			hide_until_deps_complete: true
+			id: "1D59E7AAC19FA0CD"
+			rewards: [
+				{
+					id: "0915A99CF3CE555A"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					count: 8
+					id: "19258EBCCC119D23"
+					item: "neoecoae:crafting_casing"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "5F57CB4DC36882B1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "22B3F2891DB84E7E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "10134DEEEAC8099D"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "21243FFEC33885F5"
+					item: "neoecoae:crafting_system_l4"
+					type: "item"
+				}
+				{
+					id: "5525827E64F91719"
+					item: "neoecoae:crafting_pattern_bus"
+					type: "item"
+				}
+				{
+					id: "3033FE4A0A160707"
+					item: "neoecoae:crafting_worker"
+					type: "item"
+				}
+			]
+			title: "ECO Crafting"
+			x: 34.0d
+			y: -4.25d
+		}
+		{
+			dependencies: [
+				"453E63FAD35ACED9"
+				"77802A6AA30E6D68"
+			]
+			description: ["L9 is the top ECO tier. Upgrade each controller through L6, and match the energy cells to the controller."]
+			hide_until_deps_complete: true
+			id: "0D6587B9AEB02297"
+			rewards: [
+				{
+					id: "7C7B51425F41DED5"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					count: 64
+					id: "6976C14DB996C58B"
+					item: "neoecoae:superconducting_processor"
+					type: "item"
+				}
+				{
+					count: 25
+					id: "203EB1F191B50482"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "174AFBB5465EDBB0"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C68A84438896E35"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "59C106B3D6E63516"
+				item: "neoecoae:computation_system_l9"
+				type: "item"
+			}]
+			title: "Cloud Nine"
+			x: 35.699999999999996d
+			y: -5.95d
+		}
+	]
+	title: "Applied Pressure (AE2)"
+}

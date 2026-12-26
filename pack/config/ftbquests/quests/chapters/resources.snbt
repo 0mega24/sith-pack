@@ -1,0 +1,2057 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "resources"
+	group: ""
+	icon: "mysticalagriculture:inferium_essence"
+	id: "5947BA18F00846F9"
+	order_index: 4
+	quest_links: [{
+		id: "01BA730370262C8C"
+		linked_quest: "4B8B82822CC9B702"
+		x: 15.299999999999999d
+		y: -5.1d
+	}]
+	quests: [
+		{
+			description: ["Mine Inferium Ore or kill mobs for Inferium Essence. It is the base of everything here, so hoard it."]
+			id: "0B87643241BBB7A1"
+			rewards: [
+				{
+					id: "6702DACB848B92EA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 8
+					id: "284C4CF4ACD14607"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					id: "589798ED4A392949"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				count: 16L
+				id: "3D47C9365AC3A9D2"
+				item: "mysticalagriculture:inferium_essence"
+				type: "item"
+			}]
+			title: "Magic Dirt Juice"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B87643241BBB7A1"]
+			description: ["Craft Inferium Seeds from essence and wheat seeds. They grow more essence, which is a very good interest rate."]
+			id: "4FA1709E3EE20416"
+			rewards: [
+				{
+					id: "1C3C487A87D1730E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "004E1FFBAC6DD380"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1E91CDA6664184F4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "69117642EC295ADD"
+				item: "mysticalagriculture:inferium_seeds"
+				type: "item"
+			}]
+			title: "Seed Money"
+			x: 1.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B87643241BBB7A1"]
+			description: ["Mine Prosperity Ore deep underground. Shards make seed bases and crystals."]
+			id: "0283C46265DFB407"
+			rewards: [
+				{
+					id: "6C60BA6DB1EEF534"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "3274F9EA1CD4B820"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4CF28AF5CD7E82F4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "6CD5EBD94A169B0E"
+				item: "mysticalagriculture:prosperity_shard"
+				type: "item"
+			}]
+			title: "Digging for Prosperity"
+			x: 1.7d
+			y: -1.7d
+		}
+		{
+			dependencies: ["0283C46265DFB407"]
+			description: ["Put 4 shards around wheat seeds. Every resource seed starts from this base, a humble seed with big dreams."]
+			id: "6BA1A685AD7FE695"
+			rewards: [
+				{
+					id: "17F3182724F710F4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "33621746466EFF43"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1AEB48713B4C83A0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "36E30227219349A8"
+				item: "mysticalagriculture:prosperity_seed_base"
+				type: "item"
+			}]
+			title: "Blank Seeds"
+			x: 3.4d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"4FA1709E3EE20416"
+				"6BA1A685AD7FE695"
+			]
+			description: ["Put the altar in the middle and 8 pedestals around it. Start a craft with a Wand or redstone."]
+			id: "50F27132C1F1DC9F"
+			rewards: [
+				{
+					id: "6489AAD133F144AC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1878B799BC2628DF"
+					item: "mysticalagriculture:infusion_pedestal"
+					type: "item"
+				}
+				{
+					id: "1E3E47D0F287DF5B"
+					table_id: 2860689432672367966L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "442564BBEE5E5D9D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "040F44DBE8113061"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "22A2703DF504196D"
+					item: "mysticalagriculture:infusion_altar"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "43355A4E7FFBBBCF"
+					item: "mysticalagriculture:infusion_pedestal"
+					type: "item"
+				}
+			]
+			title: "Raise the Altar"
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B5A52F08B3B60F9"]
+			description: ["Infuse a seed base with iron and Tertium Essence on the altar. Your pickaxe can retire from iron duty."]
+			id: "58C0F44631F67B29"
+			rewards: [
+				{
+					id: "37147F3B88042D3E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "660ECB819EFD9DF5"
+					item: "mysticalagriculture:prosperity_seed_base"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "41FE98642846B1BC"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "538D45B32EAACA41"
+				item: "mysticalagriculture:iron_seeds"
+				type: "item"
+			}]
+			title: "Iron Orchard"
+			x: 10.2d
+			y: -1.7d
+		}
+		{
+			dependencies: ["54E61A7DFA27C38A"]
+			description: ["Infuse a seed base with diamonds and Supremium Essence. Yes, really, you are growing diamonds."]
+			id: "1885E51D3638FC57"
+			rewards: [
+				{
+					id: "3A9394856420FC26"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "0AD9EE2DA37CA4FC"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7DC8638A02ABC3B0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "533F1A14BFDEAC88"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4F91B50D6FA6545E"
+				item: "mysticalagriculture:diamond_seeds"
+				type: "item"
+			}]
+			title: "Diamond Garden"
+			x: 13.6d
+			y: -1.7d
+		}
+		{
+			dependencies: ["4FA1709E3EE20416"]
+			description: ["Right-click farmland with essence. Resource crops give a second seed only on essence farmland."]
+			id: "75A3FB05FBF7C840"
+			optional: true
+			rewards: [
+				{
+					id: "22B4B9DE38E2E075"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2E748DA79043357E"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "617EBF3101695D63"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				count: 8L
+				id: "6B66AA288FF988B6"
+				item: "mysticalagriculture:inferium_farmland"
+				type: "item"
+			}]
+			title: "Fancy Dirt"
+			x: 1.7d
+			y: 1.7d
+		}
+		{
+			dependencies: ["75A3FB05FBF7C840"]
+			description: ["Fill the can at a water source, then hold right-click on crops to speed them up. Your wrist is the engine."]
+			id: "6A47330C7251D7F1"
+			optional: true
+			rewards: [
+				{
+					id: "3AD20737B0E07B44"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 16
+					id: "76C79333F882E249"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "29811EFCE90FAA5C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "03E7B90FD028C42F"
+				item: "mysticalagriculture:watering_can"
+				type: "item"
+			}]
+			title: "Splash Zone"
+			x: 3.4d
+			y: 1.7d
+		}
+		{
+			dependencies: ["6A47330C7251D7F1"]
+			description: ["Bone meal does nothing on resource crops. This fertilizer grows them at once, for farmers who skip the waiting part."]
+			id: "74D7AE4BE4E14E9A"
+			optional: true
+			rewards: [
+				{
+					id: "77F8699DE43DDE08"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "04BD57FD4AAC8458"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "62ED6542F281FD43"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				count: 4L
+				id: "5AA6AC2D3A3468A9"
+				item: "mysticalagriculture:mystical_fertilizer"
+				type: "item"
+			}]
+			title: "Instant Crops"
+			x: 5.1d
+			y: 1.7d
+		}
+		{
+			dependencies: ["74D7AE4BE4E14E9A"]
+			description: ["Put it below the farmland. It speeds up the first plant above it, and you can stack several."]
+			id: "03431BB2CDD122DD"
+			optional: true
+			rewards: [
+				{
+					id: "2BB9523C717442A2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "6C09B887F12F85D2"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "583437DDA9A1BE7F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				count: 4L
+				id: "4ED20BD6762871E6"
+				item: "mysticalagriculture:inferium_growth_accelerator"
+				type: "item"
+			}]
+			title: "Boost From Below"
+			x: 6.8d
+			y: 1.7d
+		}
+		{
+			dependencies: ["50F27132C1F1DC9F"]
+			description: ["Craft the core of the Mystical machines, such as the reprocessor, harvester and soul extractor."]
+			id: "61B6FD3E7E6A5060"
+			optional: true
+			rewards: [
+				{
+					id: "2D3D05445AD97476"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "0B019E3A31716D97"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "35CBD02D679EF909"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5445E15AC506D205"
+				item: "mysticalagriculture:machine_frame"
+				type: "item"
+			}]
+			title: "Frame Job"
+			x: 6.8d
+			y: -3.4d
+		}
+		{
+			dependencies: ["50F27132C1F1DC9F"]
+			description: ["Use it to combine essence into the next tier. It wears out after 1000 uses."]
+			id: "3AA34AA68ED917A4"
+			rewards: [
+				{
+					id: "0CD271B196468DE4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "188005F908266ACD"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "565CFEF33F1A2312"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4E1EBA89F9D03BE2"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:infusion_crystal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Crystal Combiner"
+			x: 6.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AA34AA68ED917A4"]
+			description: ["Craft 4 lower essence with an Infusion Crystal in a crafting grid to get the next tier."]
+			id: "0B332185B666F0D9"
+			rewards: [
+				{
+					id: "0EFBA0A175C2EEED"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "2123241AD63D5980"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2D7F7B75C1C9EC22"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "543C66EFA2CD0381"
+				item: "mysticalagriculture:prudentium_essence"
+				type: "item"
+			}]
+			title: "Trade Up"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B332185B666F0D9"]
+			description: ["Make Tertium Essence for iron and many other metal seeds."]
+			id: "1B5A52F08B3B60F9"
+			rewards: [
+				{
+					id: "7B5FCDBA5272C63E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 8
+					id: "37AA021597C6B8EA"
+					item: "mysticalagriculture:prudentium_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2F71489820BB28FA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "4241C80B9CE7A40F"
+				item: "mysticalagriculture:tertium_essence"
+				type: "item"
+			}]
+			title: "Third Tier's Charm"
+			x: 10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B5A52F08B3B60F9"]
+			description: ["Tier 4 essence unlocks seeds such as gold and blaze."]
+			id: "58CB8790CEC20679"
+			rewards: [
+				{
+					id: "76352FBE41373355"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 8
+					id: "148AFF68CE448A58"
+					item: "mysticalagriculture:tertium_essence"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "22F3FA84425310DE"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "51B0ED58DC96F729"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "009CF17C0CAF2DCD"
+				item: "mysticalagriculture:imperium_essence"
+				type: "item"
+			}]
+			title: "Imperial Ambitions"
+			x: 11.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58CB8790CEC20679"]
+			description: ["Supremium opens diamond seeds, the Master Crystal, Supremium gear and Awakening. It really does live up to the name."]
+			id: "54E61A7DFA27C38A"
+			rewards: [
+				{
+					id: "7A5609F3BBB8088B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "0AB829A268F396D5"
+					item: "mysticalagriculture:imperium_essence"
+					type: "item"
+				}
+				{
+					id: "100C5B0B29096703"
+					table_id: 2393940491549531312L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "5EBEC1F253A68773"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "45D79826264F0C1F"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "414A554FF484D03C"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				count: 32L
+				id: "4831370FBCA700F1"
+				item: "mysticalagriculture:supremium_essence"
+				type: "item"
+			}]
+			title: "Supreme Juice"
+			x: 13.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61B6FD3E7E6A5060"]
+			description: ["Mine the big Soulstone veins in the Nether. Soulium Ore hides inside them."]
+			id: "62DDCFB7051C2344"
+			rewards: [
+				{
+					id: "60CED6DF661F39EA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "47B3E2E362CF3FBD"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "08A0D702B154DE2C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "3D57B99B32143BA4"
+					type: "dimension"
+				}
+				{
+					count: 16L
+					id: "0CFAB56F8C3E7663"
+					item: "mysticalagriculture:soulstone_cobble"
+					type: "item"
+				}
+			]
+			title: "Soul Searching"
+			x: 8.5d
+			y: -5.1d
+		}
+		{
+			dependencies: ["62DDCFB7051C2344"]
+			description: ["Combine 2 Soulium Dust with a Prosperity Ingot."]
+			id: "073BF1C37E1AF767"
+			rewards: [
+				{
+					id: "13891E0E805904BD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "2B09EE3059F75E8C"
+					item: "mysticalagriculture:soulium_dust"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2B566E42D20D0865"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "55344070239A3214"
+				item: "mysticalagriculture:soulium_ingot"
+				type: "item"
+			}]
+			title: "Soul Metal"
+			x: 10.2d
+			y: -5.1d
+		}
+		{
+			dependencies: ["073BF1C37E1AF767"]
+			description: ["Keep a Soul Jar in your inventory and kill mobs with the dagger to fill it with their souls. Like making jam, but spookier."]
+			id: "08A5312017BB23D4"
+			rewards: [
+				{
+					id: "1F8F9283AFBE0B32"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "601E2A845EF54120"
+					item: "mysticalagriculture:soul_jar"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "678B2E92FF1F3EEF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "33508AE4E76D1A8D"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:soulium_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7EACD14DA5F04AE9"
+					item: "mysticalagriculture:soul_jar"
+					type: "item"
+				}
+			]
+			title: "Jar of Souls"
+			x: 11.9d
+			y: -5.1d
+		}
+		{
+			dependencies: [
+				"08A5312017BB23D4"
+				"58CB8790CEC20679"
+			]
+			description: ["Fill 4 Soul Jars with blaze souls and infuse them on the altar to make Blaze Seeds. Mob drops now grow on farmland, and the crops never shoot back."]
+			id: "31C8728A9EA25D5D"
+			rewards: [
+				{
+					id: "2DB54C65DB01D24B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4365E79BA30F98AF"
+					item: "mysticalagriculture:soul_jar"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "245CCE17C7F9A610"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "5460FF7521A81A76"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6CFC6997B6926CE5"
+				item: "mysticalagriculture:blaze_seeds"
+				type: "item"
+			}]
+			title: "Blaze Garden"
+			x: 13.6d
+			y: -5.1d
+		}
+		{
+			dependencies: [
+				"61B6FD3E7E6A5060"
+				"073BF1C37E1AF767"
+			]
+			description: ["The Harvester burns solid fuel, harvests grown crops and replants them. It never asks for a lunch break."]
+			id: "58270C6C244E170F"
+			optional: true
+			rewards: [
+				{
+					id: "03103191CCC8F3DC"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 8
+					id: "6FBA9EA62AD7BA96"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "323BC0BFD1E5763A"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1BB5470E27AAEE9C"
+				item: "mysticalagriculture:harvester"
+				type: "item"
+			}]
+			title: "Robot Farmhand"
+			x: 10.2d
+			y: -3.4d
+		}
+		{
+			dependencies: ["54E61A7DFA27C38A"]
+			description: ["The Master Infusion Crystal never wears out. Finally, a lifetime warranty that means it."]
+			id: "4C9AEBDAEF9BC098"
+			rewards: [
+				{
+					id: "1DCA23E787F98B02"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 4
+					id: "62902E1E2D15FDF4"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1A2F8F9A0F44ED35"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "38540EB182DF0DBC"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "74B4F07720BBFCFC"
+				item: "mysticalagriculture:master_infusion_crystal"
+				type: "item"
+			}]
+			title: "Forever Crystal"
+			x: 15.299999999999999d
+			y: -1.7d
+		}
+		{
+			dependencies: ["54E61A7DFA27C38A"]
+			description: ["Upgrade Imperium armor. Each essence armor piece takes augments."]
+			id: "7CC0BD84AA3897C0"
+			optional: true
+			rewards: [
+				{
+					id: "1D3B1F5991581859"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "036FDF6B03BDEBA4"
+					item: "mysticalagriculture:unattuned_augment"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2B6D659DA10C3EA1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "4C8B52ABEC706DFD"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5EC4135602D97785"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:supremium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Supreme Style"
+			x: 15.299999999999999d
+			y: 1.7d
+		}
+		{
+			dependencies: ["7CC0BD84AA3897C0"]
+			description: ["Put the augment into a Supremium chestplate at the Tinkering Table and you can fly. Do not take the chestplate off in mid-air."]
+			id: "6DFAD63262E15E45"
+			optional: true
+			rewards: [
+				{
+					id: "78155749B76719B6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "468403EE46AB54E4"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "34F1AAFDD61AEEA8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "57D62FAC7AD0F747"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "4C6815D5124EF019"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "334A58AC5E540AC0"
+					item: "mysticalagriculture:tinkering_table"
+					type: "item"
+				}
+				{
+					id: "6E09EA84C5E71E9C"
+					item: "mysticalagriculture:flight_augment"
+					type: "item"
+				}
+			]
+			title: "Take Off"
+			x: 17.0d
+			y: 1.7d
+		}
+		{
+			dependencies: ["54E61A7DFA27C38A"]
+			description: ["Kill the Wither with a Mystical essence weapon that has Mystical Enlightenment. It drops Cognizant Dust."]
+			id: "79F68A85D9EA92FE"
+			rewards: [
+				{
+					id: "2D659BDB804BFE6A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 2
+					id: "30567FE99E199F56"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "5E1CC36C57073902"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "314B1A21C6C3FF05"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "0A42D45BA344ED9E"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					icon: {
+						Count: 1
+						id: "draconicevolution:mob_soul"
+						tag: {
+							EntityName: "minecraft:wither"
+						}
+					}
+					id: "7D697CBFEE6A926F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 4L
+					id: "547DC50D94BDAFDC"
+					item: "mysticalagriculture:cognizant_dust"
+					type: "item"
+				}
+			]
+			title: "Smart Dust"
+			x: 15.299999999999999d
+			y: -3.4d
+		}
+		{
+			dependencies: ["54E61A7DFA27C38A"]
+			description: ["Craft the four Agglomeratios, make their seeds and grow all four essences for the Awakening Altar. Weather now comes in crop form."]
+			id: "4C76623A7BDCBCAA"
+			rewards: [
+				{
+					id: "3EB1D665791402CD"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 8
+					id: "6483A831B94A026C"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "691832C0ACAAAC0D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "5FDD99560872154F"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 40L
+					id: "77971CFF1D76CA6D"
+					item: "mysticalagriculture:air_essence"
+					type: "item"
+				}
+				{
+					count: 40L
+					id: "5D51C1AC642D1790"
+					item: "mysticalagriculture:earth_essence"
+					type: "item"
+				}
+				{
+					count: 40L
+					id: "439531F86B7EB80C"
+					item: "mysticalagriculture:water_essence"
+					type: "item"
+				}
+				{
+					count: 40L
+					id: "009F1C5AA7EF5DF2"
+					item: "mysticalagriculture:fire_essence"
+					type: "item"
+				}
+			]
+			title: "Elemental Gardening"
+			x: 17.0d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"54E61A7DFA27C38A"
+				"62DDCFB7051C2344"
+			]
+			description: ["4 pedestals take the items and 4 Essence Vessels take the elements. It makes the best Mystical gear."]
+			id: "60087577841C3D34"
+			rewards: [
+				{
+					id: "2348D5DEB6B80A0D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 8
+					id: "5E5ECBAD5F24D4CE"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "450BD8A4F262D247"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "70B99F31E7035EC1"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "30EF4ACA3D867982"
+					item: "mysticalagriculture:awakening_altar"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "15EFED0926473665"
+					item: "mysticalagriculture:awakening_pedestal"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7560E60103055E0B"
+					item: "mysticalagriculture:essence_vessel"
+					type: "item"
+				}
+			]
+			title: "Wake the Altar"
+			x: 17.0d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"60087577841C3D34"
+				"79F68A85D9EA92FE"
+				"4C76623A7BDCBCAA"
+			]
+			description: ["Awaken a Supremium Block with Cognizant Dust and the elements, then uncraft it. No coffee involved."]
+			id: "7C29F32438D879CC"
+			rewards: [
+				{
+					id: "471ABEFE0D8CD173"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 8
+					id: "112C2FB0E593A7F1"
+					item: "mysticalagriculture:prosperity_ingot"
+					type: "item"
+				}
+				{
+					id: "2164C2B1166AD122"
+					table_id: 6727322115739547778L
+					type: "choice"
+				}
+				{
+					count: 15
+					id: "5150F1BBE5FEDDA5"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "49F3684186B590D4"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "6C155656724D6EA8"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				count: 9L
+				id: "6D92012609BD7456"
+				item: "mysticalagriculture:awakened_supremium_essence"
+				type: "item"
+			}]
+			title: "Fully Awake"
+			x: 18.7d
+			y: -1.7d
+		}
+		{
+			dependencies: ["54E61A7DFA27C38A"]
+			description: ["4 Supremium Essence and a crystal make one Insanium Essence, the Agradditions tier above Supremium. At least the name is honest."]
+			id: "7FDBC41513CC265E"
+			rewards: [
+				{
+					id: "0B3E9736F67444EA"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 4
+					id: "016E27B6A49B0D37"
+					item: "mysticalagradditions:insanium_farmland"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "4F3AA28DA83E0AC5"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "55879A95C6FD32D9"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "232754096CD3C702"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 16L
+				id: "25B0384DDBF4EA04"
+				item: "mysticalagradditions:insanium_essence"
+				type: "item"
+			}]
+			title: "Beyond Supreme"
+			x: 18.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7FDBC41513CC265E"]
+			description: ["Tier 6 crops grow only with their crux block under the farmland. Start with Nether Stars and enjoy farming boss loot."]
+			id: "12C53A001E99EE23"
+			rewards: [
+				{
+					id: "5488C0CF6AD4DA5B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "1E6CDFD585E57669"
+					item: "mysticalagradditions:insanium_essence"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "605801CB88856116"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3A7730CD4A54DB5A"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4587CD6BEBEA54E5"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "064DF7EE418AE820"
+					item: "mysticalagradditions:nether_star_crux"
+					type: "item"
+				}
+				{
+					id: "1D166FCB00F1C47F"
+					item: "mysticalagriculture:nether_star_seeds"
+					type: "item"
+				}
+			]
+			title: "Star Crop"
+			x: 20.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FA1709E3EE20416"]
+			description: ["Put soil and a seed in a Botany Pot. It grows without any farmland or water."]
+			id: "2583A1CDEED23F45"
+			rewards: [
+				{
+					id: "37B7D6B4763DAC0A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "37D525384D252CDD"
+					item: "minecraft:hopper"
+					type: "item"
+				}
+				{
+					id: "5E2EFC0CD2CB62E0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "botanypots:husbandry/get_basic_pot"
+				criterion: ""
+				id: "65CF3B663E1A66AC"
+				type: "advancement"
+			}]
+			title: "Pot Luck"
+			x: 1.7d
+			y: 5.1d
+		}
+		{
+			dependencies: ["2583A1CDEED23F45"]
+			description: ["Put a seed and soil in a Hopper Botany Pot above a chest. It grows and drops the harvest into the chest, no hands needed."]
+			id: "5829C727D1E11628"
+			rewards: [
+				{
+					id: "298DBFD320A3C182"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 4
+					id: "39926900F405E356"
+					item: "minecraft:chest"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "06B7B21319FA0A3F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "717E2F0B8F0B6043"
+				item: "botanypots:terracotta_hopper_botany_pot"
+				type: "item"
+			}]
+			title: "Lazy Farming"
+			x: 3.4d
+			y: 5.1d
+		}
+		{
+			dependencies: ["5829C727D1E11628"]
+			description: ["The Elite pot grows twice as fast and gives twice the drops."]
+			id: "01BFB37D1E178D02"
+			rewards: [
+				{
+					id: "691878824DB15839"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "40C7097700544504"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4D263F4F2986170F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3C823B0B28B19516"
+				item: "botanypotstiers:elite_terracotta_botany_pot"
+				type: "item"
+			}]
+			title: "Pot Upgrade"
+			x: 5.1d
+			y: 5.1d
+		}
+		{
+			dependencies: ["01BFB37D1E178D02"]
+			description: ["The Ultra pot is six times faster with six times the drops. It costs a Nether Star, and it knows its worth."]
+			id: "36E8E1990461299D"
+			optional: true
+			rewards: [
+				{
+					id: "308A451AFD284BC3"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "3A696587A3BF6498"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "425C068F62A5AD09"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3F4463DF44E9E445"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "409900C197E907D8"
+				item: "botanypotstiers:ultra_terracotta_botany_pot"
+				type: "item"
+			}]
+			title: "Overachieving Pot"
+			x: 6.8d
+			y: 5.1d
+		}
+		{
+			description: ["Look at a vanilla Bee Nest, then collect honeycombs with shears and honey with bottles. A campfire below keeps the bees calm."]
+			id: "075FC891734BC5F8"
+			rewards: [
+				{
+					id: "7A188682C8DE084F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "49A7867E719BA1C7"
+					item: {
+						Count: 1
+						id: "minecraft:shears"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C55EE8120D027C7"
+					item: "minecraft:campfire"
+					type: "item"
+				}
+				{
+					id: "129D561DEC7C02C9"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "493CA3D899C9AB63"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:bee_nest"
+					type: "observation"
+				}
+				{
+					count: 3L
+					id: "4DD2483D61D07617"
+					item: "minecraft:honeycomb"
+					type: "item"
+				}
+			]
+			title: "Mind the Bees"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["075FC891734BC5F8"]
+			description: ["Right-click a bee to cage it. Right-click the ground to release it."]
+			id: "4B99E4AF835451CE"
+			rewards: [
+				{
+					id: "0E86D1BC476F9E74"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "277B95BF94226444"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "300E616A8BAB6828"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "39160162C41B9544"
+				item: "productivebees:bee_cage"
+				type: "item"
+			}]
+			title: "Bee Taxi"
+			x: 1.7d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4B99E4AF835451CE"]
+			description: ["The Advanced Beehive keeps resource combs in a GUI. An Expansion Box raises it from 3 to 5 bees and allows upgrades."]
+			id: "0E52DF4F0D2998CF"
+			rewards: [
+				{
+					id: "42440AAD1ABB3BEA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "06F0B0479F1A44AA"
+					item: "productivebees:honey_treat"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5C5F6C616BAFAF0F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "productivebees:husbandry/advanced_beehive"
+					criterion: ""
+					id: "615F558BFD28575E"
+					type: "advancement"
+				}
+				{
+					advancement: "productivebees:husbandry/advanced_beehive/expansion_box"
+					criterion: ""
+					id: "160E98ABC0B1DB6F"
+					type: "advancement"
+				}
+			]
+			title: "Luxury Hive"
+			x: 3.4d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0E52DF4F0D2998CF"]
+			description: ["The Centrifuge spins combs into resources and honey. Pipe the honey out."]
+			id: "57DDBEEECD00B4BF"
+			rewards: [
+				{
+					id: "0860578619DD5051"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "06B3208A970EB357"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "113855C916DF71C9"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "557BE34B1AE87C6A"
+				item: "productivebees:centrifuge"
+				type: "item"
+			}]
+			title: "Spin Cycle"
+			x: 5.1d
+			y: 8.5d
+		}
+		{
+			dependencies: ["57DDBEEECD00B4BF"]
+			description: ["The Powered Centrifuge runs on FE and works faster. It needs Mekanism circuits."]
+			id: "6A1F61DB3925D665"
+			optional: true
+			rewards: [
+				{
+					id: "55D388DB7DEBA6B6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6BD77B02B68CBF22"
+					item: "productivebees:upgrade_base"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2F953443A0A291F8"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "32EF4C8FA40E4C00"
+				item: "productivebees:powered_centrifuge"
+				type: "item"
+			}]
+			title: "Power Spin"
+			x: 6.8d
+			y: 8.5d
+		}
+		{
+			dependencies: ["57DDBEEECD00B4BF"]
+			description: ["Hive upgrades start from the Upgrade Base. Productivity gives more combs and Speed shortens work."]
+			id: "02D458FB41F7EAF8"
+			rewards: [
+				{
+					id: "566F1B063FFFBD6F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1970F1380EB8B911"
+					table_id: 1490489862947335401L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "2E121FBCE9DB3C77"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "7A4FACB46BB82492"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "17753FF00B8EF273"
+					item: "productivebees:upgrade_base"
+					type: "item"
+				}
+				{
+					id: "022967441E3AC9F7"
+					item: "productivebees:upgrade_time"
+					type: "item"
+				}
+			]
+			title: "Busier Bees"
+			x: 8.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4B99E4AF835451CE"]
+			description: ["Quartz Nests in the Nether hold Crystalline Bees. Cage one and bring it home."]
+			id: "7EFC0EB445AE19E0"
+			rewards: [
+				{
+					id: "14596BF8FE552EDB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "722EECC9ED4B7946"
+					item: "productivebees:bee_cage"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "606768350F876250"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "6C6E8CCA8965BF87"
+					type: "dimension"
+				}
+				{
+					advancement: "productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee"
+					criterion: ""
+					id: "38A29D86A7A82589"
+					type: "advancement"
+				}
+			]
+			title: "Nether Bees"
+			x: 3.4d
+			y: 10.2d
+		}
+		{
+			dependencies: ["7EFC0EB445AE19E0"]
+			description: ["Breed a Crystalline Bee with an Ashy Mining Bee, feeding each its breeding item. The baby makes iron, and nobody asks questions."]
+			id: "3D71C4308A2F7541"
+			rewards: [
+				{
+					id: "3C3BC6557D605120"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "070F88D8694871AF"
+					item: "productivebees:advanced_oak_beehive"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3608E0DA98428987"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "40E9CB688D163F54"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee/breed_iron_bee"
+				criterion: ""
+				id: "5EB04979B22E6355"
+				type: "advancement"
+			}]
+			title: "Iron Buzz"
+			x: 5.1d
+			y: 10.2d
+		}
+		{
+			dependencies: ["3D71C4308A2F7541"]
+			description: ["The Breeding Chamber breeds bees safely with power, both parents, their breeding items and empty cages."]
+			id: "0F967138AFD8A3D1"
+			rewards: [
+				{
+					id: "3C24F7E096819525"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "174D5994551EAEB9"
+					item: "productivebees:bee_cage"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "51C81794EC735334"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "311A73A7AF105D78"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1537259109EDF799"
+				item: "productivebees:breeding_chamber"
+				type: "item"
+			}]
+			title: "Bee Nursery"
+			x: 6.8d
+			y: 10.2d
+		}
+		{
+			dependencies: ["0F967138AFD8A3D1"]
+			description: ["Draconic Bees live on the End pillars. The Dragon Egg Hive gets their combs, and in the End it needs no flower."]
+			id: "208DE4410187446C"
+			rewards: [
+				{
+					id: "2E1D3328ED54959D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "686810D62F5BB33C"
+					item: "productivebees:bee_cage"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "646CE3CB8B54CA21"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "2E591A3C16A6E3A0"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "66EAA150DADD0DCE"
+					type: "dimension"
+				}
+				{
+					id: "32C9658C682BA336"
+					item: "productivebees:dragon_egg_hive"
+					type: "item"
+				}
+			]
+			title: "Dragon Bees"
+			x: 8.5d
+			y: 10.2d
+		}
+		{
+			dependencies: ["57DDBEEECD00B4BF"]
+			description: ["Spin Honey Blocks into Honey Jelly, then add planks and wax."]
+			id: "49C238EA17ED8B7E"
+			rewards: [
+				{
+					id: "2B6D71E1C98EB1ED"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "75A985B99B970D34"
+					item: "minecraft:honey_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "380F612EA77E7EC7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "2B9DF158CEA5D8D9"
+				item: "modularbees:scented_plank"
+				type: "item"
+			}]
+			title: "Smelly Wood"
+			x: 5.1d
+			y: 11.9d
+		}
+		{
+			dependencies: [
+				"49C238EA17ED8B7E"
+				"02D458FB41F7EAF8"
+			]
+			description: ["Build a 3x3x3 cube around the core. Bees go in Alvearies with cages and flowers go in a Modular Feeder."]
+			id: "33F1F7A479162506"
+			rewards: [
+				{
+					id: "1216E9A9797DEE0D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "22A8AFD910B0778E"
+					item: "modularbees:modular_beehive_part"
+					type: "item"
+				}
+				{
+					id: "4497493571206F65"
+					table_id: 1490489862947335401L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "5213DEA0A3616F25"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "47C8C58FB945657E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "0527AE0291861F52"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1B15CBDF5D6ECA85"
+					item: "modularbees:modular_beehive_core"
+					type: "item"
+				}
+				{
+					id: "26D3FA2B7ACCE827"
+					item: "modularbees:modular_beehive_alveary"
+					type: "item"
+				}
+				{
+					id: "4CD36A2BDE13E65A"
+					item: "modularbees:modular_beehive_feeder"
+					type: "item"
+				}
+			]
+			title: "Mega Hive"
+			x: 8.5d
+			y: 11.9d
+		}
+		{
+			dependencies: ["33F1F7A479162506"]
+			description: ["The Overclocker needs power and an electrode. More bees wear the electrode faster."]
+			id: "3279DFDAFAE78F78"
+			optional: true
+			rewards: [
+				{
+					id: "0CB00289EE5090EE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7CAF8B5804F081FA"
+					item: {
+						Count: 1
+						id: "modularbees:electrode_gold"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "77C1EDB41F2B932E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "4E1B2CA9BC373E9A"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [
+				{
+					id: "0212133365D21410"
+					item: "modularbees:modular_beehive_overclocker"
+					type: "item"
+				}
+				{
+					id: "417AFF2DE66B99A1"
+					item: {
+						Count: 1
+						id: "modularbees:electrode_iron"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Caffeinated Bees"
+			x: 10.2d
+			y: 11.9d
+		}
+		{
+			dependencies: [
+				"33F1F7A479162506"
+				"208DE4410187446C"
+			]
+			description: ["Build a 3x3x3 centrifuge. Speed upgrades cut the time and productivity upgrades add parallel work."]
+			id: "56DABB5918F707B6"
+			rewards: [
+				{
+					id: "1B5E9A2826AF5A73"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "4C1534CC505AC3D5"
+					item: "modularbees:modular_centrifuge_part"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "3D2A01BD5371191B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "17805CD427267223"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "7730D609A5AC321C"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "7DE3B1A4892A09FF"
+				item: "modularbees:modular_centrifuge_core"
+				type: "item"
+			}]
+			title: "Mega Spinner"
+			x: 11.9d
+			y: 11.9d
+		}
+		{
+			dependencies: ["56DABB5918F707B6"]
+			description: ["Link the hive and the centrifuge with the Link Wand. Combs then move up to 32 blocks with no pipes."]
+			id: "4D29CE23DCA218D5"
+			optional: true
+			rewards: [
+				{
+					id: "0F033D911301FD2B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "10792FE4A3DC182B"
+					item: "modularbees:modular_export"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3B1674E9212D00A9"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "5F6FBE2DEDCFE7C1"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "521A49CE3546E24E"
+					item: "modularbees:beehive_link"
+					type: "item"
+				}
+				{
+					id: "7D7C9B2995F2D7C6"
+					item: "modularbees:centrifuge_link"
+					type: "item"
+				}
+				{
+					id: "031F299515EFDBDC"
+					item: "modularbees:link_wand"
+					type: "item"
+				}
+			]
+			title: "Comb Express"
+			x: 13.6d
+			y: 11.9d
+		}
+	]
+	title: "Grow Your Own Ore"
+}

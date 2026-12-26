@@ -1,0 +1,2447 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "power"
+	group: ""
+	icon: "mekanism:metallurgic_infuser"
+	id: "1C6E26542D7508E5"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Mine Osmium Ore, then build a Metallurgic Infuser. Mekanism runs on this stuff, so grab extra."]
+			id: "2E3B2C01AF360BDA"
+			rewards: [
+				{
+					id: "526280AFA32E518F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 8
+					id: "2E4ABA0664EB72F8"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "37C4A2CD5826A5B6"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "2529D16B8EC6FCB4"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			title: "Osmium Or Bust"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E3B2C01AF360BDA"]
+			description: ["Give it power and an infusion item, such as redstone or coal. It makes steel, alloys and circuits, like a very serious blender."]
+			id: "5686217DAA83679E"
+			rewards: [
+				{
+					id: "5AFBA69EA10E9807"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 16
+					id: "007BC6D4AB001A46"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "22C189F2E267FD89"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "759452D4C9B76013"
+				item: "mekanism:metallurgic_infuser"
+				type: "item"
+			}]
+			title: "Infuse To Amuse"
+			x: 1.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5686217DAA83679E"]
+			description: ["Infuse osmium with redstone. Almost every machine wants these, and they never say please."]
+			id: "0E4CBF5469563129"
+			rewards: [
+				{
+					id: "03440398DDF642BF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "14C6529C9B67A7FB"
+					item: "mekanism:ingot_osmium"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "63D65588D5032483"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "74F717ED7F6FFCB3"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			title: "Circuit Training"
+			x: 3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0E4CBF5469563129"
+				"799E058C56F4E0F7"
+			]
+			description: ["Craft steel, osmium and glass into the body of most Mekanism machines. Make several at once."]
+			id: "77035B0D3A38F3C5"
+			rewards: [
+				{
+					id: "4AD44D8E65CE6303"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "68CE566200EF25BF"
+					table_id: 3302645704187100391L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "3F1D3DB47E09DC94"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "350701147AE91920"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3156F5242679DE80"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			title: "Case Closed"
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"77035B0D3A38F3C5"
+				"17C2126159C3CAAB"
+			]
+			description: ["Ore in, 2 dust out. Smelt the dust in a furnace or an Energized Smelter."]
+			id: "0D57C7BD7E2E5470"
+			rewards: [
+				{
+					id: "6C1764875FBC3000"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7CE61C23FB945A40"
+					item: "mekanism:upgrade_speed"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "03C5653727D06963"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "129ADAB79C6E5C21"
+				item: "mekanism:enrichment_chamber"
+				type: "item"
+			}]
+			title: "Double Dipping"
+			x: 6.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D57C7BD7E2E5470"]
+			description: ["Combine a basic circuit with infused alloy. Next up is oxygen for triple ore, so get the separator ready."]
+			id: "619EF3743433441D"
+			rewards: [
+				{
+					id: "14AAF0217B7680E4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 8
+					id: "6D6A408EA02AC4CF"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1B6E664DC75A290D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "79872EDC85718FE1"
+					item: "mekanism:advanced_control_circuit"
+					type: "item"
+				}
+				{
+					id: "5E7A47554A519BDE"
+					item: "mekanism:electrolytic_separator"
+					type: "item"
+				}
+			]
+			title: "Smarter Circuits"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0D57C7BD7E2E5470"
+				"619EF3743433441D"
+			]
+			description: ["Feed the Purification Chamber oxygen from water split in an Electrolytic Separator. Send its clumps to a Crusher, then the Enrichment Chamber."]
+			id: "1E3578F8AD2F3842"
+			rewards: [
+				{
+					id: "1AD62902C002B1D7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "3CE1B73A5D790C3C"
+					item: "mekanism:basic_pressurized_tube"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0C9B9B0945634770"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "50A58F6664E87058"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5A451A2C6F61445F"
+					item: "mekanism:purification_chamber"
+					type: "item"
+				}
+				{
+					id: "323A9428E31A68ED"
+					item: "mekanism:crusher"
+					type: "item"
+				}
+			]
+			title: "Triple Threat"
+			x: 10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E3578F8AD2F3842"]
+			description: ["Infuse infused alloy with diamond for reinforced alloy. These open the next ore step and the big structures."]
+			id: "5950C25C5517346F"
+			rewards: [
+				{
+					id: "58BB33CEDBB1323E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 4
+					id: "32C4DA0B0780BD51"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "36B7101D0B5935B5"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "74D786CA6CC60DFA"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6258B66AF237CD1B"
+					item: "mekanism:alloy_reinforced"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "310A6766470F38DE"
+					item: "mekanism:elite_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Elite Company"
+			x: 11.9d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E3578F8AD2F3842"
+				"5950C25C5517346F"
+			]
+			description: ["The Chemical Injection Chamber needs hydrogen chloride. Split brine for chlorine, then mix it with hydrogen in a Chemical Infuser."]
+			id: "5CB32A5E05233D23"
+			rewards: [
+				{
+					id: "38B8C7FCF89ADB1C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6DA9C46086FF5CFD"
+					table_id: 4016628042973399540L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "140FF37D1601A480"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "05C57BD861230329"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "1C560BEC75EC9553"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5D6752C5CC82CCC3"
+				item: "mekanism:chemical_injection_chamber"
+				type: "item"
+			}]
+			title: "Four For One"
+			x: 13.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5950C25C5517346F"]
+			description: ["Atomic alloy needs refined obsidian infusion. Make the refined obsidian ingots in an Osmium Compressor."]
+			id: "25A3B06759806412"
+			rewards: [
+				{
+					id: "65F82B10C970B6D6"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					count: 8
+					id: "5F830D2F61A1A97E"
+					item: "mekanism:ingot_refined_obsidian"
+					type: "item"
+				}
+				{
+					count: 9
+					id: "39CA6F8A9FDCD347"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "153E1D0C5A21F7D7"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7BA1DDC6ABBE1820"
+					item: "mekanism:osmium_compressor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1B098111798ED556"
+					item: "mekanism:alloy_atomic"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "423A01A4933F784C"
+					item: "mekanism:ultimate_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Ultimate Brainpower"
+			x: 15.299999999999999d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5CB32A5E05233D23"
+				"25A3B06759806412"
+			]
+			description: ["Dissolve ore in sulfuric acid, wash the slurry, then crystallize it. Run the crystals down the 4x line and enjoy your absurd pile of dust."]
+			id: "2460E21D07A2C8FB"
+			rewards: [
+				{
+					id: "52525D2F187EB854"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "5DDC85EB8AEAB8CC"
+					table_id: 355527614086556277L
+					type: "choice"
+				}
+				{
+					count: 15
+					id: "384243B8990357AB"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "718F3DD85D4A053B"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "02CDF14A96D9E8F5"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5BD9E1D739B9B8B3"
+					item: "mekanism:chemical_dissolution_chamber"
+					type: "item"
+				}
+				{
+					id: "1C25AF23E24EA185"
+					item: "mekanism:chemical_washer"
+					type: "item"
+				}
+				{
+					id: "733C0E0CB8335410"
+					item: "mekanism:chemical_crystallizer"
+					type: "item"
+				}
+			]
+			title: "Five Alive"
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"25A3B06759806412"
+				"6C2BC3F5D39F328F"
+			]
+			description: ["Infuse atomic alloy with uranium for hypercharged alloy. Evolved Mekanism starts here, because \"Ultimate\" was apparently a suggestion."]
+			id: "6DFD8D834B149EC8"
+			rewards: [
+				{
+					id: "32431207053DBB99"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 2
+					id: "5CF5F24FB385BCF9"
+					item: "evolvedmekanism:overclocked_tier_installer"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "3756CF76D0B93CF5"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "455B2F25B5B12420"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "69BB65B2AF17BFAC"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "28E8F7DC79D3312B"
+					item: "evolvedmekanism:alloy_hypercharged"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "295DC2C5D0E62ADD"
+					item: "evolvedmekanism:overclocked_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Past The Redline"
+			x: 20.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6DFD8D834B149EC8"
+				"60B51509739ED3C8"
+			]
+			description: ["Make subatomic alloy in the Antiprotonic Nucleosynthesizer. It costs antimatter, so check your wallet."]
+			id: "0AF9F1024C4433BC"
+			rewards: [
+				{
+					id: "4C9076DDFC2E18D5"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 4
+					id: "2171733BD7DE712E"
+					item: "evolvedmekanism:alloy_subatomic"
+					type: "item"
+				}
+				{
+					count: 15
+					id: "6D96EFB5682D5555"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3ADA0761DB86611E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "122B3E4596126BC1"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "33E2441380B468E5"
+					item: "mekanism:antiprotonic_nucleosynthesizer"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "78C9696B1F2AA556"
+					item: "evolvedmekanism:quantum_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Quantum Leap"
+			x: 23.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0AF9F1024C4433BC"]
+			description: ["Singular alloy needs Better Gold from the APT. Exoversal alloy then needs Plaslitherite from the Chemixer."]
+			hide_until_deps_complete: true
+			id: "3846383AC4A81C65"
+			rewards: [
+				{
+					id: "087680D2BC9AF9EA"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "1E5FE48247A7FDF9"
+					table_id: 1135025482972856958L
+					type: "choice"
+				}
+				{
+					count: 25
+					id: "4ABFC6D50F87402D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "18FF24D7A1901CED"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "787F5E1539217D41"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 2L
+					id: "6C9C9811A54F36FC"
+					item: "evolvedmekanism:dense_control_circuit"
+					type: "item"
+				}
+				{
+					id: "5EBF84EE27D18176"
+					item: "evolvedmekanism:multiversal_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Multiversal Pass"
+			x: 25.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5686217DAA83679E"]
+			description: ["Infuse iron with carbon to Enriched Iron, infuse again to Steel Dust, then smelt it."]
+			id: "799E058C56F4E0F7"
+			rewards: [
+				{
+					id: "04D0ABE743C3B181"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 32
+					id: "3E994FAD42A47D4D"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0B72140E02A6FD7A"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4970CEB53076ADD5"
+				item: "mekanism:ingot_steel"
+				type: "item"
+			}]
+			title: "Steel Yourself"
+			x: 5.1d
+			y: -1.7d
+		}
+		{
+			dependencies: ["5686217DAA83679E"]
+			description: ["Infuse iron with redstone. The next tier of machines and cables needs it."]
+			id: "17C2126159C3CAAB"
+			rewards: [
+				{
+					id: "6DFA815BB343C676"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 32
+					id: "186E5785084EA813"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "24527765AE100FC2"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "405A445455B73F51"
+				item: "mekanism:alloy_infused"
+				type: "item"
+			}]
+			title: "Alloy-Oop"
+			x: 6.8d
+			y: -1.7d
+		}
+		{
+			dependencies: ["0D57C7BD7E2E5470"]
+			description: ["A Tier Installer turns a machine into a factory in place. It works on many items at once and never asks for a break."]
+			id: "2454313008F50C0B"
+			rewards: [
+				{
+					id: "1D51261C34687548"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "455B5F37D1360F76"
+					item: "mekanism:basic_control_circuit"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "606AB9E4E18E2E57"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E1944C84A1BCF4E"
+					item: "mekanism:basic_tier_installer"
+					type: "item"
+				}
+				{
+					id: "207004D7C1657E78"
+					item: "mekanism:basic_enriching_factory"
+					type: "item"
+				}
+			]
+			title: "Factory Settings"
+			x: 8.5d
+			y: -1.7d
+		}
+		{
+			dependencies: ["0D57C7BD7E2E5470"]
+			description: ["Put upgrades in the side tab of a machine. Add energy upgrades with the speed ones, or the power bill explodes."]
+			id: "7D0ED742DE8C1986"
+			optional: true
+			rewards: [
+				{
+					id: "4F606A87F075566B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 16
+					id: "62A3C105FC52FF3F"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "718D818971025C7B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 8L
+					id: "4B8E68D033A6D695"
+					item: "mekanism:upgrade_speed"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "47B94181176A41D3"
+					item: "mekanism:upgrade_energy"
+					type: "item"
+				}
+			]
+			title: "Need For Speed"
+			x: 10.2d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"7D0ED742DE8C1986"
+				"25A3B06759806412"
+			]
+			description: ["Put Empowered Speed on top of 8 normal speed upgrades for much more speed. The Empowered Energy upgrade cuts the cost."]
+			id: "74096A1A0A6C1AEB"
+			optional: true
+			rewards: [
+				{
+					id: "18F94B8C6F660F9D"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					count: 2
+					id: "09DE6BE005BF8653"
+					item: "mekanism_empowered:upgrade_auto_inserter"
+					type: "item"
+				}
+				{
+					count: 7
+					id: "3F18ED4CE40E512A"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "600E0906C93A7903"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "6CCFBAFA2044E445"
+					item: "mekanism_empowered:upgrade_empowered_speed"
+					type: "item"
+				}
+				{
+					id: "1489316EF1A59908"
+					item: "mekanism_empowered:upgrade_empowered_energy"
+					type: "item"
+				}
+			]
+			title: "Ludicrous Speed"
+			x: 15.299999999999999d
+			y: -1.7d
+		}
+		{
+			dependencies: ["25A3B06759806412"]
+			description: ["Build a frame, set the same frequency on two teleporters, and give both power. Walking is now optional."]
+			id: "1C3DA53BB2E85A6E"
+			optional: true
+			rewards: [
+				{
+					id: "2D5B812FEFA37446"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2CD75981B9F4C30C"
+					item: "mekanism:portable_teleporter"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3DADF1B6350DF122"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3FC26DCF71382CA3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "1E5D05A57DC77BBE"
+					item: "mekanism:teleporter"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "7C2A0CAADA125BDD"
+					item: "mekanism:teleporter_frame"
+					type: "item"
+				}
+			]
+			title: "Beam Me Over"
+			x: 18.7d
+			y: -1.7d
+		}
+		{
+			dependencies: [
+				"25A3B06759806412"
+				"57EDAD9C5DD5133E"
+			]
+			description: ["A Drive Array holds the drives and a Dashboard shows the items, linked by a frequency. No chest wall required."]
+			id: "77E4B7D2E1A199DE"
+			rewards: [
+				{
+					id: "63CE6A848483038C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 2
+					id: "068CF3A05C693AD5"
+					item: "mekanism:qio_drive_base"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "69886EA7E8F976EA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "4B8325D0B17A00CA"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E8607B066C126F6"
+					item: "mekanism:qio_drive_array"
+					type: "item"
+				}
+				{
+					id: "07E91B39D63EBB80"
+					item: "mekanism:qio_drive_base"
+					type: "item"
+				}
+				{
+					id: "18252658343188B7"
+					item: "mekanism:qio_dashboard"
+					type: "item"
+				}
+			]
+			title: "Cloud Storage"
+			x: 22.099999999999998d
+			y: -1.7d
+		}
+		{
+			dependencies: ["2E3B2C01AF360BDA"]
+			description: ["Burn fuel in it or place it next to lava for power."]
+			id: "099B23E5E53BCE45"
+			rewards: [
+				{
+					id: "31DFC53F39B5AB4F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7022B8B2695C15BB"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0460293A16091847"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "50E46BF478DA54F3"
+				item: "mekanismgenerators:heat_generator"
+				type: "item"
+			}]
+			title: "First Spark"
+			x: 1.7d
+			y: -4.25d
+		}
+		{
+			dependencies: ["099B23E5E53BCE45"]
+			description: ["Solar needs no fuel, but it stops at night and in rain."]
+			id: "4EA2AE2D519AA65B"
+			rewards: [
+				{
+					id: "755D07A9CAEA375F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 3
+					id: "49B308520FACA24F"
+					item: "mekanismgenerators:solar_panel"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "75CB6FA035A3CFD4"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "40F3710BFD3E57F4"
+				item: "mekanismgenerators:solar_generator"
+				type: "item"
+			}]
+			title: "Sunny Side Up"
+			x: 3.4d
+			y: -4.25d
+		}
+		{
+			dependencies: ["099B23E5E53BCE45"]
+			description: ["Place it high with open sky above, because more height gives more power."]
+			id: "4CB015D5A26B17EF"
+			rewards: [
+				{
+					id: "026A268DEACE7F98"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 16
+					id: "70E6F98EBDDA8BDF"
+					item: "mekanism:basic_universal_cable"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1931057DC7911B66"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "698249F56B35377D"
+				item: "mekanismgenerators:wind_generator"
+				type: "item"
+			}]
+			title: "Blow Me Away"
+			x: 5.1d
+			y: -4.25d
+		}
+		{
+			dependencies: ["099B23E5E53BCE45"]
+			description: ["Burn hydrogen from an Electrolytic Separator, or ethylene for far more power."]
+			id: "7B1A46AEF184C8B5"
+			rewards: [
+				{
+					id: "0E272321FF457E12"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "68A45D109F7D0CA2"
+					item: "mekanism:electrolytic_core"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "713D304E5046CFA7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "68EF196D38A82C7C"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "208F637953CFFBEE"
+				item: "mekanismgenerators:gas_burning_generator"
+				type: "item"
+			}]
+			title: "Gas Money"
+			x: 6.8d
+			y: -4.25d
+		}
+		{
+			dependencies: [
+				"4EA2AE2D519AA65B"
+				"4CB015D5A26B17EF"
+				"7B1A46AEF184C8B5"
+			]
+			dependency_requirement: "one_completed"
+			description: ["Build a solar-heated tower to turn water into brine, then a second one to turn brine into lithium. Any power source will do for your base."]
+			id: "5A64EA6DEE90D083"
+			rewards: [
+				{
+					id: "493F5A69CA151A21"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "667C4FFEC5135265"
+					item: "mekanism:thermal_evaporation_block"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6A83FF63BCC1D193"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "05A8AE1E8EC8B3D1"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "373BC95E696F968A"
+					item: "mekanism:thermal_evaporation_controller"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2DF92F7DF3E2E42F"
+					item: "mekanism:thermal_evaporation_valve"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7F567F63887C4231"
+					item: "mekanism:thermal_evaporation_block"
+					type: "item"
+				}
+			]
+			title: "Salty Tower"
+			x: 10.2d
+			y: -4.25d
+		}
+		{
+			dependencies: [
+				"5A64EA6DEE90D083"
+				"5950C25C5517346F"
+			]
+			description: ["Cells hold the power and providers set how fast it moves. You need both, or you own a very expensive box."]
+			id: "22AE98232DA9BC65"
+			rewards: [
+				{
+					id: "19CBF679DFD45A73"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 16
+					id: "134F5F86E53DBD31"
+					item: "mekanism:induction_casing"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0A6B667381AC860D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "02657955F7E1C3F7"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 8L
+					id: "00B12C9A0A7B2040"
+					item: "mekanism:induction_casing"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "09FC6E20E3E6DA6C"
+					item: "mekanism:induction_port"
+					type: "item"
+				}
+				{
+					id: "76E7E739E3D87E5C"
+					item: "mekanism:basic_induction_cell"
+					type: "item"
+				}
+				{
+					id: "5E6BDCB9BDD8A5D2"
+					item: "mekanism:basic_induction_provider"
+					type: "item"
+				}
+			]
+			title: "Battery Included"
+			x: 13.6d
+			y: -4.25d
+		}
+		{
+			dependencies: ["5950C25C5517346F"]
+			description: ["Wear the full Hazmat Suit near anything radioactive. Do this before you touch the reactor."]
+			id: "72EA353A3C60371A"
+			rewards: [
+				{
+					id: "36A3411B90571886"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1D8553D1107123EA"
+					item: "mekanism:dosimeter"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "603A87B1BEA2DDA1"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4FBE0BAC334CDCE3"
+					item: "mekanism:hazmat_mask"
+					type: "item"
+				}
+				{
+					id: "6C65239C0F98A707"
+					item: "mekanism:hazmat_gown"
+					type: "item"
+				}
+				{
+					id: "3112D051A6BB3995"
+					item: "mekanism:hazmat_pants"
+					type: "item"
+				}
+				{
+					id: "1E6DE2D2CD777866"
+					item: "mekanism:hazmat_boots"
+					type: "item"
+				}
+				{
+					id: "3F4D7F3FC505DCD3"
+					item: "mekanism:geiger_counter"
+					type: "item"
+				}
+			]
+			title: "Suit Up"
+			x: 13.6d
+			y: -5.95d
+		}
+		{
+			dependencies: [
+				"72EA353A3C60371A"
+				"25A3B06759806412"
+			]
+			description: ["Turn yellow cake into uranium oxide, then hexafluoride, and spin it in the Isotopic Centrifuge. Despite the name, do not serve it."]
+			id: "6C2BC3F5D39F328F"
+			rewards: [
+				{
+					id: "1FDA1886581F2266"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 16
+					id: "1149255AD473FC70"
+					item: "mekanism:ingot_lead"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4B920E35FF8D8357"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "1B6C9AD0C8CEF67E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E58CCD3D374299F"
+					observe_type: 1
+					timer: 0L
+					to_observe: "#forge:ores/uranium"
+					type: "observation"
+				}
+				{
+					count: 4L
+					id: "0E5170EDA4F7C53C"
+					item: "mekanism:yellow_cake_uranium"
+					type: "item"
+				}
+				{
+					id: "070862AE7CA4A581"
+					item: "mekanism:isotopic_centrifuge"
+					type: "item"
+				}
+			]
+			title: "Yellow Cake Walk"
+			x: 15.299999999999999d
+			y: -5.95d
+		}
+		{
+			dependencies: ["6C2BC3F5D39F328F"]
+			description: ["Never run it without coolant, or it melts down and poisons the area. Start at a low burn rate and give the waste an exit."]
+			id: "1F74A615722D272D"
+			rewards: [
+				{
+					id: "6323F4EE46F636BC"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "7458A19612EFCE41"
+					table_id: 3971777155910611191L
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "3196880B7F4E27D9"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A9FA39A755B760A"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "1285E0885090679E"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 32L
+					id: "60FD6CBFCC71D9CA"
+					item: "mekanismgenerators:fission_reactor_casing"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "37CDAA60DCAE36DB"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6A5AE0851593B431"
+					item: "mekanismgenerators:control_rod_assembly"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "02659984FBC9C18F"
+					item: "mekanismgenerators:fission_reactor_port"
+					type: "item"
+				}
+			]
+			title: "Hot Topic"
+			x: 17.0d
+			y: -5.95d
+		}
+		{
+			dependencies: ["1F74A615722D272D"]
+			description: ["Feed it the reactor steam for huge power. The condensers hand the water back, which is very polite of them."]
+			id: "3A446A19E057B283"
+			rewards: [
+				{
+					id: "254D9595796D8B6C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "2142D72BC092234E"
+					item: "mekanism:pressure_disperser"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "5D89CAF47C54DAF0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7EBEA8A72C5736A6"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "4879149F6B7A854B"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "38040CDEFF5420B5"
+					item: "mekanismgenerators:turbine_casing"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "0C9922D877609509"
+					item: "mekanismgenerators:turbine_rotor"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "2E07CEE7C0CAC382"
+					item: "mekanismgenerators:turbine_blade"
+					type: "item"
+				}
+				{
+					id: "351216E25A2EA4DC"
+					item: "mekanismgenerators:rotational_complex"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2970D9303224DD02"
+					item: "mekanismgenerators:electromagnetic_coil"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0DDB8AAD8685588C"
+					item: "mekanismgenerators:saturating_condenser"
+					type: "item"
+				}
+			]
+			title: "Full Steam Ahead"
+			x: 18.7d
+			y: -5.95d
+		}
+		{
+			dependencies: ["1F74A615722D272D"]
+			description: ["Turn nuclear waste into plutonium in the Centrifuge and polonium in the Solar Neutron Activator."]
+			id: "57EDAD9C5DD5133E"
+			rewards: [
+				{
+					id: "7AFE0CA56528BA10"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "581A1914BE54A57A"
+					item: "mekanism:hdpe_sheet"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "41F0EBFAFD0EB6C7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "703E74CBE269134C"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "370B71568FEA76F3"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "34EDDC8F29B3FFC3"
+					item: "mekanism:solar_neutron_activator"
+					type: "item"
+				}
+				{
+					id: "51B9C6472193205E"
+					item: "mekanism:pellet_plutonium"
+					type: "item"
+				}
+				{
+					id: "7D5BA02EA6CA0E34"
+					item: "mekanism:pellet_polonium"
+					type: "item"
+				}
+			]
+			title: "Waste Not"
+			x: 20.4d
+			y: -5.95d
+		}
+		{
+			dependencies: [
+				"57EDAD9C5DD5133E"
+				"3A446A19E057B283"
+			]
+			description: ["The SPS turns polonium into antimatter. It eats enormous power, so have the turbine and matrix ready."]
+			id: "60B51509739ED3C8"
+			rewards: [
+				{
+					id: "748A14369EC95F40"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 4
+					id: "4A5F83A2A19C062F"
+					item: "mekanism:pellet_polonium"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "2071876D050858DF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "443E24C925A163E8"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7862FBA6D96C4942"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					count: 32L
+					id: "4C2C3F14AB16753C"
+					item: "mekanism:sps_casing"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "465C7DD306521D52"
+					item: "mekanism:sps_port"
+					type: "item"
+				}
+				{
+					id: "4562313E94A95B37"
+					item: "mekanism:supercharged_coil"
+					type: "item"
+				}
+				{
+					id: "4ACC203382597836"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+				{
+					advancement: "mekanism:antimatter"
+					criterion: ""
+					id: "515EB634105C5E82"
+					type: "advancement"
+				}
+			]
+			title: "Anti Up"
+			x: 22.099999999999998d
+			y: -5.95d
+		}
+		{
+			dependencies: ["60B51509739ED3C8"]
+			description: ["Fill a Hohlraum with D-T fuel and put it in the controller. Then fire a charged laser at the focus matrix to ignite."]
+			id: "0B2FB9A2508A0CE1"
+			rewards: [
+				{
+					id: "086B0F3C24E2161C"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "537143C781249397"
+					table_id: 7709075396923877038L
+					type: "choice"
+				}
+				{
+					count: 25
+					id: "763ED9F4A8FBC48B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "302DC726BB928CF5"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "761765AAA07AC784"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3BC5555002D36E57"
+					item: "mekanismgenerators:fusion_reactor_controller"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "2717EF33AA5D4E40"
+					item: "mekanismgenerators:fusion_reactor_frame"
+					type: "item"
+				}
+				{
+					id: "229594613ED8C343"
+					item: "mekanismgenerators:laser_focus_matrix"
+					type: "item"
+				}
+				{
+					id: "5E0B7804879B57E0"
+					item: "mekanismgenerators:hohlraum"
+					type: "item"
+				}
+				{
+					id: "63AADAE8394B4E6C"
+					item: "mekanism:laser_amplifier"
+					type: "item"
+				}
+			]
+			title: "Star In A Box"
+			x: 23.8d
+			y: -5.95d
+		}
+		{
+			dependencies: [
+				"0B2FB9A2508A0CE1"
+				"25008D3EBB792659"
+			]
+			description: ["Mine naquadah deep in the Overworld, or in the End where it is more common. It fuels the top reactor."]
+			hide_until_deps_complete: true
+			id: "673AC67D569817B6"
+			rewards: [
+				{
+					id: "06F756A0A97DDD80"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					count: 16
+					id: "76FD7B223016D742"
+					item: "mekanism_extras:ingot_naquadah"
+					type: "item"
+				}
+				{
+					count: 25
+					id: "3660AA54DD77B3A0"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0C4470678AA89F6F"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0B0EE16ECD4E57AC"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "60690199DA895568"
+					type: "dimension"
+				}
+				{
+					id: "415ADAA35D79C9E5"
+					observe_type: 1
+					timer: 0L
+					to_observe: "#forge:ores/naquadah"
+					type: "observation"
+				}
+				{
+					id: "57065F3B21DB2DB5"
+					item: "mekanism_extras:naquadah_reactor_controller"
+					type: "item"
+				}
+			]
+			title: "Naquadah Day"
+			x: 25.5d
+			y: -5.95d
+		}
+		{
+			dependencies: [
+				"25A3B06759806412"
+				"6C2BC3F5D39F328F"
+			]
+			description: ["Compress glowstone with uranium oxide, enrich it, and infuse atomic alloy. Mekanism Extras starts here, for people who found enough insufficient."]
+			id: "25008D3EBB792659"
+			rewards: [
+				{
+					id: "63A4CE7E03B083D1"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 2
+					id: "4441DB045DFDD8B8"
+					item: "mekanism_extras:absolute_tier_installer"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "5CD9BAF46B5CC2EE"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "64E6026237F2F277"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "3EDE488F95C14412"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "17CA9C525381ECC1"
+					item: "mekanism_extras:alloy_radiance"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7EDE58E55C1A4BF4"
+					item: "mekanism_extras:absolute_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Absolutely Radiant"
+			x: 18.7d
+			y: 1.7d
+		}
+		{
+			dependencies: ["25008D3EBB792659"]
+			description: ["React a netherite ingot with lava and superheated sodium for molten thermonuclear gas. Then react that gas with lava and enriched radiance, and infuse radiance alloy with the result."]
+			id: "4025BB5232EE2F0E"
+			rewards: [
+				{
+					id: "3448A26DF13D75BA"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 16
+					id: "7148C03EE31CD2CA"
+					item: "mekanism_extras:enriched_radiance"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "33297C84ED81B74A"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "05C801D623C4AF6E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "48B960D4057B6B58"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "279FA75BD5BAFCED"
+					item: "mekanism_extras:alloy_thermonuclear"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "72A56977D999BE43"
+					item: "mekanism_extras:supreme_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Supreme Heat"
+			x: 20.4d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"4025BB5232EE2F0E"
+				"60B51509739ED3C8"
+			]
+			description: ["Shining and spectrum alloy cost antimatter. Craft cosmic circuits first, then infinite ones."]
+			hide_until_deps_complete: true
+			id: "13A283F37EE7DDC4"
+			rewards: [
+				{
+					id: "25963913A24482CA"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5B6A930D2C0FCCED"
+					table_id: 5249307569145263411L
+					type: "choice"
+				}
+				{
+					count: 25
+					id: "0E6312E9D6064369"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4F3E7CB62AA51004"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3E0A28B6E1935638"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 2L
+					id: "6A46E2F6B8F483CF"
+					item: "mekanism_extras:cosmic_control_circuit"
+					type: "item"
+				}
+				{
+					id: "5F4FABDF4B876C94"
+					item: "mekanism_extras:infinite_control_circuit"
+					type: "item"
+				}
+			]
+			title: "To Infinity"
+			x: 23.8d
+			y: 1.7d
+		}
+		{
+			dependencies: ["0E4CBF5469563129"]
+			description: ["Cables move power between machines, and better tiers carry more."]
+			id: "25F0905F4BCA8CEE"
+			rewards: [
+				{
+					id: "5FC744BE561B8484"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1715F94FA54CA20C"
+					item: "mekanism:configurator"
+					type: "item"
+				}
+				{
+					id: "37D79413F166D3F9"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "28D07F4F32FF9FAB"
+				item: "mekanism:basic_universal_cable"
+				type: "item"
+			}]
+			title: "Plugged In"
+			x: 3.4d
+			y: 1.7d
+		}
+		{
+			dependencies: ["25F0905F4BCA8CEE"]
+			description: ["Store power in it and set its sides with the Configurator."]
+			id: "0987B42574E46B22"
+			rewards: [
+				{
+					id: "18C41ADE249ECE4F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "6CFCA589EF7BF647"
+					item: "mekanism:energy_tablet"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2BD8F2DA72AF3704"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0BBAC8475EDE0203"
+				item: "mekanism:basic_energy_cube"
+				type: "item"
+			}]
+			title: "Power Cube"
+			x: 5.1d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"0D57C7BD7E2E5470"
+				"25A3B06759806412"
+			]
+			description: ["Pick your ores and it mines them from a huge area. Very lazy, very good."]
+			id: "30FEF87726268F7C"
+			rewards: [
+				{
+					id: "22EC0EB361621717"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 8
+					id: "2ADD14AF373EF31B"
+					item: "mekanism:upgrade_speed"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "18C1F2D35309F97D"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "08FBB7E6F85C7CA6"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "030D8880F3E5CAA4"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "Dig It"
+			x: 17.0d
+			y: -1.7d
+		}
+		{
+			dependencies: ["2E3B2C01AF360BDA"]
+			description: ["A Mekanism Tools paxel is a pickaxe, axe and shovel in one. Your hotbar can breathe again."]
+			id: "728E91A06EF73929"
+			optional: true
+			rewards: [
+				{
+					id: "5B2886FC936F7FA4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 16
+					id: "44034DF3A1653C90"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "34F52A13D0C2ABBF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [{
+				id: "2228856AF71B52D6"
+				item: {
+					Count: 1
+					id: "mekanismtools:osmium_paxel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Three In One"
+			x: 1.7d
+			y: 5.1d
+		}
+		{
+			dependencies: ["0E4CBF5469563129"]
+			description: ["Craft HDPE sheets into Mekanism Additions glow panels to light a base."]
+			id: "59DA63DD5B04AF12"
+			optional: true
+			rewards: [
+				{
+					id: "0B65CDB99AEA0FF0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 4
+					id: "0F4AEA254A41D584"
+					item: "mekanismadditions:white_balloon"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6E39B6F3D58C96D9"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [{
+				count: 4L
+				id: "2A469DAD33B52D85"
+				item: "mekanismadditions:white_glow_panel"
+				type: "item"
+			}]
+			title: "Glow Up"
+			x: 3.4d
+			y: 5.1d
+		}
+		{
+			dependencies: ["77035B0D3A38F3C5"]
+			description: ["Fill it with hydrogen and fly. Watch the tank before you cross a gap."]
+			id: "2CD05C6A286D5737"
+			optional: true
+			rewards: [
+				{
+					id: "044EB7FF9BA2E994"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "47D56C8D7BAD476B"
+					item: "mekanism:free_runners"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3ACB5D76A66942AC"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3E30C5C246A573FF"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0E0170A2CA727E02"
+					item: "mekanism:jetpack"
+					type: "item"
+				}
+				{
+					advancement: "mekanism:hydrogen_powered_flight"
+					criterion: ""
+					id: "260A73A6782BEBEC"
+					type: "advancement"
+				}
+			]
+			title: "Up And Away"
+			x: 6.8d
+			y: 5.1d
+		}
+		{
+			dependencies: ["25A3B06759806412"]
+			description: ["This powered multitool digs, chops and fights while it has charge."]
+			id: "2F4F43FF83D3ED0B"
+			rewards: [
+				{
+					id: "282F258C10A11158"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					count: 4
+					id: "7B7D31D2F1CC34A3"
+					item: "mekanism:energy_tablet"
+					type: "item"
+				}
+				{
+					count: 7
+					id: "1541BB8D62335D11"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "634D4C321CA052E3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "696EB90300FE2DEA"
+				item: "mekanism:atomic_disassembler"
+				type: "item"
+			}]
+			title: "Take It Apart"
+			x: 15.299999999999999d
+			y: 5.1d
+		}
+		{
+			dependencies: [
+				"2F4F43FF83D3ED0B"
+				"57EDAD9C5DD5133E"
+			]
+			description: ["Install modules in the armor at a Modification Station and keep it charged. It is the only outfit with a loading bar."]
+			id: "3C9FBA8E7A7CB3D4"
+			rewards: [
+				{
+					id: "0E7E463EB73C599B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "19F006696F859EC8"
+					table_id: 6995691328967763248L
+					type: "choice"
+				}
+				{
+					count: 20
+					id: "10A4E7850645760C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "00CA6D8718776D59"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "290ADDA057086949"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "598F0EF8441B292F"
+					item: "mekanism:mekasuit_helmet"
+					type: "item"
+				}
+				{
+					id: "39D16B508230A3C1"
+					item: "mekanism:mekasuit_bodyarmor"
+					type: "item"
+				}
+				{
+					id: "68A867AE4CFE7CFF"
+					item: "mekanism:mekasuit_pants"
+					type: "item"
+				}
+				{
+					id: "2C490DC052AB321F"
+					item: "mekanism:mekasuit_boots"
+					type: "item"
+				}
+				{
+					id: "23DF235421C19E17"
+					item: "mekanism:meka_tool"
+					type: "item"
+				}
+				{
+					id: "1E33BAF4D1ACA17F"
+					item: "mekanism:modification_station"
+					type: "item"
+				}
+			]
+			title: "Dressed To Mek"
+			x: 22.099999999999998d
+			y: 5.1d
+		}
+		{
+			description: ["Drop redstone on bedrock, put obsidian one air block above it, and left-click the obsidian. Yes, punching it is the recipe."]
+			id: "2D029B06C20E976B"
+			rewards: [
+				{
+					id: "610B4F40BE99CE8A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 8
+					id: "1AB2FCA7092AC1B7"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "26711FB99C15A326"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "47620F7B9A748889"
+				item: "fluxnetworks:flux_dust"
+				type: "item"
+			}]
+			title: "Flux Around"
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["2D029B06C20E976B"]
+			description: ["Plugs take power from generators into your network."]
+			id: "44B4977A346835EB"
+			rewards: [
+				{
+					id: "1B68EC9235673D73"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "4A4054B50AF7AC5A"
+					item: "fluxnetworks:flux_dust"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "40C118A26B9C8C25"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5A1AB389FBD81038"
+				item: "fluxnetworks:flux_plug"
+				type: "item"
+			}]
+			title: "Plug It In"
+			x: 1.7d
+			y: 3.4d
+		}
+		{
+			dependencies: ["44B4977A346835EB"]
+			description: ["Points give power to machines anywhere on the same network. Your cables may now retire."]
+			id: "6BCF3CDB18927C28"
+			rewards: [
+				{
+					id: "2AB98E9B8722E5AE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7C51D3DED35EEBDD"
+					item: "fluxnetworks:flux_configurator"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "378702E3A8EABE7E"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "79E4CE9E9A00AD91"
+				item: "fluxnetworks:flux_point"
+				type: "item"
+			}]
+			title: "Get The Point"
+			x: 3.4d
+			y: 3.4d
+		}
+		{
+			dependencies: ["0987B42574E46B22"]
+			description: ["Power the Laser Drill and it makes ores from the void. The void has not complained yet."]
+			id: "4F6A0BD31219328D"
+			rewards: [
+				{
+					id: "457160756134A258"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 16
+					id: "36B019E6961DC340"
+					item: "industrialforegoing:plastic"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1B95ED4B09E45F18"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "6F98556B97E8241C"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7F89A49788AD3DB3"
+				item: "industrialforegoing:ore_laser_base"
+				type: "item"
+			}]
+			title: "Something From Nothing"
+			x: 5.1d
+			y: 3.4d
+		}
+		{
+			dependencies: ["0987B42574E46B22"]
+			description: ["The RFTools Builder can quarry, copy and move whole areas."]
+			id: "36FD63C89F893ABE"
+			rewards: [
+				{
+					id: "564445FDBB4A340A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5DCF36032F262F53"
+					item: "rftoolsbuilder:shape_card_def"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3D96E687C5C9F15F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "428FE861117BA116"
+				item: "rftoolsbuilder:builder"
+				type: "item"
+			}]
+			title: "Bob The Builder"
+			x: 6.8d
+			y: 3.4d
+		}
+		{
+			dependencies: ["0987B42574E46B22"]
+			description: ["Place many blocks at once. Your clicking finger sends its thanks."]
+			id: "0E23498C468EED2A"
+			rewards: [
+				{
+					id: "63011904B91D6144"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 64
+					id: "1566B20AE33B9696"
+					item: "minecraft:stone_bricks"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "038638A083E05C98"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "26A50DA5A255B8F5"
+				item: "buildinggadgets2:gadget_building"
+				type: "item"
+			}]
+			title: "Block Party"
+			x: 8.5d
+			y: 1.7d
+		}
+		{
+			dependencies: ["0987B42574E46B22"]
+			description: ["Charge it with power and mine a big area at once."]
+			id: "69366B63D5A0EECF"
+			rewards: [
+				{
+					id: "02C13CC9F3DD794C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "263DF8C45FAA05F4"
+					item: "mekanism:energy_tablet"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4D4EBAAD41FBED01"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3EB1C7C10DEBE35F"
+				item: "mininggadgets:mininggadget_simple"
+				type: "item"
+			}]
+			title: "Pew Pew Mining"
+			x: 10.2d
+			y: 1.7d
+		}
+		{
+			dependencies: ["0987B42574E46B22"]
+			description: ["Move items, fluids and power wirelessly between nodes."]
+			id: "2EE95C686ADD2267"
+			rewards: [
+				{
+					id: "1AAD432956A6EF50"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "34B47230964F6CC1"
+					item: "laserio:laser_wrench"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0EDC4FA66D82A452"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "796E3A28BC947F40"
+				item: "laserio:laser_connector"
+				type: "item"
+			}]
+			title: "Laser Mail"
+			x: 8.5d
+			y: 3.4d
+		}
+	]
+	title: "Mekanism Power Trip"
+}

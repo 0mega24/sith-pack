@@ -1,0 +1,1315 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "unkillable"
+	group: ""
+	icon: {
+		Count: 1
+		ForgeCaps: {
+			Parent: {
+				energy: {
+					energy: 0
+				}
+				module_host: {
+					modules: [ ]
+					properties: { }
+					provider_id: [I;
+						-406891957
+						1919894048
+						-2120651997
+						-1914259119
+					]
+				}
+			}
+		}
+		id: "draconicevolution:draconic_chestpiece"
+	}
+	id: "01EEFD43E9CACFF9"
+	order_index: 12
+	quest_links: [
+		{
+			id: "44894D46F10830A3"
+			linked_quest: "0259FD7C7EF9DAA2"
+			x: 0.0d
+			y: 6.8d
+		}
+		{
+			id: "26ECB8ABD182684B"
+			linked_quest: "03A41BAF52D46883"
+			x: 5.1d
+			y: 8.5d
+		}
+	]
+	quests: [
+		{
+			description: ["Keep a totem in your Charm slot at all times. It is the one policy that always pays out."]
+			id: "251821061CE43CAB"
+			rewards: [
+				{
+					id: "36D7BC78E5F5D097"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "3E5B9FC97B1267C1"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "055010E577100690"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			shape: "heart"
+			size: 1.5d
+			tasks: [{
+				id: "1F013DB4E0C99450"
+				item: "minecraft:totem_of_undying"
+				type: "item"
+			}]
+			title: "Pocket Insurance"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["251821061CE43CAB"]
+			description: ["Time in a Bottle speeds up machines and crops. It works from a Curios slot."]
+			id: "6B9BE37E80F12421"
+			optional: true
+			rewards: [
+				{
+					id: "6417368ED8F3B7E9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "73765ADE3035B3C7"
+					item: "minecraft:clock"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2E6EC72FD4AC6B27"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "00BB770786C21517"
+				item: "tiab:time_in_a_bottle"
+				type: "item"
+			}]
+			title: "Bottled Time"
+			x: 1.7d
+			y: -1.7d
+		}
+		{
+			dependencies: ["251821061CE43CAB"]
+			description: ["Right-click a Potion Filter while a potion effect is active. It needs 1 hour of that effect in total, so brew in bulk."]
+			id: "34B98AF91466D029"
+			rewards: [
+				{
+					id: "1B95598FCE44581D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2BF12F542259791C"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2F309384E128E56B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7CABAD8569EC181D"
+				item: "pylons:potion_filter"
+				type: "item"
+			}]
+			title: "Save That Buff"
+			x: 1.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34B98AF91466D029"]
+			description: ["Put the filled filter in an Infusion Pylon. You get that potion effect forever."]
+			id: "3711CB6C6BF92C56"
+			rewards: [
+				{
+					id: "0D4E20A96D3F7038"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 8
+					id: "06FDCF7828292D70"
+					item: "minecraft:nether_wart"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7904AA773A28A0C4"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7CEA1132830B1061"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "61678E68E7BF4C93"
+				item: "pylons:infusion_pylon"
+				type: "item"
+			}]
+			title: "Forever Buffs"
+			x: 3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["251821061CE43CAB"]
+			description: ["Upgrade a diamond chestplate at a Smithing Table with a netherite ingot and an upgrade template. Draconic armor needs netherite ingots later too."]
+			id: "50917FC28548FC1B"
+			rewards: [
+				{
+					id: "5042C179ADA56541"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 2
+					id: "551CBB957747CD9A"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5923E94B240AFBB3"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "125BE10A6840C67A"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4386F087E75EC10B"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Upgrade Your Chest"
+			x: 3.4d
+			y: -1.7d
+		}
+		{
+			dependencies: ["251821061CE43CAB"]
+			description: ["Fill the Jetpack with hydrogen for early flight. Gravity is now more of a suggestion."]
+			id: "26DDA36059FD2168"
+			rewards: [
+				{
+					id: "06981EA6960743F0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "366188AD00F0B7AF"
+					item: "mekanism:basic_chemical_tank"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0BB6907C4646C60C"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0AB31D9680D0447E"
+				item: "mekanism:jetpack"
+				type: "item"
+			}]
+			title: "Rocket Backpack"
+			x: 1.7d
+			y: 1.7d
+		}
+		{
+			dependencies: ["26DDA36059FD2168"]
+			description: ["The MekaSuit is modular power armor. Add modules for flight, auto-feeding and more."]
+			id: "59947A6585755A51"
+			rewards: [
+				{
+					id: "31A315B74F58AC65"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 2
+					id: "6C58F82691DA8082"
+					item: "mekanism:ultimate_control_circuit"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "50212177A26F4B9F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "168F0035A3499FE5"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "3390B15524D6A43E"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "7B8A5659EEF0B79A"
+				item: "mekanism:mekasuit_bodyarmor"
+				type: "item"
+			}]
+			title: "Suit Up"
+			x: 3.4d
+			y: 1.7d
+		}
+		{
+			dependencies: ["59947A6585755A51"]
+			description: ["The Modification Station installs modules. The Gravitational Modulating Unit gives flight."]
+			id: "1883EFEA732C475B"
+			optional: true
+			rewards: [
+				{
+					id: "1CD667386A31C6DC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "4C80A14DE8331D45"
+					item: "mekanism:alloy_atomic"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "0FF7468F5BADCD40"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4848B62617C4AD00"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "01E704BFB5B050A2"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "473B5FA66A5CDA07"
+					item: "mekanism:modification_station"
+					type: "item"
+				}
+				{
+					id: "128C458CDA8C9C48"
+					item: "mekanism:module_gravitational_modulating_unit"
+					type: "item"
+				}
+			]
+			title: "Plug In Modules"
+			x: 5.1d
+			y: 1.7d
+		}
+		{
+			description: ["Mine Draconium Ore deep down in the Overworld, in the Nether or in the End."]
+			id: "6057747A9519B2E7"
+			rewards: [
+				{
+					id: "6EEBFDC3BA28C96C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "4CEABF814E4ADD05"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3B2C3542FA225A02"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "3ED420386033DF9C"
+				item: "draconicevolution:draconium_ingot"
+				type: "item"
+			}]
+			title: "Dig Draconium"
+			x: 0.0d
+			y: 5.1d
+		}
+		{
+			dependencies: ["6057747A9519B2E7"]
+			description: ["4 draconium, 4 gold and a diamond make a Draconium Core. Almost every Draconic recipe uses it."]
+			id: "7A0E95012DF14264"
+			rewards: [
+				{
+					id: "2D489844CC55CCCC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 4
+					id: "6B063E6D5DE2F611"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4D79A7A3F8E229BB"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6D1912DDEE1360E4"
+				item: "draconicevolution:draconium_core"
+				type: "item"
+			}]
+			title: "Core Values"
+			x: 1.7d
+			y: 5.1d
+		}
+		{
+			dependencies: ["7A0E95012DF14264"]
+			description: ["Kill the Wither, because Wyvern Cores need its Nether Star. Summon it far from anything you love."]
+			id: "4AC72030CA51C4D4"
+			rewards: [
+				{
+					id: "6399139F41D624D6"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 4
+					id: "70161499A2AFC63E"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "69401245C024F433"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "201166ACFAFC5E66"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					icon: {
+						Count: 1
+						id: "draconicevolution:mob_soul"
+						tag: {
+							EntityName: "minecraft:wither"
+						}
+					}
+					id: "48FED5086BE15E98"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "5479C05DB095E845"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			title: "Wither Wrangling"
+			x: 1.7d
+			y: 3.4d
+		}
+		{
+			dependencies: ["7A0E95012DF14264"]
+			description: ["The Item Dislocator pulls dropped items to you. Your knees will thank you."]
+			id: "336BCC993EEBC872"
+			optional: true
+			rewards: [
+				{
+					id: "226649626184A271"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "098D6D987C96690B"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "27960A4C92C9FD6F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "20DBBC213B005AB3"
+				item: "draconicevolution:magnet"
+				type: "item"
+			}]
+			title: "Item Magnet"
+			x: 3.4d
+			y: 3.4d
+		}
+		{
+			dependencies: ["7A0E95012DF14264"]
+			description: ["Put injectors around the core, 2 to 16 blocks away and facing it. They need lots of power."]
+			id: "2E547D22A8631136"
+			rewards: [
+				{
+					id: "02AEB2F67D988214"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 2
+					id: "3F74A0278986006A"
+					item: "draconicevolution:draconium_core"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4FEEB48E95298017"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "5E2B258FCDF45FD1"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7ED82A527B750177"
+					item: "draconicevolution:crafting_core"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7DAB663C0896156F"
+					item: "draconicevolution:basic_crafting_injector"
+					type: "item"
+				}
+			]
+			title: "Fusion Kitchen"
+			x: 3.4d
+			y: 6.8d
+		}
+		{
+			dependencies: [
+				"7A0E95012DF14264"
+				"4AC72030CA51C4D4"
+			]
+			description: ["4 Draconium Cores, 4 draconium and a Nether Star make one."]
+			id: "29B294581B578C41"
+			rewards: [
+				{
+					id: "5B1E489A01DB09AC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 8
+					id: "1858CA09388BFDF9"
+					item: "draconicevolution:draconium_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "54BA13645AC2951A"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "38A6AB18A2725AD5"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "763408380B447B08"
+				item: "draconicevolution:wyvern_core"
+				type: "item"
+			}]
+			title: "Wyvern Core"
+			x: 3.4d
+			y: 5.1d
+		}
+		{
+			dependencies: ["2E547D22A8631136"]
+			description: ["Craft a Wyvern Energy Controller and Relay Crystals. Wyvern tools and armor need both."]
+			id: "3A219D4EF407024F"
+			rewards: [
+				{
+					id: "7AAD30B63FDD2C67"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 8
+					id: "6C5574250CCA9F0D"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7F6DD3D6EE13EDB7"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "39DC83F01289834D"
+					item: "draconicevolution:wyvern_energy_core"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1FAE101A8F72365F"
+					item: "draconicevolution:basic_relay_crystal"
+					type: "item"
+				}
+			]
+			title: "Power Crystals"
+			x: 5.1d
+			y: 6.8d
+		}
+		{
+			dependencies: [
+				"29B294581B578C41"
+				"2E547D22A8631136"
+			]
+			description: ["Upgrade all your injectors, since each one must be at least the tier of the recipe. One slacker holds up the whole ring."]
+			id: "69B74A5070D38BFC"
+			rewards: [
+				{
+					id: "21316AF2C99533D2"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1A0A0AB7277F1A0F"
+					item: "draconicevolution:wyvern_core"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0773DD2CB896D2E9"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "1635DDD18A15D9D3"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "69A82C90140595BB"
+				item: "draconicevolution:wyvern_crafting_injector"
+				type: "item"
+			}]
+			title: "Injector Upgrade"
+			x: 5.1d
+			y: 5.1d
+		}
+		{
+			dependencies: [
+				"29B294581B578C41"
+				"69B74A5070D38BFC"
+				"3A219D4EF407024F"
+			]
+			description: ["Wyvern Armor has a shield that soaks up damage. Upgrade it with modules."]
+			id: "16BDE1CED3B196DB"
+			rewards: [
+				{
+					id: "53C68D999AF7CBE4"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 2
+					id: "68E1D58A42176427"
+					item: "draconicevolution:module_core"
+					type: "item"
+				}
+				{
+					id: "1103FE4FB6A92A28"
+					table_id: 4237867795182191184L
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "5C63FB96A39E349F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7687EA4B579AEAF1"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "296AA4EEFDC7E686"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2C8567CDA00D5AF3"
+				item: "draconicevolution:wyvern_chestpiece"
+				type: "item"
+			}]
+			title: "Shields Up"
+			x: 6.8d
+			y: 5.1d
+		}
+		{
+			dependencies: [
+				"3A219D4EF407024F"
+				"69B74A5070D38BFC"
+			]
+			description: ["The Wyvern Blade is a powered sword that takes damage and area modules."]
+			id: "42D22F5C47AF5E6D"
+			optional: true
+			rewards: [
+				{
+					id: "4ADE8E8B258014A9"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7DC05C59C2E65D32"
+					item: "draconicevolution:item_draconium_damage"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5BF3AFDB85156DFA"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "184D63AFA9016D60"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "442446613D28469C"
+				item: "draconicevolution:wyvern_sword"
+				type: "item"
+			}]
+			title: "Pointy Power"
+			x: 6.8d
+			y: 6.8d
+		}
+		{
+			dependencies: ["16BDE1CED3B196DB"]
+			description: ["The Flight Module needs a Module Core and an elytra. Install it in the module grid of your chestpiece."]
+			id: "6F83A96981B19726"
+			rewards: [
+				{
+					id: "55B9CBD9A7388018"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "27FF59826D470869"
+					item: "draconicevolution:item_wyvern_energy"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F83FAD25C459B58"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "11FAB63F3E61E25D"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1E7BA7EF1650E999"
+				item: "draconicevolution:item_wyvern_flight"
+				type: "item"
+			}]
+			title: "Learn to Fly"
+			x: 8.5d
+			y: 6.8d
+		}
+		{
+			dependencies: ["6F83A96981B19726"]
+			description: ["Shield capacity modules raise the damage your armor can soak. Add energy modules as well."]
+			id: "76CFD920F3D3EF75"
+			rewards: [
+				{
+					id: "350644F4FD98E568"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "5CB5B7A6CD7133B0"
+					item: "draconicevolution:item_wyvern_shield_recovery"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5CC77DB701E2BD12"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "119E3D0FE28D0A27"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "734359CE79D82FAC"
+				item: "draconicevolution:item_wyvern_shield_capacity"
+				type: "item"
+			}]
+			title: "Thicker Skin"
+			x: 10.2d
+			y: 6.8d
+		}
+		{
+			dependencies: ["76CFD920F3D3EF75"]
+			description: ["The Undying Module saves you from a deadly hit and then has to recharge. Do not try your luck twice in a row."]
+			id: "1B513A9CF721F3C2"
+			rewards: [
+				{
+					id: "7477D9F45B1D56C8"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "79B44F8CB1A01939"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7DECBF67D69E4C9B"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "6D71DEAF8CB8ABF0"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0FD3F1A8B7975689"
+				item: "draconicevolution:item_wyvern_undying"
+				type: "item"
+			}]
+			title: "Second Chances"
+			x: 11.9d
+			y: 6.8d
+		}
+		{
+			dependencies: ["76CFD920F3D3EF75"]
+			description: ["The Wyvern Harness from Draconic Additions picks up a block, and you carry it to a new spot."]
+			id: "0D2708731E888A6B"
+			optional: true
+			rewards: [
+				{
+					id: "188F6DCC32A0E085"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "58098E4F5A393341"
+					item: "draconicevolution:item_wyvern_speed"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "2E0C92195213F9BD"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "3E857590B8284BE5"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			tasks: [{
+				id: "0F9982DC569E09E5"
+				item: "draconicadditions:wyvern_harness"
+				type: "item"
+			}]
+			title: "Block Backpack"
+			x: 10.2d
+			y: 8.5d
+		}
+		{
+			dependencies: ["29B294581B578C41"]
+			description: ["Kill the Ender Dragon and take the Dragon Heart. Awakening needs one for each batch."]
+			id: "713B91BEBD8C8DD5"
+			rewards: [
+				{
+					id: "7040512FF3D1C5E5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "382CEE452643C0ED"
+					item: "draconicevolution:draconium_block"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "4E4414E48790A536"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "74844586FC8B81F7"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "5E66D292D3665022"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:ender_dragon"
+					icon: {
+						Count: 1
+						id: "draconicevolution:mob_soul"
+						tag: {
+							EntityName: "minecraft:ender_dragon"
+						}
+					}
+					id: "134931B50EE8E49F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "753CC5BF27AD9054"
+					item: "draconicevolution:dragon_heart"
+					type: "item"
+				}
+			]
+			title: "Dragon Heartbreak"
+			x: 5.1d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"29B294581B578C41"
+				"713B91BEBD8C8DD5"
+				"69B74A5070D38BFC"
+			]
+			description: ["Fusion craft 4 Draconium Blocks with 6 Draconium Cores and a Dragon Heart on Wyvern injectors."]
+			id: "1C64A7A891B31315"
+			rewards: [
+				{
+					id: "6CF54A6D9F23327E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					count: 2
+					id: "62237129D1DF8F62"
+					item: "draconicevolution:awakened_draconium_ingot"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "62343B593741928F"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "26BFF915D49094B4"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "1679478D6E0622B5"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "631AE16754A74FC7"
+				item: "draconicevolution:awakened_draconium_ingot"
+				type: "item"
+			}]
+			title: "Wake the Draconium"
+			x: 6.8d
+			y: 3.4d
+		}
+		{
+			dependencies: ["1C64A7A891B31315"]
+			description: ["Draconic armor needs this injector tier."]
+			id: "7F9C1255959EF790"
+			rewards: [
+				{
+					id: "6C10E856EB1B3DB9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "5A878CA3EE95FCB0"
+					item: "draconicevolution:awakened_core"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "7A67EAE3B0A42563"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "79FF86B095C1C33E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "489F80B3D4CCC68B"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4F7E1CE0A16CADC9"
+				item: "draconicevolution:awakened_crafting_injector"
+				type: "item"
+			}]
+			title: "Draconic Injectors"
+			x: 8.5d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"1C64A7A891B31315"
+				"6F83A96981B19726"
+			]
+			description: ["The Draconic Flight Module is the next step up from the Wyvern one."]
+			id: "52F37CC6C7669BAA"
+			optional: true
+			rewards: [
+				{
+					id: "4AB5039AF8760360"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "14068DBBA9A77AA4"
+					item: "draconicevolution:item_draconic_energy"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "04577E823CEB2439"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "6EF0FCFA1918F46E"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5E0C327CF3B92456"
+				item: "draconicevolution:item_draconic_flight"
+				type: "item"
+			}]
+			title: "Faster Wings"
+			x: 8.5d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"16BDE1CED3B196DB"
+				"1C64A7A891B31315"
+				"7F9C1255959EF790"
+			]
+			description: ["Upgrade the Wyvern chestpiece with netherite, awakened draconium and a Draconic Energy Controller."]
+			id: "0D96702321367070"
+			rewards: [
+				{
+					id: "4B7212BEA0D54BF4"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "0160767B49D87E2A"
+					item: "draconicevolution:item_draconic_shield_control"
+					type: "item"
+				}
+				{
+					id: "684C1D96B8E90B34"
+					table_id: 5118783272519592840L
+					type: "choice"
+				}
+				{
+					count: 15
+					id: "10CF8AFFFB4EB718"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6766DD862CB0A145"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					id: "458089BE056DC643"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "35DCD064D4FC05BB"
+				item: "draconicevolution:draconic_chestpiece"
+				type: "item"
+			}]
+			title: "Full Dragon"
+			x: 10.2d
+			y: 4.25d
+		}
+		{
+			dependencies: ["0D96702321367070"]
+			description: ["Chaos Islands are about 10000 blocks apart in the End. Break the Guardian's crystals, kill it, then mine the Chaos Crystal. The Guardian is weaker here, which is still not weak."]
+			id: "28E99F81B0474D25"
+			rewards: [
+				{
+					id: "5E0FF6242EA8FB52"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					count: 4
+					id: "47382AF014DFF6A4"
+					item: "draconicevolution:large_chaos_frag"
+					type: "item"
+				}
+				{
+					count: 25
+					id: "39EDC263E7F41B06"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6C66F2C28D8B7E91"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "47BDD1A8D9FE2B48"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "draconicevolution:draconic_guardian"
+					icon: {
+						Count: 1
+						id: "draconicevolution:mob_soul"
+						tag: {
+							EntityName: "draconicevolution:draconic_guardian"
+						}
+					}
+					id: "57498F72AAF2F7BE"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "6BBFA955D5D8D069"
+					item: "draconicevolution:chaos_shard"
+					type: "item"
+				}
+			]
+			title: "Chaos Theory"
+			x: 11.9d
+			y: 4.25d
+		}
+		{
+			dependencies: ["28E99F81B0474D25"]
+			description: ["Make the Chaotic Core, then 8 chaotic injectors for the armor. Each injector costs a Dragon Egg, so the dragon will be seeing you again."]
+			id: "68E03452746DF423"
+			rewards: [
+				{
+					id: "6D2B98149FEED8E4"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 4
+					id: "640A4F43FD38F0C9"
+					item: "draconicevolution:awakened_draconium_ingot"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "782C677CB317EBCF"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6F3E23F1663AF3D2"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "11EDFE139711573B"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "039EBF18F407A2B8"
+					item: "draconicevolution:chaotic_crafting_injector"
+					type: "item"
+				}
+				{
+					id: "1F9885743A82F6C9"
+					item: "draconicevolution:chaotic_core"
+					type: "item"
+				}
+			]
+			title: "Egg Budget"
+			x: 13.6d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"28E99F81B0474D25"
+				"68E03452746DF423"
+			]
+			description: ["Wear Chaotic Armor and very little can hurt you. Very little is not nothing."]
+			id: "0E7F499CF957BD3F"
+			rewards: [
+				{
+					id: "6907D8881C765384"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "14BF12FCFE50CC2E"
+					item: "draconicevolution:item_chaotic_shield_control"
+					type: "item"
+				}
+				{
+					id: "7C9698439691DB5A"
+					table_id: 5555506279211601188L
+					type: "choice"
+				}
+				{
+					count: 25
+					id: "1CC4E5063E49A609"
+					item: "kubejs:bronze_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "065F797077246173"
+					item: "kubejs:silver_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "25C75E934A55111E"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "7C933E14D9825453"
+				item: "draconicevolution:chaotic_chestpiece"
+				type: "item"
+			}]
+			title: "Basically Unkillable"
+			x: 15.299999999999999d
+			y: 4.25d
+		}
+	]
+	title: "Death Is Optional"
+}
