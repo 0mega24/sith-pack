@@ -18,6 +18,7 @@ import dev.omega.sithcompanion.item.CriticItem;
 import dev.omega.sithcompanion.item.OopsItem;
 import dev.shadowsoffire.apotheosis.ench.asm.EnchHooks;
 import dev.shadowsoffire.apotheosis.ench.library.EnchLibraryTile;
+import io.netty.buffer.Unpooled;
 import java.util.UUID;
 import java.util.function.Consumer;
 import net.minecraft.core.BlockPos;
@@ -25,6 +26,8 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.network.FriendlyByteBuf;
+import net.minecraft.network.protocol.game.ClientboundCustomPayloadPacket;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
@@ -107,6 +110,16 @@ public class CompanionTests {
             check(h, count(h, Items.CLAY_BALL) == 1 && count(h, Items.BRICK) == 0, "one clay ball stays");
             h.succeed();
         });
+    }
+
+    /** Without this no player can join: the book is one message. */
+    @GameTest(template = "box")
+    public static void aBookLargerThanOneMegabyteGoesOut(GameTestHelper h) {
+        var book = new FriendlyByteBuf(Unpooled.wrappedBuffer(new byte[5_000_000]));
+        var wire = new FriendlyByteBuf(Unpooled.buffer());
+        new ClientboundCustomPayloadPacket(new ResourceLocation("ftbquests:book"), book).write(wire);
+        check(h, new ClientboundCustomPayloadPacket(wire).getData().readableBytes() == 5_000_000, "all of it arrives");
+        h.succeed();
     }
 
     @GameTest(template = "box")
