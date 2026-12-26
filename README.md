@@ -11,7 +11,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
-- **The mods need each other.** A Mekanism circuit comes out of a GregTech assembler. Botania runes go into computers.
+- **The mods need each other.** A Mekanism circuit comes out of a GregTech assembler. A Botania rune goes into the first joint circuit.
   Most of these recipes are a cheaper second way, and the original still works.
 - **Deep if you want it.** GregTech runs from the first bronze to the last fusion reactor. You can also skip it and
   keep bees.
@@ -65,7 +65,7 @@ Point at any item in the game and press **R** for its recipes or **U** for its u
 
 ## Crafting without machines
 
-Drop things in the right place and the world does the work. All of it runs by itself with a dispenser or two.
+Drop things in the right place and the world does the work. You can automate all of it.
 
 | An anvil falls | Lightning strikes | TNT goes off |
 |---|---|---|
@@ -85,7 +85,7 @@ and a scrapbook writes down your first times. [All of it](mods/companion/README.
 
 ## Install
 
-You need [Prism Launcher](https://prismlauncher.org). It takes five minutes, and after that the pack updates itself
+You need [Prism Launcher](https://prismlauncher.org). After that, the pack updates itself
 every time you press Launch.
 
 1. In Prism, choose **Add Instance**, pick Minecraft **1.20.1** and Forge **47.4.0**.
