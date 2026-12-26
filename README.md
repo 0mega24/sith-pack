@@ -7,7 +7,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 291 | 1,565 in 24 chapters and a market | 3,612 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
+| 291 | @Q@ | 3,674 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
@@ -16,23 +16,33 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 - **Deep if you want it.** GregTech runs from the first bronze to the last fusion reactor. You can also skip it and
   keep bees.
 
-**[Install](#install)** - [Quest book](#the-quest-book) - [Recipes](#recipes-across-mods) -
-[Crafting without machines](#crafting-without-machines) - [Small joys](#small-joys) - [Server](#run-a-server)
+**[Install](#install)** - [Quest book](docs/quest-book.md) - [Recipes](docs/recipes.md) - [The road](#the-road) -
+[Crafting without machines](#crafting-without-machines) - [Small joys](#small-joys) - [Server](#run-a-server) -
+[Updates](docs/releases.md)
 
 ## The quest book
 
-24 chapters, Alpha to Omega, easy to absurd. Every quest has its name under it, so you can read a page like a map.
-Arrows beside a title mean: follow the line. A square means: any order. Quests pay in levels, items and coins.
+24 chapters, Alpha to Omega, easy to absurd. A page is a road around the real thing: a lit portal, a running factory,
+the altar you are about to build. Follow the road and you never get stuck. Leave it wherever a side quest looks nice.
 
-![The first page of the book: walking, using your hands, reading the screens](docs/images/book.jpg)
-
-| One quest | GregTech, page one |
+| ![Around a mana pool in a ring of flowers](docs/images/pages/nu_1.webp) | ![A camp under a tree, and everything a pair of hands can do](docs/images/pages/alpha_1.webp) |
 |---|---|
-| ![A quest about creepers: green, quiet, explodes](docs/images/book-quest.jpg) | ![Bronze, steel and rubber in separate frames](docs/images/book-gregtech.jpg) |
-| **A kitchen that is one big machine** | **The shop, with prices** |
-| ![Fridge, oven, sink and counters around a cooking table](docs/images/book-kitchen.jpg) | ![Food, tools and blocks with a price in coins](docs/images/book-shop.jpg) |
-| **Three circuits, four seals, one Holocron** | **Goals for people who are done** |
-| ![The page that leads to the Holocron](docs/images/book-holocron.jpg) | ![Creative items, singularities and a self-aware toaster](docs/images/book-silly.jpg) |
+| **Petals and Mana** | **Hands, Feet and Screens** |
+| ![Four ways to smelt iron: hoppers, pipes, a network, a network on order](docs/images/pages/iota_1.webp) | ![Coke oven, blast furnace, boiler and electric furnace side by side](docs/images/pages/lambda_1.webp) |
+| **Let It Run by Itself** | **Stone, Bronze and Steam** |
+| ![Bee houses in a comb of quests](docs/images/pages/rho_1.webp) | ![A souvenir from every chapter](docs/images/pages/omega_2.webp) |
+| **Very Small Workers** | **The Keepsake Shelf** |
+
+**[All pages of the book](docs/quest-book.md)**
+
+A round quest is something to read, a pentagon is something to fight, a gear is a big step. The octagons in the title
+lead to other chapters. Quests pay in levels, items and coins.
+
+### A guide that knows this pack
+
+Open the Sithcraft Helper, or click **Helper page** in a quest. It shows how to automate one job with hoppers, with
+pipes, with an AE2 network that keeps things in stock, and with one that crafts on order. Every multiblock turns in 3D,
+layer by layer. Almost every mod has a page with its first steps and with the recipes that only this pack has.
 
 ### Coins, a shop and jobs that never run out
 
@@ -40,21 +50,23 @@ Six coins, nine of one for one of the next: bronze, silver, gold, platinum, kybe
 from torches and hats to an Infinity Ingot. A machine part goes on sale when you have made it once. Four bounty
 boards buy what your base makes. The first one wants wheat, the last one wants 409,600 potatoes.
 
-![A bounty board that pays gold and platinum for circuits, alloys and boss fights](docs/images/book-bounties.jpg)
+## The road
 
-<details>
-<summary><b>All 24 chapters</b></summary>
+```mermaid
+flowchart LR
+  A["Alpha to Delta<br>house, kitchen, mine"] --> B["Epsilon to Theta<br>gear, world, Nether, End"]
+  B --> C["Iota, Kappa<br>pipes and power"]
+  C --> T["Lambda, Mu, Sigma<br>GregTech, Mekanism, AE2"]
+  C --> M["Nu, Xi, Omicron<br>Botania, Ars, Blood"]
+  C --> F["Pi, Rho, Tau<br>crops, bees, mobs"]
+  T --> S["Phi, Chi, Psi<br>bosses, dragons, four seals"]
+  M --> S
+  F --> S
+  S --> H(("Holocron")) --> O["Omega<br>infinity and nonsense"]
+```
 
-| | | | |
-|---|---|---|---|
-| Alpha: First Steps | Beta: A Place to Live | Gamma: Kitchen and Garden | Delta: Digging and Metals |
-| Epsilon: Weapons and Armor | Zeta: The Wide World | Eta: Enchanting and Gems | Theta: Nether and End |
-| Iota: Moving and Thinking | Kappa: Power | Lambda: GregTech | Mu: Mekanism |
-| Nu: Botania | Xi: Ars Nouveau | Omicron: Blood and Shadow | Pi: Mystical Agriculture |
-| Rho: Bees | Sigma: Applied Energistics | Tau: Mobs on Tap | Upsilon: Machines That Help |
-| Phi: Bosses | Chi: Draconic Evolution | Psi: Four Seals | Omega: Pointless Greatness |
-
-</details>
+The middle has no fixed order. Start the chapter that looks nice: each one makes the others cheaper. The goal and the
+power of each chapter are in [Balance](docs/balance.md).
 
 ## Recipes across mods
 
@@ -62,15 +74,16 @@ Three circuits carry the pack. Each one joins the mods of its stage, and the nex
 
 | 1. Acolyte Circuit | 2. Adept Circuit | 3. Lord Circuit |
 |---|---|---|
-| ![Manasteel, a mana rune, GregTech circuits and a source gem](docs/images/recipe-acolyte.png) | ![An Ars Nouveau apparatus with parts from five mods](docs/images/recipe-adept.png) | ![Draconic fusion around an Adept Circuit](docs/images/recipe-lord.png) |
+| ![](docs/images/items/acolyte_circuit.webp) | ![](docs/images/items/adept_circuit.webp) | ![](docs/images/items/lord_circuit.webp) |
+| ![Manasteel, a mana rune, GregTech circuits and a source gem](docs/images/recipes/recipe-acolyte.png) | ![An Ars Nouveau apparatus with parts from five mods](docs/images/recipes/adept_circuit.png) | ![Draconic fusion around an Adept Circuit](docs/images/recipes/lord_circuit.png) |
 | Botania, Ars Nouveau, GregTech | Mekanism, AE2, Powah, Blood Magic, Botania | The late game of six mods |
 
-| The Holocron | A faster start in Mekanism | A place for cobblestone |
-|---|---|---|
-| ![Four seals and four Lord Circuits around a dragon heart](docs/images/recipe-holocron.png) | ![Osmium, a GregTech circuit and redstone make four control circuits](docs/images/recipe-circuit.png) | ![160 cobblestone become one pressed cobblestone](docs/images/recipe-press.png) |
-| Opens the largest table and every creative item | One LV machine, four circuits | 160 in one slot, then 25,600, then 409,600 |
+Four seals and four Lord Circuits around a dragon heart open the largest table and every creative item:
 
-Point at any item in the game and press **R** for its recipes or **U** for its uses. **H** shows which quest wants it.
+![The Holocron](docs/images/items/holocron.webp) ![Four seals and four Lord Circuits around a dragon heart](docs/images/recipes/recipe-holocron.png)
+
+The other recipes are shortcuts between mods, and the originals still work. **[See them](docs/recipes.md)**, or point at
+any item in the game and press **R** for its recipes or **U** for its uses. **H** shows which quest wants it.
 
 ## Crafting without machines
 
@@ -94,22 +107,20 @@ and a scrapbook writes down your first times. [All of it](mods/companion/README.
 
 ## Install
 
-You need [Prism Launcher](https://prismlauncher.org). After that, the pack updates itself
-every time you press Launch.
+You need [Prism Launcher](https://prismlauncher.org) and 7 GB of memory for the game.
 
-1. In Prism, choose **Add Instance**, pick Minecraft **1.20.1** and Forge **47.4.0**.
-2. Select the instance, choose **Folder**, and open the `minecraft` folder inside. Put
-   [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest) there.
-3. Choose **Edit**, **Settings**, **Custom commands**, turn them on, and paste this as the pre-launch command:
+1. In Prism choose **Add Instance**, then **Import**, and paste this address:
 
-   ```sh
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/0mega24/sithcraft/main/pack/pack.toml
+   ```
+   https://github.com/0mega24/sithcraft/releases/latest/download/Sithcraft.zip
    ```
 
-4. In the same settings, under **Java**, use Java 17 and give the game 7168 MB.
-5. Press **Launch**. The first start downloads the mods.
+2. Press **Launch**. The first start downloads the mods.
 
-Your keys, video settings and shaders stay as you set them. The pictures of the hall and the garden use
+That is all. The pack updates itself every time you press Launch, and your keys, video settings, map and shaders stay as
+you set them. You played an older copy? [Move your things over](docs/releases.md#move-an-old-copy-over).
+
+The builds in the quest book are lit with
 [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined), which you add yourself.
 
 ## Run a server
@@ -120,8 +131,8 @@ In an empty folder with a Forge 47.4.0 server and Java 17:
 java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/0mega24/sithcraft/main/pack/pack.toml
 ```
 
-It fetches the 262 mods a server needs. Run it again to update. Give the server 8 GB, and update the players at the same
-time.
+It fetches the 262 mods a server needs. Run it before each start, so the server has the same version as the players. Give
+it 8 GB.
 
 ## Change it
 

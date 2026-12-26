@@ -87,7 +87,7 @@ def snbt(v, ind=0):
 
 class Book:
     def __init__(self, known):
-        self.known, self.errors, self.tables, self.links = known, [], {}, []
+        self.known, self.errors, self.tables, self.links, self.guide = known, [], {}, [], guide_pages()
 
     def item(self, spec):
         iid, brace, tag = spec.partition("{")
@@ -157,6 +157,15 @@ class Book:
         click = {"action": "change_page", "value": qid(m[2])}
         return json.dumps({"text": m[1], "color": "gold", "underlined": True, "clickEvent": click})
 
+    def helper(self, q):
+        """A line that opens the page of the in-game guide about an item of this quest."""
+        items = [re.sub(r"\*\d+$|\{.*", "", t.split("|")[-1].removeprefix("consume:")) for t in q["tasks"]]
+        page = next((self.guide[i] for i in [*items, q["opts"].get("icon", "")] if i in self.guide), None)
+        if not page:
+            return []
+        click = {"action": "run_command", "value": f"/guidemec open sithcraft:guide {page[0]}"}
+        return ["", json.dumps({"text": f"Helper page: {page[1]}", "color": "aqua", "underlined": True, "clickEvent": click})]
+
     def quest(self, q, side):
         base, o = q["id"], q["opts"]
         xp, repeat = int(o.get("xp", 1)), "repeat" in o
@@ -171,7 +180,7 @@ class Book:
                 rewards.append({"id": qid(f"{base}:{coin}")} | self.reward(f"kubejs:{coin}_coin*{n}"))
         out = {"id": qid(base), "title": q["title"], "x": q["x"], "y": q["y"]}
         if q["text"]:
-            out["description"] = [self.line(t) for t in q["text"].split(" // ")]
+            out["description"] = [self.line(t) for t in q["text"].split(" // ")] + self.helper(q)
         if q["deps"]:
             out["dependencies"] = [qid(d) for d in q["deps"]]
         if q["hide"]:
@@ -546,6 +555,17 @@ def letter(chapter):
 INDEX = (
     "Alpha Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu Nu Xi Omicron Pi Rho Sigma Tau Upsilon Phi Chi Psi Omega Market"
 ).split()
+
+
+def guide_pages():
+    """item -> (page id, title), from the head of each page of the in-game guide."""
+    root, out = HERE.parent / "pack/kubejs/assets/sithcraft/guides/sithcraft/guide", {}
+    for f in sorted(root.rglob("*.md")):
+        head = f.read_text().split("---")[1]
+        title = re.search(r"^  title: \"?(.+?)\"?$", head, re.M)
+        for item in re.findall(r"^  - (\S+)$", head, re.M):
+            out[item] = (f"sithcraft:{f.relative_to(root)}", title[1])
+    return out
 
 
 def known_items():
