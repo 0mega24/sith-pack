@@ -1,0 +1,1132 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "gamma_4"
+	group: "565C076B63C6F30D"
+	icon: {
+		Count: 1b
+		id: "minecraft:egg"
+	}
+	id: "0976197E057DD034"
+	images: [
+		{
+			x: 10.5d
+			y: 7.175d
+			width: 24.5d
+			height: 16.742d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/gamma_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "333105210AAB1629"
+			title: "Follow Me"
+			x: 1.787d
+			y: 4.3d
+			description: [
+				"Hold wheat, and cows and sheep walk behind you. Pigs want a carrot, chickens want seeds."
+			]
+			rewards: [
+				{
+					id: "0E6AA3454CFC43E9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "379EA48BBA1E91CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lead"
+					}
+					count: 2
+				}
+				{
+					id: "4B408C6568C55221"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "488A4F4FA3CB6356"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "002301CC5FF747A8"
+			title: "A Pen"
+			x: 4.762d
+			y: 4.3d
+			description: [
+				"Fence, gate, a torch. Close the gate. Close it again to be sure."
+			]
+			dependencies: [
+				"333105210AAB1629"
+			]
+			rewards: [
+				{
+					id: "69CF93B039DE8BDF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "36126FC50CBB23E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat"
+					}
+					count: 16
+				}
+				{
+					id: "1C3D405A71FC90DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0777946DACE24602"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_fence"
+					}
+					count: 24L
+				}
+				{
+					id: "610136D20F10EAE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_fence_gate"
+					}
+				}
+			]
+		}
+		{
+			id: "236CA422BAF402D4"
+			title: "One, Two, Three"
+			x: 7.737d
+			y: 4.3d
+			description: [
+				"Feed two of the same kind. Small hearts, then a small animal."
+			]
+			dependencies: [
+				"002301CC5FF747A8"
+			]
+			rewards: [
+				{
+					id: "05BA83BEC1043B1B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7A4C344FA08341C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hay_block"
+					}
+					count: 2
+				}
+				{
+					id: "3EB03D1D0A25C45E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "39F5E7B210948943"
+					type: "advancement"
+					advancement: "minecraft:husbandry/breed_an_animal"
+				}
+			]
+		}
+		{
+			id: "54F90564E0DB2D91"
+			title: "A Full Barn"
+			x: 6.25d
+			y: 6.55d
+			description: [
+				"Twenty-five babies. You run a school now."
+			]
+			dependencies: [
+				"236CA422BAF402D4"
+			]
+			rewards: [
+				{
+					id: "140F6762DC20948C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5010E7EEB5024717"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+				{
+					id: "58C55AC1C47A4CF6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0334CA86C3725153"
+					type: "stat"
+					stat: "minecraft:animals_bred"
+					value: 25
+					icon: {
+						Count: 1b
+						id: "minecraft:hay_block"
+					}
+				}
+			]
+		}
+		{
+			id: "1540E2DE24EB79CE"
+			title: "A Trough"
+			x: 3.275d
+			y: 6.55d
+			description: [
+				"Put food in, and the animals feed themselves and keep having babies."
+			]
+			dependencies: [
+				"54F90564E0DB2D91"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "5A79375FCD4510F9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4C57686B56D46D71"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat"
+					}
+					count: 32
+				}
+				{
+					id: "5A4AAEC916A02EC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4F7D803531D0E100"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animal_feeding_trough:feeding_trough"
+					}
+				}
+			]
+		}
+		{
+			id: "18369DB7A92D6479"
+			title: "Shears"
+			x: 10.659d
+			y: 4.3d
+			description: [
+				"Wool without harm. It grows back when the sheep eats grass."
+			]
+			rewards: [
+				{
+					id: "559DEA9CC16570BC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7E752DEB2B6031DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 8
+				}
+				{
+					id: "0496A03317CFC785"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7ACE8C43CFFBF7BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shears"
+					}
+				}
+			]
+		}
+		{
+			id: "59DA0ADB75058C10"
+			title: "Milk"
+			x: 13.528d
+			y: 4.3d
+			description: [
+				"Click a cow with an empty bucket. She looks the other way."
+			]
+			rewards: [
+				{
+					id: "4B26C96A32BA7CB1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "440F31D25876CF53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "5B44274F184F672B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62AECED22B123634"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "41B94BBA7346D073"
+			title: "Eggs"
+			x: 16.397d
+			y: 4.3d
+			description: [
+				"Chickens leave them everywhere. Throw one: sometimes a chick comes out."
+			]
+			rewards: [
+				{
+					id: "56DD05854BFFB0A8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5CCE5FCAF53C5028"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 32
+				}
+				{
+					id: "09B3CF1EBEEC6E36"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "48A2D2F6973128AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:egg"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "07E803F831203E5B"
+			title: "A Nest"
+			x: 19.266d
+			y: 4.3d
+			description: [
+				"Chickens lay their eggs in it, so you stop looking in the grass."
+			]
+			rewards: [
+				{
+					id: "5A31E3FC20F3E41A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1997CD39B7C3B0EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:egg"
+					}
+					count: 8
+				}
+				{
+					id: "098000EADEBE8EBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0799F3AA045EB8AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmingforblockheads:chicken_nest"
+					}
+				}
+			]
+		}
+		{
+			id: "16ECF8B9721FBBD6"
+			title: "Leather"
+			x: 10.659d
+			y: 6.55d
+			description: [
+				"For books, bags and item frames."
+			]
+			rewards: [
+				{
+					id: "121CB21D966F1F07"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5D41AA9C6D0034F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rabbit_hide"
+					}
+					count: 8
+				}
+				{
+					id: "229B1CF409E3D1BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "661D78D7A8FDB73B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "76F210D2A253AD0D"
+			title: "Feathers"
+			x: 13.528d
+			y: 6.55d
+			description: [
+				"For arrows, and for one very light pillow."
+			]
+			rewards: [
+				{
+					id: "27E01A801A225A03"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1C881381F0D761FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "189999BFB849F56F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1E5D62C2F5DA4952"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "0088878677F0B915"
+			title: "Fur and Antlers"
+			x: 16.397d
+			y: 6.55d
+			description: [
+				"Bears lose fur, deer lose antlers. You only have to pick them up."
+			]
+			rewards: [
+				{
+					id: "187DC3BDBB09A059"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "46C9A91A9A909425"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 8
+				}
+				{
+					id: "28A3C23EBCBE89BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "037A857FD32DD81B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:fur"
+					}
+					count: 2L
+				}
+				{
+					id: "770379038BD42F69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:antler"
+					}
+				}
+			]
+		}
+		{
+			id: "1E45ED1F89A64A5C"
+			title: "Honey"
+			x: 19.266d
+			y: 6.55d
+			description: [
+				"A campfire under the hive keeps the bees calm. Then use a bottle."
+			]
+			rewards: [
+				{
+					id: "66C5BD9BE489B3D7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "22F19F498F0784B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honeycomb"
+					}
+					count: 4
+				}
+				{
+					id: "70B30C74F43C3FD9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1BD304085343C243"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+				}
+			]
+		}
+		{
+			id: "1076C33E3E0EAE52"
+			title: "A Saddle"
+			x: 2.213d
+			y: 9.8d
+			description: [
+				"In this pack you can make one. EMI shows how. A bronze box from the shop may hold one too."
+			]
+			rewards: [
+				{
+					id: "2BC7A98B5DB97337"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4DC38833F693254C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+				{
+					id: "731151D90CF4297D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5C519B95E4F801F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:saddle"
+					}
+				}
+			]
+		}
+		{
+			id: "6252AF8D86D23C77"
+			title: "A Horse"
+			x: 6.037d
+			y: 9.8d
+			description: [
+				"Sit on it until it stops throwing you off. Then the saddle."
+			]
+			rewards: [
+				{
+					id: "1FBCA3037143F332"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5B01EA6B03C70687"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_horse_armor"
+					}
+				}
+				{
+					id: "7B19BB67AA220E85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6D103B1997A074A7"
+					type: "stat"
+					stat: "minecraft:horse_one_cm"
+					value: 50000
+					icon: {
+						Count: 1b
+						id: "minecraft:saddle"
+					}
+				}
+			]
+		}
+		{
+			id: "289EFA2A22D2B258"
+			title: "A Pig"
+			x: 2.213d
+			y: 12.05d
+			description: [
+				"A saddle on a pig, a carrot on a stick in your hand. Slow, and worth it."
+			]
+			rewards: [
+				{
+					id: "747A1680B1D78EEB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4B7647AFC8A4A10E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_porkchop"
+					}
+					count: 8
+				}
+				{
+					id: "1AE25D40400B8AF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "09D55A438DD72B4E"
+					type: "stat"
+					stat: "minecraft:pig_one_cm"
+					value: 10000
+					icon: {
+						Count: 1b
+						id: "minecraft:carrot_on_a_stick"
+					}
+				}
+			]
+		}
+		{
+			id: "589AC7262BC07F8D"
+			title: "A Strider"
+			x: 6.037d
+			y: 12.05d
+			description: [
+				"It walks on lava. It wants a fungus on a stick."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "404B1655D7A50D3F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "50DBAED654389577"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:warped_fungus"
+					}
+					count: 8
+				}
+				{
+					id: "0B2FD07982E31C2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "71848D3654BA0739"
+					type: "stat"
+					stat: "minecraft:strider_one_cm"
+					value: 10000
+					icon: {
+						Count: 1b
+						id: "minecraft:warped_fungus_on_a_stick"
+					}
+				}
+			]
+		}
+		{
+			id: "291029B96276C8D9"
+			title: "A Butterfly"
+			x: 9.544d
+			y: 9.8d
+			description: [
+				"A net, a slow step, and you have it."
+			]
+			rewards: [
+				{
+					id: "1AD21F6A358F20EF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "16A71D11D2DFC2E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:pink_tulip"
+					}
+					count: 8
+				}
+				{
+					id: "43943022B09B3CD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "51B7943DCC3922E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:bug_net"
+					}
+				}
+				{
+					id: "1022DC0F1C88963D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:butterfly"
+					}
+				}
+			]
+		}
+		{
+			id: "36F6C4F231D4C208"
+			title: "A Snail"
+			x: 12.731d
+			y: 9.8d
+			description: [
+				"It fits in a bucket. It is in no hurry."
+			]
+			rewards: [
+				{
+					id: "059717D7F4C87B04"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "202EC0640891F4DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 8
+				}
+				{
+					id: "765911A0394D206E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47DD27D0D3647C81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:snail_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "215246234AD4431A"
+			title: "Duck Eggs"
+			x: 15.919d
+			y: 9.8d
+			description: [
+				"Look near a river."
+			]
+			rewards: [
+				{
+					id: "16D079FC935937B5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5AA341ACF44B680B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:cooked_egg"
+					}
+					count: 4
+				}
+				{
+					id: "0743D26AABC0114E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3CDBE5B4973DB79F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:duck_egg"
+					}
+				}
+			]
+		}
+		{
+			id: "4228F8C315A23DA0"
+			title: "A Frog"
+			x: 19.106d
+			y: 9.8d
+			description: [
+				"It eats small slimes. Which color it has depends on where it grew up."
+			]
+			rewards: [
+				{
+					id: "38634A0BF8A99459"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0B66D022185319F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:slime_ball"
+					}
+					count: 8
+				}
+				{
+					id: "2538DA480369AF4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "172B635568525C13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tadpole_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "7076910E4DB96260"
+			title: "An Axolotl"
+			x: 11.137d
+			y: 12.05d
+			description: [
+				"In the lush caves, under azalea trees. It fights with you, and then it plays dead."
+			]
+			shape: "heart"
+			size: 1.35d
+			rewards: [
+				{
+					id: "74487E8EBBCC4B6C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "54568638EC28BA43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tropical_fish_bucket"
+					}
+				}
+				{
+					id: "1F3B84398F623001"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "044ADEF3A7A5030E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:axolotl_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "113A5AC1B0BB7667"
+			title: "Turtles"
+			x: 14.325d
+			y: 12.05d
+			description: [
+				"They come home to one beach to lay eggs. Do not step on them."
+			]
+			rewards: [
+				{
+					id: "6D902848D24C28A2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3CF661CDF4684D66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:seagrass"
+					}
+					count: 16
+				}
+				{
+					id: "7E1AC898244F75CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5C6C02650D8809FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:turtle_egg"
+					}
+				}
+			]
+		}
+		{
+			id: "1D0F00D4AAEB8074"
+			title: "A Crab"
+			x: 17.512d
+			y: 12.05d
+			description: [
+				"It dances to music. Of course it does."
+			]
+			rewards: [
+				{
+					id: "06E23EBFDD562BEA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "72971BFCC321B222"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sand"
+					}
+					count: 32
+				}
+				{
+					id: "5B4ECC3912640586"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7E24521FDFACAD41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "quark:crab_bucket"
+					}
+				}
+			]
+		}
+	]
+	title: "Animals"
+}

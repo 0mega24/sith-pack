@@ -1,0 +1,1208 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "gamma_2"
+	group: "565C076B63C6F30D"
+	icon: {
+		Count: 1b
+		id: "botanypots:terracotta_hopper_botany_pot"
+	}
+	id: "461C96E10D97D7C7"
+	images: [
+		{
+			x: 10.5d
+			y: 7.175d
+			width: 24.5d
+			height: 16.742d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/gamma_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2583A1CDEED23F45"
+			title: "Pot Luck"
+			x: 1.894d
+			y: 4.3d
+			description: [
+				"Put soil and a seed in a Botany Pot. It grows without any farmland or water."
+			]
+			rewards: [
+				{
+					id: "37B7D6B4763DAC0A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "37D525384D252CDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "5E2EFC0CD2CB62E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "65CF3B663E1A66AC"
+					type: "advancement"
+					advancement: "botanypots:husbandry/get_basic_pot"
+				}
+			]
+		}
+		{
+			id: "5829C727D1E11628"
+			title: "Lazy Farming"
+			x: 5.081d
+			y: 4.3d
+			description: [
+				"Put a seed and soil in a Hopper Botany Pot above a chest. It grows and drops the harvest into the chest, no hands needed."
+			]
+			dependencies: [
+				"2583A1CDEED23F45"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "298DBFD320A3C182"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "39926900F405E356"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 4
+				}
+				{
+					id: "06B7B21319FA0A3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "717E2F0B8F0B6043"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanypots:terracotta_hopper_botany_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "01BFB37D1E178D02"
+			title: "Pot Upgrade"
+			x: 5.081d
+			y: 6.55d
+			description: [
+				"The Elite pot grows twice as fast and gives twice the drops."
+			]
+			dependencies: [
+				"5829C727D1E11628"
+			]
+			rewards: [
+				{
+					id: "691878824DB15839"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "40C7097700544504"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 2
+				}
+				{
+					id: "4D263F4F2986170F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3C823B0B28B19516"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanypotstiers:elite_terracotta_botany_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "36E8E1990461299D"
+			title: "Overachieving Pot"
+			x: 1.894d
+			y: 6.55d
+			description: [
+				"The Ultra pot is six times faster with six times the drops. It costs a Nether Star, and it knows its worth."
+			]
+			dependencies: [
+				"01BFB37D1E178D02"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "308A451AFD284BC3"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "3A696587A3BF6498"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_block"
+					}
+				}
+				{
+					id: "425C068F62A5AD09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3F4463DF44E9E445"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "409900C197E907D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanypotstiers:ultra_terracotta_botany_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "1CD52968A4929078"
+			title: "What Goes In"
+			x: 7.95d
+			y: 4.3d
+			description: [
+				"Almost everything with a seed. Look at a pot in EMI for the full list."
+			]
+			hide_dependency_lines: true
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "botanypots:white_terracotta_botany_pot"
+			}
+			rewards: [
+				{
+					id: "714984634190C026"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7C8271C5B7037257"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dirt"
+					}
+					count: 8
+				}
+				{
+					id: "448DCF77853869EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "237D11DE08CA65B5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5B69CEA658797BC4"
+			title: "A Tree in a Pot"
+			x: 10.5d
+			y: 4.3d
+			description: [
+				"A sapling in a pot gives logs. The tree is very small and does not mind."
+			]
+			dependencies: [
+				"1CD52968A4929078"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "09D398D15C58301A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "460505ED585170B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_sapling"
+					}
+					count: 4
+				}
+				{
+					id: "594D69854444C613"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1A882E13A7169E85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "0C8E5537932CF956"
+			title: "Flowers in a Pot"
+			x: 7.95d
+			y: 6.55d
+			description: [
+				"For dyes, and later for Botania."
+			]
+			dependencies: [
+				"1CD52968A4929078"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "2132DA2127B72E4C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "23516237C0459B17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "07A28545E4361542"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0CD1BF0E40EFD0BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "0B822B9674953122"
+			title: "Cactus"
+			x: 10.5d
+			y: 6.55d
+			description: [
+				"It wants sand in the pot, not dirt."
+			]
+			dependencies: [
+				"1CD52968A4929078"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "6E915DBEC6D023B2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "467F15C692B559F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:green_dye"
+					}
+					count: 8
+				}
+				{
+					id: "38E959B0E4A9A4CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "40429E1E7CBC6541"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cactus"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "10CB50AC039AC980"
+			title: "Nether Wart"
+			x: 7.95d
+			y: 8.8d
+			description: [
+				"It wants soul sand. You need it for every potion."
+			]
+			dependencies: [
+				"1CD52968A4929078"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "398C85D1FB2BBE26"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "59B1217D2AA18C87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 8
+				}
+				{
+					id: "3A5EC4C76E687D45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7708A9A6AF437E30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "7DD270DCB989C861"
+			title: "Chorus"
+			x: 10.5d
+			y: 8.8d
+			description: [
+				"It wants end stone. Eat one and you are somewhere else."
+			]
+			dependencies: [
+				"1CD52968A4929078"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3F9DDFCCF93D7B17"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "197CCAC1A4C1F1AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:end_stone"
+					}
+					count: 8
+				}
+				{
+					id: "62FFE8B99988BA4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "125AC8FADF0AAE30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chorus_fruit"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0E7BE2AEFF643407"
+			title: "Hands-Free Farming"
+			x: 14.325d
+			y: 4.3d
+			description: [
+				"Use the Harvester for crops, the Forester for trees and the Collector for the drops."
+			]
+			rewards: [
+				{
+					id: "78DFF91A2BE4CEB1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6416C31B476936EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4
+				}
+				{
+					id: "0F107592AB220912"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "19A7BECBFBC8BE0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47BF64E122B1C8CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:harvester"
+					}
+				}
+				{
+					id: "7816729765F342AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:forester"
+					}
+				}
+				{
+					id: "78E6EFCE7F2DD07C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:collector"
+					}
+				}
+			]
+		}
+		{
+			id: "307394045DD39369"
+			title: "Green Thumb"
+			x: 18.15d
+			y: 4.3d
+			description: [
+				"The Sower plants and the Gatherer harvests the area in front of it."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "5BE8D8C63FDAE007"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "178EF0AE6B6AA3B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 32
+				}
+				{
+					id: "4252377DE3F39E42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2362504B2567F6B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plant_sower"
+					}
+				}
+				{
+					id: "621B52E91AD39C47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plant_gatherer"
+					}
+				}
+			]
+		}
+		{
+			id: "43934A1A9C733D16"
+			title: "Peat"
+			x: 14.325d
+			y: 6.55d
+			description: [
+				"Dig it wet, dry it in a furnace, burn it for a long time."
+			]
+			rewards: [
+				{
+					id: "2F06B8BB02C14006"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4E97764BFBA8E69D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:peat_unbaked"
+					}
+					count: 8
+				}
+				{
+					id: "414DA1FD6FFCB664"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4FD990C1F5A52B13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:peat_fuel"
+					}
+				}
+			]
+		}
+		{
+			id: "7D846D45B1981FCA"
+			title: "Snad"
+			x: 18.15d
+			y: 6.55d
+			description: [
+				"Sand, spelled by someone in a hurry. Sugar cane and cactus grow faster on it."
+			]
+			rewards: [
+				{
+					id: "5D65BBA8823C62E6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5209B5AD64156A08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sugar_cane"
+					}
+					count: 16
+				}
+				{
+					id: "7D54DC7038447D29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4C20E3D52CB450D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "snad:snad"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0A2E11BAE789FF0A"
+			title: "Rich Soil"
+			x: 14.325d
+			y: 8.8d
+			description: [
+				"Click a field with green fertilizer. Now it gives a larger harvest."
+			]
+			rewards: [
+				{
+					id: "18DA547E39309F1A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7775509ABB24A162"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmingforblockheads:green_fertilizer"
+					}
+					count: 4
+				}
+				{
+					id: "2F2955749CAD79A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0F7268F3BB9394F4"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "farmingforblockheads:fertilized_farmland_rich"
+					icon: {
+						Count: 1b
+						id: "farmingforblockheads:fertilized_farmland_rich"
+					}
+				}
+			]
+		}
+		{
+			id: "57F25EB2D56CE491"
+			title: "The Dispenser Trick"
+			x: 18.15d
+			y: 8.8d
+			description: [
+				"A dispenser with bone meal, a button, a plant. Click, click, tree."
+			]
+			rewards: [
+				{
+					id: "4DAA215550DBA4D2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "12141712E7EE5EFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 32
+				}
+				{
+					id: "2C9950BD265A6037"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0E450589EE21C2CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dispenser"
+					}
+				}
+			]
+		}
+		{
+			id: "11180D573D21EBF6"
+			title: "Bale It"
+			x: 1.575d
+			y: 12.05d
+			description: [
+				"Nine wheat in one block. It also saves you when you fall on it."
+			]
+			rewards: [
+				{
+					id: "3EBCA4DBEE2D4DE6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "119A14B020728B26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lead"
+					}
+					count: 2
+				}
+				{
+					id: "73BC35E1DD2B1623"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "76A7F0E1B529C3FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hay_block"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0440BE2C48241568"
+			title: "Bone Blocks"
+			x: 4.125d
+			y: 12.05d
+			description: [
+				"Nine bone meal, one block."
+			]
+			dependencies: [
+				"11180D573D21EBF6"
+			]
+			rewards: [
+				{
+					id: "324A4A3BF4746A9F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "37AB7DAD2A27A237"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 18
+				}
+				{
+					id: "176748CFDBF92BA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "21035A38B3DFC89A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_block"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "53E8C7C2DDBB3D00"
+			title: "A Block of Snacks"
+			x: 6.675d
+			y: 12.05d
+			description: [
+				"Dried kelp burns for a very long time. It is also food. Choose."
+			]
+			dependencies: [
+				"0440BE2C48241568"
+			]
+			rewards: [
+				{
+					id: "0D53E35C0AA48AD1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6B7A2295CF5B9609"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:kelp"
+					}
+					count: 16
+				}
+				{
+					id: "7EF0474019FD680F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6529618239449B65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dried_kelp_block"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "232B24A13441A7E9"
+			title: "Blue-Ribbon Potato Sack"
+			x: 9.225d
+			y: 12.05d
+			description: [
+				"Sixty-four potatoes, some paper, some string and a GregTech assembler. Keep it: a million potatoes is a lot, and this counts double."
+			]
+			dependencies: [
+				"53E8C7C2DDBB3D00"
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "035C25A974665A01"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "68EFBF07E74A1E2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "5D2F671D741D40A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7F12A3568FF7C188"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:potato_sack"
+					}
+				}
+			]
+		}
+		{
+			id: "69FDD86D9F087BFB"
+			title: "One Double Chest"
+			x: 11.775d
+			y: 12.05d
+			description: [
+				"Three thousand carrots is what fits in one."
+			]
+			rewards: [
+				{
+					id: "70B572D7CC4D0097"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "42BE1A219850CF0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 64
+				}
+				{
+					id: "3F408C37906D40FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6A97304C5248A766"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B28BCAC7E2C09D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carrot"
+					}
+					count: 3456L
+				}
+			]
+		}
+		{
+			id: "25687341300FFC03"
+			title: "Wool Without a Sheep"
+			x: 14.325d
+			y: 12.05d
+			description: [
+				"String from a spider, four for one wool. Or ask a sheep."
+			]
+			rewards: [
+				{
+					id: "52918333D1A6A71D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "68E304A6822AFE2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:red_dye"
+					}
+					count: 16
+				}
+				{
+					id: "12177039249B6C5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "318A80C40CB0F0F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "29217A98F4BA8BE5"
+			title: "Ink, Bones and Sugar"
+			x: 16.875d
+			y: 12.05d
+			description: [
+				"Sixty-four of each. A good shelf looks like this."
+			]
+			rewards: [
+				{
+					id: "2B86B3398E384322"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "28A1CE4CEBD7B471"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "597C393C6B5B24B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7D72B863896A666C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ink_sac"
+					}
+					count: 64L
+				}
+				{
+					id: "76A1E3B09759A224"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 64L
+				}
+				{
+					id: "07865237BE533C2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sugar"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "1EA7ECB156EDB01F"
+			title: "Sell It"
+			x: 19.425d
+			y: 12.05d
+			description: [
+				"The bounty board buys what you grow. It never says it has enough."
+				"{\"text\": \"Show me the jobs\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2D73A7AB891E2A95\"}}"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "kubejs:bronze_coin"
+			}
+			rewards: [
+				{
+					id: "42C86ED8C4664A9B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2B260D3C0C841590"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5E5FE7D85325D8B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6EA3A3E7F39537A8"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "Pots That Farm"
+}

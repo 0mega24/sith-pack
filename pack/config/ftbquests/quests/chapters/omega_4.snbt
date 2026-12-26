@@ -5,15 +5,15 @@
 	group: "5354B9603C2E7036"
 	icon: {
 		Count: 1b
-		id: "kubejs:runner_up_crown"
+		id: "kubejs:trophy_of_wasted_time"
 	}
 	id: "40C3C3FD0D9E024B"
 	images: [
 		{
 			x: 10.5d
-			y: 4.7d
+			y: 3.3d
 			width: 24.5d
-			height: 10.967d
+			height: 7.7d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omega_4.png"
 			order: -1
@@ -23,1061 +23,108 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "29C64DC6481CD217"
-			title: "The First Torch"
-			x: 1.196d
-			y: 4.75d
+			id: "2FBA7AEE167B9CBB"
+			title: "Trophy of Wasted Time"
+			x: 8.588d
+			y: 4.3d
 			description: [
-				"Made on day one, wanted again on the last day."
-				"Helps with: Trophy of Wasted Time. It replaces one Ultimate Singularity."
+				"Put it where visitors can see it. Tell them it was on sale."
 			]
+			shape: "gear"
+			size: 1.35d
 			rewards: [
 				{
-					id: "29B9666B240913FA"
+					id: "4EBA9829FDD34FDE"
 					type: "xp_levels"
-					xp_levels: 2
+					xp_levels: 100
 				}
 				{
-					id: "3DF2283E7E422576"
+					id: "3555A674FF2A0F81"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:gold_coin"
 					}
+					count: 24
 				}
 				{
-					id: "36303E7846D074F2"
+					id: "543DEC84F9B8B229"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "kubejs:kyber_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "0EC935F647BC3E82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:infinity_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "5419C4D292AC10A0"
+					id: "526FEB1122876DE2"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:first_torch"
+						id: "kubejs:trophy_of_wasted_time"
 					}
 				}
 			]
 		}
 		{
-			id: "79F1886B8957AC2A"
-			title: "Front Door Key"
-			x: 2.887d
-			y: 4.75d
+			id: "613D370E37F202BF"
+			title: "Go Outside"
+			x: 12.412d
+			y: 4.3d
 			description: [
-				"The key to a house worth filling."
-				"Helps with: Hoarding License. It replaces four of the nine Million Furnaces."
+				"There is a sky there too. The draw distance is excellent."
 			]
+			dependencies: [
+				"2FBA7AEE167B9CBB"
+			]
+			shape: "heart"
+			size: 1.35d
+			icon: {
+				Count: 1b
+				id: "minecraft:sunflower"
+			}
 			rewards: [
 				{
-					id: "584712000587BC88"
+					id: "0AEC47177B2B6A24"
 					type: "xp_levels"
-					xp_levels: 2
+					xp_levels: 1
 				}
 				{
-					id: "3C5BF24EF7DC10F9"
+					id: "270E8066831317D7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "minecraft:sunflower"
 					}
 				}
 				{
-					id: "74F97C1EBB2D5F25"
+					id: "3B39342DC1998341"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 2
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "6F63E45434074E2A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:front_door_key"
-					}
-				}
-			]
-		}
-		{
-			id: "7057DDC0FF62F044"
-			title: "Blue-Ribbon Potato Sack"
-			x: 4.579d
-			y: 4.75d
-			description: [
-				"64 potatoes in, worth 128 in the compressor."
-				"Helps with: Golden Potato. It replaces half of the million potatoes."
-			]
-			rewards: [
-				{
-					id: "6F98F6D0B72C93E6"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "12E6B7F906B9342A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "72C708064D9931ED"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "11118F95B4178F35"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:potato_sack"
-					}
-				}
-			]
-		}
-		{
-			id: "7F35C4C0C6A22576"
-			title: "Foreman's Tag"
-			x: 6.271d
-			y: 4.75d
-			description: [
-				"Proof of a proper hole in the ground."
-				"Helps with: Monument to Dirt. It replaces three of the four terrasteel blocks."
-			]
-			rewards: [
-				{
-					id: "5AC81C8C89023F2C"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "33572D0B59885848"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "3EABD3615F3D1AAE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "14E45958A270F367"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:foreman_tag"
-					}
-				}
-			]
-		}
-		{
-			id: "259759D98F9F83F0"
-			title: "Range Safety Card"
-			x: 7.962d
-			y: 4.75d
-			description: [
-				"Signed by nobody, laminated by hand."
-				"Helps with: Gun Permit. It replaces three of the four diamond ammo crates."
-			]
-			rewards: [
-				{
-					id: "1558E5E44EA13267"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "4812B93AC5ED2B02"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "1B84BE033505CFDD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "783011F3A3A8E5E5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:range_card"
-					}
-				}
-			]
-		}
-		{
-			id: "1A5137367C7361E0"
-			title: "Map of Nowhere"
-			x: 9.654d
-			y: 4.75d
-			description: [
-				"It shows every place you have not been."
-				"Helps with: Bucket of Nothing. It replaces four large spatial cells."
-			]
-			rewards: [
-				{
-					id: "68E6D1C39B4C8862"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "6B529D77A7E42721"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "1B940CC60F0E6AE1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "178C166D14C6CFDE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:map_of_nowhere"
-					}
-				}
-			]
-		}
-		{
-			id: "4F11BA594E0AFFFB"
-			title: "Librarian's Bookmark"
-			x: 11.346d
-			y: 4.75d
-			description: [
-				"Marks page 1 of far too many."
-				"Helps with: Encyclopedia of Too Much. It replaces six of the eight echoing shelves."
-			]
-			rewards: [
-				{
-					id: "57A39F240848C68E"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "06916F3F8592DCA7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "20B6A071CDD24EBC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "49BAB26D261CA5C8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bookmark"
-					}
-				}
-			]
-		}
-		{
-			id: "69186AA9E28E3127"
-			title: "Ender Passport"
-			x: 13.037d
-			y: 4.75d
-			description: [
-				"Stamped in two dimensions."
-				"Helps with: Seal Battle."
-			]
-			rewards: [
-				{
-					id: "37FB50B454C5523F"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "77ED929FD61DD132"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "09176C1E316C2907"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "2E2ED9231D353F04"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:ender_passport"
-					}
-				}
-			]
-		}
-		{
-			id: "79796B7D22A66913"
-			title: "Breakfast Program"
-			x: 14.729d
-			y: 4.75d
-			description: [
-				"10 PRINT TOAST."
-				"Helps with: Self Aware Toaster. It replaces two of the four Self Aware models."
-			]
-			rewards: [
-				{
-					id: "5AD6F1576FC10056"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "2F6102BA92F14546"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "28CCBF319F29C89A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "656D19E1E2D6C2F0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:breakfast_program"
-					}
-				}
-			]
-		}
-		{
-			id: "76212350371EE627"
-			title: "Rubber Tongue Guard"
-			x: 16.421d
-			y: 4.75d
-			description: [
-				"Safety first, licking second."
-				"Helps with: Do Not Lick Battery. It replaces six of the ten nitro cells."
-			]
-			rewards: [
-				{
-					id: "2A30E3A9C1E8FB8C"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "1A82FE1A0356ACAE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "3E8977A54530EFA8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "14690C8A0E45A921"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:tongue_guard"
-					}
-				}
-			]
-		}
-		{
-			id: "0FAB6AA2CB137432"
-			title: "Shoebox of Receipts"
-			x: 18.113d
-			y: 4.75d
-			description: [
-				"Every bolt, in no order."
-				"Helps with: Gregtech Tax Return. It replaces six computation arrays."
-			]
-			rewards: [
-				{
-					id: "3FC22E47C4A3E191"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "52E8EC644411C059"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "57CB92CD47E14412"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "4C2C1445B24412E2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:receipt_shoebox"
-					}
-				}
-			]
-		}
-		{
-			id: "7AA26B8DC68DFF13"
-			title: "Containment Lid"
-			x: 19.804d
-			y: 4.75d
-			description: [
-				"Rated for one small singularity."
-				"Helps with: Black Hole in a Jar. It replaces five of the eight infinite cells."
-			]
-			rewards: [
-				{
-					id: "5985BF90198FE9CE"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "100509691C99D22A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "4AECD29DEF778260"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "2B2CA34DB59D7CE7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:jar_lid"
-					}
-				}
-			]
-		}
-		{
-			id: "2AF095A065DA516A"
-			title: "Florist's Ribbon"
-			x: 1.196d
-			y: 8.25d
-			description: [
-				"Holds a bouquet too large for hands."
-				"Helps with: Flower Power Bouquet. It replaces five gaiasteel blocks."
-			]
-			rewards: [
-				{
-					id: "21E3F086C33DE137"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "464780DCB4768CAA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "09B48DC017383656"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "3657F682DBE67532"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:florist_ribbon"
-					}
-				}
-			]
-		}
-		{
-			id: "65E52B10736335FA"
-			title: "Hall Pass, Signed by a Wixie"
-			x: 2.887d
-			y: 8.25d
-			description: [
-				"The signature is a small paw print."
-				"Helps with: Arcane Homework. It replaces one of the two 256k source cells."
-			]
-			rewards: [
-				{
-					id: "44AAEA3080014EF7"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "5481E59083422F35"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "53015A357020F455"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "525ADB4247040E9E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:hall_pass"
-					}
-				}
-			]
-		}
-		{
-			id: "1D753A83E7E3A6FA"
-			title: "Pen That Writes in Red"
-			x: 4.579d
-			y: 8.25d
-			description: [
-				"The ink is not ink."
-				"Helps with: Blood Contract. It replaces four of the five top capacity runes."
-			]
-			rewards: [
-				{
-					id: "47DFCF3CAB69A60D"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "37E847182BB50CF7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "1059B6C065854EC8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "04721BFBF10E13E3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:red_pen"
-					}
-				}
-			]
-		}
-		{
-			id: "39E422AB7CD5AFEB"
-			title: "Apology Letter to a Seed"
-			x: 6.271d
-			y: 8.25d
-			description: [
-				"Dear Seed, we are sorry."
-				"Helps with: Seed of Regret. It replaces four insanium gemstone blocks."
-			]
-			rewards: [
-				{
-					id: "6F23D5BDCBB62941"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "7C9146A33181B336"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "504F5313A4D1DACA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "6451E76AA465FE23"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:seed_apology"
-					}
-				}
-			]
-		}
-		{
-			id: "383A40F3DECEA2BA"
-			title: "Tiny Picket Sign"
-			x: 7.962d
-			y: 8.25d
-			description: [
-				"FAIR POLLEN NOW."
-				"Helps with: Bee Union Card. It replaces two of the top hive upgrades."
-			]
-			rewards: [
-				{
-					id: "09937463DAFDFB90"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "00E016DC738D1012"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "0C2B77DBFBEA15D2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "6E81420F075F4AA5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:picket_sign"
-					}
-				}
-			]
-		}
-		{
-			id: "540D7B6E21CDFB59"
-			title: "The One Piece of Paper"
-			x: 9.654d
-			y: 8.25d
-			description: [
-				"There is only one. In every timeline."
-				"Helps with: Quantum Paperweight. It replaces eight data entanglers."
-			]
-			rewards: [
-				{
-					id: "117062437F94307E"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "44866C2CAC6EB324"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "697B015224F0C135"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "615BF57834170787"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:one_piece_of_paper"
-					}
-				}
-			]
-		}
-		{
-			id: "0D3AD1D0F3E7129D"
-			title: "Zombie Exit Interview"
-			x: 11.346d
-			y: 8.25d
-			description: [
-				"Reason for leaving: sunlight."
-				"Helps with: Seal Harvest."
-			]
-			rewards: [
-				{
-					id: "5ED1B3C4752CBA32"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "2961E6AA6BC3BE92"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "46201515F1AB526B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "7222F598D98238CF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:exit_interview"
-					}
-				}
-			]
-		}
-		{
-			id: "4F15141A1ECC0DBC"
-			title: "The Red Button"
-			x: 13.037d
-			y: 8.25d
-			description: [
-				"It does nothing. Everyone presses it."
-				"Helps with: Seal Machines."
-			]
-			rewards: [
-				{
-					id: "43CB2E1AA0F1C0F8"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "1DF56078B9166B5E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "13C4F7D1B538E81C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "4870E1A565E8DF55"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:red_button"
-					}
-				}
-			]
-		}
-		{
-			id: "2D5A110D3039D044"
-			title: "Runner-Up Crown"
-			x: 14.729d
-			y: 8.25d
-			description: [
-				"For everything that lost to you."
-				"Helps with: Seal Battle."
-			]
-			rewards: [
-				{
-					id: "51FF91C12E4242FE"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "4680E2BDC70156E5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "72C744C36355EDCC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "59E51246179418CF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:runner_up_crown"
-					}
-				}
-			]
-		}
-		{
-			id: "7E479154639DF170"
-			title: "Pinch of Chaos Salt"
-			x: 16.421d
-			y: 8.25d
-			description: [
-				"Add to taste. Then run."
-				"Helps with: Chaos Snack. It replaces four of the eight stable chaos."
-			]
-			rewards: [
-				{
-					id: "73AAF7C207F91219"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "72ED56C8EFCDBE6D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "4A3FC4CA2AEECB56"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "26AC03B9733C5CD1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:chaos_salt"
-					}
-				}
-			]
-		}
-		{
-			id: "54EC1DFF6C9E542F"
-			title: "Casserole Lid"
-			x: 18.113d
-			y: 8.25d
-			description: [
-				"Heavier than the kitchen."
-				"Helps with: Neutron Casserole. It replaces four neutron gears."
-			]
-			rewards: [
-				{
-					id: "64987C8B5854A1F9"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "128D151A8C2A7AD2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "19F89ACD495CEA4C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "274AB4FA5300E401"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:casserole_lid"
-					}
-				}
-			]
-		}
-		{
-			id: "3914DE975DBEAA9E"
-			title: "The Last Excuse"
-			x: 19.804d
-			y: 8.25d
-			description: [
-				"Just one more machine, then bed."
-				"Helps with: Overkill Ingot. It replaces two of the four infinity blocks."
-			]
-			rewards: [
-				{
-					id: "116B0DAC12424E1D"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "6224A678D243D52C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "04C65DBD0D82F725"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "7BD21DAB9F037E71"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:last_excuse"
-					}
+					id: "42AC1E32327A6E8F"
+					type: "checkmark"
 				}
 			]
 		}
 	]
-	title: "Keepsake Shelf"
+	title: "The Last Quest"
 }

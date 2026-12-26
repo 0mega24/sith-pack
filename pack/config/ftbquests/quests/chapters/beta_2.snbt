@@ -5,15 +5,15 @@
 	group: "7AB30ED7AD5F26E5"
 	icon: {
 		Count: 1b
-		id: "minecraft:emerald"
+		id: "minecraft:flower_pot"
 	}
 	id: "7AAD6A81B3CBBC18"
 	images: [
 		{
 			x: 10.5d
-			y: 2.95d
+			y: 8.3d
 			width: 24.5d
-			height: 6.883d
+			height: 19.367d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/beta_2.png"
 			order: -1
@@ -23,74 +23,270 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "1944D085342252A9"
-			title: "Meet the Neighbors"
-			x: 1.662d
-			y: 4.75d
+			id: "00A2440ABDFB5EAE"
+			title: "A Drop of Red"
+			x: 2.213d
+			y: 4.3d
 			description: [
-				"The Explorer's Compass finds a village fast. Trade with the villagers you meet; they love a haggle."
+				"One poppy makes one red dye. Every small flower makes a color."
 			]
 			rewards: [
 				{
-					id: "5B36BF6C23421CCE"
+					id: "3ED51F3C9325581D"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 1
 				}
 				{
-					id: "41E4EC74B6377814"
+					id: "58F18EA432BBD6D7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:emerald"
+						id: "minecraft:poppy"
 					}
-					count: 8
+					count: 4
 				}
 				{
-					id: "06E7D13F9E806A9F"
+					id: "59A7645E0E1A0ADB"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 3
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "1442B0A46B9B4A87"
-					type: "structure"
-					structure: "#minecraft:village"
+					id: "14ED17B39CD9EBE0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:red_dye"
+					}
+					count: 2L
 				}
 			]
 		}
 		{
-			id: "43C42884EBB74D42"
-			title: "Pocket Villager"
-			x: 4.262d
-			y: 4.75d
+			id: "3AA5D6C5A0F01E5E"
+			title: "Dye the Wool"
+			x: 6.037d
+			y: 4.3d
 			description: [
-				"Sneak and right-click a villager to pick it up as an item. Nobody asked how they feel about it."
+				"Wool and dye, side by side in the grid."
 			]
 			dependencies: [
-				"1944D085342252A9"
+				"00A2440ABDFB5EAE"
 			]
 			rewards: [
 				{
-					id: "157124AD0682F631"
+					id: "7CECAEB0ECC70EC5"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 1
 				}
 				{
-					id: "415E357ADD04D034"
+					id: "194F20E4AD037019"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:glass_pane"
+						id: "minecraft:white_wool"
+					}
+					count: 8
+				}
+				{
+					id: "60606BA01822A469"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "734636CA29530C52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:red_wool"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5188327C0F88A6ED"
+			title: "Dye the Sheep"
+			x: 6.037d
+			y: 6.55d
+			description: [
+				"Right-click a sheep with a dye. It stays that color, and so do its lambs."
+			]
+			dependencies: [
+				"3AA5D6C5A0F01E5E"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:magenta_dye"
+			}
+			rewards: [
+				{
+					id: "040A29A11ECB6044"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3709F66D3743E188"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shears"
+					}
+				}
+				{
+					id: "23F2ACCDAAD94D7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2F84CCBF9BC93374"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5CF055BE61869CA4"
+			title: "Concrete"
+			x: 2.213d
+			y: 6.55d
+			description: [
+				"Sand, gravel, dye. Then pour water next to the powder. It sets at once."
+			]
+			dependencies: [
+				"5188327C0F88A6ED"
+			]
+			rewards: [
+				{
+					id: "258DE7481B872808"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1BE240AFDF7325E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_dye"
 					}
 					count: 16
 				}
 				{
-					id: "2D414A78B98E5DFD"
+					id: "5A9EF8463C3D2914"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1853A944166687CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:light_blue_concrete"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "34949B13E9C9FD94"
+			title: "Glazed Tiles"
+			x: 2.213d
+			y: 8.8d
+			description: [
+				"Dye terracotta, then smelt it. Turn while you place it: four tiles make one picture."
+			]
+			dependencies: [
+				"5CF055BE61869CA4"
+			]
+			rewards: [
+				{
+					id: "0B6D4111586C86E3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0088E15898E602DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:terracotta"
+					}
+					count: 16
+				}
+				{
+					id: "3CBA6763CD6CA26D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4B34B758098A8549"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:light_blue_glazed_terracotta"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "29E6E1257B034EB6"
+			title: "Your Own Flag"
+			x: 6.037d
+			y: 8.8d
+			description: [
+				"A loom, six wool and a stick. Then put pattern on pattern."
+			]
+			dependencies: [
+				"34949B13E9C9FD94"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "29B5EAC0FFD79406"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7940F0570F9DCDF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:creeper_banner_pattern"
+					}
+				}
+				{
+					id: "6058A8E8024F29F9"
 					type: "item"
 					item: {
 						Count: 1b
@@ -101,284 +297,872 @@
 			]
 			tasks: [
 				{
-					id: "69EF88545AA2AB6B"
+					id: "5A9E1ACD7B6FA63B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "easy_villagers:villager"
+						id: "minecraft:loom"
+					}
+				}
+				{
+					id: "7EFFCC586E3BC164"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_banner"
 					}
 				}
 			]
 		}
 		{
-			id: "0A9332FF004C4448"
-			title: "Desk Job"
-			x: 6.862d
-			y: 4.75d
+			id: "0313C298ADA393D7"
+			title: "Blue Light"
+			x: 9.544d
+			y: 4.3d
 			description: [
-				"Put a villager and its job block in a Trader. It trades from the block and never wanders off."
-			]
-			dependencies: [
-				"43C42884EBB74D42"
+				"A torch over soul sand burns blue, and piglins hate it."
 			]
 			rewards: [
 				{
-					id: "3B76382703B60FBF"
+					id: "60642EF35ADFC43D"
 					type: "xp_levels"
-					xp_levels: 4
+					xp_levels: 1
 				}
 				{
-					id: "233E0534035C08BD"
+					id: "6CB29D8C068D5699"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:lectern"
-					}
-				}
-				{
-					id: "4B737C9444ABE047"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:emerald"
+						id: "minecraft:soul_sand"
 					}
 					count: 8
 				}
 				{
-					id: "5069680C9DA34239"
+					id: "36DBBA2D71D422FE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "0652F101CDF03F69"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "easy_villagers:trader"
-					}
-				}
-			]
-		}
-		{
-			id: "4332792B8DA3670B"
-			title: "Baby Boom"
-			x: 9.463d
-			y: 4.75d
-			description: [
-				"Give a Breeder two villagers and food, and it makes baby villagers. No further questions."
-			]
-			dependencies: [
-				"0A9332FF004C4448"
-			]
-			rewards: [
-				{
-					id: "2B91BD5A394CF7F5"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "01E4DE982A384D4B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bread"
-					}
-					count: 64
-				}
-				{
-					id: "67C55391E28B3D99"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "475741DB14F18B88"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "easy_villagers:breeder"
-					}
-				}
-			]
-		}
-		{
-			id: "64715EF8FD14536D"
-			title: "Bargain Fever"
-			x: 13.663d
-			y: 4.75d
-			description: [
-				"The Converter infects and cures a villager for big discounts. Feed it golden apples and weakness potions."
-			]
-			rewards: [
-				{
-					id: "4461F7794ECA9DA1"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "7A0661E2F7A3E8E5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:golden_apple"
-					}
-					count: 4
-				}
-				{
-					id: "65115840037ACC7D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "5524FA0DFDB0431F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "380A0CE06200BDC7"
+					id: "0D461858420579FA"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "easy_villagers:converter"
+						id: "minecraft:soul_lantern"
 					}
 				}
 			]
 		}
 		{
-			id: "7E2CC404D6224F53"
-			title: "Trade While Sleeping"
-			x: 16.263d
-			y: 4.75d
+			id: "1CAEE948A744D755"
+			title: "Glowing Pictures"
+			x: 12.731d
+			y: 4.3d
 			description: [
-				"The Auto Trader trades by itself from its inventory. It costs a netherite ingot, so it had better work hard."
+				"An item in this frame shines, even in the dark."
 			]
-			dependencies: [
-				"64715EF8FD14536D"
-			]
-			optional: true
 			rewards: [
 				{
-					id: "62DB9186DD2A7BD0"
+					id: "00C06F515DE1E058"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 1
 				}
 				{
-					id: "2CCF5BA30EE7790F"
+					id: "17E4FD7D8EB5DB45"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:emerald_block"
+						id: "minecraft:glow_ink_sac"
 					}
 					count: 4
 				}
 				{
-					id: "0725DE6EA07FD6C5"
+					id: "0559A25638F643EA"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "1F52E552C2DF659E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "5077344C1BE4679A"
+					id: "21E4D437ED65B580"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "easy_villagers:auto_trader"
+						id: "minecraft:glow_item_frame"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "70DB5DDA94F8BAF6"
+			title: "Candles"
+			x: 9.544d
+			y: 6.55d
+			description: [
+				"Up to four on one block. They also fit on a cake."
+			]
+			rewards: [
+				{
+					id: "5428AAB5222A1C90"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "24E72B23410F7CBB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honeycomb"
+					}
+					count: 4
+				}
+				{
+					id: "6060ABD97369A907"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "658D0395F60F1139"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:candle"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2BCA31A15AF2F6D8"
+			title: "Paper Lamps"
+			x: 12.731d
+			y: 6.55d
+			description: [
+				"Soft light for a quiet room."
+			]
+			rewards: [
+				{
+					id: "197EF4C9FB5D145F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "486A0A5B85954BD1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bamboo"
+					}
+					count: 16
+				}
+				{
+					id: "452A7D09B4142B87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5AC803DE97CF21EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "quark:paper_lantern"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "283C55C800F96023"
+			title: "From the Sea"
+			x: 11.137d
+			y: 8.8d
+			description: [
+				"Five prismarine crystals and four shards. It shines under water too."
+			]
+			rewards: [
+				{
+					id: "133BA7204BFA279F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2B73ECC1D666411E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_shard"
+					}
+					count: 8
+				}
+				{
+					id: "5DA616AFA5F82F17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "38072FED0C027B74"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sea_lantern"
 					}
 				}
 			]
 		}
 		{
-			id: "56030DE6DF585177"
-			title: "Free Iron"
-			x: 18.863d
-			y: 4.75d
+			id: "36280EC0587FE3FF"
+			title: "Flower Pot"
+			x: 15.919d
+			y: 4.3d
 			description: [
-				"The Iron Farm takes one villager and makes iron forever. Forever is a very good price."
+				"Three bricks. Put it on a windowsill, or on a shelf, or everywhere."
 			]
-			dependencies: [
-				"7E2CC404D6224F53"
-			]
-			shape: "hexagon"
 			rewards: [
 				{
-					id: "4B9E61F894140F6B"
+					id: "55F6555DC8819A97"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 1
 				}
 				{
-					id: "75D2DE2E24BCD18A"
+					id: "578DE346081CD55E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:iron_block"
+						id: "minecraft:blue_orchid"
 					}
 					count: 4
 				}
 				{
-					id: "6BBFEA3FEC59D1CB"
+					id: "04A08C3B6B456D43"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6339F50AC297073F"
+					type: "stat"
+					stat: "minecraft:pot_flower"
+					value: 3
+					icon: {
+						Count: 1b
+						id: "minecraft:flower_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "2F2DE3AA05E62C1C"
+			title: "Green Walls"
+			x: 19.106d
+			y: 4.3d
+			description: [
+				"Vines climb down a wall by themselves. Shears take them along."
+			]
+			rewards: [
+				{
+					id: "357FF5B8FBC146B6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "41F98CC4139EFAEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 8
+				}
+				{
+					id: "7CAD1280F6F24575"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7B6878642BBCB604"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:vine"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6745139EBA4FB019"
+			title: "A Flowering Tree"
+			x: 15.919d
+			y: 6.55d
+			description: [
+				"An azalea and some bone meal. There is a cave below every wild one."
+			]
+			rewards: [
+				{
+					id: "13160B6D96CE9A4E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "70A18931F418F92F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:moss_block"
+					}
+					count: 8
+				}
+				{
+					id: "407B428CEF219EE0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "18CA2A408459DB45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flowering_azalea"
+					}
+				}
+			]
+		}
+		{
+			id: "01E3F6EEBE193EF7"
+			title: "Pink Wood"
+			x: 19.106d
+			y: 6.55d
+			description: [
+				"From a cherry grove, high in the mountains."
+			]
+			rewards: [
+				{
+					id: "4297DAB7ECB76ABA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7FC19BB2126594B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cherry_sapling"
+					}
+					count: 4
+				}
+				{
+					id: "0F8461DF8D41E6E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4DB5BDDC6B22050D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cherry_planks"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "2EDCB28E21E9C5D7"
+			title: "On the Water"
+			x: 17.512d
+			y: 8.8d
+			description: [
+				"Put lily pads on a pond. You can walk on them, and boats break them."
+			]
+			rewards: [
+				{
+					id: "001358B850335F98"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "356C1AEC1F305FC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:big_dripleaf"
+					}
+					count: 2
+				}
+				{
+					id: "5740A8D8AAF65FBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17BC6E2D034AFEAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lily_pad"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "416AF04D1A4A8C9B"
+			title: "A Painting"
+			x: 2.212d
+			y: 12.05d
+			description: [
+				"Sticks and wool. Not the one you wanted? Break it and hang it again."
+			]
+			rewards: [
+				{
+					id: "269F4EC0A564071C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "45865F64D747774C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:item_frame"
+					}
+					count: 4
+				}
+				{
+					id: "07702695FBA33F6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "16A40240502A0437"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:painting"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "4113D3CF843C6B38"
+			title: "Show Off Armor"
+			x: 6.037d
+			y: 12.05d
+			description: [
+				"Click the stand with a piece of armor to dress it."
+			]
+			rewards: [
+				{
+					id: "364189F6F26DA90C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "76511C4636E1F9A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather_helmet"
+					}
+				}
+				{
+					id: "15884AC8FE64780D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6D8FF11B94C3221A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:armor_stand"
+					}
+				}
+			]
+		}
+		{
+			id: "50342C3BB372CDC1"
+			title: "A Real Bookshelf"
+			x: 9.862d
+			y: 12.05d
+			description: [
+				"A chiseled bookshelf holds six books, and you see each one."
+			]
+			rewards: [
+				{
+					id: "592E2F2C449EFC9B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4F500211C2F65B9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
 					}
 					count: 6
 				}
 				{
-					id: "22ED8821843DC500"
+					id: "5E814A9A9E7B2046"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "107A07E7CB086504"
+					id: "487CF4FC915310D6"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "easy_villagers:iron_farm"
+						id: "minecraft:chiseled_bookshelf"
+					}
+				}
+			]
+		}
+		{
+			id: "4FCD497F16F1AB47"
+			title: "Teddy"
+			x: 4.125d
+			y: 14.3d
+			description: [
+				"Fur and patience. It listens."
+			]
+			rewards: [
+				{
+					id: "33B8A6C7F88A39C6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6FFA464EE52518C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 16
+				}
+				{
+					id: "68FC002EDFE6FDC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3B9C0F84E8DF5D31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:teddy_bear"
+					}
+				}
+			]
+		}
+		{
+			id: "531C9D9821EDCACD"
+			title: "Tiny Potato"
+			x: 7.95d
+			y: 14.3d
+			description: [
+				"A potato, a mana pool, and it has a face. Nobody knows what it wants. Everybody loves it."
+			]
+			rewards: [
+				{
+					id: "7DEDE7EB1D347D5F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "594371E567B64C21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:baked_potato"
+					}
+					count: 8
+				}
+				{
+					id: "0F1CE88B2597EC38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5B574FA4068967E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:tiny_potato"
+					}
+				}
+			]
+		}
+		{
+			id: "53FB559C9405004E"
+			title: "A Path"
+			x: 14.325d
+			y: 12.05d
+			description: [
+				"Use a shovel on grass. You also walk faster on it."
+			]
+			rewards: [
+				{
+					id: "475297B376E920FA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1783741BDA052490"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gravel"
+					}
+					count: 16
+				}
+				{
+					id: "7C373E2EE8AA9AB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0C4294C851D3B31B"
+					type: "stat"
+					stat: "minecraft:walk_one_cm"
+					value: 100000
+					icon: {
+						Count: 1b
+						id: "minecraft:dirt_path"
+					}
+				}
+			]
+		}
+		{
+			id: "41FBD1527F3A7F0C"
+			title: "A Pond"
+			x: 18.15d
+			y: 12.05d
+			description: [
+				"Two buckets of water in a hole of two by two never run dry."
+			]
+			rewards: [
+				{
+					id: "6DD746EC24B634A2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2B3EE45F4CC214B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lily_pad"
+					}
+					count: 4
+				}
+				{
+					id: "50FF88CED440F9A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "58EC684A463773EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "22B9868A22CFA92F"
+			title: "A Bench"
+			x: 14.325d
+			y: 14.3d
+			description: [
+				"A stair with a sign on each side. Sit down in your mind."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:oak_stairs"
+			}
+			rewards: [
+				{
+					id: "306FC7468EFB14C6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5D629E53387FCB3D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_stairs"
+					}
+					count: 8
+				}
+				{
+					id: "00F3918B7CC44AAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4B2D629925ADC739"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "276F8A3C4646DFDA"
+			title: "A Bell"
+			x: 18.15d
+			y: 14.3d
+			description: [
+				"Ring it for dinner."
+			]
+			rewards: [
+				{
+					id: "6F5F73C54D56429C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "22504F1EAFEA37E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "22078167BAAE53C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4E0B974E8DAE1D5E"
+					type: "stat"
+					stat: "minecraft:bell_ring"
+					value: 1
+					icon: {
+						Count: 1b
+						id: "minecraft:bell"
 					}
 				}
 			]
 		}
 	]
-	title: "Villagers at Work"
+	title: "A House with a Face"
 }

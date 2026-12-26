@@ -5,15 +5,15 @@
 	group: "5354B9603C2E7036"
 	icon: {
 		Count: 1b
-		id: "minecraft:writable_book"
+		id: "kubejs:golden_potato"
 	}
 	id: "6E9B86FA80E7B9F3"
 	images: [
 		{
 			x: 10.5d
-			y: 8.05d
+			y: 8.3d
 			width: 24.5d
-			height: 18.783d
+			height: 19.367d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omega_3.png"
 			order: -1
@@ -23,1261 +23,1551 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "2D73A7AB891E2A95"
-			title: "Help Wanted"
-			x: 3.343d
-			y: 4.75d
+			id: "57005A3FD5FC3947"
+			title: "Void Singularity"
+			x: 1.575d
+			y: 4.3d
 			description: [
-				"Jobs that pay coins, as often as you like. Do the job, claim the coins, the job opens again. Rows, top to bottom: hunts, monsters, farm, deliveries, fluids, trades."
+				"10,000 empty glass bottles in the Quantum Compressor."
 			]
-			shape: "gear"
-			size: 1.5d
-			optional: true
-			rewards: [ ]
-			tasks: [
-				{
-					id: "0D9D1E13109FF7DA"
-					type: "checkmark"
-				}
-			]
-		}
-		{
-			id: "03EE07E87ECB242F"
-			title: "Zombie Cleanup"
-			x: 8.536d
-			y: 4.75d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
 			rewards: [
 				{
-					id: "5CA6782E868E1175"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-					team_reward: true
+					id: "1081C926EBA7DC27"
+					type: "xp_levels"
+					xp_levels: 10
 				}
-			]
-			tasks: [
 				{
-					id: "5772A12F08C9F173"
-					type: "kill"
-					entity: "minecraft:zombie"
-					value: 20L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:zombie"}
-					}
-				}
-			]
-		}
-		{
-			id: "6B607DA2537A8DE7"
-			title: "Eight Legs Too Many"
-			x: 10.739d
-			y: 4.75d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "350C657A9EB6B710"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "71C458752BE8D0AB"
-					type: "kill"
-					entity: "minecraft:spider"
-					value: 20L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:spider"}
-					}
-				}
-			]
-		}
-		{
-			id: "2124AC645901AA0B"
-			title: "Beach Patrol"
-			x: 12.941d
-			y: 4.75d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "6ED15545649B2CAE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "5318C07624ABF7B6"
-					type: "kill"
-					entity: "minecraft:drowned"
-					value: 20L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:drowned"}
-					}
-				}
-			]
-		}
-		{
-			id: "3F2F5ACBED63B492"
-			title: "Should Have Slept"
-			x: 15.144d
-			y: 4.75d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "4677C7C57C71A734"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "24520A719AF84670"
-					type: "kill"
-					entity: "minecraft:phantom"
-					value: 10L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:phantom"}
-					}
-				}
-			]
-		}
-		{
-			id: "482CAE956C9D161E"
-			title: "Bone Collector"
-			x: 17.346d
-			y: 4.75d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "53724905C164BD81"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 7
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "2DDA6F8D6AA135B4"
-					type: "kill"
-					entity: "minecraft:skeleton"
-					value: 20L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:skeleton"}
-					}
-				}
-			]
-		}
-		{
-			id: "3300FD51BB751C46"
-			title: "Hiss Off"
-			x: 19.549d
-			y: 4.75d
-			description: [
-				"Ten creepers, zero craters. Bows recommended."
-			]
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "7FC60DD8FF239B39"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 7
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "21E25703B632A11F"
-					type: "kill"
-					entity: "minecraft:creeper"
-					value: 10L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:creeper"}
-					}
-				}
-			]
-		}
-		{
-			id: "3A5AFAD22AAC9938"
-			title: "Don't Look Up"
-			x: 8.536d
-			y: 6.35d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "722131BC333BC4DE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "794489BFDD949344"
-					type: "kill"
-					entity: "minecraft:enderman"
-					value: 10L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:enderman"}
-					}
-				}
-			]
-		}
-		{
-			id: "6FC16CA1F47EC3E1"
-			title: "Fire Brigade"
-			x: 10.739d
-			y: 6.35d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "207A5E6FE91FE104"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "134414E4E5C5909E"
-					type: "kill"
-					entity: "minecraft:blaze"
-					value: 5L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:blaze"}
-					}
-				}
-			]
-		}
-		{
-			id: "4E6FDD4C33CB83B7"
-			title: "Potion Confiscation"
-			x: 12.941d
-			y: 6.35d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "1B8FFB6183376B21"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "07632908E649E78F"
-					type: "kill"
-					entity: "minecraft:witch"
-					value: 5L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:witch"}
-					}
-				}
-			]
-		}
-		{
-			id: "69C868E80A83E698"
-			title: "Fish Fry"
-			x: 15.144d
-			y: 6.35d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "397A4880BFD45968"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "18F599078EC28021"
-					type: "kill"
-					entity: "minecraft:guardian"
-					value: 10L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:guardian"}
-					}
-				}
-			]
-		}
-		{
-			id: "0ED34D369BE80905"
-			title: "Dark Bones"
-			x: 17.346d
-			y: 6.35d
-			shape: "hexagon"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "331AC88A2B764396"
+					id: "444F02920CACFC6C"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
 					count: 2
-					team_reward: true
 				}
-			]
-			tasks: [
 				{
-					id: "1B33AC6E8BEB085B"
-					type: "kill"
-					entity: "minecraft:wither_skeleton"
-					value: 5L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:wither_skeleton"}
-					}
-				}
-			]
-		}
-		{
-			id: "2D28BEA727E750ED"
-			title: "Big Zombie Energy"
-			x: 1.546d
-			y: 9.85d
-			description: [
-				"It gets back up. Burn the body or keep hitting until it stays down."
-			]
-			shape: "gear"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "6A5BAE74258282B3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "78D0BCAD6FD45BAF"
-					type: "kill"
-					entity: "mutantmonsters:mutant_zombie"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"mutantmonsters:mutant_zombie"}
-					}
-				}
-			]
-		}
-		{
-			id: "2F9613F9D46D28F4"
-			title: "Rib Cage Match"
-			x: 3.938d
-			y: 9.85d
-			description: [
-				"It shoots back with interest. Close the distance fast."
-			]
-			shape: "gear"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "6793DC40776485E5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "627088FB433712D1"
-					type: "kill"
-					entity: "mutantmonsters:mutant_skeleton"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"mutantmonsters:mutant_skeleton"}
-					}
-				}
-			]
-		}
-		{
-			id: "033F27C7A506D404"
-			title: "Boom Boss"
-			x: 6.329d
-			y: 9.85d
-			description: [
-				"Jumps, charges and explodes. Do not fight it near your base."
-			]
-			shape: "gear"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "7CA6A7FFB819D18A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "7423C0FA24296607"
-					type: "kill"
-					entity: "mutantmonsters:mutant_creeper"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"mutantmonsters:mutant_creeper"}
-					}
-				}
-			]
-		}
-		{
-			id: "60F2C26CB379BFF7"
-			title: "Block Thrower"
-			x: 1.546d
-			y: 11.45d
-			description: [
-				"It throws your landscape at you. Pumpkin hat optional, courage required."
-			]
-			shape: "gear"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "62D9D77AD5EFB637"
+					id: "38116B54B8824851"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
 					count: 1
-					team_reward: true
 				}
 			]
 			tasks: [
 				{
-					id: "47B818CC1F1CEE26"
-					type: "kill"
-					entity: "mutantmonsters:mutant_enderman"
-					value: 1L
-					icon: {
+					id: "1B0C580CE28CE9E1"
+					type: "item"
+					item: {
 						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"mutantmonsters:mutant_enderman"}
+						id: "extendedcrafting:singularity"
+						tag: {Id:"extendedcrafting:void"}
 					}
 				}
 			]
 		}
 		{
-			id: "2EE63404F07094BA"
-			title: "Wither Again"
-			x: 3.938d
-			y: 11.45d
+			id: "3F93C831421F1F7C"
+			title: "Dirt Singularity"
+			x: 4.125d
+			y: 4.3d
 			description: [
-				"Once was not enough. Fight it underground, far from home."
+				"50,000 dirt. Yes, really."
 			]
-			shape: "gear"
-			optional: true
-			can_repeat: true
 			rewards: [
 				{
-					id: "25941B4D9535FB00"
+					id: "369D2FE9A95037C3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "75694D668639967C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3DCB8356509B01EE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
 					count: 1
-					team_reward: true
 				}
 			]
 			tasks: [
 				{
-					id: "4658C11370F7BC0E"
-					type: "kill"
-					entity: "minecraft:wither"
-					value: 1L
-					icon: {
+					id: "6D026CEB04AA821B"
+					type: "item"
+					item: {
 						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:wither"}
+						id: "extendedcrafting:singularity"
+						tag: {Id:"extendedcrafting:dirt"}
 					}
 				}
 			]
 		}
 		{
-			id: "038327EF88AD21FD"
-			title: "Melon Slices"
-			x: 9.484d
-			y: 9.85d
-			shape: "heart"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "16786A1A982D3794"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "79388531B3E792E9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:melon_slice"
-					}
-					count: 64L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "50DD3316C6007F78"
-			title: "Egg Basket"
-			x: 11.202d
-			y: 9.85d
-			shape: "heart"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "4D11084BC43298D9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "63598AB26F4E6D59"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:egg"
-					}
-					count: 16L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "7FD8793B0FF7B813"
-			title: "Carrot Crate"
-			x: 12.92d
-			y: 9.85d
-			shape: "heart"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "4A5D986CDDF1019D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "62C72258AF6D52E3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:carrot"
-					}
-					count: 64L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "41233389C12972BC"
-			title: "Potato Sack"
-			x: 14.638d
-			y: 9.85d
-			shape: "heart"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "55390BD1ECA1A8C9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "09466E563E1B077F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:potato"
-					}
-					count: 64L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "30315E5148A7DE19"
-			title: "Sugar Rush"
-			x: 16.355d
-			y: 9.85d
-			shape: "heart"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "725B8D9BACC43F5A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "347FD2B0372DA979"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:sugar_cane"
-					}
-					count: 64L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "1F02B0FFDE04BC54"
-			title: "Pumpkin Patch"
-			x: 18.073d
-			y: 9.85d
-			shape: "heart"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "3C44167B005B1DCE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "5F64AC2C2999F9A1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:pumpkin"
-					}
-					count: 32L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "7B7DA49C5CB3FBBB"
-			title: "Sticky Business"
-			x: 19.791d
-			y: 9.85d
-			shape: "heart"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "09AA98A3C6E94A4D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "396AB534FC9AE80A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:honey_bottle"
-					}
-					count: 8L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "28546AD0E42E5A96"
-			title: "Harvest Day"
-			x: 9.484d
-			y: 11.45d
-			shape: "heart"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "1C303D205E631E61"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "1C9B6708522770D0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:wheat"
-					}
-					count: 64L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "509A76FA860C170D"
-			title: "Rock Bottom Prices"
-			x: 11.202d
-			y: 11.45d
+			id: "0C7B55C5B1B6D8B8"
+			title: "Cobblestone Singularity"
+			x: 6.675d
+			y: 4.3d
 			description: [
-				"A stack of cobble for a coin. Cheap on purpose: generators never sleep."
+				"50,000 cobblestone. Your cobble generator finally has a purpose."
 			]
-			optional: true
-			can_repeat: true
 			rewards: [
 				{
-					id: "39B4DB0881D63E10"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-					team_reward: true
+					id: "66D1B0A1CB944D5D"
+					type: "xp_levels"
+					xp_levels: 10
 				}
-			]
-			tasks: [
 				{
-					id: "33D3E35EDCBB382F"
+					id: "726743F107CD5D7E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:cobblestone"
-					}
-					count: 64L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "7A93E8EC6D60EC33"
-			title: "Zombie Leftovers"
-			x: 12.92d
-			y: 11.45d
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "102551FBD418D207"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "kubejs:silver_coin"
 					}
 					count: 2
-					team_reward: true
+				}
+				{
+					id: "130E563C7B0059F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "7E4F67A1F328AF64"
+					id: "42032357BE476544"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:rotten_flesh"
+						id: "extendedcrafting:singularity"
+						tag: {Id:"extendedcrafting:cobblestone"}
 					}
-					count: 16L
-					consume_items: true
 				}
 			]
 		}
 		{
-			id: "5A2714554EFC1354"
-			title: "Timber!"
-			x: 14.638d
-			y: 11.45d
-			optional: true
-			can_repeat: true
+			id: "0DB4262FDD42FAAC"
+			title: "Rotten Flesh Singularity"
+			x: 2.85d
+			y: 6.55d
+			description: [
+				"20,000 rotten flesh. Mob farms, go."
+			]
 			rewards: [
 				{
-					id: "1A858D53D58A4348"
+					id: "13843D4495026C08"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "31598E0904EC3470"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7E25710B9A46FC4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F075E6AFC23D8E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:singularity"
+						tag: {Id:"extendedcrafting:rotten_flesh"}
+					}
+				}
+			]
+		}
+		{
+			id: "50D77FB095FF61C3"
+			title: "Infinity Singularity"
+			x: 5.4d
+			y: 6.55d
+			description: [
+				"64 Infinity Ingots, compressed. Peak wastefulness."
+			]
+			rewards: [
+				{
+					id: "127A4298F73DF589"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "70A54158ED61BDAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6B7ED646A9AF0632"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7828433DBBA32691"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:singularity"
+						tag: {Id:"extendedcrafting:infinity"}
+					}
+				}
+			]
+		}
+		{
+			id: "1388B1D07B0313F0"
+			title: "Creative Fluid Tank"
+			x: 9.225d
+			y: 4.3d
+			description: [
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
+			]
+			rewards: [
+				{
+					id: "3D57B1F4A2E86BA4"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "3B1153A9E9A6BB59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
 					}
 					count: 3
-					team_reward: true
+				}
+				{
+					id: "4FC587D130F4B4EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "62022C25C7DFC2CF"
+					id: "2D5B74D7B71E615B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:oak_log"
+						id: "mekanism:creative_fluid_tank"
 					}
-					count: 64L
-					consume_items: true
 				}
 			]
 		}
 		{
-			id: "33F2F894F657A8BD"
-			title: "Bone Delivery"
-			x: 16.355d
-			y: 11.45d
-			optional: true
-			can_repeat: true
+			id: "0FAF3A46D11AE53D"
+			title: "Creative Chemical Tank"
+			x: 11.775d
+			y: 4.3d
+			description: [
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
+			]
 			rewards: [
 				{
-					id: "20D25223F581702D"
+					id: "7D04EA3BCA00E977"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "3EF976B16F96AE70"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "kubejs:platinum_coin"
 					}
 					count: 3
-					team_reward: true
+				}
+				{
+					id: "68AE6E6D04A31D29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "45E51FA29D2519C8"
+					id: "3F6E33D39F445C35"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:bone"
+						id: "mekanism:creative_chemical_tank"
 					}
-					count: 32L
-					consume_items: true
 				}
 			]
 		}
 		{
-			id: "0EE18D8102CFAD32"
-			title: "Sea Glass"
-			x: 18.073d
-			y: 11.45d
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "7B252CFD019DEE8C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "65E7B2C18C0DE468"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:prismarine_shard"
-					}
-					count: 32L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "7375804C15E978C4"
-			title: "Handle With Care"
-			x: 19.791d
-			y: 11.45d
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "12F07FB6EC985A2B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "5FDFD6A45DEA45E4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:gunpowder"
-					}
-					count: 16L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "6801845951B7D714"
-			title: "Hot Delivery"
-			x: 1.662d
-			y: 14.95d
+			id: "13EB2A4F9E772557"
+			title: "Creative Bin"
+			x: 14.325d
+			y: 4.3d
 			description: [
-				"Eight buckets of lava. Hand in buckets or a tank. Do not drink."
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
 			]
-			optional: true
-			can_repeat: true
 			rewards: [
 				{
-					id: "37FFD44689D1362A"
+					id: "3BF55B40369FAE7E"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "351FDF29ABFFC161"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "kubejs:platinum_coin"
 					}
-					count: 4
-					team_reward: true
+					count: 3
 				}
-			]
-			tasks: [
 				{
-					id: "42AB744DC3B7D979"
-					type: "fluid"
-					fluid: "minecraft:lava"
-					amount: 8000L
-				}
-			]
-		}
-		{
-			id: "58F170B8F57C219D"
-			title: "Latex Tap"
-			x: 4.262d
-			y: 14.95d
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "5ABD30CF2EA68971"
+					id: "71596FDA855963A0"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "2FB56D4938C96366"
-					type: "fluid"
-					fluid: "industrialforegoing:latex"
-					amount: 4000L
-				}
-			]
-		}
-		{
-			id: "6637FCE6AABC68E2"
-			title: "Green Fuel"
-			x: 6.862d
-			y: 14.95d
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "79E764D2B2CDE439"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:kyber_coin"
 					}
 					count: 1
-					team_reward: true
 				}
 			]
 			tasks: [
 				{
-					id: "4261D701EE41177D"
-					type: "fluid"
-					fluid: "industrialforegoing:biofuel"
-					amount: 8000L
+					id: "14C28BCB28EE7E28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:creative_bin"
+					}
 				}
 			]
 		}
 		{
-			id: "3F6B3A5A8F452BA9"
-			title: "Liquid XP"
-			x: 9.463d
-			y: 14.95d
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "09A8E27D01620290"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "1593C37A22CA349A"
-					type: "fluid"
-					fluid: "industrialforegoing:essence"
-					amount: 16000L
-				}
-			]
-		}
-		{
-			id: "03CADC380F9F857B"
-			title: "Emerald Exchange"
-			x: 13.663d
-			y: 14.95d
-			shape: "diamond"
-			optional: true
-			can_repeat: true
-			rewards: [
-				{
-					id: "6A8D431FA806A31F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "0A5A5E85BA6EAF56"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:emerald"
-					}
-					count: 16L
-					consume_items: true
-				}
-			]
-		}
-		{
-			id: "3BEEB4CDFB8F0C6C"
-			title: "Diamond Buyback"
-			x: 16.263d
-			y: 14.95d
+			id: "1C07A5122A828D65"
+			title: "The Everlasting Guilty Pool"
+			x: 16.875d
+			y: 4.3d
 			description: [
-				"Spare diamonds for coins, at half the shop price. The house always wins."
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
 			]
-			shape: "diamond"
-			optional: true
-			can_repeat: true
 			rewards: [
 				{
-					id: "46E5A8EFD7FBD1B8"
+					id: "44BAF62F0BB2954E"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "438605455D6640D5"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:platinum_coin"
 					}
-					count: 2
-					team_reward: true
+					count: 3
+				}
+				{
+					id: "6FA279AA029CEA6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "6B20D01AF1FAA945"
+					id: "00681BF83C94AEE6"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:diamond"
+						id: "botania:creative_pool"
 					}
-					count: 4L
-					consume_items: true
 				}
 			]
 		}
 		{
-			id: "2A4244F8D381504B"
-			title: "Scrap Dealer"
-			x: 18.863d
-			y: 14.95d
-			shape: "diamond"
-			optional: true
-			can_repeat: true
+			id: "3A9CF7F40A762211"
+			title: "Creative Mana Tablet"
+			x: 19.425d
+			y: 4.3d
+			description: [
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
+			]
 			rewards: [
 				{
-					id: "22F3B7B70F4AD9B8"
+					id: "27337E5B318316F5"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "07EB8CFA1B80466A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:platinum_coin"
 					}
-					count: 2
-					team_reward: true
+					count: 3
+				}
+				{
+					id: "36A52E03932DF3B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "563F0A634A013D44"
+					id: "15759609D9634EBA"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:netherite_scrap"
+						id: "botania:mana_tablet"
+						tag: {creative:1b}
 					}
-					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7FAB7A502EBEF507"
+			title: "Creative Capacitor"
+			x: 9.225d
+			y: 6.55d
+			description: [
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
+			]
+			rewards: [
+				{
+					id: "34FAAEA1F52885D4"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "4B9BB1D6C1250F81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "5F4EBD65D034A7A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "076F9D9D515E7430"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:creative_capacitor"
+					}
+				}
+			]
+		}
+		{
+			id: "0F6BEC4F0CE19AD5"
+			title: "Creative Power Source"
+			x: 11.775d
+			y: 6.55d
+			description: [
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
+			]
+			rewards: [
+				{
+					id: "7BF586181B1A1DA8"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "1E376DF8100D3E20"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "24CD25F06411C3A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42E447AEA4F62158"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:creative_op_capacitor"
+					}
+				}
+			]
+		}
+		{
+			id: "4F9B6672182A3581"
+			title: "Creative Energy Cell"
+			x: 14.325d
+			y: 6.55d
+			description: [
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
+			]
+			rewards: [
+				{
+					id: "70CF6746E0140B32"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "6FDE48D4EEDABEAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "773DC52C3CD5B095"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4080E4602DFD9151"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:creative_energy_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "773473573ED8157D"
+			title: "Creative Energy Cube"
+			x: 16.875d
+			y: 6.55d
+			description: [
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
+			]
+			rewards: [
+				{
+					id: "6CF192F2CF21ED4D"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "34A94AB07123846D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6B350AA73C66E7CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2401D19B3A5F7BC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:creative_energy_cube"
+					}
+				}
+			]
+		}
+		{
+			id: "5241D6BCF9F052A6"
+			title: "Creative Storage Upgrade"
+			x: 19.425d
+			y: 6.55d
+			description: [
+				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
+			]
+			rewards: [
+				{
+					id: "0288907B89EBDFAD"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "39D4F515BC552E3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "700BB09186AFC68F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3026D71B9944B436"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:creative_storage_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "5B52E77A798AC118"
+			title: "Self-Aware Toaster"
+			x: 1.757d
+			y: 9.8d
+			description: [
+				"It knows what you did to the Wither. Many, many times."
+				"Made in: Advanced Table (5x5)"
+				"Needs: 6x Advanced Computer, 5x Advanced Monitor, 2x Loot Fabricator, 1x Self Aware Wither Data Model, 1x Self Aware Ender Dragon Data Model, 1x Self Aware Warden Data Model, 1x Simulation Chamber, 1x Self Aware Elder Guardian Data Model, 1x ME Bridge"
+			]
+			rewards: [
+				{
+					id: "5B99390818D784A7"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "059EA25474A10BFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "2433B4532B0AE4AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "09F02CC74268D289"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:self_aware_toaster"
+					}
+				}
+			]
+		}
+		{
+			id: "09C5F5D2964B8009"
+			title: "Encyclopedia of Too Much"
+			x: 4.671d
+			y: 9.8d
+			description: [
+				"Every enchantment, at levels nobody asked for."
+				"Made in: Advanced Table (5x5)"
+				"Needs: 8x Echoing Sculkshelf, 5x Soul-Touched Sculkshelf, 4x Ender Book, 4x Enchanted Book (any enchant at level 64+), 3x Shelf of End-Fused Rectification, 1x Library of Alexandria"
+			]
+			rewards: [
+				{
+					id: "2C05A98D7FE6A7C4"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "2F6DB547A3A9BAF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "656A85AA7AA74AFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1D6F998E1FAA5489"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:encyclopedia_of_too_much"
+					}
+				}
+			]
+		}
+		{
+			id: "152D4AFDC92C0087"
+			title: "Overdue Arcane Homework"
+			x: 7.586d
+			y: 9.8d
+			description: [
+				"The wixies ate the first draft."
+				"Made in: Enchanting Apparatus, 10,000 source"
+				"Needs: 2x 256k ME Source Storage Cell, 2x Source Gem Block, 1x Archmage Spell Book, 1x Gliding, 1x Undying, 1x Enchanter's Shield, 1x Wilden Tribute"
+			]
+			rewards: [
+				{
+					id: "1E0925E341237090"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "7DBD0143FF1E88CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6E1D848C3287F7EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "504D575EDCFB4A03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:arcane_homework"
+					}
+				}
+			]
+		}
+		{
+			id: "1E50B8A045784CCD"
+			title: "Contract Signed in Blood (Yours)"
+			x: 10.5d
+			y: 9.8d
+			description: [
+				"The fine print says you owe the altar forever."
+				"Made in: Advanced Table (5x5)"
+				"Needs: 5x Reinforced Rune of Augmented Capacity, 5x Reinforced Acceleration Rune, 4x Ritual Diviner [Dusk], 3x Reinforced Rune of Capacity, 1x Greater Tartaric Gem, 1x Archmage's Blood Orb"
+			]
+			rewards: [
+				{
+					id: "12FF5523ADA953DF"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5CD9E216EAB56895"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "2A060A8DA8F60954"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "537397F6F263B24D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:blood_contract"
+					}
+				}
+			]
+		}
+		{
+			id: "1B8D5F0E5CB9C17F"
+			title: "Unnecessary Gun Permit"
+			x: 13.414d
+			y: 9.8d
+			description: [
+				"Valid for one (1) minigun and all of your bad decisions."
+				"Made in: Advanced Table (5x5)"
+				"Needs: 6x Ammo Box, 4x Diamond Ammo Storage, 4x Gun Smith Table, 1x MINIGUN (TACZ), 1x M107 (TACZ), 1x HM50B (TACZ), 1x M95 (TACZ), 1x AI_AWP (TACZ), 1x MRAD (TACZ)"
+			]
+			rewards: [
+				{
+					id: "518DAB745BEFC2C8"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "7DDA0367D84AC259"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "3923D3A5C1385FFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "49246BCC0597E913"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gun_permit"
+					}
+				}
+			]
+		}
+		{
+			id: "762256446194D570"
+			title: "Seed of Regret"
+			x: 16.329d
+			y: 9.8d
+			description: [
+				"Grows nothing. Cost everything."
+				"Made in: Elite Table (7x7)"
+				"Needs: 6x Insanium Gemstone Block, 5x Insanium Ingot Block, 5x Nether Star Crux, 1x Awakened Supremium Watering Can, 1x Awakened Machine Supremium Upgrade, 1x Neutronium Crux"
+			]
+			rewards: [
+				{
+					id: "0F8D8966FE815487"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "70B6D7C626862AAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7DF1FFC7C0137EAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "051CD097A206159D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:seed_of_regret"
+					}
+				}
+			]
+		}
+		{
+			id: "0AAF482BBA03772A"
+			title: "Bee Union Membership Card"
+			x: 19.243d
+			y: 9.8d
+			description: [
+				"Grants the right to negotiate with bees. They still say no."
+				"Made in: Elite Table (7x7)"
+				"Needs: 4x Upgrade: Productivity Omega, 4x Beehive Stacker, 3x Centrifuge Heater, 2x Beehive Overclocker, 1x Modular Centrifuge, 1x Modular Beehive, 1x Beehive Upgrade Rack, 1x Upgrade: Speed II"
+			]
+			rewards: [
+				{
+					id: "01364CEB6BD27221"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "65C6590580969A22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "04C149F16334ED52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3A809756B16CE354"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bee_union_card"
+					}
+				}
+			]
+		}
+		{
+			id: "178363D840FC6FEB"
+			title: "Licence to Hoard"
+			x: 1.757d
+			y: 12.05d
+			description: [
+				"Legally entitles you to keep all of it. Forever."
+				"Made in: Elite Table (7x7)"
+				"Needs: 10x Rainbow Furnace, 9x Supreme Black Hole Unit, 7x Netherite Furnace, 5x Stack Upgrade Omega Tier, 5x Drawer Controller, 2x Rainbow Core, 1x The Final Opinium Core, 1x Stack Upgrade Omega Tier"
+			]
+			rewards: [
+				{
+					id: "70EA02A6EADF945F"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "21D7C0A5886E90E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "08804DF484963724"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B34219523D9D59B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:hoarding_license"
+					}
+				}
+			]
+		}
+		{
+			id: "5D6940EC3E09EFC3"
+			title: "Very Powerful Battery (Do Not Lick)"
+			x: 4.671d
+			y: 12.05d
+			description: [
+				"You licked it, did you not."
+				"Made in: Elite Table (7x7)"
+				"Needs: 10x Energy Cell (Nitro), 8x Nitro Capacitor, 4x Gargantuan Flux Storage, 4x Reactor (Nitro), 3x Energizing Rod (Nitro), 2x Ultimate Flux Storage, 2x Solar Panel (Nitro)"
+			]
+			rewards: [
+				{
+					id: "3B4C01B4665AF47E"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "0823CD698CB57577"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "001DE5B49D40430C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6AEB8C5E46EF798F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:do_not_lick_battery"
+					}
+				}
+			]
+		}
+		{
+			id: "31749A203CF539AD"
+			title: "Chaos Snack"
+			x: 7.586d
+			y: 12.05d
+			description: [
+				"Part of a balanced breakfast of pure entropy."
+				"Made in: Elite Table (7x7)"
+				"Needs: 8x Stable Chaos Holder, 6x Chaotic Core, 6x Chaotic Energy Controller, 4x Unstable Chaos Holder, 4x Chaotic Shield Capacity Module, 4x Chaotic Harness, 1x Chaotic Large Shield Capacity Module"
+			]
+			rewards: [
+				{
+					id: "773A1A43B65D15E1"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "79596C7BB58D8399"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "178BEA36D4136809"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "55CDDB4A05E83937"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:chaos_snack"
+					}
+				}
+			]
+		}
+		{
+			id: "72C7D8A73B1B615E"
+			title: "GregTech Tax Return (Audited)"
+			x: 10.5d
+			y: 12.05d
+			description: [
+				"Itemized deduction: your sanity."
+				"Made in: Elite Table (7x7)"
+				"Needs: 10x High Performance Computation Array (HPCA), 10x Energy Cluster, 5x Crystal Processor Mainframe, 4x Wetware Processor Mainframe, 3x Research Station, 2x Ultimate Battery, 2x UV Lapotronic Capacitor, 1x Network Switch, 1x Certificate of Not Being a Noob Anymore"
+			]
+			rewards: [
+				{
+					id: "4B77DC20B8862941"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "1196665127A805CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "729FDF82B4CD33BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1DA38C920AC97D78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gregtech_tax_return"
+					}
+				}
+			]
+		}
+		{
+			id: "50D0F4D0DF3B9F91"
+			title: "Neutron Casserole"
+			x: 13.414d
+			y: 12.05d
+			description: [
+				"Serves one. Weighs as much as a small moon. Place it, then right-click to eat."
+				"Made in: Avaritia Extreme Crafting Table or Ultimate Table (9x9)"
+				"Needs: 10x Cosmic Meatballs, 9x Crystal Matrix Ingot, 9x Neutronium Gear, 8x Ultimate Stew, 7x Neutronium Block, 6x Neutronium Ingot, 2x Endless Cake, 2x Endest Pearl, 1x Densest Neutronium Compressor, 1x Infinity Catalyst, 1x Infinity Ingot"
+			]
+			rewards: [
+				{
+					id: "6D290EEA540B14B7"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "35782C8A803F516C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "791EA04D32C50F2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A64145CA109CFC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:neutron_casserole"
+					}
+				}
+			]
+		}
+		{
+			id: "68E0B175C2949EC6"
+			title: "Bouquet of Excessive Flower Power"
+			x: 16.329d
+			y: 12.05d
+			description: [
+				"Contains roughly a hundred mana pools worth of feelings."
+				"Made in: Ultimate Table (9x9)"
+				"Needs: 8x Gaiasteel Block, 6x Block of Terrasteel, 4x Aureate Spark, 4x Floating Orechid, 4x Floating Shulk Me Not, 3x Livingwood Log, 1x Mazarine Spark, 1x Infinity Mana Catalyst, 1x Floating Loonium, 1x Block of Alfsteel"
+			]
+			rewards: [
+				{
+					id: "7537B1473D2169AA"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "11C1AF753A7E566C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "2BC0CB9C020C82FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "65A426560D2A5A92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:flower_power_bouquet"
+					}
+				}
+			]
+		}
+		{
+			id: "5FB21877A337C270"
+			title: "Black Hole in a Jar"
+			x: 19.243d
+			y: 12.05d
+			description: [
+				"Do not open. Do not shake. Do not look."
+				"Made in: Ultimate Table (9x9)"
+				"Needs: 10x SPS Casing, 10x Reactor Glass, 8x Infinite Induction Cell, 5x SPS Port, 5x Fusion Reactor Controller, 1x Black-Hole QIO Drive, 1x Singularity QIO Drive"
+			]
+			rewards: [
+				{
+					id: "26A4C66BCC69DB09"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5EA7DF630BCB1366"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "18928C85EF5C0016"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "61A822EB0DA81A43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:black_hole_in_a_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "24DD028AB77B50D3"
+			title: "Quantum Paperweight"
+			x: 4.671d
+			y: 14.3d
+			description: [
+				"Holds down exactly one piece of paper. In every timeline."
+				"Made in: Ultimate Table (9x9)"
+				"Needs: 12x Quantum Data Entangler, 11x Vibrant Quartz Glass, 9x ME Quantum Ring, 5x 256M MEGA Storage Component, 5x 256M Quantum Computer Storage, 4x C-H716 Doll, 4x 256M ME Energy Storage Component, 4x ECO Computation Subsystem High-Energy Network Switch Module, 1x Long Quantum Core, 1x ECO - LE9 Storage Matrix (Quantum Omni)"
+			]
+			rewards: [
+				{
+					id: "75615E1F64AD4DB6"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5FA9726055ACBED9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "02E79E5B23D900EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3384B23D1CA9519D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:quantum_paperweight"
+					}
+				}
+			]
+		}
+		{
+			id: "14322C2FCA00FA06"
+			title: "The Golden Potato of Mild Inconvenience"
+			x: 7.586d
+			y: 14.3d
+			description: [
+				"1,000,000 potatoes went into this. Was it worth it?"
+				"Made in: Avaritia Neutron Compressor"
+				"Needs: 1,000,000x Potato"
+			]
+			rewards: [
+				{
+					id: "36447522DDD1EFDA"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5544A446F94DF8C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "65EC88CD89D6AC25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0F4FDB80085EFDB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:golden_potato"
+					}
+				}
+			]
+		}
+		{
+			id: "3220B7273CF721B9"
+			title: "Certified Bucket of Nothing"
+			x: 10.5d
+			y: 14.3d
+			description: [
+				"Contains 0 mB of absolutely nothing. The empty slots are the point."
+				"Made in: Ultimate Table (9x9)"
+				"Needs: 10x ME Infinity Cell, 9x 12800b3 Spatial Storage Cell, 7x Singularity, 4x Quantum Paperweight, 3x Spatial Anchor, 1x Creative Fluid Tank, 1x Creative Chemical Tank, 1x Void Singularity, 1x Creative Bin"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "2A663A550C9EA299"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "7ECA1B185A18ED2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "2BE5DD07CAD8E112"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0E72B201B40E1382"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bucket_of_nothing"
+					}
+				}
+			]
+		}
+		{
+			id: "30535E07AC088E63"
+			title: "Monument to Dirt"
+			x: 13.414d
+			y: 14.3d
+			description: [
+				"Every magic mod, stacked on a mountain of dirt. Truly a work of art."
+				"Made in: Ultimate Table (9x9)"
+				"Needs: 11x Dirt Singularity, 10x Cobblestone Singularity, 4x Block of Terrasteel, 1x Arcane Homework, 1x Blood Contract, 1x Flower Power Bouquet, 1x Seed Of Regret, 1x Encyclopedia Of Too Much, 1x The Everlasting Guilty Pool, 1x Gaia Spirit Ingot, 1x Creative Mana Tablet, 1x Alfsteel Ingot"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "25E81C40501F0BF0"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "1363A811BA288F48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7C42C61A33085211"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0B7D89DC00B9DE4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:monument_to_dirt"
+					}
+				}
+			]
+		}
+		{
+			id: "1BE8FE173F205939"
+			title: "Ingot of Pure Overkill"
+			x: 16.329d
+			y: 14.3d
+			description: [
+				"There was no reason to make this."
+				"Made in: Avaritia Extreme Crafting Table or Ultimate Table (9x9)"
+				"Needs: 12x Infinity Ingot, 11x Neutronium Ingot, 5x Neutronium Gear, 4x Infinity Block, 2x Ultimate Singularity, 1x Black Hole In A Jar, 1x Gregtech Tax Return, 1x Chaos Snack, 1x Infinity Singularity, 1x Do Not Lick Battery, 1x Bucket Of Nothing, 1x Neutron Casserole, 1x Creative Power Source"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "08DA5613AEAB8343"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "0F7D7E571C571A09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "699609BF06F46AC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6C0C0BA921AB8E40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:overkill_ingot"
+					}
 				}
 			]
 		}
 	]
-	title: "Bounty Board"
+	title: "Silly Goals"
 }

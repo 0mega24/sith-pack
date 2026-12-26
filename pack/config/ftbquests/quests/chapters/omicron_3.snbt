@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 2.95d
+			y: 3.3d
 			width: 24.5d
-			height: 6.883d
+			height: 7.7d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omicron_3.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "4B107504D4ED39BD"
 			title: "Dark Dig"
-			x: 1.55d
-			y: 4.75d
+			x: 1.575d
+			y: 4.3d
 			description: [
 				"Mine Dark Ore underground for EvilCraft's Dark Gems. It likes the same depths as redstone."
 			]
@@ -70,8 +70,8 @@
 		{
 			id: "72439433E40259F4"
 			title: "Blood Collector"
-			x: 3.95d
-			y: 4.75d
+			x: 4.125d
+			y: 4.3d
 			description: [
 				"Keep the Blood Extractor in your inventory, and it fills with blood when you kill mobs. Do not spill it on the carpet."
 			]
@@ -117,8 +117,8 @@
 		{
 			id: "07C2A5505155B799"
 			title: "Infusion Confusion"
-			x: 6.35d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"The Blood Infuser uses blood to craft, and its core needs shards. Break Hardened Blood with flint and steel to get them."
 			]
@@ -126,7 +126,7 @@
 				"72439433E40259F4"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "588829D53A218A45"
@@ -166,8 +166,8 @@
 		{
 			id: "1BE7FD75592D4A4E"
 			title: "Witch Way Up"
-			x: 8.75d
-			y: 4.75d
+			x: 9.225d
+			y: 4.3d
 			description: [
 				"The Broom needs crushed gems, so mine Dark Ore with Fortune. Keep it fed with blood, or your witch cruise slows to a crawl."
 			]
@@ -221,8 +221,8 @@
 		{
 			id: "5987755326A5DD25"
 			title: "Dead Wood"
-			x: 12.25d
-			y: 4.75d
+			x: 11.775d
+			y: 4.3d
 			description: [
 				"Infuse a dead bush with blood to grow an Undead Tree. Its wood makes Dark Sticks."
 			]
@@ -275,8 +275,8 @@
 		{
 			id: "64F538010C159930"
 			title: "Weather Bottling"
-			x: 14.65d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"Throw an empty Weather Container into the core of a Dark Temple to bottle the weather. Finally, rain in a jar."
 			]
@@ -329,8 +329,8 @@
 		{
 			id: "5C262EB122FEB8B4"
 			title: "Ghost Hunting"
-			x: 17.05d
-			y: 4.75d
+			x: 16.875d
+			y: 4.3d
 			description: [
 				"Make a Vengeance Ring from Crushed Dark Gems to see the spirits of killed mobs. They can see you too, awkwardly."
 			]
@@ -397,8 +397,8 @@
 		{
 			id: "24CC8A937BAD2D5A"
 			title: "Soul Food"
-			x: 19.45d
-			y: 4.75d
+			x: 19.425d
+			y: 4.3d
 			description: [
 				"Wall in a mob-sized space with Dark Blood Bricks and this block, such as 3x4x3 for a zombie. It cooks captured spirits for drops."
 			]
@@ -406,7 +406,7 @@
 				"5C262EB122FEB8B4"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "00611938F20C5AF6"
@@ -419,22 +419,13 @@
 					table_id: 3583678924170993602L
 				}
 				{
-					id: "3BA2B05C889CC6A8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "7C39CC0FB4B403A3"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "0A3E202CE581C6FF"
@@ -443,7 +434,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [

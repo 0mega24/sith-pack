@@ -1,4 +1,4 @@
-// Coin exchange, shapeless, both ways: 9 bronze = 1 silver, 9 silver = 1 gold.
+// Coin exchange, shapeless, both ways: nine of a coin are one of the next.
 // No destructuring here: the Rhino engine of KubeJS has only part of ES6.
 ServerEvents.recipes(event => {
   let exchange = (low, high) => {
@@ -7,4 +7,7 @@ ServerEvents.recipes(event => {
   }
   exchange('bronze', 'silver')
   exchange('silver', 'gold')
+  exchange('gold', 'platinum')
+  exchange('platinum', 'kyber')
+  exchange('kyber', 'infinity')
 })

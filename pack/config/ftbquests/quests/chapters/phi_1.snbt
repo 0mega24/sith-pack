@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 3.75d
+			y: 4.425d
 			width: 24.5d
-			height: 8.75d
+			height: 10.325d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/phi_1.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "0526204423939A2B"
 			title: "Deep Dive"
-			x: 1.506d
-			y: 4.75d
+			x: 1.787d
+			y: 4.3d
 			description: [
 				"Find an Ocean Monument; night vision and water breathing make the dive much easier. Holding your breath is not a strategy."
 			]
@@ -65,8 +65,8 @@
 		{
 			id: "3EF69D8DD7FAD3A5"
 			title: "Grumpy Fish"
-			x: 3.817d
-			y: 4.75d
+			x: 4.762d
+			y: 4.3d
 			description: [
 				"Elder Guardians give Mining Fatigue, which milk removes for a while. Kill one."
 			]
@@ -74,7 +74,7 @@
 				"0526204423939A2B"
 			]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "7995B848287CCABB"
@@ -106,15 +106,6 @@
 						id: "minecraft:sponge"
 					}
 					count: 16
-				}
-				{
-					id: "211AC82D370D8C2B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "38ACCE1FA02D7A5C"
@@ -152,8 +143,8 @@
 		{
 			id: "7AEC4A2857A18428"
 			title: "Asking for Trouble"
-			x: 6.128d
-			y: 4.75d
+			x: 7.737d
+			y: 4.3d
 			description: [
 				"Kill the captain with the banner to get Bad Omen. Drink milk if you are not ready for a raid."
 			]
@@ -195,8 +186,8 @@
 		{
 			id: "59E8B59D8519898F"
 			title: "Rude Wizard"
-			x: 6.128d
-			y: 6.35d
+			x: 7.737d
+			y: 6.55d
 			description: [
 				"Evokers appear in mansions and later raid waves, and they drop a Totem of Undying. Their loss, your insurance."
 			]
@@ -254,8 +245,8 @@
 		{
 			id: "50A1FE759E9DCA48"
 			title: "Village Hero"
-			x: 3.817d
-			y: 6.35d
+			x: 4.762d
+			y: 6.55d
 			description: [
 				"Walk into a village with Bad Omen and win every wave. Autographs later."
 			]
@@ -263,7 +254,7 @@
 				"59E8B59D8519898F"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "3A158891E34FFE43"
@@ -276,22 +267,13 @@
 					table_id: 5918387238697384482L
 				}
 				{
-					id: "3F4544A3A3AED934"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "38C34B8411EA0066"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "6D9FB59306398AFF"
@@ -300,7 +282,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -314,8 +296,8 @@
 		{
 			id: "6CC02B71B5BCD163"
 			title: "Plan B"
-			x: 1.506d
-			y: 6.35d
+			x: 1.787d
+			y: 6.55d
 			description: [
 				"Evokers in raids and woodland mansions drop a Totem of Undying. Put it in your Charm slot (open the Curios tab in your inventory). It saves you from death without being in your hand."
 			]
@@ -370,8 +352,8 @@
 		{
 			id: "0B768CF7FD8170BC"
 			title: "Skull Shopping"
-			x: 9.875d
-			y: 4.75d
+			x: 10.819d
+			y: 4.3d
 			description: [
 				"Wither Skeletons live in Nether fortresses, and Looting on your sword raises the skull chance. They are very attached to their heads."
 			]
@@ -434,8 +416,8 @@
 		{
 			id: "6F64E30BA2BA379F"
 			title: "Some Assembly Required"
-			x: 12.475d
-			y: 4.75d
+			x: 14.006d
+			y: 4.3d
 			description: [
 				"Collect 3 skulls and 4 soul sand. Place the sand as a T and the skulls on top, the last skull last."
 			]
@@ -500,8 +482,8 @@
 		{
 			id: "0DF4388B8745132B"
 			title: "Three Bad Heads"
-			x: 12.475d
-			y: 6.35d
+			x: 14.006d
+			y: 6.55d
 			description: [
 				"It explodes when it spawns and breaks blocks. Fight it deep underground, far from your base."
 			]
@@ -509,7 +491,7 @@
 				"6F64E30BA2BA379F"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "75FE1528F571148E"
@@ -539,22 +521,13 @@
 					table_id: 3411349071858645426L
 				}
 				{
-					id: "24D4918FB2DDA248"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 20
-				}
-				{
 					id: "355FBC3262A04A99"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 4
+					count: 5
 				}
 				{
 					id: "18D6A89CC37FA596"
@@ -583,8 +556,8 @@
 		{
 			id: "66F904BA9DF6C7C4"
 			title: "Shine On"
-			x: 9.875d
-			y: 6.35d
+			x: 10.819d
+			y: 6.55d
 			description: [
 				"Put the beacon on a pyramid of iron, gold, diamond, emerald or netherite blocks and pick an effect."
 			]
@@ -637,8 +610,8 @@
 		{
 			id: "290C8767906C6517"
 			title: "Hush Now"
-			x: 17.858d
-			y: 4.75d
+			x: 18.15d
+			y: 4.3d
 			description: [
 				"Look for the Deep Dark under mountains. Sneak, and use wool to muffle sound; library rules, but deadlier."
 			]
@@ -687,8 +660,8 @@
 		{
 			id: "706FD312DAE9855F"
 			title: "Do Not Disturb"
-			x: 17.858d
-			y: 6.35d
+			x: 18.15d
+			y: 6.55d
 			description: [
 				"Sculk shriekers summon it, and its sonic boom goes through armor. Attack from range and from high ground."
 			]
@@ -696,7 +669,7 @@
 				"290C8767906C6517"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "2809EF26C77B9C93"
@@ -727,31 +700,22 @@
 					table_id: 3196203910695641919L
 				}
 				{
-					id: "0E635C0262A1326C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 25
-				}
-				{
-					id: "113CC2A970ADAFD5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
 					id: "46BBA8811F66A780"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "2359C3137F6D5C53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [

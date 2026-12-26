@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 5.5d
+			y: 8.3d
 			width: 24.5d
-			height: 12.833d
+			height: 19.367d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/alpha_5.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "70BFA0ABD4B03A51"
 			title: "Three Numbers"
-			x: 1.276d
-			y: 4.75d
+			x: 1.894d
+			y: 4.3d
 			description: [
 				"The numbers under the small map are where you are. Write down home: a book, a sign, your arm."
 			]
@@ -69,8 +69,8 @@
 		{
 			id: "0D56DCD575ECDB5E"
 			title: "Drop a Pin"
-			x: 3.127d
-			y: 4.75d
+			x: 5.081d
+			y: 4.3d
 			description: [
 				"Open the map with J and double-click a place to save it. Give it a good name."
 			]
@@ -117,8 +117,8 @@
 		{
 			id: "7EF276E47B1CF50A"
 			title: "Home, Sweet Home"
-			x: 4.978d
-			y: 4.75d
+			x: 5.081d
+			y: 6.55d
 			description: [
 				"Type /sethome in your house. From then on /home brings you there. You may have ten of them."
 			]
@@ -126,7 +126,7 @@
 				"0D56DCD575ECDB5E"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			icon: {
 				Count: 1b
 				id: "minecraft:red_bed"
@@ -165,8 +165,8 @@
 		{
 			id: "2496D7CC362A58D5"
 			title: "Waystone"
-			x: 4.978d
-			y: 6.35d
+			x: 1.894d
+			y: 6.55d
 			description: [
 				"Two of them, and you can step from one to the other. Villages often have one: click it once and it is on your list."
 			]
@@ -211,8 +211,8 @@
 		{
 			id: "7F56A0D145D026DF"
 			title: "Return Scroll"
-			x: 3.127d
-			y: 6.35d
+			x: 1.894d
+			y: 8.8d
 			description: [
 				"A cheap way home, for when the bag is full and the night is close."
 			]
@@ -258,8 +258,8 @@
 		{
 			id: "169B9A7CDAA01D45"
 			title: "Friend Compass"
-			x: 1.276d
-			y: 6.35d
+			x: 5.081d
+			y: 8.8d
 			description: [
 				"It points at your friend, or at your bed when nobody is around."
 			]
@@ -305,8 +305,8 @@
 		{
 			id: "21B6FE701ACE1059"
 			title: "A Boat"
-			x: 7.929d
-			y: 4.75d
+			x: 7.95d
+			y: 4.3d
 			description: [
 				"Five planks. The fastest thing you can build on day one."
 			]
@@ -349,8 +349,8 @@
 		{
 			id: "1C4D4377B7A3CFB3"
 			title: "Look First"
-			x: 9.78d
-			y: 4.75d
+			x: 10.5d
+			y: 4.3d
 			description: [
 				"Two copper and an amethyst shard. Look at the hill before you climb it."
 			]
@@ -396,8 +396,8 @@
 		{
 			id: "14061450C20F8491"
 			title: "A Horse"
-			x: 11.631d
-			y: 4.75d
+			x: 10.5d
+			y: 6.55d
 			description: [
 				"Sit on it until it stops saying no. Then you need a saddle, from a chest or a fisher."
 			]
@@ -444,8 +444,8 @@
 		{
 			id: "1FD9CEE7C2B081B0"
 			title: "A Sleeping Bag"
-			x: 11.631d
-			y: 6.35d
+			x: 7.95d
+			y: 6.55d
 			description: [
 				"Sleep anywhere and keep your bed at home as the place you wake up."
 			]
@@ -491,8 +491,8 @@
 		{
 			id: "0F7A8A2D0FB721E1"
 			title: "Nature's Compass"
-			x: 9.78d
-			y: 6.35d
+			x: 9.225d
+			y: 8.8d
 			description: [
 				"Pick a biome from the list and follow the needle."
 			]
@@ -537,10 +537,10 @@
 		{
 			id: "4D8BB087A4A1C9A0"
 			title: "Coins"
-			x: 15.853d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
-				"Bronze, silver, gold: nine of one make one of the next. Harder quests pay more."
+				"Bronze, silver, gold, and three more after that. Nine of one make one of the next. Harder quests pay more."
 			]
 			rewards: [
 				{
@@ -581,10 +581,12 @@
 		{
 			id: "48991BACCFF6C31D"
 			title: "The Coin Shop"
-			x: 18.453d
-			y: 4.75d
+			x: 18.15d
+			y: 4.3d
 			description: [
-				"Chapter Omega has a shop. Steak, torches, diamonds, a second life."
+				"Steak, torches, pets, hats, diamonds, a second life. It is the last chapter in the list."
+				"{\"text\": \"Take me to the shop\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"53D6E7CDFCD37598\"}}"
+				"{\"text\": \"I need more coins\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2D73A7AB891E2A95\"}}"
 			]
 			dependencies: [
 				"4D8BB087A4A1C9A0"
@@ -628,8 +630,8 @@
 		{
 			id: "3C36737F7B8D455A"
 			title: "A Mailbox"
-			x: 18.453d
-			y: 6.35d
+			x: 18.15d
+			y: 6.55d
 			description: [
 				"Put items in and it gives them to every quest that wants them. Your rewards come by mail."
 			]
@@ -637,7 +639,7 @@
 				"48991BACCFF6C31D"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1CD74F6995BEC95E"
@@ -677,8 +679,8 @@
 		{
 			id: "644A0AB249EE8851"
 			title: "Better Together"
-			x: 15.853d
-			y: 6.35d
+			x: 14.325d
+			y: 6.55d
 			description: [
 				"Open the team screen from your inventory and invite a friend. Quests then count for both of you."
 			]
@@ -724,8 +726,8 @@
 		{
 			id: "5FF64D9AA8EA5BC3"
 			title: "Say Hello to a Village"
-			x: 1.322d
-			y: 9.85d
+			x: 2.212d
+			y: 12.05d
 			description: [
 				"They trade, they hum, they sleep early. Do not hit the big iron one."
 			]
@@ -769,8 +771,8 @@
 		{
 			id: "7E44AE46736004C7"
 			title: "The Beach"
-			x: 3.266d
-			y: 9.85d
+			x: 6.037d
+			y: 12.05d
 			description: [
 				"Sand between your toes. Dig where the shipwreck map says."
 			]
@@ -813,8 +815,8 @@
 		{
 			id: "7959474FF6E9D4BC"
 			title: "A High Place"
-			x: 5.21d
-			y: 9.85d
+			x: 9.862d
+			y: 12.05d
 			description: [
 				"Climb something tall and look back at your house."
 			]
@@ -857,8 +859,8 @@
 		{
 			id: "58F8451F59E0C92C"
 			title: "The Jungle"
-			x: 7.155d
-			y: 9.85d
+			x: 2.212d
+			y: 14.3d
 			description: [
 				"Parrots, melons and a cat that takes its time to trust you."
 			]
@@ -902,8 +904,8 @@
 		{
 			id: "043C4E3A3A70585B"
 			title: "A Friend for Life"
-			x: 9.099d
-			y: 9.85d
+			x: 6.037d
+			y: 14.3d
 			description: [
 				"Bones for a wolf, fish for a cat. Pat it once, and it can never really die."
 			]
@@ -947,8 +949,8 @@
 		{
 			id: "14B5D7E38187773C"
 			title: "Gone Fishing"
-			x: 11.043d
-			y: 9.85d
+			x: 9.862d
+			y: 14.3d
 			description: [
 				"A line in the water and nothing on your mind. Sometimes it brings up a book."
 			]
@@ -992,8 +994,8 @@
 		{
 			id: "024F9105681048AC"
 			title: "Scrapbook"
-			x: 14.371d
-			y: 9.85d
+			x: 14.325d
+			y: 12.05d
 			description: [
 				"It writes down your first times by itself. Turn the pages now and then."
 			]
@@ -1036,8 +1038,8 @@
 		{
 			id: "48B733EBA538A974"
 			title: "House Critic"
-			x: 16.883d
-			y: 9.85d
+			x: 18.15d
+			y: 12.05d
 			description: [
 				"Hold the card in a room and it gives you a score. It is never happy."
 			]
@@ -1080,13 +1082,13 @@
 		{
 			id: "6A14460CE7F8005E"
 			title: "A Place of Your Own"
-			x: 19.394d
-			y: 9.85d
+			x: 16.238d
+			y: 14.3d
 			description: [
 				"You know enough. Close the book and build something ugly. It gets better."
 			]
 			shape: "heart"
-			size: 1.5d
+			size: 1.35d
 			icon: {
 				Count: 1b
 				id: "minecraft:bricks"

@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 2.95d
+			y: 3.3d
 			width: 24.5d
-			height: 6.883d
+			height: 7.7d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/eta_2.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "3B3B1A8330C711A0"
 			title: "Fancy Loot"
-			x: 1.55d
-			y: 4.75d
+			x: 1.575d
+			y: 4.3d
 			description: [
 				"Gear from chests and bosses can carry Apothic affixes, so find one. Plain swords are so last dungeon."
 			]
@@ -75,8 +75,8 @@
 		{
 			id: "474FB0119D567C78"
 			title: "Reduce and Reuse"
-			x: 3.95d
-			y: 4.75d
+			x: 4.125d
+			y: 4.3d
 			description: [
 				"The Salvaging Table breaks unwanted affix gear into rarity materials. Nothing goes to waste."
 			]
@@ -140,8 +140,8 @@
 		{
 			id: "45A58AE6FFEDE86F"
 			title: "Reroll the Dice"
-			x: 6.35d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"The Simple Reforging Table rolls new affixes, up to Rare. It costs levels, rarity materials and Sigils of Rebirth."
 			]
@@ -149,7 +149,7 @@
 				"474FB0119D567C78"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "541F099FADB4F351"
@@ -203,8 +203,8 @@
 		{
 			id: "579403F246135BB8"
 			title: "Epic Upgrade"
-			x: 8.75d
-			y: 4.75d
+			x: 9.225d
+			y: 4.3d
 			description: [
 				"Epic and higher rarities need the full Reforging Table. Its recipe takes netherite and Arcane Sands."
 			]
@@ -212,7 +212,7 @@
 				"45A58AE6FFEDE86F"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "52C5458182296122"
@@ -227,15 +227,6 @@
 						id: "apotheosis:epic_material"
 					}
 					count: 8
-				}
-				{
-					id: "5604FF40097ECF00"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
 				}
 				{
 					id: "775FD1AE132114BC"
@@ -253,7 +244,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -270,8 +261,8 @@
 		{
 			id: "58FFB1190C15D838"
 			title: "Rock Collection"
-			x: 12.25d
-			y: 4.75d
+			x: 11.775d
+			y: 4.3d
 			description: [
 				"Gems come from chests, bosses and sometimes mobs you kill yourself. Combine one with an item in a smithing table, and choose wisely, because removing it is costly."
 			]
@@ -322,8 +313,8 @@
 		{
 			id: "31C9306040F2F9F4"
 			title: "Anvil Crunch"
-			x: 14.65d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"Drop a spare gem on the ground and let a falling anvil crush it. Very scientific."
 			]
@@ -370,8 +361,8 @@
 		{
 			id: "5EF01E91636C65F3"
 			title: "Gem Surgery"
-			x: 17.05d
-			y: 4.75d
+			x: 16.875d
+			y: 4.3d
 			description: [
 				"Raise a gem's rarity with Gem Dust, rarity materials and a second gem. The spare does not make it."
 			]
@@ -426,8 +417,8 @@
 		{
 			id: "77FF166AD18AA2E5"
 			title: "Make Room"
-			x: 19.45d
-			y: 4.75d
+			x: 19.425d
+			y: 4.3d
 			description: [
 				"A Sigil of Socketing adds a gem slot to an item. Crafting it needs dragon breath, so somebody has to go bottle it."
 			]

@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 4.7d
+			y: 6.05d
 			width: 24.5d
-			height: 10.967d
+			height: 14.117d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/psi_3.png"
 			order: -1
@@ -25,13 +25,13 @@
 		{
 			id: "63D8406F4E494682"
 			title: "Back in Black"
-			x: 2.7d
-			y: 4.75d
+			x: 1.757d
+			y: 4.3d
 			description: [
 				"Mix iron and black dye. Black Iron is the frame of every Extended Crafting block."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "37B30AEE9B27C525"
@@ -72,8 +72,8 @@
 		{
 			id: "15AD5AD13E404FF5"
 			title: "Glow Powder"
-			x: 5.3d
-			y: 4.75d
+			x: 4.671d
+			y: 4.3d
 			description: [
 				"Mix glowstone, redstone and gunpowder into Luminessence. Every component needs one."
 			]
@@ -120,8 +120,8 @@
 		{
 			id: "6B759BA6478D6545"
 			title: "Table Manners"
-			x: 7.9d
-			y: 4.75d
+			x: 7.586d
+			y: 4.3d
 			description: [
 				"The Basic Table has a 3x3 grid. Each higher tier is built from two of the tier before it."
 			]
@@ -168,7 +168,7 @@
 			id: "3E094F8D321DAFCB"
 			title: "Bigger Table"
 			x: 10.5d
-			y: 4.75d
+			y: 4.3d
 			description: [
 				"The Advanced Table has a 5x5 grid. Gold is its material."
 			]
@@ -214,8 +214,8 @@
 		{
 			id: "6D2A5BACD7CB225B"
 			title: "Elite Seating"
-			x: 13.1d
-			y: 4.75d
+			x: 13.414d
+			y: 4.3d
 			description: [
 				"The Elite Table has a 7x7 grid. Diamonds are its material."
 			]
@@ -270,8 +270,8 @@
 		{
 			id: "48391ED9534F4E21"
 			title: "Biggest Table"
-			x: 15.7d
-			y: 4.75d
+			x: 16.329d
+			y: 4.3d
 			description: [
 				"The Ultimate Table has a 9x9 grid, and Avaritia's big recipes also work here. That is a table for 81."
 			]
@@ -279,7 +279,7 @@
 				"6D2A5BACD7CB225B"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1AAEE09960E6FA53"
@@ -301,22 +301,13 @@
 					table_id: 282265862189527020L
 				}
 				{
-					id: "7791BEC84110AC07"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "1CAEE1C57658C241"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "11FD75523F7C0F0E"
@@ -325,7 +316,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -342,8 +333,8 @@
 		{
 			id: "2AF1D1DDC4335139"
 			title: "Hands Off"
-			x: 18.3d
-			y: 4.75d
+			x: 19.243d
+			y: 4.3d
 			description: [
 				"Lay out a recipe and shift-click one of the top right recipe slots to save it. Power the table, and a chest on top feeds it."
 			]
@@ -399,8 +390,8 @@
 		{
 			id: "25CA65D8E1134215"
 			title: "Slow Cooker"
-			x: 1.412d
-			y: 8.25d
+			x: 2.213d
+			y: 7.55d
 			description: [
 				"The Ender Crafter works over time. Alternators within 3 blocks speed it up."
 			]
@@ -453,8 +444,8 @@
 		{
 			id: "7D256F8505C3D335"
 			title: "Pressure Cooker"
-			x: 3.537d
-			y: 8.25d
+			x: 6.037d
+			y: 7.55d
 			description: [
 				"Flux Crafting is like Ender Crafting, but the alternators need power. Make a Flux Star."
 			]
@@ -515,8 +506,8 @@
 		{
 			id: "31B544E3E9C5E3F4"
 			title: "Pedestal Party"
-			x: 5.661d
-			y: 8.25d
+			x: 4.125d
+			y: 9.8d
 			description: [
 				"Power a Crafting Core and put pedestals on its level, up to 3 blocks away."
 			]
@@ -569,13 +560,13 @@
 		{
 			id: "74E128FEADBE3C1F"
 			title: "Squeeze Harder"
-			x: 8.762d
-			y: 8.25d
+			x: 9.862d
+			y: 7.55d
 			description: [
 				"The Quantum Compressor makes singularities from power, an Ultimate Catalyst and a very large stack. Breaking it destroys the items stored inside."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "3477F1476C2D8941"
@@ -632,8 +623,8 @@
 		{
 			id: "5564E2B558ADE721"
 			title: "First Singularity"
-			x: 10.641d
-			y: 8.25d
+			x: 13.687d
+			y: 7.55d
 			description: [
 				"Most singularities need 10,000 of one material. Automate the input, unless clicking is your hobby."
 			]
@@ -654,15 +645,6 @@
 						id: "minecraft:iron_block"
 					}
 					count: 32
-				}
-				{
-					id: "603B12A13D03398A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "2C30DE0EB94DD637"
@@ -697,8 +679,8 @@
 		{
 			id: "4967F5E87303FD19"
 			title: "All Together Now"
-			x: 12.519d
-			y: 8.25d
+			x: 13.687d
+			y: 9.8d
 			description: [
 				"Craft every material singularity in the EMI recipe together on the Ultimate Table. Autocrafting helps a lot."
 			]
@@ -706,7 +688,7 @@
 				"5564E2B558ADE721"
 			]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "71227B51AA4F53AD"
@@ -728,31 +710,22 @@
 					table_id: 4635603521225463L
 				}
 				{
-					id: "77CBE79B326B490D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 25
-				}
-				{
-					id: "5BEBF9D7BE77C580"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
 					id: "5C45834C85B32B17"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "01687CCE5B104F57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
@@ -769,8 +742,8 @@
 		{
 			id: "36691701102F7F0E"
 			title: "Forever Dense"
-			x: 14.397d
-			y: 8.25d
+			x: 9.862d
+			y: 9.8d
 			description: [
 				"In this pack the Eternal Singularity is the Ultimate Singularity put in a crafting grid. Enjoy the one easy step."
 			]
@@ -791,15 +764,6 @@
 						id: "avaritia:crystal_matrix_ingot"
 					}
 					count: 4
-				}
-				{
-					id: "32F44E95129B1633"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "29190D20BE6E0188"
@@ -834,8 +798,8 @@
 		{
 			id: "2156BFA26C1AEE8C"
 			title: "Fancy Metal"
-			x: 17.49d
-			y: 8.25d
+			x: 18.15d
+			y: 7.55d
 			description: [
 				"Make Crystaltine on an Elite Table or bigger from diamonds, lapis, iron, gold and Nether Stars."
 			]
@@ -887,8 +851,8 @@
 		{
 			id: "1A4162BACDC5675E"
 			title: "Catalyst Parts"
-			x: 19.597d
-			y: 8.25d
+			x: 18.15d
+			y: 9.8d
 			description: [
 				"Put Crystaltine Components around Black Iron to make the Crystaltine Catalyst."
 			]
@@ -909,15 +873,6 @@
 						id: "extendedcrafting:crystaltine_ingot"
 					}
 					count: 2
-				}
-				{
-					id: "27800EEC12128415"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "7AECC12B816F2512"

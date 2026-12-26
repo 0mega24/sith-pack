@@ -1,0 +1,1155 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "delta_4"
+	group: "143D94E2481055C2"
+	icon: {
+		Count: 1b
+		id: "minecraft:blast_furnace"
+	}
+	id: "049BEC1ADFD82648"
+	images: [
+		{
+			x: 10.5d
+			y: 8.3d
+			width: 24.5d
+			height: 19.367d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/delta_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "243C6BFD600965B7"
+			title: "A Blast Furnace"
+			x: 1.894d
+			y: 4.3d
+			description: [
+				"Twice as fast, only for ore and metal."
+			]
+			rewards: [
+				{
+					id: "3592AA93C5EA93F9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3E83737FE37E2885"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "1CC31A04616FC4FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "788F506C66D4EA56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blast_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "582764A3F367ED5F"
+			title: "Copper Furnace"
+			x: 5.081d
+			y: 4.3d
+			description: [
+				"Put a plate on a normal furnace and it is a better one. Nothing falls out."
+			]
+			dependencies: [
+				"243C6BFD600965B7"
+			]
+			rewards: [
+				{
+					id: "2C5389E5EF64F98D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "361E9F4CC29E0563"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "2AD23182357A8DA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3E79DF218168AA6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:copper_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "0F1A425009A201A3"
+			title: "Iron Furnace"
+			x: 5.081d
+			y: 6.55d
+			description: [
+				"Faster again."
+			]
+			dependencies: [
+				"582764A3F367ED5F"
+			]
+			rewards: [
+				{
+					id: "47071B699B1C7FA4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7A12CE132B1C7F6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "140561884E82FBB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "654AA8C39CFB2575"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:iron_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "76EE5ACC72B6738F"
+			title: "Gold Furnace"
+			x: 1.894d
+			y: 6.55d
+			description: [
+				"Faster again, and shiny."
+			]
+			dependencies: [
+				"0F1A425009A201A3"
+			]
+			rewards: [
+				{
+					id: "39C398318D6B8F5C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "11C8B568A27B42BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "41B3ECAF06C2E8BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1A47E3FE823999F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:gold_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "5985EB3C086969E1"
+			title: "Diamond Furnace"
+			x: 1.894d
+			y: 8.8d
+			description: [
+				"You will not wait for iron again."
+			]
+			dependencies: [
+				"76EE5ACC72B6738F"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "09DDA9D4035F29CA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0CAE4D3D29178052"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "5AC6E2405000CE07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "000F9257C6AF8605"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47BFC197E6B2E7AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:diamond_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "186F4204D4E9E061"
+			title: "Netherite Furnace"
+			x: 5.081d
+			y: 8.8d
+			description: [
+				"It eats a stack while you say furnace."
+			]
+			dependencies: [
+				"5985EB3C086969E1"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "49D4CDD6D3D945B3"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "16632ED5D9686E78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+				{
+					id: "35F10C1D226FEBD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3D765A351E643112"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "044A641DAB8B4C53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:netherite_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "26C779E11F1A50A6"
+			title: "Blasting Augment"
+			x: 9.225d
+			y: 4.3d
+			description: [
+				"The furnace becomes a blast furnace, and keeps its speed."
+			]
+			rewards: [
+				{
+					id: "0CC883324A2ACB3A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "327E6319AC7E7BBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "75B1CA6B74CBB07B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6721E61C259A34EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:augment_blasting"
+					}
+				}
+			]
+		}
+		{
+			id: "6A26BC9C5CC44F16"
+			title: "Smoking Augment"
+			x: 13.05d
+			y: 4.3d
+			description: [
+				"The same for food."
+			]
+			rewards: [
+				{
+					id: "194BA3F30311DD02"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "326C9F0505B84074"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "57A9A3E751D96C08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "15F7A6BC575EAA04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:augment_smoking"
+					}
+				}
+			]
+		}
+		{
+			id: "1CBBE86E9E022D70"
+			title: "Fuel Augment"
+			x: 9.225d
+			y: 6.55d
+			description: [
+				"Slower, but the coal lasts longer."
+			]
+			rewards: [
+				{
+					id: "08DC8088D9207CE0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4A77839C9BC031D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+				}
+				{
+					id: "54264BA057246063"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "243F9321770E3BAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:augment_fuel"
+					}
+				}
+			]
+		}
+		{
+			id: "7C7C0FF0DF33A257"
+			title: "Speed Augment"
+			x: 13.05d
+			y: 6.55d
+			description: [
+				"Faster, but the coal does not last."
+			]
+			rewards: [
+				{
+					id: "7958AA90C422046B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "582F255AAB2638A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sugar"
+					}
+					count: 16
+				}
+				{
+					id: "6913090CAEB1EF0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0789AB56F5769157"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:augment_speed"
+					}
+				}
+			]
+		}
+		{
+			id: "0B9FA8DC8632B916"
+			title: "A Furnace That Makes Power"
+			x: 11.137d
+			y: 8.8d
+			description: [
+				"The Generator Augment turns fuel into electricity. A very easy first generator."
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "5F1CBA75D92D978B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "41F384FA9065DF45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 2
+				}
+				{
+					id: "5D87C7167D9D573B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5D1A84DD4D58DDF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:augment_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "08DE9D26BF46E137"
+			title: "A Bucket of Lava"
+			x: 16.875d
+			y: 4.3d
+			description: [
+				"It burns for a hundred items. You get the bucket back."
+			]
+			rewards: [
+				{
+					id: "0D322C6AA496D7B4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "28BB8EF619C067C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "15E1FDFF81056443"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3FE8176E9674984B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lava_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "181843F1C7F49A8C"
+			title: "Coal Blocks"
+			x: 19.425d
+			y: 4.3d
+			description: [
+				"Nine coal, but it burns as long as ten."
+			]
+			rewards: [
+				{
+					id: "618075922E9C846F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "66162FDE2FE16DD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "36170AD78B868430"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "43DE0720EBD09B3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "738DFBC7F26AE97D"
+			title: "Charcoal"
+			x: 16.875d
+			y: 6.55d
+			description: [
+				"Trees never run out."
+			]
+			rewards: [
+				{
+					id: "78BC629A2A09E579"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "347C929433D90854"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_sapling"
+					}
+					count: 4
+				}
+				{
+					id: "567EABBECB31906E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3E5CB5C338656F92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:charcoal"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "304D196D28ED1DB7"
+			title: "Blaze Rods"
+			x: 19.425d
+			y: 6.55d
+			description: [
+				"Twelve items for each rod. A blaze farm runs a kitchen."
+			]
+			rewards: [
+				{
+					id: "40E38607B161B0A6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7C8E99082F92AB23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 4
+				}
+				{
+					id: "3765322548F2B346"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5BB4FC9F471267F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4E4247A1B75FD69A"
+			title: "Crush It First"
+			x: 2.212d
+			y: 12.05d
+			description: [
+				"Ore, then dust, then metal. Dust gives more. That is the whole secret of the next ten chapters."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "gtceu:iron_dust"
+			}
+			rewards: [
+				{
+					id: "3E265B52C1E1CD57"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7D03771E879F96F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flint"
+					}
+					count: 8
+				}
+				{
+					id: "6FBF737FBE48EA33"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "195E6FEC2919CC2B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0360312A9C7CB98B"
+			title: "By Hand"
+			x: 6.037d
+			y: 12.05d
+			description: [
+				"A GregTech hammer crushes raw ore in the crafting grid."
+			]
+			dependencies: [
+				"4E4247A1B75FD69A"
+			]
+			rewards: [
+				{
+					id: "75ACB7A85578B1AD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "770DD6BCAE03F38B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_file"
+					}
+				}
+				{
+					id: "76A715FA6D2BF0D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "36F0AFCE06280306"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_hammer"
+					}
+				}
+			]
+		}
+		{
+			id: "02B8A01D084EAF24"
+			title: "By Machine"
+			x: 9.862d
+			y: 12.05d
+			description: [
+				"Mekanism's Enrichment Chamber makes two dusts from one ore."
+			]
+			dependencies: [
+				"0360312A9C7CB98B"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "3058ECD918FBC161"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "62B7B28CBC16D4C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+				}
+				{
+					id: "4ADAC30D8058F975"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "08D156A411614805"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:enrichment_chamber"
+					}
+				}
+			]
+		}
+		{
+			id: "52699129C91EF0F2"
+			title: "Your First Alloy"
+			x: 7.95d
+			y: 14.3d
+			description: [
+				"Three copper and one tin. Bronze starts GregTech."
+			]
+			dependencies: [
+				"02B8A01D084EAF24"
+			]
+			rewards: [
+				{
+					id: "3756E16115D33A6B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "686E0E2ED7E5A42B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tin_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "1EAA2364BB295C8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6E4243B23FAA910D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:bronze_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1D6D1A36C660E485"
+			title: "Your First Steel"
+			x: 4.125d
+			y: 14.3d
+			description: [
+				"Iron that went through more than you did."
+			]
+			dependencies: [
+				"52699129C91EF0F2"
+			]
+			rewards: [
+				{
+					id: "65D487672EE93EFE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6E18D42BBB08DAAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+				}
+				{
+					id: "67455261186F3621"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "13C9060F5E27F782"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "633A103C2218633C"
+			title: "Iron Bars"
+			x: 14.325d
+			y: 12.05d
+			description: [
+				"Six iron, sixteen bars. Good windows for bad neighborhoods."
+			]
+			rewards: [
+				{
+					id: "4203EB97B2C08151"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "19BA2A2F9BC974BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "46A984F71FA6AA25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E5307E3E21EB223"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_bars"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "20B88BA8C5013001"
+			title: "An Anvil"
+			x: 18.15d
+			y: 12.05d
+			description: [
+				"Thirty-one iron, and it is worth it: repair, name, combine. It also falls on things."
+			]
+			rewards: [
+				{
+					id: "74178B41F32AE4B1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1799148F0CD7A342"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+				}
+				{
+					id: "52CA7094F43AACA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "67C610AD778BBC4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:anvil"
+					}
+				}
+			]
+		}
+		{
+			id: "2EA6CF9E6C872B39"
+			title: "Netherite"
+			x: 14.325d
+			y: 14.3d
+			description: [
+				"Four scrap, four gold. Then a smithing table and a template."
+			]
+			rewards: [
+				{
+					id: "72070A4EB9E85586"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4D86E9AF3962CB94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "7BA764D174C5E8D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6DE8BD587784D256"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4D133267C207474A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "77CFD4FF06BA06F8"
+			title: "A Wall of Iron"
+			x: 18.15d
+			y: 14.3d
+			description: [
+				"Sixteen blocks of iron. Take a picture."
+			]
+			rewards: [
+				{
+					id: "73EB800F331E5578"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1E36735D426D39FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 4
+				}
+				{
+					id: "03E2D4A237B4D2CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2B6FB5391EF23F21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "642DE5CBD670C1C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 16L
+				}
+			]
+		}
+	]
+	title: "Hot Stuff"
+}

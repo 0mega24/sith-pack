@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 2.95d
+			y: 3.3d
 			width: 24.5d
-			height: 6.883d
+			height: 7.7d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/mu_3.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "6DFD8D834B149EC8"
 			title: "Past The Redline"
-			x: 2.265d
-			y: 4.75d
+			x: 1.787d
+			y: 4.3d
 			description: [
 				"Infuse atomic alloy with uranium for hypercharged alloy. Evolved Mekanism starts here, because \"Ultimate\" was apparently a suggestion."
 			]
@@ -44,15 +44,6 @@
 						id: "evolvedmekanism:overclocked_tier_installer"
 					}
 					count: 2
-				}
-				{
-					id: "3756CF76D0B93CF5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "455B2F25B5B12420"
@@ -97,8 +88,8 @@
 		{
 			id: "0AF9F1024C4433BC"
 			title: "Quantum Leap"
-			x: 4.865d
-			y: 4.75d
+			x: 4.762d
+			y: 4.3d
 			description: [
 				"Make subatomic alloy in the Antiprotonic Nucleosynthesizer. It costs antimatter, so check your wallet."
 			]
@@ -121,15 +112,6 @@
 					count: 4
 				}
 				{
-					id: "6D96EFB5682D5555"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
-				}
-				{
 					id: "3ADA0761DB86611E"
 					type: "item"
 					item: {
@@ -145,7 +127,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -171,8 +153,8 @@
 		{
 			id: "3846383AC4A81C65"
 			title: "Multiversal Pass"
-			x: 7.465d
-			y: 4.75d
+			x: 7.737d
+			y: 4.3d
 			description: [
 				"Singular alloy needs Better Gold from the APT. Exoversal alloy then needs Plaslitherite from the Chemixer."
 			]
@@ -180,7 +162,7 @@
 				"0AF9F1024C4433BC"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "087680D2BC9AF9EA"
@@ -193,31 +175,22 @@
 					table_id: 1135025482972856958L
 				}
 				{
-					id: "4ABFC6D50F87402D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 25
-				}
-				{
-					id: "18FF24D7A1901CED"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
 					id: "787F5E1539217D41"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "0533D8DE93D15702"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
@@ -243,13 +216,13 @@
 		{
 			id: "673AC67D569817B6"
 			title: "Naquadah Day"
-			x: 11.751d
-			y: 4.75d
+			x: 10.659d
+			y: 4.3d
 			description: [
 				"Mine naquadah deep in the Overworld, or in the End where it is more common. It fuels the top reactor."
 			]
 			shape: "octagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "06F756A0A97DDD80"
@@ -266,31 +239,22 @@
 					count: 16
 				}
 				{
-					id: "3660AA54DD77B3A0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 25
-				}
-				{
-					id: "0C4470678AA89F6F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
 					id: "0B0EE16ECD4E57AC"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "547DD52799E9D4FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
@@ -319,8 +283,8 @@
 		{
 			id: "25008D3EBB792659"
 			title: "Absolutely Radiant"
-			x: 14.294d
-			y: 4.75d
+			x: 13.528d
+			y: 4.3d
 			description: [
 				"Compress glowstone with uranium oxide, enrich it, and infuse atomic alloy. Mekanism Extras starts here, for people who found enough insufficient."
 			]
@@ -341,15 +305,6 @@
 						id: "mekanism_extras:absolute_tier_installer"
 					}
 					count: 2
-				}
-				{
-					id: "5CD9BAF46B5CC2EE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "64E6026237F2F277"
@@ -394,8 +349,8 @@
 		{
 			id: "4025BB5232EE2F0E"
 			title: "Supreme Heat"
-			x: 16.836d
-			y: 4.75d
+			x: 16.397d
+			y: 4.3d
 			description: [
 				"React a netherite ingot with lava and superheated sodium for molten thermonuclear gas. Then react that gas with lava and enriched radiance, and infuse radiance alloy with the result."
 			]
@@ -418,22 +373,13 @@
 					count: 16
 				}
 				{
-					id: "33297C84ED81B74A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "05C801D623C4AF6E"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "48B960D4057B6B58"
@@ -442,7 +388,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -469,8 +415,8 @@
 		{
 			id: "13A283F37EE7DDC4"
 			title: "To Infinity"
-			x: 19.379d
-			y: 4.75d
+			x: 19.266d
+			y: 4.3d
 			description: [
 				"Shining and spectrum alloy cost antimatter. Craft cosmic circuits first, then infinite ones."
 			]
@@ -478,7 +424,7 @@
 				"4025BB5232EE2F0E"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "25963913A24482CA"
@@ -491,31 +437,22 @@
 					table_id: 5249307569145263411L
 				}
 				{
-					id: "0E6312E9D6064369"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 25
-				}
-				{
-					id: "4F3E7CB62AA51004"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
 					id: "3E0A28B6E1935638"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 3
+				}
+				{
+					id: "1E5E670FCEE95A07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [

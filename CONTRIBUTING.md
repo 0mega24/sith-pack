@@ -63,5 +63,6 @@ One Gradle build, JDK 17. The second task starts a Forge server and plays throug
 ```sh
 cd mods
 ./gradlew build
+rm -rf companion/run/world companion/run/config/ftbquests     # quests of the last run count as done
 ./gradlew :companion:runGameTestServer
 ```

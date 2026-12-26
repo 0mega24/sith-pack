@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 3.75d
+			y: 6.05d
 			width: 24.5d
-			height: 8.75d
+			height: 14.117d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/nu_3.png"
 			order: -1
@@ -25,8 +25,8 @@
 		{
 			id: "70441241BB3D8D47"
 			title: "Elf Express"
-			x: 1.356d
-			y: 4.75d
+			x: 2.85d
+			y: 4.3d
 			description: [
 				"Build the livingwood gateway with two Natura Pylons, each above a mana pool. Check the Lexica for the shape, then wand the core."
 			]
@@ -87,8 +87,8 @@
 		{
 			id: "74F9066624B8B01E"
 			title: "Fair Trade"
-			x: 3.367d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"Trade two manasteel ingots through the portal for one elementium ingot. The elves call this a bargain."
 			]
@@ -144,8 +144,8 @@
 		{
 			id: "72E74EA81C9C639F"
 			title: "Fairy Currency"
-			x: 5.378d
-			y: 4.75d
+			x: 10.5d
+			y: 4.3d
 			description: [
 				"Trade mana pearls through the portal for pixie dust. No pixies were consulted."
 			]
@@ -192,8 +192,8 @@
 		{
 			id: "6B73D8E8A8D52F5B"
 			title: "Dragon Free"
-			x: 5.378d
-			y: 6.35d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"Trade mana diamonds through the portal for dragonstone. Disappointingly, no dragon is involved."
 			]
@@ -240,8 +240,8 @@
 		{
 			id: "3DBEF02FEC46877E"
 			title: "Dream Big"
-			x: 3.367d
-			y: 6.35d
+			x: 18.15d
+			y: 4.3d
 			description: [
 				"Trade livingwood through the portal for dreamwood. The elven spreader is made from it."
 			]
@@ -297,8 +297,8 @@
 		{
 			id: "22EDAB686172ECF8"
 			title: "Pylon the Pressure"
-			x: 8.579d
-			y: 4.75d
+			x: 2.213d
+			y: 7.55d
 			description: [
 				"Place four Gaia Pylons around an active beacon to build the ritual of Gaia. It looks festive until something shows up."
 			]
@@ -359,8 +359,8 @@
 		{
 			id: "6258E51AEB0BED3F"
 			title: "Mother of Battles"
-			x: 10.771d
-			y: 4.75d
+			x: 6.037d
+			y: 7.55d
 			description: [
 				"Sneak right-click the beacon with a terrasteel ingot to start the boss fight. Bring elementium armor, because the beacon effect is disabled."
 			]
@@ -368,7 +368,7 @@
 				"22EDAB686172ECF8"
 			]
 			shape: "octagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "3B771744AC394866"
@@ -379,15 +379,6 @@
 					id: "4268EFCA89693BCB"
 					type: "choice"
 					table_id: 8317218758010181063L
-				}
-				{
-					id: "6866BA3B0F3E674B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
 				}
 				{
 					id: "4F9170A50E2B7C68"
@@ -405,7 +396,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -425,8 +416,8 @@
 		{
 			id: "5E6646DDD27AAF80"
 			title: "Bottled Goddess"
-			x: 10.771d
-			y: 6.35d
+			x: 6.037d
+			y: 9.8d
 			description: [
 				"Craft four Gaia Spirits around a terrasteel ingot. She is not getting those back."
 			]
@@ -434,7 +425,7 @@
 				"6258E51AEB0BED3F"
 			]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "70D9315E9C933C60"
@@ -449,15 +440,6 @@
 						id: "botania:terrasteel_ingot"
 					}
 					count: 2
-				}
-				{
-					id: "4788EC087CF40276"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "5A684C4D545EBAFA"
@@ -492,8 +474,8 @@
 		{
 			id: "5E5AC6493D3C198F"
 			title: "Fly Royal"
-			x: 8.579d
-			y: 6.35d
+			x: 2.213d
+			y: 9.8d
 			description: [
 				"The Flügel Tiara gives flight that runs on mana and is made with Gaia Spirits, feathers and ender air bottles. It overloads after about thirty seconds nonstop, so land first."
 			]
@@ -501,7 +483,7 @@
 				"5E6646DDD27AAF80"
 			]
 			shape: "heart"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "5EF86FCDC58F75EC"
@@ -515,15 +497,6 @@
 						Count: 1b
 						id: "botania:mana_tablet"
 					}
-				}
-				{
-					id: "6C08C395EB4D51AB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "0D05097FD23E876D"
@@ -558,8 +531,8 @@
 		{
 			id: "40E25371D68F9A5C"
 			title: "Viking Credentials"
-			x: 13.927d
-			y: 4.75d
+			x: 9.544d
+			y: 7.55d
 			description: [
 				"The Rune of Asgard is a tier 4 rune of the nine worlds. It needs netherite and the Rod of the Bifrost."
 			]
@@ -611,8 +584,8 @@
 		{
 			id: "62F92E77EA89DE31"
 			title: "Super Plate"
-			x: 15.848d
-			y: 4.75d
+			x: 12.731d
+			y: 7.55d
 			description: [
 				"The Mana Infuser is the upgraded plate and needs its own platform. Check the Lexica before you start stacking blocks."
 			]
@@ -667,8 +640,8 @@
 		{
 			id: "2FC63A192CDDA2C9"
 			title: "Elf Metal"
-			x: 17.769d
-			y: 4.75d
+			x: 15.919d
+			y: 7.55d
 			description: [
 				"Infuse elementium, dragonstone and pixie dust with a huge amount of mana. Your pools will notice."
 			]
@@ -676,7 +649,7 @@
 				"62F92E77EA89DE31"
 			]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1776FE913797812D"
@@ -687,15 +660,6 @@
 					id: "2063839EDCA05F5C"
 					type: "choice"
 					table_id: 3053806398455524751L
-				}
-				{
-					id: "0F487FDDD45F8AE8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "5D941816EA40DC9D"
@@ -730,8 +694,8 @@
 		{
 			id: "2B2C99868BF25876"
 			title: "Goddess Alloy"
-			x: 19.69d
-			y: 4.75d
+			x: 19.106d
+			y: 7.55d
 			description: [
 				"Infuse dragonstone, pixie dust and a Gaia Spirit Ingot to make Gaiasteel from Botanic Additions."
 			]
@@ -755,22 +719,13 @@
 					count: 4
 				}
 				{
-					id: "1664C38A81A4518D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 12
-				}
-				{
 					id: "194480BEFA3D0476"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "7436649C40A237F1"
@@ -779,7 +734,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -796,8 +751,8 @@
 		{
 			id: "52323908CA63EC34"
 			title: "Drink and Know"
-			x: 19.69d
-			y: 6.35d
+			x: 19.106d
+			y: 9.8d
 			description: [
 				"Fill the Gjallarhorn at a Branch of Yggdrasil and drink it to understand rune rituals. Study has never been this easy."
 			]
@@ -849,8 +804,8 @@
 		{
 			id: "659021F71A778E8B"
 			title: "Mead Me There"
-			x: 17.769d
-			y: 6.35d
+			x: 15.919d
+			y: 9.8d
 			description: [
 				"A rune ritual makes Kvasir's blood and costs a wandering trader. Mix the blood with honey, and try not to think about it."
 			]
@@ -871,15 +826,6 @@
 						id: "minecraft:honey_bottle"
 					}
 					count: 4
-				}
-				{
-					id: "595492D79C91AF7A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 10
 				}
 				{
 					id: "4C76800117DBC4FF"
@@ -914,8 +860,8 @@
 		{
 			id: "7F7D319BB9AFB0E0"
 			title: "Elf Visit"
-			x: 15.848d
-			y: 6.35d
+			x: 12.731d
+			y: 9.8d
 			description: [
 				"Drink the mead, then step into your Elven Gateway. Watch for witches and illusioners after dark."
 			]
@@ -923,7 +869,7 @@
 				"659021F71A778E8B"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "6CA36428D28258E2"
@@ -934,15 +880,6 @@
 					id: "7BC81DD67C9C61E2"
 					type: "choice"
 					table_id: 3053806398455524751L
-				}
-				{
-					id: "2940262C0E81509F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
 				}
 				{
 					id: "390C17FF9A1C5DB0"
@@ -960,7 +897,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -974,8 +911,8 @@
 		{
 			id: "2E69CE6B2A765C30"
 			title: "Elvish House Call"
-			x: 13.927d
-			y: 6.35d
+			x: 9.544d
+			y: 9.8d
 			description: [
 				"Find a house of the elves in Alfheim. Wipe your boots."
 			]

@@ -1,0 +1,1021 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "market_5"
+	group: "3663FEC8F877E8AA"
+	icon: {
+		Count: 1b
+		id: "kubejs:infinity_coin"
+	}
+	id: "64F65DA64D067C58"
+	images: [
+		{
+			x: 10.5d
+			y: 7.175d
+			width: 24.5d
+			height: 16.742d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/market_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3B1BD2DA3B7FC1D3"
+			title: "Bronze Box"
+			x: 2.0d
+			y: 4.3d
+			description: [
+				"Something small. Sometimes something not so small."
+			]
+			icon: {
+				Count: 1b
+				id: "kubejs:bronze_coin"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "4B7958E09E2D31D5"
+					type: "random"
+					table_id: 2885463351128924101L
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2C14B3A42F91A214"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "3D77562DFDFDB7EE"
+			title: "Silver Box"
+			x: 5.4d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "kubejs:silver_coin"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0D2411091A3120EE"
+					type: "random"
+					table_id: 5036821313042964922L
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2A73792AF2411EFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7BFB58AC75A907AF"
+			title: "Gold Box"
+			x: 8.8d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "kubejs:gold_coin"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "6232C5CDAF9951DD"
+					type: "random"
+					table_id: 8583628274863656967L
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2C360EA866A07DF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "65783121DD6C47C5"
+			title: "Platinum Box"
+			x: 2.0d
+			y: 6.55d
+			icon: {
+				Count: 1b
+				id: "kubejs:platinum_coin"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "55A0D8E03E63E08D"
+					type: "random"
+					table_id: 6140946630727503168L
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1E09FDAE2624A802"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "3F9341AA974E409F"
+			title: "Kyber Box"
+			x: 5.4d
+			y: 6.55d
+			icon: {
+				Count: 1b
+				id: "kubejs:kyber_coin"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "3760104C86E20299"
+					type: "random"
+					table_id: 7696287718052936265L
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5773F0064E26FCD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "1C5BCE22C23DAEC8"
+			title: "Infinity Box"
+			x: 8.8d
+			y: 6.55d
+			description: [
+				"Everything in here is worth it. Probably."
+			]
+			icon: {
+				Count: 1b
+				id: "kubejs:infinity_coin"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "5281C0F84E587626"
+					type: "random"
+					table_id: 7599396769355380556L
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "45BE6D08C9F87F11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:infinity_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "24EDF6F1180DE020"
+			title: "Second Chance"
+			x: 12.2d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:totem_of_undying"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "65343D9D57C71EF6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "7CE60332D7F0E53F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "01B5B3A9852B0FC6"
+			title: "Notch Apple"
+			x: 15.6d
+			y: 4.3d
+			description: [
+				"The legendary snack. Eat it before the boss, not after."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:enchanted_golden_apple"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "312E64705792E3EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_golden_apple"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "343AB8CB5FCC8BDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "5D2415B358814482"
+			title: "Eternal Steak"
+			x: 19.0d
+			y: 4.3d
+			description: [
+				"Food that never runs out. Never cook again."
+			]
+			icon: {
+				Count: 1b
+				id: "artifacts:eternal_steak"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "2890E6B1C8401C6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:eternal_steak"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2969E0E0D03A131C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "575A03D54120E8D6"
+			title: "Crystal Heart"
+			x: 12.2d
+			y: 6.55d
+			description: [
+				"More hearts, as long as you wear it."
+			]
+			icon: {
+				Count: 1b
+				id: "artifacts:crystal_heart"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1B216A1B9D8FDFF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:crystal_heart"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "311A10598FE0FBCB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7773C54BE0EDA58B"
+			title: "Cloud in a Bottle"
+			x: 15.6d
+			y: 6.55d
+			description: [
+				"Jump again in the air."
+			]
+			icon: {
+				Count: 1b
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "66811432EB5A46E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:cloud_in_a_bottle"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "66433EDD062B89D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "496069261342BF5F"
+			title: "Spare Wings"
+			x: 19.0d
+			y: 6.55d
+			dependencies: [
+				"00E6632B2BB60B9F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "minecraft:elytra"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "26C3CA5CA32EF04D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:elytra"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "61E70A156C23AEB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2FD557822B10DFB5"
+			title: "Nether Star"
+			x: 1.575d
+			y: 9.8d
+			description: [
+				"A Wither's worth of loot, without the Wither."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:nether_star"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "4CC009B4923F3648"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "3E31FE420B4AC1FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "5AF6CE7DF79B9E1F"
+			title: "Netherite"
+			x: 4.125d
+			y: 9.8d
+			dependencies: [
+				"60B109467167A853"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "minecraft:netherite_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "377D9A76D966E351"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_ingot"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "104E3BFB395D040D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "3BC5572CBA65DEB7"
+			title: "Shulker Boxes"
+			x: 6.675d
+			y: 9.8d
+			dependencies: [
+				"67394ED0B4A8B034"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "minecraft:shulker_box"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "71E9CA0E8221A160"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shulker_box"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "172C247843689F1C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "38EE25436452FA7E"
+			title: "Gaia Spirits"
+			x: 9.225d
+			y: 9.8d
+			dependencies: [
+				"5E6646DDD27AAF80"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "botania:life_essence"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "1261935CFE1D7094"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "28D7B255FB1F70E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "5A556A0CC18C5978"
+			title: "Warden Tendril"
+			x: 2.85d
+			y: 12.05d
+			dependencies: [
+				"706FD312DAE9855F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "apotheosis:warden_tendril"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "5DF15513779A6BDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:warden_tendril"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "56F4F77B23C386F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "37C5CC57BAAF5DA1"
+			title: "Draconium"
+			x: 5.4d
+			y: 12.05d
+			dependencies: [
+				"6057747A9519B2E7"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "draconicevolution:draconium_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "5F6F1597B2453818"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "3B810DDF4091E06B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 5L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "6B8E54C9D17C7795"
+			title: "Mythic Material"
+			x: 7.95d
+			y: 12.05d
+			dependencies: [
+				"579403F246135BB8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "apotheosis:mythic_material"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "5837AE45AC4C8D98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:mythic_material"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5F8B7F635F2FE91A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "3BC5F5759918EAF3"
+			title: "Awakened Draconium"
+			x: 11.775d
+			y: 9.8d
+			dependencies: [
+				"1C64A7A891B31315"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "draconicevolution:awakened_draconium_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "7D13BE46865E711F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:awakened_draconium_ingot"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "7F2B3CA931817564"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 5L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7B8353C043F87D0D"
+			title: "Antimatter"
+			x: 14.325d
+			y: 9.8d
+			dependencies: [
+				"60B51509739ED3C8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "mekanism:pellet_antimatter"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "432D3468F1FAE1AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_antimatter"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "3D32592BDFC21E17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 8L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "27023382F5A30914"
+			title: "Nitro Crystals"
+			x: 16.875d
+			y: 9.8d
+			dependencies: [
+				"6D7DC467173780BC"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "powah:crystal_nitro"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "41385C19431877C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_nitro"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6800F45269B7AB79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2850DB54DE719754"
+			title: "Chaos Shard"
+			x: 19.425d
+			y: 9.8d
+			dependencies: [
+				"28E99F81B0474D25"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "draconicevolution:chaos_shard"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "405DBB89FB0A53A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:chaos_shard"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2229A82286C61ED4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "5583C04A210CEEA9"
+			title: "Neutronium"
+			x: 13.05d
+			y: 12.05d
+			dependencies: [
+				"0411EED8BCDA63E3"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "avaritia:neutron_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "5570063F4A5F1470"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_ingot"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6497D3FBC865BA90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "369E1485A46C1B19"
+			title: "Infinity Catalyst"
+			x: 15.6d
+			y: 12.05d
+			dependencies: [
+				"0743A9FB5932FE3B"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "avaritia:infinity_catalyst"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "283CDAD5A18E0BB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_catalyst"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "02E1B2381CE14BB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:infinity_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "5D1F35E427B6D57F"
+			title: "Infinity Ingot"
+			x: 18.15d
+			y: 12.05d
+			description: [
+				"You could make one. But you could also not."
+			]
+			dependencies: [
+				"7D22DB6D2436C92B"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "avaritia:infinity_ingot"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "58B132EA1A64EE71"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_ingot"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "03946E8A165BF50B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:infinity_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+	]
+	title: "The Back Room"
+}

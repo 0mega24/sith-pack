@@ -5,15 +5,15 @@
 	group: "143D94E2481055C2"
 	icon: {
 		Count: 1b
-		id: "minecraft:anvil"
+		id: "minecraft:raw_iron"
 	}
 	id: "1A98D8AD4B602FD1"
 	images: [
 		{
 			x: 10.5d
-			y: 3.75d
+			y: 7.175d
 			width: 24.5d
-			height: 8.75d
+			height: 16.742d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/delta_2.png"
 			order: -1
@@ -23,210 +23,21 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "76A2592C07AD11D1"
-			title: "One Big Bang"
+			id: "7D79DD43627C2CCD"
+			title: "Iron"
 			x: 2.0d
-			y: 4.75d
+			y: 4.3d
 			description: [
-				"Drop an iron block and a coal block, light TNT next to them and stand back. Twelve steel."
-			]
-			shape: "gear"
-			size: 1.5d
-			icon: {
-				Count: 1b
-				id: "minecraft:tnt"
-			}
-			rewards: [
-				{
-					id: "0B86BE25E65CB989"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "07CB81A159364A0D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:tnt"
-					}
-					count: 4
-				}
-				{
-					id: "71DCCD2B25FF6478"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "713514F67CBEE1F3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:steel_ingot"
-					}
-					count: 12L
-				}
-			]
-		}
-		{
-			id: "112257654B3704BE"
-			title: "Too Hot for a Furnace"
-			x: 4.6d
-			y: 4.75d
-			description: [
-				"Sandstone and coal under TNT. Sixteen glass."
+				"Orange dots. Tools, buckets, machines, everything."
 			]
 			rewards: [
 				{
-					id: "100DC13497C385D6"
+					id: "0692CE81E0FC437A"
 					type: "xp_levels"
 					xp_levels: 1
 				}
 				{
-					id: "63ECD8A8AB57A32F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:tnt"
-					}
-					count: 2
-				}
-				{
-					id: "646FBC4C490B58A3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "137B80FE28D7F736"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:glass"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "422414AB493BA167"
-			title: "TNT From TNT"
-			x: 2.0d
-			y: 6.35d
-			description: [
-				"One TNT and one gunpowder in a blast give four TNT. It is official now."
-			]
-			rewards: [
-				{
-					id: "395BF1E56F49B711"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "3319646D9475BD5D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:gunpowder"
-					}
-					count: 16
-				}
-				{
-					id: "6BF5C3BB62219959"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "624EEC7E51FF0274"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:tnt"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "6D15390AA28FA462"
-			title: "The Honest Duplicator"
-			x: 4.6d
-			y: 6.35d
-			description: [
-				"TNT and power in, more TNT out. No glitch, no shame."
-			]
-			rewards: [
-				{
-					id: "4C7CC4CCC5B31461"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "099B5FD42DAEC450"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:tnt"
-					}
-					count: 8
-				}
-				{
-					id: "10761C7DA8494DBC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "000C27234986715F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sithcompanion:honest_duplicator"
-					}
-				}
-			]
-		}
-		{
-			id: "1EF6BA0D52E27C05"
-			title: "Falling Anvil"
-			x: 9.675d
-			y: 4.75d
-			description: [
-				"Drop an anvil on ingots and they become plates. Three blocks up is plenty."
-			]
-			icon: {
-				Count: 1b
-				id: "minecraft:anvil"
-			}
-			rewards: [
-				{
-					id: "27AFC5AC100002A2"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "31AD30C2417F157B"
+					id: "36A195DB95A1F5A6"
 					type: "item"
 					item: {
 						Count: 1b
@@ -235,7 +46,102 @@
 					count: 8
 				}
 				{
-					id: "4184F67F7A2BD7F8"
+					id: "07779C099BEF1E7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "38A18EDD4EE07D77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:raw_iron"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "0722F626D4636086"
+			title: "Copper"
+			x: 5.4d
+			y: 4.3d
+			description: [
+				"Orange and green. For wires, pipes and roofs that turn green."
+			]
+			dependencies: [
+				"7D79DD43627C2CCD"
+			]
+			rewards: [
+				{
+					id: "49CA3C8B5748CFA3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7E19F9A0393E9B18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lightning_rod"
+					}
+				}
+				{
+					id: "224EDC768BFC91A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5DDBACE6F109C4FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:raw_copper"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "5E52A3882602BD88"
+			title: "Gold"
+			x: 8.8d
+			y: 4.3d
+			description: [
+				"For apples, rails and circuits. Too soft for a pickaxe."
+			]
+			dependencies: [
+				"0722F626D4636086"
+			]
+			rewards: [
+				{
+					id: "37659B2955030203"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "08A0A3B2647DD96D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "1979932669C3A5A3"
 					type: "item"
 					item: {
 						Count: 1b
@@ -246,183 +152,592 @@
 			]
 			tasks: [
 				{
-					id: "2597691DB9937095"
+					id: "2D7AF18C08DF08A2"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:iron_plate"
+						id: "minecraft:raw_gold"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "087E596FE64F2ACC"
+			title: "Redstone"
+			x: 8.8d
+			y: 6.55d
+			description: [
+				"It glows when you touch it. It is the electricity of this world."
+			]
+			dependencies: [
+				"5E52A3882602BD88"
+			]
+			rewards: [
+				{
+					id: "107C0C39A9131C1E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1AC4353A36E4DDF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_lamp"
+					}
+					count: 2
+				}
+				{
+					id: "0F7B581A832FEC64"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0CB09CD3E3C6E97F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "4C733C60689F0E60"
+			title: "Lapis"
+			x: 5.4d
+			y: 6.55d
+			description: [
+				"Blue. The enchanting table eats three at a time."
+			]
+			dependencies: [
+				"087E596FE64F2ACC"
+			]
+			rewards: [
+				{
+					id: "651E2F2924CE5CAD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "191ED6EE175E4945"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 4
+				}
+				{
+					id: "7159A1607DC815F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "56361CF6F6AF902C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "3302379DA93ADFE9"
+			title: "Diamonds"
+			x: 2.0d
+			y: 6.55d
+			description: [
+				"Deep down, near lava. You remember the first one."
+			]
+			dependencies: [
+				"4C733C60689F0E60"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "007E1EE8692F17DA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6BC51127EA57A736"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "70D2E55E45F3265C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5061F6EF87EE4A99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "351B8DFE40989F16"
+			title: "Tin"
+			x: 12.2d
+			y: 4.3d
+			description: [
+				"From cassiterite, or as it is. Three copper and one tin make bronze."
+			]
+			rewards: [
+				{
+					id: "27EFBA3557619D16"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2244D886103E5682"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tin_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "1AED9C204CA8B322"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6A62BD59C3A412F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:raw_cassiterite"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "60AA772891B94E77"
+			title: "Lead"
+			x: 15.6d
+			y: 4.3d
+			description: [
+				"Heavy and soft. Good against radiation, bad for soup."
+			]
+			rewards: [
+				{
+					id: "31DBA1BFE6AD7814"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "499AC0526B9A7731"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lead_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "051031E5F0BB748F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5023248C65C22341"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:raw_lead"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "2F123438060009A4"
+			title: "Silver"
+			x: 19.0d
+			y: 4.3d
+			description: [
+				"Look where the lead is."
+			]
+			rewards: [
+				{
+					id: "5E403A95F9BBDEB1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "02AFD3554CD95D94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:silver_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "60CD8C39A00E543A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "142C8A4C51FC7133"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:raw_silver"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "2AA6D2BA5A789AC0"
+			title: "Nickel"
+			x: 12.2d
+			y: 6.55d
+			description: [
+				"For heating coils and strong steel."
+			]
+			rewards: [
+				{
+					id: "19402DCB898FE7A7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "354C2E9410DDD442"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:nickel_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "17BEA3DAB9350AA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2E75A55855AA4137"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:raw_nickel"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6F3E520B50D42F83"
+			title: "Osmium"
+			x: 15.6d
+			y: 6.55d
+			description: [
+				"Pale blue. Every Mekanism machine wants it."
+			]
+			rewards: [
+				{
+					id: "34E68D59BE85CE9D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "47AD201DAE065A92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_osmium"
+					}
+					count: 8
+				}
+				{
+					id: "5AF914DAAB05BEB2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "109F6A30068D2DBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:raw_osmium"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "744662ECB49D2E4F"
+			title: "Uranium"
+			x: 19.0d
+			y: 6.55d
+			description: [
+				"Green. Leave it in the chest for now."
+			]
+			rewards: [
+				{
+					id: "04578A76B92A0061"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "109852C541AE7596"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lead_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "47C5E9F22BB3016E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "03BBBEC1E92C99E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:raw_uranium"
 					}
 					count: 4L
 				}
 			]
 		}
 		{
-			id: "6620285AC1C878A0"
-			title: "Piston and Obsidian"
-			x: 9.675d
-			y: 6.35d
+			id: "6621F36BA713ABF5"
+			title: "Certus Quartz"
+			x: 2.0d
+			y: 9.8d
 			description: [
-				"A piston that pushes items against obsidian squeezes them together."
+				"White-blue crystals for storage networks."
 			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "minecraft:piston"
-			}
 			rewards: [
 				{
-					id: "75022BD73DEB4F83"
+					id: "2403C7230035E502"
 					type: "xp_levels"
-					xp_levels: 1
+					xp_levels: 2
 				}
 				{
-					id: "4470E5AFC552B59A"
+					id: "495731D95DC9A010"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:piston"
+						id: "ae2:sky_dust"
 					}
 					count: 2
 				}
 				{
-					id: "17939A79A7EE3436"
+					id: "4906E5ACC244F2D2"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "46260790108E0B90"
-					type: "checkmark"
+					id: "119CDF6E33461FF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:certus_quartz_crystal"
+					}
+					count: 8L
 				}
 			]
 		}
 		{
-			id: "5BD3B6243222B518"
-			title: "Leave It in the Pond"
-			x: 14.358d
-			y: 4.75d
+			id: "6D3BA215DF8466CB"
+			title: "Sulfur"
+			x: 5.4d
+			y: 9.8d
 			description: [
-				"Dirt and wheat seeds in water become grass. Gravel and bone meal become clay."
+				"Yellow. It burns, it smells, and gunpowder needs it."
 			]
-			icon: {
-				Count: 1b
-				id: "minecraft:water_bucket"
-			}
 			rewards: [
 				{
-					id: "5F600E39D080E45B"
+					id: "18510C9B4B544468"
 					type: "xp_levels"
-					xp_levels: 1
+					xp_levels: 2
 				}
 				{
-					id: "54B8569F21D02159"
+					id: "451A3AE0253A9BDA"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:clay_ball"
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "066007528D103364"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0A5313F37445A240"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:raw_sulfur"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "413E339032E0EAFF"
+			title: "Rock Salt"
+			x: 8.8d
+			y: 9.8d
+			description: [
+				"For chemistry, much later. Not for the kitchen."
+			]
+			rewards: [
+				{
+					id: "7AE26A34440A4554"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2107956885023D33"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:baked_potato"
+					}
+					count: 8
+				}
+				{
+					id: "2CE424C52715B872"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "71D234168AD32B4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:raw_rock_salt"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "609CB4AE2BE5EB8F"
+			title: "Apatite"
+			x: 2.0d
+			y: 12.05d
+			description: [
+				"Blue-green, and plants like it."
+			]
+			rewards: [
+				{
+					id: "37CB66B7F5DC81D9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6356DA8532BDE5C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
 					}
 					count: 32
 				}
 				{
-					id: "79CA9DDA4CE4ECE0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "6AF0128D9ADC1904"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:clay"
-					}
-				}
-			]
-		}
-		{
-			id: "5D03DF69B4C8E7A9"
-			title: "Bottle a Storm"
-			x: 16.875d
-			y: 4.75d
-			description: [
-				"Lightning hits a rod and mixes what lies below it."
-			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "minecraft:lightning_rod"
-			}
-			rewards: [
-				{
-					id: "1465DC7C29C877FD"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "76698868E71F3C45"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:lightning_rod"
-					}
-					count: 2
-				}
-				{
-					id: "36E3F1394E7BCCCC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "19E183B4EA15B30E"
-					type: "checkmark"
-				}
-			]
-		}
-		{
-			id: "1E9FA7944A11931A"
-			title: "Lost and Found"
-			x: 19.392d
-			y: 4.75d
-			description: [
-				"Some things that fall out of the world come back changed, at the nearest lodestone."
-			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "minecraft:lodestone"
-			}
-			rewards: [
-				{
-					id: "67157355ADE76EB7"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "45EFDAB72AA9838A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:lodestone"
-					}
-				}
-				{
-					id: "12F447A62F0F40A0"
+					id: "6955188CCE086BA8"
 					type: "item"
 					item: {
 						Count: 1b
@@ -433,125 +748,328 @@
 			]
 			tasks: [
 				{
-					id: "17DAEC38DC10A856"
-					type: "checkmark"
+					id: "0F311EA3A11ED2BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:raw_apatite"
+					}
+					count: 8L
 				}
 			]
 		}
 		{
-			id: "4A3EE8E1C34743EF"
-			title: "Feed It"
-			x: 14.358d
-			y: 6.35d
+			id: "7F5047E2B9A4A2B3"
+			title: "Draconium"
+			x: 5.4d
+			y: 12.05d
 			description: [
-				"Animals eat what you drop next to them. Some give something back."
+				"Purple, in the End and very deep. Keep every single piece."
 			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "minecraft:golden_carrot"
-			}
 			rewards: [
 				{
-					id: "3F0373EB35B85ADA"
+					id: "6659D0FC4C1750A0"
 					type: "xp_levels"
-					xp_levels: 1
+					xp_levels: 4
 				}
 				{
-					id: "0F393F0471041237"
+					id: "09FDF23054A59273"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:golden_carrot"
+						id: "minecraft:ender_pearl"
 					}
 					count: 4
 				}
 				{
-					id: "147D0BE02904BA74"
+					id: "01A7984EE9E29705"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 1
+					count: 4
 				}
 			]
 			tasks: [
 				{
-					id: "4AF4527B64A37FEA"
-					type: "checkmark"
+					id: "715CB0246E6A0FF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_dust"
+					}
+					count: 4L
 				}
 			]
 		}
 		{
-			id: "5B792B898D07CBC2"
-			title: "Dance for the Plants"
-			x: 16.875d
-			y: 6.35d
+			id: "13A909607903124B"
+			title: "Emeralds"
+			x: 8.8d
+			y: 12.05d
 			description: [
-				"Crouch five times near the items, or play a record. More dancers, more result."
+				"In mountains, one at a time. A villager is the faster way."
 			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "minecraft:jukebox"
-			}
 			rewards: [
 				{
-					id: "534F60229CD33CC9"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "3F2EE48218A1AC94"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:jukebox"
-					}
-				}
-				{
-					id: "776DA52F0CD43A04"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "47A70E6CFE1CF94F"
-					type: "checkmark"
-				}
-			]
-		}
-		{
-			id: "05CA7D06AF0C8E2A"
-			title: "Foreman's Tag"
-			x: 19.392d
-			y: 6.35d
-			description: [
-				"Proof of a proper hole in the ground. Keep it."
-			]
-			shape: "hexagon"
-			rewards: [
-				{
-					id: "3E2952252D34D0EB"
+					id: "538D39ED987E08FB"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "09607345919B7C6D"
+					id: "2E6D75828E056AB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4
+				}
+				{
+					id: "6C43C8DEBD6844B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1E6367B93F993A15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7C56C20107911FFD"
+			title: "Ask EMI"
+			x: 12.2d
+			y: 9.8d
+			description: [
+				"Search an ore and press U. It shows at which height the ore lives."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:spyglass"
+			}
+			rewards: [
+				{
+					id: "024BC0E1158B352F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "69AA621BDD8A910E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+				{
+					id: "51D7275BE070F66F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E615705FACF3B1D"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5350EC8677915501"
+			title: "Veins"
+			x: 15.6d
+			y: 9.8d
+			description: [
+				"GregTech ore comes in large veins, many kinds together. Found one? Mark it on the map with B."
+			]
+			dependencies: [
+				"7C56C20107911FFD"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "gtceu:raw_chalcopyrite"
+			}
+			rewards: [
+				{
+					id: "0CAC88B464A41DF4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7A439A5337D61390"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:map"
+					}
+				}
+				{
+					id: "55907A1DFE3BEA2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B6F0E27F7A33E93"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7D0845F5AA6DDEEB"
+			title: "The Prospector"
+			x: 19.0d
+			y: 9.8d
+			description: [
+				"Hold it and see what is in the ground near you."
+			]
+			dependencies: [
+				"5350EC8677915501"
+			]
+			rewards: [
+				{
+					id: "1B85681661964687"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "62D29AD960DEC295"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "49DBDC81579D02A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "196345E788765D76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:prospector"
+					}
+				}
+			]
+		}
+		{
+			id: "6A7F0D4533B2F8C0"
+			title: "A Picture of the Ground"
+			x: 19.0d
+			y: 12.05d
+			description: [
+				"This one shows a whole map of the ore below. It wants power."
+			]
+			dependencies: [
+				"7D0845F5AA6DDEEB"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "2ADD0110D3BE063D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "23D5783F63C0B026"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_lithium_battery"
+					}
+				}
+				{
+					id: "4B187A197B511905"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "408877E3EE4438E4"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4A545064C20DFAC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:prospector.lv"
+					}
+				}
+			]
+		}
+		{
+			id: "3735D961AEBA08BA"
+			title: "Nine in One"
+			x: 15.6d
+			y: 12.05d
+			description: [
+				"Nine raw ore in one block. Your bag says thanks."
+			]
+			dependencies: [
+				"6A7F0D4533B2F8C0"
+			]
+			rewards: [
+				{
+					id: "1C5D76943895B966"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 				{
-					id: "16AA3F2BD3426C86"
+					id: "040E6D6E4A174ABA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:raw_copper_block"
+					}
+				}
+				{
+					id: "310FD7B56EFEFC97"
 					type: "item"
 					item: {
 						Count: 1b
@@ -562,15 +1080,63 @@
 			]
 			tasks: [
 				{
-					id: "57AEBB1F1261A707"
+					id: "3278549AF5B54FD3"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:foreman_tag"
+						id: "minecraft:raw_iron_block"
+					}
+				}
+			]
+		}
+		{
+			id: "6EDEDA14868EB912"
+			title: "Fortune"
+			x: 12.2d
+			y: 12.05d
+			description: [
+				"An enchantment for the pickaxe: one ore, more metal."
+			]
+			dependencies: [
+				"3735D961AEBA08BA"
+			]
+			rewards: [
+				{
+					id: "2F1572F74A67B963"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0580E6C8BB85199B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 32
+				}
+				{
+					id: "4E0C4F9B3F1A72C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "21F118B3230C7C32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_book"
+						tag: {StoredEnchantments:[{id:"minecraft:fortune",lvl:1s}]}
 					}
 				}
 			]
 		}
 	]
-	title: "No Machine Needed"
+	title: "What Shines"
 }

@@ -16,18 +16,22 @@ def new(name, view="iso", scale=None):
 
 
 # ---- coins: a thick plate, a raised rim, a raised mark
-def coin(name, mat, mark):
+def coin(name, mat, mark, ink=None):
     m = new(name, "tilt", 1.0)
     m.disc(8, 8, 6, 7, 9, mat + "@-1")
     for x0, y0, x1, y1 in [(5, 13, 11, 14), (5, 2, 11, 3), (2, 5, 3, 11), (13, 5, 14, 11), (3, 11, 5, 13), (11, 11, 13, 13), (3, 3, 5, 5), (11, 3, 13, 5)]:
         m.box(x0, y0, 6.5, x1, y1, 9.5, mat + ":metal")
     for x0, y0, x1, y1 in mark:
-        m.box(x0, y0, 6, x1, y1, 7, mat + "@1:flat")
+        m.box(x0, y0, 6, x1, y1, 7, ink or mat + "@1:flat")
 
 
 coin("bronze_coin", "bronze", [(7, 5, 9, 11), (5, 7, 7, 9), (9, 7, 11, 9)])
 coin("silver_coin", "silver", [(7, 4.5, 9, 11.5), (5, 8, 7, 10), (9, 8, 11, 10), (5.5, 5, 7, 7), (9, 5, 10.5, 7)])
+# six tiers, each with its own mark: a dot, a star, a crown, a gem, a crystal, a loop that never ends
 coin("gold_coin", "gold", [(5, 5, 11, 7.5), (5, 7.5, 6.5, 10.5), (9.5, 7.5, 11, 10.5), (7.25, 7.5, 8.75, 11)])
+coin("platinum_coin", "glass", [(7, 4.5, 9, 6), (6, 6, 10, 7.5), (5, 7.5, 11, 9.5), (6, 9.5, 10, 11)])
+coin("kyber_coin", "crimson", [(7, 4, 9, 12), (5.5, 5.5, 7, 8.5), (9, 7, 10.5, 10)], "white:glass")
+coin("infinity_coin", "violet", [(4.5, 7, 6, 9), (6, 9, 7.25, 10), (6, 6, 7.25, 7), (7.25, 7, 8.75, 9), (8.75, 9, 10, 10), (8.75, 6, 10, 7), (10, 7, 11.5, 9)], "gold:metal")
 
 # ---- circuits: a board with pins, traces and a raised chip
 for name, board, chip, core, trace in [("acolyte_circuit", "green", "steel", "blue", "E"), ("adept_circuit", "purple", "steel", "orange", "P"), ("lord_circuit", "black", "gold", "red", "R")]:

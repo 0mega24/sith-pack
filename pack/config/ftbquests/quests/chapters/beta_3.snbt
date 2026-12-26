@@ -5,15 +5,15 @@
 	group: "7AB30ED7AD5F26E5"
 	icon: {
 		Count: 1b
-		id: "sithcompanion:party_cannon"
+		id: "storagedrawers:upgrade_template"
 	}
 	id: "22C77FE1C202EBA2"
 	images: [
 		{
 			x: 10.5d
-			y: 2.95d
+			y: 7.175d
 			width: 24.5d
-			height: 6.883d
+			height: 16.742d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/beta_3.png"
 			order: -1
@@ -23,76 +23,30 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "30EBB31F71FD172B"
-			title: "Experience Fountain"
-			x: 5.3d
-			y: 4.75d
+			id: "2EEDEEFCCFD5053D"
+			title: "One Drawer, One Thing"
+			x: 2.212d
+			y: 4.3d
 			description: [
-				"Drop loot in it and it becomes levels. Crouch and click to put your own levels in, safe from every fall."
-			]
-			shape: "hexagon"
-			size: 1.5d
-			rewards: [
-				{
-					id: "188B23E1B0DCEB11"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "1D9FF3C880C07D6D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:experience_bottle"
-					}
-					count: 8
-				}
-				{
-					id: "468DFE608A68FD82"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "4D5D276DFCBFE358"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sithcompanion:experience_fountain"
-					}
-				}
-			]
-		}
-		{
-			id: "4249B99F35B6BB53"
-			title: "Party Cannon"
-			x: 7.9d
-			y: 4.75d
-			description: [
-				"Fill it with eggs, snowballs or fireworks. It throws them across the garden."
+				"A drawer holds a lot of one item and shows it on the front. Right-click puts in, left-click takes out."
 			]
 			rewards: [
 				{
-					id: "45C2E010BD064592"
+					id: "29C869828C6E35E6"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "0431D3722D38A101"
+					id: "0AC9EDAC9DDA3726"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:firework_rocket"
+						id: "minecraft:oak_log"
 					}
 					count: 16
 				}
 				{
-					id: "4C4460F46F48E0DF"
+					id: "23DC1FC44361F7AC"
 					type: "item"
 					item: {
 						Count: 1b
@@ -103,40 +57,43 @@
 			]
 			tasks: [
 				{
-					id: "5A42E3F7EB1A5532"
+					id: "6317280753916286"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "sithcompanion:party_cannon"
+						id: "storagedrawers:oak_full_drawers_1"
 					}
 				}
 			]
 		}
 		{
-			id: "02B13D249EE763BA"
-			title: "Fortune Cookie"
-			x: 10.5d
-			y: 4.75d
+			id: "5F7AEDC6BFA1CCE6"
+			title: "Four Small Ones"
+			x: 6.037d
+			y: 4.3d
 			description: [
-				"One cookie, one very true sentence."
+				"The same block in four parts, for things you have less of."
+			]
+			dependencies: [
+				"2EEDEEFCCFD5053D"
 			]
 			rewards: [
 				{
-					id: "3131C93D16EC3CBC"
+					id: "0304A5BFEB04E398"
 					type: "xp_levels"
 					xp_levels: 1
 				}
 				{
-					id: "6DEAE0C07A7DDF13"
+					id: "2E558AA87F243949"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:cookie"
+						id: "minecraft:chest"
 					}
-					count: 8
+					count: 2
 				}
 				{
-					id: "72DA9470091FE49A"
+					id: "09A586F4EC32A65E"
 					type: "item"
 					item: {
 						Count: 1b
@@ -147,39 +104,203 @@
 			]
 			tasks: [
 				{
-					id: "7A7A64F8A2443477"
+					id: "352CDE7535D4DB70"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "sithcompanion:fortune_cookie"
+						id: "storagedrawers:oak_full_drawers_4"
 					}
 				}
 			]
 		}
 		{
-			id: "4BA2F38AEF97ACE6"
-			title: "Oops Button"
-			x: 13.1d
-			y: 4.75d
+			id: "05481DE89A94EBF1"
+			title: "Room for More"
+			x: 9.862d
+			y: 4.3d
 			description: [
-				"It undoes the last thing you broke or placed, for thirty seconds."
+				"Crouch and click a drawer with an upgrade. Copper first."
+			]
+			dependencies: [
+				"5F7AEDC6BFA1CCE6"
 			]
 			rewards: [
 				{
-					id: "7A1C9C1C38753509"
+					id: "188C3FD4EBCD445D"
 					type: "xp_levels"
-					xp_levels: 2
+					xp_levels: 1
 				}
 				{
-					id: "015E8E3DD0701197"
+					id: "7FD096333797FA5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "6AC605D449427492"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6AC03B3857BD9854"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:upgrade_template"
+					}
+				}
+				{
+					id: "2146580B46914300"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:copper_storage_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "094AFB203C6BA871"
+			title: "Lock It"
+			x: 9.862d
+			y: 6.55d
+			description: [
+				"With the key, an empty drawer remembers what belongs in it."
+			]
+			dependencies: [
+				"05481DE89A94EBF1"
+			]
+			rewards: [
+				{
+					id: "7A84DA1752DD3813"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "756A6BE242E267DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "20F77259CA16B6B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19CBB18C5696E460"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:drawer_key"
+					}
+				}
+			]
+		}
+		{
+			id: "116E069E373BA397"
+			title: "The Controller"
+			x: 6.037d
+			y: 6.55d
+			description: [
+				"Put it against a wall of drawers. Click it twice, and your whole bag sorts itself into them."
+			]
+			dependencies: [
+				"094AFB203C6BA871"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "5B74FC6726C815BC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "47C45F805E251B1C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:iron_storage_upgrade"
+					}
+					count: 2
+				}
+				{
+					id: "36F1FDB38A67C47D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0A61EB05C2063FAA"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5D4D3BC92CB430A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:controller"
+					}
+				}
+			]
+		}
+		{
+			id: "6D90300A2A57ADA8"
+			title: "Enough Cobblestone"
+			x: 2.212d
+			y: 6.55d
+			description: [
+				"A drawer with this upgrade throws away what does not fit. It never fills up, and it never stops a farm."
+			]
+			dependencies: [
+				"116E069E373BA397"
+			]
+			rewards: [
+				{
+					id: "5A0E49A3D5B055A9"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 				{
-					id: "0292072D0A5AFD65"
+					id: "71CA9FDDC1A70B0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 4
+				}
+				{
+					id: "73E1BD842BABF188"
 					type: "item"
 					item: {
 						Count: 1b
@@ -190,39 +311,87 @@
 			]
 			tasks: [
 				{
-					id: "3832E0AEB4E9471A"
+					id: "03C514F546EC1748"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "sithcompanion:oops_button"
+						id: "storagedrawers:void_upgrade"
 					}
 				}
 			]
 		}
 		{
-			id: "6FD7365367B39C4D"
-			title: "Front Door Key"
-			x: 15.7d
-			y: 4.75d
+			id: "4E0204BF85BB7913"
+			title: "Copper Chest"
+			x: 14.325d
+			y: 4.3d
 			description: [
-				"It opens nothing. It is proof that you live here, and one silly goal wants it."
+				"A chest with a metal edge and more room. An upgrade changes a chest without emptying it."
 			]
 			rewards: [
 				{
-					id: "4034EA89AA2219E9"
+					id: "3793FF3B93A36658"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2CD6BCE408C9B85D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "1A48637FEA4445DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B46BF799465C094"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironchest:copper_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "21C2BF5CB4806C66"
+			title: "Iron Chest"
+			x: 18.15d
+			y: 4.3d
+			description: [
+				"Double chest, single block."
+			]
+			dependencies: [
+				"4E0204BF85BB7913"
+			]
+			rewards: [
+				{
+					id: "430630B43E38842B"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "0EEAFB6650972380"
+					id: "210A1BEED8A1C5CC"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "minecraft:iron_ingot"
 					}
+					count: 8
 				}
 				{
-					id: "0223251EF961DB4D"
+					id: "20FF86057249D848"
 					type: "item"
 					item: {
 						Count: 1b
@@ -233,15 +402,807 @@
 			]
 			tasks: [
 				{
-					id: "113BB9F96A236DD2"
+					id: "5BE35C4969269B6E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:front_door_key"
+						id: "ironchest:iron_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "272180F97B736EC3"
+			title: "Gold Chest"
+			x: 18.15d
+			y: 6.55d
+			description: [
+				"More again. It also looks expensive, because it is."
+			]
+			dependencies: [
+				"21C2BF5CB4806C66"
+			]
+			rewards: [
+				{
+					id: "709C4ED5BFE2FF19"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "39DB281BD4647611"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "54EE5C982D23F79B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "02782048D020FDC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironchest:gold_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "49C41EF442A8FC7C"
+			title: "Diamond Chest"
+			x: 14.325d
+			y: 6.55d
+			description: [
+				"The last size. Nobody has filled one in a day. Is that a challenge?"
+			]
+			dependencies: [
+				"272180F97B736EC3"
+			]
+			rewards: [
+				{
+					id: "62510D32B8B1DE0B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5D78642A42D6A821"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "1A2D1ABB182011A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4D13FC398CA22DC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "51079B0DEA125B42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironchest:diamond_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "4C7DD376F7DDCC21"
+			title: "A Smart Barrel"
+			x: 1.575d
+			y: 9.8d
+			description: [
+				"It takes upgrades like a backpack does, and it stays put."
+			]
+			rewards: [
+				{
+					id: "1AE1554C3813C386"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6881A28875A48191"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_planks"
+					}
+					count: 32
+				}
+				{
+					id: "525D840B2717C248"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1E2D60010456F364"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedstorage:barrel"
+					}
+				}
+			]
+		}
+		{
+			id: "76286CC2782B2AE9"
+			title: "Tidy by Itself"
+			x: 4.125d
+			y: 9.8d
+			description: [
+				"The compacting upgrade turns nine ingots into a block when they arrive."
+			]
+			dependencies: [
+				"4C7DD376F7DDCC21"
+			]
+			rewards: [
+				{
+					id: "59814ABC51D14503"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "365E92FAE44402E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 18
+				}
+				{
+					id: "77372CEF50D2C897"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "55D86DAE25F3CD8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedstorage:compacting_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "54394CA481C26D47"
+			title: "It Picks Things Up"
+			x: 6.675d
+			y: 9.8d
+			description: [
+				"A barrel with a magnet eats what falls next to it. Good under a mob farm."
+			]
+			dependencies: [
+				"76286CC2782B2AE9"
+			]
+			rewards: [
+				{
+					id: "1A9EC63FF995771B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4E4FF9CD694B2945"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "7674E4ADD4C78E1C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "28820EAC466AD709"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedstorage:magnet_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "6D1F4EE4491C7945"
+			title: "Taller Stacks"
+			x: 5.4d
+			y: 12.05d
+			description: [
+				"Every slot holds more of the same."
+			]
+			dependencies: [
+				"54394CA481C26D47"
+			]
+			rewards: [
+				{
+					id: "2E5C8B653F60F13F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1C86C550AFB5A923"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+				}
+				{
+					id: "09248DE40B7C1971"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "71DBF18C63831D7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
+					}
+				}
+			]
+		}
+		{
+			id: "4E36C032F33F0179"
+			title: "All Barrels, One Block"
+			x: 2.85d
+			y: 12.05d
+			description: [
+				"The storage controller joins the barrels around it, and hoppers can use it."
+			]
+			dependencies: [
+				"6D1F4EE4491C7945"
+			]
+			rewards: [
+				{
+					id: "29142647090FA3F1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5F214F3BFF3D9ED0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "4976BDF3A9FA9466"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "584FCFBD33B59D83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1A8D7634AB328D39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedstorage:controller"
+					}
+				}
+			]
+		}
+		{
+			id: "1EC5519F2FFD132F"
+			title: "A Box That Remembers"
+			x: 9.225d
+			y: 9.8d
+			description: [
+				"Break it, and everything stays inside. You find the shells in the End, so this can wait."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "40E700AF9810FEBC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "28C95637913934E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:purple_dye"
+					}
+					count: 4
+				}
+				{
+					id: "048507C0386EA084"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "300B280A1F843248"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "44F8C412EA9E22F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shulker_box"
+					}
+				}
+			]
+		}
+		{
+			id: "07B039E1D951B9F8"
+			title: "Packing Tape"
+			x: 11.775d
+			y: 9.8d
+			description: [
+				"Tape a full chest and carry it away."
+			]
+			rewards: [
+				{
+					id: "51E6299471F85164"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "21758D3904236A9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:slime_ball"
+					}
+					count: 4
+				}
+				{
+					id: "538AB38F87300F7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0CAE2BD93ED7AB6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packingtape:tape"
+					}
+				}
+			]
+		}
+		{
+			id: "5BB4A14C71C77CCF"
+			title: "A Hopper"
+			x: 9.225d
+			y: 12.05d
+			description: [
+				"Items fall in at the top and come out at the end of the pipe. Crouch to place it against a chest."
+			]
+			rewards: [
+				{
+					id: "1437343E5A3C3E5C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4839BFB03A3A8C01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "3F2BD8103CE2E012"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "171997F53E2ECED6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7FDEAEA2E1B56F9D"
+			title: "A Trash Can"
+			x: 11.775d
+			y: 12.05d
+			description: [
+				"It is gone. Do not test this with your sword."
+			]
+			rewards: [
+				{
+					id: "595E367CD04DE144"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7FAD936132E9677E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone"
+					}
+					count: 32
+				}
+				{
+					id: "5A032B848BE3F5DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "39066CBCFA94B54D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "trashcans:item_trash_can"
+					}
+				}
+			]
+		}
+		{
+			id: "3BFA1D6DAAAB350B"
+			title: "Pick It Up for Me"
+			x: 14.325d
+			y: 9.8d
+			description: [
+				"New blocks go into the backpack, not into your hands."
+			]
+			rewards: [
+				{
+					id: "6E3D11E4761F04B0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "09BE0DC934CF0D17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 8
+				}
+				{
+					id: "3613891E197B8E32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4A66CF5288B30644"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "6B43463A8F06A2E9"
+			title: "A Table in Your Bag"
+			x: 16.875d
+			y: 9.8d
+			description: [
+				"Craft from the backpack, anywhere."
+			]
+			rewards: [
+				{
+					id: "183674FC46344815"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "174A7ABC9B989882"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:crafting_table"
+					}
+				}
+				{
+					id: "6BF11D7D14C5ED64"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2F869948A88E6DDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:crafting_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "6AE9910970C958E0"
+			title: "It Feeds You"
+			x: 19.425d
+			y: 9.8d
+			description: [
+				"Put food in the backpack. It serves you before you get hungry."
+			]
+			rewards: [
+				{
+					id: "713656C7A4A7865B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "459EB9EA3326A198"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 16
+				}
+				{
+					id: "0D2596D931757001"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6CD24526B4A6C116"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "4902F30C8F1E5AFF"
+			title: "No More Dirt"
+			x: 14.325d
+			y: 12.05d
+			description: [
+				"Choose what you never want to see again. It disappears on pickup."
+			]
+			rewards: [
+				{
+					id: "1897A7B8AFF742C0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7AC28F850B751DDA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 4
+				}
+				{
+					id: "3487E5E97A6691E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0F5A5EA6CF4F10E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:void_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "0F53001B6363C6F6"
+			title: "Music on Your Back"
+			x: 16.875d
+			y: 12.05d
+			description: [
+				"A jukebox in your backpack. Your friends hear it too. Sorry, friends."
+			]
+			rewards: [
+				{
+					id: "54B07929ED4242ED"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1FB8496371F4E851"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:music_disc_chirp"
+					}
+				}
+				{
+					id: "22FEB4B4E12DF8FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "74F15E02C9F49149"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:jukebox_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "5927C86D89523D56"
+			title: "A Better Bag"
+			x: 19.425d
+			y: 12.05d
+			description: [
+				"Put the backpack in the middle of four gold ingots and more. What is inside stays inside."
+			]
+			rewards: [
+				{
+					id: "02393818042A8B12"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2BB285032C1727FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "7994CFD45DD78AAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2503EBEAC4296B71"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:gold_backpack"
 					}
 				}
 			]
 		}
 	]
-	title: "Small Joys"
+	title: "Boxes and Drawers"
 }

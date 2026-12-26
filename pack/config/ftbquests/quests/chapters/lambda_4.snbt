@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 10.5d
-			y: 4.7d
+			y: 6.05d
 			width: 24.5d
-			height: 10.967d
+			height: 14.117d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/lambda_4.png"
 			order: -1
@@ -25,13 +25,13 @@
 		{
 			id: "47F0B5D0BC55E77D"
 			title: "High Voltage Club"
-			x: 1.475d
-			y: 4.75d
+			x: 1.575d
+			y: 4.3d
 			description: [
 				"Power the HV tier first, then work toward the cleanroom, because the next circuits depend on it. High voltage is 512 EU/t."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "1FB1175C5AC4EDF7"
@@ -53,15 +53,6 @@
 					table_id: 5688676810894830028L
 				}
 				{
-					id: "177D1B87B9C25C13"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 15
-				}
-				{
 					id: "7D2FBF7C9D4915A0"
 					type: "item"
 					item: {
@@ -77,7 +68,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -94,8 +85,8 @@
 		{
 			id: "557DD1EEA771921D"
 			title: "Turbo Spinner"
-			x: 3.725d
-			y: 4.75d
+			x: 4.125d
+			y: 4.3d
 			description: [
 				"Choice 1: build a bigger gas turbine. Run gold cable to your HV machines."
 			]
@@ -150,8 +141,8 @@
 		{
 			id: "24FDBDD89571AD46"
 			title: "Large Steam Turbine"
-			x: 5.975d
-			y: 4.75d
+			x: 6.675d
+			y: 4.3d
 			description: [
 				"Choice 2: a multiblock turbine fed by large boilers, with a rotor in its rotor holder. A large boiler explodes if it gets fuel with no water."
 			]
@@ -222,8 +213,8 @@
 		{
 			id: "5F496EF9EFCFA909"
 			title: "Mega Reactor"
-			x: 8.225d
-			y: 4.75d
+			x: 9.225d
+			y: 4.3d
 			description: [
 				"The large chemical reactor is one multiblock for every reactor recipe, with faster overclocks. It needs a PTFE pipe casing core and one coil."
 			]
@@ -231,7 +222,7 @@
 				"24FDBDD89571AD46"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "5C11EFB55B5DA700"
@@ -279,8 +270,8 @@
 		{
 			id: "44BA98999D8961C0"
 			title: "HV Circuits"
-			x: 10.475d
-			y: 4.75d
+			x: 11.775d
+			y: 4.3d
 			description: [
 				"The microprocessor assembly is built from MV microprocessors and needs no cleanroom (the integrated HV circuit also counts as HV). Make a few, because the cleanroom controller uses one."
 			]
@@ -336,8 +327,8 @@
 		{
 			id: "21021DD20358020A"
 			title: "Cleanroom Shell"
-			x: 14.075d
-			y: 4.75d
+			x: 14.325d
+			y: 4.3d
 			description: [
 				"Walls are plascrete, and filter casings fill the ceiling except its edges. A 5x5x5 room needs 8 filters around the controller."
 			]
@@ -399,8 +390,8 @@
 		{
 			id: "6FE9A7F59059AD1F"
 			title: "Squeaky Clean"
-			x: 16.675d
-			y: 4.75d
+			x: 16.875d
+			y: 4.3d
 			description: [
 				"Put the controller in the ceiling and send power through machine hulls or diodes in the walls. Wait until it is clean; generators, mufflers and primitive machines are not allowed inside. Wipe your boots."
 			]
@@ -408,7 +399,7 @@
 				"21021DD20358020A"
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "5718ABCB54CD8277"
@@ -429,22 +420,13 @@
 					table_id: 5688676810894830028L
 				}
 				{
-					id: "3B63D397C9AF9092"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 13
-				}
-				{
 					id: "01455008D6CFC2E1"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 3
 				}
 				{
 					id: "0203D1969872C06B"
@@ -453,7 +435,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -470,8 +452,8 @@
 		{
 			id: "0D8AE66441ED2C88"
 			title: "EV Circuits"
-			x: 19.275d
-			y: 4.75d
+			x: 19.425d
+			y: 4.3d
 			description: [
 				"The microprocessor computer must be assembled in the cleanroom. The vacuum freezer and distillation tower controllers need EV circuits."
 			]
@@ -527,13 +509,13 @@
 		{
 			id: "3E01F141F164E202"
 			title: "Tower of Power"
-			x: 1.241d
-			y: 8.25d
+			x: 2.213d
+			y: 7.55d
 			description: [
 				"The distillation tower splits oil and air products layer by layer, each layer with its own output hatch. Use it for fuel and plastic feedstock."
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "41B2D82BCA92D1DB"
@@ -582,8 +564,8 @@
 		{
 			id: "7D9E099135AA5E7F"
 			title: "Chill Out"
-			x: 3.022d
-			y: 8.25d
+			x: 6.037d
+			y: 7.55d
 			description: [
 				"Hot ingots from the blast furnace burn you, and many can only cool here. Titanium and nichrome both need it."
 			]
@@ -591,7 +573,7 @@
 				"3E01F141F164E202"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "3134C44B79F09102"
@@ -640,8 +622,8 @@
 		{
 			id: "3325715D82983F91"
 			title: "Nichrome Coils"
-			x: 4.803d
-			y: 8.25d
+			x: 6.037d
+			y: 9.8d
 			description: [
 				"Nichrome coils give 3600 K for tungstensteel and tungsten. Nichrome itself needs kanthal coils, 2 HV energy hatches and the freezer."
 			]
@@ -696,8 +678,8 @@
 		{
 			id: "2EB0CDB108434FE2"
 			title: "Titanium Time"
-			x: 6.584d
-			y: 8.25d
+			x: 2.213d
+			y: 9.8d
 			description: [
 				"Blast titanium dust with kanthal coils, then freeze the hot ingot. This is the EV bottleneck."
 			]
@@ -753,13 +735,13 @@
 		{
 			id: "718801A22DF448E5"
 			title: "Extreme Voltage"
-			x: 9.438d
-			y: 8.25d
+			x: 9.544d
+			y: 7.55d
 			description: [
 				"Upgrade power and transformers before you place the first EV machine. Extreme voltage is 2048 EU/t, and the name is not marketing."
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "62D385825580E469"
@@ -781,22 +763,13 @@
 					table_id: 563557748156273997L
 				}
 				{
-					id: "505450E212F93E3E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 17
-				}
-				{
 					id: "331F74DDCB784550"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 3
+					count: 4
 				}
 				{
 					id: "7064D42AB63E775F"
@@ -805,7 +778,7 @@
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
@@ -822,8 +795,8 @@
 		{
 			id: "728552C3C1FD4170"
 			title: "Large Gas Turbine"
-			x: 11.162d
-			y: 8.25d
+			x: 12.731d
+			y: 7.55d
 			description: [
 				"A multiblock turbine for gas fuels. Step the output down with an HV transformer for your older machines."
 			]
@@ -894,8 +867,8 @@
 		{
 			id: "58E931F46060C7F4"
 			title: "Controlled Booms"
-			x: 12.887d
-			y: 8.25d
+			x: 15.919d
+			y: 7.55d
 			description: [
 				"The implosion compressor uses explosives to press gem dusts into gems. Later tiers need those gems."
 			]
@@ -903,7 +876,7 @@
 				"728552C3C1FD4170"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.35d
 			rewards: [
 				{
 					id: "30CE24B7103C2AA9"
@@ -952,8 +925,8 @@
 		{
 			id: "7E87B9D43EB9BFB2"
 			title: "End Mining"
-			x: 14.613d
-			y: 8.25d
+			x: 19.106d
+			y: 7.55d
 			description: [
 				"Scheelite, sheldonite (platinum) and naquadah veins are in the End. Mine scheelite for tungsten."
 			]
@@ -1014,8 +987,8 @@
 		{
 			id: "4AD833413B350535"
 			title: "EV Electrolyzer"
-			x: 16.337d
-			y: 8.25d
+			x: 17.512d
+			y: 9.8d
 			description: [
 				"Tungstic acid only splits into tungsten dust at EV power. Build this before you try tungstensteel."
 			]
@@ -1070,8 +1043,8 @@
 		{
 			id: "311650DE240419FC"
 			title: "Platinum Status"
-			x: 18.062d
-			y: 8.25d
+			x: 14.325d
+			y: 9.8d
 			description: [
 				"Process sheldonite or cooperite for platinum. IV cables are platinum, so the IV hull needs it."
 			]
@@ -1127,8 +1100,8 @@
 		{
 			id: "62A679BC496A8366"
 			title: "Tough Stuff"
-			x: 19.788d
-			y: 8.25d
+			x: 11.137d
+			y: 9.8d
 			description: [
 				"Tungstensteel needs 3000 K, so use nichrome coils, 2 HV energy hatches and the vacuum freezer. It is the IV bottleneck."
 			]

@@ -1,8 +1,9 @@
-// Quest coins. Quests pay them (config/ftbquests, from sith-prism/quests.py); the shop takes them.
-// Textures: kubejs/assets/kubejs/textures/item/<name>.png. Recipes: server_scripts/coins.js.
-// One literal create() for each item: sith-prism/items.py reads these names.
+// Quest coins: quests and bounties pay them, the shop takes them. Models: art/models.py.
 StartupEvents.registry('item', event => {
   event.create('bronze_coin').displayName('Bronze Coin')
   event.create('silver_coin').displayName('Silver Coin').rarity('uncommon')
-  event.create('gold_coin').displayName('Gold Coin').rarity('rare')
+  event.create('gold_coin').displayName('Gold Coin').rarity('uncommon')
+  event.create('platinum_coin').displayName('Platinum Coin').rarity('rare')
+  event.create('kyber_coin').displayName('Kyber Coin').rarity('epic')
+  event.create('infinity_coin').displayName('Infinity Coin').rarity('epic').glow(true)
 })

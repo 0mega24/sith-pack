@@ -1,0 +1,1199 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "delta_3"
+	group: "143D94E2481055C2"
+	icon: {
+		Count: 1b
+		id: "mininggadgets:mininggadget_simple"
+	}
+	id: "1510BC533D5A2EC9"
+	images: [
+		{
+			x: 10.5d
+			y: 6.05d
+			width: 24.5d
+			height: 14.117d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/delta_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1B38937B8A92305C"
+			title: "Serious Pickaxe"
+			x: 1.575d
+			y: 4.3d
+			description: [
+				"Only diamond or better mines obsidian and ancient debris. Your iron pick can sit this one out."
+			]
+			rewards: [
+				{
+					id: "5263C32817D0F9F3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "09F31BDF79A07E65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "3F5D9540AEC9E399"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2B324CE84F75F3B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_pickaxe"
+					}
+				}
+			]
+		}
+		{
+			id: "728E91A06EF73929"
+			title: "Three In One"
+			x: 4.125d
+			y: 4.3d
+			description: [
+				"A Mekanism Tools paxel is a pickaxe, axe and shovel in one. Your hotbar can breathe again."
+			]
+			dependencies: [
+				"1B38937B8A92305C"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "5B2886FC936F7FA4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "44034DF3A1653C90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "34F52A13D0C2ABBF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2228856AF71B52D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:osmium_paxel"
+					}
+				}
+			]
+		}
+		{
+			id: "69366B63D5A0EECF"
+			title: "Pew Pew Mining"
+			x: 6.675d
+			y: 4.3d
+			description: [
+				"Charge it with power and mine a big area at once."
+			]
+			dependencies: [
+				"728E91A06EF73929"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "02C13CC9F3DD794C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "263DF8C45FAA05F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+				}
+				{
+					id: "4D4EBAAD41FBED01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3EB1C7C10DEBE35F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:mininggadget_simple"
+					}
+				}
+			]
+		}
+		{
+			id: "2B2F2DFD7CAD4E3A"
+			title: "The Whole Vein"
+			x: 9.225d
+			y: 4.3d
+			description: [
+				"Hold the key next to the 1 and break one block. The rest of the vein comes along. It costs a little hunger."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:diamond_ore"
+			}
+			rewards: [
+				{
+					id: "39F2EF6195F7BFB0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "194EA6D068475C3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "3758A620654158C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2BE962FBC5EC881A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "55527B530655BE22"
+			title: "Three by Three"
+			x: 11.775d
+			y: 4.3d
+			description: [
+				"A GregTech mining hammer breaks nine blocks at once."
+			]
+			rewards: [
+				{
+					id: "61896F5E83D9A7C1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1E77D130D2182054"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "710FC7180D81D8AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5C917648987F46E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_mining_hammer"
+					}
+				}
+			]
+		}
+		{
+			id: "2CE91589D087549C"
+			title: "TNT"
+			x: 14.325d
+			y: 4.3d
+			description: [
+				"Light it, count to three from far away."
+			]
+			rewards: [
+				{
+					id: "45CCE313BE265846"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1EA7F033E3620838"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "31E0A7EA6A286141"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7DA0041DD2CDE3FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3E71B2B6BD3F4950"
+			title: "Pickarang"
+			x: 16.875d
+			y: 4.3d
+			description: [
+				"Throw it. It mines on the way, and it comes back."
+			]
+			rewards: [
+				{
+					id: "0A2A97C4CCC839A9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4A75A2F66BF5B29A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+				}
+				{
+					id: "2570DD6269B24E1F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2B995256B7872CA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5A75F76382F1EE9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "quark:pickarang"
+					}
+				}
+			]
+		}
+		{
+			id: "653FDF380535B86A"
+			title: "A Bigger Boom"
+			x: 19.425d
+			y: 4.3d
+			description: [
+				"Obsidian TNT, for obsidian problems."
+			]
+			rewards: [
+				{
+					id: "07DCF714FCA0A6BC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7F443A59D3CF106B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 8
+				}
+				{
+					id: "74EB32BBF3B268CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3C8102366E08B035"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismadditions:obsidian_tnt"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "04172C7CED989167"
+			title: "A Table for Gadgets"
+			x: 1.575d
+			y: 7.55d
+			description: [
+				"Put the Mining Gadget in here, and upgrades next to it."
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "5995C76DCF26D607"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "36E9379B3460D102"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_empty"
+					}
+					count: 2
+				}
+				{
+					id: "5131134AB92DC79D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "74D70E4388AE16BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:modificationtable"
+					}
+				}
+			]
+		}
+		{
+			id: "0467B52CE6936236"
+			title: "Magnet"
+			x: 4.125d
+			y: 7.55d
+			description: [
+				"What you mine flies to you."
+			]
+			dependencies: [
+				"04172C7CED989167"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "2493AF0EB784F463"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7C10D8CDE1ECB2F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "63016C46C0030767"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "03A3713F9AC82EBB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_magnet"
+					}
+				}
+			]
+		}
+		{
+			id: "1E5363DCBDFA973C"
+			title: "Three by Three"
+			x: 6.675d
+			y: 7.55d
+			description: [
+				"The laser gets wide."
+			]
+			dependencies: [
+				"04172C7CED989167"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "6B0990FBE15A489C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "64FB67722591934B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "2106EFB68BE328C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7A282B0FA8F97D55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_size_1"
+					}
+				}
+			]
+		}
+		{
+			id: "14D4C97058669344"
+			title: "No Cobblestone"
+			x: 9.225d
+			y: 7.55d
+			description: [
+				"Choose what the laser should forget."
+			]
+			dependencies: [
+				"04172C7CED989167"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "40B9D1F57E6AA5D7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0BAD622CF31389B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 4
+				}
+				{
+					id: "766B7D6A6C9EAE23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "588A43EDE602C5E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_void_junk"
+					}
+				}
+			]
+		}
+		{
+			id: "2A9A552D38CF3BC6"
+			title: "Light Behind You"
+			x: 1.575d
+			y: 9.8d
+			description: [
+				"It leaves small lights where you mined."
+			]
+			dependencies: [
+				"04172C7CED989167"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "0D3680781C85E109"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6EFA96F36E6B8AF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone"
+					}
+					count: 4
+				}
+				{
+					id: "222B446468A046B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6D83485731445D50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_light_placer"
+					}
+				}
+			]
+		}
+		{
+			id: "351EDA71F6C1343E"
+			title: "Fortune"
+			x: 4.125d
+			y: 9.8d
+			description: [
+				"More from each ore."
+			]
+			dependencies: [
+				"04172C7CED989167"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "4A3F99441D17E9D5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5A2843E5CDB97988"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_block"
+					}
+					count: 2
+				}
+				{
+					id: "0F8DF85D820A4DE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "45EBCA11EDBC0670"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_fortune_1"
+					}
+				}
+			]
+		}
+		{
+			id: "23F06819BEF7CB02"
+			title: "Silk Touch"
+			x: 6.675d
+			y: 9.8d
+			description: [
+				"The block as it is: glass stays glass."
+			]
+			dependencies: [
+				"04172C7CED989167"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "31A698CA98324D65"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1444714E27D061E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 32
+				}
+				{
+					id: "7496BAC8BC4EDD92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1782ADAE111CE513"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_silk"
+					}
+				}
+			]
+		}
+		{
+			id: "612C4B7F8E43BD43"
+			title: "Freeze"
+			x: 9.225d
+			y: 9.8d
+			description: [
+				"Lava turns to stone before it reaches you."
+			]
+			dependencies: [
+				"04172C7CED989167"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "482D9E03BA8A82EA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "74C688428352B3FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:packed_ice"
+					}
+					count: 8
+				}
+				{
+					id: "5191A5049C2BCB7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3AF4583195089CD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_freezing"
+					}
+				}
+			]
+		}
+		{
+			id: "30FEF87726268F7C"
+			title: "Dig It"
+			x: 11.775d
+			y: 7.55d
+			description: [
+				"Pick your ores and it mines them from a huge area. Very lazy, very good."
+			]
+			shape: "diamond"
+			size: 1.35d
+			rewards: [
+				{
+					id: "22EC0EB361621717"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2ADD14AF373EF31B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+					count: 8
+				}
+				{
+					id: "18C1F2D35309F97D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "08FBB7E6F85C7CA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "030D8880F3E5CAA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:digital_miner"
+					}
+				}
+			]
+		}
+		{
+			id: "36FD63C89F893ABE"
+			title: "Bob The Builder"
+			x: 14.325d
+			y: 7.55d
+			description: [
+				"The RFTools Builder can quarry, copy and move whole areas."
+			]
+			rewards: [
+				{
+					id: "564445FDBB4A340A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5DCF36032F262F53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:shape_card_def"
+					}
+				}
+				{
+					id: "3D96E687C5C9F15F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "428FE861117BA116"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:builder"
+					}
+				}
+			]
+		}
+		{
+			id: "3D35D59324592D0B"
+			title: "Quarry On"
+			x: 16.875d
+			y: 7.55d
+			description: [
+				"Set the area in the card, put it in the Builder, and give it a chest and power."
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "74711E432F2E4641"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "295DF6A63375994A"
+					type: "choice"
+					table_id: 8828728907611072500L
+				}
+				{
+					id: "1DED625B99C21CED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "46DB0ABA44899221"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "624C0D0118EE0BF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:builder"
+					}
+				}
+				{
+					id: "045C2182BCBC11D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:shape_card_quarry"
+					}
+				}
+			]
+		}
+		{
+			id: "4F6A0BD31219328D"
+			title: "Something From Nothing"
+			x: 19.425d
+			y: 7.55d
+			description: [
+				"Power the Laser Drill and it makes ores from the void. The void has not complained yet."
+			]
+			rewards: [
+				{
+					id: "457160756134A258"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "36B019E6961DC340"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plastic"
+					}
+					count: 16
+				}
+				{
+					id: "1B95ED4B09E45F18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6F98556B97E8241C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7F89A49788AD3DB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:ore_laser_base"
+					}
+				}
+			]
+		}
+		{
+			id: "631C73C09132F451"
+			title: "Quantum Dig"
+			x: 11.775d
+			y: 9.8d
+			description: [
+				"Give it power and collect the mined resources from its top face. Opinium cores gate the recipe."
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "66C75C92E9E30DB8"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "1CA2F1C81443735F"
+					type: "choice"
+					table_id: 2474356279143474520L
+				}
+				{
+					id: "4D609063D4FD83B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "63036FCE749D8896"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5AB0FA4F2FA33074"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:quantum_quarry"
+					}
+				}
+			]
+		}
+		{
+			id: "08C332CB21F5C85A"
+			title: "The Best Metal"
+			x: 14.325d
+			y: 9.8d
+			description: [
+				"Ancient debris hides at height 15 in the Nether. Beds explode there. People use that."
+			]
+			rewards: [
+				{
+					id: "3993F93B6DE9BCFA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "64531F9F068C5ECE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "25FAC40ACCF33D02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7FBAB07E3FF8685F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "01BD57A005FB8549"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ancient_debris"
+					}
+				}
+			]
+		}
+		{
+			id: "6FEB733AABB85077"
+			title: "Netherite Pickaxe"
+			x: 16.875d
+			y: 9.8d
+			description: [
+				"It does not burn in lava. You do."
+			]
+			rewards: [
+				{
+					id: "542AFEDA9E9A3067"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "03E5F3E997290554"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 4
+				}
+				{
+					id: "65EA907DFA5157BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1EE905033A794839"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A0DC25E1587D673"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_pickaxe"
+					}
+				}
+			]
+		}
+		{
+			id: "2B19862A87849FA7"
+			title: "A Pocket Laser"
+			x: 19.425d
+			y: 9.8d
+			description: [
+				"The Atomic Disassembler has modes. One of them removes veins."
+			]
+			rewards: [
+				{
+					id: "4D49EBFDC7A90107"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1C3D60924EA280DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
+					count: 8
+				}
+				{
+					id: "6C0AE8994AED9271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "09B838976F20761D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0D731045EB5E21A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:atomic_disassembler"
+					}
+				}
+			]
+		}
+	]
+	title: "Better Than a Pickaxe"
+}

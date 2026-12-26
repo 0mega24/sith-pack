@@ -1,0 +1,1251 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "market_2"
+	group: "3663FEC8F877E8AA"
+	icon: {
+		Count: 1b
+		id: "sithcompanion:party_cannon"
+	}
+	id: "25D6910F4B321CF0"
+	images: [
+		{
+			x: 10.5d
+			y: 8.3d
+			width: 24.5d
+			height: 19.367d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/market_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "446CD5C8876ACFAE"
+			title: "Cat"
+			x: 1.734d
+			y: 4.3d
+			description: [
+				"Feed it raw cod or salmon to make a friend."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:cat_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1FB35C89B5BCCD89"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cat_spawn_egg"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "69D5648DFA66223D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "0EA98C8B08366202"
+			title: "Shiba"
+			x: 4.603d
+			y: 4.3d
+			description: [
+				"Feed it bones. Then throw an arrow and see what happens."
+			]
+			icon: {
+				Count: 1b
+				id: "quark:shiba_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "5442834B667BB274"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "quark:shiba_spawn_egg"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "12220D9DF2A096BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "32B30B9211DCF3FD"
+			title: "Fox"
+			x: 7.472d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:fox_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "4007618F18158170"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:fox_spawn_egg"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0B324A636CFB1D25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "261EBFA2862F4CC3"
+			title: "Axolotl"
+			x: 10.341d
+			y: 4.3d
+			description: [
+				"It wants water, tropical fish and your full attention."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:axolotl_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "6473B73E1EF5A427"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:axolotl_spawn_egg"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "27BE08F34DE15848"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "0F29AE833EDF77AD"
+			title: "Parrot"
+			x: 1.734d
+			y: 6.55d
+			description: [
+				"Seeds, never cookies. It dances next to a jukebox."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:parrot_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "27368C0154FD2D5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:parrot_spawn_egg"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5B56ABF1D4F0ACC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "434CA6A564EC07C2"
+			title: "Panda"
+			x: 4.603d
+			y: 6.55d
+			icon: {
+				Count: 1b
+				id: "minecraft:panda_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "6EB8F0457B8C6FCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:panda_spawn_egg"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6FB06A86DB2AA5D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "20F01951E0D9F58A"
+			title: "Allay"
+			x: 7.472d
+			y: 6.55d
+			description: [
+				"Give it an item, and it brings you more of that item."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:allay_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0976DC148992840C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:allay_spawn_egg"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "69641DC9563A38DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "08BA4F3D3F00B549"
+			title: "Duck"
+			x: 10.341d
+			y: 6.55d
+			icon: {
+				Count: 1b
+				id: "naturalist:duck_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "021A9D07C83B6271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:duck_spawn_egg"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "027AD75403FE0C3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "41A0936917C486FA"
+			title: "Butterflies"
+			x: 4.603d
+			y: 8.8d
+			icon: {
+				Count: 1b
+				id: "naturalist:butterfly_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "436BE37CA7A4A4A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:butterfly_spawn_egg"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6A2EA88F460664A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "0977346846554A16"
+			title: "Elephant"
+			x: 7.472d
+			y: 8.8d
+			description: [
+				"Check the height of your door first."
+			]
+			icon: {
+				Count: 1b
+				id: "naturalist:elephant_spawn_egg"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "081E0F15B7A5168A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:elephant_spawn_egg"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "325BAB4480BF59A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "1B487949FD819E35"
+			title: "Fox Hat"
+			x: 13.263d
+			y: 4.3d
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "animalhats:chapeuderaposa_1_helmet"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "761F9F12A4F7EAD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeuderaposa_1_helmet"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "30A8A20BAEA3BAAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "26599750EE6CAE5F"
+			title: "Cow Hat"
+			x: 16.238d
+			y: 4.3d
+			dependencies: [
+				"1B487949FD819E35"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "animalhats:chapeudevaca_helmet"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "411E51388287AF79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeudevaca_helmet"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "42C1804BB048BE4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "463CB82F356E8F90"
+			title: "Bunny Hat"
+			x: 19.213d
+			y: 4.3d
+			dependencies: [
+				"1B487949FD819E35"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "animalhats:chapeudecoelho_helmet"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "3D1FEEAFC4F5CFBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeudecoelho_helmet"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1EE6CEA4C0E3A2CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "3A612F1071E12A57"
+			title: "Bee Hat"
+			x: 13.263d
+			y: 6.55d
+			dependencies: [
+				"1B487949FD819E35"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "animalhats:chapeu_abelha_happy_helmet"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "187C9F447E38038A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeu_abelha_happy_helmet"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "29EF55B0F8B10674"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "281BE79E094E25A6"
+			title: "Polar Bear Hat"
+			x: 16.238d
+			y: 6.55d
+			dependencies: [
+				"1B487949FD819E35"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "animalhats:chapeu_urso_polar_helmet"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "3B6B17AF482A45F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeu_urso_polar_helmet"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "129821DBEAD5E66E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "07C088B8A5585C53"
+			title: "Slime Hat"
+			x: 19.213d
+			y: 6.55d
+			dependencies: [
+				"1B487949FD819E35"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "animalhats:chapeu_slime_terra_helmet"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "15B46E6B6A5A987D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeu_slime_terra_helmet"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1AE6D2E727A7B063"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "4C307AEAB8FDAD5D"
+			title: "Wolf Hat"
+			x: 16.238d
+			y: 8.8d
+			dependencies: [
+				"1B487949FD819E35"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "animalhats:chapeu_lobo_snowy_helmet"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "317105CA0A7FE31E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeu_lobo_snowy_helmet"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "13CBA7707F21A1EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "001671AC8A08B29F"
+			title: "Teddy Bear"
+			x: 1.575d
+			y: 12.05d
+			icon: {
+				Count: 1b
+				id: "naturalist:teddy_bear"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0DF33E41C24A4CF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:teddy_bear"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2F2C158D8ACD9EE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2E6A0B60A67834FE"
+			title: "Paintings"
+			x: 4.125d
+			y: 12.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:painting"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1218FE35474303A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:painting"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "78D8362C269A0EE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "50AFF92D00B97848"
+			title: "Glow Frames"
+			x: 6.675d
+			y: 12.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:glow_item_frame"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "6EB90EE0EBE67E0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glow_item_frame"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "4AFF56522603D9C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "11CA8F4E8E0A6413"
+			title: "Flower Box"
+			x: 9.225d
+			y: 12.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:poppy"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "3A032202DCCE5B96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 8
+					team_reward: true
+				}
+				{
+					id: "23BBC2BD5416C245"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blue_orchid"
+					}
+					count: 8
+					team_reward: true
+				}
+				{
+					id: "4B857502C1ACDB6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:pink_tulip"
+					}
+					count: 8
+					team_reward: true
+				}
+				{
+					id: "22D5BC82588ED3EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sunflower"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6667C5FBAED4A3D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "0BDD85D275D6E957"
+			title: "Jukebox"
+			x: 11.775d
+			y: 12.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:jukebox"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0593571D7A2CA9D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:jukebox"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "36431EAFF0EB18DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "4177DA40D199C8ED"
+			title: "Disc: Cat"
+			x: 2.85d
+			y: 14.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:music_disc_cat"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "25E1B9A27D671148"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:music_disc_cat"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6F56B762DF7BE303"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "49ECC1A3F0862C25"
+			title: "Disc: Wait"
+			x: 5.4d
+			y: 14.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:music_disc_wait"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "23CAA69A4C25A624"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:music_disc_wait"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "61A7D8319422D126"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2CD41FED22D2441A"
+			title: "Disc: Pigstep"
+			x: 7.95d
+			y: 14.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:music_disc_pigstep"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "21598BFD9A25809E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:music_disc_pigstep"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "082BAA1105CCBA6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "279B0FA1FFB069C0"
+			title: "Sleeping Bag"
+			x: 10.5d
+			y: 14.3d
+			description: [
+				"A bed that fits in a pocket."
+			]
+			icon: {
+				Count: 1b
+				id: "sleeping_bags:pink_sleeping_bag"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "4298420AAA18565E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sleeping_bags:pink_sleeping_bag"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "10AFC0BF70B7183F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "4222EA028048A19A"
+			title: "Fortune Cookies"
+			x: 14.325d
+			y: 12.05d
+			icon: {
+				Count: 1b
+				id: "sithcompanion:fortune_cookie"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "719C4DEFEA0FF54A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:fortune_cookie"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1A3D3D04A292B0AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "06F052ED7FDD70BB"
+			title: "Whoopee Cushion"
+			x: 16.875d
+			y: 12.05d
+			icon: {
+				Count: 1b
+				id: "artifacts:whoopee_cushion"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "16BAE1F4C7C6F305"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:whoopee_cushion"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "177799D792E3D74B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "44B672B0D4906915"
+			title: "Party Cannon"
+			x: 19.425d
+			y: 12.05d
+			icon: {
+				Count: 1b
+				id: "sithcompanion:party_cannon"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "015FE74AB78C02C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:party_cannon"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "4092B383ED91421F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2FA90007FF040515"
+			title: "Snow and Eggs"
+			x: 14.325d
+			y: 14.3d
+			description: [
+				"Party cannon ammunition."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:snowball"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "697963371414033C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:snowball"
+					}
+					count: 16
+					team_reward: true
+				}
+				{
+					id: "48021788646A829E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:egg"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "67FB9106825F809C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "74D7326D6A2BE706"
+			title: "Pool Flamingo"
+			x: 16.875d
+			y: 14.3d
+			description: [
+				"You can swim in the air for a moment. It is as good as it sounds."
+			]
+			icon: {
+				Count: 1b
+				id: "artifacts:helium_flamingo"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "414A10ED263BC544"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:helium_flamingo"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "28A947755F4425A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "360AEC7DB4B385F7"
+			title: "Goat Horn"
+			x: 19.425d
+			y: 14.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:goat_horn"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "60E794921B22005D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:goat_horn"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "20DF94472554A00C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+	]
+	title: "Fun and Fancy"
+}

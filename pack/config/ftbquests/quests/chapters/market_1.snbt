@@ -1,0 +1,1297 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "market_1"
+	group: "3663FEC8F877E8AA"
+	icon: {
+		Count: 1b
+		id: "minecraft:barrel"
+	}
+	id: "7901D8D25AF5C9CE"
+	images: [
+		{
+			x: 10.5d
+			y: 8.8d
+			width: 24.5d
+			height: 20.533d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/market_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "53D6E7CDFCD37598"
+			title: "Open for Business"
+			x: 2.213d
+			y: 4.3d
+			description: [
+				"Quests and bounties pay coins. This is where you spend them."
+				"Click an offer, press the coins to pay, then take your goods. The offer opens again at once."
+				"The number below a name is the price."
+			]
+			shape: "gear"
+			size: 1.35d
+			icon: {
+				Count: 1b
+				id: "kubejs:silver_coin"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "5585F5117896BE7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+			]
+			tasks: [
+				{
+					id: "3022AFF1A7472FF6"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7EE34FA349BA05A5"
+			title: "Six Coins"
+			x: 6.037d
+			y: 4.3d
+			description: [
+				"Bronze, silver, gold, platinum, kyber, infinity."
+				"Nine of one make one of the next. It works the other way too: put one coin in the grid and get nine smaller ones."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "kubejs:kyber_coin"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "1CE1B7D318D9F303"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+			]
+			tasks: [
+				{
+					id: "0FB152C5C50B31C3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "08E0A792574FFDB9"
+			title: "Need Coins?"
+			x: 4.125d
+			y: 6.55d
+			description: [
+				"Look for the bounty pages lower in this list. Those jobs never run out."
+				"{\"text\": \"Show me the jobs\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2D73A7AB891E2A95\"}}"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:writable_book"
+			}
+			optional: true
+			rewards: [ ]
+			tasks: [
+				{
+					id: "03F8C0F04983C012"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "02F7A38F8AD3D91E"
+			title: "Steak Night"
+			x: 9.544d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:cooked_beef"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "6AFA148C2FA8E30D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "37E0CBF6457DD934"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "1566CCD2C18EF8D5"
+			title: "Bread"
+			x: 12.731d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:bread"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "4D5A0DA3C21DD1ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "34AFE5A4620A76CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "55373415A2BE100D"
+			title: "Emergency Cake"
+			x: 15.919d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:cake"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1A6A1D328AB05520"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "7C26B0FFB55CB2EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "38C5B62FE56DF2EE"
+			title: "Golden Carrots"
+			x: 19.106d
+			y: 4.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:golden_carrot"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "533ABF6F86F8C1AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "730D2ED1E4F76759"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "273AE6BE57808CB9"
+			title: "Golden Apples"
+			x: 11.137d
+			y: 6.55d
+			icon: {
+				Count: 1b
+				id: "minecraft:golden_apple"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "5D7A6E9CBD2B4D06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "47BF9004060C30C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "40931BBFCD2EB1B2"
+			title: "Shiny Carrot"
+			x: 14.325d
+			y: 6.55d
+			description: [
+				"An enchanted golden carrot. Rabbits would riot."
+			]
+			icon: {
+				Count: 1b
+				id: "midashunger:enchanted_golden_carrot"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0FADEFD8206063E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "midashunger:enchanted_golden_carrot"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "4FE28A1F55A62E2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "684108949C69D8AA"
+			title: "Full Heal"
+			x: 17.512d
+			y: 6.55d
+			description: [
+				"Full health and a full belly, right now. Cheaper than a funeral."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:heart_of_the_sea"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "73EE8E5D97793573"
+					type: "command"
+					command: "/effect give {p} minecraft:instant_health 1 10"
+					elevate_perms: true
+					team_reward: true
+				}
+				{
+					id: "7C524A1779DA30DC"
+					type: "command"
+					command: "/effect give {p} minecraft:saturation 5 10"
+					elevate_perms: true
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0F096E713E7F0E34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "780DC45DB9987B4E"
+			title: "Torches"
+			x: 1.575d
+			y: 9.8d
+			icon: {
+				Count: 1b
+				id: "minecraft:torch"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "6CC3F2C86B6108A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 64
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "3C171D08828F185F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "01946BC0ADF6DF0E"
+			title: "Ladders"
+			x: 4.125d
+			y: 9.8d
+			icon: {
+				Count: 1b
+				id: "minecraft:ladder"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "45A0744748A1E363"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ladder"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0EC7A5F6C1B247B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "5ADA1A66B55F2135"
+			title: "Panic Blocks"
+			x: 6.675d
+			y: 9.8d
+			description: [
+				"A stack of stone to pillar up, wall off or bridge over. Creepers hate this trick."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:cobbled_deepslate"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0998F388E54C5AB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobbled_deepslate"
+					}
+					count: 64
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0CB17E08E56CEA47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2EF56F0D1B19BDEB"
+			title: "Scaffolding"
+			x: 9.225d
+			y: 9.8d
+			icon: {
+				Count: 1b
+				id: "minecraft:scaffolding"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "426CB735E5A2B52C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:scaffolding"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "06C6B8D87A90ACE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "4C6DC67896F9CC7B"
+			title: "Water Bucket"
+			x: 11.775d
+			y: 9.8d
+			description: [
+				"Puts out fire, breaks falls, ends arguments with lava."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:water_bucket"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1B3C1D56E90E8D00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "3E08E8317CCFB9B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "445EFB5E8F61EB9D"
+			title: "Escape Pearls"
+			x: 14.325d
+			y: 9.8d
+			description: [
+				"Throw, teleport, regret nothing."
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:ender_pearl"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "620422E575B4022E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1AC5BAE4B73F95CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7D3CC6858A40ED7C"
+			title: "Arrows"
+			x: 16.875d
+			y: 9.8d
+			icon: {
+				Count: 1b
+				id: "minecraft:arrow"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "61A35959374848A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 64
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0F795BA59EE77189"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "7496DA81022D0D87"
+			title: "Rockets"
+			x: 19.425d
+			y: 9.8d
+			description: [
+				"For your wings."
+			]
+			dependencies: [
+				"00E6632B2BB60B9F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "minecraft:firework_rocket"
+			}
+			optional: true
+			can_repeat: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "1E7C6C2DEFCE42EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "281ED2F779493A9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "0A95122E1B50A635"
+			title: "Glass"
+			x: 1.575d
+			y: 13.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:glass"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "0750E5801BD308C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "65A9B7F7CA2A3F7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "0B127CEAAEB72AB3"
+			title: "Wool"
+			x: 4.125d
+			y: 13.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:white_wool"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "369839A2D748B1B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "3F7CFA6D0F54D09C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2AEC0F97ABD66563"
+			title: "Oak Logs"
+			x: 6.675d
+			y: 13.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:oak_log"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "374F0656F65805CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0366D18727E72629"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "1CD090AF4A40B6F3"
+			title: "Bricks"
+			x: 9.225d
+			y: 13.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:bricks"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "5BB0713657604E70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bricks"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "292B9DB83E5BAE3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "3D22243A10F074E2"
+			title: "Quartz Blocks"
+			x: 1.575d
+			y: 15.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:quartz_block"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "02DE9DD0122F3AA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz_block"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5B4A8EDA5FE094F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "76D4BCD693BB0480"
+			title: "Concrete"
+			x: 4.125d
+			y: 15.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:white_concrete"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "5DD59AFFB0044EC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_concrete"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "15762DA4C64F7B8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "558C33E8CCA474C9"
+			title: "Lanterns"
+			x: 6.675d
+			y: 15.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:lantern"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "32BC2A27E729F382"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lantern"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "23C990B269E7B9F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "24C01CCAE0346F80"
+			title: "Dye Box"
+			x: 9.225d
+			y: 15.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:red_dye"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "3575C18A0C0C1A8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:red_dye"
+					}
+					count: 8
+					team_reward: true
+				}
+				{
+					id: "28A63564CF5CBC28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:yellow_dye"
+					}
+					count: 8
+					team_reward: true
+				}
+				{
+					id: "4D33B3C7386323AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blue_dye"
+					}
+					count: 8
+					team_reward: true
+				}
+				{
+					id: "4BC6BAA95579EAE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_dye"
+					}
+					count: 8
+					team_reward: true
+				}
+				{
+					id: "4196229254F79F2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:black_dye"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "615EC5748247C404"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "32C7D8AB283BFCEA"
+			title: "String"
+			x: 11.775d
+			y: 13.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:string"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1665BF5D5F35B783"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "241F2C449B8A6D06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "0D95B165946D3F4C"
+			title: "Coal"
+			x: 14.325d
+			y: 13.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:coal"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "49C26FC0BBA8FFFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6C3C7606050A140C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "36D0F3D5B502130E"
+			title: "Leather"
+			x: 16.875d
+			y: 13.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:leather"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "51D82241740B39EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2BFC60FE5CF5EA3D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "3EE1A1CBCE973AAD"
+			title: "Redstone"
+			x: 19.425d
+			y: 13.05d
+			icon: {
+				Count: 1b
+				id: "minecraft:redstone"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "1265E00AF4059A41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5386A955376144D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "232C6836AAAE04C0"
+			title: "Lapis"
+			x: 11.775d
+			y: 15.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:lapis_lazuli"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "3E6FABF49B716A6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5A8B156B99B9ABFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "63F4AB89B2D8B919"
+			title: "Slime Balls"
+			x: 14.325d
+			y: 15.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:slime_ball"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "15D67D6CC2A5C6D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:slime_ball"
+					}
+					count: 8
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "45BE6E9A2461F809"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "2215ACA061C3C95F"
+			title: "Nether Quartz"
+			x: 16.875d
+			y: 15.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:quartz"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "2C7692054B6E5659"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 32
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1EB20F6CEA6170F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+		}
+		{
+			id: "18A5ABB446F4FF7B"
+			title: "Iron"
+			x: 19.425d
+			y: 15.3d
+			icon: {
+				Count: 1b
+				id: "minecraft:iron_ingot"
+			}
+			optional: true
+			can_repeat: true
+			rewards: [
+				{
+					id: "606026AE3AC876ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "7EEA983C654D9283"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8L
+					consume_items: true
+				}
+			]
+		}
+	]
+	title: "Corner Shop"
+}
