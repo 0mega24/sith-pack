@@ -19,6 +19,7 @@ import dev.omega.sithcompanion.item.OopsItem;
 import dev.shadowsoffire.apotheosis.ench.asm.EnchHooks;
 import dev.shadowsoffire.apotheosis.ench.library.EnchLibraryTile;
 import io.netty.buffer.Unpooled;
+import java.util.List;
 import java.util.UUID;
 import java.util.function.Consumer;
 import net.minecraft.core.BlockPos;
@@ -230,6 +231,8 @@ public class CompanionTests {
 
     private static void withQuest(GameTestHelper h, dev.ftb.mods.ftblibrary.config.Tristate consumes, Consumer<Object[]> then) {
         ServerQuestFile f = ServerQuestFile.INSTANCE;
+        // the file is saved after the test, so the last run left its quests here
+        for (Chapter old : List.copyOf(f.getAllChapters())) f.deleteObject(old.id);
         ServerPlayer p = player(h);
         var team = FTBTeamsAPI.api().getManager().getTeamForPlayerID(p.getUUID()).orElse(null);
         if (team == null) {
@@ -250,7 +253,7 @@ public class CompanionTests {
         try {
             then.accept(new Object[] {p, f.getOrCreateTeamData(team), q});
         } finally {
-            f.deleteObject(c.id); // the file is saved, and the next run would find it
+            f.deleteObject(c.id);
         }
     }
 
