@@ -26,10 +26,10 @@ public final class FloatingItem {
         double turn = ((Util.getMillis() + Math.floorMod(seed, 6000L)) % (long) TURN) / TURN;
         var pose = g.pose();
         pose.pushPose();
-        pose.translate(w / 2.0, h * (0.62 + 0.04 * Math.sin(turn * 2 * Math.PI)), 100);
+        pose.translate(w / 2.0, h * (1.0 + 0.04 * Math.sin(turn * 2 * Math.PI)), 100);
         pose.scale(1, 1, pose.last().pose().m00()); // the book stretches only x and y, which bends the light
         pose.mulPoseMatrix(new Matrix4f().scaling(1, -1, 1)); // the matrix alone, so the light still comes from above
-        pose.scale(h * 1.4f, h * 1.4f, h * 1.4f);
+        pose.scale(h * 3, h * 3, h * 3); // an item on the ground is drawn at a third of its size, above the middle
         pose.mulPose(Axis.XP.rotationDegrees(18));
         pose.mulPose(Axis.YP.rotationDegrees((float) (turn * 360)));
         Lighting.setupFor3DItems();
