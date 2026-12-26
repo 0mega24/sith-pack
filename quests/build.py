@@ -163,7 +163,7 @@ class Book:
         page = next((self.guide[i] for i in [*items, q["opts"].get("icon", "")] if i in self.guide), None)
         if not page:
             return []
-        click = {"action": "run_command", "value": f"/guidemec open sithcraft:guide {page[0]}"}
+        click = {"action": "run_command", "value": f"/helper {page[0]}"}
         return ["", json.dumps({"text": f"Helper page: {page[1]}", "color": "aqua", "underlined": True, "clickEvent": click})]
 
     def quest(self, q, side):
@@ -564,7 +564,7 @@ def guide_pages():
         head = f.read_text().split("---")[1]
         title = re.search(r"^  title: \"?(.+?)\"?$", head, re.M)
         for item in re.findall(r"^  - (\S+)$", head, re.M):
-            out[item] = (f"sithcraft:{f.relative_to(root)}", title[1])
+            out[item] = (str(f.relative_to(root)), title[1])
     return out
 
 

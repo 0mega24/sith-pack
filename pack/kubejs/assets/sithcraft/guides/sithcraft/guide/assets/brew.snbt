@@ -1,0 +1,43 @@
+{
+    DataVersion: 3465,
+    size: [5, 6, 3],
+    data: [
+        {pos: [0, 0, 0], state: "minecraft:nether_bricks"},
+        {pos: [0, 0, 1], state: "minecraft:red_nether_bricks"},
+        {pos: [0, 0, 2], state: "minecraft:nether_bricks"},
+        {pos: [1, 0, 0], state: "minecraft:red_nether_bricks"},
+        {pos: [1, 0, 1], state: "minecraft:nether_bricks"},
+        {pos: [1, 0, 2], state: "minecraft:red_nether_bricks"},
+        {pos: [2, 0, 0], state: "minecraft:nether_bricks"},
+        {pos: [2, 0, 1], state: "minecraft:red_nether_bricks"},
+        {pos: [2, 0, 2], state: "minecraft:nether_bricks"},
+        {pos: [3, 0, 0], state: "minecraft:red_nether_bricks"},
+        {pos: [3, 0, 1], state: "minecraft:nether_bricks"},
+        {pos: [3, 0, 2], state: "minecraft:red_nether_bricks"},
+        {pos: [4, 0, 0], state: "minecraft:nether_bricks"},
+        {pos: [4, 0, 1], state: "minecraft:red_nether_bricks"},
+        {pos: [4, 0, 2], state: "minecraft:nether_bricks"},
+        {pos: [2, 1, 1], state: "minecraft:barrel{facing:north,open:false}", nbt: {Items:[],id:"minecraft:barrel"}},
+        {pos: [2, 2, 1], state: "minecraft:hopper{enabled:true,facing:down}", nbt: {Items:[],TransferCooldown:0,id:"minecraft:hopper"}},
+        {pos: [3, 2, 0], state: "minecraft:lever{face:wall,facing:north,powered:true}"},
+        {pos: [3, 2, 1], state: "minecraft:nether_bricks"},
+        {pos: [1, 3, 1], state: "minecraft:hopper{enabled:true,facing:east}", nbt: {Items:[],TransferCooldown:0,id:"minecraft:hopper"}},
+        {pos: [2, 3, 1], state: "minecraft:brewing_stand{has_bottle_0:false,has_bottle_1:false,has_bottle_2:false}", nbt: {BrewTime:0s,Fuel:20b,Items:[{Count:9b,Slot:3b,id:"minecraft:nether_wart"},{Count:8b,Slot:4b,id:"minecraft:blaze_powder"}],id:"minecraft:brewing_stand"}},
+        {pos: [3, 3, 1], state: "minecraft:hopper{enabled:true,facing:west}", nbt: {Items:[{Count:1b,Slot:0b,id:"minecraft:blaze_powder"}],TransferCooldown:1,id:"minecraft:hopper"}},
+        {pos: [1, 4, 1], state: "minecraft:barrel{facing:north,open:false}", nbt: {Items:[],id:"minecraft:barrel"}},
+        {pos: [2, 4, 1], state: "minecraft:hopper{enabled:true,facing:down}", nbt: {Items:[{Count:1b,Slot:0b,id:"minecraft:nether_wart"}],TransferCooldown:1,id:"minecraft:hopper"}},
+        {pos: [3, 4, 1], state: "minecraft:barrel{facing:north,open:false}", nbt: {Items:[{Count:54b,Slot:0b,id:"minecraft:blaze_powder"}],id:"minecraft:barrel"}},
+        {pos: [2, 5, 1], state: "minecraft:barrel{facing:north,open:false}", nbt: {Items:[{Count:54b,Slot:0b,id:"minecraft:nether_wart"}],id:"minecraft:barrel"}}
+    ],
+    entities: [],
+    palette: [
+        "minecraft:nether_bricks",
+        "minecraft:red_nether_bricks",
+        "minecraft:barrel{facing:north,open:false}",
+        "minecraft:hopper{enabled:true,facing:down}",
+        "minecraft:lever{face:wall,facing:north,powered:true}",
+        "minecraft:hopper{enabled:true,facing:east}",
+        "minecraft:brewing_stand{has_bottle_0:false,has_bottle_1:false,has_bottle_2:false}",
+        "minecraft:hopper{enabled:true,facing:west}"
+    ]
+}

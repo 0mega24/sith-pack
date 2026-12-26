@@ -1,0 +1,23 @@
+0 0 0 ae2:sky_stone_brick	
+0 0 1 ae2:smooth_sky_stone_block	
+0 0 2 ae2:sky_stone_brick	
+1 0 0 ae2:smooth_sky_stone_block	
+1 0 1 ae2:sky_stone_brick	
+1 0 2 ae2:smooth_sky_stone_block	
+2 0 0 ae2:sky_stone_brick	
+2 0 1 ae2:smooth_sky_stone_block	
+2 0 2 ae2:sky_stone_brick	
+3 0 0 ae2:smooth_sky_stone_block	
+3 0 1 ae2:sky_stone_brick	
+3 0 2 ae2:smooth_sky_stone_block	
+4 0 0 ae2:sky_stone_brick	
+4 0 1 ae2:smooth_sky_stone_block	
+4 0 2 ae2:sky_stone_brick	
+5 0 0 ae2:smooth_sky_stone_block	
+5 0 1 ae2:sky_stone_brick	
+5 0 2 ae2:smooth_sky_stone_block	
+2 1 1 ae2:drive[facing=north,spin=0]	{inv:{item0:{Count:1b,id:"ae2:item_storage_cell_256k",tag:{amts:[L;9000L,900L,900L,900L,900L,2000L,900L,900L,900L],ic:17300L,keys:[{"#c":"ae2:i",id:"minecraft:raw_iron"},{"#c":"ae2:i",id:"gtceu:crushed_iron_ore"},{"#c":"ae2:i",id:"gtceu:purified_iron_ore"},{"#c":"ae2:i",id:"gtceu:pure_iron_dust"},{"#c":"ae2:i",id:"gtceu:iron_dust"},{"#c":"ae2:i",id:"minecraft:iron_ingot"},{"#c":"ae2:i",id:"minecraft:raw_gold"},{"#c":"ae2:i",id:"minecraft:raw_copper"},{"#c":"ae2:i",id:"minecraft:coal"}]}},item1:{Count:1b,id:"ae2:item_storage_cell_4k",tag:{}},item2:{Count:1b,id:"ae2:item_storage_cell_16k",tag:{}},item3:{Count:1b,id:"ae2:item_storage_cell_64k",tag:{}},item4:{Count:1b,id:"ae2:item_storage_cell_1k",tag:{}},item5:{Count:1b,id:"ae2:item_storage_cell_256k",tag:{}},item6:{Count:1b,id:"ae2:item_storage_cell_4k",tag:{}},item7:{Count:1b,id:"ae2:item_storage_cell_16k",tag:{}},item8:{Count:1b,id:"ae2:item_storage_cell_64k",tag:{}},item9:{Count:1b,id:"ae2:item_storage_cell_1k",tag:{}}},priority:0,proxy:{e:21.465625d,p:-1},visual:{cell0:{id:"ae2:item_storage_cell_256k",state:"not_empty"},cell1:{id:"ae2:item_storage_cell_4k",state:"empty"},cell2:{id:"ae2:item_storage_cell_16k",state:"empty"},cell3:{id:"ae2:item_storage_cell_64k",state:"empty"},cell4:{id:"ae2:item_storage_cell_1k",state:"empty"},cell5:{id:"ae2:item_storage_cell_256k",state:"empty"},cell6:{id:"ae2:item_storage_cell_4k",state:"empty"},cell7:{id:"ae2:item_storage_cell_16k",state:"empty"},cell8:{id:"ae2:item_storage_cell_64k",state:"empty"},cell9:{id:"ae2:item_storage_cell_1k",state:"empty"},online:1b},id:"ae2:drive"}
+3 1 1 ae2:cable_bus[light_level=0,waterlogged=false]	{cable:{gn:{e:21.465625d,p:-1},id:"ae2:fluix_smart_cable",visual:{channelsEast:8,channelsUp:8,channelsWest:8,connections:["up","west","east"],missingChannel:0b,powered:1b}},hasRedstone:2,visual:{},id:"ae2:cable_bus"}
+4 1 1 ae2:energy_acceptor	{internalCurrentPower:0.0d,proxy:{e:21.465625d,p:-1},visual:{},id:"ae2:energy_acceptor"}
+5 1 1 mekanism:ultimate_energy_cube[facing=west,fluid_logged=empty]	{Items:[],componentConfig:{config0:{side0:4,side1:4,side2:4,side3:4,side4:4,side5:4},config6:{side0:1,side1:1,side2:1,side3:1,side4:1,side5:1},eject0:1b,eject6:0b},componentEjector:{color0:-1,color1:-1,color2:-1,color3:-1,color4:-1,color5:-1,strictInput:0b},componentFrequency:{},componentSecurity:{securityMode:0},component_inserter_config:[B;0B,0B,0B,0B,0B,0B],controlType:0,currentRedstone:15,redstone:0b,id:"mekanism:ultimate_energy_cube"}
+3 2 1 ae2:cable_bus[light_level=9,waterlogged=false]	{cable:{gn:{e:21.465625d,p:-1},id:"ae2:fluix_smart_cable",visual:{channelsDown:8,connections:["down"],missingChannel:0b,powered:1b}},hasRedstone:2,north:{filter_type:"ALL",gn:{e:21.465625d,p:-1},id:"ae2:crafting_terminal",sort_by:"NAME",sort_direction:"ASCENDING",spin:0b,view_mode:"ALL",visual:{missingChannel:0b,powered:1b}},visual:{},id:"ae2:cable_bus"}
