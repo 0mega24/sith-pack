@@ -20,7 +20,8 @@ public final class Config {
         .defineList("enchantmentCaps", List.of(
             "minecraft:depth_strider=3",
             "minecraft:quick_charge=5", "minecraft:swift_sneak=5", "minecraft:lure=10",
-            "minecraft:protection=9", "minecraft:frost_walker=14"), o -> o instanceof String s && s.contains("="));
+            "minecraft:protection=9", "minecraft:fire_protection=10", "minecraft:blast_protection=10",
+            "minecraft:projectile_protection=10", "minecraft:feather_falling=7", "minecraft:frost_walker=14"), o -> o instanceof String s && s.contains("="));
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> GUN_TIERS = B
         .comment("Items that tune a gun in an anvil, in order. Each one multiplies its damage by gunTierPower")
         .defineList("gunTiers", List.of(
