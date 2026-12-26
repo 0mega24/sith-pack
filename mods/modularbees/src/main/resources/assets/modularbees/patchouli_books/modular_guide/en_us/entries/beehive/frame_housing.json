@@ -1,0 +1,32 @@
+{
+  "name": "Beehive Frame Housing",
+  "icon": "modularbees:modular_frame_housing",
+  "read_by_default": true,
+  "category": "modularbees:beehive",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Beehive Frame Housing",
+      "text": "Beehive Frame Housing holds up to 3 frames. Each time the hive collects output, every frame loses 1 durability and breaks at 0. The effects of all frames in all housings are additive.$(br)Honey Frame: comb output x0.5, honey output x3.$(br)Resilient Frame: bees without a bound flower make 30% of their normal combs.$(br)Mutation Frame: each working bee has a 2% chance to make the combs of an offspring bee instead.$(br)Insulated Frame: overclocker electrode wear x0.5.$(br)Efficient Frame: overclocker power use x0.7.$(br)Thrifty Frame: treater food use x0.5.$(br)Cost frames stack by multiplying, down to a floor of x0.25 (set in the config)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "modularbees:modular_frame_housing"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "modularbees:honey_frame",
+      "recipe2": "modularbees:resilient_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "modularbees:mutation_frame",
+      "recipe2": "modularbees:insulated_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "modularbees:efficient_frame",
+      "recipe2": "modularbees:thrifty_frame"
+    }
+  ]
+}

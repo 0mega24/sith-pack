@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.glodblock.github.modularbees.mixins",
+  "plugin": "com.glodblock.github.modularbees.mixins.MBMixinConfig",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "mixins.modularbees.refmap.json",
+  "mixins": [
+    "BeeDataMixin",
+    "ItemBlockCardboardBoxMixin"
+  ],
+  "client": [
+    "AbstractContainerScreenMixin",
+    "ModelManagerMixin",
+    "ForgeClientXplatImplMixin"
+  ],
+  "server": []
+}

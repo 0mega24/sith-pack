@@ -1,0 +1,21 @@
+{
+  "name": "Beehive Link",
+  "icon": "modularbees:beehive_link",
+  "read_by_default": true,
+  "category": "modularbees:beehive",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Beehive Link",
+      "text": "Every second it moves comb from the hive output into a paired Centrifuge Link, if the centrifuge can process it. Pair them with the Link Wand: right-click this block, then right-click the Centrifuge Link. Max range is set in the config (default 32 blocks, same dimension)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "modularbees:beehive_link"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "modularbees:link_wand"
+    }
+  ]
+}

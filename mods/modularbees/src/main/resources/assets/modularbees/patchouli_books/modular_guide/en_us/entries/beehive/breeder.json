@@ -1,0 +1,17 @@
+{
+  "name": "Beehive Breeding Chamber",
+  "icon": "modularbees:modular_breeder",
+  "read_by_default": true,
+  "category": "modularbees:beehive",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Beehive Breeding Chamber",
+      "text": "Beehive Breeding Chamber breeds the bees that live in the Alvearies of the hive. Every minute it picks the first pair of bees that has a ProductiveBees breeding recipe, and the parents stay in the Alveary.$(br)It uses one empty bee cage, the breeding items of both parents, and gives a cage with the baby bee. Each chamber breeds on its own."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "modularbees:modular_breeder"
+    }
+  ]
+}

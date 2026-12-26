@@ -1,0 +1,39 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "ae2"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "key": {
+          "F": {
+            "tag": "forge:gems/fluix"
+          },
+          "I": {
+            "tag": "ae2:interface"
+          },
+          "P": {
+            "item": "minecraft:iron_bars"
+          },
+          "S": {
+            "item": "modularbees:modular_treater"
+          }
+        },
+        "pattern": [
+          "FIF",
+          "PSP"
+        ],
+        "result": {
+          "item": "modularbees:me_beehive_import"
+        },
+        "show_notification": true
+      }
+    }
+  ]
+}

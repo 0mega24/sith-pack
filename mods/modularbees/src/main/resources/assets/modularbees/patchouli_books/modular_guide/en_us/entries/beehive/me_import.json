@@ -1,0 +1,17 @@
+{
+  "name": "Beehive ME Import Hatch",
+  "icon": "modularbees:me_beehive_import",
+  "read_by_default": true,
+  "category": "modularbees:beehive",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Beehive ME Import Hatch",
+      "text": "Keeps the hive's input parts stocked from an ME network. Set the items to keep in its config slots.$(br)It fills empty cages and breeding items into Breeding Chambers, food into Treaters and electrodes into Overclockers, only as much as fits.$(br)The Beehive ME Export Hatch also sends filled cages to the network."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "modularbees:me_beehive_import"
+    }
+  ]
+}

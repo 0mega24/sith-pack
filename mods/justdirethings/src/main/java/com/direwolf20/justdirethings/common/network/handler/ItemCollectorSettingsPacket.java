@@ -1,0 +1,27 @@
+package com.direwolf20.justdirethings.common.network.handler;
+
+import com.direwolf20.justdirethings.common.blockentities.ItemCollectorBE;
+import com.direwolf20.justdirethings.common.containers.ItemCollectorContainer;
+import com.direwolf20.justdirethings.common.network.data.ItemCollectorSettingsPayload;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraftforge.network.NetworkEvent;
+
+import java.util.function.Supplier;
+
+public class ItemCollectorSettingsPacket {
+    public static final ItemCollectorSettingsPacket INSTANCE = new ItemCollectorSettingsPacket();
+
+    public static ItemCollectorSettingsPacket get() {
+        return INSTANCE;
+    }
+
+    public void handle(final ItemCollectorSettingsPayload payload, final Supplier<NetworkEvent.Context> context) {
+        Player sender = context.get().getSender();
+        AbstractContainerMenu container = sender.containerMenu;
+
+        if (container instanceof ItemCollectorContainer itemCollectorContainer && itemCollectorContainer.baseMachineBE instanceof ItemCollectorBE itemCollectorBE) {
+            itemCollectorBE.setSettings(payload.respectPickupDelay(), payload.showParticles());
+        }
+    }
+}
