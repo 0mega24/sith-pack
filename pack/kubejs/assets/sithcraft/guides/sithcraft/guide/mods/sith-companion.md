@@ -42,7 +42,7 @@ You find this mod only here. It has small joys, a mailbox for quests, and a pres
 | <ItemLink id="sithcompanion:scrapbook" /> | writes down your first times |
 | <ItemLink id="sithcompanion:honest_duplicator" /> | TNT and power in, more TNT out |
 
-Hold **H** on any item to see which quest wants it.
+Hold <KeyBind id="key.sithcompanion.explain" /> on any item to see which quest wants it.
 
 ## Start here
 Make the <ItemLink id="sithcompanion:matter_press" />.

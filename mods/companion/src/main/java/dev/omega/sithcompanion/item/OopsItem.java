@@ -1,6 +1,7 @@
 package dev.omega.sithcompanion.item;
 
 import dev.omega.sithcompanion.Companion;
+import dev.omega.sithcompanion.Config;
 import dev.omega.sithcompanion.block.FountainBlock;
 import java.util.ArrayList;
 import java.util.List;
@@ -39,7 +40,7 @@ import net.minecraftforge.items.ItemHandlerHelper;
 /** Takes back the last block you broke or placed. Five times, then it needs a night of sleep. */
 @Mod.EventBusSubscriber(modid = Companion.ID)
 public class OopsItem extends Item {
-    private static final int USES = 6, TICKS = 600; // the last point of durability stays, so it never breaks
+    private static final int USES = 6; // the last point of durability stays, so it never breaks
 
     /**
      * What to put back, and what the player owes for it. The world pays nothing twice: an undo of a broken
@@ -107,7 +108,7 @@ public class OopsItem extends Item {
     public static String undo(ServerPlayer p) {
         Step s = LAST.get(p);
         ServerLevel level = p.serverLevel();
-        if (s == null || s.dim != level.dimension() || level.getGameTime() - s.at > TICKS) return "nothing";
+        if (s == null || s.dim != level.dimension() || level.getGameTime() - s.at > Config.OOPS_SECONDS.get() * 20) return "nothing";
         BlockState now = level.getBlockState(s.pos);
         if (s.placed ? !untouched(s.now, now) : !now.canBeReplaced()) return "changed";
         if (!s.back.canSurvive(level, s.pos)) return "changed";

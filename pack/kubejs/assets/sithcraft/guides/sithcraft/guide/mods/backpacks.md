@@ -29,7 +29,7 @@ A bag that you wear. It keeps its content when you die, when you put it down and
 1. Get string and leather. Four pieces of naturalist fur also make one leather.
 2. Craft the <ItemLink id="sophisticatedbackpacks:backpack" />. Ours uses a barrel and less leather.
 3. Put it on: open your inventory and place it in the back slot, or hold it.
-4. Press **B** to open it.
+4. Press <KeyBind id="key.sophisticatedbackpacks.open_backpack" /> to open it.
 5. Make an <ItemLink id="sophisticatedbackpacks:upgrade_base" /> and turn it into your first upgrade.
 
 <Recipe id="kubejs:cross/backpack_1" />

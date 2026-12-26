@@ -33,7 +33,7 @@ Never walk the same way twice. Waystones are doors between places, two compasses
 2. Make your own <ItemLink id="waystones:waystone" /> at home and click it.
 3. Click any waystone and choose where to go. It costs a few levels.
 4. Take <ItemLink id="waystones:return_scroll" /> with you. One click and you are home.
-5. Press **J** for the big map. Double-click a place to save it.
+5. Press <KeyBind id="key.journeymap.map_toggle_alt" /> for the big map. Double-click a place to save it.
 
 <Row>
   <Recipe id="waystones:waystone" />

@@ -42,7 +42,7 @@ Tools for lazy hands. A laser that mines, a gadget that builds whole walls, and 
 </Row>
 
 ## What confuses people
-Sneak and right-click the air with a mining gadget to open its menu: size, speed and sound. A building gadget opens its menu with **G**. If yours is another key: Options, Controls, "Building Gadgets 2".
+Sneak and right-click the air with a mining gadget to open its menu: size, speed and sound. A building gadget opens its menu with <KeyBind id="key.buildinggadgets2.settings_menu" />. If yours is another key: Options, Controls, "Building Gadgets 2".
 A gadget with no power does nothing and says nothing. Check the little bar first.
 The Building Gadget takes blocks from your bag. Sneak and right-click a block to choose it.
 

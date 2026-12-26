@@ -18,10 +18,20 @@ The mod that belongs to Sithcraft. Forge 1.20.1.
 | Friend Compass | Points at your friend, or at your bed |
 | Fortune Cookie | Says something true |
 
-Crouch at a friend with an empty hand for a high five. Hold **H** on an item to see which quest wants it.
+Crouch at a friend with an empty hand for a high five. Hold **H** on an item to see which quest wants it. **F6** opens
+the Sithcraft Helper.
 
 The quest book opens each page in the middle, as large as it fits, with the name of every quest under its icon. A quest
 that repeats shows its price or its pay.
+
+## Keys and settings
+
+The keys are in Options, Controls, Key Binds, under "Sith Companion": a key, a mouse button, or none.
+
+| File | What you can change |
+|---|---|
+| `config/sithcompanion-common.toml` | Experience per level, highest enchantment levels, gun parts, fountain speed, high fives, pets that come home, parties, the time of the Oops Button, crouches for a dance |
+| `config/sithcompanion-client.toml` | Floating items, names under quests, pages that open in the middle |
 
 ## Compressed items
 

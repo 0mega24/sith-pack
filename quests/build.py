@@ -20,7 +20,8 @@ sections get frames on eight columns. Tasks and rewards are split with " ; ". "s
     tasks     ns:item*N  consume:ns:item*N  check  kill:ns:mob*N  dim:  adv:  structure:  biome:  observe:  xp:N
               stat:ns:stat*N  fluid:ns:fluid*mB. An item may carry {nbt}. "task|ns:item" shows that item as the icon.
     rewards   ns:item*N  xp:N  cmd:/command  choice:TABLE  random:TABLE (tables.txt)
-    text      " // " starts a new line. [[words|key]] alone on a line is a link to that quest
+    text      " // " starts a new line. [[words|key]] alone on a line is a link to that quest. <key.jump> shows the key
+              that the player has set
     options   xp=N (levels, and the coins)  shape=gear  size=1.5  icon=ns:item  optional  repeat  one (one need is enough)
               from=key (it hangs on this quest of the page)  after=key,key (more needs, from any page)
 
@@ -152,7 +153,8 @@ class Book:
     def line(self, text):
         m = re.fullmatch(r"\[\[(.+)\|(.+)\]\]", text)
         if not m:
-            return text
+            parts = re.split(r"<((?:\w+\.)*key\.[\w.]+)>", text)  # every second part is the name of a key
+            return json.dumps(["", *({"keybind": t, "color": "yellow"} if i % 2 else t for i, t in enumerate(parts) if t)]) if parts[1:] else text
         self.links.append(m[2])
         click = {"action": "change_page", "value": qid(m[2])}
         return json.dumps({"text": m[1], "color": "gold", "underlined": True, "clickEvent": click})

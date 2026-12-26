@@ -26,10 +26,11 @@ Mods that add no blocks, only help. Learn the first five keys and the pack becom
 |---|---|---|
 | **R** | an item | how to make it |
 | **U** | an item | what it is good for |
-| **H** | an item | which quest wants it |
+| <KeyBind id="key.sithcompanion.explain" /> | an item | which quest wants it |
 | **A** | an item in the list | keep it as a favorite |
-| **J** | anywhere | the big map |
-| **B** | anywhere | the backpack |
+| <KeyBind id="key.sithcompanion.helper" /> | anywhere | this helper |
+| <KeyBind id="key.journeymap.map_toggle_alt" /> | anywhere | the big map |
+| <KeyBind id="key.sophisticatedbackpacks.open_backpack" /> | anywhere | the backpack |
 | <KeyBind id="key.ftbultimine" /> | hold it and mine (at first the key left of 1) | the whole vein or tree comes down |
 | <KeyBind id="key.ok_zoomer.zoom" /> | anywhere | look closer |
 | <KeyBind id="key.freecam.toggle" /> | anywhere | the camera flies, you stay |

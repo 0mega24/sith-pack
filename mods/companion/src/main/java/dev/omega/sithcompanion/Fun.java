@@ -48,7 +48,7 @@ public final class Fun {
     public static void touch(PlayerInteractEvent.EntityInteract e) {
         Player p = e.getEntity();
         if (e.getHand() != InteractionHand.MAIN_HAND || !p.getMainHandItem().isEmpty() || !(e.getLevel() instanceof ServerLevel level)) return;
-        if (e.getTarget() instanceof Player other) {
+        if (e.getTarget() instanceof Player other && Config.HIGH_FIVES.get()) {
             five(level, p, other);
         } else if (p.isShiftKeyDown() && e.getTarget() instanceof Animal a) {
             pat(level, p, a);
@@ -61,7 +61,7 @@ public final class Fun {
 
     /** Who crouches with an empty hand and looks at a friend holds that hand up. */
     static void greet(ServerPlayer p) {
-        if (!p.getMainHandItem().isEmpty()) return;
+        if (!Config.HIGH_FIVES.get() || !p.getMainHandItem().isEmpty()) return;
         Vec3 eye = p.getEyePosition();
         EntityHitResult hit = ProjectileUtil.getEntityHitResult(p.level(), p, eye, eye.add(p.getLookAngle().scale(4)), p.getBoundingBox().inflate(4), e -> e instanceof Player && !e.isSpectator());
         if (hit != null && p.hasLineOfSight(hit.getEntity())) five(p.serverLevel(), p, (Player) hit.getEntity());
@@ -95,7 +95,7 @@ public final class Fun {
         level.sendParticles(ParticleTypes.HEART, a.getX(), a.getY() + a.getBbHeight() + 0.2, a.getZ(), 3, 0.3, 0.1, 0.3, 0);
         level.playSound(null, a.blockPosition(), SoundEvents.WOOL_PLACE, SoundSource.NEUTRAL, 1, 1.5F);
         a.heal(1);
-        if (a instanceof OwnableEntity o && o.getOwnerUUID() != null && !a.getPersistentData().getBoolean(LOVED)) {
+        if (a instanceof OwnableEntity o && o.getOwnerUUID() != null && Config.PETS_GO_HOME.get() && !a.getPersistentData().getBoolean(LOVED)) {
             a.getPersistentData().putBoolean(LOVED, true);
             p.displayClientMessage(Component.translatable("sithcompanion.pet.loved", a.getDisplayName()), true);
         }
@@ -106,7 +106,7 @@ public final class Fun {
     public static void petDies(LivingDeathEvent e) {
         LivingEntity pet = e.getEntity();
         if (!(pet.level() instanceof ServerLevel level) || !(pet instanceof OwnableEntity o) || o.getOwnerUUID() == null) return;
-        if (!pet.getPersistentData().getBoolean(LOVED)) return;
+        if (!Config.PETS_GO_HOME.get() || !pet.getPersistentData().getBoolean(LOVED)) return;
         e.setCanceled(true);
         pet.setHealth(pet.getMaxHealth());
         pet.clearFire();
@@ -133,7 +133,7 @@ public final class Fun {
 
     /** Called every tick by a jukebox that plays. */
     static void party(ServerLevel level, BlockPos pos) {
-        if (level.getGameTime() % 10 != 0) return;
+        if (level.getGameTime() % 10 != 0 || !Config.PARTIES.get()) return;
         for (Animal a : level.getEntitiesOfClass(Animal.class, new AABB(pos).inflate(8))) {
             a.setYRot(a.getYRot() + 45);
             a.setYBodyRot(a.getYRot());

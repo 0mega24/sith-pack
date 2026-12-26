@@ -44,4 +44,4 @@ You can play this pack without a goal. If you want one, this is it: three circui
 
 It is the key for everything after it. The creative blocks and cells of this pack all ask for a Holocron, and there is a recipe for each of them.
 
-Hold H on any of these items to see which quest wants it, and R to see its recipe.
+Hold <KeyBind id="key.sithcompanion.explain" /> on any of these items to see which quest wants it, and R to see its recipe.

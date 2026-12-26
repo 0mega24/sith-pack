@@ -33,7 +33,7 @@ Good for people who do not like to stand next to a zombie.
 1. Make the <ItemLink id="tacz:gun_smith_table" /> from logs and iron.
 2. Open it, choose a **pistol**. It shows the parts. Click Craft.
 3. Make the <ItemLink id="tacz:ammo_box" /> and the **Ammo Assembly Table**. Make ammunition **for that gun**. The gun tells you the name of its ammo.
-4. Carry the ammo, press **R** to reload, shoot with left-click, aim with right-click.
+4. Carry the ammo, press <KeyBind id="key.tacz.reload.desc" /> to reload, shoot with left-click, aim with right-click.
 5. Practice on a <ItemLink id="tacz:target" />.
 
 <Row>
@@ -46,7 +46,7 @@ Good for people who do not like to stand next to a zombie.
 ## What confuses people
 - All guns are one item with a different label inside. Search for the name of the gun in EMI, not for "gun".
 - Each ammo type fits only its own guns.
-- Attachments (sights, grips, silencer) come from the **Attachment Table**. Hold the gun and press **Z** for the refit screen.
+- Attachments (sights, grips, silencer) come from the **Attachment Table**. Hold the gun and press <KeyBind id="key.tacz.refit.desc" /> for the refit screen.
 - Shots are heard far away. A silencer helps.
 
 The keys can be different on your computer: Options, Controls, search "TACZ".
