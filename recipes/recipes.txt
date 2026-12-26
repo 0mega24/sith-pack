@@ -1,0 +1,451 @@
+# chapter | kind | machine | inputs | output | why
+# kind: new (custom item), short (cheaper or faster way, the original stays), gate (the original goes), keep (keepsake)
+# machine: grid = 9 slots row by row, "-" is empty. Others list inputs in order; see build.py MACHINES.
+1|short|shapeless|naturalist:antler minecraft:flint|minecraft:bone_meal*6|Shed antlers feed the first field
+1|short|shapeless|naturalist:fur*4|minecraft:leather|Leather for the first backpack without hunting cows
+1|short|grid|- minecraft:string - minecraft:leather minecraft:barrel minecraft:leather - minecraft:leather -|sophisticatedbackpacks:backpack|A barrel already in the base becomes a backpack
+1|short|shapeless|minecraft:charcoal quark:soul_bead minecraft:stick|minecraft:soul_torch*8|A use for the first Quark oddity you find
+1|keep|grid|- minecraft:torch - minecraft:torch minecraft:glass_bottle minecraft:torch - minecraft:oak_planks -|kubejs:first_torch|Made on day one, wanted again on the last day
+2|short|shapeless|minecraft:ender_pearl waystones:warp_dust minecraft:paper*3|waystones:return_scroll*3|Cheaper trips home
+2|short|grid|minecraft:copper_ingot minecraft:chest minecraft:copper_ingot minecraft:chest minecraft:redstone minecraft:chest minecraft:copper_ingot minecraft:chest minecraft:copper_ingot|sophisticatedstorage:controller|Storage controller from copper, before gold is common
+2|short|shapeless|sophisticatedstorage:upgrade_base minecraft:hopper simplemagnets:basicmagnet|sophisticatedbackpacks:magnet_upgrade|The hand magnet turns into a backpack upgrade
+2|short|grid|minecraft:stone minecraft:ender_pearl minecraft:stone minecraft:ender_pearl waystones:warp_dust minecraft:ender_pearl minecraft:stone minecraft:ender_pearl minecraft:stone|elevatorid:elevator_white*4|Elevators for a tall first base
+2|keep|grid|- minecraft:gold_ingot - - storagedrawers:upgrade_template - - minecraft:tripwire_hook -|kubejs:front_door_key|The key to a house worth filling
+3|made|shapeless|minecraft:bone_meal*4 naturalist:snail_shell|industrialforegoing:fertilizer*4|Snails feed the fields
+3|made|shapeless|productivebees:honey_treat minecraft:golden_carrot|midashunger:enchanted_golden_carrot|Bee farms improve the best snack
+3|short|grid|minecraft:terracotta mysticalagriculture:inferium_essence minecraft:terracotta minecraft:terracotta minecraft:hopper minecraft:terracotta - minecraft:terracotta -|botanypots:terracotta_hopper_botany_pot|Hopper pots become the first automatic farm
+3|short|shapeless|cookingforblockheads:recipe_book minecraft:potato*4 minecraft:furnace|cookingforblockheads:toaster|A nod to the toaster that comes much later
+3|keep|asm:lv|minecraft:potato*64 minecraft:paper*4 minecraft:string*2|kubejs:potato_sack|64 potatoes in, worth 128 in the compressor
+4|short|asm:lv|minecraft:raw_iron*4 bloodmagic:arcaneashes|gtceu:iron_dust*10|Arcane ashes stretch early iron
+4|short|infuse:redstone:10|minecraft:copper_ingot|gtceu:red_alloy_ingot*2|Mekanism makes the first GregTech wire metal
+4|short|alchemy:100|gtceu:raw_cassiterite minecraft:redstone bloodmagic:basiccuttingfluid|gtceu:tin_dust*4|Cutting fluid doubles vein tin
+4|short|grid|minecraft:iron_ingot gtceu:steel_ingot minecraft:iron_ingot minecraft:redstone mininggadgets:upgrade_empty minecraft:redstone minecraft:iron_ingot justdirethings:ferricore_ingot minecraft:iron_ingot|mininggadgets:mininggadget_simple|Steel and Ferricore replace the diamonds in the first laser drill
+4|keep|grid|- minecraft:iron_ingot - minecraft:cobblestone gtceu:bronze_plate minecraft:cobblestone - minecraft:dirt -|kubejs:foreman_tag|Proof of a proper hole in the ground
+5|short|asm:lv|gtceu:steel_plate*4 minecraft:iron_ingot*4 minecraft:redstone_block|tacz:gun_smith_table|Skip hand crafting once steel runs
+5|short|shapeless|evilcraft:dark_gem minecraft:iron_ingot*2 minecraft:string|apotheosis:common_material*2|Dark gems feed the salvaging table
+5|short|energize:200000|minecraft:arrow*4 minecraft:glowstone_dust|minecraft:spectral_arrow*8|Powah charges arrows
+5|short|alchemy:200|minecraft:gunpowder minecraft:redstone bloodmagic:basiccuttingfluid|minecraft:tnt*2|Blood Magic becomes an ammunition supplier
+5|keep|grid|minecraft:paper minecraft:paper minecraft:paper minecraft:iron_nugget minecraft:target minecraft:iron_nugget - minecraft:gunpowder -|kubejs:range_card|Signed by nobody, laminated by hand
+6|short|shapeless|minecraft:compass naturalist:antler waystones:warp_dust|naturescompass:naturescompass|Find a biome before the first diamond
+6|short|apparatus:1500|minecraft:compass minecraft:amethyst_shard*2 waystones:warp_dust*2 minecraft:cobweb|explorerscompass:explorerscompass|An Ars route to structure finding
+6|short|mana:3000|minecraft:quartz|waystones:warp_dust*2|Mana pools make travel dust
+6|short|shapeless|minecraft:nautilus_shell*4 minecraft:prismarine_crystals*4|minecraft:heart_of_the_sea|No more endless treasure maps
+6|keep|grid|minecraft:paper minecraft:ender_pearl minecraft:paper minecraft:compass minecraft:map minecraft:recovery_compass minecraft:paper waystones:warp_dust minecraft:paper|kubejs:map_of_nowhere|It shows every place you have not been
+7|made|dissolve:industrialforegoing:essence:1000|minecraft:bookshelf*2 minecraft:amethyst_shard*2|apotheosis:hellshelf|Spare mob essence turns into shelves
+7|short|apparatus:3000|minecraft:enchanting_table apotheosis:hellshelf*2 apotheosis:seashelf*2|apotheosis:library|The first library no longer needs endgame shelves
+7|short|asm:hv|apotheosis:library ae2:engineering_processor*4 minecraft:ender_chest*2|apotheosis:ender_library|An AE2 route to the big library
+7|short|altar:2000:1|minecraft:book|minecraft:experience_bottle*4|The altar writes experience into books
+7|keep|grid|- minecraft:lapis_lazuli - minecraft:string apotheosis:library minecraft:string - minecraft:red_wool -|kubejs:bookmark|Marks page 1 of far too many
+8|short|energize:500000|minecraft:blaze_rod minecraft:glowstone_dust*2|minecraft:blaze_powder*6|Six powder from one rod
+8|short|blood:1000|minecraft:ghast_tear|evilcraft:corrupted_tear|A second road into EvilCraft machines
+8|short|energize:3000000|minecraft:netherite_scrap*3 minecraft:gold_ingot*2 evilcraft:dark_gem|minecraft:netherite_ingot|One netherite scrap less for each ingot
+8|short|shapeless|minecraft:ender_eye*2 evilcraft:dark_gem minecraft:shulker_shell|minecraft:ender_chest*2|Two chests from one shulker shell
+8|keep|grid|minecraft:obsidian minecraft:ender_eye minecraft:obsidian minecraft:blaze_powder minecraft:book minecraft:ghast_tear minecraft:obsidian minecraft:chorus_fruit minecraft:obsidian|kubejs:ender_passport|Stamped in two dimensions
+9|short|asm:lv|gtceu:steel_plate*2 pipez:item_pipe*4 minecraft:redstone*2|laserio:laser_node*2|Pipes upgrade into lasers
+9|short|grid|minecraft:stone minecraft:redstone minecraft:stone minecraft:redstone gtceu:basic_electronic_circuit minecraft:redstone minecraft:stone minecraft:glass_pane minecraft:stone|computercraft:computer_normal*2|One circuit makes two computers
+9|short|shapeless|laserio:laser_connector*2 rftoolsbase:infused_enderpearl minecraft:redstone|xnet:connector_blue*4|XNet from spare laser parts
+9|short|asm:mv|computercraft:computer_advanced gtceu:good_electronic_circuit*2 ae2:interface|advancedperipherals:me_bridge|Computers talk to AE2 earlier
+9|keep|grid|- minecraft:bread - minecraft:redstone computercraft:disk minecraft:redstone - minecraft:bread -|kubejs:breakfast_program|10 PRINT TOAST
+10|short|energize:300000|minecraft:diamond ars_nouveau:source_gem*2|powah:crystal_niotic*2|Source gems split a diamond in two
+10|short|asm:lv|gtceu:red_alloy_plate*2 powah:dielectric_paste*2 minecraft:copper_ingot*3|powah:capacitor_basic*2|GregTech wire makes Powah parts
+10|short|imbue:4000|powah:crystal_blazing|powah:crystal_spirited|Ars Nouveau can finish the hard crystal
+10|short|asm:mv|mekanism:energy_tablet*2 fluxnetworks:flux_dust*8 minecraft:obsidian*2|fluxnetworks:flux_core*4|Wireless power from Mekanism tablets
+10|keep|grid|gtceu:rubber_plate gtceu:rubber_plate gtceu:rubber_plate gtceu:rubber_plate powah:battery_basic gtceu:rubber_plate - minecraft:slime_ball -|kubejs:tongue_guard|Safety first, licking second
+11|new|grid|botania:manasteel_ingot botania:rune_mana botania:manasteel_ingot gtceu:basic_electronic_circuit ars_nouveau:source_gem gtceu:basic_electronic_circuit botania:manasteel_ingot gtceu:steel_plate botania:manasteel_ingot|kubejs:acolyte_circuit*4|First joint part: steam-age GregTech, first rune, first gem
+11|short|asm:lv|botania:livingwood_log*2 gtceu:sticky_resin*2|gtceu:rubber_plate*6|Living wood stretches resin
+11|short|circ:mv|kubejs:acolyte_circuit*2 mekanism:alloy_infused*2 gtceu:copper_single_wire*4|gtceu:good_electronic_circuit*3|The Acolyte Circuit pays back in tier 2 circuits
+11|short|blood:2000|gtceu:aluminium_dust|gtceu:aluminium_ingot|A slow blast furnace made of blood
+11|short|asm:ev|gtceu:titanium_plate*4 kubejs:adept_circuit*2 gtceu:ev_electric_motor*2|gtceu:ev_robot_arm*2|Joint circuits halve robot arms
+11|keep|grid|minecraft:paper minecraft:paper minecraft:paper minecraft:paper gtceu:basic_electronic_circuit minecraft:paper minecraft:brown_wool gtceu:steel_plate minecraft:brown_wool|kubejs:receipt_shoebox|Every bolt, in no order
+12|short|asm:lv|mekanism:ingot_osmium*2 gtceu:basic_electronic_circuit minecraft:redstone*2|mekanism:basic_control_circuit*4|An LV machine feeds the whole Mekanism start
+12|short|infuse:redstone:20|powah:steel_energized|mekanism:alloy_infused*4|Powah steel as an alloy base
+12|short|combine|mekanism:alloy_reinforced botania:mana_diamond|mekanism:alloy_atomic*2|Mana diamonds skip refined obsidian
+12|new|apparatus:5000|kubejs:acolyte_circuit mekanism:advanced_control_circuit*2 ae2:engineering_processor*2 powah:crystal_blazing bloodmagic:infusedslate botania:elementium_ingot|kubejs:adept_circuit*2|Second joint part: the middle of six mods
+12|keep|grid|mekanism:steel_casing mekanism:hdpe_sheet mekanism:steel_casing - minecraft:glass - - mekanism:ingot_refined_obsidian -|kubejs:jar_lid|Rated for one small singularity
+13|short|mana:3000|gtceu:steel_ingot|botania:manasteel_ingot*2|Any steel gives two manasteel
+13|short|energize:5000000|botania:manasteel_ingot botania:mana_pearl botania:mana_diamond|botania:terrasteel_ingot|Power instead of half a million mana
+13|short|runic:5000|minecraft:string ars_nouveau:air_essence ars_nouveau:source_gem|botania:rune_air*3|Ars essence makes an easier air rune
+13|short|elven|bloodmagic:reinforcedslate minecraft:quartz|botania:elf_quartz*8|Elves like slates
+13|short|runic:8000|gtceu:steel_plate minecraft:blaze_powder ars_nouveau:fire_essence|botania:rune_fire*3|The same trick for fire
+13|keep|grid|- botania:mana_string - botania:mana_string minecraft:pink_tulip botania:mana_string - botania:manasteel_ingot -|kubejs:florist_ribbon|Holds a bouquet too large for hands
+14|short|enrich|minecraft:amethyst_block|ars_nouveau:source_gem*4|Mekanism makes gems from amethyst
+14|short|mana:6000|minecraft:lapis_block|ars_nouveau:source_gem*8|So does a mana pool
+14|short|apparatus:2000|ars_nouveau:source_jar botania:mana_tablet minecraft:gold_block|ars_nouveau:relay_splitter*2|Relay parts from Botania
+14|short|infusion|ars_nouveau:source_gem_block mysticalagriculture:prudentium_essence*4 minecraft:amethyst_shard*4|ars_nouveau:conjuration_essence*4|Farmed essence becomes spell essence
+14|keep|apparatus:1000|minecraft:paper ars_nouveau:source_gem*2 minecraft:feather minecraft:ink_sac|kubejs:hall_pass|The signature is a small paw print
+15|short|altar:1000:0|minecraft:cobbled_deepslate_slab|bloodmagic:blankslate*2|Deepslate gives two slates
+15|short|blood:3000|bloodmagic:blankslate|bloodmagic:reinforcedslate|EvilCraft blood helps the altar
+15|short|alchemy:500|evilcraft:dark_gem_crushed minecraft:redstone minecraft:gunpowder minecraft:lapis_lazuli|bloodmagic:arcaneashes*3|Dark gems stretch ashes
+15|short|asm:mv|bloodmagic:blankrune gtceu:good_electronic_circuit bloodmagic:reinforcedslate|bloodmagic:speedrune*2|Machined runes, two at a time
+15|keep|grid|- minecraft:feather - minecraft:redstone bloodmagic:weakbloodorb minecraft:redstone - minecraft:iron_nugget -|kubejs:red_pen|The ink is not ink
+16|short|asm:lv|mysticalagriculture:prosperity_shard*4 minecraft:wheat_seeds*4|mysticalagriculture:prosperity_seed_base*6|Seed bases in bulk
+16|short|infusion|mysticalagriculture:tertium_essence ars_nouveau:source_gem*4 botania:mana_powder*4|mysticalagriculture:imperium_essence|Magic dust replaces three tertium
+16|short|dissolve:industrialforegoing:latex:500|mysticalagriculture:inferium_essence*4 industrialforegoing:fertilizer*2|mysticalagriculture:mystical_fertilizer*4|Latex farms support seed farms
+16|short|altar:5000:2|mysticalagriculture:soulium_dust|mysticalagriculture:soulium_ingot*2|Souls respond well to blood
+16|keep|grid|minecraft:paper mysticalagriculture:inferium_essence minecraft:paper minecraft:wheat_seeds mysticalagriculture:soulium_dust minecraft:wheat_seeds minecraft:paper minecraft:poppy minecraft:paper|kubejs:seed_apology|Dear Seed, we are sorry
+17|short|shapeless|productivebees:honey_treat botania:mana_powder*2 minecraft:honeycomb|modularbees:royal_treat*2|Mana makes bees feel important
+17|short|asm:mv|productivebees:upgrade_base gtceu:good_electronic_circuit minecraft:honeycomb_block*2|productivebees:upgrade_productivity*2|Two hive upgrades per circuit
+17|short|asm:hv|modularbees:modular_beehive_part*4 kubejs:acolyte_circuit*2 ae2:interface|modularbees:me_beehive_export|Hives deliver straight to AE2
+17|short|energize:1000000|minecraft:honeycomb_block*2 minecraft:glowstone|minecraft:honey_block*6|Charged honey
+17|keep|grid|minecraft:paper minecraft:paper minecraft:paper minecraft:honeycomb minecraft:dandelion minecraft:honeycomb - minecraft:stick -|kubejs:picket_sign|FAIR POLLEN NOW
+18|short|circ:lv|ae2:printed_silicon*2 gtceu:basic_electronic_circuit minecraft:gold_ingot minecraft:redstone*2|ae2:logic_processor*4|Four at once, no press
+18|short|circ:mv|ae2:printed_silicon*2 gtceu:good_electronic_circuit minecraft:diamond minecraft:redstone*2|ae2:engineering_processor*4|The same for engineering
+18|short|grid|ae2:smooth_sky_stone_block kubejs:acolyte_circuit ae2:smooth_sky_stone_block ae2:fluix_crystal gtceu:lv_machine_hull ae2:fluix_crystal ae2:smooth_sky_stone_block kubejs:acolyte_circuit ae2:smooth_sky_stone_block|ae2:controller*2|Two controllers from two joint circuits
+18|short|mana:10000|ae2:fluix_crystal|ae2:fluix_pearl|A pearl without the crafting
+18|short|asm:hv|ae2:cell_component_64k*2 kubejs:adept_circuit ae2:sky_dust*4|ae2:cell_component_256k|One adept circuit replaces a third component
+18|keep|grid|minecraft:paper - - - ae2:calculation_processor - - - -|kubejs:one_piece_of_paper|There is only one. In every timeline
+19|short|grid|minecraft:iron_ingot minecraft:glass_pane - minecraft:glass_pane bloodmagic:blankslate minecraft:glass_pane - minecraft:glass_pane minecraft:gold_ingot|hostilenetworks:prediction_matrix*48|A slate triples the output
+19|short|asm:mv|minecraft:clock mekanism:basic_control_circuit*2 minecraft:amethyst_shard*4|hostilenetworks:blank_data_model*4|Mekanism circuits hold mob data
+19|made|shapeless|minecraft:dirt miniutilities:cursed_earth*2 evilcraft:dark_gem|mob_grinding_utils:dreadful_dirt*3|Two mob floors become one
+19|made|apparatus:4000|minecraft:totem_of_undying minecraft:rotten_flesh*2 minecraft:bone*2|apotheosis:boss_summoner|Farmed drops call a mini boss
+19|keep|grid|minecraft:paper minecraft:rotten_flesh minecraft:paper minecraft:ink_sac hostilenetworks:blank_data_model minecraft:feather minecraft:paper minecraft:bone minecraft:paper|kubejs:exit_interview|Reason for leaving: sunlight
+20|short|energize:2000000|justdirethings:ferricore_ingot*2 minecraft:blaze_rod minecraft:gold_ingot|justdirethings:blazegold_ingot*2|Skip one goo step with power
+20|short|asm:hv|justdirethings:celestigem kubejs:acolyte_circuit rftoolsbase:machine_frame|rftoolsbuilder:builder|The quarry block from three mods
+20|short|dissolve:industrialforegoing:latex:1000|gtceu:rubber_plate*4 minecraft:iron_ingot*2|industrialforegoing:machine_frame_pity*2|Rubber saves latex
+20|short|asm:mv|cyclic:gem_amber*2 gtceu:mv_electric_motor minecraft:dispenser|cyclic:user|A machine that clicks for you
+20|keep|grid|- minecraft:stone_button - minecraft:red_concrete justdirethings:ferricore_ingot minecraft:red_concrete - minecraft:redstone_block -|kubejs:red_button|It does nothing. Everyone presses it
+21|short|apparatus:8000|minecraft:wither_skeleton_skull botania:life_essence*4 minecraft:soul_sand*2|minecraft:nether_star|Gaia essence helps with stars
+21|short|altar:20000:3|mutantmonsters:endersoul_hand|minecraft:ender_eye*16|A hand full of eyes
+21|short|runic:12000|minecraft:echo_shard botania:life_essence*2 minecraft:gold_block|botania:rune_wrath|An Ancient City shortcut to a sin rune
+21|short|shapeless|mutantmonsters:mutant_skeleton_rib*4 minecraft:bone_block*2 minecraft:wither_skeleton_skull|minecraft:wither_skeleton_skull*2|Mutant bones copy a skull
+21|keep|grid|minecraft:gold_nugget - minecraft:gold_nugget minecraft:gold_ingot minecraft:wither_skeleton_skull minecraft:gold_ingot minecraft:gold_ingot minecraft:gold_ingot minecraft:gold_ingot|kubejs:runner_up_crown|For everything that lost to you
+22|short|asm:ev|draconicevolution:draconium_dust*4 kubejs:adept_circuit minecraft:gold_ingot*4|draconicevolution:draconium_core*2|Adept circuits build Draconic cores
+22|new|fusion:WYVERN:20000000|kubejs:adept_circuit botania:terrasteel_ingot draconicevolution:draconium_core mekanism:ultimate_control_circuit gtceu:quantum_processor mysticalagriculture:supremium_ingot bloodmagic:demonslate|kubejs:lord_circuit*2|Third joint part: late game of six mods
+22|short|fusion:WYVERN:5000000|draconicevolution:draconium_block mythicbotany:alfsteel_ingot*2 powah:crystal_nitro*2|draconicevolution:awakened_draconium_ingot*2|A little awakened metal before the big ritual
+22|short|dissolve:industrialforegoing:ether_gas:500|draconicevolution:draconium_dust*4 evilcraft:dark_power_gem|draconicevolution:draconium_ingot*6|Wither gas refines draconium
+22|keep|grid|- minecraft:dragon_breath - draconicevolution:draconium_dust minecraft:glass_bottle draconicevolution:draconium_dust - minecraft:sugar -|kubejs:chaos_salt|Add to taste. Then run
+23|new|grid|gtceu:titanium_ingot kubejs:adept_circuit gtceu:titanium_ingot powah:crystal_nitro ae2:controller mekanism:ultimate_control_circuit gtceu:titanium_ingot kubejs:red_button gtceu:titanium_ingot|kubejs:seal_machines|Seal one: GregTech, Mekanism, Powah, AE2
+23|new|grid|botania:terrasteel_ingot botania:gaia_ingot botania:terrasteel_ingot bloodmagic:demonslate kubejs:adept_circuit evilcraft:dark_power_gem botania:terrasteel_ingot ars_nouveau:wilden_tribute botania:terrasteel_ingot|kubejs:seal_magic|Seal two: Botania, Ars, Blood Magic, EvilCraft
+23|new|grid|minecraft:echo_shard minecraft:nether_star minecraft:echo_shard kubejs:runner_up_crown apotheosis:mythic_material kubejs:ender_passport minecraft:echo_shard mutantmonsters:endersoul_hand minecraft:echo_shard|kubejs:seal_battle|Seal three: bosses, mutants, mythic gear
+23|new|grid|mysticalagriculture:supremium_essence hostilenetworks:end_prediction mysticalagriculture:supremium_essence productivebees:honey_treat kubejs:exit_interview modularbees:royal_treat mysticalagriculture:supremium_essence industrialforegoing:fertilizer mysticalagriculture:supremium_essence|kubejs:seal_harvest|Seal four: crops, bees, mob data
+23|new|grid|kubejs:lord_circuit kubejs:seal_machines kubejs:lord_circuit kubejs:seal_magic draconicevolution:dragon_heart kubejs:seal_battle kubejs:lord_circuit kubejs:seal_harvest kubejs:lord_circuit|kubejs:holocron|Four seals open it. One per endgame item
+23|keep|grid|- avaritia:diamond_lattice - minecraft:iron_ingot minecraft:cauldron minecraft:iron_ingot - - -|kubejs:casserole_lid|Heavier than the kitchen
+24|swap|grid|extendedcrafting:elite_component kubejs:lord_circuit extendedcrafting:elite_component extendedcrafting:elite_catalyst kubejs:holocron extendedcrafting:elite_catalyst extendedcrafting:elite_component extendedcrafting:elite_table extendedcrafting:elite_component|extendedcrafting:ultimate_table|The biggest table needs a Holocron
+24|short|fusion:DRACONIC:100000000|avaritia:neutron_nugget*1 gtceu:neutronium_ingot kubejs:lord_circuit|avaritia:neutron_ingot|GregTech neutronium becomes Avaritia neutronium
+24|short|asm:luv|avaritia:diamond_lattice*4 minecraft:nether_star*2 kubejs:lord_circuit|avaritia:crystal_matrix_ingot*2|Crystal matrix without a hand grid
+24|short|apparatus:10000|extendedcrafting:luminessence*1 minecraft:nether_star kubejs:lord_circuit botania:gaia_ingot|extendedcrafting:ender_star*2|Magic feeds the last tables
+24|keep|grid|minecraft:paper kubejs:acolyte_circuit minecraft:paper kubejs:adept_circuit minecraft:clock kubejs:lord_circuit minecraft:paper minecraft:dirt minecraft:paper|kubejs:last_excuse|Just one more machine, then bed
+# ---- second pass: every content mod. {a,b,c} writes one recipe for each entry; all lists in a line go in step.
+# kind made: the item had no recipe that works. swap: replaces the only recipe it had.
+# -- creative and infinite items: same price class as the ones Avaritia already gives a recipe
+24|short|fusion:DRACONIC:500000000|evolvedmekanism:alloy_exoversal*1 kubejs:holocron mekanism_extras:alloy_spectrum*2 avaritia:infinity_ingot gtceu:neutronium_ingot*2|evolvedmekanism:alloy_creative*4|The alloy could only be made from its own block. This opens the whole Evolved Mekanism creative tier
+24|made|fusion:DRACONIC:500000000|mekanism:upgrade_speed kubejs:holocron mekanism_extras:infinite_control_circuit evolvedmekanism:alloy_creative draconicevolution:chaotic_core|mekanism_extras:upgrade_creative|Mekanism Extras never shipped a recipe for it
+24|made|fusion:DRACONIC:800000000|{ae2:item_storage_cell_256k,ae2:fluid_storage_cell_256k,appflux:fe_256m_cell,appbot:mana_storage_cell_256k,appmek:chemical_storage_cell_256k,arseng:source_storage_cell_256k} kubejs:holocron avaritia:infinity_ingot neoecoae:eco_infinite_cell_component advanced_ae:quantum_storage_256 {minecraft:chest,minecraft:bucket,draconicevolution:chaotic_capacitor,botania:creative_pool,mekanism:creative_chemical_tank,ars_nouveau:creative_source_jar}|{ae2:creative_item_cell,ae2:creative_fluid_cell,appflux:fe_creative_cell,appbot:creative_mana_cell,appmek:creative_chemical_cell,arseng:creative_source_cell}|One creative cell for each network type, built on the NeoECOAE infinite component
+24|made|fusion:DRACONIC:900000000|{ae2omnicells:quantum_omni_cell_256m,ae2omnicells:creative_ae_cell_long,ae2:creative_item_cell,insaneae:creative_cell} kubejs:holocron ae2:creative_fluid_cell {neoecoae:eco_quantum_omni_cell_256m,advanced_quantum_engineering:experimental_quantum_core,insaneae:insane_processor,insaneae:quantum_cpu}|{ae2omnicells:creative_ae_cell_long,ae2omnicells:creative_ae_cell_biginteger,insaneae:creative_cell,insaneae:ultra_creative_cell}|The last cells of Omni Cells and InsaneAE
+24|made|fusion:DRACONIC:900000000|{insaneae:quantum_cpu,advanced_quantum_engineering:experimental_quantum_core} kubejs:holocron {advanced_quantum_engineering:experimental_quantum_core,insaneae:quantum_cpu} avaritia:infinity_ingot {neoecoae:computation_system_l9,ae2omnicells:quantum_omni_cell_256m}|{insaneae:big_integer_cpu,advanced_quantum_engineering:big_integer_quantum_core}|Two AE2 add-ons build each other's largest computer
+24|made|asm:uv|{gtceu:uv_machine_hull,gtceu:uv_machine_hull,gtceu:uv_machine_hull,gtceu:uv_machine_hull} kubejs:holocron {draconicevolution:creative_capacitor,mekanism:creative_fluid_tank,avaritia:infinity_chest,neoecoae:computation_system_l9} gtceu:wetware_processor_mainframe*2|{gtceu:creative_energy,gtceu:creative_tank,gtceu:creative_chest,gtceu:creative_computation_provider}|GregTech's own creative blocks, from other mods' best parts
+24|made|apparatus:10000|{ars_nouveau:source_jar,ars_nouveau:archmage_spell_book} kubejs:holocron {botania:creative_pool,avaritia:infinity_ingot} mythicbotany:alfsteel_ingot*2 ars_elemental:mark_of_mastery*2|{ars_nouveau:creative_source_jar,ars_nouveau:creative_spell_book}|Endless source and the unlimited spell book
+24|made|fusion:DRACONIC:400000000|{powah:energy_cell_nitro,cyclic:battery,mininggadgets:upgrade_battery_3,rftoolspower:dimensionalcell_advanced} kubejs:holocron draconicevolution:creative_capacitor {powah:reactor_nitro,mekanism:energy_tablet,laserio:overclocker_node,fluxnetworks:gargantuan_flux_storage}|{powah:energy_cell_creative,cyclic:battery_infinite,mininggadgets:upgrade_battery_creative,rftoolspower:dimensionalcell_creative}|Endless power in each mod's own block
+24|made|fusion:DRACONIC:300000000|{pipez:ultimate_upgrade,storagedrawers:creative_storage_upgrade,sophisticatedbackpacks:stack_upgrade_omega_tier,sophisticatedstorage:stack_upgrade_omega_tier,rftoolsutility:screen,cyclic:item_pipe} kubejs:holocron {laserio:overclocker_card,ae2:creative_item_cell,miniutilities:the_final_opinium_core,ironfurnaces:rainbow_core,advancedperipherals:geo_scanner,xnet:controller} avaritia:neutron_ingot|{pipez:infinity_upgrade,storagedrawers:creative_vending_upgrade,sophisticatedbackpacks:survival_infinity_upgrade,sophisticatedstorage:survival_infinity_upgrade,rftoolsutility:creative_screen,cyclic:item_infinite}|Infinite storage and transport upgrades
+24|made|altar:400000:5|{evilcraft:dark_power_gem_block,bloodmagic:activationcrystalawakened}|{evilcraft:creative_blood_drop,bloodmagic:activationcrystalcreative}|A very large amount of blood
+24|made|runic:1000000|{botania:corporea_spark_master,botanicalmachinery:mana_battery} kubejs:holocron {ae2:creative_energy_cell,botania:creative_pool} botanicadds:gaiasteel_ingot*4|{botania:corporea_spark_creative,botanicalmachinery:mana_battery_creative}|Botania's two creative items
+24|made|fusion:DRACONIC:200000000|{morethermalevaporation:ultimate_thermal_evaporation_block,morethermalevaporation:ultimate_thermal_evaporation_valve,morethermalevaporation:ultimate_thermal_evaporation_controller,morethermalevaporation:ultimate_thermal_evaporation_compact} evolvedmekanism:alloy_creative|{morethermalevaporation:creative_thermal_evaporation_block*4,morethermalevaporation:creative_thermal_evaporation_valve*2,morethermalevaporation:creative_thermal_evaporation_controller,morethermalevaporation:creative_thermal_evaporation_compact}|The creative evaporation tower
+24|made|fusion:DRACONIC:300000000|{applied_ammo_box:ammo_box,mysticalagradditions:insanium_essence} kubejs:holocron {tacz:ammo_storage_diamond,mysticalagradditions:neutronium_crux} {ae2:creative_item_cell,avaritia:infinity_catalyst}|{applied_ammo_box:creative_ammo_box,mysticalagradditions:creative_essence}|Endless ammunition and creative essence
+# -- loot-only trinkets: a sure way to get the one you want
+6|made|apparatus:4000|apotheosis:epic_material {minecraft:mutton,minecraft:turtle_helmet,minecraft:golden_carrot,minecraft:emerald,minecraft:fishing_rod,minecraft:rabbit_foot,minecraft:phantom_membrane,minecraft:totem_of_undying,minecraft:sugar,minecraft:lightning_rod,minecraft:blaze_rod,minecraft:cactus,minecraft:anvil,minecraft:feather,minecraft:crying_obsidian,minecraft:milk_bucket,simplemagnets:basicmagnet,minecraft:glistering_melon_slice,minecraft:pufferfish,minecraft:chorus_fruit,minecraft:iron_pickaxe,minecraft:iron_sword,minecraft:iron_block,minecraft:fire_charge,minecraft:piston,evilcraft:dark_gem,minecraft:gold_block,minecraft:golden_apple,minecraft:magma_block,minecraft:prismarine_shard,minecraft:slime_block,minecraft:cod,minecraft:redstone_block,minecraft:leather_boots,minecraft:iron_boots,minecraft:nautilus_shell,minecraft:moss_block} botania:mana_diamond ars_nouveau:source_gem*2|{artifacts:everlasting_beef,artifacts:snorkel,artifacts:night_vision_goggles,artifacts:villager_hat,artifacts:anglers_hat,artifacts:lucky_scarf,artifacts:scarf_of_invisibility,artifacts:cross_necklace,artifacts:panic_necklace,artifacts:shock_pendant,artifacts:flame_pendant,artifacts:thorn_pendant,artifacts:charm_of_sinking,artifacts:cloud_in_a_bottle,artifacts:obsidian_skull,artifacts:antidote_vessel,artifacts:universal_attractor,artifacts:crystal_heart,artifacts:helium_flamingo,artifacts:chorus_totem,artifacts:digging_claws,artifacts:feral_claws,artifacts:power_glove,artifacts:fire_gauntlet,artifacts:pocket_piston,artifacts:vampiric_glove,artifacts:golden_hook,artifacts:onion_ring,artifacts:pickaxe_heater,artifacts:aqua_dashers,artifacts:bunny_hoppers,artifacts:kitty_slippers,artifacts:running_shoes,artifacts:snowshoes,artifacts:steadfast_spikes,artifacts:flippers,artifacts:rooted_boots}|Artifacts were loot only. Epic salvage and magic now make the one you want
+6|made|altar:10000:2|{minecraft:snow_block,minecraft:experience_bottle,minecraft:magma_cream,minecraft:lily_pad,minecraft:nautilus_shell,minecraft:rabbit_hide,minecraft:blue_ice,minecraft:gilded_blackstone,minecraft:chorus_flower,minecraft:arrow,minecraft:golden_apple,minecraft:ender_eye,minecraft:phantom_membrane,minecraft:ice,minecraft:blaze_rod,minecraft:brown_mushroom_block,minecraft:porkchop,minecraft:leather,minecraft:saddle,minecraft:white_wool}|{relics:solid_snowball,relics:relic_experience_bottle,relics:magma_walker,relics:aqua_walker,relics:drowned_belt,relics:hunter_belt,relics:ice_skates,relics:bastion_ring,relics:chorus_inhibitor,relics:arrow_quiver,relics:holy_locket,relics:enders_hand,relics:elytra_booster,relics:ice_breaker,relics:blazing_flask,relics:spore_sack,relics:infinity_ham,relics:leather_belt,relics:horse_flute,relics:wool_mitten}|Relics were loot only. The Blood Altar can now call one
+6|made|grid|minecraft:bookshelf minecraft:amethyst_shard minecraft:bookshelf minecraft:oak_planks ars_nouveau:scribes_table minecraft:oak_planks minecraft:oak_planks - minecraft:oak_planks|relics:researching_table|The Relics table had no recipe
+6|made|energize:2000000|botania:mana_diamond {minecraft:fermented_spider_eye,minecraft:honey_bottle,minecraft:clock,minecraft:sand,minecraft:shulker_shell,minecraft:wither_rose,minecraft:blue_ice,minecraft:shield,minecraft:ender_pearl,minecraft:arrow,minecraft:dragon_breath,mysticalagriculture:imperium_essence,minecraft:ender_eye}|{moreartifacts:bezoar,moreartifacts:vitamins,moreartifacts:fast_clock,moreartifacts:desert_charm,moreartifacts:shulker_heart,moreartifacts:wither_shard,moreartifacts:ice_crystal,moreartifacts:cobalt_shield,moreartifacts:enderian_scarf,moreartifacts:magic_quiver,moreartifacts:ender_dragon_claw,moreartifacts:ruby_ring,moreartifacts:dragon_eye}|Base parts for More Artifacts, charged with Powah
+15|made|altar:3000:1|{minecraft:bone,minecraft:rotten_flesh,minecraft:wither_rose}|{evilcraft:werewolf_bone,evilcraft:werewolf_fur,evilcraft:poison_sac}|EvilCraft drops without waiting for a full moon
+20|made|asm:hv|advancedperipherals:peripheral_casing {minecraft:end_stone*8,minecraft:lead*2,ae2:interface} {justdirethings:celestigem,naturalist:bug_net,xnet:router}|{advancedperipherals:end_automata_core,advancedperipherals:husbandry_automata_core,advancedperipherals:rs_bridge}|Three Advanced Peripherals parts that had no recipe
+2|made|shapeless|gravestone:gravestone minecraft:paper minecraft:ink_sac|gravestone:obituary|A little dark humour for the graveyard
+# -- guns: ammunition and gun parts from other mods. The guns themselves are in guns.txt
+5|made|asm:mv|gtceu:steel_plate*6 mekanism:alloy_infused*2 minecraft:gold_ingot*4|tacz:ammo_storage_gold|Ammo crates from steel and an infused alloy
+5|made|asm:hv|tacz:ammo_storage_gold mekanism:alloy_reinforced*2 minecraft:diamond*2|tacz:ammo_storage_diamond|The large crate had no working recipe
+5|made|circ:hv|ae2:engineering_processor*2 tacz:gun_smith_table gtceu:hv_robot_arm|appliedtacz:tacz_assembler_universal|One AE2 machine that makes guns, parts and ammunition
+5|short|asm:mv|ae2:wireless_receiver tacz:ammo_box ae2:cell_component_4k|applied_ammo_box:ammo_box|Ammunition straight from the ME network
+# -- NeoECOAE
+18|short|autoclave:mv|ae2:charged_certus_quartz_crystal*4 powah:crystal_blazing|neoecoae:energized_crystal*8|GregTech and Powah grow NeoECOAE crystals
+18|short|asm:mv|gtceu:aluminium_ingot*3 gtceu:steel_ingot|neoecoae:aluminum_alloy_ingot*4|GregTech aluminium works for NeoECOAE casings
+18|short|circ:hv|ae2:printed_silicon*2 neoecoae:energized_superconductive_ingot gtceu:nano_processor|neoecoae:superconducting_processor*4|Superconducting processors in bulk
+18|short|energize:8000000|neoecoae:energized_crystal*2 mekanism:alloy_atomic gtceu:tungsten_steel_ingot|neoecoae:energized_superconductive_ingot*2|Powah replaces the long assembly
+18|short|asm:hv|{megacells:cell_component_16m,megacells:cell_component_64m,megacells:cell_component_256m} neoecoae:crystal_ingot*2 kubejs:adept_circuit|{neoecoae:eco_cell_component_16m,neoecoae:eco_cell_component_64m,neoecoae:eco_cell_component_256m}|MEGA components convert to ECO ones
+18|short|asm:ev|neoecoae:storage_system_l4 ae2:controller megacells:accumulation_processor*4 mekanism:ultimate_control_circuit|neoecoae:storage_system_l6|A shorter step to the second ECO tier
+18|short|asm:hv|neoecoae:aluminum_alloy_casing*4 {ae2:interface,ae2:crafting_unit} gtceu:hv_robot_arm|{neoecoae:crafting_network_switch,neoecoae:computation_network_switch}|Switches for the crafting and computing towers
+# -- MEGA, Omni, Expanded, Extended, Insane, Advanced, MAE2 and the other AE2 add-ons
+18|short|asm:mv|ae2:sky_stone_block*2 gtceu:steel_ingot*2 ae2:charged_certus_quartz_crystal*2|megacells:sky_steel_ingot*4|Vein steel makes MEGA steel, and more of it
+18|short|circ:hv|ae2:printed_silicon*2 megacells:sky_steel_ingot gtceu:micro_processor|megacells:accumulation_processor*4|Accumulation processors in bulk
+18|short|asm:hv|{ae2:cell_component_256k,megacells:cell_component_1m,megacells:cell_component_4m,megacells:cell_component_16m,megacells:cell_component_64m}*2 megacells:accumulation_processor*2 kubejs:adept_circuit|{megacells:cell_component_1m,megacells:cell_component_4m,megacells:cell_component_16m,megacells:cell_component_64m,megacells:cell_component_256m}|Two smaller components instead of three
+18|short|combine|ae2omnicells:ender_ingot powah:charged_snowball|ae2omnicells:charged_ender_ingot*2|A charged snowball powers ender metal
+18|short|circ:{mv,hv,ev}|ae2:printed_silicon*2 ae2omnicells:charged_ender_ingot {gtceu:good_electronic_circuit,gtceu:nano_processor,gtceu:quantum_processor}|{ae2omnicells:omni_link_processor,ae2omnicells:complex_link_processor,ae2omnicells:multidimensional_expansion_processor}*4|All three Omni Cells processors without presses
+18|short|asm:hv|{ae2:cell_component_1k,ae2:cell_component_4k,ae2:cell_component_16k,ae2:cell_component_64k,ae2:cell_component_256k,megacells:cell_component_1m,megacells:cell_component_4m,megacells:cell_component_16m,megacells:cell_component_64m,megacells:cell_component_256m} ae2omnicells:omni_link_processor|{ae2omnicells:omni_cell_component_1k,ae2omnicells:omni_cell_component_4k,ae2omnicells:omni_cell_component_16k,ae2omnicells:omni_cell_component_64k,ae2omnicells:omni_cell_component_256k,ae2omnicells:omni_cell_component_1m,ae2omnicells:omni_cell_component_4m,ae2omnicells:omni_cell_component_16m,ae2omnicells:omni_cell_component_64m,ae2omnicells:omni_cell_component_256m}|Upgrade any normal component into an omni one
+18|short|asm:hv|{ae2:cell_component_1k,ae2:cell_component_4k,ae2:cell_component_16k,ae2:cell_component_64k,ae2:cell_component_256k,megacells:cell_component_1m,megacells:cell_component_4m,megacells:cell_component_16m,megacells:cell_component_64m,megacells:cell_component_256m} fluxnetworks:flux_dust*4 powah:capacitor_basic|{appflux:core_1k,appflux:core_4k,appflux:core_16k,appflux:core_64k,appflux:core_256k,appflux:core_1m,appflux:core_4m,appflux:core_16m,appflux:core_64m,appflux:core_256m}|Flux dust turns storage components into FE cores
+18|short|circ:mv|ae2:printed_silicon*2 appflux:charged_redstone powah:dielectric_paste|appflux:energy_processor*4|Powah paste for Applied Flux processors
+18|short|asm:hv|expatternprovider:ex_pattern_provider {ae2:speed_card,ae2:capacity_card,megacells:accumulation_processor} kubejs:adept_circuit|{expandedae:exp_pattern_provider,advanced_ae:adv_pattern_provider,megacells:mega_pattern_provider}|One upgrade path to three larger pattern providers
+18|short|asm:mv|ae2:pattern_provider*2 gtceu:mv_robot_arm ae2:capacity_card|expatternprovider:ex_pattern_provider|A robot arm fits more patterns
+18|short|asm:mv|{ae2:inscriber,ae2:charger,ae2:drive,ae2:io_port,ae2:interface,ae2:molecular_assembler} gtceu:mv_electric_motor*2 ae2:logic_processor*2|{expatternprovider:ex_inscriber,expatternprovider:ex_charger,expatternprovider:ex_drive,expatternprovider:ex_io_port,expatternprovider:ex_interface,expatternprovider:ex_molecular_assembler}|GregTech motors speed up six AE2 machines
+18|short|asm:mv|ae2:crafting_accelerator {gtceu:good_electronic_circuit,kubejs:adept_circuit,gtceu:nano_processor,gtceu:quantum_processor}|{mae2:4x_crafting_accelerator,mae2:16x_crafting_accelerator,mae2:64x_crafting_accelerator,mae2:256x_crafting_accelerator}|One circuit instead of a storage component
+18|short|asm:hv|{mae2:4x_crafting_accelerator,mae2:16x_crafting_accelerator,mae2:64x_crafting_accelerator,mae2:256x_crafting_accelerator} ae2:capacity_card|{extendedae_plus:4x_crafting_accelerator,extendedae_plus:16x_crafting_accelerator,extendedae_plus:64x_crafting_accelerator,extendedae_plus:256x_crafting_accelerator}|MAE2 accelerators convert to ExtendedAE Plus ones
+18|short|asm:hv|{mae2:16x_crafting_accelerator,mae2:64x_crafting_accelerator,mae2:256x_crafting_accelerator,extendedae_plus:1024x_crafting_accelerator} insaneae:insane_processor|{insaneae:16x_crafting_accelerator,insaneae:64x_crafting_accelerator,insaneae:256x_crafting_accelerator,insaneae:1k_crafting_accelerator}|And to InsaneAE ones
+18|short|circ:ev|ae2:printed_silicon*4 avaritia:diamond_lattice gtceu:quantum_processor|insaneae:insane_processor*4|InsaneAE processors use Avaritia and GregTech
+18|short|asm:iv|megacells:256m_crafting_storage*3 insaneae:insane_processor*4 neoecoae:superconducting_processor*2|insaneae:1g_crafting_storage|The step from MEGA storage to InsaneAE
+18|short|energize:4000000|ae2:fluix_dust*2 powah:crystal_niotic ae2:singularity|advanced_ae:quantum_infused_dust*4|Niotic crystals charge quantum dust
+18|short|asm:ev|advanced_ae:quantum_alloy*2 gtceu:titanium_ingot*2 mekanism:alloy_atomic|advanced_ae:quantum_alloy_plate*2|Titanium stretches quantum alloy
+18|short|asm:mv|ae2:growth_accelerator kubejs:acolyte_circuit botania:mana_pearl|ae2growthtiers:advanced_growth_accelerator|Mana makes crystals grow faster
+18|short|imbue:3000|ae2:quartz_block|buddingcrystals:budding_certus_quartz|Source brings quartz to life
+18|short|asm:lv|ae2:quartz_glass*2 ae2:certus_quartz_crystal*2 {botania:manasteel_ingot,mekanism:ingot_osmium,ars_nouveau:source_gem,fluxnetworks:flux_dust}|{appbot:mana_cell_housing,appmek:chemical_cell_housing,arseng:source_cell_housing,appflux:fe_cell_housing}*2|Two housings for one ingot, gem or dust
+18|short|asm:mv|{botania:mana_pool,ars_nouveau:source_jar,mekanism:basic_chemical_tank} ae2:interface|{appbot:fluix_mana_pool,arseng:me_source_jar,extendedae_plus:tag_inventory_me_interface}|Network access for mana, source and tagged items
+18|short|asm:mv|ae2:wireless_terminal {ae2:pattern_encoding_terminal,ae2:pattern_access_terminal} kubejs:acolyte_circuit|{ae2wtlib:wireless_pattern_encoding_terminal,ae2wtlib:wireless_pattern_access_terminal}|Wireless terminals from one joint circuit
+18|short|asm:hv|ae2:wireless_booster*2 waystones:warp_stone kubejs:adept_circuit|aeinfinitybooster:infinity_card|A warp stone gives unlimited range
+18|short|asm:lv|{ae2:import_bus,ae2:export_bus} ae2:logic_processor gtceu:lv_conveyor_module|{ae2insertexportcard:insert_card,ae2insertexportcard:export_card}|Conveyors become network cards
+18|short|asm:mv|ae2:interface ae2:engineering_processor advancedperipherals:me_bridge|merequester:requester*2|A computer bridge keeps items in stock, two at a time
+18|short|shapeless|ae2:memory_card {ae2:calculation_processor,ae2:logic_processor}|{betterp2p:advanced_memory_card,advanced_memory_card:advanced_memory_card}|Two better memory cards, one step each
+18|short|asm:mv|ae2:blank_pattern*4 gtceu:good_electronic_circuit ae2:pattern_encoding_terminal|aeallpattern:all_pattern_generator|Pattern sets at a friendlier price
+18|short|asm:mv|ae2:storage_monitor computercraft:monitor_advanced ae2:calculation_processor|ae_monitornet:advanced_throughput_monitor|Computer monitors show network traffic
+18|short|asm:hv|advanced_ae:{quantum_core,quantum_storage_256,quantum_accelerator,quantum_multi_threader,data_entangler} neoecoae:superconducting_processor*2 megacells:accumulation_processor*4|advanced_quantum_engineering:{modified_quantum_core,modified_quantum_storage,modified_quantum_accelerator,modified_quantum_multi_threader,modified_data_entangler}|Quantum Engineering parts from two other add-ons
+9|short|asm:hv|packagedauto:crafter {extendedcrafting:basic_table,extendedcrafting:advanced_table,extendedcrafting:elite_table,kubejs:holocron} gtceu:hv_robot_arm|{packagedexcrafting:basic_crafter,packagedexcrafting:advanced_crafter,packagedexcrafting:elite_crafter,packagedexcrafting:ultimate_crafter}|Automatic versions of the large tables
+22|short|asm:ev|packagedauto:crafter draconicevolution:crafting_core kubejs:lord_circuit|packageddraconic:fusion_crafter|Automatic fusion crafting
+# -- Mekanism add-ons
+12|short|combine|mekanism:alloy_atomic {powah:crystal_niotic,powah:crystal_spirited}|{mekanism_extras:alloy_radiance,evolvedmekanism:alloy_hypercharged}*2|Powah crystals start both tiers past Ultimate
+12|short|combine|{mekanism_extras:alloy_radiance,mekanism_extras:alloy_thermonuclear,mekanism_extras:alloy_shining,evolvedmekanism:alloy_hypercharged,evolvedmekanism:alloy_subatomic,evolvedmekanism:alloy_singular} {gtceu:naquadah_dust,draconicevolution:awakened_draconium_ingot,avaritia:neutron_nugget,draconicevolution:draconium_ingot,gtceu:osmiridium_ingot,avaritia:neutron_nugget}|{mekanism_extras:alloy_thermonuclear,mekanism_extras:alloy_shining,mekanism_extras:alloy_spectrum,evolvedmekanism:alloy_subatomic,evolvedmekanism:alloy_singular,evolvedmekanism:alloy_exoversal}*2|Every later alloy has a second road through GregTech, Draconic or Avaritia
+12|short|asm:{hv,ev,iv}|{mekanism:ultimate_control_circuit,mekanism_extras:absolute_control_circuit,mekanism_extras:supreme_control_circuit} {gtceu:nano_processor,gtceu:quantum_processor,gtceu:crystal_processor} {mekanism_extras:alloy_radiance,mekanism_extras:alloy_thermonuclear,mekanism_extras:alloy_shining}*2|{mekanism_extras:absolute_control_circuit,mekanism_extras:supreme_control_circuit,mekanism_extras:cosmic_control_circuit}*2|A GregTech processor gives two Mekanism Extras circuits instead of one
+12|short|asm:hv|mekanism:energy_tablet {mekanism:upgrade_speed,mekanism:upgrade_energy} powah:crystal_niotic*2|{mekanism_empowered:upgrade_empowered_speed,mekanism_empowered:upgrade_empowered_energy}|Empowered upgrades from Powah crystals
+12|short|asm:mv|gtceu:steel_plate*4 minecraft:copper_ingot*4 mekanism:thermal_evaporation_block*2|morethermalevaporation:basic_thermal_evaporation_block*4|A bigger brine tower from vein steel
+12|short|asm:lv|gtceu:rubber_plate*2 mekanism:hdpe_pellet*4|mekanismadditions:white_plastic*16|Rubber stretches plastic building blocks
+12|short|asm:mv|gtceu:rubber_plate*4 minecraft:string*2 minecraft:light_blue_dye|mekanismadditions:light_blue_balloon*4|A rubber balloon needs no gas tank
+12|short|asm:mv|gtceu:steel_ingot*4 mekanism:steel_casing|mekanismtools:steel_paxel|A steel paxel in one step
+10|short|asm:mv|mekanismgenerators:heat_generator gtceu:steel_plate*4 powah:capacitor_basic|mekanismgenerators:gas_burning_generator|An easier first good generator
+10|short|asm:mv|{mekanismgenerators:solar_generator,insaneae:solar_panel} powah:capacitor_hardened mekanism:alloy_reinforced*2|{mekanismgenerators:advanced_solar_generator,insaneae:advanced_solar_panel}|Hardened capacitors improve two mods' solar panels
+10|short|asm:hv|rftoolspower:cell1 powah:crystal_blazing*2 rftoolsbase:infused_diamond|rftoolspower:cell2|Blazing crystals upgrade RFTools cells
+10|short|asm:mv|minecraft:glowstone*2 powah:capacitor_basic fluxnetworks:flux_core|wirelesschargers:basic_wireless_player_charger|Flux cores charge what you carry
+# -- Botania add-ons
+13|short|mana:50000|botania:terrasteel_ingot|botanicalextramachinery:malachite_ingot|A plain pool can make the first extra metal
+13|short|asm:mv|{botania:mana_pool,botania:runic_altar,botania:apothecary_default,botania:alfheim_portal} gtceu:mv_robot_arm botania:manasteel_ingot*4 botanicalmachinery:mana_emerald|{botanicalmachinery:mechanical_mana_pool,botanicalmachinery:mechanical_runic_altar,botanicalmachinery:mechanical_apothecary,botanicalmachinery:alfheim_market}|GregTech arms automate four Botania blocks
+13|short|asm:hv|{botanicalmachinery:mechanical_mana_pool,botanicalmachinery:mechanical_runic_altar,botanicalmachinery:mechanical_daisy,botanicalmachinery:mechanical_apothecary,botanicalmachinery:alfheim_market} mekanism:elite_control_circuit botania:terrasteel_ingot|{botanicalextramachinery:base_mana_pool,botanicalextramachinery:base_runic_altar,botanicalextramachinery:base_daisy,botanicalextramachinery:base_apothecary,botanicalextramachinery:base_alfheim_market}|A Mekanism circuit moves a machine up to Extra Machinery
+13|made|mana:100000|{minecraft:lapis_lazuli,botania:livingrock,botania:livingwood_log,minecraft:spore_blossom}|{botanicadds:mana_lapis,botanicadds:dreamrock*4,botanicadds:elvenwood_log*4,botanicadds:sculk_petal}|Botanic Additions materials that had no listed recipe
+13|short|energize:10000000|botania:gaia_ingot botania:terrasteel_ingot*2 powah:crystal_nitro|botanicadds:gaiasteel_ingot*2|Nitro crystals fuse Gaiasteel
+13|short|runic:20000|botania:elementium_ingot botania:terrasteel_ingot mekanism:alloy_atomic|mythicbotany:alfsteel_ingot|Atomic alloy replaces two rare Alfheim parts
+# -- Ars add-ons
+14|short|apparatus:3000|ars_nouveau:dull_trinket mysticalagriculture:{fire_essence,water_essence,air_essence,earth_essence}*2 botania:mana_pearl|ars_elemental:{lesser_fire_focus,lesser_water_focus,lesser_air_focus,lesser_earth_focus}|Farmed essence makes the first elemental foci
+14|short|imbue:6000|botania:rune_mana|ars_elemental:mark_of_mastery|A mana rune can stand in for the Wilden trophy
+14|short|apparatus:2000|ars_nouveau:source_jar waystones:warp_dust*2 ae2:fluix_pearl|ars_additions:ender_source_jar|A shared source jar without chorus fruit
+14|short|shapeless|minecraft:leather*2 naturalist:fur*2 waystones:warp_dust|ars_additions:handy_haversack|Fur and warp dust instead of wool, gold and a pearl
+14|short|apparatus:1000|minecraft:glass_bottle {minecraft:magma_cream,minecraft:totem_of_undying,minecraft:feather,minecraft:nautilus_shell,minecraft:golden_carrot,minecraft:ender_eye,minecraft:echo_shard} botania:mana_powder|{ars_additions:fire_resistance_charm,ars_additions:undying_charm,ars_additions:fall_prevention_charm,ars_additions:water_breathing_charm,ars_additions:night_vision_charm,ars_additions:void_protection_charm,ars_additions:sonic_boom_protection_charm}|Seven protection charms with one clear ingredient each
+14|short|asm:mv|ars_nouveau:source_jar minecraft:bucket powah:dielectric_casing|starbunclemania:fluid_sourcelink|Industrial casing for liquid source
+14|short|apparatus:1000|minecraft:paper powah:charged_snowball ars_nouveau:source_gem|toomanyglyphs:glyph_chaining|A charged snowball teaches chain spells
+14|short|shapeless|ars_nouveau:blank_parchment*2 cyclic:gem_amber|ars_instrumentum:copy_paste_spell_scroll*2|Amber stands in for the source gem, ink and feather
+# -- storage, comfort and small utility mods
+9|short|asm:lv|minecraft:iron_ingot*2 pipez:item_pipe ae2:fluix_crystal|logisticsnetworks:logistics_node*2|Fluix gives Logistics Networks its nodes
+9|short|shapeless|logisticsnetworks:iron_upgrade {mekanism:alloy_infused,ars_nouveau:source_gem}|{logisticsnetworks:mekanism_chemical_upgrade,logisticsnetworks:ars_source_upgrade}|Gas and source upgrades from their own mods
+9|short|asm:mv|sophisticatedbackpacks:magnet_upgrade ae2:wireless_receiver|sophisticated_backpacks_digital_storages_expansion:remote_magnet_upgrade|Items you pick up go to the ME network
+9|short|grid|minecraft:iron_ingot waystones:warp_dust minecraft:iron_ingot waystones:warp_dust minecraft:chest waystones:warp_dust minecraft:iron_ingot waystones:warp_dust minecraft:iron_ingot|iron_ender_chests:iron_ender_chest|Warp dust instead of ender eyes
+9|short|shapeless|minecraft:ender_pearl cyclic:gem_amber*2|itemcollectors:basic_collector|Amber pulls items in, no obsidian needed
+9|short|shapeless|minecraft:ender_pearl laserio:laser_connector minecraft:obsidian|entangled:block|A laser link for remote blocks
+9|short|asm:mv|entangled:block fluxnetworks:flux_core ae2:fluix_pearl|tesseract:tesseract*2|A linked pair for less than one diamond block
+9|short|shapeless|minecraft:chest minecraft:iron_ingot minecraft:copper_ingot*2|ironchest:iron_chest|An iron chest from two copper and one iron
+9|short|asm:mv|ironchest:iron_chest rftoolsbase:machine_frame ae2:logic_processor|rftoolsstorage:modular_storage|RFTools storage from an iron chest
+9|short|asm:mv|rftoolsutility:crafter1 ae2:molecular_assembler|rftoolsutility:crafter3|An AE2 assembler takes an RFTools crafter to its last tier
+9|short|asm:lv|rftoolsbase:machine_frame waystones:warp_dust*2 minecraft:{redstone,lapis_lazuli}|rftoolsutility:{matter_transmitter,matter_receiver}|Warp dust powers RFTools teleporters
+2|short|shapeless|minecraft:ender_pearl waystones:warp_dust*2 minecraft:iron_ingot*2|chunkloaders:basic_chunk_loader|Keeps a farm running, with no obsidian
+2|short|shapeless|minecraft:torch*3 minecraft:oak_log cyclic:gem_amber botania:mana_powder*2|torchmaster:megatorch|One torch for a whole base, without diamonds or gold blocks
+2|short|shapeless|gtceu:sticky_resin minecraft:paper*2|packingtape:tape*2|Rubber tree resin makes tape, no slime or string
+2|short|shapeless|minecraft:hay_block minecraft:stick*2 naturalist:fur|dummmmmmy:target_dummy|A practice target without an armor stand
+2|short|shapeless|minecraft:bucket miniutilities:ender_dust minecraft:cobblestone*2|trashcans:item_trash_can*2|Two bins for the first messy base
+2|short|shapeless|minecraft:crafting_table botania:livingwood_log|craftingstation:crafting_station*4|Four tables that keep their items
+2|short|shapeless|naturalist:fur*2 minecraft:string|sleeping_bags:white_sleeping_bag|A night on the road without shearing a sheep
+2|made|shapeless|minecraft:barrel naturalist:shellstone minecraft:cod|medieval_deco:fish_barrel|A fish barrel for the kitchen wall
+2|short|shapeless|constructionwand:iron_wand mekanism:ingot_osmium|constructionwand:diamond_wand|Osmium instead of a diamond
+2|short|asm:mv|buildinggadgets2:gadget_building ae2:memory_card minecraft:emerald|buildinggadgets2:gadget_copy_paste|A memory card teaches copy and paste
+2|short|shapeless|minecraft:book minecraft:experience_bottle*2 cyclic:gem_amber|xpbook:xp_tome|Store experience before exploring
+3|short|shapeless|botania:livingwood_planks*2|animal_feeding_trough:feeding_trough*2|Two troughs for the first pens
+3|short|grid|{botanypots:terracotta_botany_pot,botanypotstiers:elite_terracotta_botany_pot} {mysticalagriculture:prudentium_essence,mysticalagriculture:imperium_essence} - {mysticalagriculture:prudentium_essence,mysticalagriculture:imperium_essence} {mekanism:alloy_infused,mekanism:alloy_atomic} - - - -|{botanypotstiers:elite_terracotta_botany_pot,botanypotstiers:ultra_terracotta_botany_pot}|Farmed essence upgrades Botany Pots
+3|short|shapeless|minecraft:leather minecraft:sugar minecraft:pink_dye|animalhats:algodaon|Cotton candy, for no reason
+3|short|asm:lv|minecraft:sand*4 mysticalagriculture:inferium_essence*2|snad:snad*4|Essence makes sand that grows cane fast
+4|short|asm:mv|ironfurnaces:iron_furnace gtceu:steel_plate*4 minecraft:gold_ingot*2|ironfurnaces:diamond_furnace|Steel skips a furnace tier
+4|short|asm:hv|ironfurnaces:diamond_furnace mekanism:alloy_reinforced*2 minecraft:obsidian*4|ironfurnaces:obsidian_furnace|Reinforced alloy for the obsidian furnace
+4|short|enrich|minecraft:ancient_debris|fortune_on_netherite_forge:raw_debris*3|Mekanism makes three raw debris from one block
+4|short|asm:hv|laserio:laser_connector_advanced powah:capacitor_blazing*2 minecraft:diamond_pickaxe|cyclic:laser_cannon|A mining laser from three power mods
+5|short|energize:100000|{minecraft:diamond,minecraft:obsidian,minecraft:amethyst_shard,minecraft:emerald} minecraft:arrow*4|more_bows_and_arrows:{diamond_arrow,obsidian_arrow,amethyst_arrow,emerald_arrow}*16|Powah makes special arrows in stacks
+5|short|shapeless|botania:livingwood_twig minecraft:string*2 minecraft:{blaze_rod,bone,amethyst_shard}|more_bows_and_arrows:{blaze_bow,bone_bow,amethyst_bow}|A livingwood twig skips the plain bow
+10|short|asm:{lv,mv,hv}|{ironjetpacks:basic_coil,ironjetpacks:advanced_coil,ironjetpacks:elite_coil} {powah:capacitor_hardened,powah:capacitor_blazing,powah:capacitor_niotic} gtceu:red_alloy_plate*2|{ironjetpacks:advanced_coil,ironjetpacks:elite_coil,ironjetpacks:ultimate_coil}*2|Jetpack coils from Powah capacitors
+16|short|infusion|mysticalagriculture:supremium_essence botania:gaia_ingot*2 draconicevolution:draconium_ingot*2 minecraft:nether_star*2|mysticalagradditions:insanium_essence*4|Boss materials replace most of the supremium
+19|short|asm:mv|minecraft:emerald_block easy_villagers:trader minecraft:hopper|easy_villagers:auto_trader|Trading that runs by itself, at a fair price
+19|short|asm:lv|minecraft:glass_pane*2 gtceu:steel_plate evilcraft:dark_gem minecraft:gold_ingot*4|easy_piglins:barterer|Half the gold for a piglin in a box
+19|short|asm:hv|hostilenetworks:sim_chamber bloodmagic:sacrificialdagger evilcraft:dark_power_gem|sanguine_networks:virtual_sacrificer|Blood from data, using both blood mods
+20|short|asm:hv|industrialforegoing:laser_drill evilcraft:dark_power_gem*2 kubejs:adept_circuit|industrialforegoingsouls:soul_laser_base|Dark gems catch souls for Industrial Foregoing
+20|short|asm:{hv,ev}|{industrialforegoing:speed_addon_2,mifa:speed_addon_3} {mekanism:alloy_reinforced,mekanism:alloy_atomic}*2|{mifa:speed_addon_3,mifa:speed_addon_4}|Mekanism alloys raise Industrial Foregoing speed
+20|short|asm:lv|minecraft:clock minecraft:glass_bottle botania:mana_powder*2 minecraft:gold_ingot*2|tiab:time_in_a_bottle|Mana dust instead of diamonds
+20|short|asm:mv|minecraft:obsidian*2 waystones:warp_dust*2 botania:livingrock*4|pylons:infusion_pylon|Warp dust instead of an emerald block
+20|short|asm:mv|mekanism:steel_casing minecraft:{shears,iron_door}*2 kubejs:acolyte_circuit|pylons:{expulsion_pylon,interdiction_pylon}|No diamond or netherite block for these two
+21|short|shapeless|minecraft:glass_bottle evilcraft:dark_gem|everlastingabilities:ability_bottle|A dark gem holds an ability
+22|short|fusion:DRACONIC:50000000|draconicevolution:wyvern_core mythicbotany:alfsteel_ingot*2 mekanism_extras:alloy_radiance*2 neoecoae:superconducting_processor*2|draconicevolution:awakened_core|A second road to the Awakened Core through three mods
+22|short|fusion:CHAOTIC:200000000|draconicadditions:item_semi_stable_chaos avaritia:neutron_nugget*2 gtceu:naquadah_ingot*2|draconicadditions:item_stable_chaos|Naquadah calms chaos
+7|made|dissolve:industrialforegoing:essence:500|minecraft:prismarine_bricks*2 minecraft:bookshelf*2 {minecraft:heart_of_the_sea,minecraft:prismarine_crystals}|{apotheosis:heart_seashelf,apotheosis:crystal_seashelf}|Two shelves that need an enchanting trick normally
+7|made|dissolve:industrialforegoing:essence:500|minecraft:nether_bricks*2 minecraft:bookshelf*2 {minecraft:blaze_rod,minecraft:glowstone}|{apotheosis:blazing_hellshelf,apotheosis:glowing_hellshelf}|The Nether pair
+7|made|altar:5000:2|minecraft:nether_star|apothic_infnite:curse_breaker|The curse remover had no recipe
+23|short|asm:iv|igleelib:blaze_shard*4 draconicevolution:draconium_ingot*2|igleelib:blazum_ingot*2|Draconium joins the Iglee metals
+3|short|shapeless|minecraft:red_wool minecraft:oak_log*2 botania:mana_powder|farmingforblockheads:market|The seed market for less than half the wood
+2|short|shapeless|minecraft:book waystones:warp_dust|akashictome:tome|All guide books in one, no bookshelf
+# ---- third pass: tiers that carry forward, big batches, crafting in the world, experience
+# -- GregTech parts, one voltage at a time. Every later machine needs these, so each tier has a second road that makes two
+11|short|asm:{lv,mv,hv,ev,iv}|gtceu:{steel,aluminium,stainless_steel,titanium,tungsten_steel}_plate*2 powah:capacitor_{basic,hardened,blazing,niotic,spirited} minecraft:copper_ingot*4|gtceu:{lv,mv,hv,ev,iv}_electric_motor*2|Powah capacitors replace the magnetic rod and most of the wire
+11|short|asm:{lv,mv,hv,ev,iv}|gtceu:{lv,mv,hv,ev,iv}_electric_motor*2 pipez:fluid_pipe*4 gtceu:rubber_plate*2|gtceu:{lv,mv,hv,ev,iv}_electric_pump*2|Pipez pipes replace the screw and rotor
+11|short|asm:{lv,mv,hv,ev,iv}|gtceu:{lv,mv,hv,ev,iv}_electric_motor*2 pipez:item_pipe*4 gtceu:rubber_plate*4|gtceu:{lv,mv,hv,ev,iv}_conveyor_module*2|Two conveyors from the motors of one
+11|short|asm:{lv,mv,hv,ev,iv}|gtceu:{lv,mv,hv,ev,iv}_electric_motor*2 minecraft:piston*2 gtceu:{steel,aluminium,stainless_steel,titanium,tungsten_steel}_plate*8|gtceu:{lv,mv,hv,ev,iv}_electric_piston*2|A plain piston does the hard part
+11|short|asm:{lv,mv,hv,iv}|gtceu:{lv,mv,hv,iv}_electric_motor*2 gtceu:{lv,mv,hv,iv}_electric_piston kubejs:{acolyte,acolyte,adept,lord}_circuit|gtceu:{lv,mv,hv,iv}_robot_arm|One joint circuit, no cables and no rods
+11|short|asm:{lv,mv,hv,ev,iv}|gtceu:{steel,aluminium,stainless_steel,titanium,tungsten_steel}_plate*8 ars_nouveau:source_gem*4 kubejs:{acolyte,acolyte,adept,adept,lord}_circuit|gtceu:{lv,mv,hv,ev,iv}_emitter*2|Source gems shine without a rare gem
+11|short|asm:{lv,mv,hv,ev,iv}|gtceu:{steel,aluminium,stainless_steel,titanium,tungsten_steel}_plate*8 ae2:charged_certus_quartz_crystal*4 kubejs:{acolyte,acolyte,adept,adept,lord}_circuit|gtceu:{lv,mv,hv,ev,iv}_sensor*2|Charged certus feels what is near
+11|short|asm:{lv,mv,hv,ev,iv}|gtceu:{steel,aluminium,stainless_steel,titanium,tungsten_steel}_plate*4 {botania:mana_pearl,ae2:fluix_pearl,evilcraft:dark_power_gem,bloodmagic:infusedslate,draconicevolution:draconium_core} kubejs:{acolyte,acolyte,adept,adept,lord}_circuit*2|gtceu:{lv,mv,hv,ev,iv}_field_generator|A different magic holds each field together
+11|short|asm:{lv,mv,hv,ev,iv}|gtceu:{steel,aluminium,stainless_steel,titanium,tungsten_steel}_plate*16 {mekanism:steel_casing,mekanism:steel_casing,rftoolsbase:machine_frame,rftoolsbase:machine_frame,mekanism:induction_casing} gtceu:rubber_plate*4|gtceu:{lv,mv,hv,ev,iv}_machine_hull*2|Another mod's casing makes two hulls
+# -- big batches: the same parts, a better machine, storage blocks in
+11|bulk|asm:{lv,hv,iv}|gtceu:{steel,stainless_steel,tungsten_steel}_block mekanism:{alloy_infused,alloy_reinforced,alloy_atomic}*{2,2,2} kubejs:{acolyte,adept,lord}_circuit|gtceu:{lv,hv,iv}_electric_motor*{8,8,8}|A batch of eight motors for a whole room of machines
+23|bulk|circ:{mv,ev,luv}|botania:manasteel_block gtceu:{good_electronic_circuit,quantum_processor,crystal_processor} ars_nouveau:source_gem_block*{1,2,4}|kubejs:acolyte_circuit*{12,32,64}|The same circuit, three sizes of batch
+23|bulk|circ:{ev,luv}|kubejs:acolyte_circuit*{4,8} mekanism:ultimate_control_circuit*{1,2} gtceu:{quantum_processor,crystal_processor}|kubejs:adept_circuit*{8,24}|Adept Circuits without the Apparatus
+23|bulk|circ:uv|kubejs:adept_circuit*8 botania:terrasteel_block draconicevolution:wyvern_core gtceu:wetware_processor|kubejs:lord_circuit*16|Sixteen Lord Circuits for the last tier
+18|bulk|circ:{ev,iv,luv}|expatternprovider:silicon_block*{2,2,2} {minecraft:gold_block,minecraft:diamond_block,ae2:quartz_block} minecraft:redstone_block*2|ae2:{logic,engineering,calculation}_processor*{32,32,32}|Processors in crates of 32
+13|bulk|mana:{27000,60000}|{minecraft:iron_block,gtceu:steel_block}|botania:manasteel_block*{1,2}|A block at a time
+14|bulk|dissolve:industrialforegoing:ether_gas:250|minecraft:amethyst_block*4 minecraft:lapis_block*4|ars_nouveau:source_gem_block*16|Source gems by the crate
+12|bulk|asm:{mv,hv,ev}|{minecraft:redstone_block,minecraft:diamond_block,gtceu:tungsten_steel_ingot}*{2,1,2} powah:{steel_energized,crystal_blazing,crystal_niotic}*4 minecraft:{copper_block,gold_block,obsidian}*{2,1,8}|mekanism:{alloy_infused,alloy_reinforced,alloy_atomic}*{32,24,16}|Alloys for a whole factory
+16|bulk|infusion|mysticalagriculture:{prudentium,tertium,imperium}_essence botania:{manasteel_ingot,mana_diamond,terrasteel_ingot}*4 ars_nouveau:source_gem*4|mysticalagriculture:{tertium,imperium,supremium}_essence*4|Four at once with metal from Botania
+# -- Mekanism tiers from other mods
+12|short|asm:{lv,mv,hv,ev}|minecraft:oak_planks*4 {minecraft:redstone,minecraft:gold_ingot,mekanism:alloy_reinforced,mekanism:alloy_atomic}*2 kubejs:{acolyte,acolyte,adept,adept}_circuit|mekanism:{basic,advanced,elite,ultimate}_tier_installer|One joint circuit instead of four control circuits
+10|short|asm:{lv,mv,hv,ev}|powah:energy_cell_{basic,hardened,blazing,niotic} mekanism:{alloy_infused,alloy_infused,alloy_reinforced,alloy_atomic}*2 minecraft:redstone_block|mekanism:{basic,advanced,elite,ultimate}_energy_cube|A Powah cell becomes the Energy Cube of its tier
+10|short|asm:{mv,hv,ev,iv}|mekanism:{basic,advanced,elite,ultimate}_energy_cube powah:crystal_{blazing,niotic,spirited,nitro}|mekanism:{basic,advanced,elite,ultimate}_induction_cell|Powah crystals fill the Induction Matrix
+10|short|asm:{mv,hv,ev,iv}|mekanism:{basic,advanced,elite,ultimate}_control_circuit*2 powah:capacitor_{hardened,blazing,niotic,spirited} fluxnetworks:flux_dust*4|mekanism:{basic,advanced,elite,ultimate}_induction_provider|Flux dust moves more power
+12|short|asm:mv|gtceu:steel_plate*2 {gtceu:mv_electric_motor,powah:capacitor_hardened,ae2:fluix_pearl} mekanism:alloy_infused|mekanism:{upgrade_speed,upgrade_energy,upgrade_anchor}*2|Two upgrades from one part of another mod
+# -- Powah tiers from other mods
+10|short|asm:{lv,mv,hv,ev,iv}|powah:dielectric_paste*2 gtceu:{steel,aluminium,stainless_steel,titanium,tungsten_steel}_plate*2 {mekanism:alloy_infused,minecraft:blaze_rod,ars_nouveau:source_gem,botania:mana_pearl,draconicevolution:draconium_ingot}|powah:capacitor_{hardened,blazing,niotic,spirited,nitro}*2|Metal plates instead of crystals for each capacitor
+10|short|asm:{lv,mv,hv,ev,iv}|powah:energy_cell_{basic,hardened,blazing,niotic,spirited} powah:capacitor_{hardened,blazing,niotic,spirited,nitro}*2 fluxnetworks:flux_dust*4|powah:energy_cell_{hardened,blazing,niotic,spirited,nitro}|Upgrade the cell you have
+10|short|asm:{lv,mv,hv,ev,iv}|powah:solar_panel_{basic,hardened,blazing,niotic,spirited} powah:capacitor_{hardened,blazing,niotic,spirited,nitro} gtceu:{lv,mv,hv,ev,iv}_sensor|powah:solar_panel_{hardened,blazing,niotic,spirited,nitro}|Sensors turn the panels to the sun
+10|short|asm:{lv,mv,hv,ev,iv}|powah:battery_{basic,hardened,blazing,niotic,spirited} powah:capacitor_{hardened,blazing,niotic,spirited,nitro} mekanism:energy_tablet|powah:battery_{hardened,blazing,niotic,spirited,nitro}|An Energy Tablet inside each better battery
+10|short|asm:{lv,mv,hv,ev,iv}|powah:player_transmitter_{basic,hardened,blazing,niotic,spirited} powah:capacitor_{hardened,blazing,niotic,spirited,nitro} fluxnetworks:flux_core|powah:player_transmitter_{hardened,blazing,niotic,spirited,nitro}|Flux cores reach you anywhere
+10|short|asm:{mv,hv,ev,iv,luv}|powah:reactor_{basic,hardened,blazing,niotic,spirited} powah:capacitor_{hardened,blazing,niotic,spirited,nitro} mekanism:{alloy_infused,alloy_reinforced,alloy_reinforced,alloy_atomic,alloy_atomic}|powah:reactor_{hardened,blazing,niotic,spirited,nitro}|Swap reactor blocks up without crafting them again
+# -- storage tiers
+9|short|asm:{lv,lv,mv,mv,hv}|storagedrawers:upgrade_template {gtceu:bronze_plate,gtceu:steel_plate,gtceu:aluminium_plate,mekanism:alloy_reinforced,mekanism:ingot_refined_obsidian}*2 minecraft:{oak_planks,oak_planks,redstone,redstone,redstone}*4|storagedrawers:{copper,iron,gold,diamond,emerald}_storage_upgrade|Machine metals replace gold and gems in drawers
+9|short|asm:{lv,mv,hv,ev}|sophisticatedbackpacks:stack_upgrade_{starter_tier,tier_1,tier_2,tier_3} ae2:cell_component_{1k,4k,16k,64k}|sophisticatedbackpacks:stack_upgrade_{tier_1,tier_2,tier_3,tier_4}|AE2 storage components make a bag deeper
+9|short|asm:{lv,mv,hv,ev}|sophisticatedstorage:stack_upgrade_{tier_1,tier_2,tier_3,tier_4} ae2:cell_component_{1k,4k,16k,64k}|sophisticatedstorage:stack_upgrade_{tier_2,tier_3,tier_4,tier_5}|The same idea for chests and barrels
+9|short|asm:{lv,lv,mv,hv}|sophisticatedbackpacks:{backpack,copper_backpack,iron_backpack,gold_backpack} {gtceu:bronze_plate,gtceu:steel_plate,gtceu:aluminium_plate,gtceu:stainless_steel_plate}*4 naturalist:fur*2|sophisticatedbackpacks:{copper_backpack,iron_backpack,gold_backpack,diamond_backpack}|A backpack that grows with your machines
+9|short|asm:{lv,mv,mv,hv}|ironchest:{copper_chest,iron_chest,gold_chest,diamond_chest} {gtceu:steel_plate,gtceu:aluminium_plate,mekanism:alloy_reinforced,ae2:quartz_vibrant_glass}*4|ironchest:{iron_chest,gold_chest,diamond_chest,crystal_chest}|Half the metal for each larger chest
+9|short|asm:{lv,mv,hv}|pipez:{basic,improved,advanced}_upgrade mekanism:{alloy_infused,alloy_reinforced,alloy_atomic} laserio:logic_chip|pipez:{improved,advanced,ultimate}_upgrade|Pipe upgrades from one alloy and one chip
+9|short|asm:lv|gtceu:red_alloy_plate laserio:logic_chip {pipez:item_pipe,pipez:fluid_pipe,pipez:energy_pipe}|laserio:{card_item,card_fluid,card_energy}*2|A pipe turns into two laser cards
+# -- furnaces that had no recipe, because their metals are from another mod
+4|made|asm:{ev,iv,luv}|ironfurnaces:{netherite_furnace,allthemodium_furnace,vibranium_furnace} {gtceu:titanium_ingot,draconicevolution:draconium_ingot,mythicbotany:alfsteel_ingot}*8 powah:capacitor_{niotic,spirited,nitro}|ironfurnaces:{allthemodium_furnace,vibranium_furnace,unobtainium_furnace}|The three fastest furnaces finally exist
+4|made|asm:{ev,iv,luv}|ironfurnaces:{upgrade_netherite,upgrade_allthemodium,upgrade_vibranium} {gtceu:titanium_ingot,draconicevolution:draconium_ingot,mythicbotany:alfsteel_ingot}*6|ironfurnaces:{upgrade_allthemodium,upgrade_vibranium,upgrade_unobtainium}|And the upgrades to reach them
+# -- magic tiers
+13|short|runic:{5000,5000,8000,8000,8000,8000}|{minecraft:prismarine_crystals,mysticalagriculture:earth_essence,minecraft:cherry_sapling,minecraft:melon_slice,minecraft:golden_carrot,minecraft:snowball} ars_nouveau:{water_essence,earth_essence,source_gem,source_gem,source_gem,source_gem} botania:manasteel_ingot|botania:rune_{water,earth,spring,summer,autumn,winter}*3|Six more runes, three at a time
+13|short|runic:12000|{minecraft:cake,minecraft:gold_ingot,minecraft:honey_bottle,minecraft:emerald,minecraft:amethyst_block,minecraft:golden_apple} botania:mana_diamond evilcraft:dark_gem|botania:rune_{gluttony,greed,sloth,envy,pride,lust}|Each sin from one honest ingredient and a dark gem
+14|short|infusion|ars_nouveau:source_gem_block mysticalagriculture:{air,earth,fire,water}_essence*4 minecraft:amethyst_shard*4|ars_nouveau:{air,earth,fire,water}_essence*4|Farmed elements become Ars essences
+14|short|asm:lv|ars_nouveau:source_jar {minecraft:composter,minecraft:lava_bucket,minecraft:brewing_stand,minecraft:sculk,minecraft:brown_mushroom_block} minecraft:gold_ingot*2|ars_nouveau:{agronomic,volcanic,alchemical,vitalic,mycelial}_sourcelink|Every Sourcelink from the thing it eats
+15|short|altar:{3000,8000,15000}:{1,2,3}|{gtceu:steel_block,evilcraft:dark_power_gem,mythicbotany:alfsteel_ingot}|bloodmagic:{reinforcedslate,infusedslate,demonslate}*{4,2,2}|Slates in batches, for less blood each
+15|short|asm:mv|bloodmagic:blankrune {bloodmagic:sacrificialdagger,hostilenetworks:prediction_matrix,minecraft:bucket,minecraft:sugar,powah:capacitor_basic}*1 bloodmagic:reinforcedslate|bloodmagic:{selfsacrificerune,sacrificerune,altarcapacityrune,accelerationrune,chargingrune}*2|Two runes for one slate
+# -- gear, gadgets, bees, mobs
+4|short|asm:{lv,mv,hv,ev}|mininggadgets:upgrade_efficiency_{1,2,3,4} mekanism:{alloy_infused,alloy_infused,alloy_reinforced,alloy_atomic}*2 minecraft:redstone_block|mininggadgets:upgrade_efficiency_{2,3,4,5}|A faster laser at every alloy
+4|short|asm:{mv,hv}|mininggadgets:upgrade_fortune_{1,2} botania:{mana_diamond,terrasteel_ingot} minecraft:lapis_block|mininggadgets:upgrade_fortune_{2,3}|Botania brings luck
+4|short|asm:{mv,hv}|mininggadgets:upgrade_battery_{1,2} powah:battery_{hardened,blazing}|mininggadgets:upgrade_battery_{2,3}|A Powah battery slides right in
+4|short|asm:{mv,hv}|mininggadgets:upgrade_range_{1,2} ae2:wireless_booster*2|mininggadgets:upgrade_range_{2,3}|AE2 boosters reach further
+17|short|asm:{hv,ev,iv}|productivebees:upgrade_productivity{,_2,_3} modularbees:royal_treat*{2,4,6} kubejs:{acolyte,adept,lord}_circuit|productivebees:upgrade_productivity_{2,3,4}|Royal treats and a circuit, without the dragon parts
+19|made|asm:lv|hostilenetworks:prediction_matrix*8 {minecraft:rotten_flesh,minecraft:nether_wart,minecraft:chorus_fruit}*4 minecraft:lapis_lazuli*2|hostilenetworks:{overworld,nether,end}_prediction*8|Predictions without a chamber, for a first taste
+19|short|asm:lv|gtceu:steel_plate*2 {minecraft:feather,minecraft:ladder,gtceu:lv_electric_motor} minecraft:redstone*2|mob_grinding_utils:{fan_upgrade_width,fan_upgrade_height,fan_upgrade_speed}*2|Better fans from simple parts
+19|short|asm:lv|gtceu:steel_plate*2 {minecraft:diamond,minecraft:rabbit_foot,minecraft:blaze_powder,minecraft:spider_eye,minecraft:glowstone_dust,minecraft:bone_block} evilcraft:dark_gem|mob_grinding_utils:saw_upgrade_{sharpness,looting,fire,arthropod,smite,beheading}*2|Saw teeth with a dark gem core
+22|short|asm:{hv,ev,iv,luv}|draconicevolution:module_core {gtceu:hv_electric_motor,gtceu:ev_electric_motor,gtceu:iv_electric_motor,kubejs:lord_circuit}*2 {draconicevolution:draconium_ingot,draconicevolution:wyvern_core,draconicevolution:awakened_draconium_ingot,draconicevolution:chaos_shard}|draconicevolution:item_{draconium,wyvern,draconic,chaotic}_speed|GregTech motors drive speed modules
+22|short|asm:{hv,ev,iv,luv}|draconicevolution:module_core powah:battery_{blazing,niotic,spirited,nitro}*2 {draconicevolution:draconium_ingot,draconicevolution:wyvern_core,draconicevolution:awakened_draconium_ingot,draconicevolution:chaos_shard}|draconicevolution:item_{draconium,wyvern,draconic,chaotic}_energy|Powah batteries fill energy modules
+22|short|asm:{hv,ev,iv,luv}|draconicevolution:module_core {evilcraft:dark_power_gem,botania:terrasteel_ingot,botania:gaia_ingot,avaritia:crystal_matrix_ingot}*2 {draconicevolution:draconium_ingot,draconicevolution:wyvern_core,draconicevolution:awakened_draconium_ingot,draconicevolution:chaos_shard}|draconicevolution:item_{draconium,wyvern,draconic,chaotic}_damage|Magic metals sharpen damage modules
+24|short|asm:{iv,luv,uv}|avaritia:{neutron_collector,dense_neutron_collector,denser_neutron_collector} gtceu:{iv,iv,iv}_field_generator*{1,2,4} avaritia:neutron_ingot*{1,2,4}|avaritia:{dense_neutron_collector,denser_neutron_collector,densest_neutron_collector}|GregTech fields catch more neutrons
+20|short|asm:{lv,mv,hv}|rftoolsbase:machine_frame powah:{crystal_blazing,crystal_niotic,crystal_nitro} minecraft:redstone_block|rftoolspower:power_core{1,2,3}|Powah crystals grow RFTools cores
+# -- crafting with explosions: drop the items on the floor, light the TNT, step back
+4|short|blast|minecraft:iron_block minecraft:coal_block|gtceu:steel_ingot*12|Steel in one bang. Stand further away than you think
+4|short|blast|minecraft:coal_block minecraft:gunpowder|minecraft:diamond*2|Pressure makes diamonds. So does TNT
+3|short|blast|minecraft:potato minecraft:stick|minecraft:baked_potato*8|Fast food
+3|short|blast|minecraft:wheat minecraft:sugar minecraft:egg|minecraft:cake|One cake and one very surprised kitchen
+4|short|blast|minecraft:sandstone minecraft:coal|minecraft:glass*16|Too hot for a furnace
+8|short|blast|minecraft:tnt minecraft:gunpowder|minecraft:tnt*4|TNT duplication, now as an official recipe
+6|short|blast|minecraft:amethyst_block ars_nouveau:source_gem_block|minecraft:budding_amethyst|The only way to make one without finding a geode
+6|short|blast|minecraft:chest naturalist:fur evilcraft:dark_gem|apotheosis:rare_material*2|Break it open to see what was inside
+8|short|blast|minecraft:blackstone minecraft:gold_ingot|minecraft:gilded_blackstone*4|Bastion walls without the piglins
+8|short|blast|minecraft:obsidian minecraft:ender_pearl|minecraft:ender_chest|The pearls end up everywhere at once
+9|short|blast|waystones:warp_dust minecraft:emerald|waystones:warp_stone|It lands exactly where you were standing
+12|short|blast|mekanism:ingot_osmium minecraft:obsidian minecraft:diamond|mekanism:ingot_refined_obsidian*2|The compressor's loud cousin
+10|short|blast|powah:crystal_blazing minecraft:nether_star|powah:crystal_nitro*6|Six Nitro crystals from one star
+18|short|blast|ae2:sky_stone_block ae2:charged_certus_quartz_crystal|ae2:sky_dust*8|A small meteorite of your own
+18|short|blast|ae2:matter_ball ae2:fluix_block|ae2:singularity|Squeeze until space gives up
+19|short|blast|minecraft:rotten_flesh hostilenetworks:prediction_matrix|minecraft:zombie_head|You probably did not need the rest
+21|short|blast|minecraft:wither_skeleton_skull minecraft:soul_sand kubejs:chaos_salt|minecraft:nether_star|Skip the Wither, keep the explosion
+22|short|blast|draconicevolution:draconium_dust evilcraft:dark_power_gem|draconicevolution:draconium_ingot*4|Draconium likes it rough
+24|short|blast|avaritia:diamond_lattice minecraft:nether_star|avaritia:neutron_pile*8|Neutrons shaken loose
+15|short|blast|evilcraft:dark_gem bloodmagic:blankslate|evilcraft:dark_power_gem|A darker gem comes out
+17|short|blast|minecraft:honeycomb_block minecraft:gunpowder|productivebees:honey_treat*6|The bees file a complaint
+# -- crafting in water and in lava
+2|short|soak|minecraft:dirt minecraft:wheat_seeds|minecraft:grass_block|Throw it in a pond and wait
+3|short|soak|minecraft:gravel minecraft:bone_meal|minecraft:clay|Clay for the first bricks
+4|short|soak|minecraft:iron_nugget minecraft:prismarine_crystals|minecraft:nautilus_shell|Something shiny washed up
+7|short|soak|minecraft:prismarine_shard ars_nouveau:water_essence|minecraft:heart_of_the_sea|The sea gives one back
+14|short|soak|minecraft:amethyst_block botania:mana_powder|ars_nouveau:source_gem*8|Source gems from a puddle
+18|short|soak|ae2:fluix_crystal minecraft:ender_pearl|ae2:fluix_pearl|A pearl in one splash
+8|short|soak|minecraft:cobblestone evilcraft:dark_gem|minecraft:obsidian*8|No lava and no bucket needed
+8|short|blast|minecraft:netherrack minecraft:blaze_powder|minecraft:magma_block*4|It was already angry
+# -- experience, from the first day to the last
+1|short|blast|minecraft:book minecraft:lapis_lazuli minecraft:glowstone_dust|minecraft:experience_bottle*8|Knowledge spreads quickly
+7|short|blast|minecraft:bookshelf minecraft:lapis_block apotheosis:gem_dust|minecraft:experience_bottle*32|A whole library at once
+7|short|mana:4000|minecraft:glass_bottle|minecraft:experience_bottle|Mana you do not need becomes levels
+7|short|energize:400000|minecraft:honey_bottle*2 minecraft:lapis_lazuli*2|minecraft:experience_bottle*12|Honey, lapis and a little lightning
+7|short|imbue:1000|ars_nouveau:source_gem|ars_nouveau:experience_gem*4|Source turns into wisdom
+7|short|imbue:4000|ars_nouveau:source_gem_block|ars_nouveau:greater_experience_gem*8|And a lot of source into a lot of it
+15|short|altar:4000:1|minecraft:bookshelf|minecraft:experience_bottle*16|Your own experience, returned with interest
+16|short|asm:lv|mysticalagriculture:inferium_essence*8 minecraft:glass_bottle*8|minecraft:experience_bottle*8|Any essence farm is an experience farm
+17|short|asm:mv|productivebees:honey_treat*4 minecraft:glass_bottle*16|minecraft:experience_bottle*16|The bees teach you
+19|short|asm:mv|hostilenetworks:overworld_prediction*4 minecraft:glass_bottle*16|minecraft:experience_bottle*24|Learn from fights that never happened
+19|short|asm:mv|minecraft:egg minecraft:experience_bottle*8 minecraft:emerald|miniutilities:experience_pearl*4|Store it in pearls
+19|bulk|asm:{hv,ev,iv}|minecraft:lapis_block*{8,16,32} {gtceu:hv_field_generator,gtceu:ev_field_generator,gtceu:iv_field_generator} mysticalagriculture:{tertium,imperium,supremium}_essence*16|miniutilities:experience_pearl_{1x,2x,3x}|Nine, eighty-one, then 729 pearls in one
+24|bulk|asm:uv|kubejs:lord_circuit avaritia:neutron_ingot mysticalagriculture:supremium_essence*64 minecraft:nether_star*4|miniutilities:experience_pearl_5x|59,049 pearls. Do not use this one standing near friends
+# -- a slow white flower
+2|short|daisy|minecraft:cobblestone|minecraft:moss_block|Plant a Pure Daisy next to it and forget about it
+6|short|daisy|minecraft:gravel|minecraft:sand|The flower tidies up
+13|short|daisy|minecraft:glass|botania:mana_glass|No pool needed
+18|short|daisy|minecraft:quartz_block|ae2:quartz_block|Quartz changes its mind
+15|short|daisy|minecraft:bricks|evilcraft:dark_brick|Even a pure flower has bad days
+
+# ---- the companion mod: its blocks and items, each from two or more mods
+1|new|shapeless|minecraft:cookie naturalist:snail_shell minecraft:paper|sithcompanion:fortune_cookie*4|A cookie with news in it
+1|new|shapeless|minecraft:book naturalist:fur minecraft:feather|sithcompanion:scrapbook|The world writes its own diary
+2|new|grid|minecraft:oak_planks minecraft:iron_ingot minecraft:oak_planks minecraft:blue_dye sophisticatedstorage:upgrade_base minecraft:red_dye - minecraft:oak_fence -|sithcompanion:quest_mailbox|Quests by mail: items in, rewards out
+2|new|grid|- naturalist:antler - minecraft:gold_ingot minecraft:compass minecraft:gold_ingot - waystones:warp_dust -|sithcompanion:friend_compass|It points at your favorite person
+2|new|grid|- minecraft:paper - minecraft:emerald minecraft:painting minecraft:emerald - quark:soul_bead -|sithcompanion:house_critic|He comes with the card
+3|new|grid|- minecraft:stone_button - minecraft:lapis_lazuli evilcraft:dark_gem minecraft:lapis_lazuli - minecraft:clock -|sithcompanion:oops_button|For the block you did not mean to break
+4|new|grid|minecraft:iron_ingot minecraft:firework_rocket minecraft:iron_ingot minecraft:purple_dye minecraft:dispenser minecraft:yellow_dye minecraft:iron_ingot botania:mana_powder minecraft:iron_ingot|sithcompanion:party_cannon|Birthdays, weddings, chickens
+5|new|grid|gtceu:steel_plate minecraft:tnt gtceu:steel_plate minecraft:slime_ball mekanism:alloy_infused minecraft:slime_ball gtceu:steel_plate minecraft:dispenser gtceu:steel_plate|sithcompanion:honest_duplicator|The famous bug, sold as a machine
+7|new|grid|minecraft:gold_ingot minecraft:experience_bottle minecraft:gold_ingot minecraft:stone_bricks industrialforegoing:machine_frame_pity minecraft:stone_bricks minecraft:gold_ingot evilcraft:dark_tank minecraft:gold_ingot|sithcompanion:experience_fountain|A bank for levels, open all night
+
+# compressed items: a pressed one holds 160, a dense one 25,600
+4|made|grid|minecraft:iron_ingot minecraft:piston minecraft:iron_ingot gtceu:bronze_plate minecraft:anvil gtceu:bronze_plate minecraft:iron_ingot minecraft:hopper minecraft:iron_ingot|sithcompanion:matter_press|Counts to 160 so you do not have to
+4|made|grid|minecraft:leather minecraft:piston minecraft:leather gtceu:bronze_plate minecraft:redstone_block gtceu:bronze_plate minecraft:leather minecraft:chest minecraft:leather|sithcompanion:compactor|Mining trips end when you want, not when the bag is full
+9|made|grid|sithcompanion:cobblestone_1 sophisticatedbackpacks:compacting_upgrade sithcompanion:cobblestone_1 minecraft:ender_pearl sithcompanion:compactor minecraft:ender_pearl mekanism:alloy_infused botania:manasteel_ingot mekanism:alloy_infused|sithcompanion:compactor_2|Three items at once, and dense ones too
+17|made|grid|sithcompanion:cobblestone_2 kubejs:adept_circuit sithcompanion:cobblestone_2 ae2:singularity sithcompanion:compactor_2 ae2:singularity mekanism:alloy_atomic draconicevolution:draconium_core mekanism:alloy_atomic|sithcompanion:compactor_3|Seven pockets that never fill up
+4|bulk|blast|sithcompanion:iron_ingot_1 sithcompanion:coal_1|sithcompanion:steel_ingot_1|One bang, 160 steel
+4|bulk|shapeless|sithcompanion:copper_ingot_1*3 sithcompanion:tin_ingot_1|sithcompanion:bronze_ingot_1*4|Three to one, by the crate
+9|bulk|energize:200000|sithcompanion:gold_ingot_1 sithcompanion:silver_ingot_1|sithcompanion:electrum_ingot_1*2|Powah mixes 320 ingots at once
+11|bulk|energize:400000|sithcompanion:iron_ingot_1*2 sithcompanion:nickel_ingot_1|sithcompanion:invar_ingot_1*3|Invar for the first big boiler
+4|bulk|soak|sithcompanion:gravel_1 minecraft:bone_meal|minecraft:clay*64|Rinse gravel until it gives up
+4|bulk|blast|sithcompanion:cobblestone_1 minecraft:ender_pearl|ae2:sky_stone_block*64|A meteorite of your own
+6|bulk|blast|sithcompanion:cobbled_deepslate_1 minecraft:echo_shard|minecraft:sculk_catalyst*4|The deep dark in a bang
+4|bulk|dissolve:minecraft:water:1000|sithcompanion:sand_1 minecraft:quartz*7|ae2:quartz_glass*64|A glass wall from one desert dune
+8|bulk|asm:mv|sithcompanion:netherrack_1*8 minecraft:magma_block*16|minecraft:ancient_debris*4|There was some in there after all
+8|bulk|enrich|sithcompanion:blackstone_1|minecraft:gilded_blackstone*32|Look closer, it glitters
+8|bulk|fusion:DRACONIUM:1000000|sithcompanion:end_stone_1 minecraft:dragon_breath*4|draconicevolution:draconium_dust*16|Sift an island
+12|bulk|combine|sithcompanion:obsidian_1 mekanism:enriched_diamond|mekanism:dust_refined_obsidian*64|A whole reactor frame in one go
+14|bulk|altar:5000:1|sithcompanion:dirt_1|miniutilities:cursed_earth*16|A dark room needs a dark floor
+3|bulk|mana:5000|sithcompanion:wheat_1|minecraft:hay_block*32|Mana doubles the harvest
+3|bulk|infusion|sithcompanion:carrot_1 minecraft:gold_block*4|minecraft:golden_carrot*64|The best snack, by the stack
+10|bulk|asm:lv|sithcompanion:potato_1 minecraft:copper_ingot*4 minecraft:iron_nugget*8|powah:battery_basic|A potato battery. A real one
+7|bulk|asm:lv|sithcompanion:sugar_cane_1 sithcompanion:leather_1|minecraft:bookshelf*64|An enchanting room in one craft
+5|bulk|shapeless|sithcompanion:cactus_1 minecraft:iron_ingot*4|mob_grinding_utils:spikes*8|A cactus with ambition
+2|bulk|shapeless|sithcompanion:bamboo_1 minecraft:string*4|minecraft:scaffolding*64|For houses with a second floor
+6|bulk|soak|sithcompanion:kelp_1 minecraft:nautilus_shell|minecraft:heart_of_the_sea|The sea takes the kelp and gives its heart
+19|bulk|alchemy:2000|sithcompanion:pumpkin_1 minecraft:snow_block*4|minecraft:snow_golem_spawn_egg*2|Do you want to build one? Two?
+3|bulk|infusion|sithcompanion:melon_slice_1 minecraft:gold_ingot*8|minecraft:glistering_melon_slice*64|Potions for the whole winter
+15|bulk|blood:4000|sithcompanion:rotten_flesh_1|evilcraft:hardened_blood_shard*32|A mob farm is a blood bank
+15|bulk|altar:8000:2|sithcompanion:bone_1|minecraft:wither_skeleton_skull*2|They were always wither bones inside
+14|bulk|imbue:4000|sithcompanion:string_1|ars_nouveau:magebloom_fiber*64|Spider silk learns magic
+5|bulk|grid|sithcompanion:gunpowder_1 minecraft:sand sithcompanion:gunpowder_1 minecraft:sand minecraft:tnt minecraft:sand sithcompanion:gunpowder_1 minecraft:sand sithcompanion:gunpowder_1|minecraft:tnt*64|Please stand back
+17|bulk|blast|sithcompanion:ender_pearl_1 ae2:fluix_block|ae2:singularity*4|160 pearls in one place is one place too few
+10|bulk|energize:2000000|sithcompanion:blaze_rod_1 minecraft:blaze_powder|powah:crystal_blazing*48|Blaze farms run the power plant
+20|bulk|dissolve:minecraft:lava:1000|sithcompanion:slime_ball_1 minecraft:pink_dye*4|industrialforegoing:pink_slime*64|Pink, sticky and in bulk
+2|bulk|grid|sithcompanion:leather_1 minecraft:gold_ingot sithcompanion:leather_1 minecraft:gold_ingot sophisticatedbackpacks:backpack minecraft:gold_ingot sithcompanion:leather_1 minecraft:gold_ingot sithcompanion:leather_1|sophisticatedbackpacks:diamond_backpack|A very serious bag
+8|bulk|apparatus:5000|minecraft:phantom_membrane sithcompanion:feather_1*4 minecraft:end_rod*2|minecraft:elytra|Six hundred feathers and a little magic
+12|bulk|enrich|sithcompanion:redstone_1|mekanism:enriched_redstone*64|One press, one full infuser
+12|bulk|enrich|sithcompanion:coal_1|mekanism:enriched_carbon*64|Carbon for a steel mill
+12|bulk|enrich|sithcompanion:diamond_1|mekanism:enriched_diamond*64|Alloys by the crate
+12|bulk|energize:4000000|sithcompanion:glowstone_dust_1 mekanism:enriched_diamond|mekanism:ingot_refined_glowstone*64|Refined light
+12|bulk|asm:hv|sithcompanion:lead_ingot_1 minecraft:glass*64 mekanism:enriched_iron*8|mekanismgenerators:reactor_glass*64|A window for the fusion reactor
+24|bulk|grid|sithcompanion:diamond_1 - sithcompanion:diamond_1 - avaritia:diamond_lattice - sithcompanion:diamond_1 - sithcompanion:diamond_1|avaritia:diamond_lattice*32|A lattice is only diamonds with a plan
+7|bulk|shapeless|sithcompanion:lapis_lazuli_1 minecraft:glass_bottle*8|minecraft:experience_bottle*64|Bottled study time
+3|bulk|infusion|minecraft:apple sithcompanion:gold_ingot_1*2|minecraft:enchanted_golden_apple|Notch would approve

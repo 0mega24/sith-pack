@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+[[mods]]
+    modId="modularbees"
+    issueTrackerURL=""
+    displayURL=""
+    version="${mod_version}"
+    displayName="${mod_name}"
+    authors="${mod_authors}"
+    logoFile="logo.png"
+    description='''${mod_description}'''
+
+[[dependencies.modularbees]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.modularbees]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.modularbees]]
+    modId="glodium"
+    mandatory=true
+    versionRange="[1.20-1.5-forge,)"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.modularbees]]
+    modId="productivebees"
+    mandatory=true
+    versionRange="[1.20.1-12.6.0,)"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.modularbees]]
+    modId="kubejs"
+    mandatory=false
+    versionRange="[2001.6.0,)"
+    ordering="NONE"
+    side="BOTH"

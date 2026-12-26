@@ -1,0 +1,145 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev.legacyforge'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_name
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+legacyForge {
+    version = project.forge_version
+
+    parchment {
+        minecraftVersion = project.minecraft_version
+        mappingsVersion = project.parchment_version
+    }
+
+    mods {
+        modularbees {
+            sourceSet sourceSets.main
+        }
+    }
+
+    runs {
+        client {
+            client()
+        }
+
+        server {
+            server()
+        }
+
+        gametestWorld {
+            client()
+            programArguments.addAll("--username", "Dev", "--quickPlaySingleplayer", "GametestWorld")
+        }
+
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+
+        gametest {
+            type = "gameTestServer"
+            gameDirectory = project.file("build/gametest")
+        }
+
+    }
+
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+}
+
+repositories {
+    maven {
+        name 'cursemaven'
+        url "https://www.cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
+    maven {
+        name = "Modmaven"
+        url = uri("https://modmaven.dev/")
+    }
+    maven {
+        name = "cc"
+        url = "https://maven.squiddev.cc"
+    }
+    maven {
+        name = "BlameJared"
+        url = "https://maven.blamejared.com/"
+    }
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
+        }
+    }
+    mavenCentral()
+}
+
+dependencies {
+    annotationProcessor "org.spongepowered:mixin:0.8.5:processor"
+    modImplementation "maven.modrinth:glodium:1.20-1.5-forge"
+    modImplementation "maven.modrinth:productivebees:1.20.1-12.6.0"
+    modImplementation "mezz.jei:jei-1.20.1-forge:15.20.0.135"
+    modImplementation "vazkii.patchouli:Patchouli:1.20.1-85-FORGE"
+    modCompileOnly "cc.tweaked:cc-tweaked-1.20.1-forge:1.122.0"
+    modCompileOnly "mekanism:Mekanism:1.20.1-10.4.16.80"
+    modCompileOnly "appeng:appliedenergistics2-forge:15.4.12"
+    // runtime test
+    modRuntimeOnly "maven.modrinth:jade:11.13.3+forge"
+    modRuntimeOnly "mekanism:Mekanism:1.20.1-10.4.16.80"
+    modRuntimeOnly "cc.tweaked:cc-tweaked-1.20.1-forge:1.122.0"
+    modRuntimeOnly "appeng:appliedenergistics2-forge:15.4.12"
+    modRuntimeOnly "maven.modrinth:guideme:20.1.15"
+    testImplementation platform("org.junit:junit-bom:5.10.2")
+    testImplementation "org.junit.jupiter:junit-jupiter"
+    testRuntimeOnly "org.junit.platform:junit-platform-launcher"
+}
+
+test {
+    useJUnitPlatform()
+}
+
+mixin {
+    add sourceSets.main, "mixins.modularbees.refmap.json"
+    config "mixins.modularbees.json"
+}
+
+tasks.withType(ProcessResources).configureEach {
+    var replaceProperties = [
+            minecraft_version   : minecraft_version, minecraft_version_range: minecraft_version_range,
+            forge_version       : forge_version, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range,
+            mod_id              : mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+            mod_authors         : mod_authors, mod_description: mod_description,
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml']) {
+        expand replaceProperties
+    }
+
+    exclude(".cache/**")
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+}
+
+tasks.named('jar') {
+    exclude 'com/glodblock/github/**/datagen/**'
+    // Forge 1.20.1 finds mixin configs only through this manifest entry.
+    manifest.attributes('MixinConfigs': 'mixins.modularbees.json')
+}

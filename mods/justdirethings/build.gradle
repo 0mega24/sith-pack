@@ -1,0 +1,125 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev.legacyforge'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+repositories {
+    maven { //Patchouli && JEI
+        url 'https://maven.blamejared.com'
+        content {
+            includeGroup "vazkii.patchouli"
+            includeGroup "mezz.jei"
+        }
+    }
+
+    maven { //Curios
+        url = "https://maven.theillusivec4.top/"
+        content {
+            includeGroup "top.theillusivec4.curios"
+        }
+    }
+
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+
+legacyForge {
+    version = project.forge_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    runs {
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+            gameDirectory = file("runs/${name}")
+        }
+
+        client {
+            client()
+            programArguments.addAll '--username', 'Direwolf20'
+        }
+
+        client2 {
+            client()
+            programArguments.addAll '--username', 'Direwolf21'
+        }
+
+        server {
+            server()
+            programArgument '--nogui'
+        }
+
+        gameTestServer {
+            type = "gameTestServer"
+        }
+
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+dependencies {
+    annotationProcessor "org.spongepowered:mixin:0.8.5:processor"
+
+    modCompileOnly "mezz.jei:jei-${jei_mc_version}-common-api:${jei_version}"
+    modCompileOnly "mezz.jei:jei-${jei_mc_version}-forge-api:${jei_version}"
+    modRuntimeOnly "mezz.jei:jei-${jei_mc_version}-forge:${jei_version}"
+
+    modCompileOnly "vazkii.patchouli:Patchouli:${patchouli_version}:api"
+    modRuntimeOnly "vazkii.patchouli:Patchouli:${patchouli_version}"
+
+    // Optional: PocketGenerator charges Curios slots when Curios is loaded.
+    modCompileOnly "top.theillusivec4.curios:curios-forge:${curios_version}:api"
+    modRuntimeOnly "top.theillusivec4.curios:curios-forge:${curios_version}"
+}
+
+tasks.withType(ProcessResources).configureEach {
+    var replaceProperties = [
+            minecraft_version   : minecraft_version, minecraft_version_range: minecraft_version_range,
+            forge_version       : forge_version, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range,
+            mod_id              : mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+            mod_authors         : mod_authors, mod_description: mod_description,
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+}
+
+mixin {
+    add sourceSets.main, "mixins.justdirethings.refmap.json"
+    config "mixins.justdirethings.json"
+}
+
+tasks.named('jar') {
+    // Forge 1.20.1 finds mixin configs only through this manifest entry.
+    manifest.attributes('MixinConfigs': 'mixins.justdirethings.json')
+}
