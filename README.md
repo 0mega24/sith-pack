@@ -40,7 +40,7 @@ lead to other chapters. Quests pay in levels, items and coins.
 
 ### A guide that knows this pack
 
-Open the Sithcraft Helper, or click **Helper page** in a quest. It shows how to automate one job with hoppers, with
+Press **F6** for the Sithcraft Helper, or click **Helper page** in a quest. It shows how to automate one job with hoppers, with
 pipes, with an AE2 network that keeps things in stock, and with one that crafts on order. Every multiblock turns in 3D,
 layer by layer. Almost every mod has a page with its first steps and with the recipes that only this pack has.
 
