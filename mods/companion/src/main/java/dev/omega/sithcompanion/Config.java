@@ -44,9 +44,10 @@ public final class Config {
     public static final ForgeConfigSpec SPEC = B.build();
 
     private static final ForgeConfigSpec.Builder C = new ForgeConfigSpec.Builder();
-    public static final ForgeConfigSpec.BooleanValue FLOATING_ITEMS = C.comment("The items of this pack turn and float in the quest book").define("floatingItems", true);
+    public static final ForgeConfigSpec.BooleanValue FLOATING_ITEMS = C.comment("The souvenirs of this pack turn and float in the quest book").define("floatingItems", true);
     public static final ForgeConfigSpec.BooleanValue QUEST_NAMES = C.comment("The name of a quest stands under its icon").define("questNames", true);
     public static final ForgeConfigSpec.BooleanValue FIT_PAGE = C.comment("A page of the quest book opens in the middle, as large as it fits").define("fitQuestPages", true);
+    public static final ForgeConfigSpec.BooleanValue SEASONS = C.comment("Chests know what day it is").define("seasons", true);
     public static final ForgeConfigSpec.BooleanValue QUEST_KEY_GIVEN = C
         .comment("The quest book got its first key, L. From then on the key is yours to change or to clear").define("questKeyGiven", false);
     public static final ForgeConfigSpec CLIENT = C.build();

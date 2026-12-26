@@ -2,6 +2,7 @@ package dev.omega.sithcompanion.client;
 
 import com.mojang.blaze3d.platform.Lighting;
 import com.mojang.math.Axis;
+import dev.omega.sithcompanion.item.CompressedItem;
 import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
@@ -12,13 +13,15 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.joml.Matrix4f;
 
-/** The pack's own items turn and float in the quest book, like an item on the ground. */
+/** The souvenirs of this pack turn and float in the quest book, like an item on the ground. */
 public final class FloatingItem {
     private static final float TURN = 6000; // ms for one turn
 
-    public static boolean isOurs(ItemStack stack) {
+    /** Only what has a shape of its own. A flat item that turns looks bent, and a pressed one has to look like what is in it. */
+    public static boolean turns(ItemStack stack) {
         var id = ForgeRegistries.ITEMS.getKey(stack.getItem());
-        return id != null && (id.getNamespace().equals("kubejs") || id.getNamespace().equals("sithcompanion"));
+        return id != null && (id.getNamespace().equals("kubejs") || id.getNamespace().equals("sithcompanion"))
+            && !(stack.getItem() instanceof CompressedItem) && Minecraft.getInstance().getItemRenderer().getModel(stack, null, null, 0).isGui3d();
     }
 
     public static void draw(GuiGraphics g, ItemStack stack, int w, int h, long seed) {

@@ -30,7 +30,7 @@ public class QuestButtonMixin {
     @Redirect(method = "draw", at = @At(value = "INVOKE", ordinal = 0, target =
         "Ldev/ftb/mods/ftblibrary/icon/Icon;draw(Lnet/minecraft/client/gui/GuiGraphics;IIII)V"))
     private void sithcompanion$float(Icon icon, GuiGraphics g, int x, int y, int w, int h) {
-        if (Config.FLOATING_ITEMS.get() && icon instanceof ItemIcon item && FloatingItem.isOurs(item.getStack())) FloatingItem.draw(g, item.getStack(), w, h, quest.id);
+        if (Config.FLOATING_ITEMS.get() && icon instanceof ItemIcon item && FloatingItem.turns(item.getStack())) FloatingItem.draw(g, item.getStack(), w, h, quest.id);
         else icon.draw(g, x, y, w, h);
     }
 

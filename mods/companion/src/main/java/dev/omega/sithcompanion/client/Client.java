@@ -23,6 +23,7 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.minecraftforge.client.event.ScreenEvent;
 import net.minecraftforge.client.settings.KeyConflictContext;
+import net.minecraftforge.client.settings.KeyModifier;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.player.ItemTooltipEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -102,7 +103,7 @@ public final class Client {
         if (!q.isEmpty()) ClientQuestFile.openBookToQuestObject(q.get(0).id);
     }
 
-    /** FTB Quests ships without a key. It gets L once; vanilla uses that for advancements, which the quests replace. */
+    /** Once: the waypoint key of JourneyMap moves to Ctrl+B. FTB Quests ships without a key. It gets L once; vanilla uses that for advancements, which the quests replace. */
     @SubscribeEvent
     public static void questKey(TickEvent.ClientTickEvent e) {
         Minecraft mc = Minecraft.getInstance();
@@ -112,6 +113,10 @@ public final class Client {
         if (Config.QUEST_KEY_GIVEN.get()) return;
         Config.QUEST_KEY_GIVEN.set(true);
         Config.QUEST_KEY_GIVEN.save();
+        for (KeyMapping k : mc.options.keyMappings) // B opens the backpack, and must not ask for a waypoint too
+            if (k.getName().equals("key.journeymap.create_waypoint") && k.isDefault()) k.setKeyModifierAndCode(KeyModifier.CONTROL, k.getKey());
+        mc.options.save();
+        KeyMapping.resetMapping();
         if (quests == null || !quests.isUnbound()) return;
         InputConstants.Key l = InputConstants.Type.KEYSYM.getOrCreate(InputConstants.KEY_L);
         if (mc.options.keyAdvancements.getKey().equals(l)) mc.options.setKey(mc.options.keyAdvancements, InputConstants.UNKNOWN);
