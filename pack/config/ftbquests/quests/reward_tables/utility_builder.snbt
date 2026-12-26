@@ -1,11 +1,27 @@
 {
 	id: "7A85F22A346167F4"
 	loot_size: 1
-	order_index: 33
+	order_index: 73
 	rewards: [
-		{ item: "rftoolsbuilder:shape_card_quarry" }
-		{ count: 16, item: "rftoolsbase:dimensionalshard" }
-		{ item: "rftoolspower:cell2" }
+		{
+			item: {
+				Count: 1b
+				id: "rftoolsbuilder:shape_card_quarry"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "rftoolsbase:dimensionalshard"
+			}
+			count: 16
+		}
+		{
+			item: {
+				Count: 1b
+				id: "rftoolspower:cell2"
+			}
+		}
 	]
 	title: "Builder"
 }

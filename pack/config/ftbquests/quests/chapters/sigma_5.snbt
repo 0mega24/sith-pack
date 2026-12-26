@@ -1,0 +1,978 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "sigma_5"
+	group: "6311BA3D88BEFA01"
+	icon: {
+		Count: 1b
+		id: "insaneae:item_storage_cell_1g"
+	}
+	id: "4A79AD14903F603F"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/sigma_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5855CFA6E8797A74"
+			title: "Going Insane"
+			x: 2.138d
+			y: 4.75d
+			description: [
+				"Press an entangled singularity between the logic press and the MEGA press. Insane parts start here, and the name is fair warning."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7CBECA0BC47594AD"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "0D5F5D41814781AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:accumulation_processor"
+					}
+					count: 4
+				}
+				{
+					id: "2A52A074BEAF24E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "042FEC04DC0C07A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "462EF7B7B618D179"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B00AB7BF5B0AFE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:insane_processor_press"
+					}
+				}
+				{
+					id: "20CFAAFBEA94B22A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:insane_processor"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "23F6586289D5A194"
+			title: "Gigabyte Club"
+			x: 4.738d
+			y: 4.75d
+			description: [
+				"A 1G component takes three 256M MEGA components, matter balls and an Accumulation Processor. Each higher step takes three of the step below."
+			]
+			dependencies: [
+				"5855CFA6E8797A74"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7AB8A18014DD8F72"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "67B1FD5570E2C225"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:mega_item_cell_housing"
+					}
+				}
+				{
+					id: "625E0E7AB78BBD92"
+					type: "choice"
+					table_id: 895238297980979843L
+				}
+				{
+					id: "38B4995FD5783E45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "6E43495AEC1B24E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "03393F158B91C295"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "210395AAD6E24EA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:item_storage_cell_1g"
+					}
+				}
+			]
+		}
+		{
+			id: "56FEE3C76E8B4454"
+			title: "Absurd CPUs"
+			x: 7.338d
+			y: 4.75d
+			description: [
+				"Insane crafting storage and co-processors come in sizes far past MEGA."
+			]
+			dependencies: [
+				"23F6586289D5A194"
+			]
+			rewards: [
+				{
+					id: "0E70819C820AECA0"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "0C952B9745368CC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:insane_processor"
+					}
+					count: 4
+				}
+				{
+					id: "5E63436F198562D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "3A00E75A8034F38B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3661EA1CE39D5C07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "151E31F9AD0376D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:1g_crafting_storage"
+					}
+				}
+				{
+					id: "6F1D93A9DC20377F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:1k_crafting_accelerator"
+					}
+				}
+			]
+		}
+		{
+			id: "7795D35C5C1285C3"
+			title: "Pattern Overload"
+			x: 7.338d
+			y: 6.35d
+			description: [
+				"The Quantum CPU holds 1620 crafting-table patterns and crafts them itself at enormous speed. The Insane Pattern Provider is for the rest."
+			]
+			dependencies: [
+				"56FEE3C76E8B4454"
+			]
+			rewards: [
+				{
+					id: "51DA21D943C059EA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "581762733FB7160C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+					count: 8
+				}
+				{
+					id: "4A26DDE96036939F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "3F7E9902AA32BFDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "142DA6FDCD7F9CCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5382174345A201AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:insane_pattern_provider"
+					}
+				}
+				{
+					id: "58148A00CE11910B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:quantum_cpu"
+					}
+				}
+			]
+		}
+		{
+			id: "170CB2C97427841B"
+			title: "Power Hungry"
+			x: 4.738d
+			y: 6.35d
+			description: [
+				"Hyperdense Energy Cells hold the power these parts drain. AE Solar Panels work in direct sky light."
+			]
+			dependencies: [
+				"7795D35C5C1285C3"
+			]
+			rewards: [
+				{
+					id: "2B6D1B59A78A3684"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "5FC80C16B5A94834"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:fluix_compressed_dense_cable"
+					}
+					count: 8
+				}
+				{
+					id: "5AF1D004C882160E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "5E417B173951190E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "594263FCB578E1C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "03BC8FE9616D5C12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:hyperdense_energy_cell"
+					}
+				}
+				{
+					id: "59D50997C99E3C90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:solar_panel"
+					}
+				}
+			]
+		}
+		{
+			id: "0CAE98EB6DED4E48"
+			title: "Cosmic Appetite"
+			x: 2.138d
+			y: 6.35d
+			description: [
+				"The Devourer of Cosmic Silence is ExtendedAE Plus's last disk, with no limit on types or amount. Its Oblivion Singularity comes from a singularity, nether star and netherite block in an explosion."
+			]
+			dependencies: [
+				"170CB2C97427841B"
+			]
+			dependency_requirement: "one_completed"
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "02633B6B03AC2C0A"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "2E06434CCE8055AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+					count: 2
+				}
+				{
+					id: "34A65A92A3AA0E49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "0EF7EFF89DEE5DB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6B7EBE10806C7A54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "04D1E0823DCCD864"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedae_plus:infinity_biginteger_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "657E3C56C5DEF019"
+			title: "Struck Lucky"
+			x: 11.538d
+			y: 4.75d
+			description: [
+				"Lightning that hits AE2 budding certus can turn it into energized budding crystal. A lightning rod aims it, which beats flying a kite."
+			]
+			rewards: [
+				{
+					id: "6B19B6BFE865E411"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4B5F691ADD306873"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lightning_rod"
+					}
+					count: 2
+				}
+				{
+					id: "00B2D4EA2E3D670E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "35D0534BB979BBDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "407FDA785329C880"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:energized_crystal"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "38036BBE8D7C089D"
+			title: "Explosive Alloys"
+			x: 14.138d
+			y: 4.75d
+			description: [
+				"Aluminium and tungsten come from GregTech here. Crystal ingots and the first superconductive ingots form in an explosion."
+			]
+			dependencies: [
+				"657E3C56C5DEF019"
+			]
+			rewards: [
+				{
+					id: "0249C52DF70D657C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6D24EAC5D2E253AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:energized_crystal"
+					}
+					count: 8
+				}
+				{
+					id: "4D06524FC5E29283"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "389C28FE6BC5A238"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "27A2FBDC4A19DA07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "49DF293CC40DFC4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:aluminum_alloy_ingot"
+					}
+					count: 8L
+				}
+				{
+					id: "4A6F3E4F226283DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:energized_superconductive_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1A343CD8F3B98B18"
+			title: "Work Station"
+			x: 16.738d
+			y: 4.75d
+			description: [
+				"Print and press the superconducting processor, then build the Integrated Working Station. It makes most Neo ECO parts."
+			]
+			dependencies: [
+				"38036BBE8D7C089D"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "69BAF78D7687FF14"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "27F438C5DA53DEAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:structure_terminal"
+					}
+				}
+				{
+					id: "2D1AAC847C73A3FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "302B3E210032CD08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0F79C3D8B39D7A57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4572B6F7952D080E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:superconducting_processor"
+					}
+					count: 4L
+				}
+				{
+					id: "6EA8D5FCC3FD56A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:integrated_working_station"
+					}
+				}
+			]
+		}
+		{
+			id: "453E63FAD35ACED9"
+			title: "ECO Storage"
+			x: 19.338d
+			y: 4.75d
+			description: [
+				"This multiblock holds drives, energy cells and matrices from 16M. To auto-build it, right-click its controller with the Structure Terminal, select Build, close the panel, then Shift-right-click the controller."
+			]
+			dependencies: [
+				"1A343CD8F3B98B18"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7A5294B593340981"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "6F65B574310E56AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:energy_cell_l4"
+					}
+				}
+				{
+					id: "7CE4093ECD8C270F"
+					type: "choice"
+					table_id: 3287327693675307884L
+				}
+				{
+					id: "4440515200B0A8F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 18
+				}
+				{
+					id: "72F840925CC3DFE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "125567BC53D6DFE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1EBC1097C9A43E1C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:storage_system_l4"
+					}
+				}
+				{
+					id: "5F58B4D8141FDBA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:eco_drive"
+					}
+				}
+				{
+					id: "79557941194393C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:eco_item_storage_cell_16m"
+					}
+				}
+			]
+		}
+		{
+			id: "77802A6AA30E6D68"
+			title: "ECO Computing"
+			x: 19.338d
+			y: 6.35d
+			description: [
+				"One multiblock runs many crafting jobs and replaces your wall of CPUs. The wall had a good run."
+			]
+			dependencies: [
+				"453E63FAD35ACED9"
+			]
+			rewards: [
+				{
+					id: "52450EA7B020F4EB"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "181EB7D9218DBC11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:computation_casing"
+					}
+					count: 8
+				}
+				{
+					id: "752C504B3B805CFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 18
+				}
+				{
+					id: "42DA62715F0448B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "56B0F7D14F5CD121"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "149D06C4E72A0395"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:computation_system_l4"
+					}
+				}
+				{
+					id: "0B9DD00F685F25C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:computation_drive"
+					}
+				}
+				{
+					id: "46539AF80839D544"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:eco_computation_cell_l4"
+					}
+				}
+			]
+		}
+		{
+			id: "1D59E7AAC19FA0CD"
+			title: "ECO Crafting"
+			x: 16.738d
+			y: 6.35d
+			description: [
+				"This multiblock pattern provider uses pattern buses to hold recipes and worker cores to run them in large batches."
+			]
+			dependencies: [
+				"77802A6AA30E6D68"
+			]
+			rewards: [
+				{
+					id: "0915A99CF3CE555A"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "19258EBCCC119D23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:crafting_casing"
+					}
+					count: 8
+				}
+				{
+					id: "5F57CB4DC36882B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 18
+				}
+				{
+					id: "22B3F2891DB84E7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "10134DEEEAC8099D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "21243FFEC33885F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:crafting_system_l4"
+					}
+				}
+				{
+					id: "5525827E64F91719"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:crafting_pattern_bus"
+					}
+				}
+				{
+					id: "3033FE4A0A160707"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:crafting_worker"
+					}
+				}
+			]
+		}
+		{
+			id: "0D6587B9AEB02297"
+			title: "Cloud Nine"
+			x: 14.138d
+			y: 6.35d
+			description: [
+				"L9 is the top ECO tier. Upgrade each controller through L6, and match the energy cells to the controller."
+			]
+			dependencies: [
+				"1D59E7AAC19FA0CD"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7C7B51425F41DED5"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "6976C14DB996C58B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:superconducting_processor"
+					}
+					count: 64
+				}
+				{
+					id: "203EB1F191B50482"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "174AFBB5465EDBB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7C68A84438896E35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "59C106B3D6E63516"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:computation_system_l9"
+					}
+				}
+			]
+		}
+	]
+	title: "Far Too Many Bytes"
+}

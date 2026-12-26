@@ -1,0 +1,303 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "eta_1"
+	group: "0A95FE9EA6DBF7D4"
+	icon: {
+		Count: 1b
+		id: "minecraft:enchanting_table"
+	}
+	id: "34BA7246C51BD4EB"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/eta_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "482DFD2F07BDC0D5"
+			title: "Magic Table"
+			x: 5.3d
+			y: 4.75d
+			description: [
+				"Spend levels and lapis on enchantments. This pack's table also shows Eterna, Quanta and Arcana, in case you missed homework."
+			]
+			rewards: [
+				{
+					id: "5D20152EAC18F785"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "185C37017A6030B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 32
+				}
+				{
+					id: "442DDAB8FD265DA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "252C6A4F2A24FF2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanting_table"
+					}
+				}
+				{
+					id: "25E4F529CDDFF873"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "2918B323C121EDE8"
+			title: "Fill the Shelves"
+			x: 7.9d
+			y: 4.75d
+			description: [
+				"Put bookshelves two blocks from the table with air between them. More Eterna means higher levels, no reading required."
+			]
+			dependencies: [
+				"482DFD2F07BDC0D5"
+			]
+			rewards: [
+				{
+					id: "13B51371E8AC1ED8"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5C20F229895179E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "79C9DE430E3B1334"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "78107FC74037D69F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bookshelf"
+					}
+					count: 15L
+				}
+			]
+		}
+		{
+			id: "71F8C25F378815D0"
+			title: "Magic Number"
+			x: 10.5d
+			y: 4.75d
+			description: [
+				"Fifteen shelves are enough for level 30. Enchant something at that level and act like you planned it."
+			]
+			dependencies: [
+				"2918B323C121EDE8"
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "65C718E03AFA0F19"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "3DA26C533B94BB10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:anvil"
+					}
+				}
+				{
+					id: "5B5BBD8C3ABEE84F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "5D1B5DD2A2F98A4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3EC80C3ADCE137A0"
+					type: "advancement"
+					advancement: "apotheosis:enchanting/30ench"
+				}
+			]
+		}
+		{
+			id: "0878AEB93E4380E7"
+			title: "Deep Reading"
+			x: 13.1d
+			y: 4.75d
+			description: [
+				"Put deepslate around a row of books. This shelf is the first step to stronger enchanting."
+			]
+			dependencies: [
+				"71F8C25F378815D0"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "356DCE61A124EAA3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "057074D0FB39DD17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 12
+				}
+				{
+					id: "5AFB3B3BC6980137"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "45AB10A54284A938"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "010EB8F3FE1476A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:dormant_deepshelf"
+					}
+				}
+			]
+		}
+		{
+			id: "1ADE628AD3593683"
+			title: "Book It"
+			x: 15.7d
+			y: 4.75d
+			description: [
+				"The Disenchanter moves enchantments onto books, one at a time. The Cyclic Anvil repairs gear with power."
+			]
+			dependencies: [
+				"0878AEB93E4380E7"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "7177BE6FA4523BB5"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "3DA9F6172E8F4B5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 16
+				}
+				{
+					id: "66039340756796A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "084A030858EE232E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6AA26682341A84D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:disenchanter"
+					}
+				}
+				{
+					id: "1EE0FD7E05F0FE6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:anvil"
+					}
+				}
+			]
+		}
+	]
+	title: "Books and Shelves"
+}

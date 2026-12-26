@@ -1,0 +1,543 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "mu_3"
+	group: "07650712D64BAD64"
+	icon: {
+		Count: 1b
+		id: "mekanism_extras:cosmic_control_circuit"
+	}
+	id: "489AE0FE4A6D5022"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/mu_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6DFD8D834B149EC8"
+			title: "Past The Redline"
+			x: 2.265d
+			y: 4.75d
+			description: [
+				"Infuse atomic alloy with uranium for hypercharged alloy. Evolved Mekanism starts here, because \"Ultimate\" was apparently a suggestion."
+			]
+			rewards: [
+				{
+					id: "32431207053DBB99"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "5CF5F24FB385BCF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:overclocked_tier_installer"
+					}
+					count: 2
+				}
+				{
+					id: "3756CF76D0B93CF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "455B2F25B5B12420"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "69BB65B2AF17BFAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "28E8F7DC79D3312B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:alloy_hypercharged"
+					}
+					count: 4L
+				}
+				{
+					id: "295DC2C5D0E62ADD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:overclocked_control_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0AF9F1024C4433BC"
+			title: "Quantum Leap"
+			x: 4.865d
+			y: 4.75d
+			description: [
+				"Make subatomic alloy in the Antiprotonic Nucleosynthesizer. It costs antimatter, so check your wallet."
+			]
+			dependencies: [
+				"6DFD8D834B149EC8"
+			]
+			rewards: [
+				{
+					id: "4C9076DDFC2E18D5"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "2171733BD7DE712E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:alloy_subatomic"
+					}
+					count: 4
+				}
+				{
+					id: "6D96EFB5682D5555"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "3ADA0761DB86611E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "122B3E4596126BC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "33E2441380B468E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:antiprotonic_nucleosynthesizer"
+					}
+				}
+				{
+					id: "78C9696B1F2AA556"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:quantum_control_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3846383AC4A81C65"
+			title: "Multiversal Pass"
+			x: 7.465d
+			y: 4.75d
+			description: [
+				"Singular alloy needs Better Gold from the APT. Exoversal alloy then needs Plaslitherite from the Chemixer."
+			]
+			dependencies: [
+				"0AF9F1024C4433BC"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "087680D2BC9AF9EA"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "1E5FE48247A7FDF9"
+					type: "choice"
+					table_id: 1135025482972856958L
+				}
+				{
+					id: "4ABFC6D50F87402D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "18FF24D7A1901CED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "787F5E1539217D41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6C9C9811A54F36FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:dense_control_circuit"
+					}
+					count: 2L
+				}
+				{
+					id: "5EBF84EE27D18176"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:multiversal_control_circuit"
+					}
+				}
+			]
+		}
+		{
+			id: "673AC67D569817B6"
+			title: "Naquadah Day"
+			x: 11.751d
+			y: 4.75d
+			description: [
+				"Mine naquadah deep in the Overworld, or in the End where it is more common. It fuels the top reactor."
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "06F756A0A97DDD80"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "76FD7B223016D742"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:ingot_naquadah"
+					}
+					count: 16
+				}
+				{
+					id: "3660AA54DD77B3A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "0C4470678AA89F6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0B0EE16ECD4E57AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "60690199DA895568"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+				{
+					id: "415ADAA35D79C9E5"
+					type: "observation"
+					observe_type: 1
+					timer: 0L
+					to_observe: "#forge:ores/naquadah"
+				}
+				{
+					id: "57065F3B21DB2DB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:naquadah_reactor_controller"
+					}
+				}
+			]
+		}
+		{
+			id: "25008D3EBB792659"
+			title: "Absolutely Radiant"
+			x: 14.294d
+			y: 4.75d
+			description: [
+				"Compress glowstone with uranium oxide, enrich it, and infuse atomic alloy. Mekanism Extras starts here, for people who found enough insufficient."
+			]
+			dependencies: [
+				"673AC67D569817B6"
+			]
+			rewards: [
+				{
+					id: "63A4CE7E03B083D1"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4441DB045DFDD8B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:absolute_tier_installer"
+					}
+					count: 2
+				}
+				{
+					id: "5CD9BAF46B5CC2EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "64E6026237F2F277"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3EDE488F95C14412"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17CA9C525381ECC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:alloy_radiance"
+					}
+					count: 4L
+				}
+				{
+					id: "7EDE58E55C1A4BF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:absolute_control_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "4025BB5232EE2F0E"
+			title: "Supreme Heat"
+			x: 16.836d
+			y: 4.75d
+			description: [
+				"React a netherite ingot with lava and superheated sodium for molten thermonuclear gas. Then react that gas with lava and enriched radiance, and infuse radiance alloy with the result."
+			]
+			dependencies: [
+				"25008D3EBB792659"
+			]
+			rewards: [
+				{
+					id: "3448A26DF13D75BA"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "7148C03EE31CD2CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:enriched_radiance"
+					}
+					count: 16
+				}
+				{
+					id: "33297C84ED81B74A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "05C801D623C4AF6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "48B960D4057B6B58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "279FA75BD5BAFCED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:alloy_thermonuclear"
+					}
+					count: 4L
+				}
+				{
+					id: "72A56977D999BE43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:supreme_control_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "13A283F37EE7DDC4"
+			title: "To Infinity"
+			x: 19.379d
+			y: 4.75d
+			description: [
+				"Shining and spectrum alloy cost antimatter. Craft cosmic circuits first, then infinite ones."
+			]
+			dependencies: [
+				"4025BB5232EE2F0E"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "25963913A24482CA"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5B6A930D2C0FCCED"
+					type: "choice"
+					table_id: 5249307569145263411L
+				}
+				{
+					id: "0E6312E9D6064369"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "4F3E7CB62AA51004"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3E0A28B6E1935638"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6A46E2F6B8F483CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:cosmic_control_circuit"
+					}
+					count: 2L
+				}
+				{
+					id: "5F4FABDF4B876C94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:infinite_control_circuit"
+					}
+				}
+			]
+		}
+	]
+	title: "Evolved and Extras"
+}

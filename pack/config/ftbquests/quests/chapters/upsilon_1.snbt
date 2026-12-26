@@ -1,0 +1,1217 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "upsilon_1"
+	group: "4C4A9ADB9D20E810"
+	icon: {
+		Count: 1b
+		id: "justdirethings:gooblock_tier1"
+	}
+	id: "67AB6CACC5B8E8A1"
+	images: [
+		{
+			x: 10.5d
+			y: 5.5d
+			width: 24.5d
+			height: 12.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/upsilon_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6E3E93EC1428222E"
+			title: "Dire Reading"
+			x: 1.279d
+			y: 4.75d
+			description: [
+				"Craft a Tier 1 Goo Block, then craft it with a book for the guide. Yes, the guide is made of goo. Do not lick it."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6A9CF8365CFD7449"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0EABD7ABF05F4E8C"
+					type: "choice"
+					table_id: 468700204381650629L
+				}
+				{
+					id: "1DC544F0CF6D9C93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "68FF52AA8CC038EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:gooblock_tier1"
+					}
+				}
+			]
+		}
+		{
+			id: "4CBD92CD7B6D5041"
+			title: "Iron, But Hungrier"
+			x: 3.137d
+			y: 4.75d
+			description: [
+				"Put an Iron Block next to a Tier 1 Goo and wait. The goo turns it into Ferricore ore. Mine it, smelt it, feel smug."
+			]
+			dependencies: [
+				"6E3E93EC1428222E"
+			]
+			rewards: [
+				{
+					id: "4D36161E1F85C49A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4B0A6658F02B34ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 2
+				}
+				{
+					id: "72E0F4AAF14D88B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "791D48CAB66AA9FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:ferricore_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0AD838B9DB99B763"
+			title: "Goo, Now Spicier"
+			x: 4.995d
+			y: 4.75d
+			description: [
+				"Wrap a Tier 1 Goo in blaze powder, redstone and nether wart. It is now Tier 2 and slightly warm."
+			]
+			dependencies: [
+				"4CBD92CD7B6D5041"
+			]
+			rewards: [
+				{
+					id: "76FA0530A3C6AA21"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "74EF758BCBB04F78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 4
+				}
+				{
+					id: "2CBFFCB0E54AAB0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "07A7B5EA714737C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7DBDC21B564E77E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:gooblock_tier2"
+					}
+				}
+			]
+		}
+		{
+			id: "167C3DE797AA82CB"
+			title: "Gold With a Temper"
+			x: 6.853d
+			y: 4.75d
+			description: [
+				"Tier 2 Goo turns Gold Blocks into Blazegold ore. Handle it with oven mitts."
+			]
+			dependencies: [
+				"0AD838B9DB99B763"
+			]
+			rewards: [
+				{
+					id: "53079E11A6CC7E73"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2A1671CB6BCCD5F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_block"
+					}
+					count: 2
+				}
+				{
+					id: "0C17B43BD3B4BAD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "44B921F94FBCA440"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "436ECCCFDAF26672"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blazegold_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "59617055E9A70CFF"
+			title: "Goo From the End"
+			x: 8.712d
+			y: 4.75d
+			description: [
+				"Ender pearls, end stone and dragon's breath around a Tier 2 Goo. Yes, you must bottle the dragon's breath. Yes, the dragon must be home."
+			]
+			dependencies: [
+				"167C3DE797AA82CB"
+			]
+			rewards: [
+				{
+					id: "7FEB44D1073654C6"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "410AE99D0FA239F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dragon_breath"
+					}
+					count: 4
+				}
+				{
+					id: "42FE27D06AD7BE36"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "584C5B194AFF2D49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6795567A50389B08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:gooblock_tier3"
+					}
+				}
+			]
+		}
+		{
+			id: "6867D6411DA66DC1"
+			title: "Diamonds Were a Phase"
+			x: 10.57d
+			y: 4.75d
+			description: [
+				"Tier 3 Goo turns Diamond Blocks into Celestigem ore. It takes a while. Bring a snack."
+			]
+			dependencies: [
+				"59617055E9A70CFF"
+			]
+			rewards: [
+				{
+					id: "14278E5213456790"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "54A962AD4C6F3B97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_block"
+					}
+				}
+				{
+					id: "3C6FBD7DBE94B0EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "1EE9392A2D08DA5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "255E28BE3C1EC6F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6CC3C44423057928"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:celestigem"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5BBE1C056C222604"
+			title: "Goo That Listens"
+			x: 12.428d
+			y: 4.75d
+			description: [
+				"Sculk, a shrieker and echo shards around a Tier 3 Goo. Visit an Ancient City. Quietly."
+			]
+			dependencies: [
+				"6867D6411DA66DC1"
+			]
+			rewards: [
+				{
+					id: "6017074649EAD9DB"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "4832CB2DC9EF16DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:echo_shard"
+					}
+					count: 4
+				}
+				{
+					id: "59E0E8332ADC4D46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "29949E2D4CB2E88C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7DE08C15472F510C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "41F9B1B0E8C9B738"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:gooblock_tier4"
+					}
+				}
+			]
+		}
+		{
+			id: "3E8993250146504C"
+			title: "Eclipse Alloy"
+			x: 14.286d
+			y: 4.75d
+			description: [
+				"Tier 4 Goo eats a Netherite Block and gives back Eclipse Alloy. The most expensive snack in the game."
+			]
+			dependencies: [
+				"5BBE1C056C222604"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "33E5DD5C0A0F6E4E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "7A5749935E8E377B"
+					type: "choice"
+					table_id: 4442901999444716721L
+				}
+				{
+					id: "07B2FC0D2B310822"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 20
+				}
+				{
+					id: "68FBDFA333163555"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "11AA0C4DAA99D543"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "23468991AD73BFBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3A66E9B7B06427F4"
+			title: "Show Off"
+			x: 18.483d
+			y: 4.75d
+			description: [
+				"One storage block of each dire metal. Place them where your friends must walk past."
+			]
+			shape: "octagon"
+			optional: true
+			rewards: [
+				{
+					id: "230331D1519A32FE"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "2074560B3C649150"
+					type: "choice"
+					table_id: 580535640301674658L
+				}
+				{
+					id: "72B69A508EE702F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "61F05F8A4D350931"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "5AE4816BA0F53AA9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6042A3B10B447DAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:ferricore_block"
+					}
+				}
+				{
+					id: "40CBA4AA6E701586"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blazegold_block"
+					}
+				}
+				{
+					id: "169CBBDAE5E1C7B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:celestigem_block"
+					}
+				}
+				{
+					id: "0027B67265C64461"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:eclipsealloy_block"
+					}
+				}
+			]
+		}
+		{
+			id: "77B2C262606727B5"
+			title: "Coal, Improved"
+			x: 2.168d
+			y: 8.25d
+			description: [
+				"Tier 1 Goo turns a Coal Block into ore for Tier 1 coal. It burns longer. That is the whole joke."
+			]
+			rewards: [
+				{
+					id: "18F5D709FB88C966"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "14D213477CC3E886"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 4
+				}
+				{
+					id: "0FA2524AD3A30874"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5074E30CB921361B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t1"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "7C2688CF0F0B8EB1"
+			title: "Coal, Improved Again"
+			x: 4.768d
+			y: 8.25d
+			description: [
+				"Feed a Tier 1 coal block to Tier 2 Goo."
+			]
+			dependencies: [
+				"77B2C262606727B5"
+			]
+			rewards: [
+				{
+					id: "461D9EA07DCF24BF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "74604AB499D2D290"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coalblock_t1"
+					}
+					count: 2
+				}
+				{
+					id: "5E8C232618E5A4C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "47CC7ABF1C64E99D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0823CDA2D0D4E45D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t2"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "176EE51858D87DCF"
+			title: "Coal, Now With Ambition"
+			x: 4.768d
+			y: 9.85d
+			description: [
+				"Feed a Tier 2 coal block to Tier 3 Goo."
+			]
+			dependencies: [
+				"7C2688CF0F0B8EB1"
+			]
+			rewards: [
+				{
+					id: "4D9831AD0C9EDAD2"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4C92FB883A0871E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coalblock_t2"
+					}
+					count: 2
+				}
+				{
+					id: "5F664A54DE7BE126"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "64619D4EC1C3B49E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "11657660EED0D836"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t3"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3177FBCE744E00D3"
+			title: "The Final Coal"
+			x: 2.168d
+			y: 9.85d
+			description: [
+				"Feed a Tier 3 coal block to Tier 4 Goo. One piece smelts more than your whole base did last week."
+			]
+			dependencies: [
+				"176EE51858D87DCF"
+			]
+			rewards: [
+				{
+					id: "4D570E1D665CBF9A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "7D374FA4A8FD8B3D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coalblock_t3"
+					}
+					count: 2
+				}
+				{
+					id: "19196ED31CF0A5A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "2528A6DA40783689"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "20DB9451F5D67146"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "702A773AEA15B88D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t4"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "2519799DB87F1813"
+			title: "Battery Not Included"
+			x: 9.2d
+			y: 8.25d
+			description: [
+				"A furnace in your pocket that charges your gear. Your pants are now a power plant."
+			]
+			rewards: [
+				{
+					id: "775786549DD3CD88"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7C642F4BCA005436"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t1"
+					}
+					count: 16
+				}
+				{
+					id: "00835CFE6430CA29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7412E100349212BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:pocket_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "50397C56A2AA6DEB"
+			title: "Burn It"
+			x: 11.8d
+			y: 8.25d
+			description: [
+				"The Tier 1 Generator burns anything that burns. Dire coal burns best."
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "5B7F7409F0AFF7FA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4E199B93C3D0B515"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t1"
+					}
+					count: 32
+				}
+				{
+					id: "4B5631B11D13B5BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "072878AE96BEF5DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:generatort1"
+					}
+				}
+			]
+		}
+		{
+			id: "70AFD276A8D69BF7"
+			title: "Burn It, But Wet"
+			x: 9.2d
+			y: 9.85d
+			description: [
+				"The fluid generator burns refined dire fuel. Each fuel tier burns longer than the last."
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "359FF71A9FE89092"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0FA6CE6FDE1753F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 4
+				}
+				{
+					id: "39E9EB62BAAA42E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "2AD2A004A26ED5F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6310ED4AE9941A28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:generatorfluidt1"
+					}
+				}
+			]
+		}
+		{
+			id: "7DB1CBE4564D9272"
+			title: "Wireless, Somehow"
+			x: 11.8d
+			y: 9.85d
+			description: [
+				"The Energy Transmitter sends power to machines and to other transmitters nearby. No cables. No questions."
+			]
+			rewards: [
+				{
+					id: "51B775430276280A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "23BE346B54BB28CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 8
+				}
+				{
+					id: "0C52F5426C454D15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "33BB7012120E8D49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "71EFC4A8E6A41B0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:energytransmitter"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "078D7DE29156E485"
+			title: "Shapeshifting Water"
+			x: 16.232d
+			y: 8.25d
+			description: [
+				"Throw a Polymorphic Catalyst into a water source. The water is now something else. Science has no comment."
+			]
+			rewards: [
+				{
+					id: "5DAFB1C1FCDAA149"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3840F2CE8C147979"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:polymorphic_catalyst"
+					}
+					count: 4
+				}
+				{
+					id: "258BA7CDCB81724F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "321C105C4DB0B604"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "641F52CDF8C60B91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:polymorphic_fluid_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "3F30DC88E4AE923A"
+			title: "Refined Taste"
+			x: 18.832d
+			y: 8.25d
+			description: [
+				"Throw Tier 2 coal into polymorphic fluid, then let Tier 2 Goo refine it. Generator fuel, freshly squeezed."
+			]
+			dependencies: [
+				"078D7DE29156E485"
+			]
+			rewards: [
+				{
+					id: "4EE834FAD7B4D658"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "565909382AC58B5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "63DB58AEF7E9357E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "298660D585702E91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "31CEB9E5871AE87C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:refined_t2_fluid_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "5405457AB75F6CD2"
+			title: "More Refined"
+			x: 18.832d
+			y: 9.85d
+			description: [
+				"Tier 3 coal into refined Tier 2 fuel, then Tier 3 Goo to finish it."
+			]
+			dependencies: [
+				"3F30DC88E4AE923A"
+			]
+			rewards: [
+				{
+					id: "2A88E79FDE17C823"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6C44F22A29B2DAB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t3"
+					}
+					count: 8
+				}
+				{
+					id: "53556773B86816DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "127F5B50910FBB42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "224F70D35AD84DDA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:refined_t3_fluid_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "33E9857078C8754F"
+			title: "Most Refined"
+			x: 16.232d
+			y: 9.85d
+			description: [
+				"Tier 4 coal, refined Tier 3 fuel, Tier 4 Goo. Your generator will write you a thank-you note."
+			]
+			dependencies: [
+				"5405457AB75F6CD2"
+			]
+			shape: "diamond"
+			rewards: [
+				{
+					id: "39415B65BEAE8DC1"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "432F9541C410E843"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t4"
+					}
+					count: 8
+				}
+				{
+					id: "6F52E26723A04EEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "0D680300F2A87A65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "1429B806593E3C0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2985B362275792F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:refined_t4_fluid_bucket"
+					}
+				}
+			]
+		}
+	]
+	title: "Goo and Four Alloys"
+}

@@ -1,0 +1,33 @@
+# Zeta | The Wide World | explorerscompass:explorerscompass | #5fae8b
+
+== Off the Map | explorerscompass:explorerscompass | Pack light, look inside, run when it hisses
+-- Pack for the trip
+exploration:kit | Pack Light | Take a spyglass and a map on long trips. Place a waystone wherever you want to return. | minecraft:spyglass ; minecraft:map | minecraft:cooked_beef*32 | xp=2
+-~ Places with loot
+exploration:tavern | Cozy Pit Stop | Taverns stand in many biomes; point the Explorer's Compass at one. Adventure starts better indoors. | adv:nova_structures:adventure/find_tavern | minecraft:emerald*12 | xp=3
+exploration:dungeon | Dungeon Crawl | Dungeons are bigger than in vanilla and have several spawners. Light or break each one. | structure:#betterdungeons:better_dungeons | minecraft:torch*64 | xp=5
+exploration:temple | Sandy Secrets | The Desert Temple gives Mining Fatigue until its curse is broken. Watch for traps. | structure:betterdeserttemples:desert_temple | minecraft:milk_bucket | xp=6
+exploration:pharaoh | Wake the Pharaoh | Kill the Pharaoh deep in the temple to lift the curse. Nobody likes being woken up. | adv:betterdeserttemples:temple_clear | choice:exploration:explorer | xp=10 shape=hexagon size=1.5
+exploration:mage | Wizard Towers | Terralith's Mage Towers hold enchanting loot. The stairs are the real boss. | structure:#terralith:mage_towers | minecraft:lapis_lazuli*32 | xp=4
+exploration:mansion | House Call | Woodland Mansions are rare and far away, and the Evokers inside drop totems. Wipe your feet. | structure:minecraft:mansion | minecraft:golden_apple*4 | xp=8 optional
+exploration:bastion | Piggy Bank | Piglins here attack if you open chests, even with gold on. Take the smithing template and leave quickly. | adv:minecraft:nether/find_bastion | minecraft:golden_boots | xp=5
+-~ Places with a view
+exploration:moonlight | Moonlit Detour | Moonlight Grove is one of Terralith's strange biomes, and the Nature's Compass finds it. | biome:terralith:moonlight_grove | minecraft:oak_boat | xp=3 optional
+exploration:mushroom | Fungal Paradise | No monsters spawn on mushroom fields, so it is a safe place for a base. The neighbors are fun guys. | biome:minecraft:mushroom_fields | minecraft:mushroom_stew | xp=3 optional
+
+== Artifacts and Relics | artifacts:bunny_hoppers | Small things to wear that change how you move
+-~ Artifacts
+exploration:mimic | That Chest Bit Me | Underground campsites often hide a Mimic instead of a chest. Kill it for an artifact. | kill:artifacts:mimic*1 | minecraft:iron_sword | xp=6 shape=diamond size=1.5
+exploration:boots | Hop to It | Bunny Hoppers go in a Curios slot, like other artifacts, and let you jump higher with no fall damage. Boing. | artifacts:bunny_hoppers | minecraft:rabbit_foot*2 | xp=5 optional
+exploration:claws | Hands On | Digging Claws are a found artifact that lets bare hands mine faster and break harder blocks. Manicure not included. | artifacts:digging_claws | minecraft:torch*32 | xp=5 optional
+exploration:shadow | Dark Dust | Craft redstone, ender pearls and a diamond into Shadow Dust, which most crafted artifacts need. Try not to sneeze. | moreartifacts:shadow_dust | minecraft:ender_pearl*4 | xp=5
+exploration:treads | Faster Feet | Craft Leather Treads, then upgrade them with Shadow Dust into Blazing Treads. | moreartifacts:leather_treads ; moreartifacts:blazing_treads | minecraft:blaze_rod*4 | xp=6
+exploration:glove | Iron Fist | The Mechanical Glove adds melee damage and is the base for stronger claws and gloves. High fives are now a hazard. | moreartifacts:mechanical_glove | moreartifacts:shadow_dust*2 | xp=5
+exploration:ankh | Immune System | The Ankh Charm blocks most debuffs. Combine the smaller charms step by step; EMI shows the tree. | moreartifacts:ankh_charm | choice:exploration:charm | xp=15 shape=gear size=1.5 optional
+-~ Relics
+exploration:relicbelt | Belt and Braces | Relics come from structure chests and level up as you use them. The Leather Belt adds relic slots. | relics:leather_belt | minecraft:leather*8 | xp=5 optional
+exploration:mirror | Mirror, Mirror | Use it to return to your respawn point, if that is within its range; leveling it extends the range. It keeps its beauty opinions to itself. | relics:magic_mirror | waystones:warp_scroll*4 | xp=6 optional
+-- Borrowed powers
+exploration:totem | Borrowed Powers | Ability Totems hide in dungeon, village and temple chests. Right-click one and move its ability to yourself. | everlastingabilities:ability_totem | minecraft:experience_bottle*16 | xp=5 shape=diamond size=1.5
+exploration:reroll | Three Into One | Craft 3 totems together for a new random one. Active abilities make you hungry faster. | check | minecraft:golden_carrot*16 | xp=3
+exploration:bottle | Powers to Go | An Ability Bottle also takes abilities back out of you, so you can store them or give them away. No receipt needed. | everlastingabilities:ability_bottle | minecraft:experience_bottle*16 | xp=5

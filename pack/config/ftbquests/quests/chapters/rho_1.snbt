@@ -1,0 +1,890 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "rho_1"
+	group: "0504FFC1968DDE0B"
+	icon: {
+		Count: 1b
+		id: "productivebees:honey_treat"
+	}
+	id: "2BF6ABB8E0352DC4"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/rho_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "075FC891734BC5F8"
+			title: "Mind the Bees"
+			x: 1.413d
+			y: 4.75d
+			description: [
+				"Look at a vanilla Bee Nest, then collect honeycombs with shears and honey with bottles. A campfire below keeps the bees calm."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7A188682C8DE084F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "49A7867E719BA1C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shears"
+					}
+				}
+				{
+					id: "1C55EE8120D027C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:campfire"
+					}
+				}
+				{
+					id: "129D561DEC7C02C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "493CA3D899C9AB63"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:bee_nest"
+				}
+				{
+					id: "4DD2483D61D07617"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honeycomb"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "4B99E4AF835451CE"
+			title: "Bee Taxi"
+			x: 3.54d
+			y: 4.75d
+			description: [
+				"Right-click a bee to cage it. Right-click the ground to release it."
+			]
+			dependencies: [
+				"075FC891734BC5F8"
+			]
+			rewards: [
+				{
+					id: "0E86D1BC476F9E74"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "277B95BF94226444"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "300E616A8BAB6828"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "39160162C41B9544"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0E52DF4F0D2998CF"
+			title: "Luxury Hive"
+			x: 5.667d
+			y: 4.75d
+			description: [
+				"The Advanced Beehive keeps resource combs in a GUI. An Expansion Box raises it from 3 to 5 bees and allows upgrades."
+			]
+			dependencies: [
+				"4B99E4AF835451CE"
+			]
+			rewards: [
+				{
+					id: "42440AAD1ABB3BEA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "06F0B0479F1A44AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 8
+				}
+				{
+					id: "5C5F6C616BAFAF0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "615F558BFD28575E"
+					type: "advancement"
+					advancement: "productivebees:husbandry/advanced_beehive"
+				}
+				{
+					id: "160E98ABC0B1DB6F"
+					type: "advancement"
+					advancement: "productivebees:husbandry/advanced_beehive/expansion_box"
+				}
+			]
+		}
+		{
+			id: "57DDBEEECD00B4BF"
+			title: "Spin Cycle"
+			x: 5.667d
+			y: 6.35d
+			description: [
+				"The Centrifuge spins combs into resources and honey. Pipe the honey out."
+			]
+			dependencies: [
+				"0E52DF4F0D2998CF"
+			]
+			rewards: [
+				{
+					id: "0860578619DD5051"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "06B3208A970EB357"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "113855C916DF71C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "557BE34B1AE87C6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:centrifuge"
+					}
+				}
+			]
+		}
+		{
+			id: "6A1F61DB3925D665"
+			title: "Power Spin"
+			x: 3.54d
+			y: 6.35d
+			description: [
+				"The Powered Centrifuge runs on FE and works faster. It needs Mekanism circuits."
+			]
+			dependencies: [
+				"57DDBEEECD00B4BF"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "55D388DB7DEBA6B6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6BD77B02B68CBF22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_base"
+					}
+				}
+				{
+					id: "2F953443A0A291F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "32EF4C8FA40E4C00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:powered_centrifuge"
+					}
+				}
+			]
+		}
+		{
+			id: "02D458FB41F7EAF8"
+			title: "Busier Bees"
+			x: 1.413d
+			y: 6.35d
+			description: [
+				"Hive upgrades start from the Upgrade Base. Productivity gives more combs and Speed shortens work."
+			]
+			dependencies: [
+				"6A1F61DB3925D665"
+			]
+			rewards: [
+				{
+					id: "566F1B063FFFBD6F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1970F1380EB8B911"
+					type: "choice"
+					table_id: 1490489862947335401L
+				}
+				{
+					id: "2E121FBCE9DB3C77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7A4FACB46BB82492"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17753FF00B8EF273"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_base"
+					}
+				}
+				{
+					id: "022967441E3AC9F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_time"
+					}
+				}
+			]
+		}
+		{
+			id: "7EFC0EB445AE19E0"
+			title: "Nether Bees"
+			x: 9.2d
+			y: 4.75d
+			description: [
+				"Quartz Nests in the Nether hold Crystalline Bees. Cage one and bring it home."
+			]
+			rewards: [
+				{
+					id: "14596BF8FE552EDB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "722EECC9ED4B7946"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "606768350F876250"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6C6E8CCA8965BF87"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+				{
+					id: "38A29D86A7A82589"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee"
+				}
+			]
+		}
+		{
+			id: "3D71C4308A2F7541"
+			title: "Iron Buzz"
+			x: 11.8d
+			y: 4.75d
+			description: [
+				"Breed a Crystalline Bee with an Ashy Mining Bee, feeding each its breeding item. The baby makes iron, and nobody asks questions."
+			]
+			dependencies: [
+				"7EFC0EB445AE19E0"
+			]
+			rewards: [
+				{
+					id: "3C3BC6557D605120"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "070F88D8694871AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:advanced_oak_beehive"
+					}
+				}
+				{
+					id: "3608E0DA98428987"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "40E9CB688D163F54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5EB04979B22E6355"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee/breed_iron_bee"
+				}
+			]
+		}
+		{
+			id: "0F967138AFD8A3D1"
+			title: "Bee Nursery"
+			x: 11.8d
+			y: 6.35d
+			description: [
+				"The Breeding Chamber breeds bees safely with power, both parents, their breeding items and empty cages."
+			]
+			dependencies: [
+				"3D71C4308A2F7541"
+			]
+			rewards: [
+				{
+					id: "3C24F7E096819525"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "174D5994551EAEB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 4
+				}
+				{
+					id: "51C81794EC735334"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "311A73A7AF105D78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1537259109EDF799"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:breeding_chamber"
+					}
+				}
+			]
+		}
+		{
+			id: "208DE4410187446C"
+			title: "Dragon Bees"
+			x: 9.2d
+			y: 6.35d
+			description: [
+				"Draconic Bees live on the End pillars. The Dragon Egg Hive gets their combs, and in the End it needs no flower."
+			]
+			dependencies: [
+				"0F967138AFD8A3D1"
+			]
+			rewards: [
+				{
+					id: "2E1D3328ED54959D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "686810D62F5BB33C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 4
+				}
+				{
+					id: "646CE3CB8B54CA21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2E591A3C16A6E3A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "66EAA150DADD0DCE"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+				{
+					id: "32C9658C682BA336"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:dragon_egg_hive"
+					}
+				}
+			]
+		}
+		{
+			id: "49C238EA17ED8B7E"
+			title: "Smelly Wood"
+			x: 15.333d
+			y: 4.75d
+			description: [
+				"Spin Honey Blocks into Honey Jelly, then add planks and wax."
+			]
+			rewards: [
+				{
+					id: "2B6D71E1C98EB1ED"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "75A985B99B970D34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_block"
+					}
+					count: 4
+				}
+				{
+					id: "380F612EA77E7EC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2B9DF158CEA5D8D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:scented_plank"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "33F1F7A479162506"
+			title: "Mega Hive"
+			x: 17.46d
+			y: 4.75d
+			description: [
+				"Build a 3x3x3 cube around the core. Bees go in Alvearies with cages and flowers go in a Modular Feeder."
+			]
+			dependencies: [
+				"49C238EA17ED8B7E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1216E9A9797DEE0D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "22A8AFD910B0778E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_part"
+					}
+					count: 8
+				}
+				{
+					id: "4497493571206F65"
+					type: "choice"
+					table_id: 1490489862947335401L
+				}
+				{
+					id: "5213DEA0A3616F25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "47C8C58FB945657E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0527AE0291861F52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B15CBDF5D6ECA85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_core"
+					}
+				}
+				{
+					id: "26D3FA2B7ACCE827"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_alveary"
+					}
+				}
+				{
+					id: "4CD36A2BDE13E65A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_feeder"
+					}
+				}
+			]
+		}
+		{
+			id: "3279DFDAFAE78F78"
+			title: "Caffeinated Bees"
+			x: 19.587d
+			y: 4.75d
+			description: [
+				"The Overclocker needs power and an electrode. More bees wear the electrode faster."
+			]
+			dependencies: [
+				"33F1F7A479162506"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0CB00289EE5090EE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7CAF8B5804F081FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:electrode_gold"
+					}
+				}
+				{
+					id: "77C1EDB41F2B932E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4E1B2CA9BC373E9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0212133365D21410"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_overclocker"
+					}
+				}
+				{
+					id: "417AFF2DE66B99A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:electrode_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "56DABB5918F707B6"
+			title: "Mega Spinner"
+			x: 19.587d
+			y: 6.35d
+			description: [
+				"Build a 3x3x3 centrifuge. Speed upgrades cut the time and productivity upgrades add parallel work."
+			]
+			dependencies: [
+				"3279DFDAFAE78F78"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1B5E9A2826AF5A73"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4C1534CC505AC3D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_centrifuge_part"
+					}
+					count: 8
+				}
+				{
+					id: "3D2A01BD5371191B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "17805CD427267223"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7730D609A5AC321C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7DE3B1A4892A09FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_centrifuge_core"
+					}
+				}
+			]
+		}
+		{
+			id: "4D29CE23DCA218D5"
+			title: "Comb Express"
+			x: 17.46d
+			y: 6.35d
+			description: [
+				"Link the hive and the centrifuge with the Link Wand. Combs then move up to 32 blocks with no pipes."
+			]
+			dependencies: [
+				"56DABB5918F707B6"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0F033D911301FD2B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "10792FE4A3DC182B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_export"
+					}
+				}
+				{
+					id: "3B1674E9212D00A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5F6FBE2DEDCFE7C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "521A49CE3546E24E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:beehive_link"
+					}
+				}
+				{
+					id: "7D7C9B2995F2D7C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:centrifuge_link"
+					}
+				}
+				{
+					id: "031F299515EFDBDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:link_wand"
+					}
+				}
+			]
+		}
+	]
+	title: "Very Small Workers"
+}

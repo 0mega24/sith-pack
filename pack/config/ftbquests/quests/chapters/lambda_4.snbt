@@ -1,0 +1,1186 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "lambda_4"
+	group: "5511B9242A8A3ECF"
+	icon: {
+		Count: 1b
+		id: "gtceu:ev_machine_hull"
+	}
+	id: "365FE64F17B6E94A"
+	images: [
+		{
+			x: 10.5d
+			y: 4.7d
+			width: 24.5d
+			height: 10.967d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/lambda_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "47F0B5D0BC55E77D"
+			title: "High Voltage Club"
+			x: 1.475d
+			y: 4.75d
+			description: [
+				"Power the HV tier first, then work toward the cleanroom, because the next circuits depend on it. High voltage is 512 EU/t."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1FB1175C5AC4EDF7"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "7BB968DD3AEB2072"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:gold_single_cable"
+					}
+					count: 16
+				}
+				{
+					id: "30E2D40CDEABFD93"
+					type: "choice"
+					table_id: 5688676810894830028L
+				}
+				{
+					id: "177D1B87B9C25C13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "7D2FBF7C9D4915A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "083F4B82D27B46C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0EBF1353834779A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_machine_hull"
+					}
+				}
+			]
+		}
+		{
+			id: "557DD1EEA771921D"
+			title: "Turbo Spinner"
+			x: 3.725d
+			y: 4.75d
+			description: [
+				"Choice 1: build a bigger gas turbine. Run gold cable to your HV machines."
+			]
+			dependencies: [
+				"47F0B5D0BC55E77D"
+			]
+			rewards: [
+				{
+					id: "1F3529D5D0363596"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4A3AA8D1398D4F3E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:gold_single_cable"
+					}
+					count: 8
+				}
+				{
+					id: "0A4C424714F935CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "78F32C82B451E599"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "32F43C16AF9C6FA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_gas_turbine"
+					}
+				}
+			]
+		}
+		{
+			id: "24FDBDD89571AD46"
+			title: "Large Steam Turbine"
+			x: 5.975d
+			y: 4.75d
+			description: [
+				"Choice 2: a multiblock turbine fed by large boilers, with a rotor in its rotor holder. A large boiler explodes if it gets fuel with no water."
+			]
+			dependencies: [
+				"557DD1EEA771921D"
+			]
+			rewards: [
+				{
+					id: "760357943541F2BF"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1D20815BE7C3B03B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_large_fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "30D8CF9203FFF106"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "473D4870E6852C68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2656A1D4A30D498B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steam_large_turbine"
+					}
+				}
+				{
+					id: "7ADC2D5568521F1C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_rotor_holder"
+					}
+				}
+				{
+					id: "0F7C95C7DE6A70D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:turbine_rotor"
+					}
+				}
+			]
+		}
+		{
+			id: "5F496EF9EFCFA909"
+			title: "Mega Reactor"
+			x: 8.225d
+			y: 4.75d
+			description: [
+				"The large chemical reactor is one multiblock for every reactor recipe, with faster overclocks. It needs a PTFE pipe casing core and one coil."
+			]
+			dependencies: [
+				"24FDBDD89571AD46"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5C11EFB55B5DA700"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "1AA7A7CA6D3EEEB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:cupronickel_coil_block"
+					}
+				}
+				{
+					id: "4000DCA43DD84A17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "0973FA795DECFA87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3CE30169E2C30844"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:large_chemical_reactor"
+					}
+				}
+			]
+		}
+		{
+			id: "44BA98999D8961C0"
+			title: "HV Circuits"
+			x: 10.475d
+			y: 4.75d
+			description: [
+				"The microprocessor assembly is built from MV microprocessors and needs no cleanroom (the integrated HV circuit also counts as HV). Make a few, because the cleanroom controller uses one."
+			]
+			dependencies: [
+				"5F496EF9EFCFA909"
+			]
+			rewards: [
+				{
+					id: "4B7C7CB0B34FE768"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "08E9DD262E3E59CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ram_chip"
+					}
+					count: 8
+				}
+				{
+					id: "7BE70C67DB075CE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "302D4AA1036AE7F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2CF5830954AF760B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:micro_processor_assembly"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "21021DD20358020A"
+			title: "Cleanroom Shell"
+			x: 14.075d
+			y: 4.75d
+			description: [
+				"Walls are plascrete, and filter casings fill the ceiling except its edges. A 5x5x5 room needs 8 filters around the controller."
+			]
+			rewards: [
+				{
+					id: "21ED552E43728E88"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4A8E852EF5CDFEC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:item_filter"
+					}
+					count: 4
+				}
+				{
+					id: "424A265C039E2419"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1EAADA95699DC983"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3C2F3564D9D7652C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:filter_casing"
+					}
+					count: 8L
+				}
+				{
+					id: "25E00710A750A0D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:plascrete"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "6FE9A7F59059AD1F"
+			title: "Squeaky Clean"
+			x: 16.675d
+			y: 4.75d
+			description: [
+				"Put the controller in the ceiling and send power through machine hulls or diodes in the walls. Wait until it is clean; generators, mufflers and primitive machines are not allowed inside. Wipe your boots."
+			]
+			dependencies: [
+				"21021DD20358020A"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5718ABCB54CD8277"
+					type: "xp_levels"
+					xp_levels: 13
+				}
+				{
+					id: "53DA9D93EF9AB236"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_energy_input_hatch"
+					}
+				}
+				{
+					id: "14C2CAEDB668554B"
+					type: "choice"
+					table_id: 5688676810894830028L
+				}
+				{
+					id: "3B63D397C9AF9092"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 13
+				}
+				{
+					id: "01455008D6CFC2E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0203D1969872C06B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7CAFC2ACBE146C71"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:cleanroom"
+					}
+				}
+			]
+		}
+		{
+			id: "0D8AE66441ED2C88"
+			title: "EV Circuits"
+			x: 19.275d
+			y: 4.75d
+			description: [
+				"The microprocessor computer must be assembled in the cleanroom. The vacuum freezer and distillation tower controllers need EV circuits."
+			]
+			dependencies: [
+				"6FE9A7F59059AD1F"
+			]
+			rewards: [
+				{
+					id: "79E8F88542FE5739"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "65D402EADC4A4822"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ram_chip"
+					}
+					count: 8
+				}
+				{
+					id: "0F878B61A08A7CAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2BB737C1AB5D5B14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "621CE532A0E006AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:micro_processor_computer"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3E01F141F164E202"
+			title: "Tower of Power"
+			x: 1.241d
+			y: 8.25d
+			description: [
+				"The distillation tower splits oil and air products layer by layer, each layer with its own output hatch. Use it for fuel and plastic feedstock."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "41B2D82BCA92D1DB"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "633BDE16F45FAE71"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:stainless_steel_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "3CE66A90002CC2B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "2D4C949A914862C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3D5539BAB4D0D1AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:distillation_tower"
+					}
+				}
+			]
+		}
+		{
+			id: "7D9E099135AA5E7F"
+			title: "Chill Out"
+			x: 3.022d
+			y: 8.25d
+			description: [
+				"Hot ingots from the blast furnace burn you, and many can only cool here. Titanium and nichrome both need it."
+			]
+			dependencies: [
+				"3E01F141F164E202"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "3134C44B79F09102"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1CBD3DA7B77DC23D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:stainless_steel_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "6C74C5F1C48F2DA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "07C97EC4C3301AB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "23380D1C9548E75D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:vacuum_freezer"
+					}
+				}
+			]
+		}
+		{
+			id: "3325715D82983F91"
+			title: "Nichrome Coils"
+			x: 4.803d
+			y: 8.25d
+			description: [
+				"Nichrome coils give 3600 K for tungstensteel and tungsten. Nichrome itself needs kanthal coils, 2 HV energy hatches and the freezer."
+			]
+			dependencies: [
+				"7D9E099135AA5E7F"
+			]
+			rewards: [
+				{
+					id: "2DCD3F8F25CEDBF0"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "3C12FAD747FEF27B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_energy_input_hatch"
+					}
+				}
+				{
+					id: "430164982E018E8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7E132B99F3D0FD7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7466B36EAF97300D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:nichrome_coil_block"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "2EB0CDB108434FE2"
+			title: "Titanium Time"
+			x: 6.584d
+			y: 8.25d
+			description: [
+				"Blast titanium dust with kanthal coils, then freeze the hot ingot. This is the EV bottleneck."
+			]
+			dependencies: [
+				"3325715D82983F91"
+			]
+			rewards: [
+				{
+					id: "5E3FC579B8954844"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "204B568B917CD852"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:titanium_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "09A5525ED3581630"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "06FACC5B047FF1E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1EFEACF1EFAE6800"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:titanium_ingot"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "718801A22DF448E5"
+			title: "Extreme Voltage"
+			x: 9.438d
+			y: 8.25d
+			description: [
+				"Upgrade power and transformers before you place the first EV machine. Extreme voltage is 2048 EU/t, and the name is not marketing."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "62D385825580E469"
+					type: "xp_levels"
+					xp_levels: 17
+				}
+				{
+					id: "42AA32BF41E18072"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:aluminium_single_cable"
+					}
+					count: 16
+				}
+				{
+					id: "131F48F2B915B85E"
+					type: "choice"
+					table_id: 563557748156273997L
+				}
+				{
+					id: "505450E212F93E3E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 17
+				}
+				{
+					id: "331F74DDCB784550"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7064D42AB63E775F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1266AA5A7CEC102C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_machine_hull"
+					}
+				}
+			]
+		}
+		{
+			id: "728552C3C1FD4170"
+			title: "Large Gas Turbine"
+			x: 11.162d
+			y: 8.25d
+			description: [
+				"A multiblock turbine for gas fuels. Step the output down with an HV transformer for your older machines."
+			]
+			dependencies: [
+				"718801A22DF448E5"
+			]
+			rewards: [
+				{
+					id: "0330FEAE8475B85E"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5C7F82DF18EE7612"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:stainless_steel_large_fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "134DE086F7198755"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "05C7852C5E6DF808"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05A33261A06E2011"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:gas_large_turbine"
+					}
+				}
+				{
+					id: "0FEABF9D2A931DD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_rotor_holder"
+					}
+				}
+				{
+					id: "3D0174509C021CDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_transformer_1a"
+					}
+				}
+			]
+		}
+		{
+			id: "58E931F46060C7F4"
+			title: "Controlled Booms"
+			x: 12.887d
+			y: 8.25d
+			description: [
+				"The implosion compressor uses explosives to press gem dusts into gems. Later tiers need those gems."
+			]
+			dependencies: [
+				"728552C3C1FD4170"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "30CE24B7103C2AA9"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "24E4E484220D5270"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 16
+				}
+				{
+					id: "083ED7BA18AD58EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "5E62B07560204028"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1CD781A0799FA698"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:implosion_compressor"
+					}
+				}
+			]
+		}
+		{
+			id: "7E87B9D43EB9BFB2"
+			title: "End Mining"
+			x: 14.613d
+			y: 8.25d
+			description: [
+				"Scheelite, sheldonite (platinum) and naquadah veins are in the End. Mine scheelite for tungsten."
+			]
+			dependencies: [
+				"58E931F46060C7F4"
+			]
+			rewards: [
+				{
+					id: "5987791141361B7F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0EFA71FD890DF81D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 16
+				}
+				{
+					id: "50C846CB64B35BC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "26E40E06C884B05B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2EC44B565A679DE8"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+				{
+					id: "457E5E72F16657A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:raw_scheelite"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "4AD833413B350535"
+			title: "EV Electrolyzer"
+			x: 16.337d
+			y: 8.25d
+			description: [
+				"Tungstic acid only splits into tungsten dust at EV power. Build this before you try tungstensteel."
+			]
+			dependencies: [
+				"7E87B9D43EB9BFB2"
+			]
+			rewards: [
+				{
+					id: "4093AC47EEECB990"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0AB7EA4ACADEACB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tempered_glass"
+					}
+					count: 8
+				}
+				{
+					id: "384FECB1AA03A9D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "20DC90E1C411D2E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "78477467558B2A82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_electrolyzer"
+					}
+				}
+			]
+		}
+		{
+			id: "311650DE240419FC"
+			title: "Platinum Status"
+			x: 18.062d
+			y: 8.25d
+			description: [
+				"Process sheldonite or cooperite for platinum. IV cables are platinum, so the IV hull needs it."
+			]
+			dependencies: [
+				"4AD833413B350535"
+			]
+			rewards: [
+				{
+					id: "1A9ED725D5E0186F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "383DE2D63819D3F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:platinum_dust"
+					}
+					count: 4
+				}
+				{
+					id: "4DC66783EA5E0689"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7CB4A13E661564BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0B7AEE946152313D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:platinum_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "62A679BC496A8366"
+			title: "Tough Stuff"
+			x: 19.788d
+			y: 8.25d
+			description: [
+				"Tungstensteel needs 3000 K, so use nichrome coils, 2 HV energy hatches and the vacuum freezer. It is the IV bottleneck."
+			]
+			dependencies: [
+				"311650DE240419FC"
+			]
+			rewards: [
+				{
+					id: "5CF79E59F28015D1"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "5C82A86F30E2D73F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tungsten_dust"
+					}
+					count: 8
+				}
+				{
+					id: "2A1D5E7205A9F695"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "74EDEDEC2F7E6673"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4AB100B7FD3190C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tungsten_steel_ingot"
+					}
+					count: 16L
+				}
+			]
+		}
+	]
+	title: "HV and EV"
+}

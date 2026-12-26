@@ -1,12 +1,36 @@
 {
 	id: "371E9647A91030F7"
 	loot_size: 1
-	order_index: 24
+	order_index: 45
 	rewards: [
-		{ count: 8, item: "mekanismgenerators:fission_fuel_assembly" }
-		{ count: 32, item: "mekanism:ingot_lead" }
-		{ count: 2, item: "mekanism:radioactive_waste_barrel" }
-		{ count: 16, item: "mekanism:yellow_cake_uranium" }
+		{
+			item: {
+				Count: 1b
+				id: "mekanismgenerators:fission_fuel_assembly"
+			}
+			count: 8
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mekanism:ingot_lead"
+			}
+			count: 32
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mekanism:radioactive_waste_barrel"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mekanism:yellow_cake_uranium"
+			}
+			count: 16
+		}
 	]
 	title: "Fission"
 }

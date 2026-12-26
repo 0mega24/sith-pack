@@ -1,0 +1,499 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "zeta_1"
+	group: "4D413C49984E7DB3"
+	icon: {
+		Count: 1b
+		id: "explorerscompass:explorerscompass"
+	}
+	id: "0318BEFE5D1DFFC2"
+	images: [
+		{
+			x: 10.5d
+			y: 4.55d
+			width: 24.5d
+			height: 10.617d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/zeta_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "44E84FE2A2B9B356"
+			title: "Pack Light"
+			x: 3.367d
+			y: 4.75d
+			description: [
+				"Take a spyglass and a map on long trips. Place a waystone wherever you want to return."
+			]
+			rewards: [
+				{
+					id: "06D731D6E1B2FCC4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0BD72020D1A3E362"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 32
+				}
+				{
+					id: "6947D24E3D415F0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3764514B07664809"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spyglass"
+					}
+				}
+				{
+					id: "779B96ED359476DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:map"
+					}
+				}
+			]
+		}
+		{
+			id: "5905BC8005059F21"
+			title: "Cozy Pit Stop"
+			x: 8.437d
+			y: 4.75d
+			description: [
+				"Taverns stand in many biomes; point the Explorer's Compass at one. Adventure starts better indoors."
+			]
+			rewards: [
+				{
+					id: "2782C0E9F3883C57"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2A9EDA4CBB15A5BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 12
+				}
+				{
+					id: "003A70AEF6B4944A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "687B1EC9538CF0DB"
+					type: "advancement"
+					advancement: "nova_structures:adventure/find_tavern"
+				}
+			]
+		}
+		{
+			id: "154DDD5C13E1177D"
+			title: "Dungeon Crawl"
+			x: 10.345d
+			y: 4.75d
+			description: [
+				"Dungeons are bigger than in vanilla and have several spawners. Light or break each one."
+			]
+			rewards: [
+				{
+					id: "3F73AA13C0D193C7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "476E106C8456381F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 64
+				}
+				{
+					id: "3E49A29A514B3413"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "20B93EB63E58864A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "75D6501589382DBA"
+					type: "structure"
+					structure: "#betterdungeons:better_dungeons"
+				}
+			]
+		}
+		{
+			id: "496B6831FACCAE9F"
+			title: "Sandy Secrets"
+			x: 12.253d
+			y: 4.75d
+			description: [
+				"The Desert Temple gives Mining Fatigue until its curse is broken. Watch for traps."
+			]
+			rewards: [
+				{
+					id: "2147B2331ABE0775"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "375538B59618A186"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "70F2370F6CACB78E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7DF1A44140E0A4E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6C6989E6FFB32425"
+					type: "structure"
+					structure: "betterdeserttemples:desert_temple"
+				}
+			]
+		}
+		{
+			id: "6EC66E65F99601A4"
+			title: "Wake the Pharaoh"
+			x: 8.437d
+			y: 6.35d
+			description: [
+				"Kill the Pharaoh deep in the temple to lift the curse. Nobody likes being woken up."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "16BE790AD419D308"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1B61DC27FCC46B1D"
+					type: "choice"
+					table_id: 8824982882214294290L
+				}
+				{
+					id: "0E80811901167A00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "515B7E491B233C38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6B37175FE9FFF6DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6D360CA2516B79FA"
+					type: "advancement"
+					advancement: "betterdeserttemples:temple_clear"
+				}
+			]
+		}
+		{
+			id: "0A6107D1CBA5160B"
+			title: "Wizard Towers"
+			x: 10.345d
+			y: 6.35d
+			description: [
+				"Terralith's Mage Towers hold enchanting loot. The stairs are the real boss."
+			]
+			rewards: [
+				{
+					id: "353DEC813A74861C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4A92F15BBE80A03C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 32
+				}
+				{
+					id: "10D7BB828CBB8D5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0ECED68B0B3DBC82"
+					type: "structure"
+					structure: "#terralith:mage_towers"
+				}
+			]
+		}
+		{
+			id: "5AFACFFF33862B00"
+			title: "House Call"
+			x: 12.253d
+			y: 6.35d
+			description: [
+				"Woodland Mansions are rare and far away, and the Evokers inside drop totems. Wipe your feet."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0146DA456F631D09"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4515F816667C75A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "0C2D72553726D5B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "478168CC01153B1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0328E9EA441A1185"
+					type: "structure"
+					structure: "minecraft:mansion"
+				}
+			]
+		}
+		{
+			id: "614F893BFF81F419"
+			title: "Piggy Bank"
+			x: 8.437d
+			y: 7.95d
+			description: [
+				"Piglins here attack if you open chests, even with gold on. Take the smithing template and leave quickly."
+			]
+			rewards: [
+				{
+					id: "32E377573D15E563"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1ADBEBF032552491"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_boots"
+					}
+				}
+				{
+					id: "49198D80C2466DD1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "75A8D9DC98863EC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7B2FF3D2430805C1"
+					type: "advancement"
+					advancement: "minecraft:nether/find_bastion"
+				}
+			]
+		}
+		{
+			id: "28914F883E3D4361"
+			title: "Moonlit Detour"
+			x: 17.478d
+			y: 4.75d
+			description: [
+				"Moonlight Grove is one of Terralith's strange biomes, and the Nature's Compass finds it."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "02670D714637BD9B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3A6B91A87A82A555"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_boat"
+					}
+				}
+				{
+					id: "445ECFA24AC90651"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "00AC8C00D24BEED5"
+					type: "biome"
+					biome: "terralith:moonlight_grove"
+				}
+			]
+		}
+		{
+			id: "7A58ACC276CEACB0"
+			title: "Fungal Paradise"
+			x: 17.478d
+			y: 6.35d
+			description: [
+				"No monsters spawn on mushroom fields, so it is a safe place for a base. The neighbors are fun guys."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3ECF86E79388510B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "740CFD86CCC3704C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:mushroom_stew"
+					}
+				}
+				{
+					id: "090879E50D326438"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0FD82ED6285B3DB5"
+					type: "biome"
+					biome: "minecraft:mushroom_fields"
+				}
+			]
+		}
+	]
+	title: "Off the Map"
+}

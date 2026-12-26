@@ -1,0 +1,967 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "lambda_5"
+	group: "5511B9242A8A3ECF"
+	icon: {
+		Count: 1b
+		id: "gtceu:luv_machine_hull"
+	}
+	id: "78A5074F4DEA262F"
+	images: [
+		{
+			x: 10.5d
+			y: 4.7d
+			width: 24.5d
+			height: 10.967d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/lambda_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3E30C5B95898FDD5"
+			title: "Insane Voltage"
+			x: 1.602d
+			y: 4.75d
+			description: [
+				"Hulls at this tier also need PTFE, and the goal is the assembly line. Insane voltage is 8192 EU/t."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6DCBDF835D627C23"
+					type: "xp_levels"
+					xp_levels: 19
+				}
+				{
+					id: "79AC8C5ED19D992B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:platinum_single_cable"
+					}
+					count: 16
+				}
+				{
+					id: "4284A8CAD1144C85"
+					type: "choice"
+					table_id: 838890248916059656L
+				}
+				{
+					id: "2551BC81E66948DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 19
+				}
+				{
+					id: "3550A04394ED038E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0C4901EEE1E38FEC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3A5D27765E9C5F87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_machine_hull"
+					}
+				}
+			]
+		}
+		{
+			id: "27ED18D973C7C2F6"
+			title: "Big Engine Energy"
+			x: 4.106d
+			y: 4.75d
+			description: [
+				"The large combustion engine burns refined fuel and has a large output. Add an EV transformer to feed EV lines."
+			]
+			dependencies: [
+				"3E30C5B95898FDD5"
+			]
+			rewards: [
+				{
+					id: "068C4B93BB1F2979"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "030E1DB0B4AC212E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:titanium_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "2469FDC9D3400112"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "3B491ADB8FED1E2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "60C91E8A9CBDA701"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:large_combustion_engine"
+					}
+				}
+				{
+					id: "59823B3FC8746BAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_transformer_1a"
+					}
+				}
+			]
+		}
+		{
+			id: "5EA53235898AF6D7"
+			title: "IV Circuits"
+			x: 6.609d
+			y: 4.75d
+			description: [
+				"The mainframe is built in the cleanroom from two EV computers. The assembly line and LuV parts need IV circuits."
+			]
+			dependencies: [
+				"27ED18D973C7C2F6"
+			]
+			rewards: [
+				{
+					id: "454A4F2D36D4CB73"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "01D768AAB82297EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ram_chip"
+					}
+					count: 16
+				}
+				{
+					id: "1F5FB31326D17719"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "7BA031843DDD078C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "696E30A2E6B7CE76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:micro_processor_mainframe"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "685A2701E4AA4558"
+			title: "Hotter Coils"
+			x: 9.113d
+			y: 4.75d
+			description: [
+				"RTM coils give 4500 K for HSS-G, rhodium plated palladium and niobium titanium. Swap all 16 coils."
+			]
+			dependencies: [
+				"5EA53235898AF6D7"
+			]
+			rewards: [
+				{
+					id: "7D429FA10108643F"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "4C6B2EBED9E51B7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_energy_input_hatch"
+					}
+				}
+				{
+					id: "10AA8CE9CF120942"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "6235A1A3003AE47C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4BBA737C79EC747A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:rtm_alloy_coil_block"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "290D8A6592E5EACC"
+			title: "Line Parts"
+			x: 13.458d
+			y: 4.75d
+			description: [
+				"Make the casings, units and gratings. The EMI multiblock preview shows how many each length needs."
+			]
+			rewards: [
+				{
+					id: "1C511278CC2665A9"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "703F034CDAC8C2FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tungsten_steel_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "7B6F93A305F64BED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "4A56ADCA4C976483"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5AF033530BAEDC53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:assembly_line_casing"
+					}
+					count: 4L
+				}
+				{
+					id: "71B9A0C15058CF5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:assembly_line_unit"
+					}
+					count: 4L
+				}
+				{
+					id: "54DD149C300C8DD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:assembly_line_grating"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "08D401292CA71282"
+			title: "Assembly Line"
+			x: 16.058d
+			y: 4.75d
+			description: [
+				"Put each ingredient in its own input bus or hatch, in recipe order, or nothing happens. Most recipes also need research data. It is a very picky eater."
+			]
+			dependencies: [
+				"290D8A6592E5EACC"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5948283F9FEA665B"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "6F48F5658F6BF03A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tungsten_steel_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "78039BE35E931AB5"
+					type: "choice"
+					table_id: 838890248916059656L
+				}
+				{
+					id: "1BB56A0E18DF552A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 18
+				}
+				{
+					id: "00E0E406658C9021"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "613D6FB414638EBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "63C1217A93F8F8F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:assembly_line"
+					}
+				}
+			]
+		}
+		{
+			id: "021D847ED38EFC39"
+			title: "Homework Time"
+			x: 18.658d
+			y: 4.75d
+			description: [
+				"Scan one finished part onto a data stick in the EV scanner, then put the stick in the data access hatch of the assembly line. Start with the IV motor."
+			]
+			dependencies: [
+				"08D401292CA71282"
+			]
+			rewards: [
+				{
+					id: "0B37DFEF101F75F9"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "0DB943E65342CDAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:data_stick"
+					}
+					count: 4
+				}
+				{
+					id: "2131EABDE9027E81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "2535DBA8871BBF57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "25FDB3A24D9A2D38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_scanner"
+					}
+				}
+				{
+					id: "75BA2016808F57C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:data_stick"
+					}
+				}
+				{
+					id: "39ED72FFD6DDF24C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:data_access_hatch"
+					}
+				}
+			]
+		}
+		{
+			id: "35A7598C908A7B1C"
+			title: "Super Steel"
+			x: 1.55d
+			y: 8.25d
+			description: [
+				"Blast HSS-G with RTM coils and freeze it. It becomes the next coil."
+			]
+			rewards: [
+				{
+					id: "506EC8DC950D98AA"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "4679B58BBDB3FA57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hssg_dust"
+					}
+					count: 8
+				}
+				{
+					id: "60404CEA19BA9931"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "2CCABF7F2EFFEA70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7A21562FD73C895B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hssg_ingot"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3443CECE95779F75"
+			title: "HSS-G Coils"
+			x: 3.95d
+			y: 8.25d
+			description: [
+				"HSS-G coils give 5400 K, enough for naquadah. You can wait until LuV to swap them in."
+			]
+			dependencies: [
+				"35A7598C908A7B1C"
+			]
+			rewards: [
+				{
+					id: "4878FC92DB534B2D"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "74E42881E8448AC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_energy_input_hatch"
+					}
+				}
+				{
+					id: "3D20F164B896EA3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "1DD4FF104CD24542"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5A7A48C6CB1432A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hssg_coil_block"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "71D441AC69C276BD"
+			title: "Fancy Palladium"
+			x: 6.35d
+			y: 8.25d
+			description: [
+				"Rhodium plated palladium is the LuV hull material, made from platinum group processing. The blast recipe is IV class, so use 2 EV energy hatches on RTM coils."
+			]
+			dependencies: [
+				"3443CECE95779F75"
+			]
+			rewards: [
+				{
+					id: "617C67D044A23F15"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "3CE1580D62194390"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_energy_input_hatch"
+					}
+				}
+				{
+					id: "23065BA0CF171163"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "2D2AE5BDC3131D61"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "34123ED2D941BCEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:rhodium_plated_palladium_ingot"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "70C0F645B8B69E5C"
+			title: "Niobium Titanium"
+			x: 8.75d
+			y: 8.25d
+			description: [
+				"LuV cables are niobium titanium. Blast it with RTM coils, draw wire, then insulate it."
+			]
+			dependencies: [
+				"71D441AC69C276BD"
+			]
+			rewards: [
+				{
+					id: "6A563D5D3C3E7609"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "67171EFF366E39E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:titanium_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "753DDD38C356F57E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "554C34D75D365381"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "39F3C1E7E8C55342"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:niobium_titanium_ingot"
+					}
+					count: 16L
+				}
+				{
+					id: "340F4AC8420B1974"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:niobium_titanium_single_cable"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5FB65F75CC9B54B5"
+			title: "Ludicrous Voltage"
+			x: 12.25d
+			y: 8.25d
+			description: [
+				"From here the parts come from the assembly line, and the target is fusion. Ludicrous voltage is 32768 EU/t."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "320CE39EEFCAF026"
+					type: "xp_levels"
+					xp_levels: 21
+				}
+				{
+					id: "0D4763805D600FAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:niobium_titanium_single_cable"
+					}
+					count: 16
+				}
+				{
+					id: "73C50D70E8C54BF5"
+					type: "choice"
+					table_id: 48541125370951732L
+				}
+				{
+					id: "0762645CA53F69A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 21
+				}
+				{
+					id: "62B0DA998893229C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "5A79408DEA9C2135"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5D37561AFD0D6A55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:luv_machine_hull"
+					}
+				}
+			]
+		}
+		{
+			id: "62B1E9DF91E4CEC7"
+			title: "Extreme Combustion"
+			x: 14.65d
+			y: 8.25d
+			description: [
+				"This engine runs on high grade fuel and oxidizer. You need serious power before the fusion reactor can charge."
+			]
+			dependencies: [
+				"5FB65F75CC9B54B5"
+			]
+			rewards: [
+				{
+					id: "1F5415C7A9339A6D"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "5BC34A517EB046E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hssg_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "35857FC99865A884"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "1EEB39606A431F06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "607AD3A1E14E32EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:extreme_combustion_engine"
+					}
+				}
+				{
+					id: "328A323DCE94CA5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_transformer_1a"
+					}
+				}
+			]
+		}
+		{
+			id: "50F7C8786A61BFA0"
+			title: "LuV Motor"
+			x: 17.05d
+			y: 8.25d
+			description: [
+				"Research the IV motor, then build the LuV motor in the assembly line. Every later part follows this chain."
+			]
+			dependencies: [
+				"62B1E9DF91E4CEC7"
+			]
+			rewards: [
+				{
+					id: "19284557A898522E"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "396202FC0CFA8DD9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:data_stick"
+					}
+					count: 4
+				}
+				{
+					id: "77DCA74982D9DD49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "7E71EFC20F87DD41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "54B35651F3123A29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:luv_electric_motor"
+					}
+				}
+			]
+		}
+		{
+			id: "6DB22A5D36B315C2"
+			title: "LuV Circuits"
+			x: 19.45d
+			y: 8.25d
+			description: [
+				"Build the nanoprocessor mainframe in the cleanroom circuit assembler. The ZPM tier builds on it."
+			]
+			dependencies: [
+				"50F7C8786A61BFA0"
+			]
+			rewards: [
+				{
+					id: "764675ACFD2CBDE0"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "560B6C7C6157ED4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ram_chip"
+					}
+					count: 32
+				}
+				{
+					id: "777C05B66C5B91B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "7224B4C5B112A424"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6D476D898ABAA257"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:nano_processor_mainframe"
+					}
+					count: 2L
+				}
+			]
+		}
+	]
+	title: "IV and LuV"
+}

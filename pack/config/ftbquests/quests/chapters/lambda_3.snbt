@@ -1,0 +1,717 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "lambda_3"
+	group: "5511B9242A8A3ECF"
+	icon: {
+		Count: 1b
+		id: "gtceu:mv_machine_hull"
+	}
+	id: "15AD2C1B92E1A858"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/lambda_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "12B51F209B6052E8"
+			title: "Medium Voltage"
+			x: 1.776d
+			y: 4.75d
+			description: [
+				"Never wire MV straight into LV machines: build a transformer and a new generator first. Medium voltage is 128 EU/t, well past what LV can stomach."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "0F96FE474DB53E37"
+					type: "xp_levels"
+					xp_levels: 13
+				}
+				{
+					id: "35D14AB738CC5E38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:copper_single_cable"
+					}
+					count: 16
+				}
+				{
+					id: "0F6F2D7A7024995B"
+					type: "choice"
+					table_id: 4006654789927659836L
+				}
+				{
+					id: "5C93B051AD7BDB0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 13
+				}
+				{
+					id: "13D1386ABE595544"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0B2951CF12C2D7BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4A4A9B28CBBAD193"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_machine_hull"
+					}
+				}
+			]
+		}
+		{
+			id: "3BFD73BF35D693E0"
+			title: "Step Down"
+			x: 1.776d
+			y: 6.35d
+			description: [
+				"The front face is the high voltage side: 1 amp MV in, 4 amps LV out on the other faces. A screwdriver switches between step down and step up, so check the mode."
+			]
+			dependencies: [
+				"12B51F209B6052E8"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "447A21A97AAA7961"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "408046F674024AB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tin_single_cable"
+					}
+					count: 16
+				}
+				{
+					id: "2FF7DEC0988823E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "359B83F0EE046F1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_transformer_1a"
+					}
+				}
+				{
+					id: "3518AAFD8ECE28E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:copper_single_cable"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6EC237CFE76A2DD3"
+			title: "Bigger Spinner"
+			x: 6.969d
+			y: 4.75d
+			description: [
+				"Choice 1: an MV gas turbine runs on gas fuels. An MV steam turbine also works if you have steam to spare."
+			]
+			rewards: [
+				{
+					id: "4808B0CA9615F084"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "47ED3A9BBBF7401A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:aluminium_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "231304E6B44A148D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "770B1C231FDDF0E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_gas_turbine"
+					}
+				}
+			]
+		}
+		{
+			id: "3624B0BEAA1FEAD3"
+			title: "Compact Combustion"
+			x: 6.969d
+			y: 6.35d
+			description: [
+				"Choice 2: refine liquid fuel and burn it. It is compact and easy to scale."
+			]
+			rewards: [
+				{
+					id: "25795119CE5B603E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "511F239F57C38120"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:aluminium_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "1608803C8EF266A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4C689B640BE57161"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_combustion"
+					}
+				}
+			]
+		}
+		{
+			id: "65DBB86A973CEF1F"
+			title: "Good Circuits"
+			x: 12.101d
+			y: 4.75d
+			description: [
+				"The good electronic circuit upgrades two LV circuits on a phenolic board with diodes. Every MV machine needs it."
+			]
+			rewards: [
+				{
+					id: "491F373C1C9BD5BF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "59C0670B4D88DEA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:phenolic_printed_circuit_board"
+					}
+					count: 4
+				}
+				{
+					id: "09A9215332C63539"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2751E8E90264BCC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "78F5F5FCFADDE6F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:good_electronic_circuit"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3FA5056BF779A1A3"
+			title: "Circuit Assembler"
+			x: 14.701d
+			y: 4.75d
+			description: [
+				"It makes circuits faster and cheaper than the crafting grid. Feed it soldering alloy or tin."
+			]
+			dependencies: [
+				"65DBB86A973CEF1F"
+			]
+			rewards: [
+				{
+					id: "7DE86431C9D54AE7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7421491EA72BED4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:soldering_alloy_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "1AF730F116C2C72A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "718B0FB6E6B19B22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6505DC6BCCA1630C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_circuit_assembler"
+					}
+				}
+			]
+		}
+		{
+			id: "4BEC4A026912F7BF"
+			title: "Silicon Wafers"
+			x: 14.701d
+			y: 6.35d
+			description: [
+				"Blast silicon dust with gallium arsenide into a boule (cupronickel coils are enough), then cut it with water."
+			]
+			dependencies: [
+				"3FA5056BF779A1A3"
+			]
+			rewards: [
+				{
+					id: "08DB0077735D8B76"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4C6CF7D80810EC46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:silicon_dust"
+					}
+					count: 32
+				}
+				{
+					id: "3E8039731C99520B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "42E84CE4E5090488"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0F3CDD5982E0C14B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:silicon_boule"
+					}
+				}
+				{
+					id: "30BC8A5EA87F55E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:silicon_wafer"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "4A35B06BD5CFA017"
+			title: "Laser Focus"
+			x: 12.101d
+			y: 6.35d
+			description: [
+				"The engraver prints chips on wafers through a colored lens that it keeps. HV circuits need these chips."
+			]
+			dependencies: [
+				"4BEC4A026912F7BF"
+			]
+			rewards: [
+				{
+					id: "52D1BAAD652BD51D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "66AF3EE5342B8DB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:silicon_wafer"
+					}
+					count: 4
+				}
+				{
+					id: "4CCF410100882230"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5294018CA697328D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "736CBC015E4DBF0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_laser_engraver"
+					}
+				}
+				{
+					id: "3A75DB4E8EF59C20"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:cpu_chip"
+					}
+					count: 4L
+				}
+				{
+					id: "3EEA1B0B8B0E7DBC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ram_chip"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4A4AF05F163E10D3"
+			title: "Sulfur Run"
+			x: 18.038d
+			y: 4.75d
+			description: [
+				"Go to the Nether and mine sulfur veins, because plastic circuit boards need sulfuric acid. The Nether also has molybdenum. Breathe through your mouth."
+			]
+			rewards: [
+				{
+					id: "57900E09CDE15598"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6CD6340B872786E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "17E6D07CB382F8D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0551B6CED85E2C25"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+				{
+					id: "5CEF11185C5F796B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:sulfur_dust"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "484E3F8788FD4821"
+			title: "Plastic Fantastic"
+			x: 19.779d
+			y: 4.75d
+			description: [
+				"Make ethylene in a chemical reactor and polymerize it. HV hulls and many pipes need polyethylene."
+			]
+			dependencies: [
+				"4A4AF05F163E10D3"
+			]
+			rewards: [
+				{
+					id: "52B7DC127C9E87E5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "42B999A2A4CED841"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:polyethylene_plate"
+					}
+					count: 8
+				}
+				{
+					id: "3E7FBF32A31F5998"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "54312BC6E53DCC81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1D79ED4B90344A16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:polyethylene_plate"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "08E10EA656EC8A49"
+			title: "Hot Coils"
+			x: 19.779d
+			y: 6.35d
+			description: [
+				"Blast kanthal with 2 MV energy hatches, then swap all 16 coils to reach 2700 K for titanium and silicon. Cool hot kanthal ingots in a chemical bath with water, and do not hold them bare-handed."
+			]
+			dependencies: [
+				"484E3F8788FD4821"
+			]
+			rewards: [
+				{
+					id: "5F8119A704EDB178"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1833381D98D04496"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_energy_input_hatch"
+					}
+				}
+				{
+					id: "111DC1B2CE1522DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6D2BFB278CF300A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "77045DD95E841455"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:kanthal_coil_block"
+					}
+					count: 16L
+				}
+				{
+					id: "51AD7558DE649B4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_chemical_bath"
+					}
+				}
+			]
+		}
+		{
+			id: "0671E93111DA5E5F"
+			title: "Stain Free"
+			x: 18.038d
+			y: 6.35d
+			description: [
+				"Stainless steel is the HV bottleneck. The recipe is HV class, so give the blast furnace 2 MV energy hatches."
+			]
+			dependencies: [
+				"08E10EA656EC8A49"
+			]
+			rewards: [
+				{
+					id: "19EF65772014DEB4"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "265BE195E417E20D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_energy_input_hatch"
+					}
+				}
+				{
+					id: "2FD70F6516BDD626"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "311FFCFB20432480"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6F97BA47FCAF1231"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:stainless_steel_ingot"
+					}
+					count: 16L
+				}
+			]
+		}
+	]
+	title: "MV: Heat and Chemistry"
+}

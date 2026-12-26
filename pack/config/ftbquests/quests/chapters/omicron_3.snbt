@@ -1,0 +1,471 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "omicron_3"
+	group: "17D4DB4495E608DE"
+	icon: {
+		Count: 1b
+		id: "evilcraft:dark_gem"
+	}
+	id: "6AD4BF97B75C2691"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/omicron_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4B107504D4ED39BD"
+			title: "Dark Dig"
+			x: 1.55d
+			y: 4.75d
+			description: [
+				"Mine Dark Ore underground for EvilCraft's Dark Gems. It likes the same depths as redstone."
+			]
+			rewards: [
+				{
+					id: "05FFD1556143F6D1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "30DFC2E609A1BEAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "68FE2B2E940851B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7D516FFC83397502"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "72439433E40259F4"
+			title: "Blood Collector"
+			x: 3.95d
+			y: 4.75d
+			description: [
+				"Keep the Blood Extractor in your inventory, and it fills with blood when you kill mobs. Do not spill it on the carpet."
+			]
+			dependencies: [
+				"4B107504D4ED39BD"
+			]
+			rewards: [
+				{
+					id: "6C4C8711845CA705"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1F18A63C634C30DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_spike"
+					}
+					count: 16
+				}
+				{
+					id: "4BD1E132C996CF1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0402119F9C31A4E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:blood_extractor"
+					}
+				}
+			]
+		}
+		{
+			id: "07C2A5505155B799"
+			title: "Infusion Confusion"
+			x: 6.35d
+			y: 4.75d
+			description: [
+				"The Blood Infuser uses blood to craft, and its core needs shards. Break Hardened Blood with flint and steel to get them."
+			]
+			dependencies: [
+				"72439433E40259F4"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "588829D53A218A45"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "634D7C28D4DE2739"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_power_gem"
+					}
+					count: 2
+				}
+				{
+					id: "403ECF611C3AB141"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1C9E19A94ADC6B6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:blood_infuser"
+					}
+				}
+			]
+		}
+		{
+			id: "1BE7FD75592D4A4E"
+			title: "Witch Way Up"
+			x: 8.75d
+			y: 4.75d
+			description: [
+				"The Broom needs crushed gems, so mine Dark Ore with Fortune. Keep it fed with blood, or your witch cruise slows to a crawl."
+			]
+			dependencies: [
+				"07C2A5505155B799"
+			]
+			rewards: [
+				{
+					id: "333B6E78ED6DADC5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "185D3016F5CBC1C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:blood_orb_empty"
+					}
+				}
+				{
+					id: "04B590041AD8B0EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6B82D9AE385F7AF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2A3B8BE4733D3775"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:broom"
+					}
+				}
+			]
+		}
+		{
+			id: "5987755326A5DD25"
+			title: "Dead Wood"
+			x: 12.25d
+			y: 4.75d
+			description: [
+				"Infuse a dead bush with blood to grow an Undead Tree. Its wood makes Dark Sticks."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "36D4D2A6565DD9B9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "41E1F2EAB76A29FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "357E2838F0502A28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "033325C336A3715E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:undead_sapling"
+					}
+				}
+				{
+					id: "5C1D18C2E3045C5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_stick"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "64F538010C159930"
+			title: "Weather Bottling"
+			x: 14.65d
+			y: 4.75d
+			description: [
+				"Throw an empty Weather Container into the core of a Dark Temple to bottle the weather. Finally, rain in a jar."
+			]
+			dependencies: [
+				"5987755326A5DD25"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "15053B595D4F1A10"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "554A1B34C8D344B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:weather_container"
+					}
+					count: 2
+				}
+				{
+					id: "594D45E4F06169AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "68C060755AC47F8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "50A27FACE562FDE7"
+					type: "structure"
+					structure: "evilcraft:dark_temple"
+				}
+			]
+		}
+		{
+			id: "5C262EB122FEB8B4"
+			title: "Ghost Hunting"
+			x: 17.05d
+			y: 4.75d
+			description: [
+				"Make a Vengeance Ring from Crushed Dark Gems to see the spirits of killed mobs. They can see you too, awkwardly."
+			]
+			dependencies: [
+				"64F538010C159930"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "32A5E8A7EFB6B1BF"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "53983000117B30BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 8
+				}
+				{
+					id: "6940D682028DBE98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "17E584D4CC4F8E4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6E2B1FDEFBFA498B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:vengeance_ring"
+					}
+				}
+				{
+					id: "3EC3EC2C78A34EE9"
+					type: "kill"
+					entity: "evilcraft:vengeance_spirit"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"evilcraft:vengeance_spirit"}
+					}
+				}
+			]
+		}
+		{
+			id: "24CC8A937BAD2D5A"
+			title: "Soul Food"
+			x: 19.45d
+			y: 4.75d
+			description: [
+				"Wall in a mob-sized space with Dark Blood Bricks and this block, such as 3x4x3 for a zombie. It cooks captured spirits for drops."
+			]
+			dependencies: [
+				"5C262EB122FEB8B4"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "00611938F20C5AF6"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "62F1BA469F424390"
+					type: "choice"
+					table_id: 3583678924170993602L
+				}
+				{
+					id: "3BA2B05C889CC6A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "7C39CC0FB4B403A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0A3E202CE581C6FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F1A89EC887E1B3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:spirit_furnace"
+					}
+				}
+				{
+					id: "2A3894413D9664CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_blood_brick"
+					}
+					count: 33L
+				}
+			]
+		}
+	]
+	title: "EvilCraft"
+}

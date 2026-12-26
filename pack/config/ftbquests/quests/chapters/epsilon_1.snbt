@@ -1,0 +1,812 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "epsilon_1"
+	group: "6F128787035F7F80"
+	icon: {
+		Count: 1b
+		id: "tacz:ammo_box"
+	}
+	id: "67546B084FCCB098"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/epsilon_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "76335A1D80B101AA"
+			title: "Suit Up"
+			x: 2.273d
+			y: 4.75d
+			description: [
+				"Hard difficulty punishes bare skin. Bring a diamond sword and chestplate or better before you pick a fight."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "41FF29DC50646B1F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "124739B4DD2199F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 32
+				}
+				{
+					id: "4C85B8FF6F82E71D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4396BC32D96570C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_sword"
+					}
+				}
+				{
+					id: "39053F8BB2579360"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "7628AD5B4E623267"
+			title: "Arm's Length"
+			x: 4.873d
+			y: 4.75d
+			description: [
+				"Some bosses fly or hit hard up close, so bring a bow and plenty of arrows."
+			]
+			rewards: [
+				{
+					id: "3AE51CDC186880AF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0D909CEFDBA19555"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spectral_arrow"
+					}
+					count: 32
+				}
+				{
+					id: "64A9F4E63488E026"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "464F17A4B83256EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bow"
+					}
+				}
+				{
+					id: "09D059DE6E927DA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "31C093ADD41AAD62"
+			title: "Combat Snacks"
+			x: 2.273d
+			y: 6.35d
+			description: [
+				"Golden apples heal you and add extra hearts in the middle of a fight. Chew fast."
+			]
+			rewards: [
+				{
+					id: "44C0BA53AC408680"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1179892E6C4F5423"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 32
+				}
+				{
+					id: "58CDCD3D2A9C6C5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0F3DA01D3BCCFD57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "65E87680C2F7EE00"
+			title: "Gunsmith Starter"
+			x: 8.868d
+			y: 4.75d
+			description: [
+				"Craft the Gun Smith Table from logs, iron and an iron block. All guns are built there from raw materials."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "36BE77ADADECD7A5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "19E8EACD60BD76A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "6388B5BBF4BB91F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 8
+				}
+				{
+					id: "5DEE8562BE7CE92A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "421C1A75B95EC976"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:gun_smith_table"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:gun_smith_table"
+						tag: {BlockId:"tacz:gun_smith_table"}
+					}
+				}
+			]
+		}
+		{
+			id: "4F863AD6A07C34FD"
+			title: "Pew Beginnings"
+			x: 10.81d
+			y: 4.75d
+			description: [
+				"Start with a pistol or the short double barrel; they cost little iron. Check Controls for reload and fire mode keys."
+			]
+			dependencies: [
+				"65E87680C2F7EE00"
+			]
+			rewards: [
+				{
+					id: "79CF5BEFB3C13581"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "31050092025BDFC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 20
+				}
+				{
+					id: "228E9137653D59CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "3939074A9DACA576"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "01346105EE360AA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "56C6EEE181890794"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {GunId:"tacz:glock_17"}
+					}
+				}
+			]
+		}
+		{
+			id: "69E9DD7DC82B499C"
+			title: "Bullet Bakery"
+			x: 12.752d
+			y: 4.75d
+			description: [
+				"The Ammo Workbench recipe needs an ammo box. Each ammo type fits only its own guns, however hard you push."
+			]
+			dependencies: [
+				"4F863AD6A07C34FD"
+			]
+			rewards: [
+				{
+					id: "30348EFC3174C35A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "34376D226ACBBA7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 30
+				}
+				{
+					id: "0700115C6D0C5B7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 12
+				}
+				{
+					id: "6BD79542A4613A4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6AE3D0F8E688B35D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:ammo_box"
+					}
+				}
+				{
+					id: "2162E82D81FB0655"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:workbench_a"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:workbench_a"
+						tag: {BlockId:"tacz:ammo_workbench"}
+					}
+				}
+			]
+		}
+		{
+			id: "5249B072CCAAEF14"
+			title: "Stock Up"
+			x: 12.752d
+			y: 6.35d
+			description: [
+				"Make a stack of rounds for your gun; copper and gunpowder make most of them. An empty gun is just an awkward club."
+			]
+			dependencies: [
+				"69E9DD7DC82B499C"
+			]
+			rewards: [
+				{
+					id: "22BBC40A4BFBD1F6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "05EDDF6754B51BFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 32
+				}
+				{
+					id: "26DBEC324081954D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "5974368CDBE5A5BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4C7C24B75CFC5D30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:ammo"
+					}
+					count: 50L
+					icon: {
+						Count: 1b
+						id: "tacz:ammo"
+						tag: {AmmoId:"tacz:9mm"}
+					}
+				}
+			]
+		}
+		{
+			id: "24F3C751DAEF88CA"
+			title: "Bullseye Practice"
+			x: 10.81d
+			y: 6.35d
+			description: [
+				"A target shows your damage. Gunfire attracts monsters, so practice behind walls."
+			]
+			dependencies: [
+				"5249B072CCAAEF14"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "6FBB39948B75FAF1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4F71BF80303DABDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "6EEA2C0BF927B835"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "244EC170CF7501EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:target"
+					}
+				}
+			]
+		}
+		{
+			id: "062CF27446C4FD6C"
+			title: "Zombie Cleanup"
+			x: 8.868d
+			y: 6.35d
+			description: [
+				"Clear a night's worth of zombies; headshots do extra damage. They were not using those heads."
+			]
+			dependencies: [
+				"24F3C751DAEF88CA"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "1AE11D935EDE5A7F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "10EE713BA9BA9382"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "606EA4E91AE3F86F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6DD9C479C94D3AEC"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 20L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:zombie"}
+					}
+				}
+			]
+		}
+		{
+			id: "73613767AE3C2185"
+			title: "Bolt-On Shop"
+			x: 15.794d
+			y: 4.75d
+			description: [
+				"The Attachment Workbench builds sights, grips, magazines and silencers."
+			]
+			rewards: [
+				{
+					id: "61A1EAA250408C7F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0DE1E13865E083C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "50BBBA2F8172BEF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "5ECB91E848B3C27F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "765C35CD1C7CBD62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:workbench_c"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:workbench_c"
+						tag: {BlockId:"tacz:attachment_workbench"}
+					}
+				}
+			]
+		}
+		{
+			id: "004C23FCC2D1BC75"
+			title: "Custom Job"
+			x: 17.737d
+			y: 4.75d
+			description: [
+				"Fit an attachment in the gun's refit screen. A silencer makes you much harder to hear, and your neighbors approve."
+			]
+			dependencies: [
+				"73613767AE3C2185"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "2AB345DB3E7CC595"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "01BE0490B6186D06"
+					type: "choice"
+					table_id: 2689721626760205418L
+				}
+				{
+					id: "46EECB70F44A347E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5BE741E395FF586E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1623DAC26FEE29F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:attachment"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:attachment"
+						tag: {AttachmentId:"tacz:grip_vertical_ranger"}
+					}
+				}
+			]
+		}
+		{
+			id: "631BA33FC528575F"
+			title: "Ammo Pantry"
+			x: 19.679d
+			y: 4.75d
+			description: [
+				"Ammo Storage is a block that holds your spare rounds. Like a snack drawer, but louder."
+			]
+			dependencies: [
+				"004C23FCC2D1BC75"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "47946D3BA993E79E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "39A3CD039568E8CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 48
+				}
+				{
+					id: "7E923D02BC571C65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0C1024B4B9215C88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:ammo_storage"
+					}
+				}
+			]
+		}
+		{
+			id: "5AEFC3CEB053525B"
+			title: "Trophy Wall"
+			x: 19.679d
+			y: 6.35d
+			description: [
+				"Hang your collection on a pegboard. Guests will have questions."
+			]
+			dependencies: [
+				"631BA33FC528575F"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "31D795C05BD18203"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "201F9C92D5037871"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:item_frame"
+					}
+					count: 4
+				}
+				{
+					id: "1B87E8CDD2051CB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0644C11926C8A044"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:gun_pegboard"
+					}
+				}
+			]
+		}
+		{
+			id: "2385AF0B3D549736"
+			title: "Big Bore"
+			x: 17.737d
+			y: 6.35d
+			description: [
+				"Take on a Ravager with a rifle or a shotgun. It will not wait politely."
+			]
+			dependencies: [
+				"5AEFC3CEB053525B"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "15A7D499A75C2CAA"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "347493A48703ADC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 32
+				}
+				{
+					id: "2A5D68A6853AC8A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3133E8033F8C1FA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05D1EDB417162C7F"
+					type: "kill"
+					entity: "minecraft:ravager"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:ravager"}
+					}
+				}
+			]
+		}
+	]
+	title: "Swing, Block, Shoot"
+}

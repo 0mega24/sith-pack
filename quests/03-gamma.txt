@@ -1,0 +1,11 @@
+# Gamma | Kitchen and Garden | cookingforblockheads:oven | #8fbf4d
+
+== Pots That Farm | botanypots:terracotta_hopper_botany_pot | One pot, no walking, food forever
+-- Pots
+resources:basicpot | Pot Luck | Put soil and a seed in a Botany Pot. It grows without any farmland or water. | adv:botanypots:husbandry/get_basic_pot | minecraft:hopper
+resources:pot | Lazy Farming | Put a seed and soil in a Hopper Botany Pot above a chest. It grows and drops the harvest into the chest, no hands needed. | botanypots:terracotta_hopper_botany_pot | minecraft:chest*4 | xp=3
+resources:elite | Pot Upgrade | The Elite pot grows twice as fast and gives twice the drops. | botanypotstiers:elite_terracotta_botany_pot | minecraft:iron_block*2 | xp=4
+resources:ultra | Overachieving Pot | The Ultra pot is six times faster with six times the drops. It costs a Nether Star, and it knows its worth. | botanypotstiers:ultra_terracotta_botany_pot | minecraft:diamond_block | xp=8 optional
+-~ Machines for the field
+utility:cy_farm | Hands-Free Farming | Use the Harvester for crops, the Forester for trees and the Collector for the drops. | cyclic:harvester ; cyclic:forester ; cyclic:collector | minecraft:emerald*4 | xp=5
+utility:plants | Green Thumb | The Sower plants and the Gatherer harvests the area in front of it. | industrialforegoing:plant_sower ; industrialforegoing:plant_gatherer | minecraft:bone_meal*32 | xp=4 optional

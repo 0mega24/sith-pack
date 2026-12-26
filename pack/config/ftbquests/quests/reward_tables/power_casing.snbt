@@ -1,12 +1,36 @@
 {
 	id: "2DD55AC5110ABCE7"
 	loot_size: 1
-	order_index: 21
+	order_index: 42
 	rewards: [
-		{ count: 3, item: "mekanism:steel_casing" }
-		{ count: 16, item: "mekanism:ingot_steel" }
-		{ count: 16, item: "mekanism:alloy_infused" }
-		{ count: 2, item: "mekanism:upgrade_speed" }
+		{
+			item: {
+				Count: 1b
+				id: "mekanism:steel_casing"
+			}
+			count: 3
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mekanism:ingot_steel"
+			}
+			count: 16
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mekanism:alloy_infused"
+			}
+			count: 16
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mekanism:upgrade_speed"
+			}
+			count: 2
+		}
 	]
 	title: "Casing"
 }

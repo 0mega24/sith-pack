@@ -1,0 +1,1146 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "alpha_5"
+	group: "6743EDAA82120443"
+	icon: {
+		Count: 1b
+		id: "naturescompass:naturescompass"
+	}
+	id: "3B7A4DF1F9CF9F62"
+	images: [
+		{
+			x: 10.5d
+			y: 5.5d
+			width: 24.5d
+			height: 12.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/alpha_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "70BFA0ABD4B03A51"
+			title: "Three Numbers"
+			x: 1.276d
+			y: 4.75d
+			description: [
+				"The numbers under the small map are where you are. Write down home: a book, a sign, your arm."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:compass"
+			}
+			rewards: [
+				{
+					id: "711E5F4841BD2898"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0AEC699CDBE7B018"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+				}
+				{
+					id: "158987333CBDCC28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2E1F069E1ACC746F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0D56DCD575ECDB5E"
+			title: "Drop a Pin"
+			x: 3.127d
+			y: 4.75d
+			description: [
+				"Open the map with J and double-click a place to save it. Give it a good name."
+			]
+			dependencies: [
+				"70BFA0ABD4B03A51"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:filled_map"
+			}
+			rewards: [
+				{
+					id: "13465B597DFBF6F3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6FB0FA7C78A02531"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:item_frame"
+					}
+					count: 4
+				}
+				{
+					id: "50B87C9A9646AEC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "37A438C972A69620"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7EF276E47B1CF50A"
+			title: "Home, Sweet Home"
+			x: 4.978d
+			y: 4.75d
+			description: [
+				"Type /sethome in your house. From then on /home brings you there. You may have ten of them."
+			]
+			dependencies: [
+				"0D56DCD575ECDB5E"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "minecraft:red_bed"
+			}
+			rewards: [
+				{
+					id: "6452692F79A31EF4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "40E5C2D73B9ED0CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:red_bed"
+					}
+				}
+				{
+					id: "74C2DF42685C646C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7F63A8070675BE88"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2496D7CC362A58D5"
+			title: "Waystone"
+			x: 4.978d
+			y: 6.35d
+			description: [
+				"Two of them, and you can step from one to the other. Villages often have one: click it once and it is on your list."
+			]
+			dependencies: [
+				"7EF276E47B1CF50A"
+			]
+			rewards: [
+				{
+					id: "2771D55C9F5DD910"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1BFBA116AADB3C1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_stone"
+					}
+				}
+				{
+					id: "4E9C3EF890BE2BAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5A290CBE21113EC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:waystone"
+					}
+				}
+			]
+		}
+		{
+			id: "7F56A0D145D026DF"
+			title: "Return Scroll"
+			x: 3.127d
+			y: 6.35d
+			description: [
+				"A cheap way home, for when the bag is full and the night is close."
+			]
+			dependencies: [
+				"2496D7CC362A58D5"
+			]
+			rewards: [
+				{
+					id: "1D12D55CD90D9EF6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2696D8AA941891D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:return_scroll"
+					}
+					count: 3
+				}
+				{
+					id: "002F06417AA6FE7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B683E5C0068EDB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+		}
+		{
+			id: "169B9A7CDAA01D45"
+			title: "Friend Compass"
+			x: 1.276d
+			y: 6.35d
+			description: [
+				"It points at your friend, or at your bed when nobody is around."
+			]
+			dependencies: [
+				"7F56A0D145D026DF"
+			]
+			rewards: [
+				{
+					id: "59AB136A4EEEFC5B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0492A73FF7E69E33"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 8
+				}
+				{
+					id: "6C13D0F7B3BCDA67"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "075094F6611EB730"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:friend_compass"
+					}
+				}
+			]
+		}
+		{
+			id: "21B6FE701ACE1059"
+			title: "A Boat"
+			x: 7.929d
+			y: 4.75d
+			description: [
+				"Five planks. The fastest thing you can build on day one."
+			]
+			rewards: [
+				{
+					id: "080C5EF8B9818474"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1D2B4729846C2B12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lily_pad"
+					}
+					count: 4
+				}
+				{
+					id: "22CA21019D2073F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19F1B823EDE957B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_boat"
+					}
+				}
+			]
+		}
+		{
+			id: "1C4D4377B7A3CFB3"
+			title: "Look First"
+			x: 9.78d
+			y: 4.75d
+			description: [
+				"Two copper and an amethyst shard. Look at the hill before you climb it."
+			]
+			dependencies: [
+				"21B6FE701ACE1059"
+			]
+			rewards: [
+				{
+					id: "1923A6C1C1782525"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5558C1175F5EBB2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carrot"
+					}
+					count: 8
+				}
+				{
+					id: "55AAA12CDBFEA050"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7213FEF203277CFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spyglass"
+					}
+				}
+			]
+		}
+		{
+			id: "14061450C20F8491"
+			title: "A Horse"
+			x: 11.631d
+			y: 4.75d
+			description: [
+				"Sit on it until it stops saying no. Then you need a saddle, from a chest or a fisher."
+			]
+			dependencies: [
+				"1C4D4377B7A3CFB3"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3A9A9B7C608ABEFE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1A9DFE0B79F9C02D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 4
+				}
+				{
+					id: "5060BFDE8AB4FD39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "20B71A1B4FD544D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:saddle"
+					}
+				}
+			]
+		}
+		{
+			id: "1FD9CEE7C2B081B0"
+			title: "A Sleeping Bag"
+			x: 11.631d
+			y: 6.35d
+			description: [
+				"Sleep anywhere and keep your bed at home as the place you wake up."
+			]
+			dependencies: [
+				"14061450C20F8491"
+			]
+			rewards: [
+				{
+					id: "7325B95C6E5CE769"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "77C81461601FE28B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "73A6E6A42F5AB171"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "346F307900246734"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sleeping_bags:red_sleeping_bag"
+					}
+				}
+			]
+		}
+		{
+			id: "0F7A8A2D0FB721E1"
+			title: "Nature's Compass"
+			x: 9.78d
+			y: 6.35d
+			description: [
+				"Pick a biome from the list and follow the needle."
+			]
+			dependencies: [
+				"1FD9CEE7C2B081B0"
+			]
+			rewards: [
+				{
+					id: "20BB7EF6C4D7B932"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "19D6DAC57384688C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "explorerscompass:explorerscompass"
+					}
+				}
+				{
+					id: "7E9CD2529CA8C06D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "252EFDEC66353E80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturescompass:naturescompass"
+					}
+				}
+			]
+		}
+		{
+			id: "4D8BB087A4A1C9A0"
+			title: "Coins"
+			x: 15.853d
+			y: 4.75d
+			description: [
+				"Bronze, silver, gold: nine of one make one of the next. Harder quests pay more."
+			]
+			rewards: [
+				{
+					id: "5ED6B8FFEC59DBAA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4731D2E355054F95"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+				{
+					id: "704786000E2024F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3E63E69E74F8AD6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+			]
+		}
+		{
+			id: "48991BACCFF6C31D"
+			title: "The Coin Shop"
+			x: 18.453d
+			y: 4.75d
+			description: [
+				"Chapter Omega has a shop. Steak, torches, diamonds, a second life."
+			]
+			dependencies: [
+				"4D8BB087A4A1C9A0"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "kubejs:gold_coin"
+			}
+			rewards: [
+				{
+					id: "430A94BE837E52E9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7618ABC8B0358DB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "0E1566C98F330EEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5C6D6EF7F9B2F4CB"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3C36737F7B8D455A"
+			title: "A Mailbox"
+			x: 18.453d
+			y: 6.35d
+			description: [
+				"Put items in and it gives them to every quest that wants them. Your rewards come by mail."
+			]
+			dependencies: [
+				"48991BACCFF6C31D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1CD74F6995BEC95E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "484772EBF6C9E663"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "43F67978FA823AA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0593420C4AE570E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:quest_mailbox"
+					}
+				}
+			]
+		}
+		{
+			id: "644A0AB249EE8851"
+			title: "Better Together"
+			x: 15.853d
+			y: 6.35d
+			description: [
+				"Open the team screen from your inventory and invite a friend. Quests then count for both of you."
+			]
+			dependencies: [
+				"3C36737F7B8D455A"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:cake"
+			}
+			rewards: [
+				{
+					id: "493316615B3DB210"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3D3E63BFA27A259D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "2C65EC0035B0D0E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "49B339E219E1630A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5FF64D9AA8EA5BC3"
+			title: "Say Hello to a Village"
+			x: 1.322d
+			y: 9.85d
+			description: [
+				"They trade, they hum, they sleep early. Do not hit the big iron one."
+			]
+			rewards: [
+				{
+					id: "51BD0E2E41448D0A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "55D080087F3FC313"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4
+				}
+				{
+					id: "5D9D887A28FAF28D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3D9022872C09C991"
+					type: "structure"
+					structure: "#minecraft:village"
+					icon: {
+						Count: 1b
+						id: "minecraft:bell"
+					}
+				}
+			]
+		}
+		{
+			id: "7E44AE46736004C7"
+			title: "The Beach"
+			x: 3.266d
+			y: 9.85d
+			description: [
+				"Sand between your toes. Dig where the shipwreck map says."
+			]
+			rewards: [
+				{
+					id: "6C2CA179FD9E7471"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "28F9939B08CEFD23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:turtle_egg"
+					}
+				}
+				{
+					id: "15C17E914EF0AAE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "15193011C2DFD65E"
+					type: "biome"
+					biome: "#minecraft:is_beach"
+					icon: {
+						Count: 1b
+						id: "minecraft:sand"
+					}
+				}
+			]
+		}
+		{
+			id: "7959474FF6E9D4BC"
+			title: "A High Place"
+			x: 5.21d
+			y: 9.85d
+			description: [
+				"Climb something tall and look back at your house."
+			]
+			rewards: [
+				{
+					id: "6DEE2E38F031835A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "47BF325443B7902C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:goat_horn"
+					}
+				}
+				{
+					id: "000F3CD8ABA03AC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6502D3E661D3CF4F"
+					type: "biome"
+					biome: "#minecraft:is_mountain"
+					icon: {
+						Count: 1b
+						id: "minecraft:snow_block"
+					}
+				}
+			]
+		}
+		{
+			id: "58F8451F59E0C92C"
+			title: "The Jungle"
+			x: 7.155d
+			y: 9.85d
+			description: [
+				"Parrots, melons and a cat that takes its time to trust you."
+			]
+			rewards: [
+				{
+					id: "604F1F1724D9B34C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4694B849F7F032B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 16
+				}
+				{
+					id: "52C767CABD43E63F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F0153C1B866294B"
+					type: "biome"
+					biome: "#minecraft:is_jungle"
+					icon: {
+						Count: 1b
+						id: "minecraft:cocoa_beans"
+					}
+				}
+			]
+		}
+		{
+			id: "043C4E3A3A70585B"
+			title: "A Friend for Life"
+			x: 9.099d
+			y: 9.85d
+			description: [
+				"Bones for a wolf, fish for a cat. Pat it once, and it can never really die."
+			]
+			rewards: [
+				{
+					id: "046373FB10953D0D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6B0350722CE70476"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cod"
+					}
+					count: 8
+				}
+				{
+					id: "24D987B8DFB9485B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "588A955409DE3EDC"
+					type: "advancement"
+					advancement: "minecraft:husbandry/tame_an_animal"
+					icon: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+				}
+			]
+		}
+		{
+			id: "14B5D7E38187773C"
+			title: "Gone Fishing"
+			x: 11.043d
+			y: 9.85d
+			description: [
+				"A line in the water and nothing on your mind. Sometimes it brings up a book."
+			]
+			rewards: [
+				{
+					id: "05201C8059657353"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "32755C0EC28CD31A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:fishing_rod"
+					}
+				}
+				{
+					id: "030A1E29B958255E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7831955A8A955B11"
+					type: "stat"
+					stat: "minecraft:fish_caught"
+					value: 5
+					icon: {
+						Count: 1b
+						id: "minecraft:fishing_rod"
+					}
+				}
+			]
+		}
+		{
+			id: "024F9105681048AC"
+			title: "Scrapbook"
+			x: 14.371d
+			y: 9.85d
+			description: [
+				"It writes down your first times by itself. Turn the pages now and then."
+			]
+			rewards: [
+				{
+					id: "1D37F857DA099EA6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "46A5ED92A887AF18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:painting"
+					}
+					count: 2
+				}
+				{
+					id: "6D82156369A49C39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3F15C364FFBB3791"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:scrapbook"
+					}
+				}
+			]
+		}
+		{
+			id: "48B733EBA538A974"
+			title: "House Critic"
+			x: 16.883d
+			y: 9.85d
+			description: [
+				"Hold the card in a room and it gives you a score. It is never happy."
+			]
+			rewards: [
+				{
+					id: "46EEF2BB0CE22CA4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "34F44F5154323A8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flower_pot"
+					}
+					count: 2
+				}
+				{
+					id: "5D3AA125C4DADE6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6B98BB9FCDBA3AE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:house_critic"
+					}
+				}
+			]
+		}
+		{
+			id: "6A14460CE7F8005E"
+			title: "A Place of Your Own"
+			x: 19.394d
+			y: 9.85d
+			description: [
+				"You know enough. Close the book and build something ugly. It gets better."
+			]
+			shape: "heart"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "minecraft:bricks"
+			}
+			rewards: [
+				{
+					id: "7D620CF529BF3E0E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "072F07C08E0FBD68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bricks"
+					}
+					count: 64
+				}
+				{
+					id: "485CB3B584F83043"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 32
+				}
+				{
+					id: "35CED7F1D1DBA735"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5968D8C7E0D2BB2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2D5CE62F37325855"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "Finding Your Way"
+}

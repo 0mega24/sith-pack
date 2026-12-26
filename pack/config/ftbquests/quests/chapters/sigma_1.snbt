@@ -1,0 +1,1213 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "sigma_1"
+	group: "6311BA3D88BEFA01"
+	icon: {
+		Count: 1b
+		id: "ae2:controller"
+	}
+	id: "3B7D0E7A042B5671"
+	images: [
+		{
+			x: 10.5d
+			y: 5.5d
+			width: 24.5d
+			height: 12.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/sigma_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "12078B503DD2C28F"
+			title: "Fallen Sky"
+			x: 1.379d
+			y: 4.75d
+			description: [
+				"AE2 starts at a meteorite: look for a crater, or charge a compass into a Meteorite Compass. Mine certus and budding certus, but leave Flawless budding blocks where they are. The sky delivers, but only once."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "31B481253616EA4C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7DF5F4280356DE04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:compass"
+					}
+				}
+				{
+					id: "2A8670B7829B1A83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "572FC11C7BD05BD3"
+					type: "structure"
+					structure: "ae2:meteorite"
+				}
+			]
+		}
+		{
+			id: "48975C2D0D345D16"
+			title: "Cube Breaker"
+			x: 3.437d
+			y: 4.75d
+			description: [
+				"Break the Mysterious Cube in the middle of a meteorite without Silk Touch. It drops all 4 presses, and the Inscriber needs them. Mystery solved with a pickaxe."
+			]
+			dependencies: [
+				"12078B503DD2C28F"
+			]
+			rewards: [
+				{
+					id: "650446795A58FCE9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2731BEEC7990261F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "5735BD2D9A476A6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2FAAAA4E62C1CD63"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:silicon_press"
+					}
+				}
+				{
+					id: "0BA91EDF5C1155D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:logic_processor_press"
+					}
+				}
+				{
+					id: "3079D301712932F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:calculation_processor_press"
+					}
+				}
+				{
+					id: "659E8EC930010462"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:engineering_processor_press"
+					}
+				}
+			]
+		}
+		{
+			id: "342B319E2C1F972E"
+			title: "Certus-fied"
+			x: 5.494d
+			y: 4.75d
+			description: [
+				"Mine certus clusters in meteorites. A fully grown cluster drops 4 crystals, an unfinished bud only dust, so patience pays in rocks."
+			]
+			dependencies: [
+				"48975C2D0D345D16"
+			]
+			rewards: [
+				{
+					id: "73746903A21E0734"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "00F9BF65CFFE3EC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "053A81313AD189C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4894291E2B34BE78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:certus_quartz_crystal"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "2B00216DF5CE395A"
+			title: "Charge It"
+			x: 5.494d
+			y: 6.35d
+			description: [
+				"Power the Charger from the top or bottom with FE or AE cable. With no power yet, put a Crank on it and right-click: you are the generator now."
+			]
+			dependencies: [
+				"342B319E2C1F972E"
+			]
+			rewards: [
+				{
+					id: "17D46B5144CD3CFC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2A3463C4880C5A66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:crank"
+					}
+				}
+				{
+					id: "6F4D3F4753F92A8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1D2E670BEB36CEF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:charger"
+					}
+				}
+			]
+		}
+		{
+			id: "3713F9F02B9FF33B"
+			title: "Static Cling"
+			x: 3.437d
+			y: 6.35d
+			description: [
+				"Charge certus in a Charger. Next, make Fluix with it."
+			]
+			dependencies: [
+				"2B00216DF5CE395A"
+			]
+			rewards: [
+				{
+					id: "47983F182BFD1FE1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "21CB8BFDBA857542"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 8
+				}
+				{
+					id: "38E3682E991102B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0545D0ABB696AB70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:charged_certus_quartz_crystal"
+					}
+				}
+			]
+		}
+		{
+			id: "4AB40D1999DEFD87"
+			title: "Bath Time"
+			x: 1.379d
+			y: 6.35d
+			description: [
+				"Throw charged certus, redstone and nether quartz together into water. Out comes Fluix for cables and machine cores, purple and very pleased with itself."
+			]
+			dependencies: [
+				"3713F9F02B9FF33B"
+			]
+			rewards: [
+				{
+					id: "2064C174A1C1EFA0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "773CB3756F240EE0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sticky_piston"
+					}
+					count: 2
+				}
+				{
+					id: "28AB0F93F89A08C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "55A62D5E1A8BA831"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_crystal"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "31624319895B4708"
+			title: "Grow Your Own"
+			x: 9.2d
+			y: 4.75d
+			description: [
+				"Throw a certus block and charged certus into water to get budding certus. It wears out as it grows; repair it the same way."
+			]
+			rewards: [
+				{
+					id: "6050B1BB1B26992F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4F7AD829FA344CD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:charged_certus_quartz_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "1B11AFBE40C0AE6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "374E48BBCF7C6D8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:damaged_budding_quartz"
+					}
+				}
+			]
+		}
+		{
+			id: "7410299F98263C77"
+			title: "Speed Gardening"
+			x: 11.8d
+			y: 4.75d
+			description: [
+				"Place powered accelerators against the budding block; cables connect only to the two ends with the pink marks. Then look at a fully grown cluster and feel like a proud farmer."
+			]
+			dependencies: [
+				"31624319895B4708"
+			]
+			rewards: [
+				{
+					id: "27BEA526FAFBAA7B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "323CBB55F3ED8FC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:quartz_glass"
+					}
+					count: 8
+				}
+				{
+					id: "400D7FFD9B2AFDA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0C1983CACECD2E44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:growth_accelerator"
+					}
+					count: 2L
+				}
+				{
+					id: "320F96B9A2294883"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "ae2:quartz_cluster"
+				}
+			]
+		}
+		{
+			id: "1EF99FCB1F5519CA"
+			title: "Miracle Gro"
+			x: 11.8d
+			y: 6.35d
+			description: [
+				"Higher tiers of accelerator tick the crystals more often and use more power. The crystals did not ask for this."
+			]
+			dependencies: [
+				"7410299F98263C77"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "621E1A216C2D06B1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7D0353931F61AD9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:engineering_processor"
+					}
+					count: 2
+				}
+				{
+					id: "172C4A5775180219"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "114AC8EBE9207E78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2growthtiers:advanced_growth_accelerator"
+					}
+				}
+			]
+		}
+		{
+			id: "648A517D44F56E09"
+			title: "Silicon Valley"
+			x: 15.506d
+			y: 4.75d
+			description: [
+				"Smelt certus quartz dust into silicon. Every processor needs it, so consider this your startup."
+			]
+			rewards: [
+				{
+					id: "3AE5AC9A6B203503"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "15F7736B1D86778F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "135DD389F3C7C57F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6F06A787A871DC53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:silicon"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0EEE42F39085F283"
+			title: "Press Gang"
+			x: 17.563d
+			y: 4.75d
+			description: [
+				"The press goes in the top or bottom slot, material in the middle. Pipes fill the slot of the side they touch, so give the Inscriber a certus wrench to turn it."
+			]
+			dependencies: [
+				"648A517D44F56E09"
+			]
+			rewards: [
+				{
+					id: "59CA543F76B0FA38"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "765E7AA21E20ED99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:certus_quartz_wrench"
+					}
+				}
+				{
+					id: "7B2434B7B523C39C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4EC3D343541F21A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:inscriber"
+					}
+				}
+			]
+		}
+		{
+			id: "262E2990656CFE56"
+			title: "Pure Logic"
+			x: 19.621d
+			y: 4.75d
+			description: [
+				"Print a gold circuit and a silicon circuit. Then press them with redstone: printed circuit on top, redstone in the middle, silicon below, like a very nerdy sandwich."
+			]
+			dependencies: [
+				"0EEE42F39085F283"
+			]
+			rewards: [
+				{
+					id: "5ABE94D6BABB3F8E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "72E96E323C3944F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "5F476F48C893E3B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "734C8FD720D03E06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:logic_processor"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4166CC4E36DCB550"
+			title: "Do the Math"
+			x: 19.621d
+			y: 6.35d
+			description: [
+				"The same steps as the logic processor, with certus quartz and the calculation press."
+			]
+			dependencies: [
+				"262E2990656CFE56"
+			]
+			rewards: [
+				{
+					id: "557EFAFED649FC46"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2516B7F1C18F1D42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:certus_quartz_crystal"
+					}
+					count: 8
+				}
+				{
+					id: "7ECC2BD33E325744"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1D18C12540F7FF45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:calculation_processor"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5F8B30E59B216500"
+			title: "Diamond Engineering"
+			x: 17.563d
+			y: 6.35d
+			description: [
+				"The same steps again, with diamond and the engineering press. With all three you can build a network, and brag about it."
+			]
+			dependencies: [
+				"4166CC4E36DCB550"
+			]
+			rewards: [
+				{
+					id: "730B5B18A7E00D2C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "47186C467F72D93B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 4
+				}
+				{
+					id: "180B5FF3CA76D5A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6C7DA1419042A443"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:engineering_processor"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "54C5449C2481810B"
+			title: "Mission Control"
+			x: 1.271d
+			y: 9.85d
+			description: [
+				"The ME Controller takes FE directly and holds a small power buffer. Only one controller structure per network: there can be only one boss."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "03E62A7ED21E021F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0F0ACE228C3FB62C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 16
+				}
+				{
+					id: "6254D89611C32733"
+					type: "choice"
+					table_id: 4090579823139365599L
+				}
+				{
+					id: "0647EADEE2404DF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "064F5E9E4024342D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "11E2B4FED31F8302"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:controller"
+					}
+				}
+			]
+		}
+		{
+			id: "640BC8FEB33F2C2A"
+			title: "Plug It In"
+			x: 3.114d
+			y: 9.85d
+			description: [
+				"The Energy Acceptor turns FE into AE, 2 FE for 1 AE. A Vibration Chamber burns fuel, but a real generator is far better."
+			]
+			dependencies: [
+				"54C5449C2481810B"
+			]
+			rewards: [
+				{
+					id: "649EBE2CF82919C8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4B880C1A89F1D610"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:vibration_chamber"
+					}
+				}
+				{
+					id: "073F0B1E8E846027"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0F75E47D483E53F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:energy_acceptor"
+					}
+				}
+			]
+		}
+		{
+			id: "2DA6D9240C0276BB"
+			title: "Surge Protection"
+			x: 4.957d
+			y: 9.85d
+			description: [
+				"Without storage, one large insert can drain the network and make it reboot. One Energy Cell fixes that, and your blood pressure."
+			]
+			dependencies: [
+				"640BC8FEB33F2C2A"
+			]
+			rewards: [
+				{
+					id: "4205E5A84999BD21"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7DF2B6E6143F437B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:calculation_processor"
+					}
+					count: 2
+				}
+				{
+					id: "7DE86B216D643493"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "235759A35AFCC229"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:energy_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "70F064B3CC852AFC"
+			title: "Drive Time"
+			x: 6.8d
+			y: 9.85d
+			description: [
+				"The ME Drive holds up to 10 storage cells. Next, make a cell for it."
+			]
+			dependencies: [
+				"2DA6D9240C0276BB"
+			]
+			rewards: [
+				{
+					id: "3F9107E6960B9659"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7A13C0F4F39DD50D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_cell_housing"
+					}
+				}
+				{
+					id: "0F954F83320AC3DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4C37214EE2EE5D4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:drive"
+					}
+				}
+			]
+		}
+		{
+			id: "44C39A13C2F15E6C"
+			title: "First Cell"
+			x: 8.643d
+			y: 9.85d
+			description: [
+				"Put the cell in the drive. It has bytes and only 63 types, so a junk drawer of different items fills it fast."
+			]
+			dependencies: [
+				"70F064B3CC852AFC"
+			]
+			rewards: [
+				{
+					id: "1B2BCA79E8F2A474"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "606BE26807EF1D40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:cell_component_4k"
+					}
+				}
+				{
+					id: "0772CF154598F9B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0F4D3D5E179D66B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_1k"
+					}
+				}
+			]
+		}
+		{
+			id: "5E27EFD58F20FDE3"
+			title: "Window Shopping"
+			x: 10.486d
+			y: 9.85d
+			description: [
+				"The Crafting Terminal lets you see and craft with everything in the network. Middle-click an item you already have to order more of it."
+			]
+			dependencies: [
+				"44C39A13C2F15E6C"
+			]
+			rewards: [
+				{
+					id: "3E5C838F69F34282"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4F7C6F57EB5625BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:formation_core"
+					}
+					count: 2
+				}
+				{
+					id: "229915AB7F3AEFA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "047B6B7C156FD5FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:crafting_terminal"
+					}
+				}
+			]
+		}
+		{
+			id: "7DDBE69C822F4EF8"
+			title: "Channel Surfing"
+			x: 12.329d
+			y: 9.85d
+			description: [
+				"Elsewhere in AE2 a cable carries 8 channels and a dense cable 32, but in this pack channels are unlimited, so never count them. Colored cables do not connect to each other; Fluix connects to all."
+			]
+			dependencies: [
+				"5E27EFD58F20FDE3"
+			]
+			rewards: [
+				{
+					id: "716BEEF2AEA3E0A6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7E9C227A8FED2497"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_covered_dense_cable"
+					}
+					count: 4
+				}
+				{
+					id: "33A18ABBC7B8A8B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7539F7E832BC721F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_smart_cable"
+					}
+					count: 8L
+				}
+				{
+					id: "55BD9140ECABC88B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3F2421ABBC7329F8"
+			title: "Endless Water"
+			x: 15.4d
+			y: 9.85d
+			description: [
+				"ExtendedAE Infinity Cells give water or cobblestone with no limit. Great for autocrafting, terrible for the cobble generator's self-esteem."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3CBD3A5AEBA90972"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3C4A669531DE0A8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:cell_component_16k"
+					}
+				}
+				{
+					id: "1AE0A50AEDAD0E2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6F93F7260D1E4CD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expatternprovider:infinity_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "651EE0B666DD2BD7"
+			title: "Size Matters"
+			x: 17.5d
+			y: 9.85d
+			description: [
+				"Each step needs three of the tier below. Make a 64k cell, and a spare 64k component for the Condenser."
+			]
+			rewards: [
+				{
+					id: "51BDA8ACA8C6DF59"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6365875E42232926"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:condenser"
+					}
+				}
+				{
+					id: "08F740D5171E5C8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5E4B07C24E53C663"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_64k"
+					}
+				}
+				{
+					id: "3440A48C379DB0FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:cell_component_64k"
+					}
+				}
+			]
+		}
+		{
+			id: "5119D40D7DC55A5C"
+			title: "Matter Muncher"
+			x: 19.6d
+			y: 9.85d
+			description: [
+				"Set a Matter Condenser to singularity mode and put a 64k component in its top slot. It eats 256,000 items for each singularity, so feed it your cobblestone regrets."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "25BC8B70319D4138"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6811A9B371A37E34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+					count: 4
+				}
+				{
+					id: "4760FC4DD66B5564"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6B30CDC9B37C2639"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47BEB2EC391FC1FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:condenser"
+					}
+				}
+				{
+					id: "4C057037D3B4B581"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+				}
+			]
+		}
+	]
+	title: "First Network"
+}

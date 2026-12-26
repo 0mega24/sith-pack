@@ -1,12 +1,35 @@
 {
 	id: "2F578BE820FE39B2"
 	loot_size: 1
-	order_index: 5
+	order_index: 9
 	rewards: [
-		{ count: 4, item: "minecraft:netherite_ingot" }
-		{ item: "minecraft:nether_star" }
-		{ count: 2, item: "minecraft:enchanted_golden_apple" }
-		{ count: 3, item: "apotheosis:sigil_of_socketing" }
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:netherite_ingot"
+			}
+			count: 4
+		}
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:nether_star"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:enchanted_golden_apple"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "apotheosis:sigil_of_socketing"
+			}
+			count: 3
+		}
 	]
 	title: "Wither"
 }

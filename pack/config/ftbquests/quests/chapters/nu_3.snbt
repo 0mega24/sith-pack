@@ -1,0 +1,1030 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "nu_3"
+	group: "57595D2AC74AFF00"
+	icon: {
+		Count: 1b
+		id: "botania:gaia_ingot"
+	}
+	id: "306F6D0FCB6278C3"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/nu_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "70441241BB3D8D47"
+			title: "Elf Express"
+			x: 1.356d
+			y: 4.75d
+			description: [
+				"Build the livingwood gateway with two Natura Pylons, each above a mana pool. Check the Lexica for the shape, then wand the core."
+			]
+			rewards: [
+				{
+					id: "23BBEB0E8F43E7F3"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "2C6EB156050E7484"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "56BA92F2BB9A7409"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "2E45BD93DCCE74D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "49782CD8009BE99B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:alfheim_portal"
+					}
+				}
+				{
+					id: "738FF0C08A60CDA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:natura_pylon"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "74F9066624B8B01E"
+			title: "Fair Trade"
+			x: 3.367d
+			y: 4.75d
+			description: [
+				"Trade two manasteel ingots through the portal for one elementium ingot. The elves call this a bargain."
+			]
+			dependencies: [
+				"70441241BB3D8D47"
+			]
+			rewards: [
+				{
+					id: "6479A7BC0C4E49D2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1B605B70A129791B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "13AD41C225F4E4DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "55E394E218B37C2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "49F41E05D6F8165E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elementium_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "72E74EA81C9C639F"
+			title: "Fairy Currency"
+			x: 5.378d
+			y: 4.75d
+			description: [
+				"Trade mana pearls through the portal for pixie dust. No pixies were consulted."
+			]
+			dependencies: [
+				"74F9066624B8B01E"
+			]
+			rewards: [
+				{
+					id: "7705AB13933B7A1D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2A496292A9B76B5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "4CEEC6CB13617170"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4B519D9290BFE464"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:pixie_dust"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "6B73D8E8A8D52F5B"
+			title: "Dragon Free"
+			x: 5.378d
+			y: 6.35d
+			description: [
+				"Trade mana diamonds through the portal for dragonstone. Disappointingly, no dragon is involved."
+			]
+			dependencies: [
+				"72E74EA81C9C639F"
+			]
+			rewards: [
+				{
+					id: "57585C1127667165"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1C372EDB0A8B1C4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_diamond"
+					}
+					count: 4
+				}
+				{
+					id: "0D424A3605911010"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "09EEF9CFCFB30142"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:dragonstone"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3DBEF02FEC46877E"
+			title: "Dream Big"
+			x: 3.367d
+			y: 6.35d
+			description: [
+				"Trade livingwood through the portal for dreamwood. The elven spreader is made from it."
+			]
+			dependencies: [
+				"6B73D8E8A8D52F5B"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "063D1F461B2EDCBD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7D8C0A6CC2D1C5C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingwood_log"
+					}
+					count: 16
+				}
+				{
+					id: "542CDE4D074B71E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "14CCBD70C7A0A3B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:dreamwood"
+					}
+					count: 8L
+				}
+				{
+					id: "6898AED9F8E5396B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elven_spreader"
+					}
+				}
+			]
+		}
+		{
+			id: "22EDAB686172ECF8"
+			title: "Pylon the Pressure"
+			x: 8.579d
+			y: 4.75d
+			description: [
+				"Place four Gaia Pylons around an active beacon to build the ritual of Gaia. It looks festive until something shows up."
+			]
+			rewards: [
+				{
+					id: "2258CA82B8C904DE"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "471482E04837AF05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "403BB505D4C6665B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "0D294743E0D75CC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "72CA5EE3BD26E0A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:gaia_pylon"
+					}
+					count: 4L
+				}
+				{
+					id: "0149B553BA6FD228"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:beacon"
+					}
+				}
+			]
+		}
+		{
+			id: "6258E51AEB0BED3F"
+			title: "Mother of Battles"
+			x: 10.771d
+			y: 4.75d
+			description: [
+				"Sneak right-click the beacon with a terrasteel ingot to start the boss fight. Bring elementium armor, because the beacon effect is disabled."
+			]
+			dependencies: [
+				"22EDAB686172ECF8"
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "3B771744AC394866"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "4268EFCA89693BCB"
+					type: "choice"
+					table_id: 8317218758010181063L
+				}
+				{
+					id: "6866BA3B0F3E674B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "4F9170A50E2B7C68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "48E5558B0FB7FE90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2C9A8ED1AB3796BF"
+					type: "kill"
+					entity: "botania:doppleganger"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"botania:doppleganger"}
+					}
+				}
+			]
+		}
+		{
+			id: "5E6646DDD27AAF80"
+			title: "Bottled Goddess"
+			x: 10.771d
+			y: 6.35d
+			description: [
+				"Craft four Gaia Spirits around a terrasteel ingot. She is not getting those back."
+			]
+			dependencies: [
+				"6258E51AEB0BED3F"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "70D9315E9C933C60"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "68D5338FC3D6346E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terrasteel_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "4788EC087CF40276"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "5A684C4D545EBAFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "1C2E07CBFF7451CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7D7FB158EC55D15B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:gaia_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "5E5AC6493D3C198F"
+			title: "Fly Royal"
+			x: 8.579d
+			y: 6.35d
+			description: [
+				"The Flügel Tiara gives flight that runs on mana and is made with Gaia Spirits, feathers and ender air bottles. It overloads after about thirty seconds nonstop, so land first."
+			]
+			dependencies: [
+				"5E6646DDD27AAF80"
+			]
+			shape: "heart"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5EF86FCDC58F75EC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2F6A6BD17E215046"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_tablet"
+					}
+				}
+				{
+					id: "6C08C395EB4D51AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "0D05097FD23E876D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "22EA5429FAEB27FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05C5483485F81881"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:flight_tiara"
+					}
+				}
+			]
+		}
+		{
+			id: "40E25371D68F9A5C"
+			title: "Viking Credentials"
+			x: 13.927d
+			y: 4.75d
+			description: [
+				"The Rune of Asgard is a tier 4 rune of the nine worlds. It needs netherite and the Rod of the Bifrost."
+			]
+			rewards: [
+				{
+					id: "7465C5EDEBEBA94D"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "7113816B1AE6C6E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+				{
+					id: "47FC94BDDCA60F23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "5A31B8E1F642A33F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "684A091144F6F170"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:asgard_rune"
+					}
+				}
+			]
+		}
+		{
+			id: "62F92E77EA89DE31"
+			title: "Super Plate"
+			x: 15.848d
+			y: 4.75d
+			description: [
+				"The Mana Infuser is the upgraded plate and needs its own platform. Check the Lexica before you start stacking blocks."
+			]
+			dependencies: [
+				"40E25371D68F9A5C"
+			]
+			rewards: [
+				{
+					id: "32A8CCB8D4B856A6"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1594483419F5C849"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elementium_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "446D7FF4A4D9F4DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7483E383F2F1DF86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1211C00317E8B73A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:mana_infuser"
+					}
+				}
+			]
+		}
+		{
+			id: "2FC63A192CDDA2C9"
+			title: "Elf Metal"
+			x: 17.769d
+			y: 4.75d
+			description: [
+				"Infuse elementium, dragonstone and pixie dust with a huge amount of mana. Your pools will notice."
+			]
+			dependencies: [
+				"62F92E77EA89DE31"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1776FE913797812D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2063839EDCA05F5C"
+					type: "choice"
+					table_id: 3053806398455524751L
+				}
+				{
+					id: "0F487FDDD45F8AE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "5D941816EA40DC9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "1BD48ED7A03372B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "304F3DA88204AFCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:alfsteel_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "2B2C99868BF25876"
+			title: "Goddess Alloy"
+			x: 19.69d
+			y: 4.75d
+			description: [
+				"Infuse dragonstone, pixie dust and a Gaia Spirit Ingot to make Gaiasteel from Botanic Additions."
+			]
+			dependencies: [
+				"2FC63A192CDDA2C9"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "1CEA0376E96AFEC1"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "090B70A024A918C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 4
+				}
+				{
+					id: "1664C38A81A4518D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "194480BEFA3D0476"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7436649C40A237F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "54B70B1FC147A01A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicadds:gaiasteel_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "52323908CA63EC34"
+			title: "Drink and Know"
+			x: 19.69d
+			y: 6.35d
+			description: [
+				"Fill the Gjallarhorn at a Branch of Yggdrasil and drink it to understand rune rituals. Study has never been this easy."
+			]
+			dependencies: [
+				"2B2C99868BF25876"
+			]
+			rewards: [
+				{
+					id: "7DE3658913806454"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "78A6F6B79975B511"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:rune_holder"
+					}
+					count: 8
+				}
+				{
+					id: "599D492FF24CCA44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "0C6B077F576C34EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "545D40B412EE8AFD"
+					type: "advancement"
+					advancement: "mythicbotany:mythicbotany/mimir"
+				}
+			]
+		}
+		{
+			id: "659021F71A778E8B"
+			title: "Mead Me There"
+			x: 17.769d
+			y: 6.35d
+			description: [
+				"A rune ritual makes Kvasir's blood and costs a wandering trader. Mix the blood with honey, and try not to think about it."
+			]
+			dependencies: [
+				"52323908CA63EC34"
+			]
+			rewards: [
+				{
+					id: "6472424793AC3239"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "44643B5725C540E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "595492D79C91AF7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "4C76800117DBC4FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "14316A64F72F2F95"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6AE7E43D7B408BD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:kvasir_mead"
+					}
+				}
+			]
+		}
+		{
+			id: "7F7D319BB9AFB0E0"
+			title: "Elf Visit"
+			x: 15.848d
+			y: 6.35d
+			description: [
+				"Drink the mead, then step into your Elven Gateway. Watch for witches and illusioners after dark."
+			]
+			dependencies: [
+				"659021F71A778E8B"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6CA36428D28258E2"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "7BC81DD67C9C61E2"
+					type: "choice"
+					table_id: 3053806398455524751L
+				}
+				{
+					id: "2940262C0E81509F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "390C17FF9A1C5DB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "2C97F9DB02CF71D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "221EAA87F52FEE07"
+					type: "dimension"
+					dimension: "mythicbotany:alfheim"
+				}
+			]
+		}
+		{
+			id: "2E69CE6B2A765C30"
+			title: "Elvish House Call"
+			x: 13.927d
+			y: 6.35d
+			description: [
+				"Find a house of the elves in Alfheim. Wipe your boots."
+			]
+			dependencies: [
+				"7F7D319BB9AFB0E0"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "51CD75FA6E6CFDB8"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2BF9C4948511B707"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:dream_cherry"
+					}
+					count: 8
+				}
+				{
+					id: "33385F8561CE1389"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3C8D76A2B5B7C51C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "28EB0634EE196BDE"
+					type: "structure"
+					structure: "mythicbotany:elven_house"
+				}
+			]
+		}
+	]
+	title: "Alfheim and Gaia"
+}

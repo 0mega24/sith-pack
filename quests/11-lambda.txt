@@ -1,0 +1,142 @@
+# Lambda | GregTech | gtceu:lv_machine_hull | #5b9bd8
+
+== Stone, Bronze and Steam | gtceu:lp_steam_solid_boiler | Hand tools, a boiler and your first steel
+-- Read this first
+gregtech:intro | Welcome to Greg | Follow the middle line from left to right, and use EMI to see every recipe and multiblock shape. Nothing else in the pack needs GregTech, but it pays well. Clear your weekend, then clear the next one. | check | minecraft:iron_ingot*16 | shape=diamond size=1.5
+gregtech:tools | Tools First | Craft these tools: many recipes use them in the grid and wear them down. Break machines with a wrench and cables with wire cutters, or you get nothing back. | gtceu:iron_hammer ; gtceu:iron_wrench ; gtceu:iron_file ; gtceu:iron_screwdriver ; gtceu:iron_wire_cutter ; gtceu:iron_mortar ; gtceu:wood_mallet | minecraft:iron_ingot*16 | xp=2
+-- Bronze and steam
+gregtech:bronze | Bronze Medal | Mix 3 copper dust with 1 tin dust, then smelt the bronze dust. Make plates with the hammer, because the whole steam age is bronze. | gtceu:bronze_ingot*16 | gtceu:bronze_ingot*8 | xp=2
+gregtech:boiler | Full Steam Ahead | Feed the boiler fuel and water, and never let it run dry. Water that enters a hot, empty boiler makes it explode. | gtceu:lp_steam_solid_boiler | gtceu:bronze_plate*8 ; choice:gregtech:steam | xp=10 shape=gear size=1.5
+gregtech:steampipes | Pipe Dreams | Pipes carry steam from the boiler to the machines. Each steam machine also needs an empty block at its exhaust vent, or it stops. | gtceu:bronze_small_fluid_pipe*8 | gtceu:bronze_machine_casing | xp=2
+gregtech:smacerator | Crush Hour | The steam macerator grinds ores into more dust than a furnace gives ingots. Macerate every ore from now on. | gtceu:lp_steam_macerator | minecraft:diamond*2 | xp=3
+gregtech:salloy | Alloy There | The steam alloy smelter makes alloys such as bronze and red alloy from less metal than hand mixing. You also need it for rubber. | gtceu:lp_steam_alloy_smelter | minecraft:copper_ingot*16 | xp=3
+gregtech:sprocess | Steam Workshop | The compressor presses blocks and fireclay bricks, and the extractor gets raw rubber from rubber leaves, saplings or slime balls. Both prepare you for LV. | gtceu:lp_steam_compressor ; gtceu:lp_steam_extractor | gtceu:bronze_plate*8 | xp=3 optional
+-- Steel
+gregtech:wrought | Wrought and Ready | Cut iron ingots into nuggets, smelt the nuggets in a furnace, and craft 9 wrought iron nuggets into an ingot. The LV machine hull needs wrought iron plates. Yes, you take iron apart to get iron. | gtceu:wrought_iron_ingot*8 | minecraft:coal*16 | xp=2
+gregtech:cokeoven | Coke Oven | Build a hollow 3x3x3 of coke oven bricks (clay and sand) with this controller in one side. It turns coal into coke and logs into charcoal without fuel, and fills with creosote. | gtceu:coke_oven | gtceu:coke_oven_bricks*8 | xp=2
+gregtech:pbf | Primitive Blast Furnace | Build it 3x3x4 from firebricks with a hollow center that is open at the top, then load iron or wrought iron with coal, charcoal or coke. This is your first steel, so frame it. | gtceu:primitive_blast_furnace | gtceu:firebricks*8 | xp=4 shape=hexagon size=1.5
+gregtech:steel | Steel Yourself | Keep the blast furnace busy: boilers, machine casings and your first circuits all need steel. Coke is the best fuel for it. | gtceu:steel_ingot*16 | gtceu:coke_gem*16 | xp=3
+gregtech:hpboiler | Under Pressure | The steel boiler makes much more steam. Run it to power your first electric generator. | gtceu:hp_steam_solid_boiler | gtceu:steel_plate*8 | xp=4
+-- Rubber
+gregtech:rubbertree | Sticky Business | Find a rubber tree and keep a sapling to farm. Sticky resin (also from smelted slime balls) makes your first circuit boards and resistors. | observe:gtceu:rubber_log ; gtceu:sticky_resin*4 | gtceu:rubber_sapling*4 | xp=2
+gregtech:rubber | Rubber Meets Road | Put 3 raw rubber dust and 1 sulfur dust in the alloy smelter. Rubber insulates every cable you make in the low tiers. | gtceu:rubber_ingot*8 | gtceu:sulfur_dust*16 | xp=3
+gregtech:cable | Wrap It Up | Wrap tin wire (power) and red alloy wire (circuits) in rubber plates. Insulated cables lose less power than bare wires and do not shock you. | gtceu:tin_single_cable*8 ; gtceu:red_alloy_single_cable*8 | gtceu:plate_casting_mold | xp=3
+
+== LV: First Electricity | gtceu:lv_machine_hull | 32 volts. Enough to be useful, enough to burn a wire
+-- Hello, LV
+gregtech:lvhull | Hello, LV | Every LV machine starts from this hull, so make several and build a generator next. Low voltage is 32 EU/t, and the electric age begins here. | gtceu:lv_machine_hull | gtceu:tin_single_cable*16 ; choice:gregtech:lv | xp=11 shape=gear size=1.5
+gregtech:volts | Volts and Jolts | A machine fed more voltage than its tier EXPLODES, and a cable over its voltage or amps burns. Cables do not always connect, so use wire cutters on the side. Rain and fire do not blow machines up in this pack, so don't blame the weather. | check | gtceu:tin_single_cable*8 | xp=2 shape=diamond
+-- Circuits
+gregtech:boards | Some Assembly Required | Make resistors, resin circuit boards and vacuum tubes (glass tubes come from an alloy smelter with a ball mold). Together with steel plates and red alloy cable they become the LV circuit. | gtceu:vacuum_tube*4 ; gtceu:resistor*8 ; gtceu:resin_printed_circuit_board*4 | gtceu:glass_tube*8 | xp=3
+gregtech:circuitgt | First Circuits | The LV circuit goes into nearly every LV machine. Make spares, then build the processing machines below. | gtceu:basic_electronic_circuit*4 | gtceu:vacuum_tube*4 | xp=4
+-- Moving parts
+gregtech:motor | Motor Skills | Motors are the base of pistons, pumps, conveyors and robot arms. Magnetize an iron rod with redstone dust for the core. | gtceu:lv_electric_motor*4 | gtceu:magnetic_iron_rod*4 | xp=3
+gregtech:piston | Push, Carry, Pump | Conveyors move items and pumps move fluids when you use them as covers on a machine. Make a piston too, because the robot arm needs it. | gtceu:lv_electric_piston*2 ; gtceu:lv_conveyor_module*2 ; gtceu:lv_electric_pump | gtceu:rubber_plate*8 | xp=3
+gregtech:robotarm | Lend a Hand | The robot arm is the last part the assembler needs. Keep the circuit recipe at hand, because the arm uses one. | gtceu:lv_robot_arm | gtceu:basic_electronic_circuit*2 | xp=3
+gregtech:lvassembler | Assemble! | The assembler builds casings, hulls and cables from fewer parts. When a recipe shows a circuit number, set it in the machine's circuit slot. | gtceu:lv_assembler | gtceu:steel_plate*16 | xp=6 shape=hexagon size=1.5
+-~ Pick your power
+gregtech:lvsteam | Steam Spinner | Choice 1: burn your boiler steam in a turbine. It is the easiest start; add more boilers when machines starve. | gtceu:lv_steam_turbine | gtceu:bronze_normal_fluid_pipe*8 | xp=3
+gregtech:lvdiesel | Liquid Lunch | Choice 2: burn liquid fuel such as ethanol, naphtha or light fuel. Creosote does not work here; burn it in a liquid boiler. | gtceu:lv_combustion | gtceu:bronze_normal_fluid_pipe*8 | xp=3
+gregtech:lvgas | Gas Money | Choice 3: burn gases such as methane. It pays off once your centrifuge or distillery makes gas. | gtceu:lv_gas_turbine | gtceu:bronze_normal_fluid_pipe*8 | xp=3
+gregtech:lvbuffer | Battery Buffer | Put a battery buffer between generators and machines to ride out spikes. It outputs 1 amp for each battery inside, so an empty buffer powers nothing. | gtceu:lv_battery_buffer_4x | gtceu:lv_battery_hull*4 | xp=3 one
+-~ The workshop
+gregtech:wiremill | Wire and Flat | The wiremill doubles the wire you get from an ingot, and the bender makes plates and foils without hammer wear. Your hammer has earned a holiday. | gtceu:lv_wiremill ; gtceu:lv_bender | minecraft:copper_ingot*16 | xp=3
+gregtech:lvores | Wash and Crush | Macerate ore, wash the crushed ore, then macerate or centrifuge it again. Washing gives byproducts you need in later tiers. | gtceu:lv_macerator ; gtceu:lv_ore_washer | minecraft:diamond*2 | xp=4
+gregtech:lvextract | Electric Upgrades | These are electric versions of the steam machines. Use the extractor for raw rubber and the alloy smelter for rubber ingots and alloys. | gtceu:lv_extractor ; gtceu:lv_alloy_smelter | gtceu:raw_rubber_dust*16 | xp=3 optional
+gregtech:electrolyzer | Split Decisions | The electrolyzer splits dusts into elements. Sapphire and green sapphire dust give your first aluminium dust at LV power. | gtceu:lv_electrolyzer | gtceu:raw_sapphire*16 | xp=4
+gregtech:lvchem | Chemistry Set | The centrifuge, mixer and chemical reactor make the fluids and alloy dusts that circuits and plastics need. | gtceu:lv_centrifuge ; gtceu:lv_mixer ; gtceu:lv_chemical_reactor | gtceu:battery_alloy_ingot*8 | xp=4
+-- The first big machine
+gregtech:terminal | Auto Builder | Shift and right-click a multiblock controller with the terminal to build it from the blocks in your inventory. Your back will thank you. | gtceu:terminal | minecraft:book*4 | xp=2 optional
+gregtech:hatches | Buses and Hatches | Make 2 LV energy hatches: together they run MV recipes, which aluminium needs. Keep one air block before the muffler hatch. | gtceu:lv_energy_input_hatch*2 ; gtceu:lv_input_bus ; gtceu:lv_output_bus ; gtceu:maintenance_hatch ; gtceu:lv_muffler_hatch | gtceu:lv_voltage_coil*2 | xp=4
+gregtech:ebfcoils | Coil Up | The coils set the furnace heat, and cupronickel gives 1800 K. The furnace is 3x3x4 with two rings of 8 coils and heatproof casings below and above. | gtceu:cupronickel_coil_block*16 ; gtceu:heatproof_machine_casing*10 | gtceu:cupronickel_ingot*16 | xp=4
+gregtech:ebf | Electric Blast Furnace | Form it, then fix every maintenance problem: carry the tools shown and click the hatch slot with an empty hand. It stops with 'Coil Temperature Too Low' if a recipe needs more heat. | gtceu:electric_blast_furnace | gtceu:aluminium_dust*16 ; choice:gregtech:lv | xp=12 shape=gear size=1.5
+gregtech:aluminium | Light Metal | Blast aluminium dust in the furnace. It is the MV bottleneck, since hulls, casings and rotors all use it. | gtceu:aluminium_ingot*16 | gtceu:aluminium_dust*16 | xp=5
+
+== MV: Heat and Chemistry | gtceu:mv_machine_hull | Plastic, silicon and steel that does not rust
+-- Step up
+gregtech:mvhull | Medium Voltage | Never wire MV straight into LV machines: build a transformer and a new generator first. Medium voltage is 128 EU/t, well past what LV can stomach. | gtceu:mv_machine_hull | gtceu:copper_single_cable*16 ; choice:gregtech:mv | xp=13 shape=gear size=1.5
+gregtech:transformer | Step Down | The front face is the high voltage side: 1 amp MV in, 4 amps LV out on the other faces. A screwdriver switches between step down and step up, so check the mode. | gtceu:lv_transformer_1a ; gtceu:copper_single_cable*8 | gtceu:tin_single_cable*16 | xp=4 one
+-~ Pick your power
+gregtech:mvgas | Bigger Spinner | Choice 1: an MV gas turbine runs on gas fuels. An MV steam turbine also works if you have steam to spare. | gtceu:mv_gas_turbine | gtceu:aluminium_ingot*8 | xp=4
+gregtech:mvdiesel | Compact Combustion | Choice 2: refine liquid fuel and burn it. It is compact and easy to scale. | gtceu:mv_combustion | gtceu:aluminium_ingot*8 | xp=4
+-- Better circuits
+gregtech:mvcircuit | Good Circuits | The good electronic circuit upgrades two LV circuits on a phenolic board with diodes. Every MV machine needs it. | gtceu:good_electronic_circuit*4 | gtceu:phenolic_printed_circuit_board*4 | xp=5
+gregtech:lvca | Circuit Assembler | It makes circuits faster and cheaper than the crafting grid. Feed it soldering alloy or tin. | gtceu:lv_circuit_assembler | gtceu:soldering_alloy_ingot*8 | xp=5
+gregtech:silicon | Silicon Wafers | Blast silicon dust with gallium arsenide into a boule (cupronickel coils are enough), then cut it with water. | gtceu:silicon_boule ; gtceu:silicon_wafer*8 | gtceu:silicon_dust*32 | xp=5
+gregtech:chips | Laser Focus | The engraver prints chips on wafers through a colored lens that it keeps. HV circuits need these chips. | gtceu:mv_laser_engraver ; gtceu:cpu_chip*4 ; gtceu:ram_chip*4 | gtceu:silicon_wafer*4 | xp=5
+-- Materials
+gregtech:nether | Sulfur Run | Go to the Nether and mine sulfur veins, because plastic circuit boards need sulfuric acid. The Nether also has molybdenum. Breathe through your mouth. | dim:minecraft:the_nether ; gtceu:sulfur_dust*32 | minecraft:golden_apple*2 | xp=4
+gregtech:plastic | Plastic Fantastic | Make ethylene in a chemical reactor and polymerize it. HV hulls and many pipes need polyethylene. | gtceu:polyethylene_plate*16 | gtceu:polyethylene_plate*8 | xp=5
+gregtech:kanthal | Hot Coils | Blast kanthal with 2 MV energy hatches, then swap all 16 coils to reach 2700 K for titanium and silicon. Cool hot kanthal ingots in a chemical bath with water, and do not hold them bare-handed. | gtceu:kanthal_coil_block*16 ; gtceu:mv_chemical_bath | gtceu:mv_energy_input_hatch | xp=6
+gregtech:stainless | Stain Free | Stainless steel is the HV bottleneck. The recipe is HV class, so give the blast furnace 2 MV energy hatches. | gtceu:stainless_steel_ingot*16 | gtceu:mv_energy_input_hatch | xp=6
+
+== HV and EV | gtceu:ev_machine_hull | The clean room, the freezer and titanium
+-- High voltage
+gregtech:hvhull | High Voltage Club | Power the HV tier first, then work toward the cleanroom, because the next circuits depend on it. High voltage is 512 EU/t. | gtceu:hv_machine_hull | gtceu:gold_single_cable*16 ; choice:gregtech:hv | xp=15 shape=gear size=1.5
+gregtech:hvgas | Turbo Spinner | Choice 1: build a bigger gas turbine. Run gold cable to your HV machines. | gtceu:hv_gas_turbine | gtceu:gold_single_cable*8 | xp=5
+gregtech:hvsteam | Large Steam Turbine | Choice 2: a multiblock turbine fed by large boilers, with a rotor in its rotor holder. A large boiler explodes if it gets fuel with no water. | gtceu:steam_large_turbine ; gtceu:hv_rotor_holder ; gtceu:turbine_rotor | gtceu:steel_large_fluid_pipe*4 | xp=6
+gregtech:lcr | Mega Reactor | The large chemical reactor is one multiblock for every reactor recipe, with faster overclocks. It needs a PTFE pipe casing core and one coil. | gtceu:large_chemical_reactor | gtceu:cupronickel_coil_block | xp=7 shape=hexagon size=1.5
+gregtech:hvcircuit | HV Circuits | The microprocessor assembly is built from MV microprocessors and needs no cleanroom (the integrated HV circuit also counts as HV). Make a few, because the cleanroom controller uses one. | gtceu:micro_processor_assembly*4 | gtceu:ram_chip*8 | xp=6
+-- Squeaky clean
+gregtech:filters | Cleanroom Shell | Walls are plascrete, and filter casings fill the ceiling except its edges. A 5x5x5 room needs 8 filters around the controller. | gtceu:filter_casing*8 ; gtceu:plascrete*64 | gtceu:item_filter*4 | xp=6
+gregtech:cleanroom | Squeaky Clean | Put the controller in the ceiling and send power through machine hulls or diodes in the walls. Wait until it is clean; generators, mufflers and primitive machines are not allowed inside. Wipe your boots. | gtceu:cleanroom | gtceu:hv_energy_input_hatch ; choice:gregtech:hv | xp=13 shape=gear size=1.5
+gregtech:evcircuit | EV Circuits | The microprocessor computer must be assembled in the cleanroom. The vacuum freezer and distillation tower controllers need EV circuits. | gtceu:micro_processor_computer*2 | gtceu:ram_chip*8 | xp=8
+-- Hot and cold
+gregtech:distill | Tower of Power | The distillation tower splits oil and air products layer by layer, each layer with its own output hatch. Use it for fuel and plastic feedstock. | gtceu:distillation_tower | gtceu:stainless_steel_ingot*16 | xp=7 shape=hexagon size=1.5
+gregtech:vacuum | Chill Out | Hot ingots from the blast furnace burn you, and many can only cool here. Titanium and nichrome both need it. | gtceu:vacuum_freezer | gtceu:stainless_steel_ingot*16 | xp=8 shape=hexagon size=1.5
+gregtech:nichrome | Nichrome Coils | Nichrome coils give 3600 K for tungstensteel and tungsten. Nichrome itself needs kanthal coils, 2 HV energy hatches and the freezer. | gtceu:nichrome_coil_block*16 | gtceu:hv_energy_input_hatch | xp=8
+gregtech:titanium | Titanium Time | Blast titanium dust with kanthal coils, then freeze the hot ingot. This is the EV bottleneck. | gtceu:titanium_ingot*16 | gtceu:titanium_ingot*8 | xp=8
+-- Extreme voltage
+gregtech:evhull | Extreme Voltage | Upgrade power and transformers before you place the first EV machine. Extreme voltage is 2048 EU/t, and the name is not marketing. | gtceu:ev_machine_hull | gtceu:aluminium_single_cable*16 ; choice:gregtech:ev | xp=17 shape=gear size=1.5
+gregtech:evpower | Large Gas Turbine | A multiblock turbine for gas fuels. Step the output down with an HV transformer for your older machines. | gtceu:gas_large_turbine ; gtceu:ev_rotor_holder ; gtceu:hv_transformer_1a | gtceu:stainless_steel_large_fluid_pipe*4 | xp=8
+gregtech:implosion | Controlled Booms | The implosion compressor uses explosives to press gem dusts into gems. Later tiers need those gems. | gtceu:implosion_compressor | minecraft:tnt*16 | xp=8 shape=hexagon size=1.5
+gregtech:enddim | End Mining | Scheelite, sheldonite (platinum) and naquadah veins are in the End. Mine scheelite for tungsten. | dim:minecraft:the_end ; gtceu:raw_scheelite*16 | minecraft:ender_pearl*16 | xp=8
+gregtech:evelectro | EV Electrolyzer | Tungstic acid only splits into tungsten dust at EV power. Build this before you try tungstensteel. | gtceu:ev_electrolyzer | gtceu:tempered_glass*8 | xp=8
+gregtech:platinum | Platinum Status | Process sheldonite or cooperite for platinum. IV cables are platinum, so the IV hull needs it. | gtceu:platinum_ingot*8 | gtceu:platinum_dust*4 | xp=8
+gregtech:tungsten | Tough Stuff | Tungstensteel needs 3000 K, so use nichrome coils, 2 HV energy hatches and the vacuum freezer. It is the IV bottleneck. | gtceu:tungsten_steel_ingot*16 | gtceu:tungsten_dust*8 | xp=9
+
+== IV and LuV | gtceu:luv_machine_hull | The assembly line, and metals with long names
+-- Insane voltage
+gregtech:ivhull | Insane Voltage | Hulls at this tier also need PTFE, and the goal is the assembly line. Insane voltage is 8192 EU/t. | gtceu:iv_machine_hull | gtceu:platinum_single_cable*16 ; choice:gregtech:iv | xp=19 shape=gear size=1.5
+gregtech:ivpower | Big Engine Energy | The large combustion engine burns refined fuel and has a large output. Add an EV transformer to feed EV lines. | gtceu:large_combustion_engine ; gtceu:ev_transformer_1a | gtceu:titanium_ingot*16 | xp=9
+gregtech:ivcircuit | IV Circuits | The mainframe is built in the cleanroom from two EV computers. The assembly line and LuV parts need IV circuits. | gtceu:micro_processor_mainframe*2 | gtceu:ram_chip*16 | xp=9
+gregtech:rtm | Hotter Coils | RTM coils give 4500 K for HSS-G, rhodium plated palladium and niobium titanium. Swap all 16 coils. | gtceu:rtm_alloy_coil_block*16 | gtceu:ev_energy_input_hatch | xp=9
+-- The assembly line
+gregtech:alineparts | Line Parts | Make the casings, units and gratings. The EMI multiblock preview shows how many each length needs. | gtceu:assembly_line_casing*4 ; gtceu:assembly_line_unit*4 ; gtceu:assembly_line_grating*4 | gtceu:tungsten_steel_ingot*8 | xp=9
+gregtech:aline | Assembly Line | Put each ingredient in its own input bus or hatch, in recipe order, or nothing happens. Most recipes also need research data. It is a very picky eater. | gtceu:assembly_line | gtceu:tungsten_steel_ingot*16 ; choice:gregtech:iv | xp=18 shape=hexagon size=1.5
+gregtech:scanner | Homework Time | Scan one finished part onto a data stick in the EV scanner, then put the stick in the data access hatch of the assembly line. Start with the IV motor. | gtceu:ev_scanner ; gtceu:data_stick ; gtceu:data_access_hatch | gtceu:data_stick*4 | xp=9
+-- Super metals
+gregtech:hssg | Super Steel | Blast HSS-G with RTM coils and freeze it. It becomes the next coil. | gtceu:hssg_ingot*16 | gtceu:hssg_dust*8 | xp=9
+gregtech:hssgcoil | HSS-G Coils | HSS-G coils give 5400 K, enough for naquadah. You can wait until LuV to swap them in. | gtceu:hssg_coil_block*16 | gtceu:ev_energy_input_hatch | xp=9
+gregtech:rhodium | Fancy Palladium | Rhodium plated palladium is the LuV hull material, made from platinum group processing. The blast recipe is IV class, so use 2 EV energy hatches on RTM coils. | gtceu:rhodium_plated_palladium_ingot*16 | gtceu:iv_energy_input_hatch | xp=9
+gregtech:nbti | Niobium Titanium | LuV cables are niobium titanium. Blast it with RTM coils, draw wire, then insulate it. | gtceu:niobium_titanium_ingot*16 ; gtceu:niobium_titanium_single_cable*8 | gtceu:titanium_ingot*16 | xp=9
+-- Ludicrous voltage
+gregtech:luvhull | Ludicrous Voltage | From here the parts come from the assembly line, and the target is fusion. Ludicrous voltage is 32768 EU/t. | gtceu:luv_machine_hull | gtceu:niobium_titanium_single_cable*16 ; choice:gregtech:luv | xp=21 shape=gear size=1.5
+gregtech:luvpower | Extreme Combustion | This engine runs on high grade fuel and oxidizer. You need serious power before the fusion reactor can charge. | gtceu:extreme_combustion_engine ; gtceu:iv_transformer_1a | gtceu:hssg_ingot*8 | xp=9
+gregtech:luvmotor | LuV Motor | Research the IV motor, then build the LuV motor in the assembly line. Every later part follows this chain. | gtceu:luv_electric_motor | gtceu:data_stick*4 | xp=9
+gregtech:luvcircuit | LuV Circuits | Build the nanoprocessor mainframe in the cleanroom circuit assembler. The ZPM tier builds on it. | gtceu:nano_processor_mainframe*2 | gtceu:ram_chip*32 | xp=9
+
+== Fusion to UV | gtceu:luv_fusion_reactor | A small sun, a larger sun and the last hull
+-- The first sun
+gregtech:superconductor | No Resistance | Get trinium from enriched naquadah processing and blast it with naquadah coils. Extract it to a fluid for the superconducting coil blocks that hold the fusion plasma. | gtceu:trinium_ingot*8 ; gtceu:superconducting_coil*8 | gtceu:trinium_ingot*4 | xp=9
+gregtech:fusionparts | Fusion Shell | Fusion casings and fusion glass surround the coils. Check the EMI preview for the full ring. | gtceu:fusion_casing*16 ; gtceu:fusion_glass*4 | gtceu:neutron_reflector*4 | xp=9
+gregtech:fusionhatch | Power Reserves | Each LuV energy hatch adds 10M EU of reactor storage. Europium needs 150M EU to start, so install at least 15. | gtceu:luv_energy_input_hatch*15 | gtceu:niobium_titanium_single_cable*16 | xp=9
+gregtech:fusion | Tiny Sun | The Mk 1 reactor fuses light elements into heavy ones. Fuse neodymium with hydrogen into molten europium. | gtceu:luv_fusion_reactor | gtceu:europium_ingot*4 ; choice:gregtech:fusion | xp=23 shape=hexagon size=1.5
+gregtech:europium | Eureka Europium | Cast the reactor's molten europium into ingots with a fluid solidifier. Fusion coils and ZPM motors use it. | gtceu:europium_ingot*16 | gtceu:europium_ingot*4 | xp=9
+-- ZPM
+gregtech:naqcoil | Naquadah Coils | Blast End naquadah with HSS-G coils, then build naquadah coils (7200 K). Trinium and naquadah alloy need them. | gtceu:naquadah_coil_block*16 | gtceu:naquadah_ingot*8 | xp=9
+gregtech:pbi | Super Plastic | Polybenzimidazole is the plastic of fusion casings and of the ZPM and UV hulls. Its long chemical chain is best run in large chemical reactors. | gtceu:polybenzimidazole_plate*16 | gtceu:polybenzimidazole_plate*4 | xp=9
+gregtech:naqalloy | Alloy of Legends | Naquadah alloy needs 7200 K, 2 IV energy hatches, and liquid helium in the freezer. It is the ZPM bottleneck. | gtceu:naquadah_alloy_ingot*16 | gtceu:naquadah_ingot*8 | xp=9
+gregtech:zpmhull | ZPM Tier | The Mk 2 reactor and UV parts need research data orbs, so build the research station next. ZPM voltage is 131072 EU/t. | gtceu:zpm_machine_hull | gtceu:vanadium_gallium_single_cable*16 ; choice:gregtech:zpm | xp=23 shape=gear size=1.5
+gregtech:zpmcircuit | ZPM Circuits | The Mk 1 reactor controller needs the quantum processor mainframe. Keep your cleanroom circuit line fed with SMD parts. | gtceu:quantum_processor_mainframe*2 | gtceu:ram_chip*32 | xp=9
+-- Research
+gregtech:research | Research Station | It scans onto data orbs and needs computation to run. Its controller comes from the assembly line. | gtceu:research_station ; gtceu:data_bank ; gtceu:data_orb | gtceu:data_stick*8 | xp=9 shape=hexagon size=1.5
+gregtech:hpca | Number Cruncher | The HPCA supplies computation: add computation and cooling parts, then link it to the research station with optical pipe. | gtceu:high_performance_computation_array ; gtceu:hpca_computation_component*2 ; gtceu:hpca_heat_sink_component*2 | gtceu:hpca_empty_component*2 | xp=9
+gregtech:fusioncoil | Fusion Coils | Europium plates and superconductors make the fusion coil block. The Mk 2 reactor is built around it. | gtceu:fusion_coil | gtceu:europium_ingot*4 | xp=9
+gregtech:mk2 | Bigger Sun | Each ZPM energy hatch adds 20M EU, and darmstadtium needs 200M EU to start, so install at least 10. | gtceu:zpm_fusion_reactor ; gtceu:zpm_energy_input_hatch*10 | gtceu:vanadium_gallium_single_cable*32 ; choice:gregtech:zpm | xp=22 shape=hexagon size=1.5
+gregtech:darmstadtium | Say Darmstadtium | Fuse arsenic with ruthenium in the Mk 2 reactor, then cast the molten metal into ingots. This is the UV bottleneck, and a spelling test. | gtceu:darmstadtium_ingot*8 | gtceu:arsenic_dust*8 | xp=9
+-- UV
+gregtech:uvcircuit | Crystal Clear | The crystal processor mainframe is an assembly line recipe researched on a data orb. | gtceu:crystal_processor_mainframe | gtceu:data_orb | xp=9
+gregtech:uvcable | UV Cable | Yttrium barium cuprate carries UV power and goes into the UV hull. | gtceu:yttrium_barium_cuprate_single_cable*8 | gtceu:polybenzimidazole_plate*8 | xp=9
+gregtech:uvhull | Ultimate Voltage | This is the last tier of this pack, at 524288 EU/t. You beat GregTech (mostly). | gtceu:uv_machine_hull | gtceu:yttrium_barium_cuprate_single_cable*32 ; choice:gregtech:uv | xp=25 shape=gear size=1.5
+gregtech:mk3 | Victory Lap | The largest reactor is fed only by UV hatches. Its controller needs UHV circuits. | gtceu:uv_fusion_reactor | gtceu:neutronium_ingot*4 ; choice:gregtech:uv | xp=25 shape=hexagon size=1.5 optional

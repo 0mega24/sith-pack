@@ -1,0 +1,616 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "xi_3"
+	group: "14C4B9E0FFA3F1BD"
+	icon: {
+		Count: 1b
+		id: "ars_nouveau:ritual_brazier"
+	}
+	id: "132813A486861A78"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/xi_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "089C57B5C029F6A8"
+			title: "Light the Brazier"
+			x: 1.194d
+			y: 4.75d
+			description: [
+				"Use a ritual tablet on the Ritual Brazier, then right-click it with an empty hand to start. Many rituals need Source nearby."
+			]
+			rewards: [
+				{
+					id: "1892882D83C1BC30"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "62E73085720BE818"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_wilden_summon"
+					}
+				}
+				{
+					id: "751CC552CA657CD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "278D47AC67F7457B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E533B69E024615A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_brazier"
+					}
+				}
+			]
+		}
+		{
+			id: "7980ABBF5F6F020E"
+			title: "Leap of Faith"
+			x: 2.881d
+			y: 4.75d
+			description: [
+				"Players near the lit brazier get a short creative flight when they jump, as long as it has Source. Do not wander off mid-air."
+			]
+			dependencies: [
+				"089C57B5C029F6A8"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "32EE4D5FAE67F098"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "07061EBDA84A9841"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem_block"
+					}
+					count: 4
+				}
+				{
+					id: "17B070EA2CD016DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "16906BF821F40434"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F38D1E47340F5BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_flight"
+					}
+				}
+			]
+		}
+		{
+			id: "705E06241A08117A"
+			title: "Wilden Safari"
+			x: 5.663d
+			y: 4.75d
+			description: [
+				"Wilden roam at night near their dens in forests, and their drops make foci and essences. They also bite."
+			]
+			rewards: [
+				{
+					id: "7A5E5E6928AFE20E"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "2FBA57A6A3AAA300"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem_block"
+					}
+					count: 4
+				}
+				{
+					id: "3E071D5B5A5746F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "235D23E19A628D25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "00F4407BB8DEF2A8"
+					type: "kill"
+					entity: "ars_nouveau:wilden_hunter"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"ars_nouveau:wilden_hunter"}
+					}
+				}
+				{
+					id: "3B6CE864E584D39B"
+					type: "kill"
+					entity: "ars_nouveau:wilden_stalker"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"ars_nouveau:wilden_stalker"}
+					}
+				}
+			]
+		}
+		{
+			id: "377DA071B189444F"
+			title: "Chimera Time"
+			x: 7.338d
+			y: 4.75d
+			description: [
+				"Toss a Wilden Spike, Horn and Wing on the Summon Wilden ritual before you start it. The Chimera resists cold, so bring tier 2 spells and mobility."
+			]
+			dependencies: [
+				"705E06241A08117A"
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "344FB9F13AB856AF"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "54F62F8FADCA180A"
+					type: "choice"
+					table_id: 4271980980948213048L
+				}
+				{
+					id: "7456468692335AFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "0CDDB31726D64CA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "5AC291FE9523F4F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "73C192C4C35B3FF7"
+					type: "kill"
+					entity: "ars_nouveau:wilden_boss"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"ars_nouveau:wilden_boss"}
+					}
+				}
+			]
+		}
+		{
+			id: "345B29547F14E600"
+			title: "Top Shelf Magic"
+			x: 9.012d
+			y: 4.75d
+			description: [
+				"The Archmage Spell Book unlocks tier 3 glyphs. It needs a Wilden Tribute, a Nether Star and a Totem of Undying."
+			]
+			dependencies: [
+				"377DA071B189444F"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "236A61B83384F590"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "6E61D4E9A211CB20"
+					type: "choice"
+					table_id: 6211938797186655382L
+				}
+				{
+					id: "5F3ABF39FD72C9BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 15
+				}
+				{
+					id: "4687E12F6A0E8AD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "20ECA2905F76206C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "186A954FE90EB1E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:archmage_spell_book"
+					}
+				}
+			]
+		}
+		{
+			id: "550451D30FBE3728"
+			title: "Spell Sentry"
+			x: 11.794d
+			y: 4.75d
+			description: [
+				"The Spell Turret casts an inscribed spell on a redstone signal, which automates farms and mining. Mind where it points."
+			]
+			rewards: [
+				{
+					id: "7497DB96F5B727D9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "30A967620E12181B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:blank_parchment"
+					}
+					count: 4
+				}
+				{
+					id: "49DDFB0EA8DA0205"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6D9398BD90FECB39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:basic_spell_turret"
+					}
+				}
+			]
+		}
+		{
+			id: "66BFB0623229CA4A"
+			title: "Bank Shot"
+			x: 13.481d
+			y: 4.75d
+			description: [
+				"The Spell Prism redirects a spell projectile, and Ars Elemental adds lenses for the Advanced Prism."
+			]
+			dependencies: [
+				"550451D30FBE3728"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "16270316548863AB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6ED6BC536BAD4337"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz_block"
+					}
+					count: 4
+				}
+				{
+					id: "77173D162DC2B2C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6FD243F01616234A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:spell_prism"
+					}
+				}
+			]
+		}
+		{
+			id: "556915A1E14636BC"
+			title: "Pick a Side"
+			x: 16.296d
+			y: 4.75d
+			description: [
+				"The Lesser Focus from Ars Elemental boosts one element and weakens the others. Fire is shown, but any school works."
+			]
+			rewards: [
+				{
+					id: "02E097C05D039776"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "336D5DD612527175"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:fire_essence"
+					}
+					count: 3
+				}
+				{
+					id: "787D18947A11A34E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "268AA613433CF9F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "53DDD7E7DF152ED6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:lesser_fire_focus"
+					}
+				}
+			]
+		}
+		{
+			id: "4F609494FB757C0F"
+			title: "Master Class"
+			x: 18.038d
+			y: 4.75d
+			description: [
+				"The Mark of Mastery needs a Wilden Tribute and all essences, Anima included."
+			]
+			dependencies: [
+				"556915A1E14636BC"
+			]
+			rewards: [
+				{
+					id: "3F2B14F07D2755DD"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "60834D24E0FD906E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:anima_essence"
+					}
+				}
+				{
+					id: "1AF34B968C6DDF5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "7620094CCC73ADE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2D5D7CA55948BD2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5DA87DAADCF6F8B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:anima_essence"
+					}
+				}
+				{
+					id: "3F9E2C9DB2E48349"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:mark_of_mastery"
+					}
+				}
+			]
+		}
+		{
+			id: "47A44723B303CAD2"
+			title: "Playing With Fire"
+			x: 19.779d
+			y: 4.75d
+			description: [
+				"The major Focus of Fire has no drawback, adds new fire effects and gives Spell Damage II while you burn. Standing in lava is still a choice."
+			]
+			dependencies: [
+				"4F609494FB757C0F"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6CFF25A7E29A38BC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "0C6C7490AD5708ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem_block"
+					}
+					count: 8
+				}
+				{
+					id: "29C76F7BF3D42150"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "120BD3B48A625562"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6692D5CF56DD9002"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3885724C37F3836B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:fire_focus"
+					}
+				}
+			]
+		}
+	]
+	title: "Rituals and the Chimera"
+}

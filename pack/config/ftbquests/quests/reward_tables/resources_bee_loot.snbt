@@ -1,11 +1,28 @@
 {
 	id: "14AF48A2264BECE9"
 	loot_size: 1
-	order_index: 17
+	order_index: 53
 	rewards: [
-		{ item: "productivebees:upgrade_productivity" }
-		{ count: 2, item: "productivebees:upgrade_time" }
-		{ count: 16, item: "productivebees:honey_treat" }
+		{
+			item: {
+				Count: 1b
+				id: "productivebees:upgrade_productivity"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "productivebees:upgrade_time"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "productivebees:honey_treat"
+			}
+			count: 16
+		}
 	]
 	title: "Bee Loot"
 }

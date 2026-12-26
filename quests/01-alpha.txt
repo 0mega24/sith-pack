@@ -1,0 +1,155 @@
+# Alpha | First Steps | kubejs:first_torch | #e0a94a
+
+== Hands, Feet and Screens | minecraft:leather_boots | Never played before? Start here. Nothing bites
+-- Walk around
+walk | One Foot in Front | W walks forward. A, S and D go left, back and right. Move the mouse to look. Now go for a walk of 100 blocks. | stat:minecraft:walk_one_cm*10000|minecraft:leather_boots | minecraft:bread*4
+jump | Up You Go | Space jumps. You can jump one block high, and that is enough for every hill. | stat:minecraft:jump*10|minecraft:rabbit_foot | minecraft:apple*3
+sprint | In a Hurry | Hold Left Ctrl while you walk. Running makes you hungry sooner, so don't run everywhere. | stat:minecraft:sprint_one_cm*10000|minecraft:sugar | minecraft:bread*4
+sneak | On Tiptoe | Hold Left Shift. While you do, you can't fall off an edge. Try it on a roof. | stat:minecraft:crouch_one_cm*1000|minecraft:feather | minecraft:feather*4
+swim | Splash | Hold Space to stay up. Run in deep water to swim fast. Watch the bubbles: when they are gone, you lose hearts. | stat:minecraft:swim_one_cm*1500|minecraft:tropical_fish | minecraft:cooked_cod*4 | optional
+-- Use your hands
+dig | Break Something | Hold the left button on a block until it breaks. Dirt is a good first victim. | minecraft:dirt*8 | minecraft:oak_sapling*2
+place | Put It Back | Right-click to place the block in your hand. This is how every house in this game was built. | check | minecraft:oak_planks*16 | icon=minecraft:oak_planks
+hotbar | Nine Pockets | The bar at the bottom holds nine things. Pick one with 1 to 9, or with the mouse wheel. | check | minecraft:torch*8 | icon=minecraft:item_frame
+drop | Drop It | Q drops one of what you hold. Walk over it to take it back. | stat:minecraft:drop*3|minecraft:dropper | minecraft:cookie*4
+offhand | The Other Hand | F puts an item in your left hand. A torch or a shield lives there very well. | check | minecraft:torch*8 | icon=minecraft:torch
+eat | Eat Something | Hold right-click with food in your hand. The drumsticks above the bar show how full you are. | check | minecraft:cooked_chicken*4 | icon=minecraft:cooked_chicken
+-- Read the screens
+inventory | Your Bag | E opens your inventory. Shift+click sends a stack where it belongs. | check | minecraft:apple*3 | icon=minecraft:bundle
+search | What Is This? | Point at an item: R shows how to make it, U shows what it is good for. Type a name in the box at the bottom to find anything. | check | minecraft:book*2 | icon=minecraft:knowledge_book
+explain | Who Wants This? | Hold H on an item. It tells you which quest is looking for it. | check | minecraft:paper*4 | icon=minecraft:name_tag
+map | Where Am I? | J opens the map. It fills in as you walk. | check | minecraft:map | icon=minecraft:filled_map
+reward | Presents | A finished quest shimmers. Click it, then click each reward to take it. Coins are for the shop, in chapter Omega. | check | kubejs:bronze_coin*5 | icon=kubejs:gold_coin
+book | This Book | Letters go from Alpha to Omega, easy to absurd. Inside a frame, follow the line. A frame with no lines goes in any order. | check | akashictome:tome | shape=gear size=1.5 icon=akashictome:tome xp=2
+-~ Good to know
+zoom | Look Closer | Hold C to zoom in. | check | minecraft:carrot*4 | icon=minecraft:spyglass
+camera | Say Cheese | F2 takes a picture. F1 hides everything but the world. F5 shows your own face. | check | minecraft:painting | icon=minecraft:painting
+chat | Say Hello | T opens the chat. Everyone on the server can read it, also the person who is lost. | check | minecraft:oak_sign*2 | icon=minecraft:oak_sign
+pause | A Short Break | Esc opens the menu, but the world on a server does not wait. Stand somewhere safe first. | check | minecraft:campfire | icon=minecraft:clock
+keys | Not Like That | Every key can change: Esc, Options, Controls, Key Binds. Use the search box there, the list is very long. | check | minecraft:lever | icon=minecraft:lever
+five | High Five | Look at a friend and crouch. When they hold up a hand, click them with an empty hand. | check | minecraft:cake | icon=minecraft:cake
+stuck | Truly Stuck | Type /spawn and you are back at the start. Nobody has to know. | check | minecraft:ladder*16 | icon=minecraft:ladder
+
+== First Night | minecraft:white_bed | A pickaxe, a door and a bed before the sun goes down
+-- The first day
+tree | Punch a Tree | Hold left-click on a trunk until it breaks. Your fist is a fine axe today. | minecraft:oak_log*4 | minecraft:apple*3
+planks | Planks | Open your bag with E. Put a log in the small grid and take four planks out. Any wood works. | minecraft:oak_planks*8 | minecraft:stick*4
+start:table | A Bigger Grid | Four planks in a square make a crafting table. Place it and right-click it. Now you have nine slots. | minecraft:crafting_table | minecraft:bread*8 | shape=gear size=1.5
+wpick | First Pickaxe | Three planks across the top, two sticks below. Stone gives you nothing without one. | minecraft:wooden_pickaxe | minecraft:bread*2
+cobble | Stone | Dig into the nearest grey hill. Never dig straight down. | minecraft:cobblestone*16 | minecraft:torch*4
+start:stone | A Better Pickaxe | The same shape in stone. It is faster, and it can mine iron. | minecraft:stone_pickaxe | minecraft:torch*32
+coal | Coal | Black dots in stone. It burns, and it makes light. | minecraft:coal*8 | minecraft:coal*4
+torch | Let There Be Light | Coal on a stick makes four torches. Monsters do not appear where there is light. | minecraft:torch*16 | minecraft:torch*16
+first_torch | The First Torch | Three torches, a glass bottle and a plank. Keep this one. It will help with something very silly, many hours from now. | kubejs:first_torch | kubejs:silver_coin | shape=hexagon size=1.5 xp=3
+-- A house
+door | A Door | Four walls, a roof and a door are a house. Zombies knock, but they stay outside. | minecraft:oak_door | minecraft:oak_planks*16
+wool | Three Wool | Find white sheep. Shears are kinder than a sword, but we have no iron yet. | minecraft:white_wool*3 | minecraft:white_wool*2
+bed | A Bed | Three wool above three planks. Any color, as long as all three match. | minecraft:white_bed | minecraft:red_carpet*4
+sleep | Skip the Night | Right-click the bed after sunset. Only one of you has to sleep. You also wake up here if you die. | stat:minecraft:sleep_in_bed|minecraft:clock | minecraft:bread*4 | shape=gear size=1.5 xp=2
+-- Put things away
+chest | A Chest | Eight planks in a ring. Put the good things in it before you go out. | minecraft:chest | minecraft:oak_planks*8
+barrel | A Barrel | It holds as much as a chest, and it opens under a low roof. | minecraft:barrel | minecraft:oak_slab*8
+sign | Label It | Write on a sign what is inside. Future you says thanks. | minecraft:oak_sign | minecraft:glow_ink_sac*2
+-- Tools
+shovel | A Shovel | For dirt, sand and gravel. One stone, two sticks. | minecraft:stone_shovel | minecraft:clay_ball*8
+axe | An Axe | Trees fall much faster. It also hits hard, but slowly. | minecraft:stone_axe | minecraft:oak_log*16
+sword | A Sword | Wait until the small bar under the crosshair is full before each swing. A full swing hurts far more. | minecraft:stone_sword | minecraft:cooked_beef*4
+-- Dinner
+furnace | A Furnace | Eight cobblestone in a ring. Food goes on top, fuel goes below. | minecraft:furnace | minecraft:coal*4
+meat | Dinner, Raw | A cow, a pig, a sheep or a chicken. You can eat it raw, but you will not enjoy it. | minecraft:beef*4 | minecraft:leather*4
+cooked | Dinner, Cooked | One piece of coal cooks eight pieces of meat. | minecraft:cooked_beef*4 | minecraft:baked_potato*8
+charcoal | No Coal? No Problem | Burn a log in the furnace. Charcoal does everything coal does. | minecraft:charcoal*4 | minecraft:oak_log*8
+campfire | A Campfire | It cooks four pieces at once and needs no fuel. Do not stand in it. | minecraft:campfire | minecraft:honeycomb*2
+
+== Staying Alive | minecraft:golden_apple | What hurts, what heals, and why dying is not so bad
+-- Hearts and food
+hearts | Ten Hearts | The red row is your health. Falls, fire, lava, water and teeth all take from it. | check | minecraft:apple*4 | icon=minecraft:poppy
+heal | Eat to Heal | With a nearly full food bar, hearts come back alone. Bread is the easy way to keep it full. | minecraft:bread*8 | minecraft:bone_meal*16 | icon=minecraft:bread
+golden | A Shiny Apple | An apple with eight gold ingots around it. It heals you in the middle of a fight. | minecraft:golden_apple | minecraft:apple*8 | xp=2
+stew | Mushroom Stew | One red mushroom, one brown, one bowl. The cook in the dark forest approves. | minecraft:mushroom_stew | minecraft:bowl*4
+milk | Milk Fixes It | Poison, slowness and most bad things stop when you drink milk. The cow does not mind. | minecraft:milk_bucket | minecraft:wheat*8
+-- If you die
+keep | You Keep Everything | You wake up in your bed with all your things. Really. So go and look in that cave. | check | minecraft:compass | shape=gear size=1.5 icon=minecraft:totem_of_undying
+start:grave | Not Dead Yet | At zero hearts you lie down first. A friend can hold right-click on you to help you up. | check | minecraft:compass | icon=minecraft:player_head
+back | Go Back There | Type /back and you stand where you died. Check that the thing that did it has left. | check | minecraft:torch*16 | icon=minecraft:recovery_compass
+-- Dress for it
+leather | Leather First | A chestplate from eight leather. Half an hour of cows, and you take less from every hit. | minecraft:leather_chestplate | minecraft:leather*8
+start:shield | A Door You Carry | Six planks and one iron. Hold right-click: arrows bounce off, and so do most creeper blasts. | minecraft:shield | minecraft:arrow*32 | xp=2
+bow | From Over Here | Hold right-click to pull, let go to shoot. Creepers can't blow up what they can't reach. | minecraft:bow | minecraft:arrow*32
+arrows | More Arrows | Flint, stick, feather. Four at a time. | minecraft:arrow*32 | minecraft:feather*8
+-~ Who comes out at night
+zombie | Zombie | Slow, loud, burns in the morning. Hit it, step back, hit it again. | kill:minecraft:zombie*5 | minecraft:iron_ingot*2
+skeleton | Skeleton | It shoots from far away. Hold up the shield and walk at it. | kill:minecraft:skeleton*5 | minecraft:bone_meal*8
+spider | Spider | It climbs walls and jumps. By day it leaves you alone, if you leave it alone. | kill:minecraft:spider*5 | minecraft:string*8
+creeper | Creeper | Green, quiet, explodes. When it hisses, run. When it stops, hit it once and run again. | kill:minecraft:creeper*3 | minecraft:gunpowder*8
+enderman | Enderman | Tall and black. Do not look at its face. If you did, stand in water. | kill:minecraft:enderman | minecraft:ender_pearl*2 | xp=2
+drowned | Drowned | A zombie that learned to swim. Some of them throw a trident. | kill:minecraft:drowned*3 | minecraft:cooked_cod*8
+slime | Slime | Swamps, at night. A large one becomes small ones. They are almost friendly. | kill:minecraft:slime*5 | minecraft:slime_ball*8
+witch | Witch | It throws potions and drinks its own. Use the bow, or be very quick. | kill:minecraft:witch | minecraft:glowstone_dust*8 | xp=2
+-- A safe place
+light | Light Every Corner | One torch for each eight steps is enough. Look behind the stairs too. | minecraft:torch*64 | minecraft:lantern*4
+lantern | Lanterns | A torch in a cage of iron nuggets. Brighter, and it can hang. | minecraft:lantern*4 | minecraft:chain*8
+start:torch | Nobody Spawns Here | A Mega Torch stops monsters in a very large area around it. Put one in the middle of your home. | torchmaster:megatorch | minecraft:torch*64 | xp=3 shape=hexagon
+golem | A Big Friend | Four iron blocks in a T and a carved pumpkin on top. It throws monsters into the air. | check | minecraft:poppy*4 | icon=minecraft:carved_pumpkin xp=2 optional
+
+== Iron and Beyond | minecraft:iron_pickaxe | Three iron changes everything
+-- Find it
+cave | Go Below | Iron has orange dots. Look in caves, or dig a stair down to height 16. Leave torches on one side, so you find the way back. | minecraft:raw_iron*8 | minecraft:torch*16
+start:iron | Iron Ingots | Raw iron and coal in a furnace. Almost everything in this pack starts with this metal. | minecraft:iron_ingot*8 | minecraft:coal*32 | xp=2 shape=gear size=1.5
+ipick | Iron Pickaxe | It mines gold, redstone, lapis and diamonds. Stone can't. | minecraft:iron_pickaxe | minecraft:iron_ingot*3 | xp=2
+gold | Gold | Soft, shiny, bad for tools. Good for apples, clocks and piglins. | minecraft:gold_ingot*4 | minecraft:gold_ingot*2
+redstone | Red Dust | Deep down, red dots that glow when you step on them. It moves doors, pistons and half of this book. | minecraft:redstone*16 | minecraft:redstone*8
+lapis | Blue Stones | The enchanting table eats these. Keep a stack. | minecraft:lapis_lazuli*8 | minecraft:lapis_lazuli*8
+start:diamond | Ooh, Shiny | Very deep, near height -58. Never dig the block under your feet down there: that light is lava. | minecraft:diamond*3 | minecraft:iron_ingot*16 | xp=3 shape=hexagon size=1.5
+-- Useful iron
+start:bucket | Bucket of Water | It breaks your fall, puts out fire and turns lava into stone. Never leave home without it. | minecraft:water_bucket | minecraft:iron_ingot*6 | xp=2
+shears | Shears | Two iron. Wool from sheep, leaves from trees, and nobody gets hurt. | minecraft:shears | minecraft:white_wool*8
+steel | Flint and Steel | Makes fire where you point. Fire does not spread here, so your house is safe from you. | minecraft:flint_and_steel | minecraft:coal*8
+hopper | A Hopper | It carries items from the chest above into the box below. The first machine you own. | minecraft:hopper | minecraft:chest*2 | xp=2
+anvil | An Anvil | Repairs, names and joins. Also hurts, if it lands on you. | minecraft:anvil | minecraft:name_tag | xp=3
+-- A full suit
+helmet | Helmet | Five iron. | minecraft:iron_helmet | minecraft:iron_ingot*4
+start:armor | Chestplate | Eight iron. If you make only one piece, make this one. | minecraft:iron_chestplate | minecraft:iron_leggings | xp=3
+boots | Boots | Four iron. Now a zombie takes half of what it took before. | minecraft:iron_boots | minecraft:hay_block*2
+isword | Iron Sword | Two iron, one stick. | minecraft:iron_sword | minecraft:cooked_beef*8
+-~ While you are down there
+copper | Copper | Orange and green. Early machines want a lot of it. | minecraft:copper_ingot*16 | minecraft:copper_ingot*8
+ore | Strange Ores | Most colors you do not know belong to a machine. Take a few of each. Delta tells you which one is which. | check | minecraft:chest | icon=mekanism:raw_osmium
+amethyst | Purple Room | A round cave full of crystals. Break the clusters and leave the blocks that grow them. | minecraft:amethyst_shard*8 | minecraft:spyglass | optional
+obsidian | Black Glass | Water on still lava. You need a diamond pickaxe, and patience. | minecraft:obsidian*4 | minecraft:obsidian*2
+-- A faster furnace
+glass | Windows | Sand in the furnace. A house with a window is a home. | minecraft:glass*16 | minecraft:glass_pane*16
+smoker | Smoker | Cooks food twice as fast. | minecraft:smoker | minecraft:beef*8
+blast | Blast Furnace | Melts ore twice as fast. | minecraft:blast_furnace | minecraft:coal*16 | xp=2
+ironfurnace | Iron Furnace | Put an iron ring around a normal furnace. It gets better with every metal. | ironfurnaces:iron_furnace | minecraft:coal_block*2 | xp=2
+
+== Finding Your Way | naturescompass:naturescompass | Go far. Come back. Tell someone about it
+-- Never lost
+coords | Three Numbers | The numbers under the small map are where you are. Write down home: a book, a sign, your arm. | check | minecraft:book | icon=minecraft:compass
+pin | Drop a Pin | Open the map with J and double-click a place to save it. Give it a good name. | check | minecraft:item_frame*4 | icon=minecraft:filled_map
+home | Home, Sweet Home | Type /sethome in your house. From then on /home brings you there. You may have ten of them. | check | minecraft:red_bed | shape=gear size=1.5 icon=minecraft:red_bed xp=2
+start:waystone | Waystone | Two of them, and you can step from one to the other. Villages often have one: click it once and it is on your list. | waystones:waystone | waystones:warp_stone | xp=3
+return | Return Scroll | A cheap way home, for when the bag is full and the night is close. | waystones:return_scroll | waystones:return_scroll*3
+friend | Friend Compass | It points at your friend, or at your bed when nobody is around. | sithcompanion:friend_compass | minecraft:cookie*8 | xp=2
+-- Get there
+boat | A Boat | Five planks. The fastest thing you can build on day one. | minecraft:oak_boat | minecraft:lily_pad*4
+spyglass | Look First | Two copper and an amethyst shard. Look at the hill before you climb it. | minecraft:spyglass | minecraft:carrot*8
+saddle | A Horse | Sit on it until it stops saying no. Then you need a saddle, from a chest or a fisher. | minecraft:saddle | minecraft:golden_carrot*4 | xp=2 optional
+sleepbag | A Sleeping Bag | Sleep anywhere and keep your bed at home as the place you wake up. | sleeping_bags:red_sleeping_bag | minecraft:cooked_beef*8
+start:compass | Nature's Compass | Pick a biome from the list and follow the needle. | naturescompass:naturescompass | explorerscompass:explorerscompass | xp=2
+-- How this book works
+coins | Coins | Bronze, silver, gold: nine of one make one of the next. Harder quests pay more. | kubejs:silver_coin | kubejs:bronze_coin*3
+shop | The Coin Shop | Chapter Omega has a shop. Steak, torches, diamonds, a second life. | check | kubejs:silver_coin | icon=kubejs:gold_coin
+mailbox | A Mailbox | Put items in and it gives them to every quest that wants them. Your rewards come by mail. | sithcompanion:quest_mailbox | kubejs:silver_coin*2 | xp=3 shape=hexagon size=1.5
+together | Better Together | Open the team screen from your inventory and invite a friend. Quests then count for both of you. | check | minecraft:cake | icon=minecraft:cake
+-~ Things to see once
+village | Say Hello to a Village | They trade, they hum, they sleep early. Do not hit the big iron one. | structure:#minecraft:village|minecraft:bell | minecraft:emerald*4 | xp=2
+beach | The Beach | Sand between your toes. Dig where the shipwreck map says. | biome:#minecraft:is_beach|minecraft:sand | minecraft:turtle_egg
+mountain | A High Place | Climb something tall and look back at your house. | biome:#minecraft:is_mountain|minecraft:snow_block | minecraft:goat_horn
+jungle | The Jungle | Parrots, melons and a cat that takes its time to trust you. | biome:#minecraft:is_jungle|minecraft:cocoa_beans | minecraft:cookie*16
+pet | A Friend for Life | Bones for a wolf, fish for a cat. Pat it once, and it can never really die. | adv:minecraft:husbandry/tame_an_animal|minecraft:bone | minecraft:cod*8 | xp=2
+fish | Gone Fishing | A line in the water and nothing on your mind. Sometimes it brings up a book. | stat:minecraft:fish_caught*5|minecraft:fishing_rod | minecraft:fishing_rod
+-~ Keep the memories
+scrapbook | Scrapbook | It writes down your first times by itself. Turn the pages now and then. | sithcompanion:scrapbook | minecraft:painting*2 | xp=2
+critic | House Critic | Hold the card in a room and it gives you a score. It is never happy. | sithcompanion:house_critic | minecraft:flower_pot*2
+album | A Place of Your Own | You know enough. Close the book and build something ugly. It gets better. | check | minecraft:bricks*64 ; minecraft:glass*32 | shape=heart size=1.5 icon=minecraft:bricks xp=5

@@ -1,0 +1,1179 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "sigma_3"
+	group: "6311BA3D88BEFA01"
+	icon: {
+		Count: 1b
+		id: "appbot:fluix_mana_pool"
+	}
+	id: "08E85E0472BFB277"
+	images: [
+		{
+			x: 10.5d
+			y: 4.55d
+			width: 24.5d
+			height: 10.617d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/sigma_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3ECC65C766AC096E"
+			title: "Liquid Assets"
+			x: 1.265d
+			y: 4.75d
+			description: [
+				"Fluid cells work like item cells and go in the same drive. Add-ons follow the same idea for other resources."
+			]
+			rewards: [
+				{
+					id: "13E6964D0672AEBC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "139B827D75D8DE95"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluid_cell_housing"
+					}
+				}
+				{
+					id: "5ABD876CD143ABA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1929E7F6FA3815E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluid_storage_cell_4k"
+					}
+				}
+			]
+		}
+		{
+			id: "5BBCB7DA59F724A8"
+			title: "Bottled Lightning"
+			x: 3.096d
+			y: 4.75d
+			description: [
+				"Make insulating resin and redstone crystal, then an FE cell to store FE in drives."
+			]
+			rewards: [
+				{
+					id: "2D42A935C418D645"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "50337E84A82B032E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:insulating_resin"
+					}
+					count: 4
+				}
+				{
+					id: "4E2B685CD6CC2A76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4620B0B9925B8FE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:charged_redstone"
+					}
+					count: 4L
+				}
+				{
+					id: "42F1E545F6C5ED25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:fe_1k_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "7EE335EE5BB4E8D0"
+			title: "Grid Network"
+			x: 4.927d
+			y: 4.75d
+			description: [
+				"The Flux Accessor moves the FE of your cells into the machines next to it, so the network becomes your power grid. An Induction Card gives AE devices the same power link."
+			]
+			rewards: [
+				{
+					id: "36320763FDBE8236"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "73F816517CD1A37A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:fe_4k_cell"
+					}
+				}
+				{
+					id: "3678BE2E9BD153AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3DF270AA1801CC59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05A4E8EB70BD6632"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:flux_accessor"
+					}
+				}
+				{
+					id: "6683BEE7D655BDFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:induction_card"
+					}
+				}
+			]
+		}
+		{
+			id: "739F113FF31E7384"
+			title: "Two for One"
+			x: 1.265d
+			y: 6.35d
+			description: [
+				"Expanded AE dual cells hold items and fluids in one disk."
+			]
+			rewards: [
+				{
+					id: "773BE246D68286CE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "44100AE0802AE863"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:cell_component_4k"
+					}
+				}
+				{
+					id: "1E983CF4B57C1BB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2E58B1A39345AF6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expandedae:dual_storage_cell_4k"
+					}
+				}
+			]
+		}
+		{
+			id: "27BD2B01A0F37449"
+			title: "Gas Storage"
+			x: 3.096d
+			y: 6.35d
+			description: [
+				"Applied Mekanistics keeps Mekanism gases and other chemicals in cells. The housing needs osmium."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "400C4F97913D215A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "35D2D3E1C4FB0F78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_osmium"
+					}
+					count: 8
+				}
+				{
+					id: "20F096455C40DB23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7813C008CCA8FCFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appmek:chemical_storage_cell_4k"
+					}
+				}
+			]
+		}
+		{
+			id: "743F71EE91E2864C"
+			title: "Mana Drive"
+			x: 4.927d
+			y: 6.35d
+			description: [
+				"Applied Botanics keeps mana in cells, and a Fluix Mana Pool connects it to Botania. The cell housing needs Gaia Spirit, so the Gaia Guardian comes first."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "1F781DC5D5DA550D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1CAF950C2BF308FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "24BA9FEC9F328FAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "646730DDF4780E32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4C9F447652BF86ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appbot:fluix_mana_pool"
+					}
+				}
+				{
+					id: "2D90D429B11872BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appbot:mana_storage_cell_4k"
+					}
+				}
+			]
+		}
+		{
+			id: "40DF5B116542CEC6"
+			title: "Source Code"
+			x: 1.265d
+			y: 7.95d
+			description: [
+				"Ars Energistique keeps Source in cells and in the ME Source Jar. Craft the jar and the cell housing with the Enchanting Apparatus."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "5C5D7743B66B9CDA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5CDE26F736D86B62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8
+				}
+				{
+					id: "194810B9EE47ED7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7E44D07FEB5828B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5AAC528B45E6DD03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "arseng:me_source_jar"
+					}
+				}
+				{
+					id: "2C285533B9ED2B9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "arseng:source_storage_cell_4k"
+					}
+				}
+			]
+		}
+		{
+			id: "1D426F7A5FD1830A"
+			title: "Go Wireless"
+			x: 8.056d
+			y: 4.75d
+			description: [
+				"Put a wireless terminal in the Wireless Access Point to pair them. You must stay in range of an access point."
+			]
+			rewards: [
+				{
+					id: "09764DD45C3770A3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1D6718C997BEE030"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:wireless_booster"
+					}
+					count: 2
+				}
+				{
+					id: "3D52C18BD4B1C19D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "733A3EB594072F87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:wireless_access_point"
+					}
+				}
+				{
+					id: "1CA50039EF46F408"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:wireless_crafting_terminal"
+					}
+				}
+			]
+		}
+		{
+			id: "69297E22FD4D4830"
+			title: "One Remote"
+			x: 10.282d
+			y: 4.75d
+			description: [
+				"Craft two wireless terminals together to get one that does both jobs. Add more terminals the same way."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "0933561D384CE8C0"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4C5F9347ED55ED7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:engineering_processor"
+					}
+					count: 4
+				}
+				{
+					id: "10CB0C7E2FF073E5"
+					type: "choice"
+					table_id: 2175726279304068246L
+				}
+				{
+					id: "71381D103CD62E96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "71F6E42B352802AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2E4CAF6F3474975B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2wtlib:wireless_universal_terminal"
+					}
+				}
+			]
+		}
+		{
+			id: "5507C94B15C6EB3C"
+			title: "Infinite Range"
+			x: 8.056d
+			y: 6.35d
+			description: [
+				"Put an Infinity Card in the access point for unlimited range, or a Dimension Card to reach other dimensions. Both drain power all the time."
+			]
+			rewards: [
+				{
+					id: "2C088D4517A80F38"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "1F2B4F6FDB32A4D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:dense_energy_cell"
+					}
+					count: 2
+				}
+				{
+					id: "3F29293FFD24DC82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "785257DDA67E5F5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2E8B8F2516F24806"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1793819CB3DBD249"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "aeinfinitybooster:infinity_card"
+					}
+				}
+				{
+					id: "3ED3275E7D8A43D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "aeinfinitybooster:dimension_card"
+					}
+				}
+			]
+		}
+		{
+			id: "05E413EEEAD7ACE8"
+			title: "Wireless Ammo"
+			x: 10.282d
+			y: 6.35d
+			description: [
+				"The Wireless Ammo Box feeds your guns from the network. Reloading is now a logistics problem."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "5D44DB737401F53F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "22B50DFD845D4F6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:dense_energy_cell"
+					}
+				}
+				{
+					id: "0D61D27D9C23376D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "43E18249AB6D4AC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "76E9465ED3C382BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "applied_ammo_box:ammo_box"
+					}
+				}
+			]
+		}
+		{
+			id: "73E84508E6CD4B75"
+			title: "Card Tricks"
+			x: 8.056d
+			y: 7.95d
+			description: [
+				"A Magnet Card picks up drops into the network. Insert and Export Cards move items between your inventory and the network."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "1289CBD2E88AD0A4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "72E7FD93432E63E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2insertexportcard:export_card"
+					}
+				}
+				{
+					id: "3A65870FE66E7A0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1D91DD27764B63DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2wtlib:magnet_card"
+					}
+				}
+				{
+					id: "0A0E3DD67FF73042"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2insertexportcard:insert_card"
+					}
+				}
+			]
+		}
+		{
+			id: "0E44E51F92D48A69"
+			title: "Watch the Flow"
+			x: 10.282d
+			y: 7.95d
+			description: [
+				"AE Monitor Net shows how fast each item enters and leaves your storage. Finally, proof of who eats all the iron."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "7E3645F57C491DAB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "05A144DBBA8D6A7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae_monitornet:throughput_monitor_configurator"
+					}
+				}
+				{
+					id: "43744DC651184211"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1174FC3A51A214F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae_monitornet:throughput_terminal"
+					}
+				}
+			]
+		}
+		{
+			id: "565D5AFE5108CD7D"
+			title: "Tunnel Vision"
+			x: 14.101d
+			y: 4.75d
+			description: [
+				"A P2P tunnel links two block faces. Link them with a Memory Card, then right-click with a hopper for items, a bucket for fluids or a cable for ME."
+			]
+			rewards: [
+				{
+					id: "00AE2268F167EB3C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "69C35A1D373F47AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:me_p2p_tunnel"
+					}
+					count: 2
+				}
+				{
+					id: "381B34D4BDDE4BA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0481C5BD7677237E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:me_p2p_tunnel"
+					}
+					count: 2L
+				}
+				{
+					id: "6F170F2F5D30D23C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:memory_card"
+					}
+				}
+			]
+		}
+		{
+			id: "296416C1CE90E6CF"
+			title: "Tunnel Management"
+			x: 14.101d
+			y: 6.35d
+			description: [
+				"The Better P2P card shows all tunnels in one screen and binds them there. The other Advanced Memory Card binds many devices at once."
+			]
+			dependencies: [
+				"565D5AFE5108CD7D"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0087FA407689CC60"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "76B7F7FA0342FCC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:me_p2p_tunnel"
+					}
+					count: 4
+				}
+				{
+					id: "477529560B1A2306"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "712B182DE2A5107D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "betterp2p:advanced_memory_card"
+					}
+				}
+				{
+					id: "0E596064DFC868DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advanced_memory_card:advanced_memory_card"
+					}
+				}
+			]
+		}
+		{
+			id: "4C5A404B05624499"
+			title: "Sharing Is Caring"
+			x: 14.101d
+			y: 7.95d
+			description: [
+				"Right-click a P2P tunnel with a Pattern Provider to make a Pattern P2P Tunnel, then upgrade it. Multi tunnels take several inputs, so providers can share a wall of machines."
+			]
+			dependencies: [
+				"296416C1CE90E6CF"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "4512EA07BD0E8D32"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0F7F260EE3658261"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:engineering_processor"
+					}
+					count: 4
+				}
+				{
+					id: "0A9E011AAFF0B1C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1BC709CA0EE49472"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6EB5BB6F99D6B273"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mae2:pattern_multi_p2p_tunnel"
+					}
+				}
+			]
+		}
+		{
+			id: "47A0D616BAF118D6"
+			title: "It's Complicated"
+			x: 17.768d
+			y: 4.75d
+			description: [
+				"Drop a singularity and ender pearl dust, then set off an explosion next to them. You get a linked pair."
+			]
+			rewards: [
+				{
+					id: "4AF26B727E5DEDFC"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "63CD4CCF17A5C240"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 4
+				}
+				{
+					id: "7B8968EEC7D3496E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4186A59E9B63065B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7E477A4C599F10DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:quantum_entangled_singularity"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "081F8EA0FCBCE50A"
+			title: "Quantum Bridge"
+			x: 19.689d
+			y: 4.75d
+			description: [
+				"Build 8 rings around a Link Chamber on each side, one singularity of the pair in each. Both sides must stay chunk loaded, then go visit the Nether."
+			]
+			dependencies: [
+				"47A0D616BAF118D6"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5C4392DE26D6D82E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "39F2467017C2274D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:spatial_anchor"
+					}
+				}
+				{
+					id: "0537574091EE3B47"
+					type: "choice"
+					table_id: 8666484893541874100L
+				}
+				{
+					id: "6A4E443B1999A1E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "198F5F08B94D85FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3A318952ABC268EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "01F64B87ACC18D59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:quantum_ring"
+					}
+					count: 16L
+				}
+				{
+					id: "549C515A44EEB131"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:quantum_link"
+					}
+					count: 2L
+				}
+				{
+					id: "7F56F9DA8F0E905F"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+		}
+		{
+			id: "47431EDBEE64A3A8"
+			title: "Broadcast Tower"
+			x: 19.689d
+			y: 6.35d
+			description: [
+				"One master Wireless Transceiver sends the network to many slaves, even across dimensions. A Channel Card makes a single device a slave."
+			]
+			dependencies: [
+				"081F8EA0FCBCE50A"
+			]
+			rewards: [
+				{
+					id: "40D4B5104A99E9ED"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1B7C6431C1ADDB34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:quantum_ring"
+					}
+					count: 4
+				}
+				{
+					id: "4D93C1E92E92D910"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "1FA0B9AA7689D492"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "798657F46F2BD7E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "54E1ED561C615484"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedae_plus:wireless_transceiver"
+					}
+					count: 2L
+				}
+				{
+					id: "78E81263B840D15E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedae_plus:channel_card"
+					}
+				}
+			]
+		}
+		{
+			id: "122FD68EAD8621F3"
+			title: "Pack the House"
+			x: 17.768d
+			y: 6.35d
+			description: [
+				"Pylons mark a box of blocks, and the IO Port swaps it into a cell. It moves even Flawless budding certus, the ultimate moving service."
+			]
+			dependencies: [
+				"47431EDBEE64A3A8"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0720759553323174"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3CC0B7D4080ED5E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:spatial_cell_component_2"
+					}
+				}
+				{
+					id: "5D6013A2F37C3F70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7DD4886F5062CDFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5F47FE8690639794"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:spatial_io_port"
+					}
+				}
+				{
+					id: "71CA60C643576CCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:spatial_pylon"
+					}
+					count: 8L
+				}
+				{
+					id: "34527C7848E360B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:spatial_storage_cell_2"
+					}
+				}
+			]
+		}
+	]
+	title: "Everything in One Network"
+}

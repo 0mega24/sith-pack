@@ -1,0 +1,128 @@
+# Sigma | Applied Energistics | ae2:controller | #7f8fe0
+
+== First Network | ae2:controller | One screen instead of forty chests
+-- From the sky
+storage:meteorite | Fallen Sky | AE2 starts at a meteorite: look for a crater, or charge a compass into a Meteorite Compass. Mine certus and budding certus, but leave Flawless budding blocks where they are. The sky delivers, but only once. | structure:ae2:meteorite | minecraft:compass | xp=2 shape=gear size=1.5
+storage:presses | Cube Breaker | Break the Mysterious Cube in the middle of a meteorite without Silk Touch. It drops all 4 presses, and the Inscriber needs them. Mystery solved with a pickaxe. | ae2:silicon_press ; ae2:logic_processor_press ; ae2:calculation_processor_press ; ae2:engineering_processor_press | minecraft:iron_ingot*16 | xp=3
+storage:certus | Certus-fied | Mine certus clusters in meteorites. A fully grown cluster drops 4 crystals, an unfinished bud only dust, so patience pays in rocks. | ae2:certus_quartz_crystal*8 | minecraft:copper_ingot*16
+storage:charger | Charge It | Power the Charger from the top or bottom with FE or AE cable. With no power yet, put a Crank on it and right-click: you are the generator now. | ae2:charger | ae2:crank
+storage:charged | Static Cling | Charge certus in a Charger. Next, make Fluix with it. | ae2:charged_certus_quartz_crystal | minecraft:quartz*8 | xp=2
+storage:fluix | Bath Time | Throw charged certus, redstone and nether quartz together into water. Out comes Fluix for cables and machine cores, purple and very pleased with itself. | ae2:fluix_crystal*8 | minecraft:sticky_piston*2 | xp=2
+-- Grow your own
+storage:budding | Grow Your Own | Throw a certus block and charged certus into water to get budding certus. It wears out as it grows; repair it the same way. | ae2:damaged_budding_quartz | ae2:charged_certus_quartz_crystal*4 | xp=3
+storage:growth | Speed Gardening | Place powered accelerators against the budding block; cables connect only to the two ends with the pink marks. Then look at a fully grown cluster and feel like a proud farmer. | ae2:growth_accelerator*2 ; observe:ae2:quartz_cluster | ae2:quartz_glass*8 | xp=3
+storage:growthtiers | Miracle Gro | Higher tiers of accelerator tick the crystals more often and use more power. The crystals did not ask for this. | ae2growthtiers:advanced_growth_accelerator | ae2:engineering_processor*2 | xp=4 optional
+-- Processors
+storage:silicon | Silicon Valley | Smelt certus quartz dust into silicon. Every processor needs it, so consider this your startup. | ae2:silicon*8 | minecraft:redstone*16
+storage:inscriber | Press Gang | The press goes in the top or bottom slot, material in the middle. Pipes fill the slot of the side they touch, so give the Inscriber a certus wrench to turn it. | ae2:inscriber | ae2:certus_quartz_wrench | xp=3
+storage:logic | Pure Logic | Print a gold circuit and a silicon circuit. Then press them with redstone: printed circuit on top, redstone in the middle, silicon below, like a very nerdy sandwich. | ae2:logic_processor*4 | minecraft:gold_ingot*8 | xp=2
+storage:calc | Do the Math | The same steps as the logic processor, with certus quartz and the calculation press. | ae2:calculation_processor*4 | ae2:certus_quartz_crystal*8 | xp=2
+storage:eng | Diamond Engineering | The same steps again, with diamond and the engineering press. With all three you can build a network, and brag about it. | ae2:engineering_processor*4 | minecraft:diamond*4 | xp=2
+-- Turn it on
+storage:controller | Mission Control | The ME Controller takes FE directly and holds a small power buffer. Only one controller structure per network: there can be only one boss. | ae2:controller | ae2:fluix_glass_cable*16 ; choice:storage:network | xp=6 shape=hexagon size=1.5
+storage:power | Plug It In | The Energy Acceptor turns FE into AE, 2 FE for 1 AE. A Vibration Chamber burns fuel, but a real generator is far better. | ae2:energy_acceptor | ae2:vibration_chamber | xp=2
+storage:ecell | Surge Protection | Without storage, one large insert can drain the network and make it reboot. One Energy Cell fixes that, and your blood pressure. | ae2:energy_cell | ae2:calculation_processor*2 | xp=2
+storage:drive | Drive Time | The ME Drive holds up to 10 storage cells. Next, make a cell for it. | ae2:drive | ae2:item_cell_housing | xp=2
+storage:cell | First Cell | Put the cell in the drive. It has bytes and only 63 types, so a junk drawer of different items fills it fast. | ae2:item_storage_cell_1k | ae2:cell_component_4k | xp=2
+storage:term | Window Shopping | The Crafting Terminal lets you see and craft with everything in the network. Middle-click an item you already have to order more of it. | ae2:crafting_terminal | ae2:formation_core*2 | xp=2
+storage:channels | Channel Surfing | Elsewhere in AE2 a cable carries 8 channels and a dense cable 32, but in this pack channels are unlimited, so never count them. Colored cables do not connect to each other; Fluix connects to all. | ae2:fluix_smart_cable*8 ; check | ae2:fluix_covered_dense_cable*4 | xp=2
+-~ More room
+storage:infinity | Endless Water | ExtendedAE Infinity Cells give water or cobblestone with no limit. Great for autocrafting, terrible for the cobble generator's self-esteem. | expatternprovider:infinity_cell | ae2:cell_component_16k | xp=4 optional
+storage:bigcell | Size Matters | Each step needs three of the tier below. Make a 64k cell, and a spare 64k component for the Condenser. | ae2:item_storage_cell_64k ; ae2:cell_component_64k | ae2:condenser | xp=4
+storage:singularity | Matter Muncher | Set a Matter Condenser to singularity mode and put a 64k component in its top slot. It eats 256,000 items for each singularity, so feed it your cobblestone regrets. | ae2:condenser ; ae2:singularity | ae2:singularity*4 | xp=8 shape=gear size=1.5
+
+== Autocrafting | ae2:molecular_assembler | Ask for it, get it
+-- The first request
+storage:encode | Pattern Recognition | Write a recipe onto a Blank Pattern in the Pattern Encoding Terminal. Crafting patterns are for the crafting grid, processing patterns for machines. | ae2:pattern_encoding_terminal | ae2:blank_pattern*16 | xp=3
+storage:provider | Special Delivery | The Pattern Provider pushes a pattern's ingredients into the block next to it. It sends all of them at once or nothing, so the target needs room for the whole recipe. | ae2:pattern_provider | ae2:formation_core*2 | xp=3
+storage:assembler | Robot Hands | Place a Molecular Assembler against a Pattern Provider with crafting patterns and give it network power. The result goes back by itself, which beats clicking. | ae2:molecular_assembler | ae2:crafting_unit ; choice:storage:autocrafting | xp=8 shape=hexagon size=1.5
+storage:cpu | Big Brain | Nothing autocrafts without a Crafting CPU. Build a solid box of crafting blocks with at least one Crafting Storage; each CPU runs one job at a time. | ae2:crafting_unit ; ae2:1k_crafting_storage | ae2:cell_component_4k | xp=4 shape=gear size=1.5
+storage:craftstore | Bigger Jobs | Storage sets how large a job can be, and Co-Processing Units let the CPU push more ingredients at once. Build a second CPU too. | ae2:16k_crafting_storage ; ae2:crafting_accelerator*2 | ae2:crafting_monitor | xp=4
+storage:processing | Return to Sender | For a furnace or any machine, the output must enter the network as an item: use an Import Bus, an Interface, or pipe it back into the provider. A Storage Bus on the output chest does not count. | minecraft:furnace ; check | ae2:blank_pattern*16 | xp=4
+-~ Buses and cards
+storage:iobus | Bus Stop | An Import Bus pulls items into the network, an Export Bus pushes a chosen item out. Put them on a cable against a machine. | ae2:import_bus ; ae2:export_bus | ae2:annihilation_core*2 | xp=2
+storage:storagebus | Adopted Chests | A Storage Bus makes a chest, drawer or tank part of your network storage. Set its priority so items go to the right place. | ae2:storage_bus | minecraft:piston*4 | xp=2
+storage:interface | Stock Broker | The ME Interface keeps a set stock of items or fluids inside itself, so pipes and machines can take them or push into the network. | ae2:interface | ae2:basic_card*2 | xp=3
+storage:cards | Deal Me In | Speed cards make buses and machines faster. Capacity cards give more filter slots. | ae2:speed_card*4 ; ae2:capacity_card | ae2:advanced_card*2 | xp=3
+storage:access | Remote Editing | The Pattern Access Terminal edits the patterns of every provider from one screen. Your legs can retire. | ae2:pattern_access_terminal | ae2:blank_pattern*8 | xp=2 optional
+-~ Always in stock
+storage:autostock | Never Run Out | A Crafting Card in an Export Bus or Interface orders the item by itself when stock runs out. | ae2:crafting_card | ae2:level_emitter*2 | xp=4
+storage:requester | Standing Order | Set an item, an amount and a batch size in the ME Requester, and it keeps that stock. The item needs a crafting pattern. | merequester:requester ; merequester:requester_terminal | ae2:blank_pattern*16 | xp=5
+-~ Faster and wider
+storage:fastcpu | Parallel Parking | ExtendedAE Plus, Expanded AE and Modern AE2 Additions pack many co-processors into one block. | extendedae_plus:4x_crafting_accelerator | ae2:cell_component_16k | xp=5
+storage:patctrl | Herding Providers | The state controller switches blocking mode on every provider at once. A Mirror Pattern Provider copies the patterns of a master provider. | extendedae_plus:network_pattern_controller ; extendedae_plus:mirror_pattern_provider | ae2:pattern_provider*2 | xp=5
+storage:allpattern | Skip the Paperwork | Bind a machine with the Pattern Binder and its recipes appear as virtual patterns, with no encoding. | aeallpattern:pattern_binder ; aeallpattern:all_pattern_generator | ae2:blank_pattern*8 | xp=5 optional
+storage:expp | Roomier Providers | The Extended Pattern Provider has four times the pattern slots of the basic provider, in the same space. | expatternprovider:ex_pattern_provider | ae2:capacity_card*2 | xp=4
+storage:advprov | Pick a Side | Advanced AE providers can send each ingredient to a chosen face of the machine. Mark the pattern in the Advanced Pattern Encoder first. | advanced_ae:adv_pattern_encoder ; advanced_ae:small_adv_pattern_provider | ae2:logic_processor*4 | xp=5
+storage:expand | Seventy-Two Slots | The Expanded AE provider holds 72 patterns. Upgrade items turn old providers into new ones in place. | expandedae:exp_pattern_provider | expandedae:exp_pattern_provider_upgrade | xp=6
+storage:caner | Yes We Can | The ME Caner fills and empties buckets and fluid cells for recipes that need them. | expatternprovider:caner | minecraft:bucket*4 | xp=3
+-- Matrix
+storage:matrix | Matrix Assembled | The Assembler Matrix is a multiblock that replaces rows of assemblers. It needs frame and wall blocks, pattern cores for recipes and craft cores to run them. | expatternprovider:assembler_matrix_frame*8 ; expatternprovider:assembler_matrix_pattern ; expatternprovider:assembler_matrix_crafter | expatternprovider:assembler_matrix_speed | xp=8 shape=gear size=1.5
+storage:supermatrix | Super Matrix | Build a sealed box from 3x3x3 to 9x9x9: super frames on every edge, super walls or matrix glass on the faces, plus cores inside. | extendedae_plus:super_assembler_matrix_frame*8 ; extendedae_plus:assembler_matrix_hybrid_plus | expatternprovider:assembler_matrix_glass*8 | xp=10 optional
+-~ With other mods
+storage:ectable | Supersized Crafting | Extended Crafting tables go up to 9x9 for the biggest recipes. AE2 patterns cannot hold more than 3x3, no matter how nicely you ask. | extendedcrafting:basic_table | extendedcrafting:black_iron_ingot*8 | xp=2
+storage:tacz | Armed Autocrafting | Applied TaCZ adds a pattern encoding terminal for gun smith table recipes. | appliedtacz:tacz_pattern_encoding_terminal | ae2:blank_pattern*8 | xp=4 optional
+
+== Everything in One Network | appbot:fluix_mana_pool | Mana, gas, source, fuel and bullets on one screen
+-~ Not only items
+storage:fluidcell | Liquid Assets | Fluid cells work like item cells and go in the same drive. Add-ons follow the same idea for other resources. | ae2:fluid_storage_cell_4k | ae2:fluid_cell_housing | xp=3
+storage:fecell | Bottled Lightning | Make insulating resin and redstone crystal, then an FE cell to store FE in drives. | appflux:charged_redstone*4 ; appflux:fe_1k_cell | appflux:insulating_resin*4 | xp=4
+storage:accessor | Grid Network | The Flux Accessor moves the FE of your cells into the machines next to it, so the network becomes your power grid. An Induction Card gives AE devices the same power link. | appflux:flux_accessor ; appflux:induction_card | appflux:fe_4k_cell | xp=5
+storage:dual | Two for One | Expanded AE dual cells hold items and fluids in one disk. | expandedae:dual_storage_cell_4k | ae2:cell_component_4k | xp=3
+storage:appmek | Gas Storage | Applied Mekanistics keeps Mekanism gases and other chemicals in cells. The housing needs osmium. | appmek:chemical_storage_cell_4k | mekanism:ingot_osmium*8 | xp=4 optional
+storage:appbot | Mana Drive | Applied Botanics keeps mana in cells, and a Fluix Mana Pool connects it to Botania. The cell housing needs Gaia Spirit, so the Gaia Guardian comes first. | appbot:fluix_mana_pool ; appbot:mana_storage_cell_4k | botania:manasteel_ingot*8 | xp=8 optional
+storage:arseng | Source Code | Ars Energistique keeps Source in cells and in the ME Source Jar. Craft the jar and the cell housing with the Enchanting Apparatus. | arseng:me_source_jar ; arseng:source_storage_cell_4k | ars_nouveau:source_gem*8 | xp=5 optional
+-~ Go wireless
+storage:wap | Go Wireless | Put a wireless terminal in the Wireless Access Point to pair them. You must stay in range of an access point. | ae2:wireless_access_point ; ae2:wireless_crafting_terminal | ae2:wireless_booster*2 | xp=4
+storage:wireless | One Remote | Craft two wireless terminals together to get one that does both jobs. Add more terminals the same way. | ae2wtlib:wireless_universal_terminal | ae2:engineering_processor*4 ; choice:storage:wireless | xp=6 shape=gear size=1.5
+storage:boost | Infinite Range | Put an Infinity Card in the access point for unlimited range, or a Dimension Card to reach other dimensions. Both drain power all the time. | aeinfinitybooster:infinity_card ; aeinfinitybooster:dimension_card | ae2:dense_energy_cell*2 | xp=12
+storage:ammobox | Wireless Ammo | The Wireless Ammo Box feeds your guns from the network. Reloading is now a logistics problem. | applied_ammo_box:ammo_box | ae2:dense_energy_cell | xp=6 optional
+storage:magnet | Card Tricks | A Magnet Card picks up drops into the network. Insert and Export Cards move items between your inventory and the network. | ae2wtlib:magnet_card ; ae2insertexportcard:insert_card | ae2insertexportcard:export_card | xp=4 optional
+storage:monitor | Watch the Flow | AE Monitor Net shows how fast each item enters and leaves your storage. Finally, proof of who eats all the iron. | ae_monitornet:throughput_terminal | ae_monitornet:throughput_monitor_configurator | xp=4 optional
+-- Tunnels
+storage:p2p | Tunnel Vision | A P2P tunnel links two block faces. Link them with a Memory Card, then right-click with a hopper for items, a bucket for fluids or a cable for ME. | ae2:me_p2p_tunnel*2 ; ae2:memory_card | ae2:me_p2p_tunnel*2 | xp=4
+storage:advmem | Tunnel Management | The Better P2P card shows all tunnels in one screen and binds them there. The other Advanced Memory Card binds many devices at once. | betterp2p:advanced_memory_card ; advanced_memory_card:advanced_memory_card | ae2:me_p2p_tunnel*4 | xp=4 optional
+storage:multip2p | Sharing Is Caring | Right-click a P2P tunnel with a Pattern Provider to make a Pattern P2P Tunnel, then upgrade it. Multi tunnels take several inputs, so providers can share a wall of machines. | mae2:pattern_multi_p2p_tunnel | ae2:engineering_processor*4 | xp=5 optional
+-- Far away
+storage:entangled | It's Complicated | Drop a singularity and ender pearl dust, then set off an explosion next to them. You get a linked pair. | ae2:quantum_entangled_singularity*2 | minecraft:tnt*4 | xp=8
+storage:bridge | Quantum Bridge | Build 8 rings around a Link Chamber on each side, one singularity of the pair in each. Both sides must stay chunk loaded, then go visit the Nether. | ae2:quantum_ring*16 ; ae2:quantum_link*2 ; dim:minecraft:the_nether | ae2:spatial_anchor ; choice:storage:range | xp=12 shape=hexagon size=1.5
+storage:transceiver | Broadcast Tower | One master Wireless Transceiver sends the network to many slaves, even across dimensions. A Channel Card makes a single device a slave. | extendedae_plus:wireless_transceiver*2 ; extendedae_plus:channel_card | ae2:quantum_ring*4 | xp=10
+storage:spatial | Pack the House | Pylons mark a box of blocks, and the IO Port swaps it into a cell. It moves even Flawless budding certus, the ultimate moving service. | ae2:spatial_io_port ; ae2:spatial_pylon*8 ; ae2:spatial_storage_cell_2 | ae2:spatial_cell_component_2 | xp=6 optional
+
+== Bigger Cells | megacells:item_storage_cell_1m | Mega, Omni, Quantum. You can stop at any time
+-- MEGA
+storage:skysteel | Lava Forging | Throw charged certus, an iron ingot and a sky stone block into lava. MEGA cell housings need the Sky Steel, and yes, lava really is the recipe. | megacells:sky_steel_ingot*8 | ae2:sky_stone_block*16 | xp=5
+storage:accum | Mega Press | Press a singularity between the calculation and engineering presses to get the MEGA press. | megacells:accumulation_processor_press ; megacells:accumulation_processor*4 | ae2:singularity*2 | xp=8
+storage:mega | Go MEGA | The 1M cell holds about a thousand times what a 1k cell does. You will fill it anyway. | megacells:item_storage_cell_1m | megacells:mega_item_cell_housing ; choice:storage:mega | xp=10 shape=hexagon size=1.5
+storage:megacpu | Mega Brain | MEGA crafting storage holds jobs of millions of items. Build it as its own CPU box. | megacells:1m_crafting_storage ; megacells:mega_crafting_accelerator | megacells:mega_crafting_unit | xp=8
+storage:megaprov | Heavy Duty | The MEGA Pattern Provider takes processing patterns only. The Superdense Energy Cell keeps big setups fed. | megacells:mega_pattern_provider ; megacells:mega_energy_cell | megacells:greater_energy_card | xp=8
+storage:bulk | Bulk Buying | The Bulk Cell stores a huge amount of one item. The Compression Card also shows its ingots and blocks. | megacells:bulk_item_cell ; megacells:compression_card | minecraft:netherite_scrap*4 | xp=8 optional
+-- Omni
+storage:omni | Omni-vore | Inscribe certus dust, iron and ender pearl dust into Ender Ingots. Omni cells mix items, fluids and more, up to 63 types. | ae2omnicells:ender_ingot*8 ; ae2omnicells:omni_cell_64k | ae2omnicells:omni_cell_housing | xp=6
+storage:quantumomni | Type Casting | Complex Omni cells hold more types as they grow. Quantum Omni cells have no type limit at all. | ae2omnicells:complex_omni_cell_64k ; ae2omnicells:quantum_omni_cell_64k | ae2omnicells:charged_ender_ingot*4 | xp=9
+-- Quantum
+storage:reaction | Chain Reaction | The Reaction Chamber takes items plus a fluid and a lot of power. Give the network a Dense Energy Cell or it flickers like a haunted house. | advanced_ae:reaction_chamber ; ae2:dense_energy_cell | ae2:sky_dust*16 | xp=8 shape=gear size=1.5
+storage:shattered | Shatter Matter | Make Shattered Singularities in the chamber, press them into Quantum Infused Dust, and react that with water. Alloy forms in that fluid. | advanced_ae:shattered_singularity*4 ; advanced_ae:quantum_alloy | advanced_ae:quantum_infused_dust*4 | xp=8
+storage:qproc | Quantum Press | Press a shattered singularity between the logic and engineering presses for the Quantum press. | advanced_ae:quantum_processor_press ; advanced_ae:quantum_processor*4 | advanced_ae:shattered_singularity*8 | xp=9
+storage:qcomputer | Quantum Leap | The Quantum Core is a whole CPU in one block: power it from top or bottom. It runs any number of jobs while its storage lasts. | advanced_ae:quantum_core | advanced_ae:quantum_storage_component ; choice:storage:quantum | xp=18 shape=hexagon size=1.5
+storage:qmulti | Quantum Sprawl | Build a Quantum Structure shell with one core and no holes, up to 7x7x7; 5x3x3 holds the core, an accelerator and a storage. One Data Entangler and one Multi-Threader each multiply by 4. | advanced_ae:quantum_structure*42 ; advanced_ae:quantum_accelerator ; advanced_ae:quantum_storage_256 | advanced_ae:data_entangler | xp=15
+storage:qcrafter | Autopilot | The Quantum Crafter runs chosen crafting patterns for as long as the ingredients and your stock limits allow. | advanced_ae:quantum_crafter | ae2:blank_pattern*16 | xp=10 optional
+storage:armor | Wear Your Network | Quantum armor is a powered suit that takes upgrade cards, such as flight. Link each piece in a Wireless Access Point. | advanced_ae:quantum_chestplate ; advanced_ae:flight_card | advanced_ae:night_vision_card | xp=20 optional
+storage:aqe | Beyond Quantum | Advanced Quantum Engineering cores replace the Quantum Core with a far stronger one. Only one core per computer. | advanced_quantum_engineering:modified_quantum_core | advanced_ae:quantum_accelerator*4 | xp=25 optional
+
+== Far Too Many Bytes | insaneae:item_storage_cell_1g | A gigabyte of cobblestone
+-- Insane
+storage:insanepress | Going Insane | Press an entangled singularity between the logic press and the MEGA press. Insane parts start here, and the name is fair warning. | insaneae:insane_processor_press ; insaneae:insane_processor*4 | megacells:accumulation_processor*4 | xp=12 shape=gear size=1.5
+storage:insanecell | Gigabyte Club | A 1G component takes three 256M MEGA components, matter balls and an Accumulation Processor. Each higher step takes three of the step below. | insaneae:item_storage_cell_1g | megacells:mega_item_cell_housing ; choice:storage:insane | xp=15 shape=hexagon size=1.5
+storage:insanecpu | Absurd CPUs | Insane crafting storage and co-processors come in sizes far past MEGA. | insaneae:1g_crafting_storage ; insaneae:1k_crafting_accelerator | insaneae:insane_processor*4 | xp=12
+storage:insaneprov | Pattern Overload | The Quantum CPU holds 1620 crafting-table patterns and crafts them itself at enormous speed. The Insane Pattern Provider is for the rest. | insaneae:insane_pattern_provider ; insaneae:quantum_cpu | ae2:singularity*8 | xp=15
+storage:insanepower | Power Hungry | Hyperdense Energy Cells hold the power these parts drain. AE Solar Panels work in direct sky light. | insaneae:hyperdense_energy_cell ; insaneae:solar_panel | insaneae:fluix_compressed_dense_cable*8 | xp=10
+storage:devourer | Cosmic Appetite | The Devourer of Cosmic Silence is ExtendedAE Plus's last disk, with no limit on types or amount. Its Oblivion Singularity comes from a singularity, nether star and netherite block in an explosion. | extendedae_plus:infinity_biginteger_cell | minecraft:nether_star*2 | xp=25 shape=diamond size=1.5 one
+-- ECO
+storage:ecocrystal | Struck Lucky | Lightning that hits AE2 budding certus can turn it into energized budding crystal. A lightning rod aims it, which beats flying a kite. | neoecoae:energized_crystal*8 | minecraft:lightning_rod*2 | xp=8
+storage:ecoalloy | Explosive Alloys | Aluminium and tungsten come from GregTech here. Crystal ingots and the first superconductive ingots form in an explosion. | neoecoae:aluminum_alloy_ingot*8 ; neoecoae:energized_superconductive_ingot*8 | neoecoae:energized_crystal*8 | xp=10
+storage:ecostation | Work Station | Print and press the superconducting processor, then build the Integrated Working Station. It makes most Neo ECO parts. | neoecoae:superconducting_processor*4 ; neoecoae:integrated_working_station | neoecoae:structure_terminal | xp=12 shape=gear size=1.5
+storage:ecostorage | ECO Storage | This multiblock holds drives, energy cells and matrices from 16M. To auto-build it, right-click its controller with the Structure Terminal, select Build, close the panel, then Shift-right-click the controller. | neoecoae:storage_system_l4 ; neoecoae:eco_drive ; neoecoae:eco_item_storage_cell_16m | neoecoae:energy_cell_l4 ; choice:storage:eco | xp=18 shape=hexagon size=1.5
+storage:ecocompute | ECO Computing | One multiblock runs many crafting jobs and replaces your wall of CPUs. The wall had a good run. | neoecoae:computation_system_l4 ; neoecoae:computation_drive ; neoecoae:eco_computation_cell_l4 | neoecoae:computation_casing*8 | xp=18
+storage:ecocraft | ECO Crafting | This multiblock pattern provider uses pattern buses to hold recipes and worker cores to run them in large batches. | neoecoae:crafting_system_l4 ; neoecoae:crafting_pattern_bus ; neoecoae:crafting_worker | neoecoae:crafting_casing*8 | xp=18
+storage:ecol9 | Cloud Nine | L9 is the top ECO tier. Upgrade each controller through L6, and match the energy cells to the controller. | neoecoae:computation_system_l9 | neoecoae:superconducting_processor*64 | xp=25 shape=diamond size=1.5

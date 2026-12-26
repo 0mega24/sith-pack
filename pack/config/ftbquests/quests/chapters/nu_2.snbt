@@ -1,0 +1,588 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "nu_2"
+	group: "57595D2AC74AFF00"
+	icon: {
+		Count: 1b
+		id: "botania:rune_mana"
+	}
+	id: "665DA8E1B8C2F5A8"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/nu_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "439417907378BA2B"
+			title: "Altar Ego"
+			x: 1.351d
+			y: 4.75d
+			description: [
+				"Throw the ingredients on the Runic Altar and aim a spreader at it. Then add livingrock and tap it with the wand."
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "44295EE15AF4CAEC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D8B80B85E919A2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 8
+				}
+				{
+					id: "5937C0DC2AA37B08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4DB0877296CDBAF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0D6DF989BCF57B6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:runic_altar"
+					}
+				}
+			]
+		}
+		{
+			id: "7DE1ED349C8889DD"
+			title: "Elementary Runes"
+			x: 3.352d
+			y: 4.75d
+			description: [
+				"Make the runes of water, fire, earth and air. The altar returns any runes used as ingredients, a rare example of honest magic."
+			]
+			dependencies: [
+				"439417907378BA2B"
+			]
+			rewards: [
+				{
+					id: "0F054C5F98E48D69"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "58BF505D9406D9AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 5
+				}
+				{
+					id: "57F7F9CD20388944"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "31740C2997D0FC48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "778DC08B1E976B01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_water"
+					}
+				}
+				{
+					id: "2E5DDB741795D0F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_fire"
+					}
+				}
+				{
+					id: "67811839463971BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_earth"
+					}
+				}
+				{
+					id: "36DD50D3B48F5CE0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_air"
+					}
+				}
+			]
+		}
+		{
+			id: "54EF033146C09D6D"
+			title: "Rune of Mana"
+			x: 5.353d
+			y: 4.75d
+			description: [
+				"Put five manasteel ingots and a mana pearl on the altar. It sits outside the usual rune family, like a favourite cousin."
+			]
+			dependencies: [
+				"7DE1ED349C8889DD"
+			]
+			rewards: [
+				{
+					id: "3B7802D76C0AF50D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3A70AF1BFECACA80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "100F40B39081A8F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5E3F2FFD1A51D80B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_mana"
+					}
+				}
+			]
+		}
+		{
+			id: "2C5800ABA6EC0C89"
+			title: "Season Tickets"
+			x: 5.353d
+			y: 6.35d
+			description: [
+				"Make the four season runes, the tier 2 set. Each one needs two element runes."
+			]
+			dependencies: [
+				"54EF033146C09D6D"
+			]
+			rewards: [
+				{
+					id: "4EC22A74B983EBBC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1F58664BD7DEB20E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_water"
+					}
+					count: 2
+				}
+				{
+					id: "227D23E901FD3CA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "261C3CADD6220E58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5D74928CDC54445B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_spring"
+					}
+				}
+				{
+					id: "288749EF3D1B34C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_summer"
+					}
+				}
+				{
+					id: "63959202D0B15C2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_autumn"
+					}
+				}
+				{
+					id: "16B0AE867EF5A20A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_winter"
+					}
+				}
+			]
+		}
+		{
+			id: "1B3D7E2167EB7530"
+			title: "Sinfully Useful"
+			x: 3.352d
+			y: 6.35d
+			description: [
+				"Craft Greed and Pride, two of the tier 3 runes. They feed the Orechid and the machines, so virtue can wait."
+			]
+			dependencies: [
+				"2C5800ABA6EC0C89"
+			]
+			rewards: [
+				{
+					id: "76B70964969CC866"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "5C671041113E0109"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_diamond"
+					}
+					count: 4
+				}
+				{
+					id: "2411F67B5CFEB250"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "182D9E98BF96026F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6AF64FFB13A6243E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_greed"
+					}
+				}
+				{
+					id: "7F1C872DAA1731F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_pride"
+					}
+				}
+			]
+		}
+		{
+			id: "4410B1F5A69F82C8"
+			title: "Checkmate Plate"
+			x: 8.617d
+			y: 4.75d
+			description: [
+				"Put the Terrestrial Agglomeration Plate on a 3x3 checkerboard of livingrock and lapis blocks. Chess skills not required."
+			]
+			rewards: [
+				{
+					id: "4B090F716D912D61"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7EDC836D2F2174D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_diamond"
+					}
+					count: 2
+				}
+				{
+					id: "4F833C49028D4A0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4AF2395181D20547"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4AFFC7D4CFA50491"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terra_plate"
+					}
+				}
+			]
+		}
+		{
+			id: "15DED650A920D586"
+			title: "Terra Firma"
+			x: 10.943d
+			y: 4.75d
+			description: [
+				"Drop manasteel, a mana pearl and a mana diamond on the plate, then feed it lots of mana with sparks. Do not pick the items back up, or the mana is lost."
+			]
+			dependencies: [
+				"4410B1F5A69F82C8"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "48DE75F4DB2800A8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6ED1F03FAB1DB989"
+					type: "choice"
+					table_id: 5773082203641435034L
+				}
+				{
+					id: "1BB0F91411B8A0FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "5710267AA4026328"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6C710C2D0CB22262"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A117D0EC17BCE0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terrasteel_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "3F9D6012CB0A552F"
+			title: "Shatter Expectations"
+			x: 10.943d
+			y: 6.35d
+			description: [
+				"The Terra Shatterer breaks a bigger area the more mana you give it. Mind what is standing next to your target."
+			]
+			dependencies: [
+				"15DED650A920D586"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3CEE8C9FD5B9D4E8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "279C34BE7081824F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_tablet"
+					}
+				}
+				{
+					id: "1887F92BF2E374EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "726EE89044839A01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6856ADADCB09252A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terra_pick"
+					}
+				}
+			]
+		}
+		{
+			id: "0BF8C59FF7E1EBAF"
+			title: "Ask and Receive"
+			x: 16.928d
+			y: 4.75d
+			description: [
+				"Corporea is a mana item network, so type a request in chat next to a Corporea Index. Say please if you like."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "2EE64772723BEB9B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "365829561354A675"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:corporea_spark"
+					}
+					count: 4
+				}
+				{
+					id: "668EC00828F9D407"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "55380ECEDD839135"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "358078130285036A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:corporea_spark"
+					}
+					count: 4L
+				}
+				{
+					id: "434148117E42FA1F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:corporea_index"
+					}
+				}
+			]
+		}
+	]
+	title: "Runes and Terrasteel"
+}

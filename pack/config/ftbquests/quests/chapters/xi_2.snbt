@@ -1,0 +1,895 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "xi_2"
+	group: "14C4B9E0FFA3F1BD"
+	icon: {
+		Count: 1b
+		id: "ars_nouveau:starbuncle_charm"
+	}
+	id: "1D3C72130EDE27C0"
+	images: [
+		{
+			x: 10.5d
+			y: 4.7d
+			width: 24.5d
+			height: 10.967d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/xi_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "18D8631616979415"
+			title: "On a Pedestal"
+			x: 1.344d
+			y: 4.75d
+			description: [
+				"The Arcane Core goes under the apparatus, and pedestals hold the extra ingredients."
+			]
+			rewards: [
+				{
+					id: "059C6385FCF120AC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "15B5E364B2F70487"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "65245EC7B4EA60E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0C33185B3A8D6861"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:arcane_core"
+					}
+				}
+				{
+					id: "173C8097B8540D1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:arcane_pedestal"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "12C83801A4DE645B"
+			title: "Enchanting Contraption"
+			x: 3.331d
+			y: 4.75d
+			description: [
+				"Place the apparatus on the Arcane Core with filled pedestals within 3 blocks. Then use the main item on it and look impressed."
+			]
+			dependencies: [
+				"18D8631616979415"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7F036D0384A0FA88"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "18A4CA2F31499DBB"
+					type: "choice"
+					table_id: 7867292330726686767L
+				}
+				{
+					id: "1A2D50EE996E4CBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "30A82EBE493E9DFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6BB03DA5CEF3C682"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:enchanting_apparatus"
+					}
+				}
+			]
+		}
+		{
+			id: "0BD123556B0263E7"
+			title: "Elemental Mixtape"
+			x: 5.319d
+			y: 4.75d
+			description: [
+				"Imbue Source Gems with items on pedestals around the chamber. Check each recipe, since the four are not interchangeable."
+			]
+			dependencies: [
+				"12C83801A4DE645B"
+			]
+			rewards: [
+				{
+					id: "4BC0A4C621E7F893"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4C8555FF56B586FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 4
+				}
+				{
+					id: "7B3459EDA4DCE324"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "487AC54DDAD59B6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "78E71F3D487BBA6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:fire_essence"
+					}
+				}
+				{
+					id: "5D91FFFCD83803F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:water_essence"
+					}
+				}
+				{
+					id: "64376D815F60E1F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:earth_essence"
+					}
+				}
+				{
+					id: "44A903258BBDFD4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:air_essence"
+					}
+				}
+			]
+		}
+		{
+			id: "3627B3C7C841F8B7"
+			title: "Promoted to Mage"
+			x: 7.306d
+			y: 4.75d
+			description: [
+				"The Mage's Spell Book unlocks tier 2 glyphs, and your learned glyphs and spells stay. No homework lost."
+			]
+			dependencies: [
+				"0BD123556B0263E7"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6EB547A9D83DE9EE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2ED97BBE072E0394"
+					type: "choice"
+					table_id: 7805708871795151773L
+				}
+				{
+					id: "04116CF34DDCED76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "5861692B53429831"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1407CD313A9A23CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:apprentice_spell_book"
+					}
+				}
+			]
+		}
+		{
+			id: "266B61C39B21538D"
+			title: "Gold Digger"
+			x: 10.338d
+			y: 4.75d
+			description: [
+				"Offer a wild Starbuncle a gold nugget to receive its token. The charm summons a helper that carries your items."
+			]
+			rewards: [
+				{
+					id: "4EBB3D49D87DFCE8"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "21E5FEEBDB9111CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:dominion_wand"
+					}
+				}
+				{
+					id: "61A7629A5B3D27B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "12E6FED1C571DCB2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:starbuncle_charm"
+					}
+				}
+			]
+		}
+		{
+			id: "4F73C0DCD9407CDE"
+			title: "Starbucket"
+			x: 12.213d
+			y: 4.75d
+			description: [
+				"A Starbuncle wearing the Starbucket from Starbuncle Mania moves fluids. Baristas everywhere are nervous."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "456D0622196A113C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "11378625740EAE84"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 4
+				}
+				{
+					id: "0A086DD6CC83F4D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "63F68DD852A26879"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "starbunclemania:star_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "63C68EA858E1EF74"
+			title: "Wyrm Degree"
+			x: 14.088d
+			y: 4.75d
+			description: [
+				"The Wyrm Degree lets a Starbuncle use one chosen side of an inventory with Direction Scrolls. Higher education pays off."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "22DFFFCAED6D16CD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6D24EF106CC06494"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "starbunclemania:direction_scroll"
+					}
+					count: 4
+				}
+				{
+					id: "117C807D816D974F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "37A7BB616D18EFBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "starbunclemania:wyrm_degree"
+					}
+				}
+			]
+		}
+		{
+			id: "4352B8CADE2F0746"
+			title: "Potion Intern"
+			x: 15.963d
+			y: 4.75d
+			description: [
+				"Cast Dispel on a Witch at half health or less to get the Wixie token. Your new helper crafts and brews on a cauldron."
+			]
+			rewards: [
+				{
+					id: "3942ABE93C213265"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "60A29C57845777F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cauldron"
+					}
+				}
+				{
+					id: "7F4E18567A13D8E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "47EA84436A0DBDB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "38B0EDAB0DABF01E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wixie_charm"
+					}
+				}
+			]
+		}
+		{
+			id: "6CB98A7FB98C3FF6"
+			title: "Gentle Looting"
+			x: 17.838d
+			y: 4.75d
+			description: [
+				"Use the charm on mossy cobblestone, and the Drygmy makes drops from nearby mobs without killing them. Everyone goes home happy."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "7168C315A1AB08EC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "273CCC08C2107F59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:mossy_cobblestone"
+					}
+					count: 4
+				}
+				{
+					id: "49E87AFD3E89E31F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2983BDA8722FA588"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "76EB77C229634938"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:drygmy_charm"
+					}
+				}
+			]
+		}
+		{
+			id: "6671FC7F81DAFA1C"
+			title: "Sprig Gardener"
+			x: 19.713d
+			y: 4.75d
+			description: [
+				"Use the charm on a flower with a chest next to it. With Source and varied plants nearby, the Whirlisprig fills it with plant goods."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "71FFCE2DD00D7C55"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7A75CD189A3A77AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 8
+				}
+				{
+					id: "0B9DA2A8708ADB63"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "01F71FDE038CD93E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "466FB135CD532C2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:whirlisprig_charm"
+					}
+				}
+			]
+		}
+		{
+			id: "2CE1E7033081C0F5"
+			title: "Chest Librarian"
+			x: 3.565d
+			y: 8.25d
+			description: [
+				"The Storage Lectern is one screen for many chests. Bind Bookwyrm Charms to it to link more."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "7D92058BCCF3D972"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1905E24060FFB921"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 8
+				}
+				{
+					id: "2E01376E99CFD3ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7B0BFAE3022596A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1BD37D5CD98AE12D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:storage_lectern"
+					}
+				}
+			]
+		}
+		{
+			id: "6B283FD2EE3B7E27"
+			title: "Remote Rummaging"
+			x: 6.165d
+			y: 8.25d
+			description: [
+				"The Warp Index from Ars Additions opens your Storage Lectern from anywhere in the same dimension. Keep the lectern chunk-loaded."
+			]
+			dependencies: [
+				"2CE1E7033081C0F5"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "2C3E8EC0AB389ABC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "53EC04E5F60152CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "5876EBC8F7F41BDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "75B646E297AD8E4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "538A1F62F10DDB5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_additions:warp_index"
+					}
+				}
+			]
+		}
+		{
+			id: "644E8E19A0086A1E"
+			title: "Spell Cotton"
+			x: 11.751d
+			y: 8.25d
+			description: [
+				"Make the Magebloom seed on the apparatus and farm it. The fiber is for robes and parchment."
+			]
+			rewards: [
+				{
+					id: "2C11BBECCF92902D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3BBE0B298A2A7EE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:magebloom_crop"
+					}
+					count: 4
+				}
+				{
+					id: "2F1FEF999E9DB32E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "04B39A18A1F9937A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:magebloom_fiber"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "47FC722277704833"
+			title: "Dressed to Cast"
+			x: 14.294d
+			y: 8.25d
+			description: [
+				"Wrap a golden chestplate in Magebloom Fiber on the apparatus for more mana. Fashion finally has stats."
+			]
+			dependencies: [
+				"644E8E19A0086A1E"
+			]
+			rewards: [
+				{
+					id: "6323912FAF0A42C3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "300DFE9B154DC830"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:magebloom_fiber"
+					}
+					count: 12
+				}
+				{
+					id: "3AA2F945CDAE0257"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "65127A10B1D9D0D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4A841625C5836984"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:sorcerer_robes"
+					}
+				}
+			]
+		}
+		{
+			id: "46A347782AA5BF0D"
+			title: "Stitch in Time"
+			x: 16.836d
+			y: 8.25d
+			description: [
+				"Sew threads into magic armor on the Alteration Table to add perks."
+			]
+			dependencies: [
+				"47FC722277704833"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "7E80565DE354C607"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0A4C9082A5B8383D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:blank_thread"
+					}
+					count: 2
+				}
+				{
+					id: "79C16C8250E61A6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2E49AA3D5EEEE24F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B1ED0A8E7BA7CE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:alteration_table"
+					}
+				}
+				{
+					id: "6DF119DDB1BF5DA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:blank_thread"
+					}
+				}
+			]
+		}
+		{
+			id: "1DDE70EC3E7EDEE3"
+			title: "Quick Change"
+			x: 19.379d
+			y: 8.25d
+			description: [
+				"The Wizards Armarium from Ars Instrumentum stores a gear set and swaps it with yours, hotbar too if you want. Superheroes wish."
+			]
+			dependencies: [
+				"46A347782AA5BF0D"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3CD0DA5D1AF2C668"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4A288DE903EA0B9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:manipulation_essence"
+					}
+					count: 2
+				}
+				{
+					id: "30DF4299F95AA388"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1377B8928E557912"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7CFD67016D54204A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_instrumentum:wizards_armarium"
+					}
+				}
+			]
+		}
+	]
+	title: "Helpers and Robes"
+}

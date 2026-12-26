@@ -1,0 +1,30 @@
+# Delta | Digging and Metals | gtceu:raw_cassiterite | #d08a4e
+
+== Better Than a Pickaxe | mininggadgets:mininggadget_simple | From three diamonds to a laser
+-- The diamond step
+start:diapick | Serious Pickaxe | Only diamond or better mines obsidian and ancient debris. Your iron pick can sit this one out. | minecraft:diamond_pickaxe | minecraft:diamond*2 | xp=3
+power:paxel | Three In One | A Mekanism Tools paxel is a pickaxe, axe and shovel in one. Your hotbar can breathe again. | mekanismtools:osmium_paxel | minecraft:iron_ingot*16 | xp=2 optional
+power:mgadget | Pew Pew Mining | Charge it with power and mine a big area at once. | mininggadgets:mininggadget_simple | mekanism:energy_tablet | xp=3
+-~ Holes that dig themselves
+power:miner | Dig It | Pick your ores and it mines them from a huge area. Very lazy, very good. | mekanism:digital_miner | mekanism:upgrade_speed*8 | xp=8 shape=diamond size=1.5
+power:builder | Bob The Builder | The RFTools Builder can quarry, copy and move whole areas. | rftoolsbuilder:builder | rftoolsbuilder:shape_card_def | xp=4
+utility:rf_quarry | Quarry On | Set the area in the card, put it in the Builder, and give it a chest and power. | rftoolsbuilder:builder ; rftoolsbuilder:shape_card_quarry | choice:utility:builder | xp=8 shape=hexagon size=1.5
+power:drill | Something From Nothing | Power the Laser Drill and it makes ores from the void. The void has not complained yet. | industrialforegoing:ore_laser_base | industrialforegoing:plastic*16 | xp=5
+utility:quarry | Quantum Dig | Give it power and collect the mined resources from its top face. Opinium cores gate the recipe. | miniutilities:quantum_quarry | choice:utility:quarry | xp=18 shape=gear size=1.5
+
+== No Machine Needed | minecraft:anvil | The whole world is a crafting table
+-~ Loud
+blast | One Big Bang | Drop an iron block and a coal block, light TNT next to them and stand back. Twelve steel. | gtceu:steel_ingot*12 | minecraft:tnt*4 | xp=3 shape=gear size=1.5 icon=minecraft:tnt
+glass | Too Hot for a Furnace | Sandstone and coal under TNT. Sixteen glass. | minecraft:glass*16 | minecraft:tnt*2
+tnt | TNT From TNT | One TNT and one gunpowder in a blast give four TNT. It is official now. | minecraft:tnt*4 | minecraft:gunpowder*16 | xp=2
+duplicator | The Honest Duplicator | TNT and power in, more TNT out. No glitch, no shame. | sithcompanion:honest_duplicator | minecraft:tnt*8 | xp=3
+-~ Heavy
+plate | Falling Anvil | Drop an anvil on ingots and they become plates. Three blocks up is plenty. | gtceu:iron_plate*4 | minecraft:iron_ingot*8 | xp=2 icon=minecraft:anvil
+squeeze | Piston and Obsidian | A piston that pushes items against obsidian squeezes them together. | check | minecraft:piston*2 | icon=minecraft:piston
+-~ Strange
+soak | Leave It in the Pond | Dirt and wheat seeds in water become grass. Gravel and bone meal become clay. | minecraft:clay | minecraft:clay_ball*32 | icon=minecraft:water_bucket
+storm | Bottle a Storm | Lightning hits a rod and mixes what lies below it. | check | minecraft:lightning_rod*2 | icon=minecraft:lightning_rod
+void | Lost and Found | Some things that fall out of the world come back changed, at the nearest lodestone. | check | minecraft:lodestone | icon=minecraft:lodestone xp=2
+feed | Feed It | Animals eat what you drop next to them. Some give something back. | check | minecraft:golden_carrot*4 | icon=minecraft:golden_carrot
+dance | Dance for the Plants | Crouch five times near the items, or play a record. More dancers, more result. | check | minecraft:jukebox | icon=minecraft:jukebox
+foreman | Foreman's Tag | Proof of a proper hole in the ground. Keep it. | kubejs:foreman_tag | kubejs:silver_coin | xp=2 shape=hexagon

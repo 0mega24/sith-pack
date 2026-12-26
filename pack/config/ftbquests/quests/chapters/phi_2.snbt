@@ -1,0 +1,606 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "phi_2"
+	group: "03A93FF69178A378"
+	icon: {
+		Count: 1b
+		id: "mutantmonsters:mutant_skeleton_chestplate"
+	}
+	id: "712C86DA87FD8D9D"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/phi_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3F77EE2394598612"
+			title: "Extra Large Zombie"
+			x: 1.309d
+			y: 4.75d
+			description: [
+				"Mutant Zombies are rare night spawns. When one falls, set it on fire with flint and steel or it stands up again."
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1DA7D3EB3A608BE5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "00B0432318D1FF79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 4
+				}
+				{
+					id: "27B716144E64D14C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flint_and_steel"
+					}
+				}
+				{
+					id: "77439B3B05DEE5BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "4BF2B7141D2995A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "60F9E1135BC0AE98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F6D774A3ED812D7"
+					type: "kill"
+					entity: "mutantmonsters:mutant_zombie"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"mutantmonsters:mutant_zombie"}
+					}
+				}
+			]
+		}
+		{
+			id: "7632620922FD16D9"
+			title: "Hulk Smash"
+			x: 3.228d
+			y: 4.75d
+			description: [
+				"The zombie drops the Hulk Hammer; kill another Mutant Zombie with it. Family reunion, the hard way."
+			]
+			dependencies: [
+				"3F77EE2394598612"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3767C6FCA94F7EC7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "678BA8C32A663F91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_golden_apple"
+					}
+				}
+				{
+					id: "54DCAC9713C92AF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "332B8736EC45E7B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4BD5387AAD71F8A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19AEA6B21587C024"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flint_and_steel"
+					}
+				}
+				{
+					id: "6E11CA8EE73D4AB7"
+					type: "advancement"
+					advancement: "mutantmonsters:hulk_smash"
+				}
+			]
+		}
+		{
+			id: "78495D448DC5EA7C"
+			title: "Bone to Pick"
+			x: 6.247d
+			y: 4.75d
+			description: [
+				"Its arrows hit very hard, so keep cover between you. It drops bones that become armor."
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "658E703C46222359"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "223CFC2A97D3579A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 8
+				}
+				{
+					id: "71D67794D36A22AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "7873920498108DF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4D758EEC3A3B2C45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "159E8DCFD4F31D8C"
+					type: "kill"
+					entity: "mutantmonsters:mutant_skeleton"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"mutantmonsters:mutant_skeleton"}
+					}
+				}
+			]
+		}
+		{
+			id: "3815C9E554E89D21"
+			title: "Rib Cage Chic"
+			x: 8.166d
+			y: 4.75d
+			description: [
+				"Craft the limbs, ribs and shoulder pads into the Mutant Skeleton chestplate. Fashion is whatever survives."
+			]
+			dependencies: [
+				"78495D448DC5EA7C"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "010216BC16BD156D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2C10CB0F3942AA24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:crossbow"
+					}
+				}
+				{
+					id: "097E6FD1992241BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6662A087F565B884"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "11FCADE25B8C2B2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mutantmonsters:mutant_skeleton_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "248A7D762FE71EE0"
+			title: "Maximum Hiss"
+			x: 11.184d
+			y: 4.75d
+			description: [
+				"It jumps, summons minions and explodes when it dies. Run when it starts to swell."
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6AA80CF3D3EBCADB"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "16FD31F6094F3389"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 4
+				}
+				{
+					id: "732FD9247106AF6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "20DC737338E6A0B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "6DB83EFBC98CCB85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7CC8327211781896"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4B262D19BF26C40F"
+					type: "kill"
+					entity: "mutantmonsters:mutant_creeper"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"mutantmonsters:mutant_creeper"}
+					}
+				}
+			]
+		}
+		{
+			id: "16CA09919271B0DC"
+			title: "Little Boom"
+			x: 13.103d
+			y: 4.75d
+			description: [
+				"Hatch the egg it leaves behind and tame the little one. Parenting has never been this explosive."
+			]
+			dependencies: [
+				"248A7D762FE71EE0"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "5E817F88E0FCC404"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "54758FB07D4A94EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 16
+				}
+				{
+					id: "1CD619508DFA9A79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7F8009A5CE0AA881"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A4420E096717FBD"
+					type: "advancement"
+					advancement: "mutantmonsters:you_da_bomby"
+				}
+			]
+		}
+		{
+			id: "7AE725D9418A216D"
+			title: "Block Thrower"
+			x: 16.077d
+			y: 4.75d
+			description: [
+				"The Mutant Enderman teleports and throws blocks. Keep moving and watch the sky."
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "0DFED27B7D3A9B0A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "5E95803418CFE999"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 16
+				}
+				{
+					id: "4D664304FA854875"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_golden_apple"
+					}
+				}
+				{
+					id: "5DB3D71BFA70E4FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "519191DF6C0E0636"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "465C9F81ADEAEE32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2F260E16CE01CE8A"
+					type: "kill"
+					entity: "mutantmonsters:mutant_enderman"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"mutantmonsters:mutant_enderman"}
+					}
+				}
+			]
+		}
+		{
+			id: "23C385D05CC038CD"
+			title: "Name Tag Villains"
+			x: 17.906d
+			y: 4.75d
+			description: [
+				"Named monsters with glowing gear are mini bosses; kill one and take its loot. They dressed up just for you."
+			]
+			rewards: [
+				{
+					id: "060AB0D84B0462CE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "38D1696B37925C65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:sigil_of_socketing"
+					}
+					count: 3
+				}
+				{
+					id: "573BE8B900C12EC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7C28E83313902C6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "35DD74A36284E497"
+					type: "advancement"
+					advancement: "apotheosis:affix/boss"
+				}
+			]
+		}
+		{
+			id: "5148CC0A0DD33C3A"
+			title: "Slayer of All"
+			x: 19.735d
+			y: 4.75d
+			description: [
+				"The vanilla bosses and the four mutants are dead. Gaia and the Chaos Guardian are still waiting, so do not unpack yet."
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "4A65BC1D0603BD70"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "3D82879DE64A0AB7"
+					type: "choice"
+					table_id: 6476378861922318050L
+				}
+				{
+					id: "698FA26039364417"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "05860DD404739A49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "705F124F04D3F49B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "21A31AF8173C4189"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "Mutants"
+}

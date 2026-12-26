@@ -1,0 +1,38 @@
+# Chi | Draconic Evolution | draconicevolution:draconium_core | #8a5cf0
+
+== Wyvern | draconicevolution:wyvern_core | Shields, wings and a new kind of crafting table
+-~ Before you start
+unkillable:totem | Pocket Insurance | Keep a totem in your Charm slot at all times. It is the one policy that always pays out. | minecraft:totem_of_undying | minecraft:golden_apple*2 | xp=2 shape=heart size=1.5
+unkillable:netherite | Upgrade Your Chest | Upgrade a diamond chestplate at a Smithing Table with a netherite ingot and an upgrade template. Draconic armor needs netherite ingots later too. | minecraft:netherite_chestplate | minecraft:netherite_scrap*2 | xp=6
+unkillable:jetpack | Rocket Backpack | Fill the Jetpack with hydrogen for early flight. Gravity is now more of a suggestion. | mekanism:jetpack | mekanism:basic_chemical_tank | xp=3
+unkillable:meka | Suit Up | The MekaSuit is modular power armor. Add modules for flight, auto-feeding and more. | mekanism:mekasuit_bodyarmor | mekanism:ultimate_control_circuit*2 | xp=10 shape=gear size=1.5
+unkillable:modstation | Plug In Modules | The Modification Station installs modules. The Gravitational Modulating Unit gives flight. | mekanism:modification_station ; mekanism:module_gravitational_modulating_unit | mekanism:alloy_atomic*8 | xp=10 optional
+-- Draconium
+unkillable:draconium | Dig Draconium | Mine Draconium Ore deep down in the Overworld, in the Nether or in the End. | draconicevolution:draconium_ingot*8 | minecraft:diamond*2 | xp=2
+unkillable:core | Core Values | 4 draconium, 4 gold and a diamond make a Draconium Core. Almost every Draconic recipe uses it. | draconicevolution:draconium_core | minecraft:lapis_block*4 | xp=3
+unkillable:star | Wither Wrangling | Kill the Wither, because Wyvern Cores need its Nether Star. Summon it far from anything you love. | kill:minecraft:wither ; minecraft:nether_star | minecraft:golden_apple*4 | xp=8
+-- Fusion crafting
+unkillable:fusion | Fusion Kitchen | Put injectors around the core, 2 to 16 blocks away and facing it. They need lots of power. | draconicevolution:crafting_core ; draconicevolution:basic_crafting_injector*8 | draconicevolution:draconium_core*2 | xp=6 shape=gear size=1.5
+unkillable:wyvcore | Wyvern Core | 4 Draconium Cores, 4 draconium and a Nether Star make one. | draconicevolution:wyvern_core | draconicevolution:draconium_ingot*8 | xp=6
+unkillable:wyvinj | Injector Upgrade | Upgrade all your injectors, since each one must be at least the tier of the recipe. One slacker holds up the whole ring. | draconicevolution:wyvern_crafting_injector*8 | draconicevolution:wyvern_core | xp=8
+unkillable:relay | Power Crystals | Craft a Wyvern Energy Controller and Relay Crystals. Wyvern tools and armor need both. | draconicevolution:wyvern_energy_core ; draconicevolution:basic_relay_crystal*2 | minecraft:redstone_block*8 | xp=4
+-- Wear it
+unkillable:wyvarmor | Shields Up | Wyvern Armor has a shield that soaks up damage. Upgrade it with modules. | draconicevolution:wyvern_chestpiece | draconicevolution:module_core*2 ; choice:unkillable:wyvern_loot | xp=12 shape=hexagon size=1.5
+unkillable:wyvsword | Pointy Power | The Wyvern Blade is a powered sword that takes damage and area modules. | draconicevolution:wyvern_sword | draconicevolution:item_draconium_damage | xp=6 optional
+unkillable:harness | Block Backpack | The Wyvern Harness from Draconic Additions picks up a block, and you carry it to a new spot. | draconicadditions:wyvern_harness | draconicevolution:item_wyvern_speed | xp=6 optional
+-~ Modules
+unkillable:module | Learn to Fly | The Flight Module needs a Module Core and an elytra. Install it in the module grid of your chestpiece. | draconicevolution:item_wyvern_flight | draconicevolution:item_wyvern_energy | xp=8
+unkillable:shield | Thicker Skin | Shield capacity modules raise the damage your armor can soak. Add energy modules as well. | draconicevolution:item_wyvern_shield_capacity | draconicevolution:item_wyvern_shield_recovery | xp=6
+unkillable:undying | Second Chances | The Undying Module saves you from a deadly hit and then has to recharge. Do not try your luck twice in a row. | draconicevolution:item_wyvern_undying | minecraft:totem_of_undying | xp=8
+
+== Draconic and Chaos | draconicevolution:chaotic_core | The guardian is awake. It is not a morning person
+-- Draconic
+unkillable:heart | Dragon Heartbreak | Kill the Ender Dragon and take the Dragon Heart. Awakening needs one for each batch. | kill:minecraft:ender_dragon ; draconicevolution:dragon_heart | draconicevolution:draconium_block | xp=10
+unkillable:awakened | Wake the Draconium | Fusion craft 4 Draconium Blocks with 6 Draconium Cores and a Dragon Heart on Wyvern injectors. | draconicevolution:awakened_draconium_ingot*4 | draconicevolution:awakened_draconium_ingot*2 | xp=12
+unkillable:dracinj | Draconic Injectors | Draconic armor needs this injector tier. | draconicevolution:awakened_crafting_injector*8 | draconicevolution:awakened_core | xp=10
+unkillable:dracarmor | Full Dragon | Upgrade the Wyvern chestpiece with netherite, awakened draconium and a Draconic Energy Controller. | draconicevolution:draconic_chestpiece | draconicevolution:item_draconic_shield_control ; choice:unkillable:draconic_loot | xp=15 shape=hexagon size=1.5
+unkillable:dracflight | Faster Wings | The Draconic Flight Module is the next step up from the Wyvern one. | draconicevolution:item_draconic_flight | draconicevolution:item_draconic_energy | xp=8 optional
+-- Chaos
+unkillable:guardian | Chaos Theory | Chaos Islands are about 10000 blocks apart in the End. Break the Guardian's crystals, kill it, then mine the Chaos Crystal. The Guardian is weaker here, which is still not weak. | kill:draconicevolution:draconic_guardian*1 ; draconicevolution:chaos_shard | draconicevolution:large_chaos_frag*4 | xp=25 shape=octagon size=1.5
+unkillable:chaotic | Egg Budget | Make the Chaotic Core, then 8 chaotic injectors for the armor. Each injector costs a Dragon Egg, so the dragon will be seeing you again. | draconicevolution:chaotic_crafting_injector*8 ; draconicevolution:chaotic_core | draconicevolution:awakened_draconium_ingot*4 | xp=20
+unkillable:chaosarmor | Basically Unkillable | Wear Chaotic Armor and very little can hurt you. Very little is not nothing. | draconicevolution:chaotic_chestpiece | draconicevolution:item_chaotic_shield_control ; choice:unkillable:chaos_loot | xp=25 shape=diamond size=1.5

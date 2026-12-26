@@ -1,11 +1,28 @@
 {
 	id: "2256ADED1A1AA558"
 	loot_size: 1
-	order_index: 35
+	order_index: 75
 	rewards: [
-		{ count: 16, item: "miniutilities:speed_upgrade" }
-		{ item: "miniutilities:netherite_opinium_core" }
-		{ count: 2, item: "minecraft:netherite_ingot" }
+		{
+			item: {
+				Count: 1b
+				id: "miniutilities:speed_upgrade"
+			}
+			count: 16
+		}
+		{
+			item: {
+				Count: 1b
+				id: "miniutilities:netherite_opinium_core"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:netherite_ingot"
+			}
+			count: 2
+		}
 	]
 	title: "Quarry"
 }

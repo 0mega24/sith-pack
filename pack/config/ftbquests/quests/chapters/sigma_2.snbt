@@ -1,0 +1,1296 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "sigma_2"
+	group: "6311BA3D88BEFA01"
+	icon: {
+		Count: 1b
+		id: "ae2:molecular_assembler"
+	}
+	id: "4B6E5A90D6534C42"
+	images: [
+		{
+			x: 10.5d
+			y: 6.3d
+			width: 24.5d
+			height: 14.7d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/sigma_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "05243CD8264AD601"
+			title: "Pattern Recognition"
+			x: 1.424d
+			y: 4.75d
+			description: [
+				"Write a recipe onto a Blank Pattern in the Pattern Encoding Terminal. Crafting patterns are for the crafting grid, processing patterns for machines."
+			]
+			rewards: [
+				{
+					id: "23085891ACB832DE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "354251CF6C44F241"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 16
+				}
+				{
+					id: "70E7240E0624D740"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1E0E77A271C7D58D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_encoding_terminal"
+					}
+				}
+			]
+		}
+		{
+			id: "30E49E6098D4578E"
+			title: "Special Delivery"
+			x: 3.573d
+			y: 4.75d
+			description: [
+				"The Pattern Provider pushes a pattern's ingredients into the block next to it. It sends all of them at once or nothing, so the target needs room for the whole recipe."
+			]
+			dependencies: [
+				"05243CD8264AD601"
+			]
+			rewards: [
+				{
+					id: "5390FFC5DEA4EAAD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "48F3F41905CDD430"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:formation_core"
+					}
+					count: 2
+				}
+				{
+					id: "0F4FBAB2895BC366"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "47DCE81D95AC8BEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "57ACD8AB04D37D0F"
+			title: "Robot Hands"
+			x: 5.722d
+			y: 4.75d
+			description: [
+				"Place a Molecular Assembler against a Pattern Provider with crafting patterns and give it network power. The result goes back by itself, which beats clicking."
+			]
+			dependencies: [
+				"30E49E6098D4578E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "2416F52FC795165F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "79B832BDA641C0E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:crafting_unit"
+					}
+				}
+				{
+					id: "190AAF1D41FBADB0"
+					type: "choice"
+					table_id: 6990489599121708076L
+				}
+				{
+					id: "075B351B3F171826"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "07B84E3A648CC74F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05ACA67F2668AB6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:molecular_assembler"
+					}
+				}
+			]
+		}
+		{
+			id: "13B27FC2D2FD8330"
+			title: "Big Brain"
+			x: 5.722d
+			y: 6.35d
+			description: [
+				"Nothing autocrafts without a Crafting CPU. Build a solid box of crafting blocks with at least one Crafting Storage; each CPU runs one job at a time."
+			]
+			dependencies: [
+				"57ACD8AB04D37D0F"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5CA996778C5CED44"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2C1DE91E48A42866"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:cell_component_4k"
+					}
+				}
+				{
+					id: "395EDB63EC39FCE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "23106C7164000CF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:crafting_unit"
+					}
+				}
+				{
+					id: "55C392A1E304886D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:1k_crafting_storage"
+					}
+				}
+			]
+		}
+		{
+			id: "3E3780776EBDEA77"
+			title: "Bigger Jobs"
+			x: 3.573d
+			y: 6.35d
+			description: [
+				"Storage sets how large a job can be, and Co-Processing Units let the CPU push more ingredients at once. Build a second CPU too."
+			]
+			dependencies: [
+				"13B27FC2D2FD8330"
+			]
+			rewards: [
+				{
+					id: "559A2FD065748C33"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5B022E00C0C3C6E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:crafting_monitor"
+					}
+				}
+				{
+					id: "2DDD10F304BC2DD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0D846587FDFD96AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:16k_crafting_storage"
+					}
+				}
+				{
+					id: "2726DE499E440D86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:crafting_accelerator"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "164BC5B19FE13294"
+			title: "Return to Sender"
+			x: 1.424d
+			y: 6.35d
+			description: [
+				"For a furnace or any machine, the output must enter the network as an item: use an Import Bus, an Interface, or pipe it back into the provider. A Storage Bus on the output chest does not count."
+			]
+			dependencies: [
+				"3E3780776EBDEA77"
+			]
+			rewards: [
+				{
+					id: "0AB956C4F33F4434"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "31E213A45DEFD846"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 16
+				}
+				{
+					id: "0338833BF80175BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "095796811712D14C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:furnace"
+					}
+				}
+				{
+					id: "7475833D7F2C7DA3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "115BBB2C1C096225"
+			title: "Bus Stop"
+			x: 8.868d
+			y: 4.75d
+			description: [
+				"An Import Bus pulls items into the network, an Export Bus pushes a chosen item out. Put them on a cable against a machine."
+			]
+			rewards: [
+				{
+					id: "7709EF7D321983EA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "13867526A3762186"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:annihilation_core"
+					}
+					count: 2
+				}
+				{
+					id: "30B83E013C42E246"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "79CFDCDDCC9C30B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:import_bus"
+					}
+				}
+				{
+					id: "06313000CA6C985F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "2FFCF0331225D512"
+			title: "Adopted Chests"
+			x: 10.81d
+			y: 4.75d
+			description: [
+				"A Storage Bus makes a chest, drawer or tank part of your network storage. Set its priority so items go to the right place."
+			]
+			rewards: [
+				{
+					id: "795306365255BE37"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5E417A03E495C212"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:piston"
+					}
+					count: 4
+				}
+				{
+					id: "6E6FBF731CE52341"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7F6FD80E4E599B20"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:storage_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "49FE2C84EAC96384"
+			title: "Stock Broker"
+			x: 12.752d
+			y: 4.75d
+			description: [
+				"The ME Interface keeps a set stock of items or fluids inside itself, so pipes and machines can take them or push into the network."
+			]
+			rewards: [
+				{
+					id: "31D7EBC7E1F12C19"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2EDC2A923892B087"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:basic_card"
+					}
+					count: 2
+				}
+				{
+					id: "40C4206F36D07A0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "53C3704709AC3A48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:interface"
+					}
+				}
+			]
+		}
+		{
+			id: "6816DE9922DF2DF8"
+			title: "Deal Me In"
+			x: 8.868d
+			y: 6.35d
+			description: [
+				"Speed cards make buses and machines faster. Capacity cards give more filter slots."
+			]
+			rewards: [
+				{
+					id: "7A4EB16F7D87E981"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1895B8348CCD7114"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:advanced_card"
+					}
+					count: 2
+				}
+				{
+					id: "415A402B73174911"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6B9003B3BD4796A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:speed_card"
+					}
+					count: 4L
+				}
+				{
+					id: "7C8C34A901C2EB9B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:capacity_card"
+					}
+				}
+			]
+		}
+		{
+			id: "1A2CDAE0F70E33EA"
+			title: "Remote Editing"
+			x: 10.81d
+			y: 6.35d
+			description: [
+				"The Pattern Access Terminal edits the patterns of every provider from one screen. Your legs can retire."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "6CD262CA8DCE5D37"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "01E49A1C151ED3BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 8
+				}
+				{
+					id: "1F6EF3E50E205913"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "472F9F2A2AB100DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_access_terminal"
+					}
+				}
+			]
+		}
+		{
+			id: "35C83FD02D15A864"
+			title: "Never Run Out"
+			x: 17.737d
+			y: 4.75d
+			description: [
+				"A Crafting Card in an Export Bus or Interface orders the item by itself when stock runs out."
+			]
+			rewards: [
+				{
+					id: "2B008C7402DC91E1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6B454C6ABFB76D5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:level_emitter"
+					}
+					count: 2
+				}
+				{
+					id: "0691D939F51EA735"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4EEF28C6991B24BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:crafting_card"
+					}
+				}
+			]
+		}
+		{
+			id: "068C642D71C87165"
+			title: "Standing Order"
+			x: 17.737d
+			y: 6.35d
+			description: [
+				"Set an item, an amount and a batch size in the ME Requester, and it keeps that stock. The item needs a crafting pattern."
+			]
+			rewards: [
+				{
+					id: "37040F01ED3F88BA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "64358549726B48B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 16
+				}
+				{
+					id: "2CA6D7799ECACE37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0965F6EDEA8F9376"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "32ED7D5ACBCF5085"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "merequester:requester"
+					}
+				}
+				{
+					id: "0C5260CEB9C6D00D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "merequester:requester_terminal"
+					}
+				}
+			]
+		}
+		{
+			id: "59DBB0410912F502"
+			title: "Parallel Parking"
+			x: 1.341d
+			y: 9.85d
+			description: [
+				"ExtendedAE Plus, Expanded AE and Modern AE2 Additions pack many co-processors into one block."
+			]
+			rewards: [
+				{
+					id: "71EDBBD223339022"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "72F117BBDB3BFD65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:cell_component_16k"
+					}
+				}
+				{
+					id: "22B43520F3CA508B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "59DC5FE4F18679BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3BA3EEB907A751E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedae_plus:4x_crafting_accelerator"
+					}
+				}
+			]
+		}
+		{
+			id: "4A19C2BF8B8F4BED"
+			title: "Herding Providers"
+			x: 3.324d
+			y: 9.85d
+			description: [
+				"The state controller switches blocking mode on every provider at once. A Mirror Pattern Provider copies the patterns of a master provider."
+			]
+			rewards: [
+				{
+					id: "381E358A9395F4C5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "773D7A3E4013F256"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_provider"
+					}
+					count: 2
+				}
+				{
+					id: "4838028CC2BB467E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6049BDBB481A2A96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3710BE88EE66123F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedae_plus:network_pattern_controller"
+					}
+				}
+				{
+					id: "3C15453A47103986"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedae_plus:mirror_pattern_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "6978313A1A857550"
+			title: "Skip the Paperwork"
+			x: 5.306d
+			y: 9.85d
+			description: [
+				"Bind a machine with the Pattern Binder and its recipes appear as virtual patterns, with no encoding."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "06E2E0E95D49D486"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7355AF7C6928AFBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 8
+				}
+				{
+					id: "06EC1F949A22B6C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "34CCCED60C3D8B2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5C2F6B00E4DDB553"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "aeallpattern:pattern_binder"
+					}
+				}
+				{
+					id: "7C40471C1062C921"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "aeallpattern:all_pattern_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "1C8EE7D2BDC331F3"
+			title: "Roomier Providers"
+			x: 7.289d
+			y: 9.85d
+			description: [
+				"The Extended Pattern Provider has four times the pattern slots of the basic provider, in the same space."
+			]
+			rewards: [
+				{
+					id: "01728D3DFFE3981B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5D201FE9C8831CE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:capacity_card"
+					}
+					count: 2
+				}
+				{
+					id: "3051C8F26F3C24BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7AF55601718306A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expatternprovider:ex_pattern_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "6F9C12B21FDAA257"
+			title: "Pick a Side"
+			x: 1.341d
+			y: 11.45d
+			description: [
+				"Advanced AE providers can send each ingredient to a chosen face of the machine. Mark the pattern in the Advanced Pattern Encoder first."
+			]
+			rewards: [
+				{
+					id: "550E743D9FA4C14E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "28DA5A8F8A16FAC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:logic_processor"
+					}
+					count: 4
+				}
+				{
+					id: "70282E93A7AF6CBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "39A1B9FC78DD7EC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5605570FAE885C4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advanced_ae:adv_pattern_encoder"
+					}
+				}
+				{
+					id: "1176CB3584BE30D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advanced_ae:small_adv_pattern_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "77243650AFAC9798"
+			title: "Seventy-Two Slots"
+			x: 3.324d
+			y: 11.45d
+			description: [
+				"The Expanded AE provider holds 72 patterns. Upgrade items turn old providers into new ones in place."
+			]
+			rewards: [
+				{
+					id: "53F837184E39519D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6A08A4FFCCF3EA2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expandedae:exp_pattern_provider_upgrade"
+					}
+				}
+				{
+					id: "3054AF62CBC26582"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5E48D2119037739B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2AA3E691FD903994"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expandedae:exp_pattern_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "1D2AF253C3D7A937"
+			title: "Yes We Can"
+			x: 5.306d
+			y: 11.45d
+			description: [
+				"The ME Caner fills and empties buckets and fluid cells for recipes that need them."
+			]
+			rewards: [
+				{
+					id: "14895F7AD5F259C2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6BA0113B11229E48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 4
+				}
+				{
+					id: "3DB1032CB199A304"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2AA7B94F8424FA56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expatternprovider:caner"
+					}
+				}
+			]
+		}
+		{
+			id: "2081FA90713CD35E"
+			title: "Matrix Assembled"
+			x: 11.225d
+			y: 9.85d
+			description: [
+				"The Assembler Matrix is a multiblock that replaces rows of assemblers. It needs frame and wall blocks, pattern cores for recipes and craft cores to run them."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "4F5CFE913A0128C1"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5A2728A6CF10060A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expatternprovider:assembler_matrix_speed"
+					}
+				}
+				{
+					id: "22407AFD8A855473"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "71A503B6B6656259"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "71C21D456489373C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expatternprovider:assembler_matrix_frame"
+					}
+					count: 8L
+				}
+				{
+					id: "7545BCBFC0F1E7F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expatternprovider:assembler_matrix_pattern"
+					}
+				}
+				{
+					id: "0655A9B386B3DA45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expatternprovider:assembler_matrix_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "6968C6ABF1ABA369"
+			title: "Super Matrix"
+			x: 11.225d
+			y: 11.45d
+			description: [
+				"Build a sealed box from 3x3x3 to 9x9x9: super frames on every edge, super walls or matrix glass on the faces, plus cores inside."
+			]
+			dependencies: [
+				"2081FA90713CD35E"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "62DB5ECEDC28A089"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "65FC6B137FE6FBDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expatternprovider:assembler_matrix_glass"
+					}
+					count: 8
+				}
+				{
+					id: "6787EF8A96279AF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "3AF9297D4516A228"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "13667858DBC1E5CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4E514BCB579976C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedae_plus:super_assembler_matrix_frame"
+					}
+					count: 8L
+				}
+				{
+					id: "4382B15231682FC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedae_plus:assembler_matrix_hybrid_plus"
+					}
+				}
+			]
+		}
+		{
+			id: "757076FAE21481A0"
+			title: "Supersized Crafting"
+			x: 17.41d
+			y: 9.85d
+			description: [
+				"Extended Crafting tables go up to 9x9 for the biggest recipes. AE2 patterns cannot hold more than 3x3, no matter how nicely you ask."
+			]
+			rewards: [
+				{
+					id: "45E70FFF67054DF4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0E8479429E92B57D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:black_iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "5D5BB0EC364AD46F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "33AF5BAE7FD1371F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:basic_table"
+					}
+				}
+			]
+		}
+		{
+			id: "2923C67803AF2B09"
+			title: "Armed Autocrafting"
+			x: 17.41d
+			y: 11.45d
+			description: [
+				"Applied TaCZ adds a pattern encoding terminal for gun smith table recipes."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "7A419C2659505174"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7DC4F82D7A0A845C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 8
+				}
+				{
+					id: "316A5501B2BC6442"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6F0DDDC162CEBFDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:tacz_pattern_encoding_terminal"
+					}
+				}
+			]
+		}
+	]
+	title: "Autocrafting"
+}

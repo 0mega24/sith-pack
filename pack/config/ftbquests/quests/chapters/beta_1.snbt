@@ -1,0 +1,353 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "beta_1"
+	group: "7AB30ED7AD5F26E5"
+	icon: {
+		Count: 1b
+		id: "minecraft:oak_door"
+	}
+	id: "7E0465813A96986C"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/beta_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "016B4BF59A5F8F5B"
+			title: "One Fat Book"
+			x: 2.138d
+			y: 4.75d
+			description: [
+				"Every mod's guide book fits inside this one; right-click to pick one. Shift+right-click a mod's block to switch to its book, and left-click the air to turn it back into the tome."
+			]
+			rewards: [
+				{
+					id: "0F5E931DBB73948E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0C01A788A7BE7E98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 3
+				}
+				{
+					id: "4B3A7D7E16F53E19"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "633F14D9F1C4FA2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "akashictome:tome"
+					}
+				}
+			]
+		}
+		{
+			id: "37DCA8E26BC2F584"
+			title: "Deep Pockets"
+			x: 4.738d
+			y: 4.75d
+			description: [
+				"A backpack takes upgrades later, like magnets and auto-pickup. Your pockets can finally relax."
+			]
+			rewards: [
+				{
+					id: "241C46D1D7C0EBC0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3109C0676FCD5EB2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+				}
+				{
+					id: "71A96F4202CA121A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "03B12E745152BE81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:backpack"
+					}
+				}
+			]
+		}
+		{
+			id: "59DA63DD5B04AF12"
+			title: "Glow Up"
+			x: 7.338d
+			y: 4.75d
+			description: [
+				"Craft HDPE sheets into Mekanism Additions glow panels to light a base."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0B65CDB99AEA0FF0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0F4AEA254A41D584"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismadditions:white_balloon"
+					}
+					count: 4
+				}
+				{
+					id: "6E39B6F3D58C96D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2A469DAD33B52D85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismadditions:white_glow_panel"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0E23498C468EED2A"
+			title: "Block Party"
+			x: 11.538d
+			y: 4.75d
+			description: [
+				"Place many blocks at once. Your clicking finger sends its thanks."
+			]
+			rewards: [
+				{
+					id: "63011904B91D6144"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1566B20AE33B9696"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_bricks"
+					}
+					count: 64
+				}
+				{
+					id: "038638A083E05C98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "26A50DA5A255B8F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "buildinggadgets2:gadget_building"
+					}
+				}
+			]
+		}
+		{
+			id: "336BCC993EEBC872"
+			title: "Item Magnet"
+			x: 14.138d
+			y: 4.75d
+			description: [
+				"The Item Dislocator pulls dropped items to you. Your knees will thank you."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "226649626184A271"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "098D6D987C96690B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "27960A4C92C9FD6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "20DBBC213B005AB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:magnet"
+					}
+				}
+			]
+		}
+		{
+			id: "6468ACAE651E630B"
+			title: "Floating Foundation"
+			x: 16.738d
+			y: 4.75d
+			description: [
+				"You can place an Angel Block in mid air. Gravity files a complaint."
+			]
+			rewards: [
+				{
+					id: "7F0855DCC885D938"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "71300830EC9F992C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:stone_drum"
+					}
+					count: 2
+				}
+				{
+					id: "679113EBBB4BFEC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2A10ED017BBD056E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:angel_block"
+					}
+				}
+			]
+		}
+		{
+			id: "2E95DFD28E633B32"
+			title: "Helping Hands"
+			x: 19.338d
+			y: 4.75d
+			description: [
+				"The User right-clicks with an item, while the Breaker and Placer work on blocks."
+			]
+			rewards: [
+				{
+					id: "06C3B829B86C64F1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5B5761F3BA2F42D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 4
+				}
+				{
+					id: "4EAE5CF1437C224D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4CA6AA2694A4E6E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:user"
+					}
+				}
+				{
+					id: "5EC0ADFEF7825448"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:breaker"
+					}
+				}
+				{
+					id: "78072B9627688F91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:placer"
+					}
+				}
+			]
+		}
+	]
+	title: "Moving In"
+}

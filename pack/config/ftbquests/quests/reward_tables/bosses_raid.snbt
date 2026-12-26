@@ -1,12 +1,35 @@
 {
 	id: "522255D62DC33A22"
 	loot_size: 1
-	order_index: 4
+	order_index: 8
 	rewards: [
-		{ count: 2, item: "minecraft:totem_of_undying" }
-		{ count: 16, item: "minecraft:emerald_block" }
-		{ item: "minecraft:enchanted_golden_apple" }
-		{ count: 2, item: "minecraft:netherite_ingot" }
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:totem_of_undying"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:emerald_block"
+			}
+			count: 16
+		}
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:enchanted_golden_apple"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "minecraft:netherite_ingot"
+			}
+			count: 2
+		}
 	]
 	title: "Raid"
 }

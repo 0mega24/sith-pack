@@ -1,12 +1,35 @@
 {
 	id: "5EA5E0B912FDD5EF"
 	loot_size: 1
-	order_index: 41
+	order_index: 62
 	rewards: [
-		{ count: 2, item: "megacells:cell_component_1m" }
-		{ item: "megacells:mega_energy_cell" }
-		{ count: 8, item: "megacells:accumulation_processor" }
-		{ count: 2, item: "megacells:mega_pattern_provider" }
+		{
+			item: {
+				Count: 1b
+				id: "megacells:cell_component_1m"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "megacells:mega_energy_cell"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "megacells:accumulation_processor"
+			}
+			count: 8
+		}
+		{
+			item: {
+				Count: 1b
+				id: "megacells:mega_pattern_provider"
+			}
+			count: 2
+		}
 	]
 	title: "Mega"
 }

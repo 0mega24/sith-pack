@@ -1,0 +1,384 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "beta_2"
+	group: "7AB30ED7AD5F26E5"
+	icon: {
+		Count: 1b
+		id: "minecraft:emerald"
+	}
+	id: "7AAD6A81B3CBBC18"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/beta_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1944D085342252A9"
+			title: "Meet the Neighbors"
+			x: 1.662d
+			y: 4.75d
+			description: [
+				"The Explorer's Compass finds a village fast. Trade with the villagers you meet; they love a haggle."
+			]
+			rewards: [
+				{
+					id: "5B36BF6C23421CCE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "41E4EC74B6377814"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "06E7D13F9E806A9F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1442B0A46B9B4A87"
+					type: "structure"
+					structure: "#minecraft:village"
+				}
+			]
+		}
+		{
+			id: "43C42884EBB74D42"
+			title: "Pocket Villager"
+			x: 4.262d
+			y: 4.75d
+			description: [
+				"Sneak and right-click a villager to pick it up as an item. Nobody asked how they feel about it."
+			]
+			dependencies: [
+				"1944D085342252A9"
+			]
+			rewards: [
+				{
+					id: "157124AD0682F631"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "415E357ADD04D034"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_pane"
+					}
+					count: 16
+				}
+				{
+					id: "2D414A78B98E5DFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "69EF88545AA2AB6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:villager"
+					}
+				}
+			]
+		}
+		{
+			id: "0A9332FF004C4448"
+			title: "Desk Job"
+			x: 6.862d
+			y: 4.75d
+			description: [
+				"Put a villager and its job block in a Trader. It trades from the block and never wanders off."
+			]
+			dependencies: [
+				"43C42884EBB74D42"
+			]
+			rewards: [
+				{
+					id: "3B76382703B60FBF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "233E0534035C08BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lectern"
+					}
+				}
+				{
+					id: "4B737C9444ABE047"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "5069680C9DA34239"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0652F101CDF03F69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:trader"
+					}
+				}
+			]
+		}
+		{
+			id: "4332792B8DA3670B"
+			title: "Baby Boom"
+			x: 9.463d
+			y: 4.75d
+			description: [
+				"Give a Breeder two villagers and food, and it makes baby villagers. No further questions."
+			]
+			dependencies: [
+				"0A9332FF004C4448"
+			]
+			rewards: [
+				{
+					id: "2B91BD5A394CF7F5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "01E4DE982A384D4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 64
+				}
+				{
+					id: "67C55391E28B3D99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "475741DB14F18B88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:breeder"
+					}
+				}
+			]
+		}
+		{
+			id: "64715EF8FD14536D"
+			title: "Bargain Fever"
+			x: 13.663d
+			y: 4.75d
+			description: [
+				"The Converter infects and cures a villager for big discounts. Feed it golden apples and weakness potions."
+			]
+			rewards: [
+				{
+					id: "4461F7794ECA9DA1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7A0661E2F7A3E8E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "65115840037ACC7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5524FA0DFDB0431F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "380A0CE06200BDC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:converter"
+					}
+				}
+			]
+		}
+		{
+			id: "7E2CC404D6224F53"
+			title: "Trade While Sleeping"
+			x: 16.263d
+			y: 4.75d
+			description: [
+				"The Auto Trader trades by itself from its inventory. It costs a netherite ingot, so it had better work hard."
+			]
+			dependencies: [
+				"64715EF8FD14536D"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "62DB9186DD2A7BD0"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2CCF5BA30EE7790F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald_block"
+					}
+					count: 4
+				}
+				{
+					id: "0725DE6EA07FD6C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1F52E552C2DF659E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5077344C1BE4679A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:auto_trader"
+					}
+				}
+			]
+		}
+		{
+			id: "56030DE6DF585177"
+			title: "Free Iron"
+			x: 18.863d
+			y: 4.75d
+			description: [
+				"The Iron Farm takes one villager and makes iron forever. Forever is a very good price."
+			]
+			dependencies: [
+				"7E2CC404D6224F53"
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "4B9E61F894140F6B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "75D2DE2E24BCD18A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 4
+				}
+				{
+					id: "6BBFEA3FEC59D1CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "22ED8821843DC500"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "107A07E7CB086504"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:iron_farm"
+					}
+				}
+			]
+		}
+	]
+	title: "Villagers at Work"
+}

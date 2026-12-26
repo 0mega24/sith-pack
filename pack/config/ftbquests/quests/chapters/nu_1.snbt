@@ -1,0 +1,927 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "nu_1"
+	group: "57595D2AC74AFF00"
+	icon: {
+		Count: 1b
+		id: "botania:mana_pool"
+	}
+	id: "193FDBD9A28A36A1"
+	images: [
+		{
+			x: 10.5d
+			y: 4.7d
+			width: 24.5d
+			height: 10.967d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/nu_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2B03A86B20DBFD84"
+			title: "Read the Leaves"
+			x: 1.212d
+			y: 4.75d
+			description: [
+				"The Lexica Botania is your guide to all of it, so put it in your Akashic Tome. Yes, there will be reading."
+			]
+			rewards: [
+				{
+					id: "14AEC7A5B5D7B0BE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4BC1F64877EC071F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "1C19769FD2139309"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7665A2CA136251A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:lexicon"
+					}
+				}
+			]
+		}
+		{
+			id: "71DBEB7458E6D2FC"
+			title: "Petal Pusher"
+			x: 2.937d
+			y: 4.75d
+			description: [
+				"Pick Mystical Flowers and craft them into petals, starting with the white ones. Mother Nature will get over it."
+			]
+			dependencies: [
+				"2B03A86B20DBFD84"
+			]
+			rewards: [
+				{
+					id: "2D1C4ECF7F0F67F8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4232D7C9F4386F24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:fertilizer"
+					}
+					count: 8
+				}
+				{
+					id: "482A7330DDBAB7DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "08069891FFB0EBB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:white_petal"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1DF69CF2BBA05F0A"
+			title: "Flower Soup"
+			x: 4.662d
+			y: 4.75d
+			description: [
+				"Fill the Petal Apothecary with water, throw in petals, then throw in seeds to finish the flower. Do not drink the broth."
+			]
+			dependencies: [
+				"71DBEB7458E6D2FC"
+			]
+			rewards: [
+				{
+					id: "54BA93448F59B858"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "53A13C98D9214493"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "148C74FF7D3E0E85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5F1520D93EEC2472"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:apothecary_default"
+					}
+				}
+			]
+		}
+		{
+			id: "57DFD4E07803849E"
+			title: "Pure Daisy"
+			x: 6.388d
+			y: 4.75d
+			description: [
+				"Plant it, surround it with stone and logs, and give it a minute to make livingrock and livingwood. Flowers doing masonry. Nature is healing."
+			]
+			dependencies: [
+				"1DF69CF2BBA05F0A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6E455C4D99C7E73F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "29BC2DA232F76101"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 16
+				}
+				{
+					id: "342B8CE299A188B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4C4F7BB1FA3EF573"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:pure_daisy"
+					}
+				}
+			]
+		}
+		{
+			id: "7050D7D73F572115"
+			title: "Stick with It"
+			x: 8.113d
+			y: 4.75d
+			description: [
+				"The Wand of the Forest reads mana, binds flowers and turns spreaders. Keep it on your hotbar."
+			]
+			dependencies: [
+				"57DFD4E07803849E"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "4A50A17B7845DC3A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3A9E0D0935DE7E44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:white_petal"
+					}
+					count: 8
+				}
+				{
+					id: "3F8C3C974D1BF252"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1896024F585F912B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:twig_wand"
+					}
+				}
+			]
+		}
+		{
+			id: "5E22DC26E3F54265"
+			title: "Knock on Livingwood"
+			x: 9.837d
+			y: 4.75d
+			description: [
+				"Put logs in the eight blocks around the Pure Daisy. They come out alive, which raises questions."
+			]
+			dependencies: [
+				"7050D7D73F572115"
+			]
+			rewards: [
+				{
+					id: "0EC6F24A158F4F98"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "76B639E61F9CC5D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "2BFDD0BD1CB67F8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "69B62E2A52958A31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingwood_log"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "47205AA96D50C8DD"
+			title: "Rock Alive"
+			x: 11.562d
+			y: 4.75d
+			description: [
+				"Put plain stone next to a Pure Daisy and wait for livingrock. It is the liveliest rock you will meet."
+			]
+			dependencies: [
+				"5E22DC26E3F54265"
+			]
+			rewards: [
+				{
+					id: "49D5E8B765CB3C33"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "317F7032004C9A65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone"
+					}
+					count: 32
+				}
+				{
+					id: "631132A0FB7417E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "543466F42ECE329D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingrock"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "58B6EA7AD0BB5142"
+			title: "Burn Baby Bloom"
+			x: 14.416d
+			y: 4.75d
+			description: [
+				"The Endoflame burns dropped fuel into mana, and in this pack it takes the fuel at once. Table manners were never on offer."
+			]
+			rewards: [
+				{
+					id: "7D6192581297DBCA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "47D41AF9337D8968"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 32
+				}
+				{
+					id: "534A076E1B449C56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1B34D7F870FC032D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:endoflame"
+					}
+				}
+			]
+		}
+		{
+			id: "781F77C9781BBD01"
+			title: "Spread the Love"
+			x: 16.197d
+			y: 4.75d
+			description: [
+				"The Mana Spreader fires mana in bursts. Sneak right-click it with the Wand of the Forest to aim it, because it will not guess."
+			]
+			dependencies: [
+				"58B6EA7AD0BB5142"
+			]
+			rewards: [
+				{
+					id: "2AB9334BCDCCFDC9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "788F5D2CC355BA2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:charcoal"
+					}
+					count: 32
+				}
+				{
+					id: "0A9DB8E928F3B391"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3806F024342ED36E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_spreader"
+					}
+				}
+			]
+		}
+		{
+			id: "55453BBADBFCF5D0"
+			title: "Pool Party"
+			x: 17.978d
+			y: 4.75d
+			description: [
+				"The Mana Pool stores mana from spreaders, and items dropped in get infused. Pools here hold far more than normal, so no swimsuit is big enough."
+			]
+			dependencies: [
+				"781F77C9781BBD01"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7ABA6AE6BB165C8A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1CADC1DE1C7BB0F8"
+					type: "choice"
+					table_id: 8402689819840573888L
+				}
+				{
+					id: "2F58C06C40977295"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "18795243E561770D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1EAEC25BF910D96B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pool"
+					}
+				}
+			]
+		}
+		{
+			id: "32033D609795BCB6"
+			title: "Bright Sparks"
+			x: 19.759d
+			y: 4.75d
+			description: [
+				"Put one spark on a pool and one on the plate, and mana flows between them very fast. Faster than a spreader will ever admit."
+			]
+			dependencies: [
+				"55453BBADBFCF5D0"
+			]
+			rewards: [
+				{
+					id: "4B38E3B8D8C8F8D7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7CA3A03ADDE3A39F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:spark"
+					}
+					count: 2
+				}
+				{
+					id: "5F4719295DEE340D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2AA5782B84A23FA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:spark"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3B10FA0932C01B8B"
+			title: "Steel Yourself"
+			x: 1.55d
+			y: 8.25d
+			description: [
+				"Throw iron ingots into a filled pool to make Manasteel, the base metal of Botania. It is iron after a spa day."
+			]
+			rewards: [
+				{
+					id: "2256B3E0BFDC6BD9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "39798A4B41C056FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "36CE7BA337A7E192"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6A1F46487A7FA74F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "210EE297B20AFAA5"
+			title: "Magic Dust"
+			x: 3.95d
+			y: 8.25d
+			description: [
+				"Infuse gunpowder, redstone, glowstone dust or sugar into Mana Powder. The element runes need it."
+			]
+			rewards: [
+				{
+					id: "00EE8EA7C9F50550"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4F991CE0DC15DDA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 32
+				}
+				{
+					id: "23D3750114AB2D09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "67B5D0F2B0CD2136"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6B0AC2CB4E91B9C8"
+			title: "Shiny Upgrades"
+			x: 6.35d
+			y: 8.25d
+			description: [
+				"Infuse an ender pearl and a diamond in the pool. Both come out bluer and more expensive."
+			]
+			rewards: [
+				{
+					id: "0502892052F3C4F2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "514B585698BCB07F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "15F073AAFB3B1DF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "187C4D3A7BB7A9A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 2L
+				}
+				{
+					id: "459FF0905E590BE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_diamond"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3E6E0027AD325DE1"
+			title: "Mana to Go"
+			x: 8.75d
+			y: 8.25d
+			description: [
+				"The Mana Tablet carries mana, and tools and rings drain it from your inventory. It is a battery that never asks for a cable."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "59CD9D4CF4953E20"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "316A939302CD2BBC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "44CB882B67675AC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3B3B218363B866BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_tablet"
+					}
+				}
+			]
+		}
+		{
+			id: "02AC1E22CF85693E"
+			title: "Thirsty Flower"
+			x: 12.25d
+			y: 8.25d
+			description: [
+				"Hydroangeas drink the water around them for passive mana. They wither after a few days, so plan on replacements."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "6391F0C1504C4D65"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "175CC28C83D09213"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+				{
+					id: "2D1991CED55664C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "60F805C97BD5297B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:hydroangeas"
+					}
+				}
+			]
+		}
+		{
+			id: "74FCA57D7A5A7E1C"
+			title: "Hot Flower"
+			x: 14.65d
+			y: 8.25d
+			description: [
+				"The Thermalily is a strong lava generator, and here it does not drink lava while it cools down. Keep the lava where it cannot reach you."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "6249E437D355016B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4670C234BA64E24C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lava_bucket"
+					}
+				}
+				{
+					id: "144F5392F74C7C9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6CDABAE2597C8981"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:thermalily"
+					}
+				}
+			]
+		}
+		{
+			id: "6E17E32C3454C149"
+			title: "Tidy Petals"
+			x: 17.05d
+			y: 8.25d
+			description: [
+				"The Hopperhock is a functional flower that sucks dropped items into a chest next to it. Finally, a roommate who cleans."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "131A3FF7E8F6E147"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "51960197C9B46B84"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:open_crate"
+					}
+					count: 2
+				}
+				{
+					id: "5A24F2E58D7179E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0E374AA91B181668"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:hopperhock"
+					}
+				}
+			]
+		}
+		{
+			id: "0257AFF3B3B192AD"
+			title: "Mine Your Garden"
+			x: 19.45d
+			y: 8.25d
+			description: [
+				"The Orechid turns nearby stone into ores for mana. Your pickaxe may feel replaced."
+			]
+			rewards: [
+				{
+					id: "09986432DA35781B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "59AAA0BC9F0CDE14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone"
+					}
+					count: 64
+				}
+				{
+					id: "3313C324C6271118"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6E84B7889AB35367"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7A41DE9FDBCD826B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:orechid"
+					}
+				}
+			]
+		}
+	]
+	title: "Petals and Mana"
+}

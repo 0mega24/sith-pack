@@ -1,0 +1,482 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "kappa_1"
+	group: "0C2375C64A51DA11"
+	icon: {
+		Count: 1b
+		id: "mekanismgenerators:heat_generator"
+	}
+	id: "6F4A538883BA1782"
+	images: [
+		{
+			x: 10.5d
+			y: 2.95d
+			width: 24.5d
+			height: 6.883d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/kappa_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "099B23E5E53BCE45"
+			title: "First Spark"
+			x: 1.322d
+			y: 4.75d
+			description: [
+				"Burn fuel in it or place it next to lava for power."
+			]
+			rewards: [
+				{
+					id: "31DFC53F39B5AB4F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7022B8B2695C15BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lava_bucket"
+					}
+				}
+				{
+					id: "0460293A16091847"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "50E46BF478DA54F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:heat_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "4EA2AE2D519AA65B"
+			title: "Sunny Side Up"
+			x: 3.266d
+			y: 4.75d
+			description: [
+				"Solar needs no fuel, but it stops at night and in rain."
+			]
+			rewards: [
+				{
+					id: "755D07A9CAEA375F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "49B308520FACA24F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:solar_panel"
+					}
+					count: 3
+				}
+				{
+					id: "75CB6FA035A3CFD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "40F3710BFD3E57F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:solar_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "4CB015D5A26B17EF"
+			title: "Blow Me Away"
+			x: 5.21d
+			y: 4.75d
+			description: [
+				"Place it high with open sky above, because more height gives more power."
+			]
+			rewards: [
+				{
+					id: "026A268DEACE7F98"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "70E6F98EBDDA8BDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 16
+				}
+				{
+					id: "1931057DC7911B66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "698249F56B35377D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:wind_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "056306CBBF551DCE"
+			title: "Burn Notice"
+			x: 7.155d
+			y: 4.75d
+			description: [
+				"The Fuel Generator burns anything that burns in a furnace."
+			]
+			rewards: [
+				{
+					id: "7244E90CD7AA2407"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4A258A0B7B86D532"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:charcoal"
+					}
+					count: 32
+				}
+				{
+					id: "333380622701895B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3208964136782550"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:generator_fuel"
+					}
+				}
+				{
+					id: "54114427033EE6C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:energy_pipe"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "662F5C0A41B81DAA"
+			title: "Salad Power"
+			x: 9.099d
+			y: 4.75d
+			description: [
+				"The Bioreactor turns crops into biofuel for the Biofuel Generator."
+			]
+			rewards: [
+				{
+					id: "13B538E3BC4F6C97"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1542CC3CE6913974"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:slime_ball"
+					}
+					count: 8
+				}
+				{
+					id: "5D975916F941CC7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4A6A8013FC4E30D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:bioreactor"
+					}
+				}
+				{
+					id: "7196461A2F8C0B97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:biofuel_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "52C7EBCC870ED577"
+			title: "Day And Night"
+			x: 11.043d
+			y: 4.75d
+			description: [
+				"Panels give free power, solar by day and lunar by night."
+			]
+			rewards: [
+				{
+					id: "4CDCC184AF5CF828"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7CFD5290466E231D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "175065E4A60B024C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3948368669F21CAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:solar_panel"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "25F0905F4BCA8CEE"
+			title: "Plugged In"
+			x: 14.371d
+			y: 4.75d
+			description: [
+				"Cables move power between machines, and better tiers carry more."
+			]
+			rewards: [
+				{
+					id: "5FC744BE561B8484"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1715F94FA54CA20C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:configurator"
+					}
+				}
+				{
+					id: "37D79413F166D3F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "28D07F4F32FF9FAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0987B42574E46B22"
+			title: "Power Cube"
+			x: 16.883d
+			y: 4.75d
+			description: [
+				"Store power in it and set its sides with the Configurator."
+			]
+			dependencies: [
+				"25F0905F4BCA8CEE"
+			]
+			rewards: [
+				{
+					id: "18C41ADE249ECE4F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6CFCA589EF7BF647"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+					count: 2
+				}
+				{
+					id: "2BD8F2DA72AF3704"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0BBAC8475EDE0203"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_energy_cube"
+					}
+				}
+			]
+		}
+		{
+			id: "22AE98232DA9BC65"
+			title: "Battery Included"
+			x: 19.394d
+			y: 4.75d
+			description: [
+				"Cells hold the power and providers set how fast it moves. You need both, or you own a very expensive box."
+			]
+			dependencies: [
+				"0987B42574E46B22"
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "19CBF679DFD45A73"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "134F5F86E53DBD31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_casing"
+					}
+					count: 16
+				}
+				{
+					id: "0A6B667381AC860D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "02657955F7E1C3F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "00B12C9A0A7B2040"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_casing"
+					}
+					count: 8L
+				}
+				{
+					id: "09FC6E20E3E6DA6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_port"
+					}
+					count: 2L
+				}
+				{
+					id: "76E7E739E3D87E5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_induction_cell"
+					}
+				}
+				{
+					id: "5E6BDCB9BDD8A5D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_induction_provider"
+					}
+				}
+			]
+		}
+	]
+	title: "First Generators"
+}

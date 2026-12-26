@@ -1,0 +1,61 @@
+# Xi | Ars Nouveau | ars_nouveau:worn_notebook | #c77be0
+
+== First Spell | ars_nouveau:novice_spell_book | A book, two words and something breaks
+-- Start here
+ars:notebook | Dear Diary | The Worn Notebook is your Ars Nouveau guide. Someone spilled magic on it. | ars_nouveau:worn_notebook | minecraft:book*2
+ars:archwood | Colorful Lumber | Archwood trees grow rarely in any biome, in four colors. Replant their saplings, or enjoy a very long walk. | ars_nouveau:archwood_planks*16 | minecraft:gold_nugget*16 | xp=2
+ars:book | Spell It Out | Press C to build your own spells from glyphs. Spelling counts. | ars_nouveau:novice_spell_book | minecraft:gold_ingot*4 | xp=2 shape=hexagon size=1.5
+ars:scribe | Scribble Bit | Use your spell book on the Scribe's Table, pick a glyph, then throw in the items. Each glyph also costs xp. | ars_nouveau:scribes_table | xp:5 | xp=2
+ars:imbue | Gem Incubator | The Imbuement Chamber turns lapis or amethyst into Source Gems. Patience is sold separately. | ars_nouveau:imbuement_chamber | minecraft:amethyst_shard*16 | xp=2
+ars:gems | Hoard of Gems | The chamber is slow without a Source Jar nearby. Almost every Ars recipe needs gems, so make more than seems polite. | ars_nouveau:source_gem*16 | minecraft:lapis_lazuli*16 | xp=2
+-- Source
+ars:jar | Jar of Magic | The Source Jar stores Source, the magic power for Ars machines. Do not confuse it with jam. | ars_nouveau:source_jar | minecraft:wheat*32 | xp=3
+ars:sourcelink | Farm Fresh Source | The Agronomic Sourcelink makes Source from crops and trees that grow within 15 blocks. Your wheat now has a day job. | ars_nouveau:agronomic_sourcelink | minecraft:bone_meal*32 | xp=3
+ars:relay | Long Distance Source | Link jars and relays with the Dominion Wand to move Source over a distance. No cables, no tripping. | ars_nouveau:relay ; ars_nouveau:dominion_wand | ars_nouveau:relay | xp=4
+ars:condenser | Source Juice | The Source Condenser turns the Source in jars into a fluid for tanks and pipes. | starbunclemania:source_condenser | starbunclemania:fluid_jar | xp=4 optional
+-~ More source
+ars:volcanic | Hot Source | The Volcanic Sourcelink burns fuel, and archwood gives more. Its heat can turn stone below it into magma and lava, so mind your floor. | ars_nouveau:volcanic_sourcelink | minecraft:coal_block*8 | xp=3 optional
+ars:mycelial | Snack Powered | The Mycelial Sourcelink eats food for Source, and Sourceberry food is worth the most. It has no complaints about leftovers. | ars_nouveau:mycelial_sourcelink | ars_nouveau:source_berry_pie*8 | xp=3 optional
+ars:sourcestone | Magic Masonry | Sourcestone is the building stone of the pedestals, the core and the apparatus. | ars_nouveau:sourcestone*32 | minecraft:gold_ingot*6 | xp=2
+-~ Glyphs to learn early
+ars:glyphs | Magic Green Thumb | Learn Grow and Harvest, and spells from your book can run your farm. Gardening, but from a chair. | ars_nouveau:glyph_grow ; ars_nouveau:glyph_harvest | xp:5 | xp=3
+ars:ray | Point and Zap | The Ray glyph from Too Many Glyphs instantly hits what you look at, with no projectile and limited range. | toomanyglyphs:glyph_ray | ars_nouveau:source_gem*8 | xp=3 optional
+ars:chaining | Chain Reaction | The Chaining glyph from Too Many Glyphs jumps a spell from one target to the next ones. Sharing is caring. | toomanyglyphs:glyph_chaining | ars_nouveau:manipulation_essence*2 | xp=5 optional
+
+== Helpers and Robes | ars_nouveau:starbuncle_charm | Small friends and warm clothes
+-- The apparatus
+ars:pedestals | On a Pedestal | The Arcane Core goes under the apparatus, and pedestals hold the extra ingredients. | ars_nouveau:arcane_core ; ars_nouveau:arcane_pedestal*4 | minecraft:diamond*2 | xp=3
+ars:apparatus | Enchanting Contraption | Place the apparatus on the Arcane Core with filled pedestals within 3 blocks. Then use the main item on it and look impressed. | ars_nouveau:enchanting_apparatus | choice:ars:apparatus | xp=5 shape=gear size=1.5
+ars:essences | Elemental Mixtape | Imbue Source Gems with items on pedestals around the chamber. Check each recipe, since the four are not interchangeable. | ars_nouveau:fire_essence ; ars_nouveau:water_essence ; ars_nouveau:earth_essence ; ars_nouveau:air_essence | minecraft:obsidian*4 | xp=6
+ars:apprentice | Promoted to Mage | The Mage's Spell Book unlocks tier 2 glyphs, and your learned glyphs and spells stay. No homework lost. | ars_nouveau:apprentice_spell_book | choice:ars:mage | xp=8 shape=hexagon size=1.5
+-~ Helpers
+ars:starby | Gold Digger | Offer a wild Starbuncle a gold nugget to receive its token. The charm summons a helper that carries your items. | ars_nouveau:starbuncle_charm | ars_nouveau:dominion_wand | xp=4
+ars:starbucket | Starbucket | A Starbuncle wearing the Starbucket from Starbuncle Mania moves fluids. Baristas everywhere are nervous. | starbunclemania:star_bucket | minecraft:bucket*4 | xp=4 optional
+ars:wyrm | Wyrm Degree | The Wyrm Degree lets a Starbuncle use one chosen side of an inventory with Direction Scrolls. Higher education pays off. | starbunclemania:wyrm_degree | starbunclemania:direction_scroll*4 | xp=3 optional
+ars:wixie | Potion Intern | Cast Dispel on a Witch at half health or less to get the Wixie token. Your new helper crafts and brews on a cauldron. | ars_nouveau:wixie_charm | minecraft:cauldron | xp=5
+ars:drygmy | Gentle Looting | Use the charm on mossy cobblestone, and the Drygmy makes drops from nearby mobs without killing them. Everyone goes home happy. | ars_nouveau:drygmy_charm | minecraft:mossy_cobblestone*4 | xp=5 optional
+ars:whirlisprig | Sprig Gardener | Use the charm on a flower with a chest next to it. With Source and varied plants nearby, the Whirlisprig fills it with plant goods. | ars_nouveau:whirlisprig_charm | minecraft:poppy*8 | xp=5 optional
+-- Storage by magic
+ars:lectern | Chest Librarian | The Storage Lectern is one screen for many chests. Bind Bookwyrm Charms to it to link more. | ars_nouveau:storage_lectern | minecraft:chest*8 | xp=5 optional
+ars:warp_index | Remote Rummaging | The Warp Index from Ars Additions opens your Storage Lectern from anywhere in the same dimension. Keep the lectern chunk-loaded. | ars_additions:warp_index | minecraft:ender_pearl*8 | xp=6 optional
+-- Dress the part
+ars:magebloom | Spell Cotton | Make the Magebloom seed on the apparatus and farm it. The fiber is for robes and parchment. | ars_nouveau:magebloom_fiber*16 | ars_nouveau:magebloom_crop*4 | xp=4
+ars:robes | Dressed to Cast | Wrap a golden chestplate in Magebloom Fiber on the apparatus for more mana. Fashion finally has stats. | ars_nouveau:sorcerer_robes | ars_nouveau:magebloom_fiber*12 | xp=5
+ars:threads | Stitch in Time | Sew threads into magic armor on the Alteration Table to add perks. | ars_nouveau:alteration_table ; ars_nouveau:blank_thread | ars_nouveau:blank_thread*2 | xp=5 optional
+ars:armarium | Quick Change | The Wizards Armarium from Ars Instrumentum stores a gear set and swaps it with yours, hotbar too if you want. Superheroes wish. | ars_instrumentum:wizards_armarium | ars_nouveau:manipulation_essence*2 | xp=6 optional
+
+== Rituals and the Chimera | ars_nouveau:ritual_brazier | Fire, flight and one bad animal
+-- Rituals
+ars:brazier | Light the Brazier | Use a ritual tablet on the Ritual Brazier, then right-click it with an empty hand to start. Many rituals need Source nearby. | ars_nouveau:ritual_brazier | ars_nouveau:ritual_wilden_summon | xp=5
+ars:flight | Leap of Faith | Players near the lit brazier get a short creative flight when they jump, as long as it has Source. Do not wander off mid-air. | ars_nouveau:ritual_flight | ars_nouveau:source_gem_block*4 | xp=7 optional
+-- The Chimera
+ars:wilden | Wilden Safari | Wilden roam at night near their dens in forests, and their drops make foci and essences. They also bite. | kill:ars_nouveau:wilden_hunter*3 ; kill:ars_nouveau:wilden_stalker*3 | ars_nouveau:source_gem_block*4 | xp=7
+ars:chimera | Chimera Time | Toss a Wilden Spike, Horn and Wing on the Summon Wilden ritual before you start it. The Chimera resists cold, so bring tier 2 spells and mobility. | kill:ars_nouveau:wilden_boss | choice:ars:chimera | xp=15 shape=octagon size=1.5
+ars:archmage | Top Shelf Magic | The Archmage Spell Book unlocks tier 3 glyphs. It needs a Wilden Tribute, a Nether Star and a Totem of Undying. | ars_nouveau:archmage_spell_book | choice:ars:archmage | xp=15 shape=diamond size=1.5
+-- Turrets
+ars:turret | Spell Sentry | The Spell Turret casts an inscribed spell on a redstone signal, which automates farms and mining. Mind where it points. | ars_nouveau:basic_spell_turret | ars_nouveau:blank_parchment*4 | xp=4
+ars:prism | Bank Shot | The Spell Prism redirects a spell projectile, and Ars Elemental adds lenses for the Advanced Prism. | ars_nouveau:spell_prism | minecraft:quartz_block*4 | xp=3 optional
+-- Pick an element
+ars:lesser_focus | Pick a Side | The Lesser Focus from Ars Elemental boosts one element and weakens the others. Fire is shown, but any school works. | ars_elemental:lesser_fire_focus | ars_nouveau:fire_essence*3 | xp=6
+ars:mastery | Master Class | The Mark of Mastery needs a Wilden Tribute and all essences, Anima included. | ars_elemental:anima_essence ; ars_elemental:mark_of_mastery | ars_elemental:anima_essence | xp=10
+ars:focus | Playing With Fire | The major Focus of Fire has no drawback, adds new fire effects and gives Spell Damage II while you burn. Standing in lava is still a choice. | ars_elemental:fire_focus | ars_nouveau:source_gem_block*8 | xp=10 shape=diamond size=1.5

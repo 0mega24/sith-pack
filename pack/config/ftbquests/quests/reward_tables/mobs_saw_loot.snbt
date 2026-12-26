@@ -1,11 +1,28 @@
 {
 	id: "0E0E1A509F9E697D"
 	loot_size: 1
-	order_index: 18
+	order_index: 39
 	rewards: [
-		{ count: 2, item: "mob_grinding_utils:saw_upgrade_sharpness" }
-		{ item: "mob_grinding_utils:saw_upgrade_looting" }
-		{ count: 2, item: "mob_grinding_utils:fan_upgrade_speed" }
+		{
+			item: {
+				Count: 1b
+				id: "mob_grinding_utils:saw_upgrade_sharpness"
+			}
+			count: 2
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mob_grinding_utils:saw_upgrade_looting"
+			}
+		}
+		{
+			item: {
+				Count: 1b
+				id: "mob_grinding_utils:fan_upgrade_speed"
+			}
+			count: 2
+		}
 	]
 	title: "Saw Loot"
 }

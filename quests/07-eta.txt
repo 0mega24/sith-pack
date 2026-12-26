@@ -1,0 +1,21 @@
+# Eta | Enchanting and Gems | apotheosis:library | #a274d8
+
+== Books and Shelves | minecraft:enchanting_table | The number on the table is up to you
+-- To level thirty and past it
+start:enchanter | Magic Table | Spend levels and lapis on enchantments. This pack's table also shows Eterna, Quanta and Arcana, in case you missed homework. | minecraft:enchanting_table ; minecraft:lapis_lazuli*16 | minecraft:lapis_lazuli*32 | xp=4
+start:books | Fill the Shelves | Put bookshelves two blocks from the table with air between them. More Eterna means higher levels, no reading required. | minecraft:bookshelf*15 | minecraft:experience_bottle*16 | xp=4
+start:level30 | Magic Number | Fifteen shelves are enough for level 30. Enchant something at that level and act like you planned it. | adv:apotheosis:enchanting/30ench | minecraft:anvil | xp=8 shape=hexagon
+exploration:deepshelf | Deep Reading | Put deepslate around a row of books. This shelf is the first step to stronger enchanting. | apotheosis:dormant_deepshelf | minecraft:book*12 | xp=5 optional
+utility:cy_books | Book It | The Disenchanter moves enchantments onto books, one at a time. The Cyclic Anvil repairs gear with power. | cyclic:disenchanter ; cyclic:anvil | minecraft:book*16 | xp=7 optional
+
+== Gems and Affixes | apotheosis:gem_cutting_table | Loot with a name, and how to make it better
+-- Fancy loot
+exploration:affix | Fancy Loot | Gear from chests and bosses can carry Apothic affixes, so find one. Plain swords are so last dungeon. | adv:apotheosis:affix/root | minecraft:iron_ingot*16 | xp=5
+exploration:salvage | Reduce and Reuse | The Salvaging Table breaks unwanted affix gear into rarity materials. Nothing goes to waste. | apotheosis:salvaging_table ; apotheosis:common_material*4 | minecraft:smooth_stone*16 | xp=6
+exploration:reforge | Reroll the Dice | The Simple Reforging Table rolls new affixes, up to Rare. It costs levels, rarity materials and Sigils of Rebirth. | apotheosis:simple_reforging_table | apotheosis:sigil_of_rebirth*8 ; choice:exploration:gear | xp=8 shape=hexagon size=1.5
+exploration:epicforge | Epic Upgrade | Epic and higher rarities need the full Reforging Table. Its recipe takes netherite and Arcane Sands. | apotheosis:reforging_table | apotheosis:epic_material*8 | xp=15 shape=gear size=1.5
+-- Gems
+exploration:gem | Rock Collection | Gems come from chests, bosses and sometimes mobs you kill yourself. Combine one with an item in a smithing table, and choose wisely, because removing it is costly. | apotheosis:gem | minecraft:anvil | xp=5
+exploration:dust | Anvil Crunch | Drop a spare gem on the ground and let a falling anvil crush it. Very scientific. | apotheosis:gem_dust*4 | minecraft:copper_ingot*16 | xp=4
+exploration:cutting | Gem Surgery | Raise a gem's rarity with Gem Dust, rarity materials and a second gem. The spare does not make it. | apotheosis:gem_cutting_table | apotheosis:gem_dust*4 | xp=5
+exploration:socket | Make Room | A Sigil of Socketing adds a gem slot to an item. Crafting it needs dragon breath, so somebody has to go bottle it. | apotheosis:sigil_of_socketing | apotheosis:gem_fused_slate*8 | xp=8

@@ -1,0 +1,925 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "iota_1"
+	group: "773F0C28C140F185"
+	icon: {
+		Count: 1b
+		id: "laserio:laser_node"
+	}
+	id: "40D6849456B6D81A"
+	images: [
+		{
+			x: 10.5d
+			y: 4.55d
+			width: 24.5d
+			height: 10.617d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/iota_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "78642FFC70781FDF"
+			title: "Easy Pipez-y"
+			x: 1.505d
+			y: 4.75d
+			description: [
+				"Simple pipes move your stuff. Use the Pipez wrench on a side to make it extract."
+			]
+			rewards: [
+				{
+					id: "04473690CA245FDD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "467891B89924DA4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:basic_upgrade"
+					}
+					count: 2
+				}
+				{
+					id: "697C5050B03B6823"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "779A125173587151"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 8L
+				}
+				{
+					id: "34B7C0FA0ECEFE5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:fluid_pipe"
+					}
+					count: 8L
+				}
+				{
+					id: "12B49E524C714994"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:energy_pipe"
+					}
+					count: 8L
+				}
+				{
+					id: "6C493FCC3C3EEAE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:wrench"
+					}
+				}
+			]
+		}
+		{
+			id: "19107DDED5DA07D7"
+			title: "Pipe Dreams"
+			x: 1.505d
+			y: 6.35d
+			description: [
+				"Put an upgrade on the extracting side to add speed and filters."
+			]
+			dependencies: [
+				"78642FFC70781FDF"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "42634BD681475FEF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6E7423CBE1017552"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:filter_destination_tool"
+					}
+				}
+				{
+					id: "7ACC2B0E8F8C4BD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2E67D2C79F0AEF54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20ED5A5C5619904C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:advanced_upgrade"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2EE95C686ADD2267"
+			title: "Laser Mail"
+			x: 5.07d
+			y: 4.75d
+			description: [
+				"Move items, fluids and power wirelessly between nodes."
+			]
+			rewards: [
+				{
+					id: "1AAD432956A6EF50"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "34B47230964F6CC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:laser_wrench"
+					}
+				}
+				{
+					id: "0EDC4FA66D82A452"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "796E3A28BC947F40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:laser_connector"
+					}
+				}
+			]
+		}
+		{
+			id: "48648709405EBF0A"
+			title: "Deal The Cards"
+			x: 5.07d
+			y: 6.35d
+			description: [
+				"A node needs cards, one to extract and one to insert. Link nodes with the Laser Wrench."
+			]
+			dependencies: [
+				"2EE95C686ADD2267"
+			]
+			rewards: [
+				{
+					id: "106F149936592432"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "577801E033D2D467"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:logic_chip"
+					}
+					count: 4
+				}
+				{
+					id: "4F148ED4E19C0171"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "062336379D12744D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:laser_node"
+					}
+					count: 4L
+				}
+				{
+					id: "469F4C7B4FA566D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:card_item"
+					}
+					count: 2L
+				}
+				{
+					id: "041460E1E71A7103"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:card_energy"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "59617C99BA984B91"
+			title: "Hurry Up Lasers"
+			x: 5.07d
+			y: 7.95d
+			description: [
+				"Overclocker cards and nodes make transfers much faster."
+			]
+			dependencies: [
+				"48648709405EBF0A"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "7F0CA544E019DC3A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "48DC4F6F0F6224C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:filter_basic"
+					}
+					count: 2
+				}
+				{
+					id: "687C8486CFFF274A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "59996AD2CB316FD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "18F8882ABF943BE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:overclocker_card"
+					}
+					count: 2L
+				}
+				{
+					id: "2A57F7EA35157D7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:overclocker_node"
+					}
+				}
+			]
+		}
+		{
+			id: "43DD3294023B71C5"
+			title: "Xtra Connected"
+			x: 8.48d
+			y: 4.75d
+			description: [
+				"Use one controller, cables, and a connector on each inventory. Set up channels in the controller and give it power."
+			]
+			rewards: [
+				{
+					id: "3A7AE6991242D3EF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "390FF821DF2CA35F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:machine_frame"
+					}
+					count: 2
+				}
+				{
+					id: "7978FD04B481B956"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "03DB02961608A0F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:controller"
+					}
+				}
+				{
+					id: "155391E567EFC8EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:netcable_blue"
+					}
+					count: 16L
+				}
+				{
+					id: "123F7F2E7F68252A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:connector_blue"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2645C28C00EBCA60"
+			title: "Sharing Is Caring"
+			x: 8.48d
+			y: 6.35d
+			description: [
+				"Routers publish a channel so that two controllers can share it."
+			]
+			dependencies: [
+				"43DD3294023B71C5"
+			]
+			rewards: [
+				{
+					id: "796D5D308BDF4423"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5E28A30CEB8E0DC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:advanced_connector_blue"
+					}
+					count: 2
+				}
+				{
+					id: "3606BCB15DA43F62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "37EFEA39D14F6046"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:router"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "72DD97A796FE898D"
+			title: "Cut The Cord"
+			x: 8.48d
+			y: 7.95d
+			description: [
+				"A wireless router and an antenna carry channels without cable."
+			]
+			dependencies: [
+				"2645C28C00EBCA60"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3B802222AEC03A26"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7DC17849AA0B43DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:antenna_dish"
+					}
+				}
+				{
+					id: "1166B7BBAB2B1A55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3C1B8DD28983BD0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42196AAD5A5A146F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:wireless_router"
+					}
+					count: 2L
+				}
+				{
+					id: "1E8663C0EA749A7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:antenna"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2141BF0A2EF59A30"
+			title: "Node Problem"
+			x: 13.285d
+			y: 4.75d
+			description: [
+				"Put nodes on inventories to join them to a named network, with no pipes at all."
+			]
+			rewards: [
+				{
+					id: "59EF8F539080A544"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3E1EC9D35C1EDE77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:iron_upgrade"
+					}
+					count: 2
+				}
+				{
+					id: "7EC72DAC08EC200B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3C8354F113D7639B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:logistics_node"
+					}
+					count: 4L
+				}
+				{
+					id: "5D50836DB9E326AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:wrench"
+					}
+				}
+			]
+		}
+		{
+			id: "39BF2265B77934E9"
+			title: "Interdimensional Delivery"
+			x: 13.285d
+			y: 6.35d
+			description: [
+				"Both ends need a Dimensional Upgrade to move things between dimensions."
+			]
+			dependencies: [
+				"2141BF0A2EF59A30"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "504261DCD632398E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "0A244DD7863B9D3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:netherite_upgrade"
+					}
+				}
+				{
+					id: "6CAD0D9F4C99C9C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "4EC8AF376996C18A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3FFB96BDC82988DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3AC7DC5FFC01D4FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:dimensional_upgrade"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3CC3EE832F999827"
+			title: "Frame Of Mind"
+			x: 17.98d
+			y: 4.75d
+			description: [
+				"The Machine Frame is the base of RFTools. The Smart Wrench rotates and picks up machines."
+			]
+			rewards: [
+				{
+					id: "5B5AC28351625DFF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "07AD483E04BBC292"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "1BB63BFA295F3514"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6A0FE7EBB5F0C5FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:machine_frame"
+					}
+					count: 2L
+				}
+				{
+					id: "6C549727FB5F9D92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:smartwrench"
+					}
+				}
+			]
+		}
+		{
+			id: "20CB9106742AF8E0"
+			title: "Starter Current"
+			x: 19.76d
+			y: 4.75d
+			description: [
+				"A coal generator and a power cell run your first machines."
+			]
+			dependencies: [
+				"3CC3EE832F999827"
+			]
+			rewards: [
+				{
+					id: "17FF7959695D707A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "11123282B86B8C13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 32
+				}
+				{
+					id: "26587FE92DC57577"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4439185D0B48F516"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:coalgenerator"
+					}
+				}
+				{
+					id: "62A4D4AAA90FD4C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:cell1"
+					}
+				}
+			]
+		}
+		{
+			id: "66DCBD928C27B62E"
+			title: "Shard Work"
+			x: 19.76d
+			y: 6.35d
+			description: [
+				"Craft the shards, then infuse diamonds with them for the better machines."
+			]
+			dependencies: [
+				"20CB9106742AF8E0"
+			]
+			rewards: [
+				{
+					id: "1AF299939E3F2B2E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6C97BE9D8F932852"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "6856618B3750D44A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "60018C00DEDA68B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "18B463E6822BC722"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:dimensionalshard"
+					}
+					count: 4L
+				}
+				{
+					id: "2108D706CA1F06D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:infused_diamond"
+					}
+				}
+			]
+		}
+		{
+			id: "543717678B626BEA"
+			title: "Where's My Stuff"
+			x: 17.98d
+			y: 6.35d
+			description: [
+				"It searches all nearby inventories from one screen. No more opening every chest in shame."
+			]
+			dependencies: [
+				"66DCBD928C27B62E"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "70C65A13BB0F37FD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3C1AC3337F76964E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsstorage:storage_module0"
+					}
+				}
+				{
+					id: "5C2114CB462B3DB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "585CC3219568AF81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsstorage:storage_scanner"
+					}
+				}
+				{
+					id: "42B8CBDBF15F8277"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsstorage:modular_storage"
+					}
+				}
+			]
+		}
+		{
+			id: "76BD26CED8A82A0B"
+			title: "Instant Commute"
+			x: 17.98d
+			y: 7.95d
+			description: [
+				"Teleport between two places with a transmitter, a receiver and a Dialing Device."
+			]
+			dependencies: [
+				"543717678B626BEA"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "45720C69A235269E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6B6BBF72705BA0EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:charged_porter"
+					}
+				}
+				{
+					id: "569B69DDDD348F8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7E19F7C0A3642621"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "09667E3BE9272DA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:matter_transmitter"
+					}
+				}
+				{
+					id: "531220FA7BB3DEC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:matter_receiver"
+					}
+				}
+				{
+					id: "7694BB94F105F2DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:dialing_device"
+					}
+				}
+			]
+		}
+	]
+	title: "Pipes, Lasers, Nodes"
+}

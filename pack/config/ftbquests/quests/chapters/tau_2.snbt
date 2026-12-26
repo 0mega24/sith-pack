@@ -1,0 +1,657 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "tau_2"
+	group: "4ACACDA4B2AF761D"
+	icon: {
+		Count: 1b
+		id: "hostilenetworks:deep_learner"
+	}
+	id: "40D099362F220FD2"
+	images: [
+		{
+			x: 10.5d
+			y: 4.7d
+			width: 24.5d
+			height: 10.967d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/tau_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "286CD5CCB172C49D"
+			title: "Hands-On Research"
+			x: 6.6d
+			y: 4.75d
+			description: [
+				"Kill 100 zombies yourself. Mob Masher kills do not count for this quest, so grab a sword."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "0E5509E00C034859"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "60EFF4810611E0BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:saw_upgrade_looting"
+					}
+					count: 3
+				}
+				{
+					id: "040C7765932CCDC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7C3E59E15262DE0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "69F057A7E62920E8"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 100L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:zombie"}
+					}
+				}
+			]
+		}
+		{
+			id: "4B8B82822CC9B702"
+			title: "Study Hall"
+			x: 9.2d
+			y: 4.75d
+			description: [
+				"Kill mobs with a data model in your Deep Learner to train it. It is homework you do with a sword."
+			]
+			dependencies: [
+				"286CD5CCB172C49D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1296472C4C4FD899"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "00FEC0778A0B6357"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clay_ball"
+					}
+					count: 8
+				}
+				{
+					id: "7A34F21781837737"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "33C7645AAE23CE5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:deep_learner"
+					}
+				}
+			]
+		}
+		{
+			id: "536F68C8FEFD9DE1"
+			title: "Tune In"
+			x: 11.8d
+			y: 4.75d
+			description: [
+				"Right-click a mob with the Model Framework to tune it, then put it in the Deep Learner."
+			]
+			dependencies: [
+				"4B8B82822CC9B702"
+			]
+			rewards: [
+				{
+					id: "1E46E336E2AF81C9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0A25898DF2D31144"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "15E81E92CE308478"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "434EF62CBEA85BE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+				}
+			]
+		}
+		{
+			id: "0AE68E5E3F34790E"
+			title: "First Lessons"
+			x: 14.4d
+			y: 4.75d
+			description: [
+				"A Faulty model has 0% accuracy. Deliver the killing blow until it is Basic."
+			]
+			dependencies: [
+				"536F68C8FEFD9DE1"
+			]
+			rewards: [
+				{
+					id: "130357CC4118764E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "02378DEC193453C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 16
+				}
+				{
+					id: "793EBC88ECDD9378"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "240A3E6B272E3EB5"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:zombie"}
+					}
+				}
+			]
+		}
+		{
+			id: "5E754B12349A0F41"
+			title: "Matrix Stockpile"
+			x: 1.247d
+			y: 8.25d
+			description: [
+				"Every simulation uses up one Prediction Matrix. Make plenty."
+			]
+			rewards: [
+				{
+					id: "383D10FEAC8C8E0B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "12D580AE0B839703"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clay_ball"
+					}
+					count: 16
+				}
+				{
+					id: "2A47E315AFBFB333"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5DF008A22ADDA624"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "58498AB77A80FBB8"
+			title: "Pretend Fighting"
+			x: 3.042d
+			y: 8.25d
+			description: [
+				"A trained model in the Simulation Chamber uses power to make predictions, and it also gains data. All the monsters stay imaginary."
+			]
+			dependencies: [
+				"5E754B12349A0F41"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "64380E955A69B80B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "694964DB2DAE268E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 32
+				}
+				{
+					id: "5B3E428B05BA57E3"
+					type: "choice"
+					table_id: 8165717446552947167L
+				}
+				{
+					id: "60D2870670BDB5BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "25EF39C09A0B7BE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7985B4AA107B8487"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:sim_chamber"
+					}
+				}
+			]
+		}
+		{
+			id: "0E3545A8A116356C"
+			title: "Loot Printer"
+			x: 4.836d
+			y: 8.25d
+			description: [
+				"The Loot Fabricator turns mob predictions into the drops you choose."
+			]
+			dependencies: [
+				"58498AB77A80FBB8"
+			]
+			rewards: [
+				{
+					id: "2711B5D216074DEA"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "244C5C935456A27B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 4
+				}
+				{
+					id: "0EB73A3615A9F900"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "2C488DEABEEBB126"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17AB448652EC4791"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:loot_fabricator"
+					}
+				}
+			]
+		}
+		{
+			id: "4F8068072E2BE336"
+			title: "Hotter Predictions"
+			x: 8.635d
+			y: 8.25d
+			description: [
+				"4 Overworld Predictions around netherrack make a Nether Prediction."
+			]
+			rewards: [
+				{
+					id: "751B90C64F9955BF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "646B2273F9D0FEB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:end_stone"
+					}
+					count: 4
+				}
+				{
+					id: "06B4A98CB7AF2D06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7E424F1ED1E98655"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "640CBAEA93D00B4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:nether_prediction"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "29675C2BDE0D2254"
+			title: "Ender Matter"
+			x: 11.235d
+			y: 8.25d
+			description: [
+				"4 Nether Predictions around End Stone make an Ender Prediction. Craft it into End materials."
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "32C8B423B0905D45"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "565ED036752C00AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shulker_shell"
+					}
+					count: 2
+				}
+				{
+					id: "46213EB5ECC6CAA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "739351EB049FAADF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3EEA70950EE18C95"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "239CCE024C639122"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:end_prediction"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "6AE0554B5B833D8F"
+			title: "Copy And Crush"
+			x: 16.093d
+			y: 8.25d
+			description: [
+				"The Mob Duplicator copies a mob held in the Imprisonment Tool, and the Crusher turns it into drops and essence."
+			]
+			rewards: [
+				{
+					id: "0D0018E76937ABBE"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "676FB4D6639B0B44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ghast_tear"
+					}
+					count: 2
+				}
+				{
+					id: "1D20EFC01668FC18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "7142344C6A65BEAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "40032C903B1F6EFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_imprisonment_tool"
+					}
+				}
+				{
+					id: "16465023B0977163"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_duplicator"
+					}
+				}
+				{
+					id: "6F04FA6A08672C17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_crusher"
+					}
+				}
+			]
+		}
+		{
+			id: "4EC451202FD8270C"
+			title: "Soul Searching"
+			x: 18.693d
+			y: 8.25d
+			description: [
+				"Build the Soul Laser with sculk parts from the Deep Dark. Walk softly there, because the Warden has excellent hearing."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "3FB2C07F1EBC1B5B"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "6C429D4DDDEAF505"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoingsouls:soul_surge"
+					}
+				}
+				{
+					id: "7BE6D1795B8FE081"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "2AE5F03BF1E1036A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4517EAA4C257BE73"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7936D534BB42EC43"
+					type: "biome"
+					biome: "minecraft:deep_dark"
+				}
+				{
+					id: "3FC0F7E5C613BD46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoingsouls:soul_laser_base"
+					}
+				}
+				{
+					id: "4E6518680954C94F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoingsouls:soul_network_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+	]
+	title: "Pretend Monsters"
+}

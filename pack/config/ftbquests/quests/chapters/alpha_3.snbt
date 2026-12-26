@@ -1,0 +1,1157 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "alpha_3"
+	group: "6743EDAA82120443"
+	icon: {
+		Count: 1b
+		id: "minecraft:golden_apple"
+	}
+	id: "3DC09FF27257D7A3"
+	images: [
+		{
+			x: 10.5d
+			y: 5.5d
+			width: 24.5d
+			height: 12.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/alpha_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3434CE9736E2640A"
+			title: "Ten Hearts"
+			x: 1.475d
+			y: 4.75d
+			description: [
+				"The red row is your health. Falls, fire, lava, water and teeth all take from it."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:poppy"
+			}
+			rewards: [
+				{
+					id: "03516A65C608CD05"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "05587F120F607AC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:apple"
+					}
+					count: 4
+				}
+				{
+					id: "29CEDE6BE0C65886"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0FA16B4E5C561B61"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4FC17FEF13D22B67"
+			title: "Eat to Heal"
+			x: 3.725d
+			y: 4.75d
+			description: [
+				"With a nearly full food bar, hearts come back alone. Bread is the easy way to keep it full."
+			]
+			dependencies: [
+				"3434CE9736E2640A"
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:bread"
+			}
+			rewards: [
+				{
+					id: "4C0A7588B9EE745B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1B30BEDFC325D4AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "324D4CBEA74DD550"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "55CC1D82D6096F72"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1C25401BB7B91105"
+			title: "A Shiny Apple"
+			x: 5.975d
+			y: 4.75d
+			description: [
+				"An apple with eight gold ingots around it. It heals you in the middle of a fight."
+			]
+			dependencies: [
+				"4FC17FEF13D22B67"
+			]
+			rewards: [
+				{
+					id: "70CD482E82F48F7F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0E991D0493AF30AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:apple"
+					}
+					count: 8
+				}
+				{
+					id: "61618E5C7ABC7AE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0F17E73168938261"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+			]
+		}
+		{
+			id: "3240596D34531301"
+			title: "Mushroom Stew"
+			x: 8.225d
+			y: 4.75d
+			description: [
+				"One red mushroom, one brown, one bowl. The cook in the dark forest approves."
+			]
+			dependencies: [
+				"1C25401BB7B91105"
+			]
+			rewards: [
+				{
+					id: "5AFD4C70F8347E8B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2B5533FC2DBD951B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bowl"
+					}
+					count: 4
+				}
+				{
+					id: "17D18623CE37A64C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19A0A9EA5FE2D404"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:mushroom_stew"
+					}
+				}
+			]
+		}
+		{
+			id: "145FB08234AFCB65"
+			title: "Milk Fixes It"
+			x: 10.475d
+			y: 4.75d
+			description: [
+				"Poison, slowness and most bad things stop when you drink milk. The cow does not mind."
+			]
+			dependencies: [
+				"3240596D34531301"
+			]
+			rewards: [
+				{
+					id: "5D76142DBA6DDA35"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3390C04545325561"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat"
+					}
+					count: 8
+				}
+				{
+					id: "36921151CA0A220F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "63069E59C27589D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "5E2F1D1099BA921D"
+			title: "You Keep Everything"
+			x: 14.075d
+			y: 4.75d
+			description: [
+				"You wake up in your bed with all your things. Really. So go and look in that cave."
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "minecraft:totem_of_undying"
+			}
+			rewards: [
+				{
+					id: "7C352C0E9B02FF35"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "130824C7DE4B4B42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:compass"
+					}
+				}
+				{
+					id: "370F05FF5A9C062D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6DEF888479B76166"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5FE842F051ABE451"
+			title: "Not Dead Yet"
+			x: 16.675d
+			y: 4.75d
+			description: [
+				"At zero hearts you lie down first. A friend can hold right-click on you to help you up."
+			]
+			dependencies: [
+				"5E2F1D1099BA921D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:player_head"
+			}
+			rewards: [
+				{
+					id: "29622E1C685B74A4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "22485BC4DA1DA7F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:compass"
+					}
+				}
+				{
+					id: "102FBC5404DD32F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "66FACC55D07B9F46"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "65C175B486819E27"
+			title: "Go Back There"
+			x: 19.275d
+			y: 4.75d
+			description: [
+				"Type /back and you stand where you died. Check that the thing that did it has left."
+			]
+			dependencies: [
+				"5FE842F051ABE451"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:recovery_compass"
+			}
+			rewards: [
+				{
+					id: "67241A537569C785"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2C4B34367486A8CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "6F384F2A10C8E05B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7B60BC9D17F6561B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "18821398B8D7A43D"
+			title: "Leather First"
+			x: 1.6d
+			y: 8.25d
+			description: [
+				"A chestplate from eight leather. Half an hour of cows, and you take less from every hit."
+			]
+			rewards: [
+				{
+					id: "4A0B6CE3DC22919C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "10EE0B2C29BFC43A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 8
+				}
+				{
+					id: "4F01AE7F319B6625"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "272748144219E383"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "3EF21C3A0C518715"
+			title: "A Door You Carry"
+			x: 4.1d
+			y: 8.25d
+			description: [
+				"Six planks and one iron. Hold right-click: arrows bounce off, and so do most creeper blasts."
+			]
+			dependencies: [
+				"18821398B8D7A43D"
+			]
+			rewards: [
+				{
+					id: "4D392C8E502E0BAF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "70AD5DEC623B53B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "79E8559630062C3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0D6DF54CDEAD4570"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shield"
+					}
+				}
+			]
+		}
+		{
+			id: "7D58B36BDB857695"
+			title: "From Over Here"
+			x: 4.1d
+			y: 9.85d
+			description: [
+				"Hold right-click to pull, let go to shoot. Creepers can't blow up what they can't reach."
+			]
+			dependencies: [
+				"3EF21C3A0C518715"
+			]
+			rewards: [
+				{
+					id: "5D504EDE17CF2FAC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5EB049338A683CF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "02122F6AF7D95E48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A984FC496BBFD92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bow"
+					}
+				}
+			]
+		}
+		{
+			id: "5249065B3D714859"
+			title: "More Arrows"
+			x: 1.6d
+			y: 9.85d
+			description: [
+				"Flint, stick, feather. Four at a time."
+			]
+			dependencies: [
+				"7D58B36BDB857695"
+			]
+			rewards: [
+				{
+					id: "0C9AE8ADD01A7D5F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "742E269319ABC21E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 8
+				}
+				{
+					id: "67C8D3DC0318BB14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "653A2503CD48C2B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "4D24A5E77698AA35"
+			title: "Zombie"
+			x: 7.463d
+			y: 8.25d
+			description: [
+				"Slow, loud, burns in the morning. Hit it, step back, hit it again."
+			]
+			rewards: [
+				{
+					id: "46D0685055486F15"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "52D5657D91A613E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "125C0E4CCCC90B2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "361C836AE967B376"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:zombie"}
+					}
+				}
+			]
+		}
+		{
+			id: "1E267935C2270CFB"
+			title: "Skeleton"
+			x: 9.488d
+			y: 8.25d
+			description: [
+				"It shoots from far away. Hold up the shield and walk at it."
+			]
+			rewards: [
+				{
+					id: "562E76E7FA966C43"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5383E26F0F9FD1AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 8
+				}
+				{
+					id: "5C9F665D93C90C57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3DDB79171E17EEEC"
+					type: "kill"
+					entity: "minecraft:skeleton"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:skeleton"}
+					}
+				}
+			]
+		}
+		{
+			id: "4CB1909A7B5CA832"
+			title: "Spider"
+			x: 11.512d
+			y: 8.25d
+			description: [
+				"It climbs walls and jumps. By day it leaves you alone, if you leave it alone."
+			]
+			rewards: [
+				{
+					id: "0CF0398E786DB120"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3DA16C1B4BA9809D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 8
+				}
+				{
+					id: "493574E23ADB278B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3E29DA8F6386BE41"
+					type: "kill"
+					entity: "minecraft:spider"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:spider"}
+					}
+				}
+			]
+		}
+		{
+			id: "5B6AB910475A9CF9"
+			title: "Creeper"
+			x: 13.537d
+			y: 8.25d
+			description: [
+				"Green, quiet, explodes. When it hisses, run. When it stops, hit it once and run again."
+			]
+			rewards: [
+				{
+					id: "055482CD946C280E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "70B58F81181AA78C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "068906C8C9F461B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "068B69418D7F96B5"
+					type: "kill"
+					entity: "minecraft:creeper"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:creeper"}
+					}
+				}
+			]
+		}
+		{
+			id: "0ED7ABBB3476CE5F"
+			title: "Enderman"
+			x: 7.463d
+			y: 9.85d
+			description: [
+				"Tall and black. Do not look at its face. If you did, stand in water."
+			]
+			rewards: [
+				{
+					id: "0C7F985C61F18FEC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "645DF113D7C277FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "379AD04BE1192C52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "417B814DE6C59C49"
+					type: "kill"
+					entity: "minecraft:enderman"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:enderman"}
+					}
+				}
+			]
+		}
+		{
+			id: "00C394C303F21553"
+			title: "Drowned"
+			x: 9.488d
+			y: 9.85d
+			description: [
+				"A zombie that learned to swim. Some of them throw a trident."
+			]
+			rewards: [
+				{
+					id: "5B0BAA7935C0B0DA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5E9A0F12ECCD0612"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_cod"
+					}
+					count: 8
+				}
+				{
+					id: "6228DF05BD089E1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4BCD22DCC575F08B"
+					type: "kill"
+					entity: "minecraft:drowned"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:drowned"}
+					}
+				}
+			]
+		}
+		{
+			id: "6D539CA8FA535386"
+			title: "Slime"
+			x: 11.512d
+			y: 9.85d
+			description: [
+				"Swamps, at night. A large one becomes small ones. They are almost friendly."
+			]
+			rewards: [
+				{
+					id: "3C706A6957A83FF9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "643FB41F778CF170"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:slime_ball"
+					}
+					count: 8
+				}
+				{
+					id: "737396F146B21D92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3C23B66B903E980D"
+					type: "kill"
+					entity: "minecraft:slime"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:slime"}
+					}
+				}
+			]
+		}
+		{
+			id: "1297D9408457C1FC"
+			title: "Witch"
+			x: 13.537d
+			y: 9.85d
+			description: [
+				"It throws potions and drinks its own. Use the bow, or be very quick."
+			]
+			rewards: [
+				{
+					id: "49BC41C61599BC93"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "694115F09368EFCC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 8
+				}
+				{
+					id: "0B564EA53625C1AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1B01C4FED8BBC739"
+					type: "kill"
+					entity: "minecraft:witch"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:witch"}
+					}
+				}
+			]
+		}
+		{
+			id: "5FCB9785A0E5DC40"
+			title: "Light Every Corner"
+			x: 16.9d
+			y: 8.25d
+			description: [
+				"One torch for each eight steps is enough. Look behind the stairs too."
+			]
+			rewards: [
+				{
+					id: "4D3FD6B57991A948"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "203D377398CEE6AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lantern"
+					}
+					count: 4
+				}
+				{
+					id: "1336F66933FCE0C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "08F80D5840CE5BD1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "202D048E5ABCAC46"
+			title: "Lanterns"
+			x: 19.4d
+			y: 8.25d
+			description: [
+				"A torch in a cage of iron nuggets. Brighter, and it can hang."
+			]
+			dependencies: [
+				"5FCB9785A0E5DC40"
+			]
+			rewards: [
+				{
+					id: "57936DEF93831299"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5C50CE36F311EE50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chain"
+					}
+					count: 8
+				}
+				{
+					id: "2E03DFAB3813A889"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "465FBB1274D3FE0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lantern"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0B7D08BBA277EE56"
+			title: "Nobody Spawns Here"
+			x: 19.4d
+			y: 9.85d
+			description: [
+				"A Mega Torch stops monsters in a very large area around it. Put one in the middle of your home."
+			]
+			dependencies: [
+				"202D048E5ABCAC46"
+			]
+			shape: "hexagon"
+			rewards: [
+				{
+					id: "4066C7C98E6032D3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0B2C71341480232A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 64
+				}
+				{
+					id: "085587853602C9AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0BCB23E1E1BA4B6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "torchmaster:megatorch"
+					}
+				}
+			]
+		}
+		{
+			id: "2F03BAD0A24D67D4"
+			title: "A Big Friend"
+			x: 16.9d
+			y: 9.85d
+			description: [
+				"Four iron blocks in a T and a carved pumpkin on top. It throws monsters into the air."
+			]
+			dependencies: [
+				"0B7D08BBA277EE56"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:carved_pumpkin"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "11317BF6EFE4978E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3715EAC4B992AECF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 4
+				}
+				{
+					id: "52FF0EE4EC1413AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6BA6BC6BA99377A6"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "Staying Alive"
+}

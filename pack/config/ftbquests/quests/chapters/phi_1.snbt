@@ -1,0 +1,773 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "phi_1"
+	group: "03A93FF69178A378"
+	icon: {
+		Count: 1b
+		id: "minecraft:nether_star"
+	}
+	id: "3DFCCE60793236DB"
+	images: [
+		{
+			x: 10.5d
+			y: 3.75d
+			width: 24.5d
+			height: 8.75d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/phi_1.png"
+			order: -1
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0526204423939A2B"
+			title: "Deep Dive"
+			x: 1.506d
+			y: 4.75d
+			description: [
+				"Find an Ocean Monument; night vision and water breathing make the dive much easier. Holding your breath is not a strategy."
+			]
+			rewards: [
+				{
+					id: "7629ACA05500DE55"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1346E7CAD45BAEBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:turtle_helmet"
+					}
+				}
+				{
+					id: "0F32BEEEDFA7F68B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "626DE1F23CEE12E7"
+					type: "structure"
+					structure: "betteroceanmonuments:ocean_monument"
+				}
+			]
+		}
+		{
+			id: "3EF69D8DD7FAD3A5"
+			title: "Grumpy Fish"
+			x: 3.817d
+			y: 4.75d
+			description: [
+				"Elder Guardians give Mining Fatigue, which milk removes for a while. Kill one."
+			]
+			dependencies: [
+				"0526204423939A2B"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7995B848287CCABB"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4F68E50B9ECB5B6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:heart_of_the_sea"
+					}
+				}
+				{
+					id: "67D2D51C12BD619A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nautilus_shell"
+					}
+					count: 8
+				}
+				{
+					id: "240DDC35C2145E07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sponge"
+					}
+					count: 16
+				}
+				{
+					id: "211AC82D370D8C2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "38ACCE1FA02D7A5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "38499B249523BA2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "259075079F39AD39"
+					type: "kill"
+					entity: "minecraft:elder_guardian"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:elder_guardian"}
+					}
+				}
+			]
+		}
+		{
+			id: "7AEC4A2857A18428"
+			title: "Asking for Trouble"
+			x: 6.128d
+			y: 4.75d
+			description: [
+				"Kill the captain with the banner to get Bad Omen. Drink milk if you are not ready for a raid."
+			]
+			dependencies: [
+				"3EF69D8DD7FAD3A5"
+			]
+			rewards: [
+				{
+					id: "077211493141EA5A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3468937E8DEE91E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shield"
+					}
+				}
+				{
+					id: "50018AD56A4D72A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "28468B5D90C68CB1"
+					type: "structure"
+					structure: "#minecraft:pillager_outpost"
+				}
+			]
+		}
+		{
+			id: "59E8B59D8519898F"
+			title: "Rude Wizard"
+			x: 6.128d
+			y: 6.35d
+			description: [
+				"Evokers appear in mansions and later raid waves, and they drop a Totem of Undying. Their loss, your insurance."
+			]
+			dependencies: [
+				"7AEC4A2857A18428"
+			]
+			rewards: [
+				{
+					id: "55952366DA7DCF3A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "10146EB9E840F6D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "1ABA484C47767995"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "17E944B2869F0B34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "78CD2F6BCB47B38B"
+					type: "kill"
+					entity: "minecraft:evoker"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:evoker"}
+					}
+				}
+			]
+		}
+		{
+			id: "50A1FE759E9DCA48"
+			title: "Village Hero"
+			x: 3.817d
+			y: 6.35d
+			description: [
+				"Walk into a village with Bad Omen and win every wave. Autographs later."
+			]
+			dependencies: [
+				"59E8B59D8519898F"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "3A158891E34FFE43"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "0D9F1119668E8330"
+					type: "choice"
+					table_id: 5918387238697384482L
+				}
+				{
+					id: "3F4544A3A3AED934"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "38C34B8411EA0066"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6D9FB59306398AFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "61271C6E7E8D924E"
+					type: "advancement"
+					advancement: "minecraft:adventure/hero_of_the_village"
+				}
+			]
+		}
+		{
+			id: "6CC02B71B5BCD163"
+			title: "Plan B"
+			x: 1.506d
+			y: 6.35d
+			description: [
+				"Evokers in raids and woodland mansions drop a Totem of Undying. Put it in your Charm slot (open the Curios tab in your inventory). It saves you from death without being in your hand."
+			]
+			dependencies: [
+				"50A1FE759E9DCA48"
+			]
+			rewards: [
+				{
+					id: "0B9F5D5160D0F761"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "41584A55FA7FC444"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "16E69B19794B5103"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "664D52786F1E9ECC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1498C308C44B9950"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+				}
+			]
+		}
+		{
+			id: "0B768CF7FD8170BC"
+			title: "Skull Shopping"
+			x: 9.875d
+			y: 4.75d
+			description: [
+				"Wither Skeletons live in Nether fortresses, and Looting on your sword raises the skull chance. They are very attached to their heads."
+			]
+			rewards: [
+				{
+					id: "3AF0D3337FACE123"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1336B21A47B24329"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "17D05A57CFB39240"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "657A767A91D6CB11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2B0AB411F33AD4B9"
+					type: "kill"
+					entity: "minecraft:wither_skeleton"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither_skeleton"}
+					}
+				}
+				{
+					id: "00E0B0A9AE1CFC79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+				}
+			]
+		}
+		{
+			id: "6F64E30BA2BA379F"
+			title: "Some Assembly Required"
+			x: 12.475d
+			y: 4.75d
+			description: [
+				"Collect 3 skulls and 4 soul sand. Place the sand as a T and the skulls on top, the last skull last."
+			]
+			dependencies: [
+				"0B768CF7FD8170BC"
+			]
+			rewards: [
+				{
+					id: "3D6DD28FC055037A"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "20098BB5B78B364C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 6
+				}
+				{
+					id: "18EC9D0913122EE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6416D8DF9829BF9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "755B459200391011"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+					count: 3L
+				}
+				{
+					id: "545FA4579CFA7181"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0DF4388B8745132B"
+			title: "Three Bad Heads"
+			x: 12.475d
+			y: 6.35d
+			description: [
+				"It explodes when it spawns and breaks blocks. Fight it deep underground, far from your base."
+			]
+			dependencies: [
+				"6F64E30BA2BA379F"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "75FE1528F571148E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "228A38912E0D455E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:beacon"
+					}
+				}
+				{
+					id: "02A186FFCE67702B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+					count: 3
+				}
+				{
+					id: "537FEFFCC053D48C"
+					type: "choice"
+					table_id: 3411349071858645426L
+				}
+				{
+					id: "24D4918FB2DDA248"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 20
+				}
+				{
+					id: "355FBC3262A04A99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "18D6A89CC37FA596"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "479A449D3BA30F00"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither"}
+					}
+				}
+			]
+		}
+		{
+			id: "66F904BA9DF6C7C4"
+			title: "Shine On"
+			x: 9.875d
+			y: 6.35d
+			description: [
+				"Put the beacon on a pyramid of iron, gold, diamond, emerald or netherite blocks and pick an effect."
+			]
+			dependencies: [
+				"0DF4388B8745132B"
+			]
+			optional: true
+			rewards: [
+				{
+					id: "181846B9828A1A35"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "35F8153D332B21C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 9
+				}
+				{
+					id: "05B758F5618A54D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "481D05159DEC43DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "26B03BCE28A195ED"
+					type: "advancement"
+					advancement: "minecraft:nether/create_beacon"
+				}
+			]
+		}
+		{
+			id: "290C8767906C6517"
+			title: "Hush Now"
+			x: 17.858d
+			y: 4.75d
+			description: [
+				"Look for the Deep Dark under mountains. Sneak, and use wool to muffle sound; library rules, but deadlier."
+			]
+			rewards: [
+				{
+					id: "0BEAEF3FEACDBE5A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2D1D03B535D5E254"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 64
+				}
+				{
+					id: "4FD6AC9DA23405FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4A4BE553DCD4F0F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "35426EA58DAD2E60"
+					type: "structure"
+					structure: "minecraft:ancient_city"
+				}
+			]
+		}
+		{
+			id: "706FD312DAE9855F"
+			title: "Do Not Disturb"
+			x: 17.858d
+			y: 6.35d
+			description: [
+				"Sculk shriekers summon it, and its sonic boom goes through armor. Attack from range and from high ground."
+			]
+			dependencies: [
+				"290C8767906C6517"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "2809EF26C77B9C93"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "16054B13723706A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:echo_shard"
+					}
+					count: 8
+				}
+				{
+					id: "5C544C3446F306BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:warden_tendril"
+					}
+					count: 2
+				}
+				{
+					id: "27994D02A1F5D5D5"
+					type: "choice"
+					table_id: 3196203910695641919L
+				}
+				{
+					id: "0E635C0262A1326C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "113CC2A970ADAFD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "46BBA8811F66A780"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0D15A8F8CB8FC55F"
+					type: "kill"
+					entity: "minecraft:warden"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:warden"}
+					}
+				}
+			]
+		}
+	]
+	title: "Fights in a Fair Order"
+}

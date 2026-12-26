@@ -1,0 +1,33 @@
+# Phi | Bosses | minecraft:wither_skeleton_skull | #d9534f
+
+== Fights in a Fair Order | minecraft:nether_star | From a grumpy fish to three bad heads
+-- Warm up
+bosses:monument | Deep Dive | Find an Ocean Monument; night vision and water breathing make the dive much easier. Holding your breath is not a strategy. | structure:betteroceanmonuments:ocean_monument | minecraft:turtle_helmet | xp=4
+bosses:elder | Grumpy Fish | Elder Guardians give Mining Fatigue, which milk removes for a while. Kill one. | kill:minecraft:elder_guardian*1 | minecraft:heart_of_the_sea ; minecraft:nautilus_shell*8 ; minecraft:sponge*16 | xp=10 shape=diamond size=1.5
+bosses:outpost | Asking for Trouble | Kill the captain with the banner to get Bad Omen. Drink milk if you are not ready for a raid. | structure:#minecraft:pillager_outpost | minecraft:shield | xp=4
+bosses:evoker | Rude Wizard | Evokers appear in mansions and later raid waves, and they drop a Totem of Undying. Their loss, your insurance. | kill:minecraft:evoker*1 | minecraft:golden_apple*4 | xp=8
+bosses:raid | Village Hero | Walk into a village with Bad Omen and win every wave. Autographs later. | adv:minecraft:adventure/hero_of_the_village | choice:bosses:raid | xp=12 shape=hexagon size=1.5
+start:totem | Plan B | Evokers in raids and woodland mansions drop a Totem of Undying. Put it in your Charm slot (open the Curios tab in your inventory). It saves you from death without being in your hand. | minecraft:totem_of_undying | minecraft:golden_apple*2 | xp=5
+-- The Wither
+bosses:witherskel | Skull Shopping | Wither Skeletons live in Nether fortresses, and Looting on your sword raises the skull chance. They are very attached to their heads. | kill:minecraft:wither_skeleton*10 ; minecraft:wither_skeleton_skull | minecraft:soul_sand*4 | xp=6
+bosses:skulls | Some Assembly Required | Collect 3 skulls and 4 soul sand. Place the sand as a T and the skulls on top, the last skull last. | minecraft:wither_skeleton_skull*3 ; minecraft:soul_sand*4 | minecraft:golden_apple*6 | xp=6
+bosses:wither | Three Bad Heads | It explodes when it spawns and breaks blocks. Fight it deep underground, far from your base. | kill:minecraft:wither*1 | minecraft:beacon ; minecraft:wither_skeleton_skull*3 ; choice:bosses:wither | xp=20 shape=gear size=1.5
+bosses:beacon | Shine On | Put the beacon on a pyramid of iron, gold, diamond, emerald or netherite blocks and pick an effect. | adv:minecraft:nether/create_beacon | minecraft:iron_block*9 | xp=6 optional
+-- The Warden
+bosses:city | Hush Now | Look for the Deep Dark under mountains. Sneak, and use wool to muffle sound; library rules, but deadlier. | structure:minecraft:ancient_city | minecraft:white_wool*64 | xp=8
+bosses:warden | Do Not Disturb | Sculk shriekers summon it, and its sonic boom goes through armor. Attack from range and from high ground. | kill:minecraft:warden*1 | minecraft:echo_shard*8 ; apotheosis:warden_tendril*2 ; choice:bosses:warden | xp=25 shape=gear size=1.5
+
+== Mutants | mutantmonsters:mutant_skeleton_chestplate | The same monsters, larger and in a bad mood
+-- Zombie
+bosses:mzombie | Extra Large Zombie | Mutant Zombies are rare night spawns. When one falls, set it on fire with flint and steel or it stands up again. | kill:mutantmonsters:mutant_zombie*1 | minecraft:netherite_scrap*4 ; minecraft:flint_and_steel | xp=10 shape=diamond size=1.5
+bosses:hammer | Hulk Smash | The zombie drops the Hulk Hammer; kill another Mutant Zombie with it. Family reunion, the hard way. | minecraft:flint_and_steel ; adv:mutantmonsters:hulk_smash | minecraft:enchanted_golden_apple | xp=10 optional
+-- Skeleton
+bosses:mskeleton | Bone to Pick | Its arrows hit very hard, so keep cover between you. It drops bones that become armor. | kill:mutantmonsters:mutant_skeleton*1 | minecraft:diamond*8 | xp=10 shape=diamond size=1.5
+bosses:skelarmor | Rib Cage Chic | Craft the limbs, ribs and shoulder pads into the Mutant Skeleton chestplate. Fashion is whatever survives. | mutantmonsters:mutant_skeleton_chestplate | minecraft:crossbow | xp=6 optional
+-- Creeper
+bosses:mcreeper | Maximum Hiss | It jumps, summons minions and explodes when it dies. Run when it starts to swell. | kill:mutantmonsters:mutant_creeper*1 | minecraft:netherite_scrap*4 ; minecraft:iron_ingot*16 | xp=10 shape=diamond size=1.5
+bosses:minion | Little Boom | Hatch the egg it leaves behind and tame the little one. Parenting has never been this explosive. | adv:mutantmonsters:you_da_bomby | minecraft:tnt*16 | xp=6 optional
+-~ And the rest
+bosses:menderman | Block Thrower | The Mutant Enderman teleports and throws blocks. Keep moving and watch the sky. | kill:mutantmonsters:mutant_enderman*1 | minecraft:ender_pearl*16 ; minecraft:enchanted_golden_apple | xp=12 shape=diamond size=1.5
+bosses:apothboss | Name Tag Villains | Named monsters with glowing gear are mini bosses; kill one and take its loot. They dressed up just for you. | adv:apotheosis:affix/boss | apotheosis:sigil_of_socketing*3 | xp=8
+bosses:slayer | Slayer of All | The vanilla bosses and the four mutants are dead. Gaia and the Chaos Guardian are still waiting, so do not unpack yet. | check | choice:bosses:slayer | xp=25 shape=octagon size=1.5

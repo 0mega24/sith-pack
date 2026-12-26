@@ -1,0 +1,1116 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "mu_2"
+	group: "07650712D64BAD64"
+	icon: {
+		Count: 1b
+		id: "mekanismgenerators:fission_reactor_casing"
+	}
+	id: "09D24A4F6CCF5013"
+	images: [
+		{
+			x: 10.5d
+			y: 4.7d
+			width: 24.5d
+			height: 10.967d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/mu_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7B1A46AEF184C8B5"
+			title: "Gas Money"
+			x: 1.574d
+			y: 4.75d
+			description: [
+				"Burn hydrogen from an Electrolytic Separator, or ethylene for far more power."
+			]
+			rewards: [
+				{
+					id: "0E272321FF457E12"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "68A45D109F7D0CA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:electrolytic_core"
+					}
+				}
+				{
+					id: "713D304E5046CFA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "68EF196D38A82C7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "208F637953CFFBEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:gas_burning_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "5A64EA6DEE90D083"
+			title: "Salty Tower"
+			x: 4.022d
+			y: 4.75d
+			description: [
+				"Build a solar-heated tower to turn water into brine, then a second one to turn brine into lithium. Any power source will do for your base."
+			]
+			dependencies: [
+				"7B1A46AEF184C8B5"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "493F5A69CA151A21"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "667C4FFEC5135265"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_block"
+					}
+					count: 16
+				}
+				{
+					id: "6A83FF63BCC1D193"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "05A8AE1E8EC8B3D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "373BC95E696F968A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_controller"
+					}
+				}
+				{
+					id: "2DF92F7DF3E2E42F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_valve"
+					}
+					count: 2L
+				}
+				{
+					id: "7F567F63887C4231"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_block"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "72EA353A3C60371A"
+			title: "Suit Up"
+			x: 7.208d
+			y: 4.75d
+			description: [
+				"Wear the full Hazmat Suit near anything radioactive. Do this before you touch the reactor."
+			]
+			rewards: [
+				{
+					id: "36A3411B90571886"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1D8553D1107123EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:dosimeter"
+					}
+				}
+				{
+					id: "603A87B1BEA2DDA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4FBE0BAC334CDCE3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_mask"
+					}
+				}
+				{
+					id: "6C65239C0F98A707"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_gown"
+					}
+				}
+				{
+					id: "3112D051A6BB3995"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_pants"
+					}
+				}
+				{
+					id: "1E6DE2D2CD777866"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_boots"
+					}
+				}
+				{
+					id: "3F4D7F3FC505DCD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:geiger_counter"
+					}
+				}
+			]
+		}
+		{
+			id: "6C2BC3F5D39F328F"
+			title: "Yellow Cake Walk"
+			x: 8.932d
+			y: 4.75d
+			description: [
+				"Turn yellow cake into uranium oxide, then hexafluoride, and spin it in the Isotopic Centrifuge. Despite the name, do not serve it."
+			]
+			dependencies: [
+				"72EA353A3C60371A"
+			]
+			rewards: [
+				{
+					id: "1FDA1886581F2266"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1149255AD473FC70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_lead"
+					}
+					count: 16
+				}
+				{
+					id: "4B920E35FF8D8357"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1B6C9AD0C8CEF67E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2E58CCD3D374299F"
+					type: "observation"
+					observe_type: 1
+					timer: 0L
+					to_observe: "#forge:ores/uranium"
+				}
+				{
+					id: "0E5170EDA4F7C53C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:yellow_cake_uranium"
+					}
+					count: 4L
+				}
+				{
+					id: "070862AE7CA4A581"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:isotopic_centrifuge"
+					}
+				}
+			]
+		}
+		{
+			id: "1F74A615722D272D"
+			title: "Hot Topic"
+			x: 10.655d
+			y: 4.75d
+			description: [
+				"Never run it without coolant, or it melts down and poisons the area. Start at a low burn rate and give the waste an exit."
+			]
+			dependencies: [
+				"6C2BC3F5D39F328F"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6323F4EE46F636BC"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "7458A19612EFCE41"
+					type: "choice"
+					table_id: 3971777155910611191L
+				}
+				{
+					id: "3196880B7F4E27D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 12
+				}
+				{
+					id: "3A9FA39A755B760A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "1285E0885090679E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "60FD6CBFCC71D9CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					count: 32L
+				}
+				{
+					id: "37CDAA60DCAE36DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_fuel_assembly"
+					}
+					count: 4L
+				}
+				{
+					id: "6A5AE0851593B431"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:control_rod_assembly"
+					}
+					count: 4L
+				}
+				{
+					id: "02659984FBC9C18F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_reactor_port"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3A446A19E057B283"
+			title: "Full Steam Ahead"
+			x: 12.378d
+			y: 4.75d
+			description: [
+				"Feed it the reactor steam for huge power. The condensers hand the water back, which is very polite of them."
+			]
+			dependencies: [
+				"1F74A615722D272D"
+			]
+			rewards: [
+				{
+					id: "254D9595796D8B6C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2142D72BC092234E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pressure_disperser"
+					}
+					count: 16
+				}
+				{
+					id: "5D89CAF47C54DAF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "7EBEA8A72C5736A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4879149F6B7A854B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "38040CDEFF5420B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:turbine_casing"
+					}
+					count: 16L
+				}
+				{
+					id: "0C9922D877609509"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:turbine_rotor"
+					}
+					count: 5L
+				}
+				{
+					id: "2E07CEE7C0CAC382"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:turbine_blade"
+					}
+					count: 10L
+				}
+				{
+					id: "351216E25A2EA4DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:rotational_complex"
+					}
+				}
+				{
+					id: "2970D9303224DD02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:electromagnetic_coil"
+					}
+					count: 4L
+				}
+				{
+					id: "0DDB8AAD8685588C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:saturating_condenser"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "57EDAD9C5DD5133E"
+			title: "Waste Not"
+			x: 14.102d
+			y: 4.75d
+			description: [
+				"Turn nuclear waste into plutonium in the Centrifuge and polonium in the Solar Neutron Activator."
+			]
+			dependencies: [
+				"3A446A19E057B283"
+			]
+			rewards: [
+				{
+					id: "7AFE0CA56528BA10"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "581A1914BE54A57A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hdpe_sheet"
+					}
+					count: 16
+				}
+				{
+					id: "41F0EBFAFD0EB6C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 10
+				}
+				{
+					id: "703E74CBE269134C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "370B71568FEA76F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "34EDDC8F29B3FFC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:solar_neutron_activator"
+					}
+				}
+				{
+					id: "51B9C6472193205E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_plutonium"
+					}
+				}
+				{
+					id: "7D5BA02EA6CA0E34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_polonium"
+					}
+				}
+			]
+		}
+		{
+			id: "0B2FB9A2508A0CE1"
+			title: "Star In A Box"
+			x: 17.21d
+			y: 4.75d
+			description: [
+				"Fill a Hohlraum with D-T fuel and put it in the controller. Then fire a charged laser at the focus matrix to ignite."
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "086B0F3C24E2161C"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "537143C781249397"
+					type: "choice"
+					table_id: 7709075396923877038L
+				}
+				{
+					id: "763ED9F4A8FBC48B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 25
+				}
+				{
+					id: "302DC726BB928CF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "761765AAA07AC784"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3BC5555002D36E57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+				}
+				{
+					id: "2717EF33AA5D4E40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fusion_reactor_frame"
+					}
+					count: 32L
+				}
+				{
+					id: "229594613ED8C343"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:laser_focus_matrix"
+					}
+				}
+				{
+					id: "5E0B7804879B57E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:hohlraum"
+					}
+				}
+				{
+					id: "63AADAE8394B4E6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:laser_amplifier"
+					}
+				}
+			]
+		}
+		{
+			id: "60B51509739ED3C8"
+			title: "Anti Up"
+			x: 19.503d
+			y: 4.75d
+			description: [
+				"The SPS turns polonium into antimatter. It eats enormous power, so have the turbine and matrix ready."
+			]
+			dependencies: [
+				"0B2FB9A2508A0CE1"
+			]
+			shape: "diamond"
+			size: 1.5d
+			rewards: [
+				{
+					id: "748A14369EC95F40"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "4A5F83A2A19C062F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_polonium"
+					}
+					count: 4
+				}
+				{
+					id: "2071876D050858DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 20
+				}
+				{
+					id: "443E24C925A163E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "7862FBA6D96C4942"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4C2C3F14AB16753C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:sps_casing"
+					}
+					count: 32L
+				}
+				{
+					id: "465C7DD306521D52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:sps_port"
+					}
+					count: 3L
+				}
+				{
+					id: "4562313E94A95B37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:supercharged_coil"
+					}
+				}
+				{
+					id: "4ACC203382597836"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_antimatter"
+					}
+				}
+				{
+					id: "515EB634105C5E82"
+					type: "advancement"
+					advancement: "mekanism:antimatter"
+				}
+			]
+		}
+		{
+			id: "1C3DA53BB2E85A6E"
+			title: "Beam Me Over"
+			x: 5.3d
+			y: 8.25d
+			description: [
+				"Build a frame, set the same frequency on two teleporters, and give both power. Walking is now optional."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "2D5B812FEFA37446"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2CD75981B9F4C30C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:portable_teleporter"
+					}
+				}
+				{
+					id: "3DADF1B6350DF122"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3FC26DCF71382CA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1E5D05A57DC77BBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:teleporter"
+					}
+				}
+				{
+					id: "7C2A0CAADA125BDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:teleporter_frame"
+					}
+					count: 9L
+				}
+			]
+		}
+		{
+			id: "77E4B7D2E1A199DE"
+			title: "Cloud Storage"
+			x: 7.9d
+			y: 8.25d
+			description: [
+				"A Drive Array holds the drives and a Dashboard shows the items, linked by a frequency. No chest wall required."
+			]
+			rewards: [
+				{
+					id: "63CE6A848483038C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "068CF3A05C693AD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_drive_base"
+					}
+					count: 2
+				}
+				{
+					id: "69886EA7E8F976EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4B8325D0B17A00CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2E8607B066C126F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_drive_array"
+					}
+				}
+				{
+					id: "07E91B39D63EBB80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_drive_base"
+					}
+				}
+				{
+					id: "18252658343188B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_dashboard"
+					}
+				}
+			]
+		}
+		{
+			id: "2CD05C6A286D5737"
+			title: "Up And Away"
+			x: 10.5d
+			y: 8.25d
+			description: [
+				"Fill it with hydrogen and fly. Watch the tank before you cross a gap."
+			]
+			optional: true
+			rewards: [
+				{
+					id: "044EB7FF9BA2E994"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "47D56C8D7BAD476B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:free_runners"
+					}
+				}
+				{
+					id: "3ACB5D76A66942AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3E30C5C246A573FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0E0170A2CA727E02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:jetpack"
+					}
+				}
+				{
+					id: "260A73A6782BEBEC"
+					type: "advancement"
+					advancement: "mekanism:hydrogen_powered_flight"
+				}
+			]
+		}
+		{
+			id: "2F4F43FF83D3ED0B"
+			title: "Take It Apart"
+			x: 13.1d
+			y: 8.25d
+			description: [
+				"This powered multitool digs, chops and fights while it has charge."
+			]
+			rewards: [
+				{
+					id: "282F258C10A11158"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "7B7D31D2F1CC34A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+					count: 4
+				}
+				{
+					id: "1541BB8D62335D11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "634D4C321CA052E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "696EB90300FE2DEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:atomic_disassembler"
+					}
+				}
+			]
+		}
+		{
+			id: "3C9FBA8E7A7CB3D4"
+			title: "Dressed To Mek"
+			x: 15.7d
+			y: 8.25d
+			description: [
+				"Install modules in the armor at a Modification Station and keep it charged. It is the only outfit with a loading bar."
+			]
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "0E7E463EB73C599B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "19F006696F859EC8"
+					type: "choice"
+					table_id: 6995691328967763248L
+				}
+				{
+					id: "10A4E7850645760C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 20
+				}
+				{
+					id: "00CA6D8718776D59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "290ADDA057086949"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "598F0EF8441B292F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:mekasuit_helmet"
+					}
+				}
+				{
+					id: "39D16B508230A3C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:mekasuit_bodyarmor"
+					}
+				}
+				{
+					id: "68A867AE4CFE7CFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:mekasuit_pants"
+					}
+				}
+				{
+					id: "2C490DC052AB321F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:mekasuit_boots"
+					}
+				}
+				{
+					id: "23DF235421C19E17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:meka_tool"
+					}
+				}
+				{
+					id: "1E33BAF4D1ACA17F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:modification_station"
+					}
+				}
+			]
+		}
+	]
+	title: "Fission, Fusion, Antimatter"
+}
