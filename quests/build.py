@@ -707,6 +707,9 @@ def main(pack, game):
     out = pack / "config/ftbquests/quests"
     for old in [*out.rglob("*.snbt"), *images.glob("*.png*")]:
         old.unlink()
+    size = sum(len(snbt(content)) for content in files.values())
+    if size > 6_000_000:  # the whole book goes to a player in one message of at most 8 MB, see PayloadMixin in mods/companion
+        sys.exit(f"the book has {size} characters: nobody could join")
     for name, content in files.items():
         (out / name).parent.mkdir(parents=True, exist_ok=True)
         (out / name).write_text(snbt(content) + "\n")
