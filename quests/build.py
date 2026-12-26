@@ -336,17 +336,21 @@ def layout(page, number):
         ys = [y] if lines == 1 else spread(y, height - 2.2, lines)
         slots = [(x, yy) for k, yy in enumerate(ys) for x in spread(2.4 + (k % 2) * 0.9, WIDTH - 2.4 - (k % 2) * 0.9, 9 - k % 2)]
         slots += [(x, yy) for x in (2.4, WIDTH - 2.4) for yy in (top + 1.0, top + 3.0, top + 5.0)[: 3 if low > 9 else 2]]
-    elif shape == "side":  # the build on one half, the road around its open side
+    elif shape == "side":  # the build on one half; on the other the road goes down and comes back up, its quests beside it
         height = HEIGHT + (len(rest) > 20)
         flip = -1 if number % 2 else 1
         at = lambda x: x if flip == 1 else WIDTH - x  # noqa: E731
         box = sorted((at(1.3), at(10.6)))
         page["rooms"].append((page["scenes"], (box[0], top + 2.1, box[1], height - 3.1)))
-        cy = (top + height - 1) / 2
-        arc = [(6.0 + 7.6 * math.cos(t), cy + 5.0 * math.sin(t)) for t in [math.radians(-100 + 200 * i / 400) for i in range(401)]]
-        places = [(at(x), y) for x, y in along(arc, n, closed=False)]
-        slots = [(at(x), y) for x in (16.4, 18.7, 21.0) for y in spread(top + 1.0, height - 2.1, 6)]
-        slots += [(at(x), y) for x in (14.0, 2.4) for y in (top + 1.0, height - 2.0)]
+        ys = spread(top + 1.0, height - 2.1, 6)
+        spots = [[(at(x + (0.3 if r % 2 else -0.3)), y) for r, y in enumerate(ys)] for x in (12.3, 14.5, 16.7, 18.9, 21.1)]
+        rows = lambda k: [round(v) for v in spread(0, 5, k)] if k > 1 else [0]  # noqa: E731
+        if n <= 6:
+            places = [spots[2][r] for r in rows(n)]
+        else:
+            places = [spots[1][r] for r in rows(n - n // 2)] + [spots[3][r] for r in rows(n // 2)[::-1]]
+        slots = [xy for column in spots for xy in column if xy not in places]
+        slots += [(at(x), y) for x in (9.9, 7.4, 4.9, 2.4) for y in (ys[0], ys[-1])]
     elif shape == "grid":  # one room for each build; the road goes from room to room
         k = len(page["scenes"])
         w = (WIDTH - 2 * SIDE) / k
@@ -388,6 +392,9 @@ def layout(page, number):
     for q, (x, y) in zip(road, places):
         q["x"], q["y"] = x, y
     hang(road, rest, slots)
+    at = {q["id"]: (q["x"], q["y"]) for q in road + rest}
+    for q in road + rest:  # a line across the page helps nobody; the quest itself names what it waits for
+        q["hide"] |= any(math.dist(at[q["id"]], at[d]) > 7.5 for d in q["deps"] if d in at)
     return height
 
 
@@ -414,19 +421,18 @@ def hang(road, rest, slots):
         home = spot.get(beside[i], (WIDTH / 2, HEIGHT / 2))
         spot[i] = min(free, key=lambda s: math.dist(s, home))
         free.remove(spot[i])
-    kids = {}
-    for i, on in beside.items():
-        kids.setdefault(on, []).append(i)
-    lines = path + [(on, i) for i, on in beside.items() if on in spot]
+    shown = [q for q in road + rest if not q["hide"]]
+    lines = {*path} | {(d, q["id"]) for q in shown for d in q["deps"] if d in spot} | {(on, i) for i, on in beside.items() if on in spot}
+    ends = {i: [x for x in lines if i in x] for i in spot}
 
     def cost(line):
         a, b = spot[line[0]], spot[line[1]]
         hits = sum(cross(a, b, spot[c], spot[d]) for c, d in lines if not {c, d} & {*line})
         over = sum(near(p, a, b) < 0.75 for i, p in spot.items() if i not in line)
-        return math.dist(a, b) ** 2 + 9 * hits + 25 * over
+        return math.dist(a, b) ** 3 / 3 + 9 * hits + 25 * over
 
     def around_it(*ids):
-        return {(beside[i], i) for i in ids if beside[i] in spot} | {(i, k) for i in ids for k in kids.get(i, [])}
+        return {x for i in ids for x in ends[i]}
 
     dice, best = random.Random(1), (math.inf, {})
     for _ in range(12):  # each try starts from another order, always the same twelve
