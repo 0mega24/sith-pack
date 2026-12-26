@@ -1,6 +1,7 @@
 package dev.omega.sithcompanion;
 
 import com.mojang.authlib.GameProfile;
+import com.tacz.guns.api.event.common.EntityHurtByGunEvent;
 import com.tacz.guns.api.item.builder.GunItemBuilder;
 import dev.ftb.mods.ftbquests.quest.Chapter;
 import dev.ftb.mods.ftbquests.quest.Quest;
@@ -25,6 +26,7 @@ import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.entity.animal.Wolf;
@@ -49,9 +51,11 @@ import net.minecraftforge.common.util.FakePlayer;
 import net.minecraftforge.event.AnvilUpdateEvent;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.level.BlockEvent;
+import net.minecraftforge.fml.LogicalSide;
 import net.minecraftforge.gametest.GameTestHolder;
 import net.minecraftforge.gametest.PrefixGameTestTemplate;
 import net.minecraftforge.items.IItemHandler;
+import org.apache.commons.lang3.tuple.Pair;
 
 @GameTestHolder(Companion.ID)
 @PrefixGameTestTemplate(false)
@@ -262,7 +266,12 @@ public class CompanionTests {
         AnvilUpdateEvent e = new AnvilUpdateEvent(gun, new ItemStack(Items.COPPER_INGOT, 5), "", 0, player(h));
         MinecraftForge.EVENT_BUS.post(e);
         check(h, GunTuning.level(e.getOutput()) == 1 && e.getMaterialCost() == 1, "level 1 for one ingot");
-        check(h, Math.abs(GunTuning.power(e.getOutput()) - 1.7F) < 0.01F, "power");
+        ServerPlayer p = player(h);
+        p.setItemInHand(InteractionHand.MAIN_HAND, e.getOutput());
+        var src = h.getLevel().damageSources().playerAttack(p);
+        var hit = new EntityHurtByGunEvent.Pre(p, h.spawn(EntityType.COW, MID), p, new ResourceLocation("tacz:ak47"), new ResourceLocation("tacz:ak47"), 10, Pair.of(src, src), false, 1, LogicalSide.SERVER);
+        MinecraftForge.EVENT_BUS.post(hit);
+        check(h, Math.abs(hit.getBaseAmount() - 17) < 0.01F, "10 damage becomes 17, got " + hit.getBaseAmount());
         h.succeed();
     }
 

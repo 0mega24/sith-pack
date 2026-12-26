@@ -129,7 +129,10 @@ public record WorldRecipe(ResourceLocation id, How how, List<Part> parts, ItemSt
             }
             JsonArray a = GsonHelper.getAsJsonArray(o, "ingredients");
             List<Part> parts = new ArrayList<>();
-            for (JsonElement e : a) parts.add(new Part(Ingredient.fromJson(e), GsonHelper.getAsInt(e.getAsJsonObject(), "count", 1)));
+            for (JsonElement e : a) {
+                JsonObject p = e.getAsJsonObject(); // {"item" or "tag", "count"}, or {"ingredient": anything, "count"}
+                parts.add(new Part(Ingredient.fromJson(p.has("ingredient") ? p.get("ingredient") : p), GsonHelper.getAsInt(p, "count", 1)));
+            }
             String animal = GsonHelper.getAsString(o, "animal", "");
             if (parts.isEmpty() || parts.stream().anyMatch(p -> p.count < 1)) throw new JsonSyntaxException("bad ingredients in " + id);
             if (how == How.FEED == animal.isEmpty()) throw new JsonSyntaxException("'animal' belongs to 'feed', and only there: " + id);
