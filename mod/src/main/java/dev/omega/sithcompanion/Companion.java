@@ -77,6 +77,7 @@ public class Companion {
     public Companion() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, TILES, TYPES, SERIALIZERS, TABS)) r.register(bus);
+        HighFive.register();
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
 

@@ -93,7 +93,7 @@ public class CriticItem extends Item {
                 Item coin = ForgeRegistries.ITEMS.getValue(new ResourceLocation("kubejs", "bronze_coin"));
                 if (coin != null) ItemHandlerHelper.giveItemToPlayer(p, new ItemStack(coin, n));
             }
-            if (n == 10) Scrapbook.of(level).once("critic" + p.getUUID(), level, Component.translatable("sithcompanion.scrap.critic", p.getName()));
+            if (n == 10) Scrapbook.of(level).once("critic" + p.getUUID(), p, Scrapbook.Kind.FIRST, "item:sithcompanion:house_critic", Component.translatable("sithcompanion.scrap.critic", p.getName()));
         }
         return InteractionResultHolder.sidedSuccess(stack, l.isClientSide);
     }

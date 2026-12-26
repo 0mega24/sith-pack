@@ -59,14 +59,15 @@ public final class Fun {
 
     static void five(ServerLevel level, Player a, Player b) {
         long now = level.getGameTime();
-        a.swing(InteractionHand.MAIN_HAND, true);
         Offer theirs = HANDS_UP.get(b);
-        if (theirs == null || !theirs.to.equals(a.getUUID()) || now - theirs.at > 100) {
+        if (theirs == null || !theirs.to.equals(a.getUUID()) || now - theirs.at > HighFive.WAIT) {
             HANDS_UP.put(a, new Offer(b.getUUID(), now));
+            if (a instanceof ServerPlayer p) HighFive.send(p, false);
             b.displayClientMessage(Component.translatable("sithcompanion.five.offer", a.getDisplayName()), true);
             return;
         }
         HANDS_UP.remove(b);
+        for (Player p : new Player[] {a, b}) if (p instanceof ServerPlayer s) HighFive.send(s, true);
         Vec3 at = a.getEyePosition().add(b.getEyePosition()).scale(0.5);
         level.sendParticles(ParticleTypes.FIREWORK, at.x, at.y, at.z, 30, 0.1, 0.1, 0.1, 0.15);
         level.playSound(null, BlockPos.containing(at), SoundEvents.PLAYER_ATTACK_CRIT, SoundSource.PLAYERS, 1.5F, 1.4F);
@@ -77,7 +78,7 @@ public final class Fun {
             p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 6000, 1));
             p.addEffect(new MobEffectInstance(MobEffects.LUCK, 6000, 1));
         }
-        Scrapbook.of(level).once("five" + pair, level, Component.translatable("sithcompanion.scrap.five", a.getName(), b.getName()));
+        Scrapbook.of(level).once("five" + pair, a, Scrapbook.Kind.FRIEND, "face:" + b.getGameProfile().getName(), Component.translatable("sithcompanion.scrap.five", a.getName(), b.getName()));
     }
 
     static void pat(ServerLevel level, Player p, Animal a) {

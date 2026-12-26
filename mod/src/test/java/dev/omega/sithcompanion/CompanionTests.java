@@ -293,6 +293,19 @@ public class CompanionTests {
     // ---- fun
 
     @GameTest(template = "box")
+    public static void scrapbookKeepsPages(GameTestHelper h) {
+        ServerPlayer p = player(h);
+        Scrapbook b = new Scrapbook();
+        b.once("a", p, Scrapbook.Kind.FRIEND, "entity:minecraft:cat", net.minecraft.network.chat.Component.literal("a cat"));
+        b.once("a", p, Scrapbook.Kind.FRIEND, "entity:minecraft:cat", net.minecraft.network.chat.Component.literal("a cat"));
+        ItemStack book = new ItemStack(Companion.SCRAPBOOK.get());
+        Scrapbook.read(b.save(new net.minecraft.nbt.CompoundTag())).writeTo(book);
+        var pages = book.getTag().getList("Pages", 10);
+        check(h, pages.size() == 1 && pages.getCompound(0).getString("Photo").equals("entity:minecraft:cat"), "one page after a save and a load: " + pages);
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
     public static void oopsNeverMakesASecondOne(GameTestHelper h) {
         ServerPlayer p = player(h);
         BlockPos at = h.absolutePos(MID);

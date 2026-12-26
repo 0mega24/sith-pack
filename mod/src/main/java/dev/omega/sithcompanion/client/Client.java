@@ -14,7 +14,6 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
-import net.minecraft.client.gui.screens.inventory.BookViewScreen;
 import net.minecraft.client.resources.language.I18n;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -45,20 +44,7 @@ public final class Client {
     }
 
     public static void openBook(ItemStack stack) {
-        List<String> pages = new ArrayList<>();
-        if (stack.hasTag()) stack.getTag().getList("pages", 8).forEach(t -> pages.add(t.getAsString()));
-        Minecraft.getInstance().setScreen(new BookViewScreen(new BookViewScreen.BookAccess() {
-            @Override
-            public int getPageCount() {
-                return pages.size();
-            }
-
-            @Override
-            public net.minecraft.network.chat.FormattedText getPageRaw(int i) {
-                Component c = Component.Serializer.fromJsonLenient(pages.get(i));
-                return c == null ? Component.empty() : c;
-            }
-        }));
+        Minecraft.getInstance().setScreen(new ScrapbookScreen(stack));
     }
 
     /** The open quests of this team that want the item. */
