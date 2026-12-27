@@ -3,28 +3,18 @@
 
 const sing = id => ({ type: 'forge:nbt', item: 'extendedcrafting:singularity', count: 1, nbt: `{Id:"extendedcrafting:${id}"}` })
 
+// Sith Companion's ingredient: "nbt" is the picture in EMI, "need" is what counts, and its numbers are minimums.
+// Do not use Ingredient.custom() in a recipe: KubeJS reads it back from JSON and it then refuses every item.
+const atLeast = (item, nbt, need) => ({ type: 'sithcompanion:at_least', item: item, nbt: nbt, need: need })
+
 // Hostile Neural Networks: Self Aware tier starts at 1254 data (model_tiers/self_aware.json).
-const selfAware = mob => Ingredient.custom('hostilenetworks:data_model', stack => {
-  if (!stack.nbt) return false
-  let model = stack.nbt.getCompound('data_model')
-  return model.getString('id') == mob && model.getInt('data') >= 1254
-}).toJson()
+const selfAware = mob => atLeast('hostilenetworks:data_model', `{data_model:{id:"${mob}",data:1254}}`, `{data_model:{id:"${mob}",data:1254}}`)
 
 // An enchanted book with any enchantment at level 64 or more (apothic_infnite levels).
-const book64 = Ingredient.custom('minecraft:enchanted_book', stack => {
-  if (!stack.nbt) return false
-  let list = stack.nbt.getList('StoredEnchantments', 10)
-  for (let i = 0; i < list.size(); i++) {
-    if (list.getCompound(i).getInt('lvl') >= 64) return true
-  }
-  return false
-}).toJson()
+const book64 = atLeast('minecraft:enchanted_book', '{StoredEnchantments:[{id:"minecraft:sharpness",lvl:64s}]}', '{StoredEnchantments:[{lvl:64s}]}')
 
 // TACZ guns are one item with the gun in NBT.
 const gun = id => ({ type: 'forge:partial_nbt', item: 'tacz:modern_kinetic_gun', nbt: `{GunId:"tacz:${id}"}` })
-
-// Botania's creative mana tablet is the normal tablet with creative:1b.
-const creativeTablet = { type: 'forge:partial_nbt', item: 'botania:mana_tablet', nbt: '{creative:1b}' }
 
 const item = id => ({ item: id })
 
@@ -35,19 +25,20 @@ ServerEvents.recipes(event => {
     type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
       ' W D ',
-      'CPPPC',
-      'CHSEC',
-      'CPBPC',
+      'IIIII',
+      'IHSEI',
+      'ICOMI',
       'F   F'
     ],
     key: {
-      B: item('advancedperipherals:me_bridge'),
       C: item('computercraft:computer_advanced'),
       D: selfAware('minecraft:ender_dragon'),
       E: selfAware('minecraft:elder_guardian'),
       F: item('hostilenetworks:loot_fabricator'),
       H: selfAware('minecraft:warden'),
-      P: item('computercraft:monitor_advanced'),
+      I: item('minecraft:iron_block'),
+      M: item('computercraft:monitor_advanced'),
+      O: item('kubejs:breakfast_program'),
       S: item('hostilenetworks:sim_chamber'),
       W: selfAware('minecraft:wither')
     },
@@ -58,19 +49,17 @@ ServerEvents.recipes(event => {
   event.custom({
     type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      'SEEEE',
-      'SKBKR',
-      'SBLBR',
-      'SKBKR',
-      'SEEEE'
+      'HHHHH',
+      'HBSBH',
+      'HBLBK',
+      'HHHHH'
     ],
     key: {
       B: book64,
-      E: item('apotheosis:echoing_sculkshelf'),
-      K: item('cyclic:ender_book'),
+      H: item('minecraft:leather'),
+      K: item('kubejs:bookmark'),
       L: item('apotheosis:ender_library'),
-      R: item('apotheosis:rectifier_t3'),
-      S: item('apotheosis:soul_touched_sculkshelf')
+      S: item('apotheosis:echoing_sculkshelf')
     },
     result: { item: 'kubejs:encyclopedia_of_too_much' }
   })
@@ -79,7 +68,7 @@ ServerEvents.recipes(event => {
   event.custom({
     type: 'ars_nouveau:enchanting_apparatus',
     reagent: [item('ars_nouveau:archmage_spell_book')],
-    pedestalItems: [item('ars_nouveau:thread_gliding'), item('ars_nouveau:thread_undying'), item('arseng:source_storage_cell_256k'), item('arseng:source_storage_cell_256k'), item('ars_nouveau:source_gem_block'), item('ars_nouveau:source_gem_block'), item('ars_nouveau:enchanters_shield'), item('ars_nouveau:wilden_tribute')],
+    pedestalItems: [item('kubejs:hall_pass'), item('minecraft:writable_book'), item('ars_nouveau:thread_gliding'), item('ars_nouveau:thread_undying'), item('arseng:source_storage_cell_256k'), item('ars_nouveau:source_gem_block'), item('ars_nouveau:source_gem_block'), item('ars_nouveau:wilden_tribute')],
     output: { item: 'kubejs:arcane_homework' },
     sourceCost: 10000,
     keepNbtOfReagent: false
@@ -89,19 +78,19 @@ ServerEvents.recipes(event => {
   event.custom({
     type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      'RRRRR',
-      ' DPD ',
-      ' DAD ',
-      ' POP ',
-      'SSSSS'
+      'PPPPP',
+      'PRDAP',
+      'PGONP',
+      'PPPPP'
     ],
     key: {
-      A: item('bloodmagic:soulgemgreater'),
+      A: item('bloodmagic:accelerationrune2'),
       D: item('bloodmagic:ritualdivinerdusk'),
+      G: item('bloodmagic:soulgemgreater'),
+      N: item('kubejs:red_pen'),
       O: item('bloodmagic:archmagebloodorb'),
-      P: item('bloodmagic:altarcapacityrune2'),
-      R: item('bloodmagic:bettercapacityrune2'),
-      S: item('bloodmagic:accelerationrune2')
+      P: item('minecraft:paper'),
+      R: item('bloodmagic:bettercapacityrune2')
     },
     result: { item: 'kubejs:blood_contract' }
   })
@@ -110,43 +99,38 @@ ServerEvents.recipes(event => {
   event.custom({
     type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      'ABBBA',
-      'GTWHG',
-      'GMYZG',
-      'ABBBA'
+      'PPPPP',
+      'PRMSP',
+      'PICIP',
+      'PPGPP'
     ],
     key: {
-      A: item('tacz:ammo_storage_diamond'),
-      B: item('tacz:ammo_box'),
-      G: item('tacz:gun_smith_table'),
-      H: gun('hm50b'),
-      M: gun('m95'),
-      T: gun('minigun'),
-      W: gun('m107'),
-      Y: gun('ai_awp'),
-      Z: gun('mrad')
+      C: item('kubejs:range_card'),
+      G: item('kubejs:gold_coin'),
+      I: item('minecraft:ink_sac'),
+      M: gun('minigun'),
+      P: item('minecraft:paper'),
+      R: gun('glock_17'),
+      S: gun('ai_awp')
     },
     result: { item: 'kubejs:gun_permit' }
   })
 
   // Seed of Regret
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 3,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      '  W  ',
-      '  S  ',
-      ' AIA ',
-      'SIGIS',
-      'AIUIA',
-      ' SIS ',
-      '  A  '
+      ' W ',
+      'NAD',
+      ' V ',
+      'SSS'
     ],
     key: {
-      A: item('mysticalagradditions:nether_star_crux'),
-      G: item('mysticalagriculture:awakened_supremium_upgrade'),
-      I: item('mysticalagradditions:insanium_gemstone_block'),
-      S: item('mysticalagradditions:insanium_ingot_block'),
-      U: item('mysticalagradditions:neutronium_crux'),
+      A: item('kubejs:seed_apology'),
+      D: item('mysticalagriculture:dragon_egg_seeds'),
+      N: item('mysticalagriculture:nether_star_seeds'),
+      S: item('mysticalagradditions:insanium_block'),
+      V: item('mysticalagriculture:neutronium_seeds'),
       W: item('mysticalagriculture:awakened_supremium_watering_can')
     },
     result: { item: 'kubejs:seed_of_regret' }
@@ -154,122 +138,102 @@ ServerEvents.recipes(event => {
 
   // Bee Union Membership Card
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 3,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      '  H  ',
-      'WPCPW',
-      'W Y W',
-      ' BYB ',
-      ' YRY ',
-      '  B  ',
-      '  T  '
+      'WWWWW',
+      'WHUCW',
+      'WSPTW',
+      'WWWWW'
     ],
     key: {
-      B: item('modularbees:modular_centrifuge_heater'),
-      C: item('modularbees:modular_beehive_core'),
-      H: item('modularbees:modular_centrifuge_core'),
-      P: item('modularbees:modular_beehive_overclocker'),
-      R: item('modularbees:modular_beehive_rack'),
+      C: item('modularbees:modular_centrifuge_core'),
+      H: item('modularbees:modular_beehive_core'),
+      P: item('kubejs:picket_sign'),
+      S: item('modularbees:modular_beehive_stacker'),
       T: item('modularbees:upgrade_time_2'),
-      W: item('productivebees:upgrade_productivity_4'),
-      Y: item('modularbees:modular_beehive_stacker')
+      U: item('productivebees:upgrade_productivity_4'),
+      W: item('minecraft:honeycomb_block')
     },
     result: { item: 'kubejs:bee_union_card' }
   })
 
   // Licence to Hoard
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 3,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      ' SSSSS ',
-      'MDDDDDM',
-      'MMRLRMM',
-      'MFFFFFM',
-      'MFFOFFM',
-      'IIIIIII'
+      'CCCCC',
+      'CSBTC',
+      'CDKOC',
+      'CCCCC'
     ],
     key: {
+      B: item('industrialforegoing:supreme_black_hole_unit'),
+      C: item('minecraft:chest'),
       D: item('storagedrawers:controller'),
-      F: item('industrialforegoing:supreme_black_hole_unit'),
-      I: item('ironfurnaces:netherite_furnace'),
-      L: item('miniutilities:the_final_opinium_core'),
-      M: item('ironfurnaces:million_furnace'),
-      O: item('sophisticatedstorage:stack_upgrade_omega_tier'),
-      R: item('ironfurnaces:rainbow_core'),
-      S: item('sophisticatedbackpacks:stack_upgrade_omega_tier')
+      K: item('kubejs:front_door_key'),
+      O: item('miniutilities:the_final_opinium_core'),
+      S: item('sophisticatedbackpacks:stack_upgrade_omega_tier'),
+      T: item('sophisticatedstorage:stack_upgrade_omega_tier')
     },
     result: { item: 'kubejs:hoarding_license' }
   })
 
   // Very Powerful Battery (Do Not Lick)
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 3,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      ' TTT ',
-      'CCCCC',
-      'DGUGD',
-      'DRSRD',
-      'DRSRD',
-      'DGUGD',
-      'CCCCC'
+      ' T ',
+      'CPC',
+      'CRC',
+      'CUC',
+      'CGC'
     ],
     key: {
       C: item('powah:energy_cell_nitro'),
-      D: item('powah:capacitor_nitro'),
-      G: item('fluxnetworks:gargantuan_flux_storage'),
+      G: item('kubejs:tongue_guard'),
+      P: item('powah:solar_panel_nitro'),
       R: item('powah:reactor_nitro'),
-      S: item('powah:solar_panel_nitro'),
       T: item('powah:energizing_rod_nitro'),
-      U: item('fluxnetworks:ultimate_flux_storage')
+      U: item('fluxnetworks:gargantuan_flux_storage')
     },
     result: { item: 'kubejs:do_not_lick_battery' }
   })
 
   // Chaos Snack
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 3,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      'U     U',
-      'WWKEKWW',
-      ' ECHCE ',
-      ' KHXHK ',
-      ' ECHCE ',
-      'WWKEKWW',
-      'U     U'
+      'P N P',
+      'PHKHP',
+      'PSUSP'
     ],
     key: {
-      C: item('draconicevolution:item_chaotic_shield_capacity'),
-      E: item('draconicevolution:chaotic_energy_core'),
-      H: item('draconicadditions:chaotic_harness'),
+      H: item('draconicadditions:item_stable_chaos'),
       K: item('draconicevolution:chaotic_core'),
-      U: item('draconicadditions:item_unstable_chaos'),
-      W: item('draconicadditions:item_stable_chaos'),
-      X: item('draconicevolution:item_chaotic_large_shield_capacity')
+      N: item('kubejs:chaos_salt'),
+      P: item('minecraft:paper'),
+      S: item('minecraft:sugar'),
+      U: item('draconicadditions:item_unstable_chaos')
     },
     result: { item: 'kubejs:chaos_snack' }
   })
 
   // GregTech Tax Return (Audited)
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 3,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      'HHHHHH ',
-      'PWWWWPF',
-      'P     P',
-      'PCCCCCP',
-      'P     P',
-      'PBANABP',
-      'HSHSHSH'
+      'PPPPP',
+      'PHWEP',
+      'PCSCP',
+      'PPNPP'
     ],
     key: {
-      A: item('gtceu:uv_lapotronic_battery'),
-      B: item('gtceu:max_battery'),
-      C: item('gtceu:crystal_processor_mainframe'),
-      F: item('gtceu:network_switch'),
+      C: item('kubejs:platinum_coin'),
+      E: item('gtceu:energy_cluster'),
       H: item('gtceu:high_performance_computation_array'),
       N: item('gtceu:nan_certificate'),
-      P: item('gtceu:energy_cluster'),
-      S: item('gtceu:research_station'),
+      P: item('minecraft:paper'),
+      S: item('kubejs:receipt_shoebox'),
       W: item('gtceu:wetware_processor_mainframe')
     },
     result: { item: 'kubejs:gregtech_tax_return' }
@@ -277,29 +241,22 @@ ServerEvents.recipes(event => {
 
   // Neutron Casserole
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 4,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      '    H    ',
-      '   LKL   ',
-      ' LLLLLLL ',
-      'NNNNNNNNN',
-      'DMSMSMSMD',
-      'DSMCICMSD',
-      'DMSMSMSMD',
-      ' BBBBBBB ',
-      '  E   E  '
+      '  L  ',
+      'NMCSN',
+      'NEIEN',
+      'NNNNN',
+      '  H  '
     ],
     key: {
-      B: item('avaritia:neutron'),
       C: item('avaritia:endless_cake'),
-      D: item('avaritia:neutron_ingot'),
       E: item('avaritia:endest_pearl'),
       H: item('avaritia:densest_neutron_compressor'),
       I: item('avaritia:infinity_ingot'),
-      K: item('avaritia:infinity_catalyst'),
-      L: item('avaritia:crystal_matrix_ingot'),
+      L: item('kubejs:casserole_lid'),
       M: item('avaritia:cosmic_meatballs'),
-      N: item('avaritia:neutron_gear'),
+      N: item('avaritia:neutron_ingot'),
       S: item('avaritia:ultimate_stew')
     },
     result: { item: 'kubejs:neutron_casserole' }
@@ -307,133 +264,117 @@ ServerEvents.recipes(event => {
 
   // Bouquet of Excessive Flower Power
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 4,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      ' A  B  C ',
-      'AXABYBCZC',
-      ' A  B  C ',
-      ' L LTL L ',
-      '  L T L  ',
-      '   GTG   ',
-      '   GRG   ',
-      '   GGG   ',
-      '    G    '
+      'OLU',
+      'ZMY',
+      ' R ',
+      ' G ',
+      ' G '
     ],
     key: {
-      A: item('botanicalextramachinery:aureate_spark'),
-      B: item('botania:floating_orechid'),
-      C: item('botania:floating_shulk_me_not'),
       G: item('botanicadds:gaiasteel_block'),
-      L: item('botania:terrasteel_block'),
-      R: item('mythicbotany:alfsteel_block'),
-      T: item('botania:livingwood_log'),
-      X: item('botanicalextramachinery:mazarine_spark'),
-      Y: item('botanicalextramachinery:catalyst_mana_infinity'),
-      Z: item('botania:floating_loonium')
+      L: item('botania:floating_loonium'),
+      M: item('botanicalextramachinery:catalyst_mana_infinity'),
+      O: item('botania:floating_orechid'),
+      R: item('kubejs:florist_ribbon'),
+      U: item('botania:floating_shulk_me_not'),
+      Y: item('botanicalextramachinery:aureate_spark'),
+      Z: item('botanicalextramachinery:mazarine_spark')
     },
     result: { item: 'kubejs:flower_power_bouquet' }
   })
 
   // Black Hole in a Jar
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 4,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      ' LLLLL ',
-      '  NNN  ',
-      ' G   G ',
-      'G UUU G',
-      'G UBU G',
-      'G UUU G',
-      'G  Q  G',
-      'NNNNNNN',
-      ' FFFFF '
+      ' CLC ',
+      'G S G',
+      'GIBIG',
+      'G I G',
+      ' CFC '
     ],
     key: {
       B: item('evolvedmekanism:qio_drive_black_hole'),
+      C: item('mekanism:sps_casing'),
       F: item('mekanismgenerators:fusion_reactor_controller'),
       G: item('mekanismgenerators:reactor_glass'),
-      L: item('mekanism:sps_port'),
-      N: item('mekanism:sps_casing'),
-      Q: item('mekanism_extras:qio_drive_singularity'),
-      U: item('mekanism_extras:infinite_induction_cell')
+      I: item('mekanism_extras:infinite_induction_cell'),
+      L: item('kubejs:jar_lid'),
+      S: item('mekanism_extras:qio_drive_singularity')
     },
     result: { item: 'kubejs:black_hole_in_a_jar' }
   })
 
   // Quantum Paperweight
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 4,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      '   GGG   ',
-      '  GQQQG  ',
-      ' GQXSXQG ',
-      ' GQXOXQG ',
-      ' GQQQQQG ',
-      'RRRRRRRRR',
-      'CMCMCMCMC',
-      'FAFAFAFAF'
+      ' GGG ',
+      'GOQDG',
+      'GGGGG',
+      'RRRRR',
+      '  P  '
     ],
     key: {
-      A: item('neoecoae:computation_high_energy_network_switch'),
-      C: item('megacells:cell_component_256m'),
-      F: item('advanced_ae:quantum_storage_256'),
+      D: item('advanced_ae:quantum_storage_256'),
       G: item('ae2:quartz_vibrant_glass'),
-      M: item('appflux:core_256m'),
       O: item('neoecoae:eco_quantum_omni_cell_256m'),
-      Q: item('advanced_ae:data_entangler'),
-      R: item('ae2:quantum_ring'),
-      S: item('advanced_quantum_engineering:experimental_quantum_core'),
-      X: item('extendedae_plus:c-h716')
+      P: item('kubejs:one_piece_of_paper'),
+      Q: item('advanced_quantum_engineering:experimental_quantum_core'),
+      R: item('ae2:quantum_ring')
     },
     result: { item: 'kubejs:quantum_paperweight' }
   })
 
   // The Golden Potato of Mild Inconvenience
   event.custom({
-    type: 'avaritia:compressor', ingredient: item('minecraft:potato'),
-    inputCount: 1000000, result: { item: 'kubejs:golden_potato' }, timeCost: 1200
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' G ',
+      'GSG',
+      ' B '
+    ],
+    key: {
+      B: item('kubejs:potato_sack'),
+      G: item('minecraft:gold_block'),
+      S: sing('potato')
+    },
+    result: { item: 'kubejs:golden_potato' }
   })
 
   // Certified Bucket of Nothing
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 4,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      '  HHHHH  ',
-      ' H     H ',
-      'FBEBEBEBK',
-      'B   Q   B',
-      ' E QSQ E ',
-      ' B  Q  B ',
-      '  E   E  ',
-      '  BENEB  ',
-      '   AAA   '
+      'T V K',
+      'E M E',
+      'E Q E',
+      ' EBE '
     ],
     key: {
-      A: item('ae2:spatial_anchor'),
-      B: item('expatternprovider:infinity_cell'),
+      B: item('mekanism:creative_bin'),
       E: item('ae2:spatial_storage_cell_128'),
-      F: item('mekanism:creative_fluid_tank'),
-      H: item('ae2:singularity'),
       K: item('mekanism:creative_chemical_tank'),
-      N: item('mekanism:creative_bin'),
+      M: item('kubejs:map_of_nowhere'),
       Q: item('kubejs:quantum_paperweight'),
-      S: sing('void')
+      T: item('mekanism:creative_fluid_tank'),
+      V: sing('void')
     },
     result: { item: 'kubejs:bucket_of_nothing' }
   })
 
   // Monument to Dirt
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 4,
+    type: 'extendedcrafting:shaped_table', tier: 3,
     pattern: [
-      '    A    ',
-      '   CBC   ',
-      '   CFC   ',
-      '   CSC   ',
-      '   CEC   ',
-      '  CPHTC  ',
-      ' DDDRDDD ',
-      'DGDGDGDGD'
+      '   A   ',
+      '  B F  ',
+      '  S E  ',
+      '  CPC  ',
+      '  CTC  ',
+      'DDDDDDD'
     ],
     key: {
       A: item('kubejs:arcane_homework'),
@@ -442,73 +383,60 @@ ServerEvents.recipes(event => {
       D: sing('dirt'),
       E: item('kubejs:encyclopedia_of_too_much'),
       F: item('kubejs:flower_power_bouquet'),
-      G: item('botania:terrasteel_block'),
-      H: item('botania:gaia_ingot'),
       P: item('botania:creative_pool'),
-      R: item('mythicbotany:alfsteel_ingot'),
       S: item('kubejs:seed_of_regret'),
-      T: creativeTablet
+      T: item('kubejs:foreman_tag')
     },
     result: { item: 'kubejs:monument_to_dirt' }
   })
 
   // Ingot of Pure Overkill
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 4,
+    type: 'extendedcrafting:shaped_table', tier: 2,
     pattern: [
-      '   NNN   ',
-      '  NJTKN  ',
-      ' NIISIIN ',
-      'NLIIXIICN',
-      'NUIIOIIUN',
-      'GYGYGYGYG'
+      'IIIII',
+      'IJTKI',
+      'ILXCI',
+      'IOESI',
+      'IIIII'
     ],
     key: {
       C: item('kubejs:neutron_casserole'),
-      G: item('avaritia:neutron_gear'),
+      E: item('kubejs:last_excuse'),
       I: item('avaritia:infinity_ingot'),
       J: item('kubejs:black_hole_in_a_jar'),
       K: item('kubejs:chaos_snack'),
       L: item('kubejs:do_not_lick_battery'),
-      N: item('avaritia:neutron_ingot'),
       O: item('draconicevolution:creative_op_capacitor'),
       S: sing('infinity'),
       T: item('kubejs:gregtech_tax_return'),
-      U: item('extendedcrafting:ultimate_singularity'),
-      X: item('kubejs:bucket_of_nothing'),
-      Y: item('avaritia:infinity')
+      X: item('kubejs:bucket_of_nothing')
     },
     result: { item: 'kubejs:overkill_ingot' }
   })
 
   // Trophy of Wasted Time
   event.custom({
-    type: 'extendedcrafting:shaped_table', tier: 4,
+    type: 'extendedcrafting:shaped_table', tier: 3,
     pattern: [
-      'CRCRCRCRC',
-      'HCOMPBZCH',
-      'H CGXLC H',
-      '  CYEWC  ',
-      '   CCC   ',
-      '    T    ',
-      '    S    ',
-      '   KKK   ',
-      '  KKKKK  '
+      'RGZHBPR',
+      'R MTO R',
+      '  XYW  ',
+      '   N   ',
+      '   N   ',
+      '  KKK  '
     ],
     key: {
       B: item('kubejs:bee_union_card'),
-      C: sing('rotten_flesh'),
-      E: item('avaritia:eternal_singularity'),
       G: item('kubejs:gun_permit'),
-      H: item('extendedcrafting:ultimate_singularity'),
-      K: item('avaritia:crystal_matrix'),
-      L: item('kubejs:hoarding_license'),
+      H: item('kubejs:hoarding_license'),
+      K: item('extendedcrafting:the_ultimate_block'),
       M: item('kubejs:monument_to_dirt'),
+      N: item('avaritia:infinity_ingot'),
       O: item('kubejs:overkill_ingot'),
       P: item('kubejs:golden_potato'),
-      R: item('extendedcrafting:the_ultimate_block'),
-      S: item('avaritia:infinity_ingot'),
-      T: item('avaritia:infinity_catalyst'),
+      R: sing('rotten_flesh'),
+      T: item('kubejs:first_torch'),
       W: item('storagedrawers:creative_storage_upgrade'),
       X: item('ae2:creative_energy_cell'),
       Y: item('mekanism:creative_energy_cube'),
