@@ -53,27 +53,25 @@ Edit, Version, Forge.
 
 ## Move an old copy over
 
-For everybody who got the pack as a folder or a zip before it updated itself. It takes ten minutes, and it is done once.
+For everybody who has the pack as a folder or a zip from before it updated itself. It is done once. Keys, the map,
+the server list and the worlds stay where they are.
 
-1. In Prism Launcher choose **Add Instance**, then **Import**, and paste this address:
+1. Close the game. In Prism Launcher select the instance and choose **Folder**, then open `minecraft`.
+2. Download [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest) and
+   put it in that folder.
+3. Delete the `mods` folder.
+4. Back in Prism: **Edit**, **Settings**, **Custom commands**. Switch them on and paste this as the pre-launch command:
 
    ```
-   https://github.com/0mega24/sithcraft/releases/latest/download/Sithcraft.zip
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/0mega24/sithcraft/main/pack/pack.toml
    ```
 
-2. Press Launch once. The first start downloads about 290 mods. Close the game in the main menu.
-3. Select the old instance and choose **Folder**. Do the same with the new one. Copy these from the old `minecraft` folder
-   to the new one, and say yes to replace:
+5. Press Launch. The first start downloads about 290 mods, later ones only what changed.
 
-   | Copy | What it is |
-   |---|---|
-   | `options.txt` | keys and video settings |
-   | `servers.dat` | the server list |
-   | `journeymap` | the map you uncovered |
-   | `screenshots`, `shaderpacks`, `resourcepacks` | your own files |
-   | `saves` | single player worlds, if you have some |
+Rather start clean? Choose **Add Instance**, **Import**, and paste this address:
 
-   Do not copy `mods`, `config` or `kubejs`: they belong to the pack now.
-4. Press Launch and join. When all is there, delete the old instance.
+```
+https://github.com/0mega24/sithcraft/releases/latest/download/Sithcraft.zip
+```
 
 Levels, items and quest progress are on the server. They do not move, and nothing happens to them.

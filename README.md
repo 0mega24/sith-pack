@@ -7,7 +7,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 291 | 3,305 | 3,674 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
+| 292 | 3,343 | 4,229 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
@@ -17,7 +17,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
   keep bees.
 
 **[Install](#install)** - [Quest book](docs/quest-book.md) - [Recipes](docs/recipes.md) - [The road](#the-road) -
-[Crafting without machines](#crafting-without-machines) - [Small joys](#small-joys) - [Server](#run-a-server) -
+[Big machines](#big-machines) - [Crafting without machines](#crafting-without-machines) - [Small joys](#small-joys) - [Server](#run-a-server) -
 [Updates](docs/releases.md)
 
 ## The quest book
@@ -88,6 +88,20 @@ Four seals and four Lord Circuits around a dragon heart open the largest table a
 
 The other recipes are shortcuts between mods, and the originals still work. **[See them](docs/recipes.md)**, or point at
 any item in the game and press **R** for its recipes or **U** for its uses. **H** shows which quest wants it.
+
+## Big machines
+
+Ten multiblocks as large as houses, for the late game. Each takes 30 or more recipes from many mods, the GregTech
+Terminal builds it for you, and better parts raise its tier: faster, more at once, new colors.
+
+| ![Event Horizon](docs/images/machines/horizon.webp) | ![Fusion Core](docs/images/machines/core.webp) | ![Blood Maw](docs/images/machines/maw.webp) |
+|---|---|---|
+| **Event Horizon** | **Fusion Core** | **Blood Maw** |
+| ![Mana Lotus](docs/images/machines/lotus.webp) | ![Harvest Tree](docs/images/machines/tree.webp) | ![Storm Spire](docs/images/machines/storm.webp) |
+| **Mana Lotus** | **Harvest Tree** | **Storm Spire** |
+
+Also: World Drill, Crystal Crown, Fractured Spire and Confluence. Hatches go in any casing, with mana and source hatches
+for Botania and Ars Nouveau.
 
 ## Crafting without machines
 

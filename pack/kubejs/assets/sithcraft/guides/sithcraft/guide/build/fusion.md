@@ -16,7 +16,7 @@ item_ids:
 
 One item in the middle, many items around it, and a very large bill for power. The best things of this pack are made here.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/draco.snbt" />
   <BoxAnnotation color="#ff88cc" min="6 2 6" max="7 3 7">
     The core. The main item goes in here. Click it to start.

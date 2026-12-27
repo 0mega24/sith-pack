@@ -14,7 +14,7 @@ item_ids:
 
 A dark room where monsters appear, a wind that pushes them, and a wall that hits back. You wait next door with a drink.
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/mobs.snbt" />
   <BoxAnnotation color="#ffffff" min="1 2 1" max="2 4 4">
     Mob fans. They blow everything toward the other wall.

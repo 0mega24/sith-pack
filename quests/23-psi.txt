@@ -2,30 +2,30 @@
 
 == The Holocron | kubejs:holocron | Three circuits, four seals and one very important box | shape=ring scene=holocron
 -- To the Holocron
-acolyte | Acolyte Circuit | Manasteel in the corners, a mana rune on top, GregTech basic circuits left and right, a source gem in the middle, a steel plate below. You get four. GregTech, Botania and Ars Nouveau meet here. Make plenty. | kubejs:acolyte_circuit*4 | gtceu:basic_electronic_circuit*4 | xp=5 shape=gear size=1.5
-adept | Adept Circuit | Ars Nouveau's Enchanting Apparatus: an Acolyte Circuit in the middle; on the pedestals two Mekanism advanced circuits, two AE2 engineering processors, a blazing crystal, infused slate and elementium. Two come out. | kubejs:adept_circuit*2 | kubejs:acolyte_circuit*2 | xp=10
-machines | Seal of Machines | Titanium in the two top corners and a platinum coin in the two bottom ones, an Adept Circuit on top, then a nitro crystal, an AE2 controller and an ultimate control circuit across the middle, the Red Button below. GregTech, Mekanism, Powah and AE2 in one seal. | kubejs:seal_machines | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
-magic | Seal of Magic | Terrasteel in the two top corners and a platinum coin in the two bottom ones, a Gaia ingot on top, then demon slate, an Adept Circuit and a dark power gem across the middle, a Wilden Tribute below. Botania, Blood Magic, EvilCraft and Ars Nouveau in one. | kubejs:seal_magic | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
-battle | Seal of Battle | Echo shards in the two top corners and a platinum coin in the two bottom ones, a Nether Star on top, then the Runner-Up Crown, mythic material and the Ender Passport across the middle, an endersoul hand below. Bosses, mutants and Apotheosis gear. | kubejs:seal_battle | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
-harvest | Seal of Harvest | Supremium essence in the two top corners and a platinum coin in the two bottom ones, an Ender prediction on top, then a honey treat, the Zombie Exit Interview and a royal treat across the middle, fertilizer below (four bone meal and a snail shell). Crops, bees and mob data. | kubejs:seal_harvest | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
-lord | Lord Circuit | Draconic fusion at Wyvern tier. The Adept Circuit goes in the core; terrasteel, a draconium core, an ultimate control circuit, a quantum processor, a supremium ingot and demon slate go in the injectors. Two come out. | kubejs:lord_circuit*2 | kubejs:adept_circuit*2 | xp=20 shape=gear size=1.5
-holocron | The Holocron | Lord Circuits in the corners, a dragon heart in the middle, the seals around it: Machines on top, Magic left, Battle right, Harvest below. The Ultimate Table and every creative item ask for it. Keep it safe. | kubejs:holocron | kubejs:gold_coin*5 | xp=50 shape=gear size=1.5
+acolyte | Acolyte Circuit | The first joint circuit: GregTech, Botania and Ars Nouveau. The recipe makes four. | kubejs:acolyte_circuit*4 | gtceu:basic_electronic_circuit*4 | xp=5 shape=gear size=1.5
+adept | Adept Circuit | Made in the Enchanting Apparatus. Mekanism, AE2, Powah and Blood Magic join in. | kubejs:adept_circuit*2 | kubejs:acolyte_circuit*2 | xp=10
+machines | Seal of Machines | Crafted on the Advanced Table. GregTech, Mekanism, Powah and AE2. | kubejs:seal_machines | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
+magic | Seal of Magic | Crafted on the Advanced Table. Botania, Ars Nouveau, Blood Magic and EvilCraft. | kubejs:seal_magic | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
+battle | Seal of Battle | Crafted on the Advanced Table. Bosses, mutants and Apotheosis. | kubejs:seal_battle | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
+harvest | Seal of Harvest | Crafted on the Advanced Table. Crops, bees and mob data. | kubejs:seal_harvest | kubejs:gold_coin*2 | xp=25 shape=octagon size=1.5
+lord | Lord Circuit | Draconic fusion, Wyvern tier. The Adept Circuit goes in the core. | kubejs:lord_circuit*2 | kubejs:adept_circuit*2 | xp=20 shape=gear size=1.5
+holocron | The Holocron | Needs all four seals. The Ultimate Table and every creative item ask for it, and it is used up. | kubejs:holocron | kubejs:gold_coin*5 | xp=50 shape=gear size=1.5
 @unkillable:fusion
 @ars:apparatus
 -~ What the seals want
-redbutton | The Red Button | A stone button on top, red concrete at both sides of a Just Dire Things Ferricore ingot, a redstone block below. It does nothing. Everyone presses it. The Seal of Machines needs one. | kubejs:red_button | kubejs:silver_coin | xp=3 from=psi:machines
-titanium | Titanium | GregTech titanium comes out of the Electric Blast Furnace, and it wants hot coils. Press R on the ingot to see the recipe and the heat. Two go in the top corners of the Seal of Machines. | gtceu:titanium_ingot*4 | kubejs:silver_coin*2 | xp=10 from=psi:machines
-nitro | Nitro Crystal | Powah's best crystal, made in the Energizing Orb with a lot of power. Press R on it for the parts. One goes in the Seal of Machines. | powah:crystal_nitro | powah:crystal_blazing*4 | xp=10 from=psi:machines
+redbutton | The Red Button | It does nothing. Everyone presses it. | kubejs:red_button | kubejs:silver_coin | xp=3 from=psi:machines
+titanium | Titanium | Smelted in the Electric Blast Furnace. Needs hot coils. | gtceu:titanium_ingot*4 | kubejs:silver_coin*2 | xp=10 from=psi:machines
+nitro | Nitro Crystal | Powah's best crystal, from the Energizing Orb. The seal takes four. | powah:crystal_nitro | powah:crystal_blazing*4 | xp=10 from=psi:machines
 gaia | Gaia Ingot | Botania's last metal. It needs Gaia Spirit, which only the Gaia Guardian drops. Press R on the ingot, then press R on the spirit. Bring friends to that fight. | botania:gaia_ingot | botania:terrasteel_ingot*2 | xp=15 from=psi:magic
-tribute | Wilden Tribute | The Wilden Chimera, the Ars Nouveau boss, drops it. You call the Chimera with a ritual: the Ars chapter shows how. The Seal of Magic wants one. | ars_nouveau:wilden_tribute | ars_nouveau:source_gem*8 | xp=15 from=psi:magic
-darkgem | Dark Power Gem | EvilCraft: a dark gem soaked in blood becomes a dark power gem. Press R on it to see the machine. The Seal of Magic wants one in the middle row. | evilcraft:dark_power_gem | evilcraft:dark_gem*4 | xp=5 from=psi:magic
-crown | Runner-Up Crown | A Wither Skeleton skull with two gold nuggets on top, and gold ingots at both sides and along the bottom. For everything that lost to you. The Seal of Battle eats it. | kubejs:runner_up_crown | kubejs:silver_coin | xp=3 from=psi:battle
-passport | Ender Passport | A book in the middle, obsidian in the corners, an eye of ender on top, blaze powder left, a ghast tear right, chorus fruit below. Stamped in two dimensions. | kubejs:ender_passport | kubejs:silver_coin | xp=3 from=psi:battle
-mythic | Mythic Material | EMI calls it the Godforged Pearl, the material of mythic gear. Break a mythic item down in the Salvaging Table to get one. The strongest Apotheosis bosses are the best place to find such an item. | apotheosis:mythic_material | kubejs:silver_coin*2 | xp=15 from=psi:battle
-exit | Zombie Exit Interview | A blank Hostile Neural Networks data model in the middle, paper in the corners, rotten flesh on top, ink left, a feather right, a bone below. Reason for leaving: sunlight. | kubejs:exit_interview | kubejs:silver_coin | xp=3 from=psi:harvest
-prediction | End Prediction | Hostile Neural Networks: a Simulation Chamber turns a trained data model of an End mob into Generalized Ender Predictions. An Enderman model is the easy start. It needs power and prediction matrices. | hostilenetworks:end_prediction | kubejs:silver_coin*2 | xp=10 from=psi:harvest
-fert | Fertilizer | Industrial Foregoing's fertilizer. In this pack four bone meal and a snail shell in a crafting grid give four. Press R on it for the machine way. The Seal of Harvest wants one at the bottom. | industrialforegoing:fertilizer*4 | minecraft:bone_meal*16 | xp=5 from=psi:harvest
-heart | Dragon Heart | With Draconic Evolution, the Ender Dragon drops a dragon heart when she dies. Fight her again and pick it up before you leave the island. The Holocron has it in the middle. | draconicevolution:dragon_heart | minecraft:end_crystal*4 | xp=20 from=psi:lord
+tribute | Wilden Tribute | Dropped by the Wilden Chimera, the Ars Nouveau boss. | ars_nouveau:wilden_tribute | ars_nouveau:source_gem*8 | xp=15 from=psi:magic
+darkgem | Dark Power Gem | A dark gem, infused with blood. The seal takes two. | evilcraft:dark_power_gem | evilcraft:dark_gem*4 | xp=5 from=psi:magic
+crown | Runner-Up Crown | For everything that lost to you. | kubejs:runner_up_crown | kubejs:silver_coin | xp=3 from=psi:battle
+passport | Ender Passport | Stamped in two dimensions. | kubejs:ender_passport | kubejs:silver_coin | xp=3 from=psi:battle
+mythic | Mythic Material | Salvage a mythic item to get one. EMI calls it the Godforged Pearl. | apotheosis:mythic_material | kubejs:silver_coin*2 | xp=15 from=psi:battle
+exit | Zombie Exit Interview | Reason for leaving: sunlight. | kubejs:exit_interview | kubejs:silver_coin | xp=3 from=psi:harvest
+prediction | End Prediction | Run the data model of any End mob in a Simulation Chamber. Enderman is the easy one. | hostilenetworks:end_prediction | kubejs:silver_coin*2 | xp=10 from=psi:harvest
+fert | Fertilizer | Bone meal and a snail shell, or the Industrial Foregoing machine. | industrialforegoing:fertilizer*4 | minecraft:bone_meal*16 | xp=5 from=psi:harvest
+heart | Dragon Heart | Dropped by the Ender Dragon. | draconicevolution:dragon_heart | minecraft:end_crystal*4 | xp=20 from=psi:lord
 -* Circuits by the batch
 acobatch | Acolytes by Machine | A GregTech Circuit Assembler makes Acolyte Circuits in batches of 16, 32 or 64 from a manasteel block, source gem blocks and GregTech circuits. MV wants sixteen good circuits, the bigger machines one processor. | gtceu:mv_circuit_assembler | kubejs:acolyte_circuit*4 | xp=5 from=psi:acolyte
 adbatch | Adepts by Machine | No apparatus needed: an EV or LuV Circuit Assembler turns Acolyte Circuits, an ultimate control circuit and a quantum or crystal processor into 8 or 24 Adept Circuits. Mekanism and GregTech take over. | gtceu:ev_circuit_assembler | kubejs:adept_circuit*2 | xp=10 from=psi:adept
@@ -33,6 +33,15 @@ lordbatch | Lords by Machine | A UV Circuit Assembler makes 16 Lord Circuits fro
 -~ What circuits are good for
 controller | Two Controllers | AE2 meets GregTech: smooth sky stone in the corners, Acolyte Circuits top and bottom, fluix crystals left and right, an LV machine hull in the middle. Two ME controllers come out. | ae2:controller*2 | ae2:fluix_crystal*4 | xp=3 from=psi:acolyte
 dracore | Draconium Cores | A GregTech Assembler at EV makes two draconium cores from draconium dust, gold and one Adept Circuit. Handy: every Lord Circuit wants a core. | draconicevolution:draconium_core*2 | draconicevolution:draconium_ingot*4 | xp=5 from=psi:adept
+-~ Kyber and the Force
+kyb_crystal | A Crystal With Opinions | Craft it with a kyber weapon to set the color. The old crystal is returned. | sithcompanion:kyber_red | minecraft:amethyst_block*2 | xp=4 shape=gear size=1.5
+kyb_twinfang | Twinfang | Fast dagger, stronger as a pair. Special: slashing dash. | sithcompanion:twinfang | botania:manasteel_ingot*2 | xp=8 from=kyb_crystal
+kyb_starchain | Starchain | Whip with the longest reach. Special: grapple, 12 blocks. | sithcompanion:starchain | minecraft:chain*8 | xp=8 from=kyb_crystal
+kyb_faultline | Faultline | Heavy greatsword, slow and hard-hitting. Special: crystal eruption. | sithcompanion:faultline | gtceu:steel_plate*4 | xp=8 from=kyb_crystal
+kyb_duskreaper | Duskreaper | Scythe with long reach. Special: draining sweep. | sithcompanion:duskreaper | evilcraft:dark_gem*2 | xp=8 from=kyb_crystal
+kyb_cometlance | Cometlance | Spear with long reach. Special: piercing throw. | sithcompanion:cometlance | minecraft:diamond*2 | xp=8 from=kyb_crystal
+kyb_light | Holocron of Light | Right-click to learn a Force power. The only source of Heal. | sithcompanion:holocron_light | ars_nouveau:source_gem*4 | xp=6 from=kyb_crystal
+kyb_dark | Holocron of Shadow | Right-click to learn a Force power. The only source of Lightning. | sithcompanion:holocron_dark | minecraft:obsidian*8 | xp=6 from=kyb_crystal
 
 == Pressed Flat | sithcompanion:matter_press | A place for the millionth cobblestone | shape=stage scene=press
 -- The press
@@ -134,6 +143,41 @@ linefactory | A Bigger Factory | Right-click the Smelting Factory with an Advanc
 linelevel | Stop When Full | AE2 meets Mekanism: a Level Emitter gives a redstone signal when you hold enough raw ore. Set the miner's redstone mode so that a signal stops it. | ae2:level_emitter | ae2:fluix_smart_cable*8 | xp=3 from=psi:lineminer
 linepress | Press the Ingots | The Matter Press meets AE2: an export bus feeds iron ingots into a Matter Press, and a pulling tube brings Pressed Iron home. It takes every ingot, so turn it on only when you have plenty. | check | minecraft:hopper*2 | xp=5 icon=sithcompanion:matter_press from=psi:linerun
 
+== Machines as Big as Houses | gtceu:sith_storm | Ten multiblocks, many mods | shape=ring scene=giants
+-- How it works
+bigm_read | Big Machines | Place a controller, then Sneak + right-click it with the GregTech Terminal while you carry the blocks. EMI shows the build: press U on the controller. | gtceu:terminal | minecraft:cookie*8 | xp=3 shape=gear size=1.5
+bigm_tier | Tier Blocks | The shape never changes, the tier blocks do. The lowest one sets the tier. | check | minecraft:cookie*8 | xp=2 icon=gtceu:kanthal_coil_block
+bigm_hatch | Mana on Tap | Mana and source go through hatches of their own. Aim a spreader at one, or link a relay. | sithcompanion:mana_input_hatch ; sithcompanion:source_input_hatch | botania:mana_pearl*4 | xp=5
+-~ Power
+storm_make | Storm Spire | Charges, magnetizes and inscribes with lightning. Power in. Items in, items out. | gtceu:sith_storm | powah:steel_energized*16 | xp=12 shape=gear size=1.5 from=bigm_tier
+storm_use | Lightning in a Box | Charged certus, energized steel, processors. One tower does the work of five machines. | ae2:charged_certus_quartz_crystal*64 | minecraft:experience_bottle*4 | xp=5 from=storm_make
+horizon_make | Event Horizon | Compresses matter under extreme gravity. Power in. Items in, items out. Large stacks: use bigger buses. | gtceu:sith_horizon | minecraft:netherite_scrap*4 | xp=20 shape=gear size=1.5 from=storm_use
+horizon_use | Point of No Return | 256 matter balls make a singularity at tier 3. | ae2:singularity | minecraft:experience_bottle*4 | xp=5 from=horizon_make
+-~ The small sun
+core_make | Fusion Core | Burns the fuels of every mod for power. Power out. Fuel in as items, fluid, mana or source. | gtceu:sith_core | minecraft:glowstone*16 | xp=20 shape=gear size=1.5 from=bigm_tier
+core_use | First Light | Start with blazing crystals: 256 EU/t. Nether stars give 2,048. | check | minecraft:experience_bottle*4 | xp=5 from=core_make icon=gtceu:sith_core
+core_fuse | Stellar Netherite | At tier 5, 16 scrap and 64 glowstone dust fuse into 5 netherite ingots. No gold, and it pays you in power. | minecraft:netherite_ingot*5 | minecraft:nether_star | xp=30 from=core_use
+-~ Under the ground
+drill_make | World Drill | Mines the vein of the ore you insert. Power and Drilling Fluid in. One ore in, three ores out. | gtceu:sith_drill | gtceu:hv_electric_motor*2 | xp=16 shape=gear size=1.5 from=bigm_tier
+drill_use | Show It a Rock | Insert one raw iron. The drill keeps it and mines iron, nickel and tin. | minecraft:raw_iron*64 | minecraft:experience_bottle*4 | xp=5 from=drill_make
+drill_deep | All the Way Down | Netherite Bore Heads reach ancient debris, draconium and tungsten. | sithcompanion:drill_motor_3*30 | minecraft:ancient_debris*4 | xp=20 from=drill_use
+-~ Things that grow
+tree_make | Harvest Tree | Grows crops, trees and essences. Water in. Seed in, harvest out. No power. | gtceu:sith_tree | mysticalagriculture:inferium_essence*32 | xp=10 shape=gear size=1.5 from=bigm_tier
+tree_use | Low-Hanging Fruit | Insert an oak sapling and add water. | minecraft:oak_log*64 | minecraft:experience_bottle*4 | xp=5 from=tree_make
+crown_make | Crystal Crown | Grows crystals from dust and seeds. Power and water in. Items in, crystals out. | gtceu:sith_crown | minecraft:amethyst_shard*32 | xp=12 shape=gear size=1.5 from=tree_use
+crown_use | Crystal Clear | Two certus dust grow into three crystals. | ae2:certus_quartz_crystal*64 | minecraft:experience_bottle*4 | xp=5 from=crown_make
+-~ Blood and mana
+maw_make | Blood Maw | Turns blood into slates, mob drops, mana and source. Life Essence in. Items in, items out. No power. | gtceu:sith_maw | bloodmagic:reinforcedslate*2 | xp=12 shape=gear size=1.5 from=bigm_tier
+maw_use | Feeding Time | Stone and 800 Life Essence make a blank slate. | bloodmagic:blankslate*8 | minecraft:experience_bottle*4 | xp=5 from=maw_make
+lotus_make | Mana Lotus | Mana infusion, runes and elven trade in bulk. Mana in. Items in, items out. No power. | gtceu:sith_lotus | botania:mana_pearl*4 | xp=12 shape=gear size=1.5 from=maw_use
+lotus_use | Pool Party | 8 iron and 20,000 mana make 8 manasteel. | botania:manasteel_ingot*32 | minecraft:experience_bottle*4 | xp=5 from=lotus_make
+-~ Source, and all of it together
+spire_make | Fractured Spire | Imbuement and essences in bulk. Source in. Items in, items out. No power. | gtceu:sith_spire | minecraft:amethyst_shard*32 | xp=12 shape=gear size=1.5 from=bigm_tier
+spire_use | Held by Nothing | 4 amethyst, 4 lapis and 400 source make 8 source gems. | ars_nouveau:source_gem*32 | minecraft:experience_bottle*4 | xp=5 from=spire_make
+conf_make | Confluence | Fuses Botania, Ars Nouveau and Blood Magic. Items in, items out. Some recipes use mana, source or Life Essence. | gtceu:sith_conf | botania:terrasteel_ingot | xp=30 shape=gear size=1.5 from=spire_use
+conf_use | Two for One | Terrasteel, a demonic slate, 4 source gem blocks and a nether star make 2 gaia ingots at tier 2. | botania:gaia_ingot*2 | minecraft:experience_bottle*4 | xp=5 from=conf_make
+conf_chaos | Order from Chaos | At tier 3 the Confluence makes chaotic cores. | draconicevolution:chaotic_core | kubejs:kyber_coin | xp=60 from=conf_use
+
 == Four Seals | kubejs:seal_magic | Magic factories, fed and emptied by the network | shape=ring scene=seals
 -- Four factories
 magicnet | One Cable for All | Run one ME cable from your network past four empty spots: mana, apparatus, altar and bees. Each spot gets a Pattern Provider on that cable. Leave room to walk. | ae2:pattern_provider*2 | ae2:blank_pattern*8 | xp=5
@@ -145,8 +189,8 @@ appauto | Apparatus on Order | Encode the Adept Circuit as a pattern with only t
 altarprov | Altar on Order | Put a Pattern Provider against the Blood Altar and turn on blocking mode, so it sends one item at a time. An import bus under the altar takes the finished item home. | check | bloodmagic:blankslate*8 | xp=5 icon=bloodmagic:altar
 slates | Slates by the Stack | GregTech meets Blood Magic: one steel block on the altar makes four reinforced slates. Encode it on the altar's provider. Press R on the slate to see which altar tier it needs. | bloodmagic:reinforcedslate*8 | gtceu:steel_block*2 | xp=5
 beeline | Hive to Network | Bees meet AE2: the ME Beehive Export, made in a GregTech Assembler, goes into your Modular Beehive and sends every comb straight to the network. | modularbees:me_beehive_export | modularbees:modular_beehive_part*4 | xp=10
-royal | Royal Treats | A honey treat, two Botania mana powder and a honeycomb, anywhere in a crafting grid, make two royal treats. Bees and Botania meet. The Seal of Harvest wants one. | modularbees:royal_treat*4 | botania:mana_powder*8 | xp=5
-essence | Essence by Two | Mystical Agriculture meets Botania and Ars: on the Infusion Altar, seven imperium essence, one terrasteel and one source gem give two supremium essence. The seal wants two, so do it twice. | mysticalagriculture:supremium_essence*4 | ars_nouveau:source_gem*8 | xp=15
+royal | Royal Treats | A honey treat, two Botania mana powder and a honeycomb, anywhere in a crafting grid, make two royal treats. Bees and Botania meet. The Seal of Harvest wants two. | modularbees:royal_treat*4 | botania:mana_powder*8 | xp=5
+essence | Essence by Two | Mystical Agriculture meets Botania and Ars: on the Infusion Altar, seven imperium essence, one terrasteel and one source gem give two supremium essence. The seal wants four. | mysticalagriculture:supremium_essence*4 | ars_nouveau:source_gem*8 | xp=15
 fourwork | Four Factories | Ask the terminal for manasteel, an Adept Circuit, slates and treats, one after the other, and watch them arrive. Half of two seals now makes itself. | check | kubejs:gold_coin*2 | xp=25 shape=gear size=1.5 icon=ae2:pattern_provider
 @blood:altar
 @resources:altar

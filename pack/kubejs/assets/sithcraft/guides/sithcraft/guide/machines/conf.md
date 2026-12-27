@@ -1,0 +1,52 @@
+---
+navigation:
+  title: "Confluence"
+  icon: gtceu:sith_conf
+  parent: machines/index.md
+  position: 10
+item_ids:
+  - gtceu:sith_conf
+---
+
+# Confluence
+
+Fuses Botania, Ars Nouveau and Blood Magic.
+
+<GameScene fullWidth={true} zoom="1" interactive={true}>
+  <ImportStructure src="../assets/machine_conf.snbt" />
+  <IsometricCamera yaw="215" pitch="25" />
+</GameScene>
+
+**I/O:** Items in, items out. Some recipes use mana, source or Life Essence.
+
+**Hatches:** in place of any <ItemLink id="ae2:smooth_sky_stone_block" />, up to 24.
+
+**First recipe:** <ItemLink id="botania:mana_powder" /> + <ItemLink id="ars_nouveau:source_gem" /> + <ItemLink id="bloodmagic:blankslate" /> = 4 x <ItemLink id="bloodmagic:arcaneashes" /> + 2 x <ItemLink id="botania:pixie_dust" />
+
+* Makes awakened draconium without the ritual.
+* A second route to Wyvern, Awakened and Chaotic Cores.
+
+## Tiers
+
+<Row>
+  <ItemImage id="draconicevolution:draconium_block" scale="2" />
+  <ItemImage id="draconicevolution:awakened_draconium_block" scale="2" />
+  <ItemImage id="extendedcrafting:the_ultimate_block" scale="2" />
+</Row>
+
+## Blocks
+
+| Block | Amount |
+| --- | --- |
+| <ItemLink id="ae2:smooth_sky_stone_block" /> | 2,707 |
+| <ItemLink id="sithcompanion:inlay" /> | 547 |
+| <ItemLink id="gtceu:atomic_casing" /> | 494 |
+| <ItemLink id="sithcompanion:cftrim" /> | 312 |
+| <ItemLink id="minecraft:polished_blackstone" /> | 311 |
+| <ItemLink id="draconicevolution:draconium_block" /> | 48 |
+
+## Crafting
+
+<Row>
+  <RecipeFor id="gtceu:sith_conf" />
+</Row>

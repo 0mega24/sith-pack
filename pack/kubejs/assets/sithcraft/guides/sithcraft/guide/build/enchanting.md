@@ -17,7 +17,7 @@ item_ids:
 
 A table and some shelves. In this pack the shelves are different from each other, and the table can go far above level 30.
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/enchant.snbt" />
   <BoxAnnotation color="#ff88cc" min="3 1 3" max="4 2 4">
     The table.

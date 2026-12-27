@@ -14,7 +14,7 @@ item_ids:
 
 Your [ME network](../ae2/first-network.md) already holds the ore. Now it feeds the machines, takes the results back, and stops when there is enough. You never touch it again.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/tier3.snbt" />
   <BoxAnnotation color="#ffcc33" min="8 3 3" max="9 4 4">
     Export bus, on the cable above the smelter. It pushes the item you put in its slot: raw iron.

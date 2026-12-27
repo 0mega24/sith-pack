@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ars_nouveau"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "DAD",
+    " F "
+  ],
+  "key": {
+    "S": {
+      "item": "ars_nouveau:source_gem"
+    },
+    "D": {
+      "tag": "forge:dyes/yellow"
+    },
+    "A": {
+      "item": "minecraft:amethyst_block"
+    },
+    "F": {
+      "item": "mekanism:fluorite_gem"
+    }
+  },
+  "result": {
+    "item": "sithcompanion:kyber_yellow"
+  }
+}

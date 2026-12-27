@@ -3,6 +3,7 @@ package dev.omega.sithcompanion.compat;
 import dev.emi.emi.api.EmiEntrypoint;
 import dev.emi.emi.api.EmiPlugin;
 import dev.emi.emi.api.EmiRegistry;
+import dev.emi.emi.api.recipe.EmiCraftingRecipe;
 import dev.emi.emi.api.recipe.EmiRecipe;
 import dev.emi.emi.api.recipe.EmiRecipeCategory;
 import dev.emi.emi.api.render.EmiTexture;
@@ -10,6 +11,7 @@ import dev.emi.emi.api.stack.EmiIngredient;
 import dev.emi.emi.api.stack.EmiStack;
 import dev.emi.emi.api.widget.WidgetHolder;
 import dev.omega.sithcompanion.Companion;
+import dev.omega.sithcompanion.Kyber;
 import dev.omega.sithcompanion.PressRecipe;
 import dev.omega.sithcompanion.WorldRecipe;
 import dev.omega.sithcompanion.WorldRecipe.How;
@@ -19,6 +21,7 @@ import java.util.Map;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.SpawnEggItem;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -49,6 +52,10 @@ public class EmiWorld implements EmiPlugin {
             reg.addWorkstation(page, icon);
         }
         reg.getRecipeManager().getAllRecipesFor(Companion.WORLD.get()).forEach(r -> reg.addRecipe(new Page(r)));
+        for (var blade : Companion.BLADES) for (Kyber k : Kyber.values()) { // the grid recipe is made in code, so nobody sees it without this
+            ItemStack hilt = blade.get().getDefaultInstance();
+            reg.addRecipe(new EmiCraftingRecipe(List.of(EmiStack.of(hilt), EmiStack.of(Companion.CRYSTALS.get(k).get())), EmiStack.of(k.fit(hilt)), Companion.id("/kyber/" + blade.getId().getPath() + "/" + k.id())));
+        }
         EmiStack press = EmiStack.of(Companion.PRESS_BLOCK.get());
         EmiRecipeCategory page = new EmiRecipeCategory(Companion.id("press"), press);
         reg.addCategory(page);

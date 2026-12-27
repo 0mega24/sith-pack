@@ -14,7 +14,7 @@ item_ids:
 
 Every Mekanism machine has six sides, and each side has a job. The color shows the job. If items do not go in or come out, this is the page.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/mektube.snbt" />
   <BoxAnnotation color="#ffcc33" min="6 2 1" max="7 3 2">
     Ore comes in here, at the left.

@@ -13,7 +13,7 @@ item_ids:
 
 Your first steel comes from here. It is slow, it needs no power, and it does not care how long you are away.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/pbf.snbt" />
   <BoxAnnotation color="#ff88cc" min="2 2 1" max="3 3 2">
     The controller, second layer, in the middle of the front.

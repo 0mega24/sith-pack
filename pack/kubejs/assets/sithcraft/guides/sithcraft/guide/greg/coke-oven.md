@@ -14,7 +14,7 @@ item_ids:
 
 Turns logs into charcoal and coal into coke. You also get creosote, an oil that burns. It uses no power at all.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/coke.snbt" />
   <BoxAnnotation color="#ff88cc" min="2 2 1" max="3 3 2">
     The controller, in the middle of the front.

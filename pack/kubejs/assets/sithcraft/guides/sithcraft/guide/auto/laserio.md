@@ -17,7 +17,7 @@ item_ids:
 
 Boxes that send items through a beam of light. No pipes on the floor, and one box can do items, fluids and power together.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/laser.snbt" />
   <BoxAnnotation color="#ffcc33" min="8 1 1" max="9 2 2">
     The chest with ore.

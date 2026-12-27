@@ -16,7 +16,7 @@ item_ids:
 
 Two ingots from one ore is easy. Five is a small factory. Each step keeps the machines of the step before, so nothing is wasted.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/meka.snbt" />
   <BoxAnnotation color="#ffffff" min="1 1 3" max="2 2 4">
     Purifying: ore becomes clumps.

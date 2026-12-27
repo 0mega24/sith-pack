@@ -30,8 +30,8 @@ def pages():
 def crop(im):
     """The page is the widest block that is not the dim world behind the book."""
     w, h = im.size
-    left = round(w * 0.105)
-    return im.crop((left, 0, w, h))
+    side = round(w * 0.07)
+    return im.crop((side, 0, w - side, h))
 
 
 def main(game):

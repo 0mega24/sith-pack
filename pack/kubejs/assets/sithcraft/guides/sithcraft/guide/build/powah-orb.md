@@ -15,7 +15,7 @@ item_ids:
 
 Items float in a glass ball, rods shoot lightning at them, and you get something better. It is as nice as it sounds.
 
-<GameScene zoom="7" interactive={true}>
+<GameScene fullWidth={true} zoom="7" interactive={true}>
   <ImportStructure src="../assets/powah.snbt" />
   <BoxAnnotation color="#ff88cc" min="4 2 4" max="5 3 5">
     The orb. Click it with the items. It needs no cable.

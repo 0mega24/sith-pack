@@ -1,5 +1,6 @@
 package dev.omega.sithcompanion;
 
+import java.util.EnumMap;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -23,7 +24,7 @@ public final class Config {
             "minecraft:protection=9", "minecraft:fire_protection=10", "minecraft:blast_protection=10",
             "minecraft:projectile_protection=10", "minecraft:feather_falling=7", "minecraft:frost_walker=14"), o -> o instanceof String s && s.matches("[^=]+=\\s*\\d{1,4}\\s*"));
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> GUN_TIERS = B
-        .comment("Items that tune a gun in an anvil, in order. Each one multiplies its damage by gunTierPower")
+        .comment("Items that tune a gun at a smithing table, in order. Each one multiplies its damage by gunTierPower")
         .defineList("gunTiers", List.of(
             "mekanism:alloy_infused", "botania:manasteel_block", "bloodmagic:infusedslate", "mekanism:alloy_atomic",
             "botania:terrasteel_block", "gtceu:nano_processor_mainframe", "draconicevolution:wyvern_core", "gtceu:neutronium_ingot",
@@ -41,6 +42,51 @@ public final class Config {
         .comment("How long the Oops Button can take back a block, in seconds").defineInRange("oopsButtonSeconds", 30, 1, 3600);
     public static final ForgeConfigSpec.IntValue DANCE_CROUCHES = B
         .comment("Crouches in four seconds that make a dance recipe work").defineInRange("danceCrouches", 5, 1, 20);
+
+    public static final ForgeConfigSpec.DoubleValue BLADE_DAMAGE = B
+        .comment("Damage of a kyber weapon. A diamond sword does 7, a netherite sword 8. The greatsword does a bit more, a dagger less").defineInRange("kyberDamage", 8.0, 1, 1000);
+    public static final ForgeConfigSpec.DoubleValue BLADE_SECOND = B
+        .comment("Part of its damage that a second dagger in the off hand adds").defineInRange("kyberOffHandShare", 0.35, 0, 1);
+    public static final ForgeConfigSpec.ConfigValue<List<? extends String>> BLADE_TIERS = B
+        .comment("Items that focus the blade at a smithing table, in order. Each one adds kyberTierDamage")
+        .defineList("kyberTiers", List.of(
+            "minecraft:netherite_ingot", "mekanism:alloy_atomic", "botania:terrasteel_ingot", "gtceu:nano_processor_mainframe",
+            "draconicevolution:wyvern_core", "gtceu:neutronium_ingot"), o -> o instanceof String);
+    public static final ForgeConfigSpec.DoubleValue BLADE_STEP = B.defineInRange("kyberTierDamage", 0.75, 0, 1000);
+
+    public static final ForgeConfigSpec.IntValue JUMP = B.comment("How many blocks the Aspect of the End jumps").defineInRange("aspectOfTheEndBlocks", 8, 2, 64);
+    public static final ForgeConfigSpec.IntValue JUMP_STRONG = B.defineInRange("aspectOfTheVoidBlocks", 12, 2, 64);
+    public static final ForgeConfigSpec.IntValue JUMP_FAR = B.comment("How far a crouching owner of the Aspect of the Void can pick a block").defineInRange("aspectOfTheVoidFarBlocks", 60, 2, 160);
+    public static final ForgeConfigSpec.IntValue JUMP_COST = B.comment("Energy for a jump. The far one costs four times as much").defineInRange("aspectEnergy", 1000, 0, 1000000);
+
+    public static final ForgeConfigSpec.IntValue FORCE_XP;
+    public static final ForgeConfigSpec.IntValue FORCE_MAX_LEVEL;
+    public static final ForgeConfigSpec.IntValue FORCE_METER;
+    public static final ForgeConfigSpec.IntValue FORCE_METER_STEP;
+    public static final ForgeConfigSpec.DoubleValue FORCE_REGEN;
+    public static final ForgeConfigSpec.DoubleValue FORCE_GROWTH;
+    public static final Map<Force.Power, Numbers> POWERS = new EnumMap<>(Force.Power.class);
+
+    /** cooldown is in seconds */
+    public record Numbers(ForgeConfigSpec.IntValue cost, ForgeConfigSpec.DoubleValue cooldown, ForgeConfigSpec.DoubleValue strength, ForgeConfigSpec.DoubleValue range) {}
+
+    static {
+        B.push("force");
+        FORCE_XP = B.comment("Force that a player has to spend for level 1. Level n needs n x n times as much").defineInRange("spentForLevelOne", 60, 1, 1000000);
+        FORCE_MAX_LEVEL = B.defineInRange("maxLevel", 20, 1, 100);
+        FORCE_METER = B.comment("Size of the meter at level 0, and what each level adds").defineInRange("meter", 100, 1, 100000);
+        FORCE_METER_STEP = B.defineInRange("meterPerLevel", 5, 0, 1000);
+        FORCE_REGEN = B.comment("How much comes back each second").defineInRange("regenPerSecond", 5.0, 0, 1000);
+        FORCE_GROWTH = B.comment("Each level makes every power stronger by this part").defineInRange("strengthPerLevel", 0.05, 0, 10);
+        for (Force.Power p : Force.Power.values()) {
+            B.comment(p.about).push(p.id());
+            POWERS.put(p, new Numbers(B.defineInRange("cost", p.cost, 0, 100000), B.defineInRange("cooldownSeconds", p.cooldown, 0, 3600), B.defineInRange("strength", p.strength, 0, 1000),
+                B.defineInRange("range", p.range, 0, 48)));
+            B.pop();
+        }
+        B.pop();
+    }
+
     public static final ForgeConfigSpec SPEC = B.build();
 
     private static final ForgeConfigSpec.Builder C = new ForgeConfigSpec.Builder();
@@ -48,6 +94,9 @@ public final class Config {
     public static final ForgeConfigSpec.BooleanValue QUEST_NAMES = C.comment("The name of a quest stands under its icon").define("questNames", true);
     public static final ForgeConfigSpec.BooleanValue FIT_PAGE = C.comment("A page of the quest book opens in the middle, as large as it fits").define("fitQuestPages", true);
     public static final ForgeConfigSpec.BooleanValue SEASONS = C.comment("Chests know what day it is").define("seasons", true);
+    public static final ForgeConfigSpec.BooleanValue MACHINE_SOUNDS = C.comment("The big machines hum while they wait and while they work. The Blocks slider sets how loud").define("machineSounds", true);
+    public static final ForgeConfigSpec.DoubleValue MACHINE_LIGHT = C.comment("How bright the light around the big machines is. 0 turns it off").defineInRange("machineLight", 1.0, 0, 1);
+    public static final ForgeConfigSpec.BooleanValue BLADE_HUM = C.comment("A lit kyber weapon in your hand hums").define("kyberHum", true);
     public static final ForgeConfigSpec.BooleanValue QUEST_KEY_GIVEN = C
         .comment("The quest book got its first key, L. From then on the key is yours to change or to clear").define("questKeyGiven", false);
     public static final ForgeConfigSpec CLIENT = C.build();

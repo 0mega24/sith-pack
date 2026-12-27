@@ -60,6 +60,14 @@ Short pages for everything that needs a structure, a side or a setting. Every mo
     **[Altars, portals, structures](build/index.md)**: Where each block goes, for magic and for power.
 
     <Row>
+      <ItemImage id="gtceu:sith_storm" scale="2" />
+      <ItemImage id="gtceu:sith_horizon" scale="2" />
+      <ItemImage id="gtceu:sith_maw" scale="2" />
+    </Row>
+
+    **[Big machines](machines/index.md)**: Ten giants, and how to make them stronger.
+
+    <Row>
       <ItemImage id="kubejs:acolyte_circuit" scale="2" />
       <ItemImage id="kubejs:lord_circuit" scale="2" />
       <ItemImage id="kubejs:holocron" scale="2" />

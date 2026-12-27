@@ -19,7 +19,7 @@ A pipe carries items between any number of blocks. Two mods make the most common
 
 ## Pipez
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/tier2.snbt" />
   <BoxAnnotation color="#ffcc33" min="11 3 3" max="12 4 4">
     The barrel with ore.
@@ -51,7 +51,7 @@ Click a thick end with an empty hand to open its settings. It fills the nearest 
 
 ## Mekanism
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/mektube.snbt" />
   <BoxAnnotation color="#ffcc33" min="8 2 1" max="9 3 2">
     The barrel with ore.

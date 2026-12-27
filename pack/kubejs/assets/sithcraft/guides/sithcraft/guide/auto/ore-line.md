@@ -19,7 +19,7 @@ Three mods, one line. A Mekanism miner brings the ore, GregTech machines clean i
 
 ![The Big Line](../assets/factory.png)
 
-<GameScene zoom="3" interactive={true}>
+<GameScene fullWidth={true} zoom="3" interactive={true}>
   <ImportStructure src="../assets/factory.snbt" />
   <BoxAnnotation color="#ffcc33" min="19 1 2" max="20 2 3">
     A backpack. Empty your pockets here when you come home. A tube pulls everything out.

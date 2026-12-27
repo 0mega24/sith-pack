@@ -16,7 +16,7 @@ item_ids:
 
 Two numbers rule here. **Volts** say how hard the power pushes, **amps** say how much of it there is. A garden hose: pressure and width.
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/gtpower.snbt" />
   <BoxAnnotation color="#ffcc33" min="7 1 1" max="8 2 3">
     Two steam turbines. Each one gives 1 amp of 32 volts at its front.

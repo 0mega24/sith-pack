@@ -17,7 +17,7 @@ item_ids:
 
 This furnace makes aluminium, stainless steel and every better metal after that. You will build it once and look at it for the rest of the game.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/ebf.snbt" />
   <BoxAnnotation color="#ff88cc" min="2 1 1" max="3 2 2">
     The controller. Click it: it tells you what is wrong.

@@ -17,7 +17,7 @@ item_ids:
 
 Flowers make mana, a spreader shoots it, a pool keeps it. Three blocks, and you have a magic battery.
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/mana.snbt" />
   <BoxAnnotation color="#ffcc33" min="1 1 1" max="2 2 4">
     Endoflames. Throw coal on the grass beside them and they make mana.

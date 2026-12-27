@@ -10,16 +10,15 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraftforge.event.AnvilUpdateEvent;
 import net.minecraftforge.event.entity.player.ItemTooltipEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.ForgeRegistries;
 
-/** A gun gets stronger in an anvil, one material of the pack at a time. */
+/** A gun gets stronger at a smithing table, one material of the pack at a time. */
 @Mod.EventBusSubscriber(modid = Companion.ID)
 public final class GunTuning {
-    private static final String TAG = "SithTuning";
+    static final String TAG = "SithTuning";
 
     public static int level(ItemStack gun) {
         return gun.hasTag() ? gun.getTag().getInt(TAG) : 0;
@@ -27,26 +26,16 @@ public final class GunTuning {
 
     /** What the next level needs, or air at the top. */
     public static Item next(ItemStack gun) {
-        List<? extends String> tiers = Config.GUN_TIERS.get();
-        int l = level(gun);
-        Item i = l < tiers.size() ? ForgeRegistries.ITEMS.getValue(ResourceLocation.tryParse(tiers.get(l))) : null;
+        return material(Config.GUN_TIERS.get(), level(gun));
+    }
+
+    static Item material(List<? extends String> tiers, int level) {
+        Item i = level < tiers.size() ? ForgeRegistries.ITEMS.getValue(ResourceLocation.tryParse(tiers.get(level))) : null;
         return i == null ? Items.AIR : i;
     }
 
     public static float power(ItemStack gun) {
         return (float) Math.pow(Config.GUN_TIER_POWER.get(), level(gun));
-    }
-
-    @SubscribeEvent
-    public static void anvil(AnvilUpdateEvent e) {
-        ItemStack gun = e.getLeft();
-        if (IGun.getIGunOrNull(gun) == null || e.getRight().isEmpty() || !e.getRight().is(next(gun))) return;
-        ItemStack out = gun.copy();
-        int l = level(gun) + 1;
-        out.getOrCreateTag().putInt(TAG, l);
-        e.setOutput(out);
-        e.setCost(5 * l);
-        e.setMaterialCost(1);
     }
 
     @SubscribeEvent
@@ -64,7 +53,7 @@ public final class GunTuning {
         int l = level(gun);
         if (l > 0) e.getToolTip().add(Component.translatable("sithcompanion.gun.level", l, String.format("%.1f", power(gun))).withStyle(ChatFormatting.GOLD));
         Item next = next(gun);
-        if (next != Items.AIR) e.getToolTip().add(Component.translatable("sithcompanion.gun.next", next.getDescription()).withStyle(ChatFormatting.GRAY));
+        if (next != Items.AIR) e.getToolTip().add(Component.translatable("sithcompanion.gun.next", next.getDescription().copy().withStyle(ChatFormatting.AQUA)).withStyle(ChatFormatting.WHITE));
     }
 
     private GunTuning() {}

@@ -9,6 +9,11 @@ item_ids:
   - medieval_deco:fish_barrel
   - medieval_deco:barrel_mod
   - animalhats:chapeuderaposa_1_helmet
+  - framedblocks:framed_cube
+  - framedblocks:framed_slope
+  - framedblocks:framed_hammer
+  - littletiles:chisel
+  - littletiles:hammer
 ---
 
 # Things that look good
@@ -27,6 +32,8 @@ Nothing on this page makes you stronger. A base that you like to look at is stil
 | Want | Look at |
 |---|---|
 | a harbor or a kitchen corner | Medieval Decoration: barrels, fish barrels, figureheads for ships |
+| slopes, corners, thin panels | FramedBlocks, below |
+| details smaller than a block | LittleTiles, below |
 | walls with more shape | [Quark](quark.md): vertical slabs, hedges, posts |
 | strong colors, light in the wall | [Mekanism Additions](mekanism-tools.md): plastic and glow panels |
 | sourcestone and archwood | [Ars Nouveau](ars-nouveau.md) |
@@ -44,6 +51,23 @@ Nothing on this page makes you stronger. A base that you like to look at is stil
   <Recipe id="kubejs:cross/fish_barrel_1" />
   <Recipe id="kubejs:cross/algodaon_1" />
 </Row>
+
+## Slopes
+<Row>
+  <RecipeFor id="framedblocks:framed_cube" />
+  <RecipeFor id="framedblocks:framed_slope" />
+  <RecipeFor id="framedblocks:framed_hammer" />
+</Row>
+
+Place a framed block, then right-click it with any full block to give it that look. The Framing Saw cuts every other shape.
+
+## Tiny pieces
+<Row>
+  <RecipeFor id="littletiles:hammer" />
+  <RecipeFor id="littletiles:chisel" />
+</Row>
+
+The hammer cuts blocks into tiles. The chisel draws with them, from one corner to the other. A blueprint saves a build and turns tiles into doors, chairs and lamps.
 
 ## Where it leads
 Quest chapter **Beta**, pages "A House with a Face" and "Small Joys".

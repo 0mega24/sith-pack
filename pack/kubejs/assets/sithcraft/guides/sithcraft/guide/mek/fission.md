@@ -16,7 +16,7 @@ item_ids:
 
 It heats water to steam, and turbines make a great deal of power from the steam. It is safe as long as three things happen: water comes in, steam goes out, waste goes away.
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/fission.snbt" />
   <BoxAnnotation color="#ffcc33" min="1 1 1" max="2 4 2">
     A tower of fuel assemblies.

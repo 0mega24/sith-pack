@@ -16,7 +16,7 @@ item_ids:
 
 A bowl that turns blood into power. One block is enough to begin. Rings of runes around it make it stronger.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/blood.snbt" />
   <BoxAnnotation color="#ff88cc" min="6 2 6" max="7 3 7">
     The altar.

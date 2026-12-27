@@ -15,7 +15,7 @@ item_ids:
 
 GregTech speaks EU. Mekanism, Powah and nearly all others speak FE. This block translates, so one good reactor can feed everything you own.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/convert.snbt" />
   <BoxAnnotation color="#ffcc33" min="6 1 1" max="7 2 2">
     An energy cube full of FE. A solar panel, a reactor or a Powah cell is just as good.

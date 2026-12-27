@@ -13,7 +13,7 @@ item_ids:
 
 Seeds that grow iron, diamonds or redstone are made here. One altar, eight pedestals.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/farm.snbt" />
   <BoxAnnotation color="#ff88cc" min="7 1 7" max="8 2 8">
     The altar: the seed goes in here.

@@ -12,7 +12,7 @@ item_ids:
 
 Slates, without you standing there. The altar makes it a little hard: it will take anything, and it gives back anything.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/bloodauto.snbt" />
   <BoxAnnotation color="#ffcc33" min="2 2 1" max="3 3 2">
     Export bus: stone goes in from above.

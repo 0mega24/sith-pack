@@ -12,7 +12,7 @@ item_ids:
 
 A hopper pulls items from the block above it and pushes them into the block its spout points at. That is all it does, and it is enough for a surprising number of things.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/tier1.snbt" />
   <BoxAnnotation color="#ffcc33" min="9 4 3" max="12 5 4">
     Raw ore goes in these barrels.
