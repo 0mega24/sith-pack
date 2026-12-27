@@ -642,4 +642,14 @@ public class CompanionTests {
         for (String s : new String[] {"minecraft:lure=ten", "minecraft:lure=", "minecraft:lure=99999999999", "minecraft:lure=-1"}) check(h, !caps.test(java.util.List.of(s)), "refuses " + s);
         h.succeed();
     }
+
+    @GameTest(template = "box")
+    public static void quietLogHidesOnlyKnownLines(GameTestHelper h) {
+        var known = Quiet.compile(java.util.List.of("# reason", "", "WARN mixin: Error loading class: com/a/"));
+        check(h, Quiet.matches(known, "WARN", "mixin", "Error loading class: com/a/B (not found)"), "hides a known line");
+        check(h, !Quiet.matches(known, "ERROR", "mixin", "Error loading class: com/a/B"), "keeps another level");
+        check(h, !Quiet.matches(known, "WARN", "other", "x WARN mixin: Error loading class: com/a/"), "matches from the start only");
+        check(h, Quiet.compile(java.util.List.of("# none")) == null, "no patterns, no filter");
+        h.succeed();
+    }
 }
