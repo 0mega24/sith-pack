@@ -4,8 +4,9 @@
   "package": "dev.omega.sithcompanion.mixin",
   "compatibilityLevel": "JAVA_17",
   "refmap": "sithcompanion.refmap.json",
+  "server": ["ClassInfoMixin"],
   "client": [
-    "EmiSearchMixin", "EmiShapedRecipeMixin", "EmiTagsMixin", "GeckoLibCacheMixin", "GunModelsMixin", "IrisMixin", "ItemEmiStackMixin",
+    "EmiBatchMixin", "EmiMarksMixin", "EmiSearchMixin", "EmiShapedRecipeMixin", "EmiTagsMixin", "GeckoLibCacheMixin", "GunModelsMixin", "IrisMixin", "ItemEmiStackMixin",
     "LibraryScreenMixin", "QuestButtonMixin", "QuestScreenMixin", "StorageTextureMixin", "TagEmiIngredientAccessor", "TransformPatcherAccessor"
   ],
   "injectors": {"defaultRequire": 0}

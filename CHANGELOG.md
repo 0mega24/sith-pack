@@ -2,6 +2,26 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.8.0
+
+- Potions, splash potions, tipped arrows, Apotheosis potion charms and Botania brews show a small effect icon top left
+  and the level as a Roman numeral. A clock means it lasts longer, a plus means more than one effect.
+- Tiered items show their tier top right: GregTech voltage (LV, MV, HV and up), Mekanism I to IV, Mystical Agriculture
+  essences I to VI and AE2 storage 1k to 256k. A spawner shows its mob's egg, a filled bee cage its bee's comb.
+- Apotheosis gear shows its rarity color behind the item and in the tooltip. Sockets are small squares: hollow is
+  empty, colored holds a gem.
+- A green arrow marks gear that is better than what you wear or hold of the same kind, and stays off when enchantments
+  or affixes make it unclear. Marks also show in the EMI item list and the hotbar, the arrow only in your own slots.
+- Tooltips from Botania, GregTech, Applied Energistics 2, Mekanism, Blood Magic, Ars Nouveau, Mystical Agriculture,
+  Draconic Evolution, Powah, Apotheosis and Quark carry a badge with the mod's item and name in its color.
+- Ripe crops within 8 blocks get white sparkles. Fire on the screen stays lower when you burn.
+  Every change above has its own switch in config/sithcompanion-client.toml.
+- New resource pack sithcraft-casings joins the casings of our big machines into one surface with a line of light in
+  the tier color, joins World Drill lamps into tubes and makes the Fusion Core window clearer.
+- New resource pack sithcraft-clear: the shield and totem in your hand are smaller and lower, the pumpkin see-through.
+  On our server both packs are always on. In single player, choose them in Options, Resource Packs.
+- The server no longer writes a ModernFix error to its log at each start.
+
 ## 0.7.1
 
 - The game starts faster. Side by side with 0.7.0 on the same computer, both with 3 GB on 8 processor threads, from

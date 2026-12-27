@@ -97,6 +97,14 @@ public final class Config {
     public static final ForgeConfigSpec.BooleanValue MACHINE_SOUNDS = C.comment("The big machines hum while they wait and while they work. The Blocks slider sets how loud").define("machineSounds", true);
     public static final ForgeConfigSpec.DoubleValue MACHINE_LIGHT = C.comment("How bright the light around the big machines is. 0 turns it off").defineInRange("machineLight", 1.0, 0, 1);
     public static final ForgeConfigSpec.BooleanValue BLADE_HUM = C.comment("A lit kyber weapon in your hand hums").define("kyberHum", true);
+    public static final ForgeConfigSpec.BooleanValue POTION_MARKS = C.comment("Potions, brews and tipped arrows show effect icon, level, a clock if long, a plus if more").define("potionMarks", true);
+    public static final ForgeConfigSpec.BooleanValue TIER_MARKS = C.comment("Small colored tier text top right, such as LV, IV, VI or 64k, also in the EMI item list").define("tierMarks", true);
+    public static final ForgeConfigSpec.BooleanValue GEAR_MARKS = C.comment("Apotheosis gear shows its rarity color behind the item and gem sockets as small squares").define("gearMarks", true);
+    public static final ForgeConfigSpec.BooleanValue BETTER_ARROW = C.comment("A green arrow on gear that is better than what you wear or hold of the same kind").define("betterArrow", true);
+    public static final ForgeConfigSpec.BooleanValue CONTENT_MARKS = C.comment("Spawners show the egg of their mob, filled bee cages show the comb of their bee").define("contentMarks", true);
+    public static final ForgeConfigSpec.BooleanValue MOD_BADGE = C.comment("Tooltips of 11 mods show a badge with the mod item and name in its color").define("modBadge", true);
+    public static final ForgeConfigSpec.BooleanValue CROP_SPARKLES = C.comment("White sparkles over ripe crops within 8 blocks").define("cropSparkles", true);
+    public static final ForgeConfigSpec.BooleanValue LOW_FIRE = C.comment("Fire on the screen stays lower while you burn").define("lowFire", true);
     public static final ForgeConfigSpec.BooleanValue QUEST_KEY_GIVEN = C
         .comment("The quest book got its first key, L. From then on the key is yours to change or to clear").define("questKeyGiven", false);
     public static final ForgeConfigSpec CLIENT = C.build();
