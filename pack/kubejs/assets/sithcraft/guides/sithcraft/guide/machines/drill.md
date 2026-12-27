@@ -32,12 +32,14 @@ Mines the vein of the ore you insert.
 
 ## Tiers
 
-<Row>
-  <ItemImage id="sithcompanion:drill_motor_1" scale="2" />
-  <ItemImage id="sithcompanion:drill_motor_2" scale="2" />
-  <ItemImage id="sithcompanion:drill_motor_3" scale="2" />
-  <ItemImage id="sithcompanion:drill_motor_4" scale="2" />
-</Row>
+| Tier | Tier blocks | Parallels |
+| --- | --- | --- |
+| 1 | 30 x <ItemLink id="sithcompanion:drill_motor_1" /> | 2 |
+| 2 | 30 x <ItemLink id="sithcompanion:drill_motor_2" /> | 8 |
+| 3 | 30 x <ItemLink id="sithcompanion:drill_motor_3" /> | 32 |
+| 4 | 30 x <ItemLink id="sithcompanion:drill_motor_4" /> | 128 |
+
+To change the tier, see [Upgrade a machine](index.md#tiers).
 
 ## Blocks
 

@@ -2,6 +2,13 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.8.2
+
+- The multiblock preview has a page for each tier, with its tier blocks and colors.
+- The preview camera now fits the whole machine.
+- The controller screen shows the tier and the next upgrade at the top. Tier blocks have tooltips.
+- The guide and a quest explain how to upgrade.
+
 ## 0.8.1
 
 - The pack now holds every mod setting of the server, so nothing old can stay behind there. The values are the same: you

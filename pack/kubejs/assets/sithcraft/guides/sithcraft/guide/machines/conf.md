@@ -28,11 +28,13 @@ Fuses Botania, Ars Nouveau and Blood Magic.
 
 ## Tiers
 
-<Row>
-  <ItemImage id="draconicevolution:draconium_block" scale="2" />
-  <ItemImage id="draconicevolution:awakened_draconium_block" scale="2" />
-  <ItemImage id="extendedcrafting:the_ultimate_block" scale="2" />
-</Row>
+| Tier | Tier blocks | Parallels |
+| --- | --- | --- |
+| 1 | 48 x <ItemLink id="draconicevolution:draconium_block" /> | 4 |
+| 2 | 48 x <ItemLink id="draconicevolution:awakened_draconium_block" /> | 16 |
+| 3 | 48 x <ItemLink id="extendedcrafting:the_ultimate_block" /> | 64 |
+
+To change the tier, see [Upgrade a machine](index.md#tiers).
 
 ## Blocks
 

@@ -28,16 +28,18 @@ Burns the fuels of every mod for power.
 
 ## Tiers
 
-<Row>
-  <ItemImage id="gtceu:cupronickel_coil_block" scale="2" />
-  <ItemImage id="gtceu:kanthal_coil_block" scale="2" />
-  <ItemImage id="gtceu:nichrome_coil_block" scale="2" />
-  <ItemImage id="gtceu:rtm_alloy_coil_block" scale="2" />
-  <ItemImage id="gtceu:hssg_coil_block" scale="2" />
-  <ItemImage id="gtceu:naquadah_coil_block" scale="2" />
-  <ItemImage id="gtceu:trinium_coil_block" scale="2" />
-  <ItemImage id="gtceu:tritanium_coil_block" scale="2" />
-</Row>
+| Tier | Tier blocks | Parallels |
+| --- | --- | --- |
+| 1 | 91 x <ItemLink id="gtceu:cupronickel_coil_block" /> | 2 |
+| 2 | 91 x <ItemLink id="gtceu:kanthal_coil_block" /> | 4 |
+| 3 | 91 x <ItemLink id="gtceu:nichrome_coil_block" /> | 8 |
+| 4 | 91 x <ItemLink id="gtceu:rtm_alloy_coil_block" /> | 16 |
+| 5 | 91 x <ItemLink id="gtceu:hssg_coil_block" /> | 32 |
+| 6 | 91 x <ItemLink id="gtceu:naquadah_coil_block" /> | 64 |
+| 7 | 91 x <ItemLink id="gtceu:trinium_coil_block" /> | 128 |
+| 8 | 91 x <ItemLink id="gtceu:tritanium_coil_block" /> | 256 |
+
+To change the tier, see [Upgrade a machine](index.md#tiers).
 
 ## Blocks
 

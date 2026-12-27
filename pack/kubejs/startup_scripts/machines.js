@@ -40,7 +40,7 @@ const HATCHES = m => {
 // the tier gives the parallels, a Parallel Control Hatch multiplies them
 const hatched = a => { let h = a.getParallelHatch(); return h.isPresent() ? h.get().getCurrentParallel() : 1 }
 const atOnce = (m, a) => m.times[a.grade() - 1] * hatched(a)
-global.sithMachines = { list: MACHINES, atOnce: atOnce }
+global.sithMachines = { list: MACHINES, atOnce: atOnce, parts: m => $Design.of(m.id).parts() }
 
 const boost = (m, a, recipe) => {
   let no = s => $Mod.cancel(Text.of(s).red()), tier = a.grade(), x = atOnce(m, a), need = recipe.data.getInt('tier')
@@ -96,11 +96,17 @@ GTCEuStartupEvents.registry('gtceu:machine', event => MACHINES.forEach(m => {
     .appearanceBlock(() => Block.getBlock(m.hull))
     .recipeModifiers(mods).beforeWorking((a, r) => start(a, r)).afterWorking(a => finish(a))
     .pattern(d => $Design.of(m.id).pattern(d, HATCHES(m), 24))
+    .shapeInfos(d => $Design.of(m.id).pages(d))
     .workableCasingModel(m.casing, m.overlay)
     .additionalDisplay((a, l) => {
       if (!a.isFormed() || a.getLevel().isClientSide()) return
-      l.add(Text.of('Tier ' + a.grade() + ' / ' + m.names.length + ': ' + m.names[a.grade() - 1]).aqua())
-      l.add(Text.of('Parallels: ' + atOnce(m, a)).aqua())
+      // on top: below the lines of GregTech nobody would see them
+      let up = $Design.of(m.id).parts()[a.grade()], top = [
+        Text.of('Tier ' + a.grade() + ' / ' + m.names.length + ': ' + m.names[a.grade() - 1]).aqua(),
+        Text.of('Parallels: ' + atOnce(m, a)).aqua()
+      ]
+      if (up) top.push(Text.translatable('sith.next', String(a.grade() + 1), String(a.weakest()), $Design.of(m.id).parts()[a.grade() - 1].name, up.name).gray())
+      top.reverse().forEach(x => l.add(0, x))
       Object.keys(TANKS).forEach(k => { let n = a.stock(k); if (n > 0) l.add(Text.of(cap(k) + ': ' + num(n)).lightPurple()) })
     })
   if (m.id == 'core') b.generator(true)

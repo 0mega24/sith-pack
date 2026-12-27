@@ -28,13 +28,15 @@ Grows crops, trees and essences.
 
 ## Tiers
 
-<Row>
-  <ItemImage id="mysticalagriculture:inferium_block" scale="2" />
-  <ItemImage id="mysticalagriculture:prudentium_block" scale="2" />
-  <ItemImage id="mysticalagriculture:tertium_block" scale="2" />
-  <ItemImage id="mysticalagriculture:imperium_block" scale="2" />
-  <ItemImage id="mysticalagriculture:supremium_block" scale="2" />
-</Row>
+| Tier | Tier blocks | Parallels |
+| --- | --- | --- |
+| 1 | 51 x <ItemLink id="mysticalagriculture:inferium_block" /> | 4 |
+| 2 | 51 x <ItemLink id="mysticalagriculture:prudentium_block" /> | 8 |
+| 3 | 51 x <ItemLink id="mysticalagriculture:tertium_block" /> | 16 |
+| 4 | 51 x <ItemLink id="mysticalagriculture:imperium_block" /> | 32 |
+| 5 | 51 x <ItemLink id="mysticalagriculture:supremium_block" /> | 64 |
+
+To change the tier, see [Upgrade a machine](index.md#tiers).
 
 ## Blocks
 

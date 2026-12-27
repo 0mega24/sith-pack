@@ -33,13 +33,15 @@ Turns blood into slates, mob drops, mana and source.
 
 ## Tiers
 
-<Row>
-  <ItemImage id="sithcompanion:slate_block_1" scale="2" />
-  <ItemImage id="sithcompanion:slate_block_2" scale="2" />
-  <ItemImage id="sithcompanion:slate_block_3" scale="2" />
-  <ItemImage id="sithcompanion:slate_block_4" scale="2" />
-  <ItemImage id="sithcompanion:slate_block_5" scale="2" />
-</Row>
+| Tier | Tier blocks | Parallels |
+| --- | --- | --- |
+| 1 | 12 x <ItemLink id="sithcompanion:slate_block_1" /> | 4 |
+| 2 | 12 x <ItemLink id="sithcompanion:slate_block_2" /> | 8 |
+| 3 | 12 x <ItemLink id="sithcompanion:slate_block_3" /> | 16 |
+| 4 | 12 x <ItemLink id="sithcompanion:slate_block_4" /> | 32 |
+| 5 | 12 x <ItemLink id="sithcompanion:slate_block_5" /> | 64 |
+
+To change the tier, see [Upgrade a machine](index.md#tiers).
 
 ## Blocks
 

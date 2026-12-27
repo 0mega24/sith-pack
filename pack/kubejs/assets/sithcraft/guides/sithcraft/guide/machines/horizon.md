@@ -28,16 +28,18 @@ Compresses matter under extreme gravity.
 
 ## Tiers
 
-<Row>
-  <ItemImage id="gtceu:cupronickel_coil_block" scale="2" />
-  <ItemImage id="gtceu:kanthal_coil_block" scale="2" />
-  <ItemImage id="gtceu:nichrome_coil_block" scale="2" />
-  <ItemImage id="gtceu:rtm_alloy_coil_block" scale="2" />
-  <ItemImage id="gtceu:hssg_coil_block" scale="2" />
-  <ItemImage id="gtceu:naquadah_coil_block" scale="2" />
-  <ItemImage id="gtceu:trinium_coil_block" scale="2" />
-  <ItemImage id="gtceu:tritanium_coil_block" scale="2" />
-</Row>
+| Tier | Tier blocks | Parallels |
+| --- | --- | --- |
+| 1 | 184 x <ItemLink id="gtceu:cupronickel_coil_block" /> | 2 |
+| 2 | 184 x <ItemLink id="gtceu:kanthal_coil_block" /> | 4 |
+| 3 | 184 x <ItemLink id="gtceu:nichrome_coil_block" /> | 8 |
+| 4 | 184 x <ItemLink id="gtceu:rtm_alloy_coil_block" /> | 16 |
+| 5 | 184 x <ItemLink id="gtceu:hssg_coil_block" /> | 32 |
+| 6 | 184 x <ItemLink id="gtceu:naquadah_coil_block" /> | 64 |
+| 7 | 184 x <ItemLink id="gtceu:trinium_coil_block" /> | 128 |
+| 8 | 184 x <ItemLink id="gtceu:tritanium_coil_block" /> | 256 |
+
+To change the tier, see [Upgrade a machine](index.md#tiers).
 
 ## Blocks
 

@@ -31,11 +31,13 @@ Imbuement and essences in bulk.
 
 ## Tiers
 
-<Row>
-  <ItemImage id="sithcompanion:rune_core_1" scale="2" />
-  <ItemImage id="sithcompanion:rune_core_2" scale="2" />
-  <ItemImage id="sithcompanion:rune_core_3" scale="2" />
-</Row>
+| Tier | Tier blocks | Parallels |
+| --- | --- | --- |
+| 1 | 28 x <ItemLink id="sithcompanion:rune_core_1" /> | 4 |
+| 2 | 28 x <ItemLink id="sithcompanion:rune_core_2" /> | 16 |
+| 3 | 28 x <ItemLink id="sithcompanion:rune_core_3" /> | 64 |
+
+To change the tier, see [Upgrade a machine](index.md#tiers).
 
 ## Blocks
 
