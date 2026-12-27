@@ -21,3 +21,6 @@ for (const tab of ['minecraft:ingredients', 'apotheosis:ench']) {
   StartupEvents.modifyCreativeTab(tab, event => event.remove(overCapBook))
 }
 StartupEvents.modifyCreativeTab('ae2:facades', event => event.remove('ae2:facade'))
+
+// Their recipes are on the Extended Crafting tables (server_scripts/avaritia_tables.js).
+StartupEvents.modifyCreativeTab('avaritia:avaritia_group', event => ['compressed', 'double_compressed', 'sculk', 'nether', 'end', 'extreme'].forEach(n => event.remove(`avaritia:${n}_crafting_table`)))

@@ -277,35 +277,6 @@ ServerEvents.recipes(event => {
 
   // Neutron Casserole
   event.custom({
-    type: 'avaritia:shaped_table', tier: 4,
-    pattern: [
-      '    H    ',
-      '   LKL   ',
-      ' LLLLLLL ',
-      'NNNNNNNNN',
-      'DMSMSMSMD',
-      'DSMCICMSD',
-      'DMSMSMSMD',
-      ' BBBBBBB ',
-      '  E   E  '
-    ],
-    key: {
-      B: item('avaritia:neutron'),
-      C: item('avaritia:endless_cake'),
-      D: item('avaritia:neutron_ingot'),
-      E: item('avaritia:endest_pearl'),
-      H: item('avaritia:densest_neutron_compressor'),
-      I: item('avaritia:infinity_ingot'),
-      K: item('avaritia:infinity_catalyst'),
-      L: item('avaritia:crystal_matrix_ingot'),
-      M: item('avaritia:cosmic_meatballs'),
-      N: item('avaritia:neutron_gear'),
-      S: item('avaritia:ultimate_stew')
-    },
-    result: { item: 'kubejs:neutron_casserole' }
-  })
-
-  event.custom({
     type: 'extendedcrafting:shaped_table', tier: 4,
     pattern: [
       '    H    ',
@@ -482,34 +453,6 @@ ServerEvents.recipes(event => {
   })
 
   // Ingot of Pure Overkill
-  event.custom({
-    type: 'avaritia:shaped_table', tier: 4,
-    pattern: [
-      '   NNN   ',
-      '  NJTKN  ',
-      ' NIISIIN ',
-      'NLIIXIICN',
-      'NUIIOIIUN',
-      'GYGYGYGYG'
-    ],
-    key: {
-      C: item('kubejs:neutron_casserole'),
-      G: item('avaritia:neutron_gear'),
-      I: item('avaritia:infinity_ingot'),
-      J: item('kubejs:black_hole_in_a_jar'),
-      K: item('kubejs:chaos_snack'),
-      L: item('kubejs:do_not_lick_battery'),
-      N: item('avaritia:neutron_ingot'),
-      O: item('draconicevolution:creative_op_capacitor'),
-      S: sing('infinity'),
-      T: item('kubejs:gregtech_tax_return'),
-      U: item('extendedcrafting:ultimate_singularity'),
-      X: item('kubejs:bucket_of_nothing'),
-      Y: item('avaritia:infinity')
-    },
-    result: { item: 'kubejs:overkill_ingot' }
-  })
-
   event.custom({
     type: 'extendedcrafting:shaped_table', tier: 4,
     pattern: [

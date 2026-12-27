@@ -43,11 +43,10 @@
 			x: 7.437d
 			y: 6.095d
 			description: [
-				"Use the Ultimate Table from Extended Crafting: you may have it from Psi. Avaritia's Extreme Crafting Table counts too, but it is made on a big table itself and wants Crystal Matrix from two steps further on. Both read nearly all the same 9x9 recipes."
+				"Use the Ultimate Table from Extended Crafting: you may have it from Psi. Avaritia's own crafting tables are gone, so all big recipes live here. The auto crafting version can run them for you."
 				""
 				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
-			dependency_requirement: "one_completed"
 			rewards: [
 				{
 					id: "717AB8F9AD9242A2"
@@ -85,14 +84,6 @@
 			tasks: [
 				{
 					id: "6CCC5C1EB68BAA3C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "avaritia:extreme_crafting_table"
-					}
-				}
-				{
-					id: "70B29F13B6B4B871"
 					type: "item"
 					item: {
 						Count: 1b

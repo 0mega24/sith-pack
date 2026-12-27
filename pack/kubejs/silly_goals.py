@@ -46,7 +46,7 @@ CREATIVE = [('mekanism:creative_fluid_tank', None), ('mekanism:creative_chemical
             ('storagedrawers:creative_storage_upgrade', None)]
 
 # Each goal: id, name, tier (1-3), tooltip, how it is made.
-# 'table': ('ec', tier) Extended Crafting, ('av',) Avaritia Extreme Table,
+# 'table': ('ec', tier) Extended Crafting,
 #          ('ars',) Enchanting Apparatus, ('compress', item, count) Neutron Compressor.
 # 'block': True makes it a placeable block with the 3D model from silly_models.py.
 # Patterns are pictures of the item: a frame, a centre piece, no item in more than about a
@@ -180,7 +180,7 @@ GOALS = [
               'W': 'gtceu:wetware_processor_mainframe', 'F': 'gtceu:network_switch',
               'C': 'gtceu:crystal_processor_mainframe', 'B': 'gtceu:max_battery',
               'A': 'gtceu:uv_lapotronic_battery', 'N': 'gtceu:nan_certificate', 'S': 'gtceu:research_station'}),
-    dict(id='neutron_casserole', name='Neutron Casserole', tier=1, table=('av',), block=True,
+    dict(id='neutron_casserole', name='Neutron Casserole', tier=1, table=('ec', 4), block=True,
          tip='Serves one. Weighs as much as a small moon. Place it, then right-click to eat.',
          eat=dict(hunger=20, saturation=4, effect=('minecraft:slowness', 600, 4)),
          pattern=['....H....',
@@ -276,7 +276,7 @@ GOALS = [
               'P': 'botania:creative_pool', 'T': TABLET, 'H': 'botania:gaia_ingot',
               'R': 'mythicbotany:alfsteel_ingot', 'G': 'botania:terrasteel_block',
               'C': sing('cobblestone'), 'D': sing('dirt')}),
-    dict(id='overkill_ingot', name='Ingot of Pure Overkill', tier=2, table=('av',),
+    dict(id='overkill_ingot', name='Ingot of Pure Overkill', tier=2, table=('ec', 4),
          tip='There was no reason to make this.',
          pattern=['...NNN...',
                   '..NJTKN..',
@@ -527,7 +527,7 @@ def validate(known):
         t = g['table']
         if g.get('block') and g['id'] not in MODELS:
             errors.append(f"{g['id']}: a block needs a model in silly_models.py")
-        if t[0] in ('ec', 'av'):
+        if t[0] == 'ec':
             size = {2: 5, 3: 7, 4: 9}[t[1]] if t[0] == 'ec' else 9
             p = g['pattern']
             if len(p) > size or any(len(r) != len(p[0]) for r in p) or len(p[0]) > size:
@@ -656,11 +656,8 @@ def write_recipes():
     for g in GOALS:
         t, res = g['table'], f"{{ item: 'kubejs:{g['id']}' }}"
         out.append(f"  // {g['name']}")
-        if t[0] in ('ec', 'av'):
-            # Avaritia-table goals also get an Extended Crafting copy, which can be automated.
-            types = ["type: 'extendedcrafting:shaped_table', tier: %d" % (t[1] if t[0] == 'ec' else 4)]
-            if t[0] == 'av':
-                types.insert(0, "type: 'avaritia:shaped_table', tier: 4")
+        if t[0] == 'ec':
+            types = ["type: 'extendedcrafting:shaped_table', tier: %d" % t[1]]
             rows = ',\n      '.join(json.dumps(r).replace('"', "'") for r in trim(g['pattern']))
             keys = ',\n      '.join(f"{k}: {ing_js(v)}" for k, v in sorted(g['key'].items()))
             for typ in types:
