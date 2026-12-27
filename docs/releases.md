@@ -51,6 +51,15 @@ from before each of the last three updates. It is only needed when the bad versi
 **Another Forge version.** The server refuses it until its own setup changes. Each player changes it once in Prism:
 Edit, Version, Forge.
 
+## Resource packs
+
+Each folder in packs/ is one resource pack. `make packs N=2` uploads all of them and the server pack as release
+packs-2. It then writes their addresses into pack/resourcepacks/ and pack/server-pack.properties. At each start, the
+server copies the lines of server-pack.properties into its server.properties. Sith Companion keeps the server pack
+loaded while it is the same, so a client reloads textures only when the pack changes. `make check` fails when art,
+names or packs changed and the packs were not uploaded again. Run `make packs` with the next N, then commit the new
+addresses.
+
 ## Move an old copy over
 
 For everybody who has the pack as a folder or a zip from before it updated itself. It is done once. Keys, the map,
