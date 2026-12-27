@@ -2,6 +2,10 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.5.1
+
+- Fixed: the game could freeze at random on the loading screen while mods loaded.
+
 ## 0.5.0
 
 - **Fusion Core**: all fuels give far more power, from 8,192 EU/t for the first fuels up to 4,194,304 EU/t per fuel
