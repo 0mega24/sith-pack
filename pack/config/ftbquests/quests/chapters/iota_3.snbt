@@ -5,48 +5,443 @@
 	group: "773F0C28C140F185"
 	icon: {
 		Count: 1b
-		id: "packagedauto:encoder"
+		id: "xnet:controller"
 	}
 	id: "0EFF60A5878796C8"
 	images: [
 		{
-			x: 10.5d
-			y: 3.3d
-			width: 24.5d
-			height: 7.7d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/iota_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "087F93E5EDCCD05A"
+			linked_quest: "099B23E5E53BCE45"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "304639D5F0414B5F"
-			title: "Packaged Deal"
-			x: 2.0d
-			y: 4.3d
+			id: "3CC3EE832F999827"
+			title: "Machine Frame"
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"Packaged Auto crafts recipes too big for a pattern. The Encoder writes the recipe into a Recipe Holder."
+				"The machine frame is the base of RFTools and XNet machines. The smart wrench turns machines, and picks them up with sneak."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
 			]
 			rewards: [
 				{
-					id: "2A8BA92D4C250D17"
+					id: "5B5AC28351625DFF"
 					type: "xp_levels"
-					xp_levels: 4
+					xp_levels: 1
 				}
 				{
-					id: "75457C3DF14DBB8B"
+					id: "07AD483E04BBC292"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "packagedauto:recipe_holder"
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "1BB63BFA295F3514"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6A0FE7EBB5F0C5FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:machine_frame"
+					}
+					count: 2L
+				}
+				{
+					id: "6C549727FB5F9D92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:smartwrench"
+					}
+				}
+			]
+		}
+		{
+			id: "20CB9106742AF8E0"
+			title: "Coal Generator"
+			x: 4.825d
+			y: 11.3d
+			description: [
+				"Coal goes in, power comes out. Put a power cell next to it to store some. Hit the side of the cell that touches it with the smart wrench until it takes power in, and another side until it gives power out."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
+			]
+			dependencies: [
+				"3CC3EE832F999827"
+			]
+			rewards: [
+				{
+					id: "17FF7959695D707A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "11123282B86B8C13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 32
+				}
+				{
+					id: "26587FE92DC57577"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4439185D0B48F516"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:coalgenerator"
+					}
+				}
+				{
+					id: "62A4D4AAA90FD4C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:cell1"
+					}
+				}
+			]
+		}
+		{
+			id: "43DD3294023B71C5"
+			title: "XNet Controller"
+			x: 7.05d
+			y: 9.15d
+			description: [
+				"Place the controller and give it power. Run network cable from it to each box, and put a connector between the cable and the box. A connector is the part that touches the chest."
+				""
+				"{\"text\": \"Helper page: XNet\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/xnet.md\"}}"
+			]
+			dependencies: [
+				"20CB9106742AF8E0"
+			]
+			rewards: [
+				{
+					id: "3A7AE6991242D3EF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "390FF821DF2CA35F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:machine_frame"
 					}
 					count: 2
 				}
 				{
-					id: "60672A369915E8CB"
+					id: "7978FD04B481B956"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "03DB02961608A0F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:controller"
+					}
+				}
+				{
+					id: "155391E567EFC8EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:netcable_blue"
+					}
+					count: 16L
+				}
+				{
+					id: "123F7F2E7F68252A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:connector_blue"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "63A495355D423EF6"
+			title: "Make a Channel"
+			x: 9.275d
+			y: 11.3d
+			description: [
+				"Open the controller. Click an empty channel and choose Item. Every connector on the cable shows in the list below. The mistake: a controller without power. It shows the list, but nothing moves."
+				""
+				"{\"text\": \"Helper page: XNet\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/xnet.md\"}}"
+			]
+			dependencies: [
+				"43DD3294023B71C5"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "xnet:controller"
+			}
+			rewards: [
+				{
+					id: "3BB87F2D74D5CEB1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6D84F9EEEF0F7B98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:netcable_blue"
+					}
+					count: 8
+				}
+				{
+					id: "278D45EFA35BECFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4DDB64B031601A99"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1F6ADC99CDA68DC0"
+			title: "Extract and Insert"
+			x: 11.5d
+			y: 9.15d
+			description: [
+				"In the item channel, click the row of the chest connector and set it to extract. Set the furnace connector to insert. Items now go from chest to furnace. One controller can run many channels."
+				""
+				"{\"text\": \"Helper page: XNet\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/xnet.md\"}}"
+			]
+			dependencies: [
+				"63A495355D423EF6"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "xnet:connector_blue"
+			}
+			rewards: [
+				{
+					id: "3BD45405B514DD25"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "126B78B23946636F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:connector_blue"
+					}
+					count: 2
+				}
+				{
+					id: "2B627B883C5CD1BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "238706D02C096426"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2F628F825FFE2621"
+			title: "Cable Colors"
+			x: 13.725d
+			y: 11.3d
+			description: [
+				"Cables of different colors do not join. Lay two colors side by side and they stay two networks. A connector must have the color of its cable."
+			]
+			dependencies: [
+				"1F6ADC99CDA68DC0"
+			]
+			rewards: [
+				{
+					id: "194C3CB0C247450F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5CC56CA394C255A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:netcable_green"
+					}
+					count: 8
+				}
+				{
+					id: "7E3075D79A189D3E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "44A47CA22D869E26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:netcable_red"
+					}
+					count: 8L
+				}
+				{
+					id: "0D3B1232BD0A9C47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:connector_red"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0F2A6B081F4A4A1C"
+			title: "Advanced Connector"
+			x: 15.95d
+			y: 9.15d
+			description: [
+				"Sneak and right-click a connector with the upgrade kit to make it advanced. It moves more at once and can reach a side of the block that it does not touch."
+			]
+			dependencies: [
+				"2F628F825FFE2621"
+			]
+			rewards: [
+				{
+					id: "0A73E2E8E502CB72"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "660C763440EEB37D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:connector_upgrade"
+					}
+				}
+				{
+					id: "53D662BB09B41BED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "790C8FD3CA36A541"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:connector_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "2645C28C00EBCA60"
+			title: "Routers"
+			x: 18.175d
+			y: 11.3d
+			description: [
+				"A router joins two controllers. Join the routers to each other with routing cable and routing connectors. One side publishes a channel by name, and the other controller sees it."
+				""
+				"{\"text\": \"Helper page: XNet\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/xnet.md\"}}"
+			]
+			dependencies: [
+				"0F2A6B081F4A4A1C"
+			]
+			rewards: [
+				{
+					id: "796D5D308BDF4423"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5E28A30CEB8E0DC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:advanced_connector_blue"
+					}
+					count: 2
+				}
+				{
+					id: "3606BCB15DA43F62"
 					type: "item"
 					item: {
 						Count: 1b
@@ -57,169 +452,47 @@
 			]
 			tasks: [
 				{
-					id: "4591BA48D3491748"
+					id: "37EFEA39D14F6046"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "packagedauto:encoder"
+						id: "xnet:router"
 					}
+					count: 2L
 				}
 			]
 		}
 		{
-			id: "73CDA517FF24D519"
-			title: "Some Assembly Required"
-			x: 5.4d
-			y: 4.3d
+			id: "72DD97A796FE898D"
+			title: "Wireless Routers"
+			x: 20.4d
+			y: 9.15d
 			description: [
-				"Put the holder in a Packager and an Unpackager: packages go through AE2, and the Unpackager rebuilds the recipe. Both need power."
+				"A wireless router and an antenna carry channels to another base without cable. On top of each wireless router goes an Antenna Base, and the antenna on top of that. Routing cable joins it to your router."
+				""
+				"{\"text\": \"Helper page: XNet\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/xnet.md\"}}"
 			]
 			dependencies: [
-				"304639D5F0414B5F"
+				"2645C28C00EBCA60"
 			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
-					id: "3133436FF479BA6B"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "30D125C0A07B6D22"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "packagedauto:me_package_component"
-					}
-				}
-				{
-					id: "4B44FC9BFDECBBF3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "6975640E461EE325"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "07CD74454B4FD438"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "packagedauto:packager"
-					}
-				}
-				{
-					id: "47523BCB7D722788"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "packagedauto:unpackager"
-					}
-				}
-			]
-		}
-		{
-			id: "179677856B4D6DD2"
-			title: "Place Settings"
-			x: 8.8d
-			y: 4.3d
-			description: [
-				"A Package Distributor puts each ingredient into its own inventory. Bind a marker to each target."
-			]
-			dependencies: [
-				"73CDA517FF24D519"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "0AC576AA1AC4AD47"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "525DA6FC54AABA29"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:ender_pearl"
-					}
-					count: 8
-				}
-				{
-					id: "386A9FDE6D06634D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "2C02C54C7C6BE210"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "1B4ECF12EA9E7C60"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "packagedauto:distributor"
-					}
-				}
-				{
-					id: "159EA0ACC2907B0B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "packagedauto:distributor_marker"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "2E53BA1A7F954662"
-			title: "Going Large"
-			x: 12.2d
-			y: 4.3d
-			description: [
-				"Packaged crafters make Extended Crafting recipes. Feed one from an Unpackager and connect power."
-			]
-			rewards: [
-				{
-					id: "099A2B4173B9793F"
+					id: "3B802222AEC03A26"
 					type: "xp_levels"
 					xp_levels: 6
 				}
 				{
-					id: "3EE379CC91809F11"
+					id: "7DC17849AA0B43DD"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "extendedcrafting:redstone_catalyst"
+						id: "xnet:antenna_dish"
 					}
-					count: 2
 				}
 				{
-					id: "5DC65D67360CC47F"
+					id: "1166B7BBAB2B1A55"
 					type: "item"
 					item: {
 						Count: 1b
@@ -228,7 +501,7 @@
 					count: 6
 				}
 				{
-					id: "528C43F91CF4D984"
+					id: "3C1B8DD28983BD0C"
 					type: "item"
 					item: {
 						Count: 1b
@@ -239,138 +512,837 @@
 			]
 			tasks: [
 				{
-					id: "0904A77D76A3D4DB"
+					id: "42196AAD5A5A146F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "packagedexcrafting:basic_crafter"
+						id: "xnet:wireless_router"
 					}
+					count: 2L
+				}
+				{
+					id: "1E8663C0EA749A7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:antenna"
+					}
+					count: 2L
 				}
 			]
 		}
 		{
-			id: "061CC4F7700F8EFC"
-			title: "Nine by Nine"
-			x: 15.6d
-			y: 4.3d
+			id: "66DCBD928C27B62E"
+			title: "Dimensional Shards"
+			x: 4.675d
+			y: 13.45d
 			description: [
-				"The ultimate crafter does 9x9 recipes. The Combination Crafter needs Marked Pedestals around it."
+				"Shard ore is in the Overworld, the Nether and the End. Mine it for shards. Press R on the infused diamond to see the recipe."
 			]
 			dependencies: [
-				"2E53BA1A7F954662"
+				"3CC3EE832F999827"
 			]
-			optional: true
 			rewards: [
 				{
-					id: "5320B7DDEE487A00"
+					id: "1AF299939E3F2B2E"
 					type: "xp_levels"
-					xp_levels: 12
+					xp_levels: 5
 				}
 				{
-					id: "17D22D764BF4B7CE"
+					id: "6C97BE9D8F932852"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "packagedexcrafting:marked_pedestal"
+						id: "minecraft:diamond"
 					}
-					count: 4
+					count: 2
 				}
 				{
-					id: "2020E452D2075454"
+					id: "6856618B3750D44A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "60018C00DEDA68B1"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 3
+					count: 1
 				}
+			]
+			tasks: [
 				{
-					id: "6E40AE0908E5C3A9"
+					id: "18B463E6822BC722"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "rftoolsbase:dimensionalshard"
+					}
+					count: 4L
+				}
+				{
+					id: "2108D706CA1F06D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:infused_diamond"
+					}
+				}
+			]
+		}
+		{
+			id: "4BADE4DE4B6E7FE2"
+			title: "Machine Infuser"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Put an RFTools machine and dimensional shards in the infuser. The machine then needs less power. The infuser wants power too."
+			]
+			dependencies: [
+				"66DCBD928C27B62E"
+			]
+			rewards: [
+				{
+					id: "6FA427D44BC12893"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1E7E542353E1CD6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:dimensionalshard"
+					}
+					count: 8
+				}
+				{
+					id: "73540F2E7E9CE71F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "374553A0CC7D010A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:machine_infuser"
+					}
+				}
+			]
+		}
+		{
+			id: "7E0027318BBAA723"
+			title: "Cells Side by Side"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"Power cells that touch join into one big store. Add a second cell next to the first instead of a new chain of cables."
+			]
+			dependencies: [
+				"4BADE4DE4B6E7FE2"
+			]
+			rewards: [
+				{
+					id: "094373A45D62BE58"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "74E810C0F88AA324"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "4497C7C5B3A6FE35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "042A79F6059D2ED2"
+					id: "54BC5014AC83679C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "packagedexcrafting:ultimate_crafter"
+						id: "rftoolspower:cell1"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3BBD7FF3B8B6F152"
+			title: "A Screen That Reads"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"Sneak and right-click a power cell with an energy module to link it. Put the module in a screen. Place a Screen Controller near it, give that power and press Scan: now the screen shows how full the cell is."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
+			]
+			dependencies: [
+				"7E0027318BBAA723"
+			]
+			rewards: [
+				{
+					id: "425989E7E7D81F52"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "752FE56354FFB5FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:module_template"
+					}
+				}
+				{
+					id: "315ACBA4E0589878"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2505CBD14DE27BA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:screen"
+					}
+				}
+				{
+					id: "27C563B088457F51"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:energy_module"
 					}
 				}
 			]
 		}
 		{
-			id: "69CB405CE3669411"
-			title: "Packaged Fusion"
-			x: 19.0d
-			y: 4.3d
+			id: "543717678B626BEA"
+			title: "Storage Scanner"
+			x: 11.5d
+			y: 13.45d
 			description: [
-				"This crafter automates Draconic fusion. Place Marked Injectors at least 3 blocks away, facing the crafter, and power them."
+				"The scanner searches all chests near it from one screen. In this pack modular storage is made from an iron chest, a machine frame and an AE2 logic processor."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
 			]
 			dependencies: [
-				"061CC4F7700F8EFC"
+				"3BBD7FF3B8B6F152"
 			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
-					id: "77DE946C46B3AA7A"
+					id: "70C65A13BB0F37FD"
 					type: "xp_levels"
-					xp_levels: 12
+					xp_levels: 3
 				}
 				{
-					id: "045F7001DFEEA919"
+					id: "3C1AC3337F76964E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "packagedauto:recipe_holder"
+						id: "rftoolsstorage:storage_module0"
 					}
-					count: 4
 				}
 				{
-					id: "09A2C15F955E3EE6"
+					id: "5C2114CB462B3DB7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 3
 				}
+			]
+			tasks: [
 				{
-					id: "589A6222B2DE584C"
+					id: "585CC3219568AF81"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "rftoolsstorage:storage_scanner"
+					}
+				}
+				{
+					id: "42B8CBDBF15F8277"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsstorage:modular_storage"
+					}
+				}
+			]
+		}
+		{
+			id: "3AE4DCA6692FA705"
+			title: "Bigger Modules"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Modular storage holds one storage module at a time. Better modules hold more. Take the module out and the items go with it."
+			]
+			dependencies: [
+				"543717678B626BEA"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "13F616277D74B9EF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "002B8E12145CB9FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsstorage:storage_module0"
+					}
+				}
+				{
+					id: "4278E1DCA45AD26C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "763450D5CC879CFE"
+					id: "4E0B3A8DE11742C5"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "packageddraconic:fusion_crafter"
+						id: "rftoolsstorage:storage_module1"
+					}
+				}
+			]
+		}
+		{
+			id: "76BD26CED8A82A0B"
+			title: "Matter Transmitter"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Put the dialing device next to the transmitter. Pick the receiver in it, stand on the transmitter and dial. Both ends need power. Warp dust from Waystones is in their recipes here."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
+			]
+			dependencies: [
+				"3AE4DCA6692FA705"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "45720C69A235269E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6B6BBF72705BA0EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:charged_porter"
 					}
 				}
 				{
-					id: "2A85DA4F7461FEC4"
+					id: "569B69DDDD348F8E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "packageddraconic:marked_draconium_injector"
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7E19F7C0A3642621"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "09667E3BE9272DA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:matter_transmitter"
+					}
+				}
+				{
+					id: "531220FA7BB3DEC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:matter_receiver"
+					}
+				}
+				{
+					id: "7694BB94F105F2DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:dialing_device"
+					}
+				}
+			]
+		}
+		{
+			id: "2F35C26669C949C8"
+			title: "Builder Quarry"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"The builder with a quarry shape card digs out a whole area, keeps the blocks and leaves dirt in their place. A clearing card leaves a hole. It eats power. Press U on the shape card to see how to set it."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
+			]
+			dependencies: [
+				"76BD26CED8A82A0B"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7083691F7C373C7C"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "302877FFAA6444FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:shape_card_def"
+					}
+				}
+				{
+					id: "1DBDC09978F7A29E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "57D3055D295572CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "122DD1B415E9B50C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:builder"
+					}
+				}
+				{
+					id: "78B582D61250FB11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:shape_card_quarry"
+					}
+				}
+			]
+		}
+		{
+			id: "3A172335767958D1"
+			title: "Porter in Your Hand"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"Right-click a matter receiver with the advanced charged porter to save it. Later, use the porter anywhere to jump to that receiver. It remembers more than one."
+			]
+			dependencies: [
+				"2F35C26669C949C8"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7E23C2E7ED72B3F4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "111D48189D6E3A4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:dimensionalshard"
+					}
+					count: 8
+				}
+				{
+					id: "605F625A669ED466"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6AFE69E54F0298F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B394EB18237128F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:advanced_charged_porter"
+					}
+				}
+			]
+		}
+		{
+			id: "338C4B060ED645E8"
+			title: "Is It There"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"The inventory checker gives a redstone signal when a chosen slot of the box next to it holds an item."
+			]
+			dependencies: [
+				"3A172335767958D1"
+			]
+			rewards: [
+				{
+					id: "420B427DF3419CED"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "64B7A7E2BAAFE038"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "4BDD08A4C95AF112"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5EC16B98BDECE107"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:invchecker"
+					}
+				}
+			]
+		}
+		{
+			id: "35224AD0F23F79C5"
+			title: "Connectors From Lasers"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Two laser connectors, an infused ender pearl and redstone make four XNet connectors. LaserIO and RFTools meet XNet here, and you save a stack of iron."
+				""
+				"{\"text\": \"Helper page: XNet\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/xnet.md\"}}"
+			]
+			dependencies: [
+				"43DD3294023B71C5"
+			]
+			rewards: [
+				{
+					id: "117AF3629B38FE9E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "27810DB8522F770A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:netcable_blue"
+					}
+					count: 16
+				}
+				{
+					id: "0F1CE5B3FB802B93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3C82E05F6B6B8701"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:connector_blue"
 					}
 					count: 4L
 				}
 			]
 		}
+		{
+			id: "7573569B7E48B5D4"
+			title: "Fluids and Power"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"Make a second channel and set it to Fluid, a third to Energy. The same cable and connectors carry all three."
+			]
+			dependencies: [
+				"1F6ADC99CDA68DC0"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:water_bucket"
+			}
+			rewards: [
+				{
+					id: "5A3CEA0D4F46D0D4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2B5E732F2839C04B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:advanced_connector_green"
+					}
+				}
+				{
+					id: "1C55D6233D0661C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "747D6E5A77478236"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3A66AE0E659D5CCB"
+			title: "Logic Channel"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"A logic channel reads a box, for example how full it is, and turns that into a color signal. Other channels can be set to run only on that color."
+			]
+			dependencies: [
+				"2F628F825FFE2621"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:comparator"
+			}
+			rewards: [
+				{
+					id: "3D81305CFED23864"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2F93CACC7F1F8A01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:comparator"
+					}
+					count: 2
+				}
+				{
+					id: "4D37E7403C35F6C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6928336445CA76FA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "74427644D1B1315E"
+			title: "Hide the Cable"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Sneak and right-click a block with a facade to copy its look, then put the facade on a cable. The cable still works and the wall looks plain."
+			]
+			dependencies: [
+				"0F2A6B081F4A4A1C"
+			]
+			rewards: [
+				{
+					id: "5F2DE7833B929670"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "74C56418B26C631D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:netcable_blue"
+					}
+					count: 8
+				}
+				{
+					id: "4807897EE0954D59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "734A5AE9861736A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xnet:facade"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5A65466192CFA779"
+			title: "Iron Ender Chest"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Two iron ender chests set to the same code share one inventory. In this pack warp dust from Waystones replaces the ender eyes. Put an XNet connector on one, and items go to the other base."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
+			]
+			dependencies: [
+				"2645C28C00EBCA60"
+			]
+			rewards: [
+				{
+					id: "04CA1531C07CCB1B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "284926E07CA447DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_dust"
+					}
+					count: 4
+				}
+				{
+					id: "538D888262DABC18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "462CB35359253049"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iron_ender_chests:iron_ender_chest"
+					}
+					count: 2L
+				}
+			]
+		}
 	]
-	title: "Autocrafting Without AE2"
+	title: "XNet and RFTools"
 }

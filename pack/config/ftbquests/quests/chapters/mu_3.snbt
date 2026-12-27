@@ -5,123 +5,502 @@
 	group: "07650712D64BAD64"
 	icon: {
 		Count: 1b
-		id: "mekanism_extras:cosmic_control_circuit"
+		id: "mekanism:logistical_sorter"
 	}
 	id: "489AE0FE4A6D5022"
 	images: [
 		{
-			x: 10.5d
-			y: 3.3d
-			width: 24.5d
-			height: 7.7d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/mu_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "3ADEDF7275759DD5"
+			linked_quest: "30FEF87726268F7C"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "5F0D939E671BE80D"
+			linked_quest: "0987B42574E46B22"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "519C23D0E8C78E95"
+			linked_quest: "25F0905F4BCA8CEE"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "6DFD8D834B149EC8"
-			title: "Past The Redline"
-			x: 1.787d
-			y: 4.3d
+			id: "5980BAE2F3664887"
+			title: "Logistical Transporter"
+			x: 8.8d
+			y: 4.0d
 			description: [
-				"Infuse atomic alloy with uranium for hypercharged alloy. Evolved Mekanism starts here, because \"Ultimate\" was apparently a suggestion."
+				"Mekanism's item pipe; you can watch the items ride along. Run one from a machine to a chest. A machine pushes into it by itself once its side tab says eject."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
 			]
 			rewards: [
 				{
-					id: "32431207053DBB99"
+					id: "2666EE1065E6BD28"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 2
 				}
 				{
-					id: "5CF5F24FB385BCF9"
+					id: "73F9EBEEE16D8394"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evolvedmekanism:overclocked_tier_installer"
+						id: "mekanism:configurator"
+					}
+				}
+				{
+					id: "1BC6F1C7F101934A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3C20A462D16C01A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0FAA3526E77D1CE9"
+			title: "Normal, Push, Pull"
+			x: 8.2d
+			y: 5.98d
+			description: [
+				"Sneak and right-click the end of a transporter with the Configurator to change it: normal, push (only gives), pull (takes items out of a chest) or none. A pipe from a chest needs pull."
+				""
+				"{\"text\": \"Helper page: Mekanism: The Colored Sides\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/sides.md\"}}"
+			]
+			dependencies: [
+				"5980BAE2F3664887"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:configurator"
+			}
+			rewards: [
+				{
+					id: "6031C31B9BD68C7A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "64D7CDF7667FFA8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 8
+				}
+				{
+					id: "1AEF84205E5C690F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "03F4C187EAFEE8EC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5D0436EB066D9C98"
+			title: "Side Settings"
+			x: 8.8d
+			y: 7.96d
+			description: [
+				"Open a Mekanism machine and click its side tab. Pick which face takes items in and which gives them out, and turn on Eject so it pushes out by itself. Gas and power have their own pages there."
+				""
+				"{\"text\": \"Helper page: Mekanism: More Metal from One Ore\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/ores.md\"}}"
+			]
+			dependencies: [
+				"0FAA3526E77D1CE9"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:enrichment_chamber"
+			}
+			rewards: [
+				{
+					id: "0A21C4F11AD77378"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "34388547C3E5777B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
 					}
 					count: 2
 				}
 				{
-					id: "455B2F25B5B12420"
+					id: "01513AC694592FC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2F7F8D62C2ABFBC2"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "550925DF08C245F7"
+			title: "Digital Miner"
+			x: 8.8d
+			y: 11.92d
+			description: [
+				"Place the Digital Miner with room around it; it is large. Open it, add a Tag filter with forge:ores to take every ore, set the radius, give it power and press Start."
+			]
+			dependencies: [
+				"5D0436EB066D9C98"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:digital_miner"
+			}
+			rewards: [
+				{
+					id: "28FCCA72B08DEF58"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "51B908819A1DBEC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 16
+				}
+				{
+					id: "549BAC51570A4B47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3AE106E68C53F26C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6004525DF6A74566"
+			title: "Ores Sent Home"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"Put a Quantum Entangloporter where the miner gives its items, and another at home. Give both the same frequency. What the miner digs comes out at home, even from another world."
+			]
+			dependencies: [
+				"550925DF08C245F7"
+			]
+			rewards: [
+				{
+					id: "38B29784EBF8ABAE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "36B39D9D0C2EB6DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 8
+				}
+				{
+					id: "37E198A5DEB6A26B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4047A4A384856D4F"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "69BB65B2AF17BFAC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "28E8F7DC79D3312B"
+					id: "79CF2A0E23646AE4"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evolvedmekanism:alloy_hypercharged"
+						id: "mekanism:quantum_entangloporter"
 					}
-					count: 4L
-				}
-				{
-					id: "295DC2C5D0E62ADD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "evolvedmekanism:overclocked_control_circuit"
-					}
-					count: 2L
 				}
 			]
 		}
 		{
-			id: "0AF9F1024C4433BC"
-			title: "Quantum Leap"
-			x: 4.762d
-			y: 4.3d
+			id: "739292AC44895F2E"
+			title: "Teleporter Frame"
+			x: 3.8d
+			y: 13.9d
 			description: [
-				"Make subatomic alloy in the Antiprotonic Nucleosynthesizer. It costs antimatter, so check your wallet."
+				"Build an upright ring of Teleporter Frames, 3 wide and 4 high, with a doorway 1 wide and 2 high inside it. One block of the ring is the Teleporter itself."
 			]
 			dependencies: [
-				"6DFD8D834B149EC8"
+				"6004525DF6A74566"
 			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:teleporter_frame"
+			}
 			rewards: [
 				{
-					id: "4C9076DDFC2E18D5"
+					id: "57EC3F569492CF97"
 					type: "xp_levels"
-					xp_levels: 15
+					xp_levels: 3
 				}
 				{
-					id: "2171733BD7DE712E"
+					id: "1BC3AD5BD519FBCC"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evolvedmekanism:alloy_subatomic"
+						id: "mekanism:teleporter_frame"
 					}
 					count: 4
 				}
 				{
-					id: "3ADA0761DB86611E"
+					id: "63AD2C00A6BD18DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2991512EC5A509FE"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1C3DA53BB2E85A6E"
+			title: "Teleporter"
+			x: 3.8d
+			y: 9.94d
+			description: [
+				"Build a second one where you want to arrive. Give both power and the same frequency in their windows. Walk into the doorway."
+			]
+			dependencies: [
+				"739292AC44895F2E"
+			]
+			rewards: [
+				{
+					id: "2D5B812FEFA37446"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2CD75981B9F4C30C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:portable_teleporter"
+					}
+				}
+				{
+					id: "3DADF1B6350DF122"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3FC26DCF71382CA3"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 3
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1E5D05A57DC77BBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:teleporter"
+					}
 				}
 				{
-					id: "122B3E4596126BC1"
+					id: "7C2A0CAADA125BDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:teleporter_frame"
+					}
+					count: 9L
+				}
+			]
+		}
+		{
+			id: "2CD05C6A286D5737"
+			title: "Jetpack"
+			x: 4.4d
+			y: 7.96d
+			description: [
+				"Fill it with hydrogen: put it in the item slot of a chemical tank of hydrogen. Then wear it and fly. Watch the gas bar before you cross a hole."
+			]
+			dependencies: [
+				"1C3DA53BB2E85A6E"
+			]
+			rewards: [
+				{
+					id: "044EB7FF9BA2E994"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "47D56C8D7BAD476B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:free_runners"
+					}
+				}
+				{
+					id: "3ACB5D76A66942AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3E30C5C246A573FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0E0170A2CA727E02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:jetpack"
+					}
+				}
+				{
+					id: "260A73A6782BEBEC"
+					type: "advancement"
+					advancement: "mekanism:hydrogen_powered_flight"
+				}
+			]
+		}
+		{
+			id: "3C9FBA8E7A7CB3D4"
+			title: "MekaSuit"
+			x: 4.4d
+			y: 4.0d
+			description: [
+				"Mekanism's best armor, with the Meka-Tool. Put each piece in the Modification Station to add modules. Keep it charged: an empty MekaSuit is just heavy clothing. HDPE: see Upsilon."
+			]
+			dependencies: [
+				"2CD05C6A286D5737"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "0E7E463EB73C599B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "19F006696F859EC8"
+					type: "choice"
+					table_id: 6995691328967763248L
+				}
+				{
+					id: "00CA6D8718776D59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "290ADDA057086949"
 					type: "item"
 					item: {
 						Count: 1b
@@ -132,349 +511,840 @@
 			]
 			tasks: [
 				{
-					id: "33E2441380B468E5"
+					id: "598F0EF8441B292F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:antiprotonic_nucleosynthesizer"
+						id: "mekanism:mekasuit_helmet"
 					}
 				}
 				{
-					id: "78C9696B1F2AA556"
+					id: "39D16B508230A3C1"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evolvedmekanism:quantum_control_circuit"
+						id: "mekanism:mekasuit_bodyarmor"
 					}
-					count: 2L
+				}
+				{
+					id: "68A867AE4CFE7CFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:mekasuit_pants"
+					}
+				}
+				{
+					id: "2C490DC052AB321F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:mekasuit_boots"
+					}
+				}
+				{
+					id: "23DF235421C19E17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:meka_tool"
+					}
+				}
+				{
+					id: "1E33BAF4D1ACA17F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:modification_station"
+					}
 				}
 			]
 		}
 		{
-			id: "3846383AC4A81C65"
-			title: "Multiversal Pass"
-			x: 7.737d
-			y: 4.3d
+			id: "60806B5B05B0FB85"
+			title: "Mechanical Pipe"
+			x: 10.4d
+			y: 5.98d
 			description: [
-				"Singular alloy needs Better Gold from the APT. Exoversal alloy then needs Plaslitherite from the Chemixer."
+				"Mekanism's fluid pipe. It works like the transporter: the same Configurator, the same push and pull."
 			]
 			dependencies: [
-				"0AF9F1024C4433BC"
+				"5980BAE2F3664887"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
-					id: "087680D2BC9AF9EA"
+					id: "7DDD0F88CE0DC941"
 					type: "xp_levels"
-					xp_levels: 25
+					xp_levels: 1
 				}
 				{
-					id: "1E5FE48247A7FDF9"
-					type: "choice"
-					table_id: 1135025482972856958L
-				}
-				{
-					id: "787F5E1539217D41"
+					id: "68CE0B8868B9AF92"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "minecraft:bucket"
 					}
-					count: 3
+					count: 2
 				}
 				{
-					id: "0533D8DE93D15702"
+					id: "13744D7060C2D333"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:platinum_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "6C9C9811A54F36FC"
+					id: "31C37A83474A3FD2"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evolvedmekanism:dense_control_circuit"
+						id: "mekanism:basic_mechanical_pipe"
 					}
-					count: 2L
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6C2E05122CBA339C"
+			title: "Pressurized Tube"
+			x: 6.0d
+			y: 5.98d
+			description: [
+				"The pipe for gases such as oxygen and hydrogen. Items, fluids, gas and power each need their own pipe; they never share one."
+			]
+			dependencies: [
+				"60806B5B05B0FB85"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "259E1B63452A2698"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 				{
-					id: "5EBF84EE27D18176"
+					id: "0D938420A906D401"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evolvedmekanism:multiversal_control_circuit"
+						id: "mekanism:basic_chemical_tank"
+					}
+				}
+				{
+					id: "62BA9D8948CA2D55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "13C230F4C0A4A97E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_pressurized_tube"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "77E4B7D2E1A199DE"
+			title: "QIO Storage"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"QIO is Mekanism's item storage. A Drive Array holds the drives, a Dashboard shows every item, and a shared frequency joins them, so no cable runs between."
+			]
+			dependencies: [
+				"60806B5B05B0FB85"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "63CE6A848483038C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "068CF3A05C693AD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_drive_base"
+					}
+					count: 2
+				}
+				{
+					id: "69886EA7E8F976EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4B8325D0B17A00CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2E8607B066C126F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_drive_array"
+					}
+				}
+				{
+					id: "07E91B39D63EBB80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_drive_base"
+					}
+				}
+				{
+					id: "18252658343188B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_dashboard"
 					}
 				}
 			]
 		}
 		{
-			id: "673AC67D569817B6"
-			title: "Naquadah Day"
-			x: 10.659d
-			y: 4.3d
+			id: "2A741DA8704D67A1"
+			title: "QIO In and Out"
+			x: 13.1d
+			y: 4.0d
 			description: [
-				"Mine naquadah deep in the Overworld, or in the End where it is more common. It fuels the top reactor."
+				"A QIO Importer against a chest pulls its items into the drives. An Exporter fills a chest or a machine from them. Same frequency, no pipes."
 			]
-			shape: "octagon"
-			size: 1.35d
+			dependencies: [
+				"60806B5B05B0FB85"
+			]
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
-					id: "06F756A0A97DDD80"
+					id: "25E8F79681353D96"
 					type: "xp_levels"
-					xp_levels: 25
+					xp_levels: 4
 				}
 				{
-					id: "76FD7B223016D742"
+					id: "19C6F7DE659FB889"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_extras:ingot_naquadah"
+						id: "mekanism:qio_drive_base"
+					}
+				}
+				{
+					id: "2817FA0B5177FB39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "66F5B346AC26531B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_importer"
+					}
+				}
+				{
+					id: "4253054A4D1BB755"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_exporter"
+					}
+				}
+			]
+		}
+		{
+			id: "655A1369BB7ACC72"
+			title: "Bin"
+			x: 10.4d
+			y: 9.94d
+			description: [
+				"A bin holds a huge pile of one item. Pull from it with a transporter like from a chest. Good for cobblestone and dust."
+			]
+			dependencies: [
+				"60806B5B05B0FB85"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "1D47A8CEF403BE32"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "66EB59C32DF0BB4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 8
+				}
+				{
+					id: "64CF86234C81A300"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "702FFA15CE995490"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_bin"
+					}
+				}
+			]
+		}
+		{
+			id: "237EBE60C7E6535D"
+			title: "Cardboard Box"
+			x: 11.0d
+			y: 7.96d
+			description: [
+				"Right-click a chest with it, and you carry the whole chest, contents and all, to a new place. Moving day made easy."
+			]
+			dependencies: [
+				"60806B5B05B0FB85"
+			]
+			shape: "heart"
+			size: 1.1d
+			rewards: [
+				{
+					id: "52F29ED04B99AE15"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4D1A1B43B8B196A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
 					}
 					count: 16
 				}
 				{
-					id: "0B0EE16ECD4E57AC"
+					id: "4B71C9DE420BAB15"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "547DD52799E9D4FF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "60690199DA895568"
-					type: "dimension"
-					dimension: "minecraft:the_end"
-				}
-				{
-					id: "415ADAA35D79C9E5"
-					type: "observation"
-					observe_type: 1
-					timer: 0L
-					to_observe: "#forge:ores/naquadah"
-				}
-				{
-					id: "57065F3B21DB2DB5"
+					id: "14B6640CA29CD2C5"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_extras:naquadah_reactor_controller"
+						id: "mekanism:cardboard_box"
 					}
 				}
 			]
 		}
 		{
-			id: "25008D3EBB792659"
-			title: "Absolutely Radiant"
-			x: 13.528d
-			y: 4.3d
+			id: "7282B5AFF630F1CA"
+			title: "Miner Meets GregTech"
+			x: 8.2d
+			y: 9.94d
 			description: [
-				"Compress glowstone with uranium oxide, enrich it, and infuse atomic alloy. Mekanism Extras starts here, for people who found enough insufficient."
+				"Mekanism and GregTech meet: GregTech ores carry the forge:ores tag too, so the same filter digs them. Add an item filter for one ore to dig only that one."
 			]
 			dependencies: [
-				"673AC67D569817B6"
+				"550925DF08C245F7"
 			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:digital_miner"
+			}
 			rewards: [
 				{
-					id: "63A4CE7E03B083D1"
+					id: "7ACDD0CC3A25BA30"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 3
 				}
 				{
-					id: "4441DB045DFDD8B8"
+					id: "0D8DFCB4C4720DC0"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_extras:absolute_tier_installer"
+						id: "mekanism:upgrade_speed"
 					}
 					count: 2
 				}
 				{
-					id: "64E6026237F2F277"
+					id: "510CE4FF591B42C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "27DDBABC9372834E"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "30DAD6215B067AAE"
+			title: "Anchor Upgrade"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"GregTech, Powah, AE2 and Mekanism meet: an MV assembler makes two upgrades from steel plates, alloy and a part of another mod. The Anchor keeps the miner's area loaded while you are away."
+			]
+			dependencies: [
+				"550925DF08C245F7"
+			]
+			rewards: [
+				{
+					id: "7A0EE3B362E1DA8A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0F1F2D7FA0A84037"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+					count: 2
+				}
+				{
+					id: "19122D5D5A4737B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "25D5F52894733966"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_anchor"
+					}
+				}
+			]
+		}
+		{
+			id: "2F4F43FF83D3ED0B"
+			title: "Atomic Disassembler"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"A charged multitool that digs, chops and fights. Charge it in an Energy Cube. Its tooltip shows its modes."
+			]
+			dependencies: [
+				"550925DF08C245F7"
+			]
+			rewards: [
+				{
+					id: "282F258C10A11158"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "7B7D31D2F1CC34A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+					count: 4
+				}
+				{
+					id: "1541BB8D62335D11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "634D4C321CA052E3"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 2
+					count: 1
 				}
+			]
+			tasks: [
 				{
-					id: "3EDE488F95C14412"
+					id: "696EB90300FE2DEA"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "mekanism:atomic_disassembler"
+					}
+				}
+			]
+		}
+		{
+			id: "40703FDA2F92B33A"
+			title: "More Than Items"
+			x: 10.4d
+			y: 13.9d
+			description: [
+				"The Entangloporter carries fluids, gas and power too, each with its own side setting. One pair can feed a GregTech or Powah machine far away. Mekanism serves the other mods."
+			]
+			dependencies: [
+				"6004525DF6A74566"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:quantum_entangloporter"
+			}
+			rewards: [
+				{
+					id: "173C6D1E080EECF4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "00266FE0FCF9B461"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+				}
+				{
+					id: "574F11C50FEBA7C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "056E55BC6343D1B2"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2C5B82F5C039B9B3"
+			title: "Scuba Gear"
+			x: 2.2d
+			y: 7.96d
+			description: [
+				"Fill the Scuba Tank with oxygen from the separator, wear it with the Scuba Mask, and you breathe under water."
+			]
+			dependencies: [
+				"2CD05C6A286D5737"
+			]
+			rewards: [
+				{
+					id: "02FDF65C7C0E9A57"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "131816D27ABE9B7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_chemical_tank"
+					}
+				}
+				{
+					id: "56B77AC54FC1094D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5CC459D91027C275"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:scuba_tank"
+					}
+				}
+				{
+					id: "469F2C65B3D17FB1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:scuba_mask"
+					}
+				}
+			]
+		}
+		{
+			id: "1556583C7B9B8AF3"
+			title: "A Rubber Balloon"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"GregTech and Mekanism Additions meet: an MV assembler makes four balloons from rubber plates, string and dye. Tie one to a fence or a friend. Just for fun."
+				""
+				"{\"text\": \"Helper page: Mekanism tools, plastic and balloons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-tools.md\"}}"
+			]
+			dependencies: [
+				"2CD05C6A286D5737"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "76B58450C7835782"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "23D7B0DC0625C16B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 4
+				}
+				{
+					id: "354A9A688559F08D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "17CA9C525381ECC1"
+					id: "69141E0CB7038307"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_extras:alloy_radiance"
+						id: "mekanismadditions:light_blue_balloon"
 					}
-					count: 4L
+				}
+			]
+		}
+		{
+			id: "71FE3241D5C342FB"
+			title: "Module Base"
+			x: 2.2d
+			y: 4.0d
+			description: [
+				"Every MekaSuit module starts as a Module Base. Press R on any module to see what else it takes."
+			]
+			dependencies: [
+				"3C9FBA8E7A7CB3D4"
+			]
+			rewards: [
+				{
+					id: "112AE1C495953C3D"
+					type: "xp_levels"
+					xp_levels: 4
 				}
 				{
-					id: "7EDE58E55C1A4BF4"
+					id: "0B5959249A5F2C25"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_extras:absolute_control_circuit"
+						id: "mekanism:alloy_reinforced"
+					}
+					count: 4
+				}
+				{
+					id: "07F9661CEE3E027E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1B39F6DCACE0ACE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:module_base"
 					}
 					count: 2L
 				}
 			]
 		}
 		{
-			id: "4025BB5232EE2F0E"
-			title: "Supreme Heat"
-			x: 16.397d
-			y: 4.3d
+			id: "34A47CB43F5E2A89"
+			title: "Jetpack Unit"
+			x: 6.6d
+			y: 4.0d
 			description: [
-				"React a netherite ingot with lava and superheated sodium for molten thermonuclear gas. Then react that gas with lava and enriched radiance, and infuse radiance alloy with the result."
+				"Put the Jetpack Unit into the MekaSuit bodyarmor at the Modification Station. It flies like the old jetpack and runs on hydrogen too."
 			]
 			dependencies: [
-				"25008D3EBB792659"
+				"3C9FBA8E7A7CB3D4"
 			]
 			rewards: [
 				{
-					id: "3448A26DF13D75BA"
+					id: "5A7EEE2F6B44B4B0"
 					type: "xp_levels"
-					xp_levels: 12
+					xp_levels: 5
 				}
 				{
-					id: "7148C03EE31CD2CA"
+					id: "6AF2D2FA6A534E59"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_extras:enriched_radiance"
+						id: "mekanism:module_base"
 					}
-					count: 16
 				}
 				{
-					id: "05C801D623C4AF6E"
+					id: "4064D2C00DD01FE0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7182CA6F325D1732"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 3
-				}
-				{
-					id: "48B960D4057B6B58"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "279FA75BD5BAFCED"
+					id: "0F6ACC7000B0274D"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_extras:alloy_thermonuclear"
+						id: "mekanism:module_jetpack_unit"
 					}
-					count: 4L
-				}
-				{
-					id: "72A56977D999BE43"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism_extras:supreme_control_circuit"
-					}
-					count: 2L
 				}
 			]
 		}
 		{
-			id: "13A283F37EE7DDC4"
-			title: "To Infinity"
-			x: 19.266d
-			y: 4.3d
+			id: "02DC2A3136421203"
+			title: "Radiation Shield"
+			x: 1.6d
+			y: 5.98d
 			description: [
-				"Shining and spectrum alloy cost antimatter. Craft cosmic circuits first, then infinite ones."
+				"The Radiation Shielding Unit lets the MekaSuit do the Hazmat Suit's job. This pack has no radiation, so it is only for collectors. Read its tooltip for the pieces it fits."
 			]
 			dependencies: [
-				"4025BB5232EE2F0E"
+				"71FE3241D5C342FB"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
-					id: "25963913A24482CA"
+					id: "3A00061A613605E1"
 					type: "xp_levels"
-					xp_levels: 25
+					xp_levels: 5
 				}
 				{
-					id: "5B6A930D2C0FCCED"
-					type: "choice"
-					table_id: 5249307569145263411L
-				}
-				{
-					id: "3E0A28B6E1935638"
+					id: "4B6C38DB45A25FF1"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "mekanism:module_base"
 					}
-					count: 3
 				}
 				{
-					id: "1E5E670FCEE95A07"
+					id: "0C9A51AF9D90605A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:platinum_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7FFEE39CF7D05C30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "6A46E2F6B8F483CF"
+					id: "6EA457755A218444"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_extras:cosmic_control_circuit"
-					}
-					count: 2L
-				}
-				{
-					id: "5F4FABDF4B876C94"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism_extras:infinite_control_circuit"
+						id: "mekanism:module_radiation_shielding_unit"
 					}
 				}
 			]
 		}
 	]
-	title: "Evolved and Extras"
+	title: "Pipes, Cubes, Miners"
 }

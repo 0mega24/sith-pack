@@ -1,0 +1,1351 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "zeta_5"
+	group: "4D413C49984E7DB3"
+	icon: {
+		Count: 1b
+		id: "naturalist:butterfly"
+	}
+	id: "50EA95CBB5617FBF"
+	images: [
+		{
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/zeta_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "390DE7B28539B3A6"
+			linked_quest: "01037BCD626F5F61"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "090DB5C1C7708B4C"
+			linked_quest: "0088878677F0B915"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "2196164DA64E27FE"
+			linked_quest: "113A5AC1B0BB7667"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "5C07AD2DA1263AFE"
+			title: "On a Lead"
+			x: 7.437d
+			y: 6.201d
+			description: [
+				"Four string and a slime ball make two leads. Click an animal with one, and it follows you. Click a fence, and it is tied there."
+			]
+			rewards: [
+				{
+					id: "0CE5F848D1C11716"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0F1FF0E7D4E6194E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 4
+				}
+				{
+					id: "6B232E16E598D11C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F2CD4C9CC6BD860"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lead"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "68E63A39FD629776"
+			title: "A Good Name"
+			x: 12.247d
+			y: 5.327d
+			description: [
+				"Rename a name tag on an anvil, then click your pet with it. A named animal never disappears, and you know who is who."
+			]
+			dependencies: [
+				"5C07AD2DA1263AFE"
+			]
+			rewards: [
+				{
+					id: "5B9092A7AE2D4F29"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "29909A4CF110C793"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "2CE556B0A8F381F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "576249AD7EA04D56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:name_tag"
+					}
+				}
+			]
+		}
+		{
+			id: "278AA2A297A78503"
+			title: "A Cat"
+			x: 16.805d
+			y: 7.022d
+			description: [
+				"Hold raw cod or salmon near a stray cat and stand still. It comes closer; feed it until hearts show. Creepers stay away from cats."
+			]
+			dependencies: [
+				"68E63A39FD629776"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:cod"
+			}
+			rewards: [
+				{
+					id: "2EEF5C802222B2FB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "15565C14978016CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cod"
+					}
+					count: 8
+				}
+				{
+					id: "0E56FF11F72EE5B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "08EB3C8EA135E2B3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "39A4F2EC1AB9DBCA"
+			title: "A Parrot"
+			x: 17.457d
+			y: 11.38d
+			description: [
+				"Seeds tame a parrot in the jungle, and it rides on your shoulder. Never give it a cookie: cookies are poison to parrots."
+			]
+			dependencies: [
+				"278AA2A297A78503"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:wheat_seeds"
+			}
+			rewards: [
+				{
+					id: "2A4C948662ADBD87"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "635AE2ED7358EC0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "0F7543318E1C165C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "16F538CC25B6CA05"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "242A5E3B6A82A983"
+			title: "Sit and Stay"
+			x: 13.208d
+			y: 13.655d
+			description: [
+				"Right-click a tame dog or cat and it sits and waits. A sitting pet does not follow you into a fight, or into lava."
+			]
+			dependencies: [
+				"39A4F2EC1AB9DBCA"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:bone"
+			}
+			rewards: [
+				{
+					id: "053F5C08F4F89856"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "55E53CBB75C77BF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 8
+				}
+				{
+					id: "621706DF8C5E3A54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7B276312B3D9DB5C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7B88797ACCE406CD"
+			title: "Feed It Meat"
+			x: 8.351d
+			y: 13.285d
+			description: [
+				"A hurt dog heals when you feed it meat. Its tail hangs low when it is hurt, so look at the tail."
+			]
+			dependencies: [
+				"242A5E3B6A82A983"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:cooked_beef"
+			}
+			rewards: [
+				{
+					id: "411C7C54C52917D4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0EF3441B88E5D39E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "36D8580EFB416116"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "64BB65D1EB175BF4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "60AE36B26AD2EDDC"
+			title: "Walk Them Home"
+			x: 4.942d
+			y: 10.031d
+			description: [
+				"Use a waystone with your tame pet close to you. It comes along by itself, even into the Nether. A pet that sits stays behind, and other animals need a lead."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"7B88797ACCE406CD"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "waystones:waystone"
+			}
+			rewards: [
+				{
+					id: "3335A8579263967E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "50C366019BB06A1B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lead"
+					}
+					count: 2
+				}
+				{
+					id: "1E3197DF02CCBCD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "635419BAAFFE4BCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1ED611E89BC9D248"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "62A03B58213EA988"
+			title: "Leave the Bear Be"
+			x: 2.3d
+			y: 6.75d
+			description: [
+				"Naturalist adds bears, deer, lions, snakes and more. Most leave you alone until you hit them. A bear with cubs is less patient."
+			]
+			dependencies: [
+				"5C07AD2DA1263AFE"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "naturalist:bear_spawn_egg"
+			}
+			rewards: [
+				{
+					id: "78D859F15F1D0131"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0C22D37004325239"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sweet_berries"
+					}
+					count: 8
+				}
+				{
+					id: "5D42C1E22464201E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05E6F9AF201FF9F9"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "00582C93218F1510"
+			title: "Venison"
+			x: 2.3d
+			y: 9.5d
+			description: [
+				"Deer run as soon as they see you. Come from behind, or bring a bow."
+			]
+			dependencies: [
+				"62A03B58213EA988"
+			]
+			rewards: [
+				{
+					id: "608A9BBEA4E0C957"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "014B3A131F93DA77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "05222A3C7965B8D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "04FFACB95558815E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:venison"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "45423C3D9B76B795"
+			title: "River Fish"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"Bass swim in rivers and swamps, catfish only in swamps. Click a catfish with a water bucket to take it home."
+			]
+			dependencies: [
+				"5C07AD2DA1263AFE"
+			]
+			rewards: [
+				{
+					id: "389ACEF27B17AE3E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7437E3D5FD204CDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+				{
+					id: "776D3A30CF8EE8EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "08FBEB4E7BDE7C1F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:catfish_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "21BB93FDDFA30551"
+			title: "Alligator Egg"
+			x: 15.357d
+			y: 15.0d
+			description: [
+				"Alligators guard their nests, and they bite hard. Take one egg, and run."
+			]
+			dependencies: [
+				"39A4F2EC1AB9DBCA"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "6FFD501C1663C004"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "51F1A3FBB81FE576"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "1743C30DD956A5A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1661E859A3ECBA5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:alligator_egg"
+					}
+				}
+			]
+		}
+		{
+			id: "527D123065C94536"
+			title: "Fur in a Bang"
+			x: 10.214d
+			y: 15.0d
+			description: [
+				"Drop a chest, a Naturalist fur and an EvilCraft dark gem together, light TNT next to them and stand back: two rare Apotheosis materials. Three mods in one bang."
+			]
+			dependencies: [
+				"242A5E3B6A82A983"
+			]
+			rewards: [
+				{
+					id: "4253A3CC0BA9AF95"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6456F0B9A4B3446A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturalist:fur"
+					}
+					count: 2
+				}
+				{
+					id: "63CD2A0629624CF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "71C3A2BE4D252C8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3039167472D8A917"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:rare_material"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "4FBDA4197DEFC0A8"
+			title: "Horse Flute"
+			x: 2.3d
+			y: 12.25d
+			description: [
+				"A relic for your horse. Find it in chests, or put a saddle in a tier 3 Blood Altar. Blood Magic meets Relics. Point at it and hold the key that its text shows to read what it can do."
+			]
+			dependencies: [
+				"60AE36B26AD2EDDC"
+			]
+			rewards: [
+				{
+					id: "507681011D35E892"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "03E2FAB13242D727"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+				{
+					id: "5C531B8DF519B9EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3F3C9B0F9DC52D4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1EC2713BE26FA686"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:horse_flute"
+					}
+				}
+			]
+		}
+		{
+			id: "0BF2CFB45EC47D61"
+			title: "Cotton"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Animal hats are sewn from cotton and fabric. This pack also makes cotton from leather, sugar and pink dye. Press R on it."
+				""
+				"{\"text\": \"Helper page: Wild animals and hats\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/wild-animals.md\"}}"
+			]
+			dependencies: [
+				"68E63A39FD629776"
+			]
+			rewards: [
+				{
+					id: "15E51E8BB5D276FA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "26FB8D7D24846038"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:pink_dye"
+					}
+					count: 4
+				}
+				{
+					id: "3A80E49658AA8A06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2560B0CD14AE6A65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:algodaon"
+					}
+				}
+			]
+		}
+		{
+			id: "220BEFDFB2C60356"
+			title: "Fabric"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Fabric is the cloth for every hat, and there is one for every color. Press R on it to see how it is made."
+			]
+			dependencies: [
+				"0BF2CFB45EC47D61"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "77BB35886D97A460"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "45593BA64027E0F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_dye"
+					}
+					count: 4
+				}
+				{
+					id: "12C9FD3F084DE92D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0943E69E5B49957D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:panobranco"
+					}
+				}
+			]
+		}
+		{
+			id: "68489596ED13428A"
+			title: "Cow Hat"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"A cow on your head. It goes in the helmet slot. Moo, quietly."
+			]
+			dependencies: [
+				"0BF2CFB45EC47D61"
+			]
+			shape: "heart"
+			size: 1.1d
+			rewards: [
+				{
+					id: "01AD4863A48D1379"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4AF9C3FBB66CE11B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "18FDD1218726A8DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "414F87EA7742FDD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeudevaca_helmet"
+					}
+				}
+			]
+		}
+		{
+			id: "2077DE84BAEF0045"
+			title: "Fox Hat"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Orange ears, and a look of mild suspicion. It goes in the helmet slot."
+				""
+				"{\"text\": \"Helper page: Things that look good\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/decoration.md\"}}"
+			]
+			dependencies: [
+				"0BF2CFB45EC47D61"
+			]
+			shape: "heart"
+			size: 1.1d
+			rewards: [
+				{
+					id: "5B20110B287E1013"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "16FA76CC693E582D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sweet_berries"
+					}
+					count: 8
+				}
+				{
+					id: "4149380A5255293B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "428C251D2BA2FF88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeuderaposa_1_helmet"
+					}
+				}
+			]
+		}
+		{
+			id: "7DA8D5D72F0AE04B"
+			title: "Happy Bee Hat"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"A smiling bee for your head. The angry one is also an option."
+			]
+			dependencies: [
+				"0BF2CFB45EC47D61"
+			]
+			shape: "heart"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3205185D03C0E7CF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "62593C4FAB600EAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+					count: 2
+				}
+				{
+					id: "44F70CD21B4EC255"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "26B14A0408FA01DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "animalhats:chapeu_abelha_happy_helmet"
+					}
+				}
+			]
+		}
+		{
+			id: "662D9A02DB647FCB"
+			title: "Hat Over Helmet"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Cosmetic Armor adds armor slots that only show. Open them with the small button in your inventory, put the hat there, and keep your real helmet on. Cosmetic Armor meets Animal Hats."
+			]
+			dependencies: [
+				"0BF2CFB45EC47D61"
+			]
+			hide_dependency_lines: true
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "animalhats:chapeudevaca_helmet"
+			}
+			rewards: [
+				{
+					id: "48BCDB79193A62F0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7CF8B2C8FDF1D08C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 4
+				}
+				{
+					id: "139428A6D28DF855"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "65C9E693F4D368A9"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4D23FF3FCF8A375C"
+			title: "Nautilus Shells"
+			x: 20.7d
+			y: 6.75d
+			description: [
+				"Drowned sometimes hold one, fishing brings some up, and wandering traders sell them."
+			]
+			dependencies: [
+				"278AA2A297A78503"
+			]
+			rewards: [
+				{
+					id: "104701D76C5FE211"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4B2D99330AF8EAB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cod"
+					}
+					count: 8
+				}
+				{
+					id: "42F6DD7197498F70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "513882EDB8829392"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nautilus_shell"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7675827E29BC72D8"
+			title: "Heart, Crafted"
+			x: 20.7d
+			y: 12.25d
+			description: [
+				"This pack lets you craft a Heart of the Sea from four nautilus shells and four prismarine crystals. Guardians drop the crystals. No treasure map needed."
+			]
+			dependencies: [
+				"4D23FF3FCF8A375C"
+			]
+			rewards: [
+				{
+					id: "665D337CB60377A7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "17FF55A5C4A15386"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_shard"
+					}
+					count: 8
+				}
+				{
+					id: "7AD7823DFFF56331"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "37C18245829FC686"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_crystals"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4330CC78E2E2AA1E"
+			title: "Heart, Soaked"
+			x: 20.7d
+			y: 9.5d
+			description: [
+				"Or throw compressed kelp (Sith Companion) and a nautilus shell into water. The sea keeps the kelp and gives back a Heart of the Sea."
+			]
+			dependencies: [
+				"278AA2A297A78503"
+			]
+			rewards: [
+				{
+					id: "2B9981071122460B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "289FC44D5689B6F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:kelp"
+					}
+					count: 16
+				}
+				{
+					id: "56FC838E39789630"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "789EC0EB0AD74DE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:kelp_1"
+					}
+				}
+			]
+		}
+		{
+			id: "5A17AEC2C54969BB"
+			title: "Conduit"
+			x: 17.929d
+			y: 15.0d
+			description: [
+				"A heart and eight nautilus shells. Put it in water inside rings of prismarine blocks, at least sixteen. Near it you breathe and see under water."
+			]
+			dependencies: [
+				"7675827E29BC72D8"
+				"4330CC78E2E2AA1E"
+				"4330CC78E2E2AA1E"
+			]
+			dependency_requirement: "one_completed"
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "61A6E0B1CF51CA63"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "28027D8CF98ABB00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine"
+					}
+					count: 16
+				}
+				{
+					id: "3EB40D2C18BC6A4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "04C8BC10A15C742E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F8961E150D374E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:conduit"
+					}
+				}
+			]
+		}
+		{
+			id: "2980E9C2C96E720F"
+			title: "Swim With Dolphins"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"Swim next to a dolphin and it pulls you along. Feed it raw cod and it leads you to a shipwreck or a ruin."
+			]
+			dependencies: [
+				"278AA2A297A78503"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:cod"
+			}
+			rewards: [
+				{
+					id: "2D0DF0821E42E18D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "12A93108E0BFC836"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cod"
+					}
+					count: 8
+				}
+				{
+					id: "70A61DD119441D98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0A14CD6869F0CE77"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7F0106FCFAFC46B0"
+			title: "Turtle Shell"
+			x: 7.643d
+			y: 15.0d
+			description: [
+				"A baby turtle drops a scute when it grows up. Five scutes make a helmet that gives you more time under water."
+			]
+			dependencies: [
+				"7B88797ACCE406CD"
+			]
+			rewards: [
+				{
+					id: "2C2E96B412BA0898"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2A2767D8E848FE87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:seagrass"
+					}
+					count: 16
+				}
+				{
+					id: "67E61A874A559675"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3A3BA01D28541770"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:turtle_helmet"
+					}
+				}
+			]
+		}
+		{
+			id: "526C4B48037F6548"
+			title: "Sniffer Egg"
+			x: 12.786d
+			y: 15.0d
+			description: [
+				"Brush the suspicious sand in warm ocean ruins. Now and then you find the egg of an animal from long ago."
+			]
+			dependencies: [
+				"39A4F2EC1AB9DBCA"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "105B5596776A6D7E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1EDB69FC22397FA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torchflower_seeds"
+					}
+					count: 2
+				}
+				{
+					id: "0808E71B703BB482"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "00161940D9A2247D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1C4E62ECB941F98A"
+					type: "advancement"
+					advancement: "minecraft:husbandry/obtain_sniffer_egg"
+					icon: {
+						Count: 1b
+						id: "minecraft:sniffer_egg"
+					}
+				}
+			]
+		}
+	]
+	title: "Wild Animals"
+}

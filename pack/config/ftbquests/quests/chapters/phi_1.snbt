@@ -5,151 +5,140 @@
 	group: "03A93FF69178A378"
 	icon: {
 		Count: 1b
-		id: "minecraft:nether_star"
+		id: "minecraft:iron_sword"
 	}
 	id: "3DFCCE60793236DB"
 	images: [
 		{
-			x: 10.5d
-			y: 4.425d
-			width: 24.5d
-			height: 10.325d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/phi_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
-	quests: [
+	quest_links: [
 		{
-			id: "0526204423939A2B"
-			title: "Deep Dive"
-			x: 1.787d
-			y: 4.3d
-			description: [
-				"Find an Ocean Monument; night vision and water breathing make the dive much easier. Holding your breath is not a strategy."
-			]
-			rewards: [
-				{
-					id: "7629ACA05500DE55"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "1346E7CAD45BAEBD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:turtle_helmet"
-					}
-				}
-				{
-					id: "0F32BEEEDFA7F68B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "626DE1F23CEE12E7"
-					type: "structure"
-					structure: "betteroceanmonuments:ocean_monument"
-				}
-			]
+			id: "6CA2B6B94E1AB5AD"
+			linked_quest: "76335A1D80B101AA"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
 		}
 		{
-			id: "3EF69D8DD7FAD3A5"
-			title: "Grumpy Fish"
-			x: 4.762d
-			y: 4.3d
+			id: "5ABED617A363FCAC"
+			linked_quest: "044771BF2C31A2B3"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "52D43D1D46A7ED41"
+			title: "The Fair Order"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Elder Guardians give Mining Fatigue, which milk removes for a while. Kill one."
+				"A good order for the big fights: a raid, the Elder Guardian, the Wither, the Ender Dragon, the Warden, then Gaia and the Chimera. Mutants turn up at night whenever they like. Each page of this chapter covers one part."
 			]
-			dependencies: [
-				"0526204423939A2B"
-			]
-			shape: "diamond"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:writable_book"
+			}
 			rewards: [
 				{
-					id: "7995B848287CCABB"
+					id: "0E5FB8E2891F8466"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 1
 				}
 				{
-					id: "4F68E50B9ECB5B6D"
+					id: "3BD36365E44FF634"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:heart_of_the_sea"
-					}
-				}
-				{
-					id: "67D2D51C12BD619A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:nautilus_shell"
-					}
-					count: 8
-				}
-				{
-					id: "240DDC35C2145E07"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:sponge"
-					}
-					count: 16
-				}
-				{
-					id: "38ACCE1FA02D7A5C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "minecraft:golden_apple"
 					}
 					count: 2
 				}
 				{
-					id: "38499B249523BA2D"
+					id: "018C7C13FB3D236B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "259075079F39AD39"
-					type: "kill"
-					entity: "minecraft:elder_guardian"
-					value: 1L
-					icon: {
+					id: "0D91168EA18DDBBB"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "01B566AB42A00FB2"
+			title: "Sleep Close By"
+			x: 11.04d
+			y: 5.309d
+			description: [
+				"Before a big fight, place a bed near the place and click it once. If you die, you wake up there, not at home. The one mistake: a bed in the Nether or the End explodes when you click it."
+			]
+			dependencies: [
+				"52D43D1D46A7ED41"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:red_bed"
+			}
+			rewards: [
+				{
+					id: "2DDC76ED75B066DD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "283D8C8D0FEB06E0"
+					type: "item"
+					item: {
 						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:elder_guardian"}
+						id: "minecraft:red_bed"
 					}
+				}
+				{
+					id: "1671B4104F490147"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17E7E3194D11C73A"
+					type: "checkmark"
 				}
 			]
 		}
 		{
 			id: "7AEC4A2857A18428"
 			title: "Asking for Trouble"
-			x: 7.737d
-			y: 4.3d
+			x: 14.7d
+			y: 5.77d
 			description: [
-				"Kill the captain with the banner to get Bad Omen. Drink milk if you are not ready for a raid."
+				"A pillager outpost is a grey wooden tower with a dark banner on it. Find one. The captain carries that banner: kill it and you get Bad Omen, which starts a raid in the next village you enter. Milk removes it if you are not ready."
 			]
 			dependencies: [
-				"3EF69D8DD7FAD3A5"
+				"01B566AB42A00FB2"
 			]
 			rewards: [
 				{
@@ -184,60 +173,52 @@
 			]
 		}
 		{
-			id: "59E8B59D8519898F"
-			title: "Rude Wizard"
-			x: 7.737d
-			y: 6.55d
+			id: "72320EC3590705FA"
+			title: "The Big Grey Beast"
+			x: 17.682d
+			y: 7.737d
 			description: [
-				"Evokers appear in mansions and later raid waves, and they drop a Totem of Undying. Their loss, your insurance."
+				"Ravagers come in the later waves of a raid. They charge, hit hard and knock you back. Fight them from a doorway or from a roof, where they cannot reach you well."
 			]
 			dependencies: [
 				"7AEC4A2857A18428"
 			]
+			shape: "pentagon"
 			rewards: [
 				{
-					id: "55952366DA7DCF3A"
+					id: "7532F91E3CB3471E"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 4
 				}
 				{
-					id: "10146EB9E840F6D0"
+					id: "73874721D491311A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:golden_apple"
+						id: "minecraft:arrow"
 					}
-					count: 4
+					count: 32
 				}
 				{
-					id: "1ABA484C47767995"
+					id: "4C4D7CBB60B760CE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 8
-				}
-				{
-					id: "17E944B2869F0B34"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 4
 				}
 			]
 			tasks: [
 				{
-					id: "78CD2F6BCB47B38B"
+					id: "4F66BFBB0BFBA025"
 					type: "kill"
-					entity: "minecraft:evoker"
+					entity: "minecraft:ravager"
 					value: 1L
 					icon: {
 						Count: 1b
 						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:evoker"}
+						tag: {EntityName:"minecraft:ravager"}
 					}
 				}
 			]
@@ -245,16 +226,16 @@
 		{
 			id: "50A1FE759E9DCA48"
 			title: "Village Hero"
-			x: 4.762d
-			y: 6.55d
+			x: 17.097d
+			y: 11.037d
 			description: [
-				"Walk into a village with Bad Omen and win every wave. Autographs later."
+				"With Bad Omen, walk into a village. Pillagers come in waves; win every wave. Stay near the houses: the one mistake is leaving the villagers alone while you chase one archer."
 			]
 			dependencies: [
-				"59E8B59D8519898F"
+				"72320EC3590705FA"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "3A158891E34FFE43"
@@ -294,68 +275,59 @@
 			]
 		}
 		{
-			id: "6CC02B71B5BCD163"
-			title: "Plan B"
-			x: 1.787d
-			y: 6.55d
+			id: "7392F65A34519B53"
+			title: "Nether Fortress"
+			x: 13.811d
+			y: 12.563d
 			description: [
-				"Evokers in raids and woodland mansions drop a Totem of Undying. Put it in your Charm slot (open the Curios tab in your inventory). It saves you from death without being in your hand."
+				"Dark red brick halls and bridges in the Nether. Wither skeletons and blazes live there. Walk along the bridges and the halls will find you."
 			]
 			dependencies: [
 				"50A1FE759E9DCA48"
 			]
 			rewards: [
 				{
-					id: "0B9F5D5160D0F761"
+					id: "772A45DC056A1CC4"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 4
 				}
 				{
-					id: "41584A55FA7FC444"
+					id: "27272F406B607013"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:golden_apple"
+						id: "minecraft:golden_carrot"
 					}
-					count: 2
+					count: 8
 				}
 				{
-					id: "16E69B19794B5103"
+					id: "339D40ECCD84C8BC"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 5
-				}
-				{
-					id: "664D52786F1E9ECC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 4
 				}
 			]
 			tasks: [
 				{
-					id: "1498C308C44B9950"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:totem_of_undying"
-					}
+					id: "0C41609D9E5479AD"
+					type: "structure"
+					structure: "minecraft:fortress"
 				}
 			]
 		}
 		{
 			id: "0B768CF7FD8170BC"
 			title: "Skull Shopping"
-			x: 10.819d
-			y: 4.3d
+			x: 10.128d
+			y: 12.718d
 			description: [
-				"Wither Skeletons live in Nether fortresses, and Looting on your sword raises the skull chance. They are very attached to their heads."
+				"Kill wither skeletons in the fortress. Now and then one drops its skull; you need three. Looting on your sword makes skulls drop more often. Their hit turns your hearts black, so bring milk."
+			]
+			dependencies: [
+				"7392F65A34519B53"
 			]
 			rewards: [
 				{
@@ -416,10 +388,10 @@
 		{
 			id: "6F64E30BA2BA379F"
 			title: "Some Assembly Required"
-			x: 14.006d
-			y: 4.3d
+			x: 6.634d
+			y: 11.583d
 			description: [
-				"Collect 3 skulls and 4 soul sand. Place the sand as a T and the skulls on top, the last skull last."
+				"Collect three skulls and four soul sand. Do not build it yet: that is the next quest, and it needs a safe place."
 			]
 			dependencies: [
 				"0B768CF7FD8170BC"
@@ -482,16 +454,16 @@
 		{
 			id: "0DF4388B8745132B"
 			title: "Three Bad Heads"
-			x: 14.006d
-			y: 6.55d
+			x: 4.949d
+			y: 8.593d
 			description: [
-				"It explodes when it spawns and breaks blocks. Fight it deep underground, far from your base."
+				"Deep underground, far from home: soul sand in a T, then the three skulls on top, the last skull last. It explodes when it wakes. Below half health it gets armor and arrows bounce off, so switch to the sword."
 			]
 			dependencies: [
 				"6F64E30BA2BA379F"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "75FE1528F571148E"
@@ -554,34 +526,636 @@
 			]
 		}
 		{
-			id: "66F904BA9DF6C7C4"
-			title: "Shine On"
-			x: 10.819d
-			y: 6.55d
+			id: "6D4D068529AF75C2"
+			title: "Crossbow Crowd"
+			x: 12.786d
+			y: 4.0d
 			description: [
-				"Put the beacon on a pyramid of iron, gold, diamond, emerald or netherite blocks and pick an effect."
+				"Pillagers shoot crossbows from far away. Hide behind a corner, let them come close, then hit."
 			]
 			dependencies: [
-				"0DF4388B8745132B"
+				"7AEC4A2857A18428"
 			]
-			optional: true
+			shape: "pentagon"
 			rewards: [
 				{
-					id: "181846B9828A1A35"
+					id: "4866C93B6A818FA6"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 2
 				}
 				{
-					id: "35F8153D332B21C2"
+					id: "037255076F26EE22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "0FB392805DA5688C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6CB2EC39C704764E"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:pillager"}
+					}
+				}
+			]
+		}
+		{
+			id: "384C6D4E5FDBD7F7"
+			title: "Axe Swingers"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Vindicators run at you with an axe and hit very hard. Keep your shield up (right-click with it in your left hand) and hit back between swings."
+			]
+			dependencies: [
+				"7AEC4A2857A18428"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "13EDAC075258A258"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0534286E38C90D25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "610ADE7DF1B58713"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6546DCDC491D9D8A"
+					type: "kill"
+					entity: "minecraft:vindicator"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:vindicator"}
+					}
+				}
+			]
+		}
+		{
+			id: "6FADEBDE7DEDC863"
+			title: "Potion Thrower"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Witches come with raids and throw bad potions. Drink milk to clear them, and hit the witch before it drinks a healing potion."
+			]
+			dependencies: [
+				"72320EC3590705FA"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "5A8B2FE2C7B567B1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4E8946531E9DB252"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "4B0F9A84D9B5E868"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1FE15398861B5054"
+					type: "kill"
+					entity: "minecraft:witch"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:witch"}
+					}
+				}
+			]
+		}
+		{
+			id: "13F1F29264C0B70B"
+			title: "Ring the Bell"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Every village has a bell. Click it when the raid starts: villagers run indoors, and raiders near it glow so you see them through walls. Mine one with a pickaxe to take it home."
+			]
+			dependencies: [
+				"50A1FE759E9DCA48"
+			]
+			rewards: [
+				{
+					id: "7434AD03FF2972F0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5D1CA5A46F36A11E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4
+				}
+				{
+					id: "4F85A0B4854F116E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "06C980A7AE230499"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bell"
+					}
+				}
+			]
+		}
+		{
+			id: "46CF72B1F5F0763B"
+			title: "A Big Friend"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Four iron blocks in a T, a carved pumpkin on top last. An Iron Golem stands up and fights for the village. It will not hurt you unless you hurt a villager."
+			]
+			dependencies: [
+				"50A1FE759E9DCA48"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:carved_pumpkin"
+			}
+			rewards: [
+				{
+					id: "5A5318755C3FF12C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "276432058FF347E8"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "minecraft:iron_block"
 					}
-					count: 9
+					count: 2
 				}
 				{
-					id: "05B758F5618A54D8"
+					id: "43A42462E1E93020"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "791E02A42FC0AED4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5F9EA82479BD2FCD"
+			title: "Villagers in a Pocket"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"Industrial Foregoing meets the raid. Click a villager with the Mob Imprisonment Tool to catch it, click a block to let it out. Move your best traders indoors before the waves come."
+			]
+			dependencies: [
+				"50A1FE759E9DCA48"
+			]
+			rewards: [
+				{
+					id: "1BECFBC8F691F8CC"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "79FC8C67CAEFE3EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4
+				}
+				{
+					id: "287709D0C12878BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "10F816B377604344"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_imprisonment_tool"
+					}
+				}
+			]
+		}
+		{
+			id: "3EBF9F728562E83E"
+			title: "A Bucket of Milk"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"The Wither effect turns your hearts black and eats them. Drinking milk removes it, and every other effect too. Bring three buckets: one is never enough."
+			]
+			dependencies: [
+				"6F64E30BA2BA379F"
+			]
+			rewards: [
+				{
+					id: "3B358DD393E14783"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "45102ED1DE78326C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "3A0D3BC35EEEBD36"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "59CDBFC98E3C88D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "351A8037B8CB0545"
+			title: "Cyclic Wither Charm"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Cyclic meets the Wither. Keep this charm in your bag and the Wither effect cannot hurt you. It takes three Wither Roses, so it is for your second Wither. No milk needed."
+			]
+			dependencies: [
+				"3EBF9F728562E83E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "47395BEAAD2192D8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "01C6E19F993A8E00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "0D6E47665CB874A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "31EE3EDB7166EEE7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7B9BF99616E3CB56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:charm_wither"
+					}
+				}
+			]
+		}
+		{
+			id: "317D5833E473B462"
+			title: "Charm of Decay's End"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Ars Additions meets the Wither too. Another charm that keeps the Wither effect away; this one takes one Wither Rose, a skull and milk."
+			]
+			dependencies: [
+				"3EBF9F728562E83E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "667426BE471D39A2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "47BFEED4DCBB5BBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "2884DB1E8AD4CD0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "73A54607C09358F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5510DDEB0D658EBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_additions:wither_protection_charm"
+					}
+				}
+			]
+		}
+		{
+			id: "0DF9924AFCF55668"
+			title: "Wear Some Gold"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Piglins in the Nether attack you unless you wear at least one piece of gold armor. A golden helmet is cheap. Do not open their chests in front of them."
+			]
+			dependencies: [
+				"7392F65A34519B53"
+			]
+			rewards: [
+				{
+					id: "0B088B785EC41EDB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "13611795879DC9D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "247739C0D3E0F58B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2A996F8D2A1F4218"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_helmet"
+					}
+				}
+			]
+		}
+		{
+			id: "088D025A9783C3DA"
+			title: "Fire Resistance"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Put an awkward potion in a brewing stand and add magma cream. Drink it and lava cannot burn you for a while. The fortress is full of lava and blazes."
+			]
+			dependencies: [
+				"7392F65A34519B53"
+			]
+			rewards: [
+				{
+					id: "3EE5C47C0B6AAE4E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "03D659A1F98E2D91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:magma_cream"
+					}
+					count: 2
+				}
+				{
+					id: "4D85CE816E6A81D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4840410DA1ECE1CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:fire_resistance"}
+					}
+				}
+			]
+		}
+		{
+			id: "533853FBD54FD118"
+			title: "Looting"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Looting on a sword makes mobs drop more, skulls included. Get the book from an enchanting table or a librarian, then join it to the sword on an anvil."
+			]
+			dependencies: [
+				"0B768CF7FD8170BC"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:enchanted_book"
+			}
+			rewards: [
+				{
+					id: "27D29A48CDE0AC15"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5155DB8F08A8D59D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "616217C98FAA1C3D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "552C485A944593AC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6F823578EB03175D"
+			title: "Skulls by Machine"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Mob Grinding Utils meets the fortress. A Mob Masher with the Beheading upgrade kills mobs that touch it and makes them drop heads. It runs only with a redstone signal, so add a lever. Put it where wither skeletons walk."
+				""
+				"{\"text\": \"Helper page: The Job: Mob Drops\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/mobs.md\"}}"
+			]
+			dependencies: [
+				"0B768CF7FD8170BC"
+			]
+			rewards: [
+				{
+					id: "2B7E49EEA71E449A"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "71D9BAD2D971B63E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "55C845F3C17C4A6C"
 					type: "item"
 					item: {
 						Count: 1b
@@ -590,7 +1164,7 @@
 					count: 6
 				}
 				{
-					id: "481D05159DEC43DD"
+					id: "1E210E79B439C507"
 					type: "item"
 					item: {
 						Count: 1b
@@ -601,134 +1175,115 @@
 			]
 			tasks: [
 				{
-					id: "26B03BCE28A195ED"
-					type: "advancement"
-					advancement: "minecraft:nether/create_beacon"
+					id: "5DBD12B2BA4A53DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:saw"
+					}
+				}
+				{
+					id: "5142B2EF2CF282F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:saw_upgrade_beheading"
+					}
 				}
 			]
 		}
 		{
-			id: "290C8767906C6517"
-			title: "Hush Now"
-			x: 18.15d
-			y: 4.3d
+			id: "6F429719BB085E90"
+			title: "Black Flowers"
+			x: 2.5d
+			y: 4.0d
 			description: [
-				"Look for the Deep Dark under mountains. Sneak, and use wool to muffle sound; library rules, but deadlier."
+				"Anything the Wither kills leaves a Wither Rose. Pick one up. Do not plant it near your path: touching it hurts."
+			]
+			dependencies: [
+				"0DF4388B8745132B"
 			]
 			rewards: [
 				{
-					id: "0BEAEF3FEACDBE5A"
+					id: "52D4E33F79908E8A"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 1
 				}
 				{
-					id: "2D1D03B535D5E254"
+					id: "7CFAF36823C4D980"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:white_wool"
+						id: "minecraft:bone_meal"
 					}
-					count: 64
+					count: 8
 				}
 				{
-					id: "4FD6AC9DA23405FC"
+					id: "48ADBFBFE74167AA"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 8
-				}
-				{
-					id: "4A4BE553DCD4F0F8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "35426EA58DAD2E60"
-					type: "structure"
-					structure: "minecraft:ancient_city"
+					id: "1BE35B8805413614"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_rose"
+					}
 				}
 			]
 		}
 		{
-			id: "706FD312DAE9855F"
-			title: "Do Not Disturb"
-			x: 18.15d
-			y: 6.55d
+			id: "7DA01812C78BE92A"
+			title: "A Star, Now What"
+			x: 5.071d
+			y: 4.0d
 			description: [
-				"Sculk shriekers summon it, and its sonic boom goes through armor. Attack from range and from high ground."
+				"The Nether Star does not burn, even in lava. It goes into the beacon and into many big recipes. Press U on it to see them all."
 			]
 			dependencies: [
-				"290C8767906C6517"
+				"0DF4388B8745132B"
 			]
-			shape: "gear"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:nether_star"
+			}
 			rewards: [
 				{
-					id: "2809EF26C77B9C93"
+					id: "7EAB52FB66235E19"
 					type: "xp_levels"
-					xp_levels: 25
+					xp_levels: 1
 				}
 				{
-					id: "16054B13723706A1"
+					id: "18ABA8C27541CF21"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:echo_shard"
+						id: "minecraft:experience_bottle"
 					}
-					count: 8
+					count: 4
 				}
 				{
-					id: "5C544C3446F306BA"
+					id: "128EBDD6BABFF49A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "apotheosis:warden_tendril"
-					}
-					count: 2
-				}
-				{
-					id: "27994D02A1F5D5D5"
-					type: "choice"
-					table_id: 3196203910695641919L
-				}
-				{
-					id: "46BBA8811F66A780"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "2359C3137F6D5C53"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "0D15A8F8CB8FC55F"
-					type: "kill"
-					entity: "minecraft:warden"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:warden"}
-					}
+					id: "48B67A3FC35F6E77"
+					type: "checkmark"
 				}
 			]
 		}

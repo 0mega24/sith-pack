@@ -10,23 +10,38 @@
 	id: "1510BC533D5A2EC9"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/delta_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "62EB30734CDDAFA0"
+			linked_quest: "00A0D98DFFDB73E6"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "61F5A192001ED3A4"
+			linked_quest: "0987B42574E46B22"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "1B38937B8A92305C"
 			title: "Serious Pickaxe"
-			x: 1.575d
-			y: 4.3d
+			x: 8.8d
+			y: 4.0d
 			description: [
 				"Only diamond or better mines obsidian and ancient debris. Your iron pick can sit this one out."
 			]
@@ -67,34 +82,33 @@
 			]
 		}
 		{
-			id: "728E91A06EF73929"
-			title: "Three In One"
-			x: 4.125d
-			y: 4.3d
+			id: "55527B530655BE22"
+			title: "Three by Three"
+			x: 8.8d
+			y: 7.96d
 			description: [
-				"A Mekanism Tools paxel is a pickaxe, axe and shovel in one. Your hotbar can breathe again."
+				"A GregTech mining hammer breaks nine blocks at once."
 			]
 			dependencies: [
 				"1B38937B8A92305C"
 			]
-			optional: true
 			rewards: [
 				{
-					id: "5B2886FC936F7FA4"
+					id: "61896F5E83D9A7C1"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "44034DF3A1653C90"
+					id: "1E77D130D2182054"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "minecraft:iron_ingot"
 					}
-					count: 16
+					count: 8
 				}
 				{
-					id: "34F52A13D0C2ABBF"
+					id: "710FC7180D81D8AF"
 					type: "item"
 					item: {
 						Count: 1b
@@ -105,11 +119,11 @@
 			]
 			tasks: [
 				{
-					id: "2228856AF71B52D6"
+					id: "5C917648987F46E7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanismtools:osmium_paxel"
+						id: "gtceu:iron_mining_hammer"
 					}
 				}
 			]
@@ -117,13 +131,15 @@
 		{
 			id: "69366B63D5A0EECF"
 			title: "Pew Pew Mining"
-			x: 6.675d
-			y: 4.3d
+			x: 8.2d
+			y: 9.94d
 			description: [
 				"Charge it with power and mine a big area at once."
+				""
+				"{\"text\": \"Helper page: Mining, building and wands\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/gadgets.md\"}}"
 			]
 			dependencies: [
-				"728E91A06EF73929"
+				"55527B530655BE22"
 			]
 			shape: "gear"
 			size: 1.35d
@@ -163,12 +179,225 @@
 			]
 		}
 		{
+			id: "04172C7CED989167"
+			title: "A Table for Gadgets"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"Put the Mining Gadget in here, and upgrades next to it."
+				""
+				"{\"text\": \"Helper page: Mining, building and wands\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/gadgets.md\"}}"
+			]
+			dependencies: [
+				"69366B63D5A0EECF"
+			]
+			rewards: [
+				{
+					id: "5995C76DCF26D607"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "36E9379B3460D102"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_empty"
+					}
+					count: 2
+				}
+				{
+					id: "5131134AB92DC79D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "74D70E4388AE16BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:modificationtable"
+					}
+				}
+			]
+		}
+		{
+			id: "1E5363DCBDFA973C"
+			title: "Three by Three"
+			x: 3.8d
+			y: 13.9d
+			description: [
+				"The laser gets wide: three by three blocks."
+			]
+			dependencies: [
+				"04172C7CED989167"
+			]
+			rewards: [
+				{
+					id: "6B0990FBE15A489C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "64FB67722591934B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "2106EFB68BE328C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7A282B0FA8F97D55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_size_1"
+					}
+				}
+			]
+		}
+		{
+			id: "2B19862A87849FA7"
+			title: "A Pocket Laser"
+			x: 4.4d
+			y: 7.96d
+			description: [
+				"The Atomic Disassembler has modes. One of them removes veins. It needs refined obsidian, see Mu."
+			]
+			dependencies: [
+				"1E5363DCBDFA973C"
+			]
+			rewards: [
+				{
+					id: "4D49EBFDC7A90107"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1C3D60924EA280DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
+					count: 8
+				}
+				{
+					id: "6C0AE8994AED9271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "09B838976F20761D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0D731045EB5E21A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:atomic_disassembler"
+					}
+				}
+			]
+		}
+		{
+			id: "30FEF87726268F7C"
+			title: "Dig It"
+			x: 4.4d
+			y: 4.0d
+			description: [
+				"Pick your ores and it mines them from a huge area. Very lazy, very good. Its parts are in Mu."
+			]
+			dependencies: [
+				"2B19862A87849FA7"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "22EC0EB361621717"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2ADD14AF373EF31B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+					count: 8
+				}
+				{
+					id: "18C1F2D35309F97D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "08FBB7E6F85C7CA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "030D8880F3E5CAA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:digital_miner"
+					}
+				}
+			]
+		}
+		{
 			id: "2B2F2DFD7CAD4E3A"
 			title: "The Whole Vein"
-			x: 9.225d
-			y: 4.3d
+			x: 11.0d
+			y: 7.96d
 			description: [
 				"Hold the key next to the 1 and break one block. The rest of the vein comes along. It costs a little hunger."
+			]
+			dependencies: [
+				"55527B530655BE22"
 			]
 			shape: "circle"
 			icon: {
@@ -208,56 +437,15 @@
 			]
 		}
 		{
-			id: "55527B530655BE22"
-			title: "Three by Three"
-			x: 11.775d
-			y: 4.3d
-			description: [
-				"A GregTech mining hammer breaks nine blocks at once."
-			]
-			rewards: [
-				{
-					id: "61896F5E83D9A7C1"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "1E77D130D2182054"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:iron_ingot"
-					}
-					count: 8
-				}
-				{
-					id: "710FC7180D81D8AF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "5C917648987F46E7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:iron_mining_hammer"
-					}
-				}
-			]
-		}
-		{
 			id: "2CE91589D087549C"
 			title: "TNT"
-			x: 14.325d
-			y: 4.3d
+			x: 6.6d
+			y: 7.96d
 			description: [
 				"Light it, count to three from far away."
+			]
+			dependencies: [
+				"55527B530655BE22"
 			]
 			rewards: [
 				{
@@ -299,10 +487,13 @@
 		{
 			id: "3E71B2B6BD3F4950"
 			title: "Pickarang"
-			x: 16.875d
-			y: 4.3d
+			x: 8.2d
+			y: 5.98d
 			description: [
 				"Throw it. It mines on the way, and it comes back."
+			]
+			dependencies: [
+				"1B38937B8A92305C"
 			]
 			rewards: [
 				{
@@ -351,10 +542,13 @@
 		{
 			id: "653FDF380535B86A"
 			title: "A Bigger Boom"
-			x: 19.425d
-			y: 4.3d
+			x: 6.0d
+			y: 5.98d
 			description: [
 				"Obsidian TNT, for obsidian problems."
+			]
+			dependencies: [
+				"2CE91589D087549C"
 			]
 			rewards: [
 				{
@@ -394,46 +588,52 @@
 			]
 		}
 		{
-			id: "04172C7CED989167"
-			title: "A Table for Gadgets"
-			x: 1.575d
-			y: 7.55d
+			id: "728E91A06EF73929"
+			title: "Three In One"
+			x: 10.4d
+			y: 5.98d
 			description: [
-				"Put the Mining Gadget in here, and upgrades next to it."
+				"A Mekanism Tools paxel is a pickaxe, axe and shovel in one. Your hotbar can breathe again."
+				""
+				"{\"text\": \"Helper page: Bows, arrows and metal armor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/bows-armor.md\"}}"
 			]
-			hide_dependency_lines: true
+			dependencies: [
+				"1B38937B8A92305C"
+			]
+			size: 0.85d
+			optional: true
 			rewards: [
 				{
-					id: "5995C76DCF26D607"
+					id: "5B2886FC936F7FA4"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 2
 				}
 				{
-					id: "36E9379B3460D102"
+					id: "44034DF3A1653C90"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mininggadgets:upgrade_empty"
+						id: "minecraft:iron_ingot"
 					}
-					count: 2
+					count: 16
 				}
 				{
-					id: "5131134AB92DC79D"
+					id: "34F52A13D0C2ABBF"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 3
+					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "74D70E4388AE16BD"
+					id: "2228856AF71B52D6"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mininggadgets:modificationtable"
+						id: "mekanismtools:osmium_paxel"
 					}
 				}
 			]
@@ -441,15 +641,14 @@
 		{
 			id: "0467B52CE6936236"
 			title: "Magnet"
-			x: 4.125d
-			y: 7.55d
+			x: 11.0d
+			y: 11.92d
 			description: [
 				"What you mine flies to you."
 			]
 			dependencies: [
 				"04172C7CED989167"
 			]
-			hide_dependency_lines: true
 			rewards: [
 				{
 					id: "2493AF0EB784F463"
@@ -487,65 +686,18 @@
 			]
 		}
 		{
-			id: "1E5363DCBDFA973C"
-			title: "Three by Three"
-			x: 6.675d
-			y: 7.55d
-			description: [
-				"The laser gets wide."
-			]
-			dependencies: [
-				"04172C7CED989167"
-			]
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "6B0990FBE15A489C"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "64FB67722591934B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:diamond"
-					}
-					count: 2
-				}
-				{
-					id: "2106EFB68BE328C4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "7A282B0FA8F97D55"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mininggadgets:upgrade_size_1"
-					}
-				}
-			]
-		}
-		{
 			id: "14D4C97058669344"
 			title: "No Cobblestone"
-			x: 9.225d
-			y: 7.55d
+			x: 13.1d
+			y: 13.9d
 			description: [
 				"Choose what the laser should forget."
 			]
 			dependencies: [
-				"04172C7CED989167"
+				"0467B52CE6936236"
 			]
-			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "40B9D1F57E6AA5D7"
@@ -585,15 +737,16 @@
 		{
 			id: "2A9A552D38CF3BC6"
 			title: "Light Behind You"
-			x: 1.575d
-			y: 9.8d
+			x: 10.4d
+			y: 9.94d
 			description: [
-				"It leaves small lights where you mined."
+				"It leaves small lights where you mined. Needs glowstone, see Theta."
 			]
 			dependencies: [
-				"04172C7CED989167"
+				"0467B52CE6936236"
 			]
-			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "0D3680781C85E109"
@@ -633,15 +786,16 @@
 		{
 			id: "351EDA71F6C1343E"
 			title: "Fortune"
-			x: 4.125d
-			y: 9.8d
+			x: 10.4d
+			y: 13.9d
 			description: [
-				"More from each ore."
+				"More metal from each ore block you mine."
 			]
 			dependencies: [
-				"04172C7CED989167"
+				"0467B52CE6936236"
 			]
-			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "4A3F99441D17E9D5"
@@ -681,15 +835,16 @@
 		{
 			id: "23F06819BEF7CB02"
 			title: "Silk Touch"
-			x: 6.675d
-			y: 9.8d
+			x: 8.8d
+			y: 11.92d
 			description: [
 				"The block as it is: glass stays glass."
 			]
 			dependencies: [
-				"04172C7CED989167"
+				"0467B52CE6936236"
 			]
-			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "31A698CA98324D65"
@@ -729,15 +884,17 @@
 		{
 			id: "612C4B7F8E43BD43"
 			title: "Freeze"
-			x: 9.225d
-			y: 9.8d
+			x: 6.6d
+			y: 11.92d
 			description: [
 				"Lava turns to stone before it reaches you."
 			]
 			dependencies: [
-				"04172C7CED989167"
+				"0467B52CE6936236"
 			]
 			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "482D9E03BA8A82EA"
@@ -775,67 +932,17 @@
 			]
 		}
 		{
-			id: "30FEF87726268F7C"
-			title: "Dig It"
-			x: 11.775d
-			y: 7.55d
-			description: [
-				"Pick your ores and it mines them from a huge area. Very lazy, very good."
-			]
-			shape: "diamond"
-			size: 1.35d
-			rewards: [
-				{
-					id: "22EC0EB361621717"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "2ADD14AF373EF31B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:upgrade_speed"
-					}
-					count: 8
-				}
-				{
-					id: "18C1F2D35309F97D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "08FBB7E6F85C7CA6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "030D8880F3E5CAA4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:digital_miner"
-					}
-				}
-			]
-		}
-		{
 			id: "36FD63C89F893ABE"
 			title: "Bob The Builder"
-			x: 14.325d
-			y: 7.55d
+			x: 2.2d
+			y: 4.0d
 			description: [
-				"The RFTools Builder can quarry, copy and move whole areas."
+				"The RFTools Builder can quarry, copy and move whole areas. The machine frame is in Iota."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
+			]
+			dependencies: [
+				"30FEF87726268F7C"
 			]
 			rewards: [
 				{
@@ -875,13 +982,18 @@
 		{
 			id: "3D35D59324592D0B"
 			title: "Quarry On"
-			x: 16.875d
-			y: 7.55d
+			x: 1.6d
+			y: 5.98d
 			description: [
 				"Set the area in the card, put it in the Builder, and give it a chest and power."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
+			]
+			dependencies: [
+				"36FD63C89F893ABE"
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "74711E432F2E4641"
@@ -934,10 +1046,15 @@
 		{
 			id: "4F6A0BD31219328D"
 			title: "Something From Nothing"
-			x: 19.425d
-			y: 7.55d
+			x: 3.8d
+			y: 5.98d
 			description: [
-				"Power the Laser Drill and it makes ores from the void. The void has not complained yet."
+				"Power the Laser Drill and it makes ores from the void. The void has not complained yet. Needs Plastic and an advanced frame, see Upsilon."
+				""
+				"{\"text\": \"Helper page: Industrial Foregoing\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/industrial-foregoing.md\"}}"
+			]
+			dependencies: [
+				"30FEF87726268F7C"
 			]
 			rewards: [
 				{
@@ -987,13 +1104,18 @@
 		{
 			id: "631C73C09132F451"
 			title: "Quantum Dig"
-			x: 11.775d
-			y: 9.8d
+			x: 6.6d
+			y: 4.0d
 			description: [
 				"Give it power and collect the mined resources from its top face. Opinium cores gate the recipe."
+				""
+				"{\"text\": \"Helper page: Mini Utilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/miniutilities.md\"}}"
+			]
+			dependencies: [
+				"30FEF87726268F7C"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "66C75C92E9E30DB8"
@@ -1038,10 +1160,13 @@
 		{
 			id: "08C332CB21F5C85A"
 			title: "The Best Metal"
-			x: 14.325d
-			y: 9.8d
+			x: 11.0d
+			y: 4.0d
 			description: [
 				"Ancient debris hides at height 15 in the Nether. Beds explode there. People use that."
+			]
+			dependencies: [
+				"1B38937B8A92305C"
 			]
 			rewards: [
 				{
@@ -1091,10 +1216,13 @@
 		{
 			id: "6FEB733AABB85077"
 			title: "Netherite Pickaxe"
-			x: 16.875d
-			y: 9.8d
+			x: 13.1d
+			y: 4.0d
 			description: [
-				"It does not burn in lava. You do."
+				"A diamond pickaxe, a netherite ingot and a template on a smithing table. The template is in Epsilon. It does not burn in lava. You do."
+			]
+			dependencies: [
+				"08C332CB21F5C85A"
 			]
 			rewards: [
 				{
@@ -1137,59 +1265,6 @@
 					item: {
 						Count: 1b
 						id: "minecraft:netherite_pickaxe"
-					}
-				}
-			]
-		}
-		{
-			id: "2B19862A87849FA7"
-			title: "A Pocket Laser"
-			x: 19.425d
-			y: 9.8d
-			description: [
-				"The Atomic Disassembler has modes. One of them removes veins."
-			]
-			rewards: [
-				{
-					id: "4D49EBFDC7A90107"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "1C3D60924EA280DC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:alloy_infused"
-					}
-					count: 8
-				}
-				{
-					id: "6C0AE8994AED9271"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "09B838976F20761D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0D731045EB5E21A8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:atomic_disassembler"
 					}
 				}
 			]

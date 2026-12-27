@@ -1,0 +1,1388 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "xi_5"
+	group: "14C4B9E0FFA3F1BD"
+	icon: {
+		Count: 1b
+		id: "ars_elemental:fire_focus"
+	}
+	id: "231BD16BAF5E49B1"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/xi_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "0DE763B7FE12F014"
+			linked_quest: "76D493C88ED33912"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "39632E0414164F67"
+			linked_quest: "2496D7CC362A58D5"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "43E7A9006FF7A9E3"
+			title: "Dull Trinket"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"The Dull Trinket is the empty frame for the foci of Ars Elemental, an add-on of Ars Nouveau. A focus is a charm for one school of magic. Press R on the trinket."
+			]
+			rewards: [
+				{
+					id: "11F078848A1FAAA2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7F232FFD4E7E9E65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "6F0ED8871E7BF0EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "650397FC324EFC86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:dull_trinket"
+					}
+				}
+			]
+		}
+		{
+			id: "556915A1E14636BC"
+			title: "Pick a Side"
+			x: 12.075d
+			y: 5.314d
+			description: [
+				"The Lesser Focus makes spells of its element stronger and the others weaker. This quest wants fire, the best one for fighting. Wear it in the Curios tab."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau add-ons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-addons.md\"}}"
+			]
+			dependencies: [
+				"43E7A9006FF7A9E3"
+			]
+			rewards: [
+				{
+					id: "02E097C05D039776"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "336D5DD612527175"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:fire_essence"
+					}
+					count: 3
+				}
+				{
+					id: "787D18947A11A34E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "268AA613433CF9F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "53DDD7E7DF152ED6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:lesser_fire_focus"
+					}
+				}
+			]
+		}
+		{
+			id: "47920129A4BC6081"
+			title: "Homing Spell"
+			x: 16.556d
+			y: 6.64d
+			description: [
+				"Ars Elemental adds new glyphs. Homing Projectile is a projectile that turns toward the nearest mob, so even a bad aim hits."
+			]
+			dependencies: [
+				"556915A1E14636BC"
+			]
+			rewards: [
+				{
+					id: "0433EE2620C06FF8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7733219572DF43BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "70A62463A84C3784"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5D97927839B2D9F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:glyph_homing_projectile"
+					}
+				}
+			]
+		}
+		{
+			id: "454E4AE45863422A"
+			title: "Bangle of an Element"
+			x: 17.457d
+			y: 10.664d
+			description: [
+				"Make the Enchanter's Bangle, then turn it into the bangle of your element. Press R on each. Hover over it to read what it does. Any element counts."
+			]
+			dependencies: [
+				"47920129A4BC6081"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "08654E2EACA6D3C9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2CF68FAA4307B0FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "082C0797C9315307"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "34820C44347C28DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:fire_bangle"
+					}
+				}
+				{
+					id: "410E3A3492DE9009"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:air_bangle"
+					}
+				}
+				{
+					id: "31729C585199814F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:earth_bangle"
+					}
+				}
+			]
+		}
+		{
+			id: "4F609494FB757C0F"
+			title: "Master Class"
+			x: 13.264d
+			y: 12.664d
+			description: [
+				"Anima Essence is the essence of life and death; a Wither Skeleton Skull goes into it. The Mark of Mastery needs a Wilden Tribute and all the essences, Anima too. Botania has another way, next to this quest."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau add-ons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-addons.md\"}}"
+			]
+			dependencies: [
+				"454E4AE45863422A"
+			]
+			rewards: [
+				{
+					id: "3F2B14F07D2755DD"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "60834D24E0FD906E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:anima_essence"
+					}
+				}
+				{
+					id: "7620094CCC73ADE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2D5D7CA55948BD2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5DA87DAADCF6F8B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:anima_essence"
+					}
+				}
+				{
+					id: "3F9E2C9DB2E48349"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:mark_of_mastery"
+					}
+				}
+			]
+		}
+		{
+			id: "47A44723B303CAD2"
+			title: "Playing With Fire"
+			x: 8.555d
+			y: 12.406d
+			description: [
+				"The Focus of Fire has no drawback. It adds new fire effects to your spells and gives you more spell damage while you burn. Standing in lava is still a choice."
+			]
+			dependencies: [
+				"4F609494FB757C0F"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6CFF25A7E29A38BC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "0C6C7490AD5708ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem_block"
+					}
+					count: 8
+				}
+				{
+					id: "120BD3B48A625562"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6692D5CF56DD9002"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3885724C37F3836B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:fire_focus"
+					}
+				}
+			]
+		}
+		{
+			id: "09AC2D0AC9398CF8"
+			title: "Elemental Robes"
+			x: 4.981d
+			y: 9.637d
+			description: [
+				"Ars Elemental has a set of robes for each element. They give mana and help the spells of their element. Your magic armor must be tier 3 first; it also takes a Mark of Mastery and a netherite ingot. Any one counts."
+			]
+			dependencies: [
+				"47A44723B303CAD2"
+			]
+			dependency_requirement: "one_completed"
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "7D4627A64E61D3AD"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0751B7661FD96147"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:magebloom_fiber"
+					}
+					count: 16
+				}
+				{
+					id: "1ED4F10B01EB9C43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "51C992D62BD737F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5D3E638389A4CB0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:fire_robes"
+					}
+				}
+				{
+					id: "723572704FEC49EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:aqua_robes"
+					}
+				}
+				{
+					id: "6976F7357C2811E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:earth_robes"
+					}
+				}
+				{
+					id: "060A6A0D87CDEB81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:air_robes"
+					}
+				}
+			]
+		}
+		{
+			id: "5BCD5F0F03897873"
+			title: "Foci From the Farm"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Mystical Agriculture and Botania meet Ars Elemental: a Dull Trinket, two farmed essences of an element and a Mana Pearl on the apparatus make that Lesser Focus. Any one counts."
+			]
+			dependencies: [
+				"556915A1E14636BC"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "2B88A3CF39DAA384"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "32E5A4DEC2A7C93B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "6C05B2DB094DF0AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "59A713CA78A30D05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:lesser_water_focus"
+					}
+				}
+				{
+					id: "274F55CD677943DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:lesser_air_focus"
+					}
+				}
+				{
+					id: "5D905DDBD2B8383C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:lesser_earth_focus"
+					}
+				}
+			]
+		}
+		{
+			id: "3900178A8EA7E233"
+			title: "Mark From a Rune"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Botania meets Ars Elemental: a Botania Rune of Mana in the Imbuement Chamber makes the Mark of Mastery. No Chimera needed for this one."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau add-ons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-addons.md\"}}"
+			]
+			dependencies: [
+				"4F609494FB757C0F"
+			]
+			rewards: [
+				{
+					id: "16577476BF0B98DB"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "741107B803CA5704"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 4
+				}
+				{
+					id: "025E2263ACC33A03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "0430448F7DF5E3FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "75F0BAC3E8F14B7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:mark_of_mastery"
+					}
+				}
+			]
+		}
+		{
+			id: "45EBF8F1078AD17D"
+			title: "Advanced Prism"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"The Advanced Spell Prism turns spells like the plain prism, and it takes lenses that change the shot. Press U on a lens to see what it does."
+			]
+			dependencies: [
+				"47920129A4BC6081"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "316B25A84178FDEC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "080445FAD48F104C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz_block"
+					}
+					count: 4
+				}
+				{
+					id: "01B38883E5C88083"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7E126C27B20B7158"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:advanced_prism"
+					}
+				}
+			]
+		}
+		{
+			id: "5F7321AF35C0131D"
+			title: "Bottomless Urn"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"The Urn of Endless Waters never runs out of water. Tanks and pipes next to it fill up from it. Good for farms and machines that drink."
+			]
+			dependencies: [
+				"47A44723B303CAD2"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "695248000D4EBF99"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "534E467BE96D011D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "030DF08275938C22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1F70EF25825248B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:everfull_urn"
+					}
+				}
+			]
+		}
+		{
+			id: "192C707480059C7A"
+			title: "Air Elevator"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"The Slipstream Current Elevator pushes you up like a bubble column, but in the air. Place it at the foot of a shaft and step in."
+			]
+			dependencies: [
+				"09AC2D0AC9398CF8"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "1000B481C9E1C91F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "386424228FC95CE7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:air_essence"
+					}
+					count: 2
+				}
+				{
+					id: "11CC420D52F61BBF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "207E3AFE5070EC5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_elemental:air_upstream"
+					}
+				}
+			]
+		}
+		{
+			id: "3BF585D706449E41"
+			title: "Point and Zap"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"The Ray glyph from Too Many Glyphs hits what you look at at once, with no flying shot. LaserIO meets it here: paper, a Laser Connector and two Source Gems on the apparatus."
+			]
+			dependencies: [
+				"47920129A4BC6081"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "65D193E345B3C3E2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5D1891F59105F7B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8
+				}
+				{
+					id: "56048340C5AEC730"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0C10DBDE4C2692F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "toomanyglyphs:glyph_ray"
+					}
+				}
+			]
+		}
+		{
+			id: "70624439F281FB32"
+			title: "Chain Reaction"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"The Chaining glyph jumps a spell from one target to the next ones. Powah meets Too Many Glyphs: paper, a Charged Snowball and a Source Gem on the apparatus."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau add-ons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-addons.md\"}}"
+			]
+			dependencies: [
+				"3BF585D706449E41"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0921909CF8084E84"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "21E29A44F3F9DA84"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:manipulation_essence"
+					}
+					count: 2
+				}
+				{
+					id: "3FAA4F88BC4884E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "29DB59832A61C0C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "08DB0D81249511C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "toomanyglyphs:glyph_chaining"
+					}
+				}
+			]
+		}
+		{
+			id: "34EB360CFC561C48"
+			title: "Amplify Two"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Too Many Glyphs adds a bigger Amplify. It does the work of more than one Amplify, but takes only one slot of the spell."
+			]
+			dependencies: [
+				"47A44723B303CAD2"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "6458139B1EBD9403"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "52416CC5FBD626C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "51A66CBEAD40DCD6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4A530BB86C7A3B28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "toomanyglyphs:glyph_amplify_two"
+					}
+				}
+			]
+		}
+		{
+			id: "1DC6BAEFE9EE8AEB"
+			title: "Only the Monsters"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Filter glyphs decide what a spell may hit. Add Filter: Monster, and the spell skips your family, your pets and your cows."
+			]
+			dependencies: [
+				"70624439F281FB32"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "4E514C0D95C64612"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4B08EA032C5B7291"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "57EB316A4CA52A53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3ACDC96AC3ECC2D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "toomanyglyphs:glyph_filter_monster"
+					}
+				}
+			]
+		}
+		{
+			id: "4F73C0DCD9407CDE"
+			title: "Starbucket"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"A Starbuncle wearing the Starbucket from Starbuncle Mania moves fluids instead of items. Set it up with the Dominion Wand like before. Baristas everywhere are nervous."
+			]
+			dependencies: [
+				"454E4AE45863422A"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "456D0622196A113C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "11378625740EAE84"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 4
+				}
+				{
+					id: "0A086DD6CC83F4D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "63F68DD852A26879"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "starbunclemania:star_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "63C68EA858E1EF74"
+			title: "Wyrm Degree"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"The Wyrm Degree lets a Starbuncle use one chosen side of a block, set with Direction Scrolls. Handy for machines that take items on one side only."
+			]
+			dependencies: [
+				"4F73C0DCD9407CDE"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "22DFFFCAED6D16CD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6D24EF106CC06494"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "starbunclemania:direction_scroll"
+					}
+					count: 4
+				}
+				{
+					id: "117C807D816D974F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "37A7BB616D18EFBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "starbunclemania:wyrm_degree"
+					}
+				}
+			]
+		}
+		{
+			id: "3617603B7D0BA53A"
+			title: "Starballoon"
+			x: 20.5d
+			y: 14.0d
+			description: [
+				"Mekanism meets Starbuncle Mania: a light blue Mekanism balloon and two Source Gems on the apparatus. Give it to your Starbuncle and see what happens."
+			]
+			dependencies: [
+				"63C68EA858E1EF74"
+			]
+			shape: "heart"
+			optional: true
+			rewards: [
+				{
+					id: "1B3842C4F030110B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "73AE6F10EAFC3B5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 2
+				}
+				{
+					id: "1F76FEB90251E84A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7022B2E61EC154BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "starbunclemania:star_balloon"
+					}
+				}
+			]
+		}
+		{
+			id: "547977F8A9564B4E"
+			title: "Wixie's Furnace"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Starbuncle Mania gives the Wixie more jobs. Wixie's Furnace smelts, and Wixie's Stonecutter cuts stone. Press R on them to see how to make them."
+			]
+			dependencies: [
+				"43E7A9006FF7A9E3"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "413574B52B784EA3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "10D31606BA888928"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "67CB42EFCCD0E3BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5DD6A7251331BE2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "starbunclemania:smelting_wixie_cauldron"
+					}
+				}
+			]
+		}
+		{
+			id: "39C57638F1F902E1"
+			title: "StarbAttery"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"A Starbuncle wearing the StarbAttery carries power between machines, the way it carries items. Set it up with the Dominion Wand."
+			]
+			dependencies: [
+				"547977F8A9564B4E"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "36039BA56D27E7A6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "05D4577A121EBCE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "33C55AF239F63C4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5EC7EDF88EC676EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "starbunclemania:star_battery"
+					}
+				}
+			]
+		}
+		{
+			id: "6B283FD2EE3B7E27"
+			title: "Remote Rummaging"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"The Warp Index from Ars Additions opens your Storage Lectern from anywhere in the same dimension. Keep the lectern chunk loaded with a Chunk Loader, see Upsilon."
+			]
+			dependencies: [
+				"43E7A9006FF7A9E3"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2C3E8EC0AB389ABC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "53EC04E5F60152CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "5876EBC8F7F41BDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "75B646E297AD8E4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "538A1F62F10DDB5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_additions:warp_index"
+					}
+				}
+			]
+		}
+		{
+			id: "4D8D0907DC5D08BA"
+			title: "Handy Haversack"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Naturalist meets Waystones: two leather, two fur and Warp Dust make it. Click a chest with it to link it. Then click items onto it in your bag: from now on those go to the chest."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau add-ons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-addons.md\"}}"
+			]
+			dependencies: [
+				"09AC2D0AC9398CF8"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "4577B283BDCB4110"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "661F3067F96DC0C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 4
+				}
+				{
+					id: "29641C4ADBB53680"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1701FDC3137A1491"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_additions:handy_haversack"
+					}
+				}
+			]
+		}
+		{
+			id: "7614D110B1373E1A"
+			title: "Keep It Running"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"The Ritual of Arcane Permanence is switched off in this pack, so its tablet has no recipe. Use a Chunk Loader to keep farms and the lectern running: see Upsilon."
+			]
+			dependencies: [
+				"09AC2D0AC9398CF8"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "6FAE8388993DAD80"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3CF1F54CABFE57B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "16907CD660A1AA35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6872BCC1C86C22BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "chunkloaders:single_chunk_loader"
+					}
+				}
+			]
+		}
+		{
+			id: "4E593D15818ED879"
+			title: "Find a Place"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"The Locate Structure ritual points you to a structure, like a village. Drop an item in the fire to pick which one: an emerald finds a pillager outpost."
+			]
+			dependencies: [
+				"7614D110B1373E1A"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "572C5BD89A3BBA10"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "25642575DF7079F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:compass"
+					}
+				}
+				{
+					id: "25C6C9F75302D4CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7FC562BB443A184D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_additions:ritual_locate_structure"
+					}
+				}
+			]
+		}
+	]
+	title: "Four Elements"
+}

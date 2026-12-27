@@ -10,10 +10,10 @@
 	id: "0074F321D16DC973"
 	images: [
 		{
-			x: 10.5d
-			y: 8.3d
-			width: 24.5d
-			height: 19.367d
+			x: 11.5d
+			y: 11.0d
+			width: 26.833d
+			height: 25.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/market_3.png"
 			order: -1
@@ -25,11 +25,14 @@
 		{
 			id: "7807E39B75F05D2A"
 			title: "Make It Day"
-			x: 2.213d
-			y: 4.3d
+			x: 3.05d
+			y: 8.9d
 			description: [
 				"For everyone on the server. Good morning."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:clock"
@@ -61,8 +64,9 @@
 		{
 			id: "0A0E60EFF41F224C"
 			title: "Stop the Rain"
-			x: 6.037d
-			y: 4.3d
+			x: 6.95d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:sunflower"
@@ -94,11 +98,14 @@
 		{
 			id: "07E3F29EDEC59D02"
 			title: "Night Vision"
-			x: 2.213d
-			y: 6.55d
+			x: 3.05d
+			y: 11.1d
 			description: [
 				"Twenty minutes."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:ender_eye"
@@ -130,11 +137,14 @@
 		{
 			id: "45943C851B494E5E"
 			title: "Fast Hands"
-			x: 6.037d
-			y: 6.55d
+			x: 6.95d
+			y: 11.1d
 			description: [
 				"Haste II for twenty minutes."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:golden_pickaxe"
@@ -166,11 +176,14 @@
 		{
 			id: "56728E52941EAD82"
 			title: "Fireproof"
-			x: 4.125d
-			y: 8.8d
+			x: 5.0d
+			y: 13.3d
 			description: [
 				"Twenty minutes. Lava is only warm now."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:magma_cream"
@@ -202,8 +215,9 @@
 		{
 			id: "5F2D7272C58F628F"
 			title: "5 Levels"
-			x: 9.544d
-			y: 4.3d
+			x: 10.525d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:experience_bottle"
@@ -234,8 +248,9 @@
 		{
 			id: "1EE7FF0936839DEB"
 			title: "30 Levels"
-			x: 12.731d
-			y: 4.3d
+			x: 13.775d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:enchanting_table"
@@ -266,8 +281,9 @@
 		{
 			id: "00234FC30CCE4ED2"
 			title: "100 Levels"
-			x: 9.544d
-			y: 6.55d
+			x: 10.525d
+			y: 11.1d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:enchanted_book"
@@ -298,8 +314,9 @@
 		{
 			id: "32987C9203A6F4D5"
 			title: "400 Levels"
-			x: 12.731d
-			y: 6.55d
+			x: 13.775d
+			y: 11.1d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "sithcompanion:experience_fountain"
@@ -330,8 +347,9 @@
 		{
 			id: "138E844E98A6F54C"
 			title: "Bottled XP"
-			x: 11.137d
-			y: 8.8d
+			x: 12.15d
+			y: 13.3d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:experience_bottle"
@@ -366,8 +384,9 @@
 		{
 			id: "51A1E89B9D961E5F"
 			title: "Magnet"
-			x: 15.919d
-			y: 4.3d
+			x: 17.025d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "simplemagnets:basicmagnet"
@@ -401,8 +420,9 @@
 		{
 			id: "18265192D18E262A"
 			title: "Return Scrolls"
-			x: 19.106d
-			y: 4.3d
+			x: 20.275d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "waystones:return_scroll"
@@ -437,8 +457,9 @@
 		{
 			id: "190E4EEB59815F5F"
 			title: "Waystone"
-			x: 15.919d
-			y: 6.55d
+			x: 17.025d
+			y: 11.1d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "waystones:waystone"
@@ -472,11 +493,14 @@
 		{
 			id: "5D0EB73A8F19AD50"
 			title: "Elevators"
-			x: 19.106d
-			y: 6.55d
+			x: 20.275d
+			y: 11.1d
 			description: [
 				"Jump to go up, crouch to go down."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "elevatorid:elevator_white"
@@ -511,8 +535,9 @@
 		{
 			id: "5F1B6C62650D6C70"
 			title: "Biome Compass"
-			x: 15.919d
-			y: 8.8d
+			x: 17.025d
+			y: 13.3d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "naturescompass:naturescompass"
@@ -546,8 +571,9 @@
 		{
 			id: "6F3E315FCA48236D"
 			title: "Structure Compass"
-			x: 19.106d
-			y: 8.8d
+			x: 20.275d
+			y: 13.3d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "explorerscompass:explorerscompass"
@@ -581,11 +607,14 @@
 		{
 			id: "7C6DDDF35E3A9178"
 			title: "Iron Wand"
-			x: 1.787d
-			y: 12.05d
+			x: 2.617d
+			y: 16.45d
 			description: [
 				"It makes a wall longer, one row for each click."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "constructionwand:iron_wand"
@@ -619,8 +648,9 @@
 		{
 			id: "44255AAC5B371F73"
 			title: "Diamond Wand"
-			x: 4.762d
-			y: 12.05d
+			x: 5.65d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "constructionwand:diamond_wand"
@@ -654,8 +684,9 @@
 		{
 			id: "5055C309219F6C2F"
 			title: "Backpack"
-			x: 7.737d
-			y: 12.05d
+			x: 8.683d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "sophisticatedbackpacks:backpack"
@@ -689,11 +720,14 @@
 		{
 			id: "1795D0A1DF307844"
 			title: "Feeding Upgrade"
-			x: 1.787d
-			y: 14.3d
+			x: 2.617d
+			y: 18.65d
 			description: [
 				"Your backpack feeds you."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "sophisticatedbackpacks:feeding_upgrade"
@@ -727,11 +761,14 @@
 		{
 			id: "53E36F48905DC3E4"
 			title: "Mega Torch"
-			x: 4.762d
-			y: 14.3d
+			x: 5.65d
+			y: 18.65d
 			description: [
 				"No monsters appear for a long way around it."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "torchmaster:megatorch"
@@ -765,11 +802,14 @@
 		{
 			id: "2745761CFDB6C495"
 			title: "Chunk Loader"
-			x: 7.737d
-			y: 14.3d
+			x: 8.683d
+			y: 18.65d
 			description: [
 				"One chunk keeps working while you are away."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "chunkloaders:single_chunk_loader"
@@ -803,8 +843,9 @@
 		{
 			id: "59E045BC9FD21D4A"
 			title: "Inferium Seeds"
-			x: 10.659d
-			y: 12.05d
+			x: 11.662d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "mysticalagriculture:inferium_seeds"
@@ -838,8 +879,8 @@
 		{
 			id: "01E4FB3C57A61A61"
 			title: "Iron Seeds"
-			x: 13.528d
-			y: 12.05d
+			x: 14.587d
+			y: 16.45d
 			dependencies: [
 				"50F27132C1F1DC9F"
 			]
@@ -878,8 +919,8 @@
 		{
 			id: "39A04520360807FA"
 			title: "Gold Seeds"
-			x: 16.397d
-			y: 12.05d
+			x: 17.512d
+			y: 16.45d
 			dependencies: [
 				"50F27132C1F1DC9F"
 			]
@@ -918,8 +959,8 @@
 		{
 			id: "4E94A9F6A248F54A"
 			title: "Diamond Seeds"
-			x: 19.266d
-			y: 12.05d
+			x: 20.437d
+			y: 16.45d
 			dependencies: [
 				"50F27132C1F1DC9F"
 			]
@@ -958,8 +999,9 @@
 		{
 			id: "16E83AC91D3D4370"
 			title: "Villager"
-			x: 12.094d
-			y: 14.3d
+			x: 13.125d
+			y: 18.65d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:villager_spawn_egg"
@@ -993,8 +1035,9 @@
 		{
 			id: "20D191ACF9C0D8A4"
 			title: "Breeder Block"
-			x: 14.962d
-			y: 14.3d
+			x: 16.05d
+			y: 18.65d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "easy_villagers:breeder"
@@ -1028,8 +1071,9 @@
 		{
 			id: "1BAA43466ED4E580"
 			title: "Trader Block"
-			x: 17.831d
-			y: 14.3d
+			x: 18.975d
+			y: 18.65d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "easy_villagers:trader"

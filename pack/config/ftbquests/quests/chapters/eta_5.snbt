@@ -1,0 +1,1290 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "eta_5"
+	group: "0A95FE9EA6DBF7D4"
+	icon: {
+		Count: 1b
+		id: "sithcompanion:experience_fountain"
+	}
+	id: "7CCDA7EA663B8E13"
+	images: [
+		{
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/eta_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "32EA5D12E3079A46"
+			linked_quest: "30EBB31F71FD172B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "17F1409F35CC08FA"
+			linked_quest: "6AE0554B5B833D8F"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "3748C90E9CF9E487"
+			linked_quest: "57C6E8E1114B3481"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "10BDDBB443014604"
+			title: "Green Sparks"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"Experience comes as small green orbs. Mobs drop them only when you, or a tool that acts like you, kill them. Coal, lapis and quartz ore drop some too."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:experience_bottle"
+			}
+			rewards: [
+				{
+					id: "6D6C64B876C3F166"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3E8CC4C921389FAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "22A622D764CF7BB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0E14B8D1CCA54026"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "247F6D955512705F"
+			title: "Dreadful Dirt"
+			x: 4.825d
+			y: 11.3d
+			description: [
+				"Monsters appear on Mob Grinding Utils' Dreadful Dirt. Lay a few blocks in a dark, closed room. It is dirt, two Cursed Earth (see Xi) and an EvilCraft Dark Gem."
+				""
+				"{\"text\": \"Helper page: Mob Grinding Utils\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mob-farms.md\"}}"
+			]
+			dependencies: [
+				"10BDDBB443014604"
+			]
+			rewards: [
+				{
+					id: "3431C2403B149EAC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3EB6B0DF098F374B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dirt"
+					}
+					count: 16
+				}
+				{
+					id: "2C358206B280EF7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "495EBE1036F571AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:dreadful_dirt"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "513E123BFF10D3B6"
+			title: "Mob Fan"
+			x: 7.05d
+			y: 9.15d
+			description: [
+				"The fan blows mobs away from its face in a straight line while it has a redstone signal. Put it behind the dirt, facing the spot where you want the mobs."
+				""
+				"{\"text\": \"Helper page: The Job: Mob Drops\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/mobs.md\"}}"
+			]
+			dependencies: [
+				"247F6D955512705F"
+			]
+			rewards: [
+				{
+					id: "440B8F298A1C7720"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5114459FA39EBA94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "7B97524D225D4319"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0277D7107130F112"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:fan"
+					}
+				}
+			]
+		}
+		{
+			id: "1B2336C0992B6489"
+			title: "Iron Spikes"
+			x: 9.275d
+			y: 11.3d
+			description: [
+				"Mobs pushed onto spikes get hurt. They drop normal loot, but no experience: that takes a masher or your own last hit. Do not walk on them yourself."
+				""
+				"{\"text\": \"Helper page: Mob Grinding Utils\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mob-farms.md\"}}"
+			]
+			dependencies: [
+				"513E123BFF10D3B6"
+			]
+			rewards: [
+				{
+					id: "6DF6280ACBCEE2E7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3306D38C2A2479B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "47374AAD89EF6F41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "596723B8CEC973F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:spikes"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "443E5B7EADAF3E34"
+			title: "Singularity Tank"
+			x: 11.5d
+			y: 9.15d
+			description: [
+				"Liquid experience needs a home. Put a Singularity Tank next to the Absorption Hopper from the spawner page, and set that side of the hopper to push out."
+				""
+				"{\"text\": \"Helper page: Mob Grinding Utils\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mob-farms.md\"}}"
+			]
+			dependencies: [
+				"1B2336C0992B6489"
+			]
+			rewards: [
+				{
+					id: "277DAC4A663E36BD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4F850D67162737CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 8
+				}
+				{
+					id: "6BEDD1754968C848"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3D1D876F8E360B1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:tank"
+					}
+				}
+			]
+		}
+		{
+			id: "0456C8CBA6FB4D8E"
+			title: "XP Tap"
+			x: 13.725d
+			y: 11.3d
+			description: [
+				"Put the tap on the side of the tank and right-click it. Experience flows out as orbs at your feet."
+			]
+			dependencies: [
+				"443E5B7EADAF3E34"
+			]
+			rewards: [
+				{
+					id: "449ED0F9AACB01FA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "362A1F116E9BA5A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "1BEBD61B2C39F9F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "04C70C0C9A37C94C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:xp_tap"
+					}
+				}
+			]
+		}
+		{
+			id: "08DF2DFA1048A6F6"
+			title: "Jelly Babies"
+			x: 15.95d
+			y: 9.15d
+			description: [
+				"The XP Solidifier turns liquid experience into XP Jelly Babies with a mould. Eat one for levels, or feed it to the Entity Spawner."
+			]
+			dependencies: [
+				"0456C8CBA6FB4D8E"
+			]
+			rewards: [
+				{
+					id: "5321BFD3142660E0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "20BA795D460A588A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:solid_xp_mould_baby"
+					}
+				}
+				{
+					id: "1FAF5D93FBAA4B28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "54FB2CD17423A7F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "68DB621D30EED3E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:xpsolidifier"
+					}
+				}
+			]
+		}
+		{
+			id: "14F13A47AFF06F51"
+			title: "Pressed Rotten Flesh"
+			x: 18.175d
+			y: 11.3d
+			description: [
+				"Zombies leave a lot of rotten flesh. Press R on pressed flesh to see how to make it, then right-click the Experience Fountain with it: 160 experience points for one."
+			]
+			dependencies: [
+				"08DF2DFA1048A6F6"
+			]
+			rewards: [
+				{
+					id: "0A4332C16EAFCA2A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "259C6DEDCD912229"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "5FA91761A7655985"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2C1538B435903824"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "508DB3BB9C233EA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:rotten_flesh_1"
+					}
+				}
+			]
+		}
+		{
+			id: "0043A31B5EBAA1F0"
+			title: "Level Bank"
+			x: 20.4d
+			y: 9.15d
+			description: [
+				"Crouch and click the Experience Fountain with an empty hand to put all your levels in. They are safe there, so do it before a risky fight. Stand on it without crouching to get them back."
+				""
+				"{\"text\": \"Helper page: Experience, stored and spent\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/experience.md\"}}"
+			]
+			dependencies: [
+				"14F13A47AFF06F51"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "sithcompanion:experience_fountain"
+			}
+			rewards: [
+				{
+					id: "2A28037C63364FD6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "193D5D07199646C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "75B7977F85B642BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3F855A43181B0063"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "14272BCD95FC17C8"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "33529B08C1611634"
+			title: "Bottle o' Enchanting"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Throw it, and it breaks into experience orbs. A cheap way to carry levels around. The quests next to this one are other mods that make them."
+			]
+			dependencies: [
+				"10BDDBB443014604"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "484216DF6723CAA0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "372C691F313464CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "1C4C310D108C8595"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "626BA70E91004C5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "072B1DC2B139BC1A"
+			title: "Blood Into Bottles"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Blood Magic: a plain book in the Blood Altar becomes four bottles o' enchanting, and a bookshelf becomes sixteen. Press R on the bottle to see the altar tier."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"33529B08C1611634"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "bloodmagic:altar"
+			}
+			rewards: [
+				{
+					id: "50388E3682764C3D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4B92CD1C46AB660D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 4
+				}
+				{
+					id: "6296D2C8FB55AD15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "12C20C0FCA98E791"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5063C313AA6A5159"
+			title: "Mana Into Bottles"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Botania: throw a glass bottle into a Mana Pool that holds mana. It comes back as a bottle o' enchanting."
+				""
+				"{\"text\": \"Helper page: Botania: First Mana\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/mana.md\"}}"
+			]
+			dependencies: [
+				"33529B08C1611634"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "botania:mana_pool"
+			}
+			rewards: [
+				{
+					id: "209D03173569B5ED"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7C2E4128D347E02B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "7F145332838295A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "704A2AA3C5D0506F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "550E0A1855739CDB"
+			title: "Lightning Into Bottles"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"Powah: the Energizing Orb turns two honey bottles and two lapis into twelve bottles o' enchanting."
+				""
+				"{\"text\": \"Helper page: Powah: Energizing Orb\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-orb.md\"}}"
+			]
+			dependencies: [
+				"33529B08C1611634"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "powah:energizing_orb"
+			}
+			rewards: [
+				{
+					id: "27709E26B8E9B601"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6250CBB2E975D08B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+					count: 2
+				}
+				{
+					id: "10447F2B3DC0688A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "139590314A0BE134"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2666AD86494059CA"
+			title: "Experience Gems"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"Ars Nouveau: the Imbuement Chamber turns a Source Gem into four Experience Gems. Use them for levels. A block of source gem gives eight greater ones."
+			]
+			dependencies: [
+				"33529B08C1611634"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "4FDA093ED09CF376"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5354FCAA7CB77A68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 2
+				}
+				{
+					id: "7E6FF0E2CC744F59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7FE4B18976DCE5C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:experience_gem"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2E840D5EAA439816"
+			title: "A Library in a Bang"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"A bookshelf, a lapis block and Gem Dust on the floor next to lit TNT become thirty-two bottles o' enchanting. Light it and step well back."
+			]
+			dependencies: [
+				"33529B08C1611634"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "minecraft:tnt"
+			}
+			rewards: [
+				{
+					id: "4414F3BFD1D7F1AC"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7348C6D5D9A23936"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2
+				}
+				{
+					id: "3FF4B15E04CFA716"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "72E1DCC3DE3944D0"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "64F80EA300C2237C"
+			title: "Bottled Study"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"One pressed lapis and eight glass bottles in the crafting grid make sixty-four bottles o' enchanting."
+			]
+			dependencies: [
+				"33529B08C1611634"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "sithcompanion:lapis_lazuli_1"
+			}
+			rewards: [
+				{
+					id: "11AEDDB2532408F3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "05BCF457E345BDFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "6F0F2678BCC8F840"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3DE2F7F963870D26"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5C6BFA0486BB7660"
+			title: "Essence Into Bottles"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"GregTech meets Mystical Agriculture: an LV Assembler turns eight Inferium Essence and eight glass bottles into eight bottles o' enchanting."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-agriculture.md\"}}"
+			]
+			dependencies: [
+				"33529B08C1611634"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:inferium_essence"
+			}
+			rewards: [
+				{
+					id: "2BB1AFA1EA2A7E0D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "32D8C7ACB9BD5927"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "2DDED8561D1FFF4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7643A837BBC57D89"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2834A8538446B70E"
+			title: "XP Tome"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"A book, two bottles o' enchanting and a Cyclic amber, in any order, make the XP Tome. It stores your levels, so you can explore without worry. Its tooltip says how."
+				""
+				"{\"text\": \"Helper page: Experience, stored and spent\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/experience.md\"}}"
+			]
+			dependencies: [
+				"0043A31B5EBAA1F0"
+			]
+			rewards: [
+				{
+					id: "142C83F30531BB63"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "510B076DB9B23A3D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "38E2A645B348864E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7D961DE6A817E37B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "xpbook:xp_tome"
+					}
+				}
+			]
+		}
+		{
+			id: "00AE8FB9644BDF7E"
+			title: "Experience Pylon"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"Cyclic's pylon pulls in experience orbs around it and keeps them as liquid. Click it with an empty hand or a bottle to take some out. Crouch on it to put yours in."
+			]
+			dependencies: [
+				"443E5B7EADAF3E34"
+			]
+			rewards: [
+				{
+					id: "58563C66656A4E75"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1B3BEC0A8A929B7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "24ED213B05EDBDDE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5B03B0542B059EF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3EC73D393C56FAE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:experience_pylon"
+					}
+				}
+			]
+		}
+		{
+			id: "6DC1E0206D3973F1"
+			title: "Mob Crusher"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Industrial Foregoing's Mob Crusher kills mobs in front of it and turns their experience into Essence. It needs power, and Plastic to build: see Upsilon. The Big Library page makes shelves from Essence."
+				""
+				"{\"text\": \"Helper page: Industrial Foregoing\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/industrial-foregoing.md\"}}"
+			]
+			dependencies: [
+				"1B2336C0992B6489"
+			]
+			rewards: [
+				{
+					id: "75E2F12284B9AC6B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3D190430F74B379C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "4E419AD7EE504F81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "2A7C20D2593D200D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "41893ECDF25E838B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_crusher"
+					}
+				}
+			]
+		}
+		{
+			id: "09A3A565BDF8008C"
+			title: "Experience Pearls"
+			x: 19.7d
+			y: 15.8d
+			description: [
+				"GregTech meets Mini Utilities: an egg, eight bottles o' enchanting and an emerald in an MV Assembler make four Experience Pearls. Use one for its levels."
+				""
+				"{\"text\": \"Helper page: Experience, stored and spent\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/experience.md\"}}"
+			]
+			dependencies: [
+				"0043A31B5EBAA1F0"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "47C4E91BDD8C6A3A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "23D6D66788E0046B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:egg"
+					}
+					count: 4
+				}
+				{
+					id: "4B6762CF4D4428B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "20F40F5CE49BA319"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0C29668326EB6E1F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:experience_pearl"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "753844C9ADAFB5E3"
+			title: "Experience Seeds"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"Mystical Agriculture grows experience too. Plant the seeds on farmland, then press U on the essence to see what it turns into."
+			]
+			dependencies: [
+				"08DF2DFA1048A6F6"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "67898395ADE10B52"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "794B43CB5309FEAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 16
+				}
+				{
+					id: "1EE1D025DE02DC38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "0293F38EB6301F88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "35291D7D420A8509"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:experience_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "1953671CC831ECAB"
+			title: "Monocle"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Wear the Mob Grinding Utils Monocle on your head to see the area that fans and hoppers cover."
+			]
+			dependencies: [
+				"513E123BFF10D3B6"
+			]
+			rewards: [
+				{
+					id: "4EB089396E8DEE82"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "667DE2EEF92E2D57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 4
+				}
+				{
+					id: "17B68E33CC97B1CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3539D8F1C953212D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:monocle"
+					}
+				}
+			]
+		}
+		{
+			id: "30E31C52494326CE"
+			title: "Cook for Levels"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Taking cooked food and smelted ore out of a furnace gives a little experience. It adds up on a long day."
+				""
+				"{\"text\": \"Helper page: The Job: Smelting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/smelting.md\"}}"
+			]
+			dependencies: [
+				"0043A31B5EBAA1F0"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:furnace"
+			}
+			rewards: [
+				{
+					id: "4A1688755930CAA9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5E19BC049EF7CB7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "7756145FA134AE1B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5001E247B24C8260"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "Levels for Free"
+}

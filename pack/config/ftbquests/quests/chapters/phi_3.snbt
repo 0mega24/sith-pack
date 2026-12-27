@@ -1,0 +1,1275 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "phi_3"
+	group: "03A93FF69178A378"
+	icon: {
+		Count: 1b
+		id: "minecraft:nether_star"
+	}
+	id: "658E5019FE4F3528"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/phi_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "6B4CF0A8EC13DB7C"
+			linked_quest: "12C53A001E99EE23"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "423F1D4F1712A63D"
+			linked_quest: "79F68A85D9EA92FE"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "1986A811EAC4E1C0"
+			title: "A Room for It"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Dig a wide room deep underground, far from your base. This is where every next Wither will wake up. Light it well and keep a way out behind you."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:stone_bricks"
+			}
+			rewards: [
+				{
+					id: "6738BC74490C745D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7772C808F7B66A25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "2F638DB99634BFA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "16F0632E2F1DFD70"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1C2208526F035C91"
+			title: "Skull Seeds"
+			x: 10.696d
+			y: 5.328d
+			description: [
+				"Mystical Agriculture grows mob drops. Wither Skeleton Seeds give essence, and the essence crafts into skulls, so you never need the fortress again. Press R on the seeds."
+			]
+			dependencies: [
+				"1986A811EAC4E1C0"
+			]
+			rewards: [
+				{
+					id: "0C3CC7B9CA7D368D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2651460E307FEC04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "184001EC15DF1BFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "78C3D23A0291E59C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "04752771A1C55933"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:wither_skeleton_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "0CDD2EA67AD65F05"
+			title: "Walls It Cannot Break"
+			x: 13.972d
+			y: 5.573d
+			description: [
+				"Mystical Agriculture makes Witherproof Blocks: the Wither and its skulls cannot break them. Line the floor, walls and roof of the room with them. They take Wither Skeleton Essence from the seeds, and Soulstone: see Pi."
+			]
+			dependencies: [
+				"1C2208526F035C91"
+			]
+			rewards: [
+				{
+					id: "5B647E9BD39BDDD0"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4597CC57E960AB7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "10AF03DFCEF5A1BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "612B5FB78134B520"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:witherproof_block"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5E89BD2025F682C2"
+			title: "Wither Builder"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"Industrial Foregoing meets Mystical Agriculture here. The Wither Builder places soul sand and skulls from its slots in front of it, and a Wither wakes up. It needs Plastic, a Supreme Machine Frame and a Nether Star. Face it to the middle of the room."
+			]
+			dependencies: [
+				"0CDD2EA67AD65F05"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6178D6C657BA6FEB"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0BB11374D518A3E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "384411EFE21631B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3EE100B3DA4C1763"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "50BD1FB8F2B525BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:wither_builder"
+					}
+				}
+			]
+		}
+		{
+			id: "1534D798BA3637DF"
+			title: "Fill the Builder"
+			x: 17.944d
+			y: 9.862d
+			description: [
+				"Put soul sand and Wither Skeleton skulls in the builder and give it power. Each full set makes one Wither. Stand back before the last skull goes in."
+			]
+			dependencies: [
+				"5E89BD2025F682C2"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:soul_sand"
+			}
+			rewards: [
+				{
+					id: "0002A1D4003012D1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4932BCF05B3E2799"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+				}
+				{
+					id: "679438542A2C4A61"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3248470E999C7206"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6D1E127D9ECE6B34"
+			title: "Again"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"Kill two more Withers in your room. Smite on the sword, golden apples and milk in your bag. It gets easier every time, mostly because you get better."
+			]
+			dependencies: [
+				"1534D798BA3637DF"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "48DB815B0B34C8A6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "7DAF5A45AEBF14BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "7491D0F0636E07E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0215BF6C2CCA78AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "14A6FC486EEBD8BF"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 2L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither"}
+					}
+				}
+			]
+		}
+		{
+			id: "34857DDB8FC906EE"
+			title: "Quieter, Please"
+			x: 12.304d
+			y: 12.772d
+			description: [
+				"When a Wither dies, it is very loud. Put a Wither Muffler from Mob Grinding Utils within eight blocks of the fight and that sound stays away. Right-click it to hide the boss bar too."
+			]
+			dependencies: [
+				"6D1E127D9ECE6B34"
+			]
+			rewards: [
+				{
+					id: "543EF517104638E2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "694EBD758AD1CB8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 8
+				}
+				{
+					id: "3E570C487B656E7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7443A5CC3207B2AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:wither_muffler"
+					}
+				}
+			]
+		}
+		{
+			id: "017E7C7007BF010D"
+			title: "A Pile of Stars"
+			x: 9.028d
+			y: 12.527d
+			description: [
+				"Keep three Nether Stars. Wyvern Cores, crux blocks and the last chapters all want them. Press U on a star to see where they go."
+			]
+			dependencies: [
+				"34857DDB8FC906EE"
+			]
+			rewards: [
+				{
+					id: "0CE9D53E88238472"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "3AB482982F33228F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 9
+				}
+				{
+					id: "269946DF56E94A6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "21EA18875C534C10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "258FE4A3986C9560"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "66F904BA9DF6C7C4"
+			title: "Shine On"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"Make a beacon from a star, glass and obsidian. Put it on a 3 by 3 square of iron, gold, diamond, emerald or netherite blocks and pick an effect. Nothing may block the sky above it."
+			]
+			dependencies: [
+				"017E7C7007BF010D"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "181846B9828A1A35"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "35F8153D332B21C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 9
+				}
+				{
+					id: "05B758F5618A54D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "481D05159DEC43DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "26B03BCE28A195ED"
+					type: "advancement"
+					advancement: "minecraft:nether/create_beacon"
+				}
+			]
+		}
+		{
+			id: "27DCCB67521A3D0F"
+			title: "The Full Pyramid"
+			x: 5.056d
+			y: 8.238d
+			description: [
+				"Four layers under the beacon: 9 by 9, 7 by 7, 5 by 5 and 3 by 3. That is 164 blocks. Iron is the cheapest. You get the strongest effects and a second one."
+			]
+			dependencies: [
+				"66F904BA9DF6C7C4"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "6A39A1050286E5AF"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "40E82FCEDA90013E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 9
+				}
+				{
+					id: "049ACBF5AFDDEC71"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "79F99B797EC0C3DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3BDD13C1A29229C5"
+					type: "advancement"
+					advancement: "minecraft:nether/create_full_beacon"
+				}
+			]
+		}
+		{
+			id: "4E31F8B568CFEB55"
+			title: "Star by Apparatus"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Ars Nouveau meets Botania. The Enchanting Apparatus turns a Wither Skeleton skull, four Gaia Spirits and two soul sand into a Nether Star, paid with source. Press R on the star to see what goes in the middle and what goes on the pedestals around it."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau: Enchanting Apparatus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/ars-apparatus.md\"}}"
+			]
+			dependencies: [
+				"017E7C7007BF010D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "ars_nouveau:enchanting_apparatus"
+			}
+			rewards: [
+				{
+					id: "58B600546B00BC49"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "249E1B88CC9CE16F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 2
+				}
+				{
+					id: "3ABE42642CDB232A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6EEF00F92F70F153"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3DD6216FB4B89D2E"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "13AF362BAC6F6ED0"
+			title: "Star by Explosion"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Draconic Evolution meets the Wither. Drop a skull, a soul sand and a Pinch of Chaos Salt on the ground, light TNT next to them and stand back. A star, with no Wither at all."
+			]
+			dependencies: [
+				"4E31F8B568CFEB55"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "kubejs:chaos_salt"
+			}
+			rewards: [
+				{
+					id: "4BFE9BD06510C990"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1A6543816283700C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2
+				}
+				{
+					id: "5FCFAE2EAB56A514"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7873DDFA59294A49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "222DFCCB347D2BD7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "76B09545ADA153CF"
+			title: "Star From the Shop"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"The shop sells Nether Stars for gold coins. Slow to save up for, but nothing explodes."
+				"{\"text\": \"Take me to the shop\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2FD557822B10DFB5\"}}"
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
+			]
+			dependencies: [
+				"4E31F8B568CFEB55"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "kubejs:gold_coin"
+			}
+			rewards: [
+				{
+					id: "21F4F8A2DA9724E2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "55451C6C529AE3B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "0D08BA48A346D16C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B5E0EEEE6199441"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "347CBB8DBCE1AAD3"
+			title: "Healing Potions"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"An awkward potion and a glistering melon slice. Healing works at once, not slowly. Keep a few in your hotbar during a fight."
+			]
+			dependencies: [
+				"1986A811EAC4E1C0"
+			]
+			rewards: [
+				{
+					id: "17EC69BCFC043718"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1E5FD92451EECF59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glistering_melon_slice"
+					}
+					count: 2
+				}
+				{
+					id: "4D40210BA736F607"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "21E765B5C103973C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:healing"}
+					}
+				}
+			]
+		}
+		{
+			id: "6BEF1FB21F967CD9"
+			title: "Smite"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"The Wither is undead, so Smite on your sword hurts it more than Sharpness. Put the book on the sword at an anvil."
+			]
+			dependencies: [
+				"1986A811EAC4E1C0"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:enchanted_book"
+			}
+			rewards: [
+				{
+					id: "320BD5E5CFB96DF5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3B1AD4831EB6F108"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "6CFFA17440CA4795"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1226C6458A957EC3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6C587098A702B4D7"
+			title: "A Window"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Witherproof Glass is just as strong as the blocks. Put some in one wall and watch the fight from safety."
+			]
+			dependencies: [
+				"0CDD2EA67AD65F05"
+			]
+			rewards: [
+				{
+					id: "639ACEC3F03B94F2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "000B9A0F2B55B238"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "6604B03F244A3D4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6E7969EBB8660A4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:witherproof_glass"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3B369E8FF75F3BDE"
+			title: "Wither Essence"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Grow a few Wither Skeleton Essence. Press U on it to see what it turns into: skulls, coal and bones."
+			]
+			dependencies: [
+				"1C2208526F035C91"
+			]
+			rewards: [
+				{
+					id: "4BE0B896A13899B8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5CE1FD8951450B53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "0BD81CD690BA9A21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4F13283FF3324F94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:wither_skeleton_essence"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3DFE10DD15C91DBE"
+			title: "It Fills Itself"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Run a pipe or a hopper from a chest of soul sand and skulls into the builder. If nothing goes in, open the builder and check its side settings. After that you only come down to fight."
+				""
+				"{\"text\": \"Helper page: Level 1: Hoppers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/hoppers.md\"}}"
+			]
+			dependencies: [
+				"1534D798BA3637DF"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:hopper"
+			}
+			rewards: [
+				{
+					id: "343478FBBE4872DA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0A04F9ACD38CEF83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "39250CC9113BBB2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4E383549CE9CAEF2"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "78F933CF8EACF2C1"
+			title: "Catch the Star"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Mob Grinding Utils serves the farm. An Absorption Hopper picks up items around it and pushes them into a chest. The star cannot get lost under the rubble."
+				""
+				"{\"text\": \"Helper page: The Job: Mob Drops\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/mobs.md\"}}"
+			]
+			dependencies: [
+				"6D1E127D9ECE6B34"
+			]
+			rewards: [
+				{
+					id: "63D5086246772780"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "701F6FCAB6839AC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "3B3C613D1307C5C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3A91A30082C1299B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:absorption_hopper"
+					}
+				}
+			]
+		}
+		{
+			id: "3EFE802703E8AD82"
+			title: "Halfway Armor"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"When the Wither drops to half health it gets a shield, and arrows bounce off. Shoot it first, then finish it with the sword."
+			]
+			dependencies: [
+				"6D1E127D9ECE6B34"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:netherite_sword"
+			}
+			rewards: [
+				{
+					id: "761F7C4EDE792990"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3F14352A25070636"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spectral_arrow"
+					}
+					count: 16
+				}
+				{
+					id: "67444C51FFCFFCD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "699772353CEB1648"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1E38A380A8C83D2B"
+			title: "Wither Aconite"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Mythic Botany meets Botania. This flower eats Nether Stars and turns them into a lot of mana. One star is 1,200,000 mana. Plant it near a spreader and throw a star next to it. It needs a Rune of Pride."
+			]
+			dependencies: [
+				"66F904BA9DF6C7C4"
+			]
+			rewards: [
+				{
+					id: "2B357DE4E912A5A6"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "45C97DD479270D53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "0FD4AC243D9597EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "178C7C700C26914D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F1B580618264A33"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:wither_aconite"
+					}
+				}
+			]
+		}
+		{
+			id: "0890A69F07888E33"
+			title: "Faster Digging"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Pick Haste as the beacon effect near your mine. You dig faster in its range. Speed is the other good choice for builders."
+			]
+			dependencies: [
+				"66F904BA9DF6C7C4"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:golden_pickaxe"
+			}
+			rewards: [
+				{
+					id: "0B48713BE40A113F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "67CA4A7CF2067DAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_pickaxe"
+					}
+				}
+				{
+					id: "3D4B8645978F5CC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6FBE43055B430B55"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "75B8CE6D16BB3A0B"
+			title: "A Second Effect"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"With the full pyramid you can choose a second effect: Regeneration, or the first one stronger. Click the beacon, pick both, put in an iron ingot."
+			]
+			dependencies: [
+				"27DCCB67521A3D0F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:beacon"
+			}
+			rewards: [
+				{
+					id: "500FD98F77BB6D1B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "13B4A5CF6C188292"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "353235DB0CEB58F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7BC15C7AE7557EAD"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "50A67166C30B80AD"
+			title: "Where Stars Go"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Stars make Wyvern Cores in Draconic Evolution, Crystal Matrix in Avaritia and crux blocks in Mystical Agradditions. Press U on a star before you spend it."
+			]
+			dependencies: [
+				"27DCCB67521A3D0F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:nether_star"
+			}
+			rewards: [
+				{
+					id: "287F025E5863F195"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "721EDB62077FB5C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "629DECF34F3C3E41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "21E715EAB2F525FC"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "The Wither, Again and Again"
+}

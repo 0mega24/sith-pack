@@ -1,0 +1,1365 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "kappa_5"
+	group: "0C2375C64A51DA11"
+	icon: {
+		Count: 1b
+		id: "wirelesschargers:basic_wireless_player_charger"
+	}
+	id: "1FEB2026FC7D27E4"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/kappa_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "07FAA0E7318DEEA7"
+			linked_quest: "0B09F5F6ECF095C2"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "20DAEC13487238A1"
+			linked_quest: "3BFD73BF35D693E0"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "0987B42574E46B22"
+			title: "Power Cube"
+			x: 8.8d
+			y: 4.0d
+			description: [
+				"Mekanism's Energy Cube stores power. Open it: the side tab sets which faces take power in and which push it out. Infused Alloy: see Mu."
+				""
+				"{\"text\": \"Helper page: Mekanism: The Colored Sides\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/sides.md\"}}"
+			]
+			rewards: [
+				{
+					id: "18C41ADE249ECE4F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6CFCA589EF7BF647"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+					count: 2
+				}
+				{
+					id: "2BD8F2DA72AF3704"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0BBAC8475EDE0203"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_energy_cube"
+					}
+				}
+			]
+		}
+		{
+			id: "17036ECE5906B76C"
+			title: "A Cube from a Cell"
+			x: 8.2d
+			y: 5.98d
+			description: [
+				"Powah and Mekanism meet: in a GregTech assembler a Powah energy cell becomes the Energy Cube of its tier. Press R on the cube."
+			]
+			dependencies: [
+				"0987B42574E46B22"
+			]
+			rewards: [
+				{
+					id: "05504BC016460E36"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1D3748C46BA5770B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
+					count: 4
+				}
+				{
+					id: "2CC0E22BFC2DFD99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "40D8E70B825741E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:advanced_energy_cube"
+					}
+				}
+			]
+		}
+		{
+			id: "2D2A859477952A45"
+			title: "Wireless Charger"
+			x: 8.8d
+			y: 7.96d
+			description: [
+				"Flux Networks and Powah meet: glowstone, a capacitor and a Flux Core make it. Give it power, and your tools charge while you stand near it."
+				""
+				"{\"text\": \"Helper page: Chargers, tesseracts and pylons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/small-power.md\"}}"
+			]
+			dependencies: [
+				"17036ECE5906B76C"
+			]
+			rewards: [
+				{
+					id: "660A0FB34124D7EF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6CA38BBE72777B60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone"
+					}
+					count: 4
+				}
+				{
+					id: "053855CAD5D07984"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "674BBC14D61F81DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "wirelesschargers:basic_wireless_player_charger"
+					}
+				}
+			]
+		}
+		{
+			id: "729BEBAD7CE57031"
+			title: "Charge the Room"
+			x: 8.8d
+			y: 11.92d
+			description: [
+				"The block charger sends power to machines around it. Put it in the middle of a workshop, and fewer cables."
+				""
+				"{\"text\": \"Helper page: Chargers, tesseracts and pylons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/small-power.md\"}}"
+			]
+			dependencies: [
+				"2D2A859477952A45"
+			]
+			rewards: [
+				{
+					id: "1E72D3EE60CCC931"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6876427AF6188736"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone"
+					}
+					count: 4
+				}
+				{
+					id: "22CA0D9046646394"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "266FE12835F62992"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "wirelesschargers:basic_wireless_block_charger"
+					}
+				}
+			]
+		}
+		{
+			id: "247618FC7709C701"
+			title: "The Matrix Frame"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"The Induction Matrix is a hollow box of Induction Casing, at least 3 by 3 by 3. Build the edges and corners first, then the walls. Leave the inside empty for now."
+			]
+			dependencies: [
+				"729BEBAD7CE57031"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:induction_casing"
+			}
+			rewards: [
+				{
+					id: "3227CCD9953DC57A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "48F2B6D9BCA01118"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_casing"
+					}
+					count: 16
+				}
+				{
+					id: "70F040ABC35DCD04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "560EECCCAFD1F99F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "58922F97CDD43342"
+			title: "Cells Inside"
+			x: 3.8d
+			y: 13.9d
+			description: [
+				"Induction Cells hold the power. Place them inside the box. Powah and Mekanism meet: an assembler makes one from an Energy Cube and a Blazing crystal."
+			]
+			dependencies: [
+				"247618FC7709C701"
+			]
+			rewards: [
+				{
+					id: "5FB37538D2465016"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "73873777D7B6BACD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_blazing"
+					}
+					count: 2
+				}
+				{
+					id: "543814B30CAA7D94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "26BEB76AEBDCC363"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_induction_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "0ED772A4F05E236C"
+			title: "Providers Inside"
+			x: 3.8d
+			y: 9.94d
+			description: [
+				"Providers set how fast power goes in and out. Place them inside too. Flux dust helps make them in the assembler. Circuits: see Mu."
+			]
+			dependencies: [
+				"58922F97CDD43342"
+			]
+			rewards: [
+				{
+					id: "46AFDC7CB9C92B81"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "769C17CD25B5AB19"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_dust"
+					}
+					count: 4
+				}
+				{
+					id: "5F7FD808D63A3DE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1C5A5BF737F0783F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_induction_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "782A3443F10B4D3D"
+			title: "Ports in the Wall"
+			x: 4.4d
+			y: 7.96d
+			description: [
+				"Swap a wall block for an Induction Port. Crouch and right-click it with the Configurator to switch it between input and output. Use one of each."
+			]
+			dependencies: [
+				"0ED772A4F05E236C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:induction_port"
+			}
+			rewards: [
+				{
+					id: "06CF272A2B748D1C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0D84927FE2805F7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_port"
+					}
+				}
+				{
+					id: "501017D5664FD8AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "49B704A4D2C93E0F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "22AE98232DA9BC65"
+			title: "Battery Included"
+			x: 4.4d
+			y: 4.0d
+			description: [
+				"Close the last wall and the matrix forms. Cells hold the power and providers move it. You need both, or you own a very expensive box. The port wants an Elite Circuit, see Mu."
+			]
+			dependencies: [
+				"782A3443F10B4D3D"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "19CBF679DFD45A73"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "134F5F86E53DBD31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_casing"
+					}
+					count: 16
+				}
+				{
+					id: "0A6B667381AC860D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "02657955F7E1C3F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "00B12C9A0A7B2040"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_casing"
+					}
+					count: 8L
+				}
+				{
+					id: "09FC6E20E3E6DA6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_port"
+					}
+					count: 2L
+				}
+				{
+					id: "76E7E739E3D87E5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_induction_cell"
+					}
+				}
+				{
+					id: "5E6BDCB9BDD8A5D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_induction_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "15F9B51D78597E43"
+			title: "Energy Tablet"
+			x: 10.4d
+			y: 5.98d
+			description: [
+				"A Mekanism battery item. Many Mekanism recipes want a full one, so charge it in a cube first."
+			]
+			dependencies: [
+				"0987B42574E46B22"
+			]
+			rewards: [
+				{
+					id: "73B3EA089624BF5B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "12C2E0E4DBD8C0A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "00FCE707384FE844"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4F1AA80F4D02038C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+				}
+			]
+		}
+		{
+			id: "181159FC09EFFED1"
+			title: "Set the Sides"
+			x: 6.6d
+			y: 4.0d
+			description: [
+				"Open the cube and set one face to take power in and one to push it out. A cube that only takes in never gives back."
+				""
+				"{\"text\": \"Helper page: Mekanism: The Colored Sides\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/sides.md\"}}"
+			]
+			dependencies: [
+				"0987B42574E46B22"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:basic_energy_cube"
+			}
+			rewards: [
+				{
+					id: "73C099E1625120E8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3FF75FC496D65A45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:configurator"
+					}
+				}
+				{
+					id: "7F8C79731100656A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6C93426908372B54"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5B1FDD9D6E935104"
+			title: "Cyclic Battery"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"A simple block battery from Cyclic. Good between a small generator and a small machine."
+				""
+				"{\"text\": \"Helper page: Cyclic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cyclic.md\"}}"
+			]
+			dependencies: [
+				"0987B42574E46B22"
+			]
+			rewards: [
+				{
+					id: "7508BD7D53287252"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "130EC31C01B5BC60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 2
+				}
+				{
+					id: "476A0992ED4B9AC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "575411F408281EA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:battery"
+					}
+				}
+			]
+		}
+		{
+			id: "6FB9E7ACC9AB5ADE"
+			title: "Elite Cube"
+			x: 6.0d
+			y: 5.98d
+			description: [
+				"Two tiers up. The Powah cell in the recipe saves you a lot of alloy."
+			]
+			dependencies: [
+				"17036ECE5906B76C"
+			]
+			rewards: [
+				{
+					id: "2D280AA49D6C89AE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1019232E5C803DDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_reinforced"
+					}
+					count: 4
+				}
+				{
+					id: "146253C8F91BD2DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "423D55A97E058052"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "21F6260A232027E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:elite_energy_cube"
+					}
+				}
+			]
+		}
+		{
+			id: "1708C4ABA36DDA8B"
+			title: "Powah Battery"
+			x: 6.6d
+			y: 7.96d
+			description: [
+				"A battery you carry in your bag. Put it in a Powah Energy Discharger to pour the power back into a machine."
+			]
+			dependencies: [
+				"17036ECE5906B76C"
+			]
+			rewards: [
+				{
+					id: "100A79FE7019755F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "50DE7AC4F6C1D2FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_basic_tiny"
+					}
+					count: 2
+				}
+				{
+					id: "5FBD7DF82BF1A6DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "67198D337CE39BC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:battery_starter"
+					}
+				}
+			]
+		}
+		{
+			id: "358F73439D0DAE94"
+			title: "Energy Discharger"
+			x: 11.0d
+			y: 7.96d
+			description: [
+				"It empties batteries and tools put inside it into the cables next to it."
+			]
+			dependencies: [
+				"17036ECE5906B76C"
+			]
+			rewards: [
+				{
+					id: "0A1AEB31E9C31B09"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "523C6A4C82869D91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+				{
+					id: "6A98E148835AC3C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "71F0218AEA0373AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_discharger_starter"
+					}
+				}
+			]
+		}
+		{
+			id: "6F4CB584FD744440"
+			title: "Tablet Inside"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"Mekanism and Powah meet: in the assembler an Energy Tablet goes inside each better Powah battery."
+			]
+			dependencies: [
+				"1708C4ABA36DDA8B"
+			]
+			rewards: [
+				{
+					id: "785B0A89D8F63744"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "41773E5061383414"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+				}
+				{
+					id: "24D0D587A3A99C00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3363D7875D8A3975"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:battery_hardened"
+					}
+				}
+			]
+		}
+		{
+			id: "4841E7AB233B7893"
+			title: "Tongue Guard"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"A Powah battery wrapped in GregTech rubber, so you can test the charge the old way. Please do not."
+			]
+			dependencies: [
+				"6F4CB584FD744440"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "1F94908A69A17470"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "630C96F3DD9C9CF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:slime_ball"
+					}
+					count: 4
+				}
+				{
+					id: "2DC85E8EC27BBAD6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "134B071F68CD378B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:tongue_guard"
+					}
+				}
+			]
+		}
+		{
+			id: "08ABE40F6AF6EBAA"
+			title: "Potato Battery"
+			x: 13.1d
+			y: 4.0d
+			description: [
+				"A compressed potato, copper and iron nuggets in an LV assembler make a real Powah battery. Your science teacher was right."
+			]
+			dependencies: [
+				"5B1FDD9D6E935104"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "10A1F9F363F81507"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5C7BEF849E1B28EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potato"
+					}
+					count: 8
+				}
+				{
+					id: "530AB0DC28B29A9F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2DAE461446E02077"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:battery_basic"
+					}
+				}
+			]
+		}
+		{
+			id: "32FE67ABCEC9AA5E"
+			title: "Advanced Charger"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"It reaches farther and charges faster. Press R on it."
+			]
+			dependencies: [
+				"2D2A859477952A45"
+			]
+			rewards: [
+				{
+					id: "15B08DB1169728A3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "69DD863B496C1752"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone"
+					}
+					count: 8
+				}
+				{
+					id: "5FEACA50A9894124"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3FBE65E501153B04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2A3E665264CA218B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "wirelesschargers:advanced_wireless_player_charger"
+					}
+				}
+			]
+		}
+		{
+			id: "20F7E895921475C5"
+			title: "Jetpack Coils"
+			x: 10.4d
+			y: 9.94d
+			description: [
+				"Iron Jetpacks and Powah meet: an assembler makes better jetpack coils from Powah capacitors and red alloy. Charge the jetpack at the wireless charger."
+				""
+				"{\"text\": \"Helper page: Ways to fly\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flying.md\"}}"
+			]
+			dependencies: [
+				"2D2A859477952A45"
+			]
+			rewards: [
+				{
+					id: "24EC81DAB782484E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5125FC7FA445763D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:red_alloy_plate"
+					}
+					count: 4
+				}
+				{
+					id: "2117F71DF39AED8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "719FA43B62A4F14D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironjetpacks:advanced_coil"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "24223F4E5A0EC95E"
+			title: "A Window In"
+			x: 10.4d
+			y: 13.9d
+			description: [
+				"You may swap casing on the flat walls (not on edges) for Structural Glass. Then you see the power rise inside."
+			]
+			dependencies: [
+				"247618FC7709C701"
+			]
+			rewards: [
+				{
+					id: "2B26AC710AC257E0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "34B43EA31AB5108D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_casing"
+					}
+					count: 4
+				}
+				{
+					id: "32F90BC5D27297A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "00DA2DE33011100E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:structural_glass"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1259F4E0783C3370"
+			title: "Power Elsewhere"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"The Quantum Entangloporter sends power to another Entangloporter on the same frequency, even in another world. Refined obsidian and its circuit: see Mu."
+			]
+			dependencies: [
+				"782A3443F10B4D3D"
+			]
+			rewards: [
+				{
+					id: "74790D7E19452506"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "25EFAA73798C3BCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+					count: 2
+				}
+				{
+					id: "60E4ADF04F8206A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "657695B916013D9F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7914BA22B35E1EB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:quantum_entangloporter"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "427C53C0DCAA5FDC"
+			title: "Bigger Cells"
+			x: 2.2d
+			y: 4.0d
+			description: [
+				"Advanced Induction Cells hold much more. Swap them into the matrix; it re-forms by itself."
+			]
+			dependencies: [
+				"22AE98232DA9BC65"
+			]
+			rewards: [
+				{
+					id: "16AC4F199490163D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5C80DF93518F3095"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_niotic"
+					}
+					count: 2
+				}
+				{
+					id: "17543723BDBF1502"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "38BE00E6898D4C24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0DD778336EF0A88B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:advanced_induction_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "79ADABE229723C49"
+			title: "Energy Converter"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"GregTech machines run on EU, not FE. The Energy Converter turns one into the other. Hit it with a Soft Mallet to switch the direction."
+				""
+				"{\"text\": \"Helper page: FE to EU\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper greg/converter.md\"}}"
+			]
+			dependencies: [
+				"729BEBAD7CE57031"
+			]
+			rewards: [
+				{
+					id: "579951376EE8CA05"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7F0B80893B60BD59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tin_single_cable"
+					}
+					count: 8
+				}
+				{
+					id: "23ECF0DB9D350EB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2E2A06A8EBE74E2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_1a_energy_converter"
+					}
+				}
+			]
+		}
+		{
+			id: "5733DE3B2BA8B48F"
+			title: "MV Converter"
+			x: 13.1d
+			y: 13.9d
+			description: [
+				"An LV converter gives LV, and a machine that gets more than its tier explodes. For MV machines use the MV converter."
+				""
+				"{\"text\": \"Helper page: FE to EU\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper greg/converter.md\"}}"
+			]
+			dependencies: [
+				"79ADABE229723C49"
+			]
+			rewards: [
+				{
+					id: "42CDA08457CC0FA5"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "299E35CB29C9B2DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:copper_single_cable"
+					}
+					count: 8
+				}
+				{
+					id: "07C6D443B4ADACF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "20CB446D02FBB638"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5EFEADADC9F46B4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_1a_energy_converter"
+					}
+				}
+			]
+		}
+		{
+			id: "2E8EEEC9DE8D036E"
+			title: "GregTech Battery"
+			x: 15.6d
+			y: 13.9d
+			description: [
+				"GregTech tools and the battery buffer take GregTech batteries, not FE ones. A canner fills an empty battery hull with sodium dust. Charge it in a buffer."
+			]
+			dependencies: [
+				"5733DE3B2BA8B48F"
+			]
+			rewards: [
+				{
+					id: "6A76864D81FB5564"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2F7D0E63697AA2F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:battery_alloy_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "19B91A56A8D12DF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4A70E3ED339487F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_sodium_battery"
+					}
+				}
+			]
+		}
+	]
+	title: "Carry the Charge"
+}

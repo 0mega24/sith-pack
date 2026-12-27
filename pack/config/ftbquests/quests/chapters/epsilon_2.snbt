@@ -5,113 +5,310 @@
 	group: "6F128787035F7F80"
 	icon: {
 		Count: 1b
-		id: "appliedtacz:gun_smith_table"
+		id: "more_bows_and_arrows:diamond_bow"
 	}
 	id: "2F38DD7DD47E24D6"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/epsilon_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "29F490417D4BF397"
+			linked_quest: "2EA6CF9E6C872B39"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "6A8BDDA3DD41D1A5"
+			linked_quest: "728E91A06EF73929"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "222C58BB037AAE3C"
-			title: "Gun Blueprints"
-			x: 6.675d
-			y: 4.3d
+			id: "73ABCA8684D2880F"
+			title: "More Bows"
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"Once you have an ME network, this terminal encodes gun, ammo and attachment recipes into patterns."
+				"More Bows and Arrows adds bows of wood, metal and gems. Press R on a bow for its recipe, or U on a material to see which bow it makes."
+				""
+				"{\"text\": \"Helper page: Bows, arrows and metal armor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/bows-armor.md\"}}"
 			]
 			rewards: [
 				{
-					id: "279283357A95F407"
+					id: "4F52895C136608CF"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 2
 				}
 				{
-					id: "16E4CA0899FB94DA"
+					id: "2BD60CAACE8573C7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ae2:blank_pattern"
+						id: "minecraft:string"
 					}
-					count: 16
+					count: 4
 				}
 				{
-					id: "07A69E372328DBB6"
+					id: "7B4D2F22A1624799"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
-				}
-				{
-					id: "4CCEA16F3F777C92"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "492663629BDF7ABF"
+					id: "2910CD4EA43E0632"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "appliedtacz:tacz_pattern_encoding_terminal"
+						id: "more_bows_and_arrows:iron_bow"
 					}
 				}
 			]
 		}
 		{
-			id: "20FE048627E5EF9F"
-			title: "Networked Gunsmith"
-			x: 10.5d
-			y: 4.3d
+			id: "01156E7FEFFE3F01"
+			title: "Arrows to Match"
+			x: 4.578d
+			y: 11.3d
 			description: [
-				"The ME Gun Smith Table takes materials from your network. Chest rummaging is cancelled."
+				"The mod has its own arrows too. Iron arrows are a good start: press R on them for the recipe."
 			]
 			dependencies: [
-				"222C58BB037AAE3C"
+				"73ABCA8684D2880F"
 			]
 			rewards: [
 				{
-					id: "3B83E73718EC4A30"
+					id: "492BF34445FE175D"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 1
 				}
 				{
-					id: "1472878333FABDC9"
+					id: "0FB26D48A15CE91B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ae2:fluix_crystal"
+						id: "minecraft:feather"
 					}
 					count: 8
 				}
 				{
-					id: "78C8A056E693237B"
+					id: "7E12A4B2CA8A0D83"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0536005D57D3BDB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:iron_arrow"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "7B21EAD742F1DEB1"
+			title: "Osmium Sword"
+			x: 6.556d
+			y: 9.15d
+			description: [
+				"Mekanism Tools makes swords, tools and armor from Mekanism metals. Mekanism's osmium ore is in stone: smelt it, then press R on the sword."
+			]
+			dependencies: [
+				"01156E7FEFFE3F01"
+			]
+			rewards: [
+				{
+					id: "20116FEF090A8E30"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 				{
-					id: "7D3E41386EF28D4A"
+					id: "52A86351AD78016B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_osmium"
+					}
+					count: 4
+				}
+				{
+					id: "5DA632D8B8335295"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "60115DB2D2C0B2FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:osmium_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "19D19AF1100455DE"
+			title: "Steel Chestplate"
+			x: 8.533d
+			y: 11.3d
+			description: [
+				"Steel comes from a blast with TNT (see Delta), from GregTech or from Mekanism: press R on a steel ingot. Then the chestplate, like any other chestplate."
+			]
+			dependencies: [
+				"7B21EAD742F1DEB1"
+			]
+			rewards: [
+				{
+					id: "11F7BB0D2599DAB6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "334DAA0A2C67B3DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "111ABE8B48035F55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "78F8D47E32E844CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:steel_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "71816C56FCC899C7"
+			title: "Smithing Table"
+			x: 10.511d
+			y: 9.15d
+			description: [
+				"Two iron ingots over four planks. Here you upgrade gear, and it keeps its enchantments."
+			]
+			dependencies: [
+				"19D19AF1100455DE"
+			]
+			rewards: [
+				{
+					id: "04E0F5C0C6BB4D3E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7730396727A609DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "0809FB2A7172594B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "709BCD958C8C3610"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:smithing_table"
+					}
+				}
+			]
+		}
+		{
+			id: "7250EEE72D3AB6DF"
+			title: "The Template"
+			x: 12.489d
+			y: 11.3d
+			description: [
+				"Netherite upgrade templates lie in chests in bastions, the big black castles in the Nether. Without one, no netherite gear."
+			]
+			dependencies: [
+				"71816C56FCC899C7"
+			]
+			rewards: [
+				{
+					id: "41028934E98CD0CA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "742127E5576E58E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "3B68B77EF4BB1A2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "784D528C2E5A1C9E"
 					type: "item"
 					item: {
 						Count: 1b
@@ -122,41 +319,217 @@
 			]
 			tasks: [
 				{
-					id: "120FF2A37F442A2C"
+					id: "31E24F5BB1287EBE"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "appliedtacz:gun_smith_table"
+						id: "minecraft:netherite_upgrade_smithing_template"
 					}
 				}
 			]
 		}
 		{
-			id: "78DD2E37D649C513"
-			title: "Cable-Free Ammo"
-			x: 14.325d
-			y: 4.3d
+			id: "0DD294EA3019F355"
+			title: "Copy It First"
+			x: 14.467d
+			y: 9.15d
 			description: [
-				"The Wireless Ammo Box feeds your gun straight from the ME network. Start with a diamond ammo box."
+				"Seven diamonds, one netherrack and the template make two templates. Copy it before you use your only one. Everybody forgets this once."
 			]
 			dependencies: [
-				"20FE048627E5EF9F"
+				"7250EEE72D3AB6DF"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
-					id: "316B3AF17B95241D"
+					id: "39B7921E4A1FC3AF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "634F4F3B30F5F6CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "385DDA689A774FB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "766BC93D1D5F1F23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "356F7CB3A0B75C0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "436DF77FE6FBA103"
+			title: "Netherite Sword"
+			x: 16.444d
+			y: 11.3d
+			description: [
+				"In the smithing table: the template, a diamond sword and a netherite ingot. The sword keeps its enchantments and its name."
+			]
+			dependencies: [
+				"0DD294EA3019F355"
+			]
+			rewards: [
+				{
+					id: "3673F3A5C5C69D6E"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4D6E7C37C1792584"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "131DC78DC363302C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3E998174AEB70896"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "45A3B0381F4A98DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "6E9456FFE06C94BF"
+			title: "Netherite Chestplate"
+			x: 18.422d
+			y: 9.15d
+			description: [
+				"The same with a diamond chestplate. Netherite items do not burn in lava, and they float back up if you drop them in."
+			]
+			dependencies: [
+				"436DF77FE6FBA103"
+			]
+			rewards: [
+				{
+					id: "2F93DA7C2E4A3C0A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "24668BDA4A32E100"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "0E7A06F535EC9FD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "12B7CC806B7D3E5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "43F40EE64F4B0C82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "32E31A6E25E9F45C"
+			title: "All Netherite"
+			x: 20.4d
+			y: 11.3d
+			description: [
+				"Helmet, chestplate, leggings and boots, all netherite. One template and one ingot for each piece."
+			]
+			dependencies: [
+				"6E9456FFE06C94BF"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:netherite_chestplate"
+			}
+			rewards: [
+				{
+					id: "53F4F39ADF5F3921"
 					type: "xp_levels"
 					xp_levels: 20
 				}
 				{
-					id: "7CD33C54E51C41F2"
-					type: "choice"
-					table_id: 5022767072614568282L
+					id: "358B260388EFE414"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_golden_apple"
+					}
 				}
 				{
-					id: "7A9678300DD80C1E"
+					id: "56F140CA62CBB293"
 					type: "item"
 					item: {
 						Count: 1b
@@ -165,7 +538,7 @@
 					count: 5
 				}
 				{
-					id: "644D3ED74CC68B55"
+					id: "228A3133020C59BB"
 					type: "item"
 					item: {
 						Count: 1b
@@ -176,42 +549,241 @@
 			]
 			tasks: [
 				{
-					id: "5A95AAF7F1AB3166"
+					id: "1849C4D79506A983"
+					type: "advancement"
+					advancement: "minecraft:nether/netherite_armor"
+				}
+			]
+		}
+		{
+			id: "736FEEB79FF87679"
+			title: "Which Bow"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"Each bow here shoots a little differently. Pick one below, press R on it, and build the one you can pay for."
+				""
+				"{\"text\": \"Helper page: Bows, arrows and metal armor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/bows-armor.md\"}}"
+			]
+			dependencies: [
+				"73ABCA8684D2880F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "more_bows_and_arrows:diamond_bow"
+			}
+			rewards: [
+				{
+					id: "17E1A2F86F6FF12B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3ABCCF996DAC6A3B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "applied_ammo_box:ammo_box"
+						id: "minecraft:string"
+					}
+					count: 8
+				}
+				{
+					id: "4E5D5521423E58C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6E5A0B835FB2B3CD"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2A4465628449C84D"
+			title: "Diamond Bow"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"Strong and tough. Press R for the recipe."
+				""
+				"{\"text\": \"Helper page: Bows, arrows and metal armor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/bows-armor.md\"}}"
+			]
+			dependencies: [
+				"736FEEB79FF87679"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "282CD945D322D490"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4CF20E4C3EA0DDC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "00AB932CA4A53016"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "23A290E131D2D04F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:diamond_bow"
 					}
 				}
 			]
 		}
 		{
-			id: "2B54793250FB91EE"
-			title: "Gun Factory"
-			x: 2.0d
-			y: 7.55d
+			id: "476424E62F7BFCB4"
+			title: "Emerald Bow"
+			x: 4.675d
+			y: 13.45d
 			description: [
-				"Give the Gun Assembler patterns and a channel. Your network can now craft guns on request."
+				"For people with too many emeralds after a raid. Press R for the recipe."
 			]
-			shape: "hexagon"
-			size: 1.35d
+			dependencies: [
+				"736FEEB79FF87679"
+			]
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
-					id: "7B8FC6CA10BFAB4C"
+					id: "24C6D706CF503661"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2FDEFC8741D34EE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "5FEF0EA5B7038F76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1C43841C185DC234"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:emerald_bow"
+					}
+				}
+			]
+		}
+		{
+			id: "7E08BB4CB89BB4B7"
+			title: "Obsidian Bow"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Heavy black stone, made into a bow. Press R for the recipe."
+			]
+			dependencies: [
+				"736FEEB79FF87679"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "29F880689CAE01CE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2E39AA9ECF8DF4F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "733CAF5D93C14F2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1DD727B449EC0A4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:obsidian_bow"
+					}
+				}
+			]
+		}
+		{
+			id: "79B1A424415FDEA0"
+			title: "Netherite Bow"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"The top of the list. On a smithing table: a template, the diamond bow and a netherite ingot."
+			]
+			dependencies: [
+				"736FEEB79FF87679"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "57C687C6FFB1D70A"
 					type: "xp_levels"
 					xp_levels: 8
 				}
 				{
-					id: "2370EE228232EAA3"
+					id: "10E12838A41B9EE0"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ae2:calculation_processor"
+						id: "more_bows_and_arrows:netherite_arrow"
 					}
-					count: 4
+					count: 8
 				}
 				{
-					id: "39EA59F6A55BF8C6"
+					id: "2FD03957069026E2"
 					type: "item"
 					item: {
 						Count: 1b
@@ -220,7 +792,7 @@
 					count: 8
 				}
 				{
-					id: "56FBC71B9AF1C5A3"
+					id: "4B045C1FC63EDC61"
 					type: "item"
 					item: {
 						Count: 1b
@@ -231,302 +803,662 @@
 			]
 			tasks: [
 				{
-					id: "0767A2CCAFB425A4"
+					id: "71725B23BEA9B796"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "appliedtacz:tacz_assembler_gun"
+						id: "more_bows_and_arrows:netherite_bow"
 					}
 				}
 			]
 		}
 		{
-			id: "6ED4BDB7233A323E"
-			title: "Bullet Printer"
-			x: 5.4d
-			y: 7.55d
+			id: "4BF9324EDD14AD3C"
+			title: "One Set per Metal"
+			x: 10.329d
+			y: 15.8d
 			description: [
-				"The Ammo Assembler autocrafts ammo. Keep copper and gunpowder stocked in the network."
+				"Mekanism Tools has a full set for each metal: sword, tools, paxel, armor and a shield. Pick the one your metal pile allows."
+				""
+				"{\"text\": \"Helper page: Bows, arrows and metal armor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/bows-armor.md\"}}"
 			]
 			dependencies: [
-				"2B54793250FB91EE"
+				"7B21EAD742F1DEB1"
 			]
+			hide_dependency_lines: true
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanismtools:osmium_paxel"
+			}
 			rewards: [
 				{
-					id: "1D140597F0241F5F"
+					id: "67A3C737FB7F8999"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 1
 				}
 				{
-					id: "2D1109EB596C642D"
+					id: "10E5488B1918CF5D"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:gunpowder"
+						id: "mekanism:ingot_osmium"
 					}
-					count: 32
+					count: 8
 				}
 				{
-					id: "0DC9273618C9CCCD"
+					id: "26EB873F36ED7CF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2872CE3675796BB5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7BF62D638BD086E3"
+			title: "Bronze Armor"
+			x: 17.357d
+			y: 15.8d
+			description: [
+				"Bronze is copper and tin. Press R on a bronze ingot to see where it comes from, then make the chestplate."
+			]
+			dependencies: [
+				"4BF9324EDD14AD3C"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "0D9A779D2E69E11E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "708860D31086B7D3"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "minecraft:copper_ingot"
 					}
-					count: 64
+					count: 8
 				}
 				{
-					id: "31F91097323176E7"
+					id: "74B1D005027766A7"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "7FF7C777D24E9EC3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "18FF5E7DB12C600E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "appliedtacz:tacz_assembler_ammo"
-					}
-				}
-			]
-		}
-		{
-			id: "1279FE306223A07B"
-			title: "Accessory Factory"
-			x: 8.8d
-			y: 7.55d
-			description: [
-				"The Attachment Assembler autocrafts sights and grips. Same idea, smaller parts."
-			]
-			dependencies: [
-				"6ED4BDB7233A323E"
-			]
-			rewards: [
-				{
-					id: "03CBA1736FDFA147"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "2DAD949B5E7B8B1D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2:calculation_processor"
-					}
-					count: 4
-				}
-				{
-					id: "53208E927DE5756F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "4FE1F80DB9A8275C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "732FC06BBAEEBCE9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "appliedtacz:tacz_assembler_attachment"
-					}
-				}
-			]
-		}
-		{
-			id: "228442D10A69F767"
-			title: "Bigger Gun Factory"
-			x: 12.2d
-			y: 7.55d
-			description: [
-				"Craft eight gun assemblers around a calculation processor. Subtlety has left the building."
-			]
-			shape: "gear"
-			size: 1.35d
-			optional: true
-			rewards: [
-				{
-					id: "4C9AF7FA6EF07B15"
-					type: "xp_levels"
-					xp_levels: 15
-				}
-				{
-					id: "4B66C8F07F2C413A"
-					type: "choice"
-					table_id: 5022767072614568282L
-				}
-				{
-					id: "46D5416A7B602B0F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 3
 				}
+			]
+			tasks: [
 				{
-					id: "539C4FD3D1C17DB8"
+					id: "46E83724D02C1814"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:bronze_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "4A7F4AFD7EFB589D"
+			title: "Lapis Armor"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Blue armor made of lapis. Cheap, if you have a lot of lapis and nothing to enchant."
+			]
+			dependencies: [
+				"4BF9324EDD14AD3C"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "65B6C0071B04C479"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1D96BDD4007C9FB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+				{
+					id: "1379549119F6DFDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "536B3EE1EA2D1E50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:lapis_lazuli_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "226698AEE28CE89F"
+			title: "Refined Obsidian"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"The toughest set here. Mekanism's Osmium Compressor makes the ingot, so one mod's machine feeds the other mod's armor. See Mu."
+				""
+				"{\"text\": \"Helper page: Mekanism tools, plastic and balloons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-tools.md\"}}"
+			]
+			dependencies: [
+				"4BF9324EDD14AD3C"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3B9BF6A8C0680622"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1DED595FFCE479EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 8
+				}
+				{
+					id: "36D1EAA9667EF8F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "17AEE5F0FB9D0E2C"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "24F2EB302367CE32"
+					id: "29AF84DC77FF82E9"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "appliedtacz:extended_tacz_assembler_gun"
+						id: "mekanismtools:refined_obsidian_chestplate"
 					}
 				}
 			]
 		}
 		{
-			id: "52F654581F8C6B8C"
-			title: "Bigger Bullet Printer"
-			x: 15.6d
-			y: 7.55d
+			id: "4B7F62B61E50E032"
+			title: "Refined Glowstone"
+			x: 13.775d
+			y: 13.45d
 			description: [
-				"Craft eight ammo assemblers around a calculation processor."
+				"Also made in the Osmium Compressor, from glowstone and osmium. See Mu."
 			]
 			dependencies: [
-				"228442D10A69F767"
+				"4BF9324EDD14AD3C"
 			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "346BF66A054612CE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "63F502519F2CE273"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 16
+				}
+				{
+					id: "29DFAD4BEFE6F837"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "39377524F6BA27C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6BD3BA18845F1965"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:refined_glowstone_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "468948C526EA46F0"
+			title: "Netherite Paxel"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Mekanism Tools meets netherite: a paxel takes the same smithing upgrade as a vanilla tool. Template, diamond paxel, netherite ingot. Press R to check."
+			]
+			dependencies: [
+				"4BF9324EDD14AD3C"
+			]
+			shape: "diamond"
+			size: 1.1d
 			optional: true
 			rewards: [
 				{
-					id: "29EDC6281CAFE6DF"
+					id: "520EB59E7538A131"
 					type: "xp_levels"
-					xp_levels: 12
+					xp_levels: 10
 				}
 				{
-					id: "2CBA6C5467E4F675"
+					id: "26BA5B535CBC6255"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+				}
+				{
+					id: "590E41C25BA68BC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3409A1874F53A5FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7FB613C311894CFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:netherite_paxel"
+					}
+				}
+			]
+		}
+		{
+			id: "55CFA1162B68C3E3"
+			title: "Steel Shield"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"A shield of steel works like the wooden one, but it breaks much later."
+			]
+			dependencies: [
+				"4BF9324EDD14AD3C"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "2601F9038412B833"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7E028B79B588E0C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 6
+				}
+				{
+					id: "14FD1AFA14D80DA9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5C83E8BCC0643263"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:steel_shield"
+					}
+				}
+			]
+		}
+		{
+			id: "51E57A590A433D19"
+			title: "Gem Arrows by Power"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Powah meets More Bows and Arrows: four arrows and one diamond, obsidian, amethyst shard or emerald in a powered Energizing Orb make sixteen gem arrows."
+				""
+				"{\"text\": \"Helper page: Bows, arrows and metal armor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/bows-armor.md\"}}"
+			]
+			dependencies: [
+				"01156E7FEFFE3F01"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "664EAF4F042EACC3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0F68BEA3463D2DE0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "0C01F450C5D7E265"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7C18C40D3EA3342C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:diamond_arrow"
+					}
+					count: 16L
+				}
+				{
+					id: "48305BFF21C44DDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:obsidian_arrow"
+					}
+					count: 16L
+				}
+				{
+					id: "1DDDF5F5AA680EEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:amethyst_arrow"
+					}
+					count: 16L
+				}
+				{
+					id: "05135585B9935C5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:emerald_arrow"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "349FE61C41F19F01"
+			title: "Potion Arrows"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Eight arrows around a lingering potion make eight arrows with that potion. A slowness arrow is a gift that keeps on giving."
+			]
+			dependencies: [
+				"01156E7FEFFE3F01"
+			]
+			rewards: [
+				{
+					id: "750C7E1667D834EF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "088E0B25B46546B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "712DB64E924574B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "549F9FCFB0C54577"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tipped_arrow"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6B36E255CCC72A47"
+			title: "TNT Arrow"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"It explodes where it lands. Not near your house, not near the farm, not near your brother."
+				""
+				"{\"text\": \"Helper page: Bows, arrows and metal armor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/bows-armor.md\"}}"
+			]
+			dependencies: [
+				"51E57A590A433D19"
+			]
+			rewards: [
+				{
+					id: "67F99884448BC04B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "07C469376B27EA70"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "minecraft:gunpowder"
 					}
-					count: 64
+					count: 8
 				}
 				{
-					id: "6843DB4F0E50D4B4"
+					id: "2C6BDF56821D8DFB"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 3
 				}
+			]
+			tasks: [
 				{
-					id: "1A28514F79E9B835"
+					id: "6325389AC79359F7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "more_bows_and_arrows:tnt_arrow"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "22F6792D76FA04DA"
+			title: "A Really Big Arrow"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"It is exactly as silly as it sounds. Press R to see what it costs."
+			]
+			dependencies: [
+				"6B36E255CCC72A47"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "784FF44642D576E4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5BDF817CEDA5507C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 16
+				}
+				{
+					id: "5A2DE86FDE64C576"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "687F131EBEA10C88"
+					id: "2B0D28D6762B91CB"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "appliedtacz:extended_tacz_assembler_ammo"
+						id: "more_bows_and_arrows:really_big_arrow"
 					}
 				}
 			]
 		}
 		{
-			id: "7DF944132E6FB860"
-			title: "Bigger Accessory Factory"
-			x: 19.0d
-			y: 7.55d
+			id: "1B91558DF15CFCD6"
+			title: "Make It Pretty"
+			x: 2.4d
+			y: 4.0d
 			description: [
-				"Craft eight attachment assemblers around a calculation processor."
+				"Armor trim templates lie in chests all over the world. In the smithing table: template, armor piece, and an ingot or gem for the color. It only changes the look."
 			]
 			dependencies: [
-				"52F654581F8C6B8C"
+				"71816C56FCC899C7"
 			]
-			optional: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1b
+				id: "minecraft:coast_armor_trim_smithing_template"
+			}
 			rewards: [
 				{
-					id: "545B08C3ADE68206"
+					id: "64F0AADDA1A98FFB"
 					type: "xp_levels"
-					xp_levels: 12
+					xp_levels: 3
 				}
 				{
-					id: "1D671E968F8260D7"
+					id: "57F8F29A05B17400"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:redstone_block"
+						id: "minecraft:copper_ingot"
 					}
 					count: 8
 				}
 				{
-					id: "0AC681572553ED7C"
+					id: "685805CAAF10CF7B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 3
-				}
-				{
-					id: "66E791FF7F4A074F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "176B9ABC531EA340"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "appliedtacz:extended_tacz_assembler_attachment"
-					}
+					id: "61A45DADC9980157"
+					type: "advancement"
+					advancement: "minecraft:adventure/trim_with_any_armor_pattern"
 				}
 			]
 		}
 	]
-	title: "The Gun Factory"
+	title: "Bows and Better Steel"
 }

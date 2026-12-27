@@ -1,0 +1,1480 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "pi_4"
+	group: "1254D4FEA1EE87CC"
+	icon: {
+		Count: 1b
+		id: "mysticalagriculture:awakening_altar"
+	}
+	id: "41D496685CAFBB0D"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/pi_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "0E65972069D2D7CF"
+			linked_quest: "665EE6E99C9EB33A"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "67EF9755C79E9318"
+			linked_quest: "0DF4388B8745132B"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "71F9035930569944"
+			linked_quest: "76D493C88ED33912"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "62DDCFB7051C2344"
+			title: "Soulstone"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Go to the Nether and mine the big dark brown veins of Soulstone. Soulium Ore hides inside them."
+			]
+			rewards: [
+				{
+					id: "60CED6DF661F39EA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "47B3E2E362CF3FBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "08A0D702B154DE2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3D57B99B32143BA4"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+				{
+					id: "0CFAB56F8C3E7663"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulstone_cobble"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "68F5BB3A0463602C"
+			title: "Soulium Dust"
+			x: 10.354d
+			y: 5.357d
+			description: [
+				"Mine Soulium Ore inside the soulstone veins. It drops Soulium Dust."
+			]
+			dependencies: [
+				"62DDCFB7051C2344"
+			]
+			rewards: [
+				{
+					id: "0FBCEC23E16FDF3C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "70D45FB82B6848FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulstone_cobble"
+					}
+					count: 16
+				}
+				{
+					id: "0FAF1F87034DA4D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3FCF6CA4C79F3F7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_dust"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "073BF1C37E1AF767"
+			title: "Soulium Ingot"
+			x: 13.375d
+			y: 5.454d
+			description: [
+				"Press R on the Soulium Ingot: dust and a Prosperity Ingot. It makes the dagger and the soul jars."
+			]
+			dependencies: [
+				"68F5BB3A0463602C"
+			]
+			rewards: [
+				{
+					id: "13891E0E805904BD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2B09EE3059F75E8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_dust"
+					}
+					count: 4
+				}
+				{
+					id: "2B566E42D20D0865"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "55344070239A3214"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "08A5312017BB23D4"
+			title: "Jar and Dagger"
+			x: 16.207d
+			y: 6.422d
+			description: [
+				"Keep an empty Soul Jar in your bag and kill mobs with the Soulium Dagger: their souls go into the jar. The mistake: any other weapon gives no souls."
+				""
+				"{\"text\": \"Helper page: Souls, awakening and Insanium\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-beyond.md\"}}"
+			]
+			dependencies: [
+				"073BF1C37E1AF767"
+			]
+			rewards: [
+				{
+					id: "1F8F9283AFBE0B32"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "601E2A845EF54120"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_jar"
+					}
+				}
+				{
+					id: "678B2E92FF1F3EEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "33508AE4E76D1A8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_dagger"
+					}
+				}
+				{
+					id: "7EACD14DA5F04AE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "31C8728A9EA25D5D"
+			title: "Blaze Seeds"
+			x: 18.064d
+			y: 8.658d
+			description: [
+				"Fill Soul Jars with blaze souls and put them on the altar with a seed base. A full jar holds ten blazes, and the recipe wants four full jars. Now blaze rods grow, and the crop never shoots back."
+			]
+			dependencies: [
+				"08A5312017BB23D4"
+			]
+			rewards: [
+				{
+					id: "2DB54C65DB01D24B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4365E79BA30F98AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_jar"
+					}
+				}
+				{
+					id: "245CCE17C7F9A610"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5460FF7521A81A76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6CFC6997B6926CE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:blaze_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "79F68A85D9EA92FE"
+			title: "Cognizant Dust"
+			x: 16.84d
+			y: 11.254d
+			description: [
+				"The Wither drops Cognizant Dust only if the last hit comes from an essence sword, such as the Supremium Sword, with the enchantment Mystical Enlightenment. Get it at an enchanting table. Without it: no dust, no second altar. Fight far from home."
+			]
+			dependencies: [
+				"31C8728A9EA25D5D"
+			]
+			rewards: [
+				{
+					id: "2D659BDB804BFE6A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "30567FE99E199F56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+					count: 2
+				}
+				{
+					id: "314B1A21C6C3FF05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0A42D45BA344ED9E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7D697CBFEE6A926F"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither"}
+					}
+				}
+				{
+					id: "547DC50D94BDAFDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:cognizant_dust"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4C76623A7BDCBCAA"
+			title: "Four Elements"
+			x: 14.132d
+			y: 12.489d
+			description: [
+				"First make the four seeds on the first altar, then grow Air, Earth, Water and Fire Essence. The Awakening Altar takes 10 of each for one block and 40 of each for armor, so start early."
+			]
+			dependencies: [
+				"79F68A85D9EA92FE"
+			]
+			rewards: [
+				{
+					id: "3EB1D665791402CD"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6483A831B94A026C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 8
+				}
+				{
+					id: "691832C0ACAAAC0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "5FDD99560872154F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "77971CFF1D76CA6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:air_essence"
+					}
+					count: 40L
+				}
+				{
+					id: "5D51C1AC642D1790"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:earth_essence"
+					}
+					count: 40L
+				}
+				{
+					id: "439531F86B7EB80C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:water_essence"
+					}
+					count: 40L
+				}
+				{
+					id: "009F1C5AA7EF5DF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:fire_essence"
+					}
+					count: 40L
+				}
+			]
+		}
+		{
+			id: "4745340404CA5CB7"
+			title: "The Awakening Altar"
+			x: 11.097d
+			y: 12.793d
+			description: [
+				"Craft it and place it in a flat, clear square, seven by seven, like the first altar. It works the same way: start it with the wand."
+				""
+				"{\"text\": \"Helper page: Souls, awakening and Insanium\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-beyond.md\"}}"
+			]
+			dependencies: [
+				"4C76623A7BDCBCAA"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:awakening_altar"
+			}
+			rewards: [
+				{
+					id: "7BA763A33D31462A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "617E6ABF1B62D3AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "7FC58C679A74B030"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0D1A756229E8ED3F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2EB19FF30ECDAE51"
+			title: "Pedestals and Vessels"
+			x: 8.15d
+			y: 12.281d
+			description: [
+				"Four Awakening Pedestals go three blocks away, north, south, east and west. Four Essence Vessels go on the diagonals, two over and two across."
+				""
+				"{\"text\": \"Helper page: Souls, awakening and Insanium\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-beyond.md\"}}"
+			]
+			dependencies: [
+				"4745340404CA5CB7"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:essence_vessel"
+			}
+			rewards: [
+				{
+					id: "7F07D6B5307B2F6B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "34EC218C6BC5D109"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "2B419C8A729ED1F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3A829531C81B2EEA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "60087577841C3D34"
+			title: "Wake the Altar"
+			x: 5.619d
+			y: 10.752d
+			description: [
+				"Items go on the four pedestals, one kind of element essence into each vessel, the main item on the altar. Then the wand. Press R on what you want to see which goes where."
+				""
+				"{\"text\": \"Helper page: Souls, awakening and Insanium\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-beyond.md\"}}"
+			]
+			dependencies: [
+				"2EB19FF30ECDAE51"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "2348D5DEB6B80A0D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5E5ECBAD5F24D4CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 8
+				}
+				{
+					id: "450BD8A4F262D247"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "70B99F31E7035EC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "30EF4ACA3D867982"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakening_altar"
+					}
+				}
+				{
+					id: "15EFED0926473665"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakening_pedestal"
+					}
+					count: 4L
+				}
+				{
+					id: "7560E60103055E0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:essence_vessel"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7C29F32438D879CC"
+			title: "Awakened Supremium"
+			x: 5.172d
+			y: 7.985d
+			description: [
+				"Awaken a Supremium Block with four Cognizant Dust and ten of each element, then craft it back into essence. This is the stuff of the best gear."
+				""
+				"{\"text\": \"Helper page: Souls, awakening and Insanium\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-beyond.md\"}}"
+			]
+			dependencies: [
+				"60087577841C3D34"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "471ABEFE0D8CD173"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "112C2FB0E593A7F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "2164C2B1166AD122"
+					type: "choice"
+					table_id: 6727322115739547778L
+				}
+				{
+					id: "49F3684186B590D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6C155656724D6EA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6D92012609BD7456"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_essence"
+					}
+					count: 9L
+				}
+			]
+		}
+		{
+			id: "18DDF8D21D63BB74"
+			title: "Soulium From Blood"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Blood Magic meets Mystical Agriculture: one Soulium Dust in a tier 3 Blood Altar becomes a Soulium Ingot for 5000 Life Essence. No Prosperity Ingot, half the dust."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"68F5BB3A0463602C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:altar"
+			}
+			rewards: [
+				{
+					id: "3B07B6B881733343"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "322C599F0993E99E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_dust"
+					}
+					count: 2
+				}
+				{
+					id: "71AADD81020D7A25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "08E669F46F523430"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "64A2376BA4C80A06"
+			title: "Prosperity Ingot"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"The crafting way needs Prosperity Ingots. Press R on one to see the recipe."
+			]
+			dependencies: [
+				"18DDF8D21D63BB74"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6857978D4E4AA437"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3F2E6C8F2E1E3410"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					count: 4
+				}
+				{
+					id: "5645BD9F8DB93845"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2B3CCB0457294192"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_ingot"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "752AD02BCFF120EE"
+			title: "Charged Prosperity"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Powah meets Mystical Agriculture: in the Energizing Orb, three shards and Energized Steel make two Prosperity Ingots. Cheaper than the grid."
+				""
+				"{\"text\": \"Helper page: Powah: Energizing Orb\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-orb.md\"}}"
+			]
+			dependencies: [
+				"18DDF8D21D63BB74"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6F5F77A83CB8AD77"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2DACD571C3429516"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					count: 6
+				}
+				{
+					id: "68DB21D6B0919AF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "561C4DA0DAD40178"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energizing_orb"
+					}
+				}
+			]
+		}
+		{
+			id: "780C3848EB4CF690"
+			title: "Zombie Seeds"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"A small mob seed to learn on. Fill the jars with zombie souls, then the altar. Rotten flesh without the moaning."
+			]
+			dependencies: [
+				"08A5312017BB23D4"
+			]
+			rewards: [
+				{
+					id: "78E31266327FB811"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "340E9E003459890D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_jar"
+					}
+				}
+				{
+					id: "3228F8729A27830C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3B96492D9B20160C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:zombie_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "4682914E6D78F75F"
+			title: "Creeper Seeds"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"Creeper essence makes gunpowder. The guns of TACZ and every firework want it."
+			]
+			dependencies: [
+				"780C3848EB4CF690"
+			]
+			rewards: [
+				{
+					id: "059EF5710299687D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "282E7E5C32408D77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "68D8096377E4A8E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "31339DCBC0E16E28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:creeper_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "74BF125B014B1998"
+			title: "A Full Jar"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Hover a Soul Jar to see whose souls are in it and how many. One jar holds one kind of mob only."
+			]
+			dependencies: [
+				"08A5312017BB23D4"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:soul_jar"
+			}
+			rewards: [
+				{
+					id: "36E1266ABCC642D4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "55AC55335020E40C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_jar"
+					}
+				}
+				{
+					id: "29C3E195B0CFFF3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "27D8F432CA18CFBE"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "33CC4D7F1E18AA25"
+			title: "Soul Extractor"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"It turns mob drops into souls and fills a jar, no fight needed. It burns coal. Feed it from a Mob Grinding Utils farm and the souls come by themselves."
+			]
+			dependencies: [
+				"08A5312017BB23D4"
+			]
+			rewards: [
+				{
+					id: "3F129562B2C3A1C4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3182C53156020688"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rotten_flesh"
+					}
+					count: 16
+				}
+				{
+					id: "74F4B6DCCE7FDE5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "54F48191D156FEDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7957BF14E2B2301E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soul_extractor"
+					}
+				}
+			]
+		}
+		{
+			id: "4E95679BE3A4811F"
+			title: "Cow Seeds"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Leather and beef from a field. The cows are relieved."
+			]
+			dependencies: [
+				"31C8728A9EA25D5D"
+			]
+			rewards: [
+				{
+					id: "0B014F167264A6B0"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4AE55B77235BDC5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 8
+				}
+				{
+					id: "047C91F257D48C25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "40978667690A194B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:cow_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "5A9448FD47F8CABC"
+			title: "Enderman Seeds"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Ender pearls from a field, for travel and for many recipes."
+			]
+			dependencies: [
+				"31C8728A9EA25D5D"
+			]
+			rewards: [
+				{
+					id: "6EFAADD79799C8E3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3DFFA75A93D933AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "1B4BE29A1D4347BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "32A22C084944A7D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "06D6AD104402D42F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:enderman_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "59F5001A8245CE3C"
+			title: "Wither Skeleton Seeds"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"Their essence makes Wither Skeleton Skulls. Three skulls build a Wither, and the Wither gives Cognizant Dust."
+			]
+			dependencies: [
+				"31C8728A9EA25D5D"
+			]
+			rewards: [
+				{
+					id: "4F851514FDDD50FC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0E67D831F52FD2E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "08647AD128507F1B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1FE417C2DEBBC1D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "15D4A0869CCA17FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:wither_skeleton_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "61903C95157D3C1C"
+			title: "Skulls From a Field"
+			x: 20.5d
+			y: 14.0d
+			description: [
+				"Craft three Wither Skeleton Skulls from essence. No more fortress hunts."
+			]
+			dependencies: [
+				"59F5001A8245CE3C"
+			]
+			rewards: [
+				{
+					id: "2108CA47DEF8FA08"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6A74E55DBFF84EAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "6F787EC25BFDB2AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "717D4F6DBCE1EB3C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "30D4A7E99296073D"
+			title: "Dark Bricks"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Soulstone also makes bricks, slabs and stairs. A dark stone that looks good in a Nether base."
+			]
+			dependencies: [
+				"62DDCFB7051C2344"
+			]
+			rewards: [
+				{
+					id: "11D93BEC13209906"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3E1013C047AF4681"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulstone_cobble"
+					}
+					count: 16
+				}
+				{
+					id: "4BC3147D5A0AD39D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "272690F14965E936"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulstone_bricks"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "72A7F3606FC2FB4A"
+			title: "Dear Seed"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"A letter of the pack, made of paper, essence, wheat seeds, Soulium Dust and a poppy. Press R on it. Some seeds had a hard life."
+			]
+			dependencies: [
+				"073BF1C37E1AF767"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "25974B2C93FB37F6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6EEE8F8D0E096271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 4
+				}
+				{
+					id: "5B6B33DA1BC09410"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7A20BAA984CA88C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:seed_apology"
+					}
+				}
+			]
+		}
+		{
+			id: "217BBEB87C82575E"
+			title: "Witherproof Blocks"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"The Wither cannot break these. Build a small room of them and fight in there. They want Wither Skeleton Essence, so grow those seeds first."
+			]
+			dependencies: [
+				"79F68A85D9EA92FE"
+			]
+			rewards: [
+				{
+					id: "1EE8A8983A832EA8"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0F456C9E96345ACA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "76339A2218C2562D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4B067DB1513324EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:witherproof_block"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "0191B89EF0D58F94"
+			title: "Element Seeds"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Make Air, Earth, Water and Fire Seeds on the altar. Press R on each for the parts. One small field of each is enough to start."
+			]
+			dependencies: [
+				"79F68A85D9EA92FE"
+			]
+			rewards: [
+				{
+					id: "685EFE86332DB560"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "58990B9DF7784C3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 4
+				}
+				{
+					id: "4C49B025C58D522D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4C611086106D96EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "450E233C68D61444"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:air_seeds"
+					}
+				}
+				{
+					id: "6FABF1091031850D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:earth_seeds"
+					}
+				}
+				{
+					id: "525F664B089BFFE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:water_seeds"
+					}
+				}
+				{
+					id: "454B9CA8C38C9B9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:fire_seeds"
+					}
+				}
+			]
+		}
+	]
+	title: "Souls and Awakening"
+}

@@ -1,21 +1,169 @@
 # Rho | Bees | productivebees:honey_treat | #f0b429
 
-== Very Small Workers | productivebees:honey_treat | They make iron. Nobody told them not to
--- First hive
-resources:nest | Mind the Bees | Look at a vanilla Bee Nest, then collect honeycombs with shears and honey with bottles. A campfire below keeps the bees calm. | observe:minecraft:bee_nest ; minecraft:honeycomb*3 | minecraft:shears ; minecraft:campfire | shape=gear size=1.5
-resources:cage | Bee Taxi | Right-click a bee to cage it. Right-click the ground to release it. | productivebees:bee_cage*2 | minecraft:honey_bottle*4 | xp=2
-resources:hive | Luxury Hive | The Advanced Beehive keeps resource combs in a GUI. An Expansion Box raises it from 3 to 5 bees and allows upgrades. | adv:productivebees:husbandry/advanced_beehive ; adv:productivebees:husbandry/advanced_beehive/expansion_box | productivebees:honey_treat*8 | xp=3
-resources:centrifuge | Spin Cycle | The Centrifuge spins combs into resources and honey. Pipe the honey out. | productivebees:centrifuge | minecraft:bucket*2 | xp=3
-resources:powered | Power Spin | The Powered Centrifuge runs on FE and works faster. It needs Mekanism circuits. | productivebees:powered_centrifuge | productivebees:upgrade_base | xp=4 optional
-resources:upgrades | Busier Bees | Hive upgrades start from the Upgrade Base. Productivity gives more combs and Speed shortens work. | productivebees:upgrade_base ; productivebees:upgrade_time | choice:resources:bee_loot | xp=5
--- Family tree
-resources:quartz | Nether Bees | Quartz Nests in the Nether hold Crystalline Bees. Cage one and bring it home. | dim:minecraft:the_nether ; adv:productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee | productivebees:bee_cage*2 | xp=4
-resources:ironbee | Iron Buzz | Breed a Crystalline Bee with an Ashy Mining Bee, feeding each its breeding item. The baby makes iron, and nobody asks questions. | adv:productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee/breed_iron_bee | productivebees:advanced_oak_beehive | xp=6
-resources:breeder | Bee Nursery | The Breeding Chamber breeds bees safely with power, both parents, their breeding items and empty cages. | productivebees:breeding_chamber | productivebees:bee_cage*4 | xp=5
-resources:draconic | Dragon Bees | Draconic Bees live on the End pillars. The Dragon Egg Hive gets their combs, and in the End it needs no flower. | dim:minecraft:the_end ; productivebees:dragon_egg_hive | productivebees:bee_cage*4 | xp=8
--- Modular hives
-resources:plank | Smelly Wood | Spin Honey Blocks into Honey Jelly, then add planks and wax. | modularbees:scented_plank*8 | minecraft:honey_block*4 | xp=4
-resources:modhive | Mega Hive | Build a 3x3x3 cube around the core. Bees go in Alvearies with cages and flowers go in a Modular Feeder. | modularbees:modular_beehive_core ; modularbees:modular_beehive_alveary ; modularbees:modular_beehive_feeder | modularbees:modular_beehive_part*8 ; choice:resources:bee_loot | xp=10 shape=hexagon size=1.5
-resources:overclock | Caffeinated Bees | The Overclocker needs power and an electrode. More bees wear the electrode faster. | modularbees:modular_beehive_overclocker ; modularbees:electrode_iron | modularbees:electrode_gold | xp=6 optional
-resources:modcent | Mega Spinner | Build a 3x3x3 centrifuge. Speed upgrades cut the time and productivity upgrades add parallel work. | modularbees:modular_centrifuge_core | modularbees:modular_centrifuge_part*8 | xp=10 shape=gear size=1.5
-resources:beelink | Comb Express | Link the hive and the centrifuge with the Link Wand. Combs then move up to 32 blocks with no pipes. | modularbees:beehive_link ; modularbees:centrifuge_link ; modularbees:link_wand | modularbees:modular_export | xp=6 optional
+== Very Small Workers | minecraft:bee_nest | Catch a bee, give it a home, take its honey | shape=comb scene=apiary
+-- The first hive
+resources:nest | Mind the Bees | Find a Bee Nest on a tree near flowers. Put a campfire under it first: the smoke keeps the bees calm. When honey drips from the nest, shears give honeycomb. Without smoke, the whole nest comes after you. | observe:minecraft:bee_nest ; minecraft:honeycomb*3 | minecraft:shears ; minecraft:campfire
+bottle | Honey in a Bottle | Right-click a full nest with an empty glass bottle. Smoke first, as always. Drinking honey cures poison. | minecraft:honey_bottle*2 | minecraft:glass_bottle*4
+beehive | Your Own Hive | Six planks and three honeycomb make a Beehive. It works like a nest, but it goes where you want. Bees fly out of the front, so keep the block in front of it free. | minecraft:beehive | minecraft:oak_planks*12
+resources:cage | Bee Taxi | A Bee Cage carries one bee. Right-click a bee to catch it, right-click the ground to let it out. Much faster than leading a bee home with a flower. | productivebees:bee_cage*2 | minecraft:honey_bottle*4 | xp=2
+movein | Moving In | Let a bee out next to your hive. At night or in rain it flies into the nearest free hive, and from then on it lives there. | check | minecraft:dandelion*4 | icon=minecraft:beehive
+flowers | Flowers All Around | Plant flowers within a few blocks of the hive. Bees fly to them and come back with pollen. No flowers, no honey. Bone meal on grass makes flowers grow. | minecraft:poppy*4 ; minecraft:dandelion*4 | minecraft:bone_meal*16
+smoke | Smoke Under the Hive | Put a campfire under your hive, with a block or two of air between them. Now you can take honey and the bees stay calm. Do not stand on the campfire. | check | minecraft:glass_bottle*8 | icon=minecraft:campfire
+morebees | More Bees | Hold a flower and right-click two grown bees. A baby bee appears. The parents need a few minutes of rest before they do it again. | check | minecraft:poppy*8 | icon=minecraft:bee_spawn_egg
+farm | A Little Bee Farm | Three hives in a row, a campfire under each, flowers in front. Take honey with bottles and comb with shears, in turns. That is a farm. Everything after this is a bigger farm. | minecraft:beehive*3 ; minecraft:campfire*3 | productivebees:advanced_oak_beehive | xp=5 shape=gear size=1.5
+-~ What honey is for
+sugar | Sweet Shortcut | One honey bottle makes three sugar in the crafting grid. Cake and cookies no longer wait for sugar cane. | minecraft:sugar*6 | minecraft:egg*4 | from=rho:bottle
+honeyblock | Honey Block | Four honey bottles make a Honey Block. It is sticky: you slide down it slowly and jump low on it. Mobs on it get slow too. | minecraft:honey_block | minecraft:glass_bottle*4 | from=rho:bottle
+candle | Candles | One string and one honeycomb make a candle. Up to four fit on one block, and dye makes them pretty. | minecraft:candle*4 | minecraft:string*4 | from=resources:nest
+wax | Wax On | Right-click a copper block with honeycomb. Now it never turns green. An axe scrapes the wax off if you change your mind. | minecraft:waxed_copper_block | minecraft:copper_block*2 | from=resources:nest
+combblock | Honeycomb Block | Four honeycomb make a Honeycomb Block. You build with it, and later it turns into bee treats and charged honey. | minecraft:honeycomb_block*2 | minecraft:honeycomb*8 | from=rho:smoke
+beeshelf | A Shelf of Bees | Apotheosis meets bees: the Beeshelf is an enchanting shelf made with honey. Press R on it. Put it around an enchanting table, where bookshelves go. | apotheosis:beeshelf | minecraft:honeycomb*4 | xp=3 from=rho:honeyblock
+apple | Honey Apple | Cyclic meets bees: honey and an apple make a Honey Apple, a snack that fills you up well. Press R on it to see the recipe. | cyclic:apple_honey | minecraft:apple*4 | xp=2 from=rho:sugar
+-~ Honey without bees
+maseeds | Honey Seeds | Mystical Agriculture meets bees: Honey Seeds grow on farmland like wheat, and nobody stings you. Press R on them to see how to make them. | mysticalagriculture:honey_seeds | minecraft:bone_meal*8 | xp=3 from=rho:flowers
+maessence | Honey Essence | Harvest the grown honey crop for Honey Essence. Press U on the essence to see what it crafts into. Slower than bees, but quiet. | mysticalagriculture:honey_essence*8 | minecraft:glass_bottle*4 | from=rho:maseeds
+energize | Charged Honey | Powah meets bees: in the Energizing Orb, two honeycomb blocks and one glowstone become six honey blocks. It costs a lot of power, but no bottles. | minecraft:honey_block*6 | minecraft:glowstone*2 | xp=4 from=rho:farm
+-~ Living with bees
+silk | Take the Whole Nest | Break a Bee Nest with a Silk Touch tool and the bees stay inside it. Place it at home. Faster than cages, if you have the enchantment. | minecraft:bee_nest | minecraft:honeycomb*4 | xp=2 from=rho:movein
+angry | When Bees Get Angry | Hit one bee, or take honey without smoke, and they all chase you. A sting poisons you. Run inside, close the door, and drink honey: it cures poison. | check | minecraft:honey_bottle*2 | icon=minecraft:honey_bottle from=resources:cage
+crops | Bees Grow Crops | A bee with pollen makes crops grow faster as it flies over them. Put a hive next to the wheat field and the field gets a free helper. | minecraft:wheat*16 | minecraft:wheat_seeds*16 | from=rho:flowers
+-~ Just for fun
+hat | A Bee on Your Head | Animal Hats meets bees: a hat that looks like a happy bee. Press R on it to make it. The bees are not impressed. | animalhats:chapeu_abelha_happy_helmet | minecraft:honeycomb*4 | shape=heart from=rho:morebees
+helmet | Bee Nest Helmet | A helmet with a bee nest on it: a diamond helmet and a Bee Nest in the crafting grid. Angry bees leave you alone while you wear it. So it looks silly and works, like most good hats. | productivebees:bee_nest_diamond_helmet | minecraft:honeycomb*4 | shape=heart from=rho:movein
+picket | Fair Pollen Now | Three paper on top, then honeycomb, a dandelion and honeycomb, then a stick under the middle. A sign for the bees, who want shorter hours. Stand it next to your hive. | kubejs:picket_sign | minecraft:paper*3 | xp=2 shape=hexagon size=1.35 from=rho:farm
+@gamma:honey
+@utility:orb
+
+== Better Boxes | productivebees:advanced_oak_beehive | Bigger hives, a spinner, and honey in pipes | shape=comb scene=hives
+-- From hive to spinner
+resources:hive | The Advanced Hive | The Advanced Beehive keeps the combs in its window, so no shears. Press R on it. Then put an Expansion Box right on top of it: five bees fit in place of three, and only then the hive takes upgrades. | adv:productivebees:husbandry/advanced_beehive ; adv:productivebees:husbandry/advanced_beehive/expansion_box | productivebees:honey_treat*8 | xp=3
+placehive | Where the Hive Goes | Bees leave by the front of the hive, the side with the opening. Keep that block free and the flower close. A blocked front is why most hives do nothing. | check | minecraft:poppy*8 | icon=productivebees:advanced_oak_beehive
+resources:centrifuge | Spin Cycle | The Centrifuge spins combs into what is inside them, plus wax and honey. The honey goes into its own tank, and when that tank is full the whole machine stops. | productivebees:centrifuge | minecraft:bucket*2 | xp=3
+combpipe | Combs by Pipe | Pipez meets Productive Bees: run an item pipe from the hive to the centrifuge. Sneak and right-click the hive end with the wrench so it pulls. Now combs walk by themselves. | pipez:item_pipe*8 | pipez:fluid_pipe*8 | xp=2
+honeypipe | Honey by Pipe | A fluid pipe from the centrifuge takes the honey away. Wrench the centrifuge end. This is the mistake everybody makes: no honey pipe, full tank, stopped spinner. | pipez:fluid_pipe*4 | minecraft:glass_bottle*8 | xp=2
+tank | A Honey Tank | Mekanism meets Productive Bees: put a Basic Fluid Tank at the end of the honey pipe, or right against the centrifuge. It holds a lot of honey and shows how full it is. | mekanism:basic_fluid_tank | minecraft:glass_bottle*16 | xp=2
+bottler | The Bottler | The Bottler fills glass bottles with honey. Pipe honey in, put bottles in, take honey bottles out. Press U on it to see what else it does. | productivebees:bottler | minecraft:glass_bottle*16 | xp=2
+resources:upgrades | Busier Bees | Every hive upgrade starts as an Upgrade Base. The Speed upgrade makes the bees work faster. The hive takes them only with an Expansion Box on it: put them in its window, or crouch and right-click the hive. | productivebees:upgrade_base ; productivebees:upgrade_time | choice:resources:bee_loot | xp=5
+prod | More Per Trip | Productivity Alpha gives more from every trip. GregTech meets Productive Bees: the MV assembler makes two from an upgrade base, a good circuit and two honeycomb blocks. | productivebees:upgrade_productivity | productivebees:upgrade_base | xp=4
+line | The Honey Line | Hive, pipe, centrifuge, pipe, chest, and the honey pipe to the tank. Put bees and upgrades in, then walk away. Come back to a full chest. | check | productivebees:upgrade_time | xp=8 shape=gear size=1.5 icon=productivebees:centrifuge
+-* Pick a spinner
+resources:powered | Power Spin | The Powered Centrifuge runs on FE power and is faster than the plain one. Press R on it to see the recipe. A Pipez energy pipe brings power from any generator. | productivebees:powered_centrifuge | productivebees:upgrade_base | xp=4 optional from=resources:centrifuge
+heated | Heated Centrifuge | The next spinner. It needs power, is three times as fast as the powered one, and takes whole comb blocks. It burns the wax away. | productivebees:heated_centrifuge | minecraft:bucket*2 | xp=5 from=resources:powered
+honeygen | Honey Generator | Burns honey into FE power. Pipe honey into it, and the powered centrifuge can pay for itself. Bees make the power that spins their own combs. | productivebees:honey_generator | pipez:energy_pipe*8 | xp=3 from=rho:tank
+-~ More upgrades
+filter | Filter | Upgrade: Filter decides which bees may live in the hive. Use it when wild bees keep taking the beds of your good ones. Press U on it for details. | productivebees:upgrade_filter | productivebees:bee_cage*2 | xp=2 from=resources:upgrades
+range | Range | Upgrade: Range is for bees with a job: Farmer and Collector Bees work one block further with each one. It also makes a Catcher reach further. | productivebees:upgrade_range | minecraft:poppy*4 | xp=2 from=resources:upgrades
+babee | BaBee | Upgrade: BaBee lets the bees inside a hive have babies by themselves. Good for filling new hives with the same kind of bee. | productivebees:upgrade_breeding | productivebees:bee_cage*2 | xp=2 from=resources:upgrades
+notbabee | Not BaBee | Upgrade: not BaBee belongs in a Catcher: then it takes only grown bees. Craft it from the BaBee upgrade. The modular hive needs one too, so keep it. | productivebees:upgrade_not_babee | productivebees:upgrade_base | xp=2 from=rho:babee
+upblock | Comb Blocks | Upgrade: Block makes the hive give comb blocks in place of single combs. Fewer items in the pipes. It is made from Productivity Beta and Draconic Chunks, so it comes late. | productivebees:upgrade_comb_block | minecraft:honeycomb_block*2 | xp=2 from=rho:prod
+simulator | Simulator | Upgrade: Simulator keeps the bees inside the hive while they work. No flying around, so far less lag. Put the flower right in front of the hive. It is made from Anti Teleport. | productivebees:upgrade_simulator | productivebees:upgrade_base | xp=3 from=rho:prod
+antitp | Anti Teleport | Some bees teleport like endermen and never come back. Upgrade: Anti Teleportation keeps them at home. | productivebees:upgrade_anti_teleport | minecraft:ender_pearl*2 | xp=2 from=rho:prod
+-~ Around the hive
+woods | Pick a Wood | Every kind of wood has its own advanced hive and expansion box. They all work the same, so pick the one that fits your house. | productivebees:advanced_spruce_beehive ; productivebees:expansion_box_spruce | minecraft:spruce_planks*16 | from=resources:hive
+feeder | Feeding Slab | A Feeding Slab holds up to three flowers or blocks and counts as each of them. One slab near the hives feeds three kinds of bees. | productivebees:feeder | minecraft:poppy*4 | xp=2 from=rho:placehive
+catcher | The Catcher | The Catcher puts bees that fly over it into empty cages. Fill it with cages and plant a flower on top, so they come. | productivebees:catcher | productivebees:bee_cage*4 | xp=2 from=rho:placehive
+nightrain | Night and Rain | Most bees stay home at night and in the rain. That is not a broken hive, just a bee with good sense. Genes change it later. | check | minecraft:torch*16 | icon=minecraft:clock from=rho:placehive
+beeswax | Wax | Almost every comb gives wax in the centrifuge. Wax Blocks are for building. Press U on wax for its other uses; the modular hive wants it. | productivebees:wax*8 | minecraft:honeycomb*8 | from=rho:combpipe
+honeybucket | Honey in a Bucket | Fill an empty bucket from the honey tank. Poured out, honey is a slow and sticky liquid. Carry it to a generator, or keep it for later. | productivebees:honey_bucket | minecraft:bucket | from=rho:tank
+@utility:pipez
+
+== Bees That Dig | productivebees:spawn_egg_ashy_mining_bee | Bees that bring home iron and gems | shape=ring scene=digbees
+-- From the ground to iron
+locator | Nest Locator | Crouch and right-click a block to tell it which nest you want: sand for a Sand Nest, slime for a Slimy Nest. Then right-click and it looks for one within 100 blocks. | productivebees:nest_locator | productivebees:bee_cage*2 | xp=2
+ashy | Ashy Mining Bee | The Ashy Mining Bee lives alone in nests of sand, gravel or coarse dirt: look in deserts and on beaches and river banks. Wait next to the nest and cage the bee when it comes out. | check | productivebees:bee_cage*2 | xp=3 icon=productivebees:spawn_egg_ashy_mining_bee
+resources:quartz | Nether Bees | Quartz Nests sit between the rocks of the Nether and look like quartz ore. Crystalline Bees live in them. Cage one and bring it home through your portal. Take spare cages. | dim:minecraft:the_nether ; adv:productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee | productivebees:bee_cage*2 | xp=4
+breeditems | What They Eat | Most bees want any flower before they pair, some want something else. EMI shows it on its bee breeding page: look up the two parents before you start. | check | productivebees:honey_treat*4 | icon=productivebees:honey_treat
+resources:ironbee | Iron Bee | Let the Crystalline Bee and the Ashy Mining Bee out near each other. Feed each one the item from the bee breeding page. The baby is an Iron Bee. | adv:productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee/breed_iron_bee | productivebees:advanced_oak_beehive | xp=6
+ironflower | The Iron Flower | A metal bee often wants a block of its metal as its flower. Put an iron block near its hive. An anvil or a hopper works too. Press U on the bee in EMI if you are not sure. | minecraft:iron_block | minecraft:iron_ingot*4
+ironhive | An Iron Hive | Put the Iron Bee in an Advanced Beehive near the iron block. Wait a day. Iron combs show up in the window. | check | productivebees:expansion_box_oak | xp=3 icon=productivebees:configurable_honeycomb
+ironspin | Iron from Combs | Spin the iron combs in the centrifuge. Out comes iron, with wax and honey. Press U on a comb to see what it gives. | check | minecraft:bucket | xp=2 icon=minecraft:raw_iron
+resources:breeder | Bee Nursery | The Breeding Chamber breeds bees for you. Give it power, both parents in cages, their breeding items and an empty cage for the baby. No chasing. | productivebees:breeding_chamber | productivebees:bee_cage*4 | xp=5
+gembee | A Gem Bee | Diamonds and emeralds have bees too. A Diamond Bee comes from an Ender Bee and a Lapis Bee. Search the bee in EMI and press R: it shows the parents, and theirs too. Breed it in the chamber. | check | productivebees:bee_cage*4 | xp=10 shape=gear size=1.5 icon=minecraft:diamond
+-~ Nest hunting
+sandnest | Sand Nest | Some bees live in sand. Look at a Sand Nest in a desert. | observe:productivebees:sand_nest | productivebees:bee_cage | from=rho:locator
+stonenest | Stone Nest | Stone Nests hide in mountains. Look at one, then wait for its bee. | observe:productivebees:stone_nest | productivebees:bee_cage | from=rho:locator
+slimynest | Slimy Nest | A nest made of slime in the swamp, home of the Slimy Bee. Set the locator to it and follow the needle. | observe:productivebees:slimy_nest | productivebees:bee_cage | xp=2 from=rho:locator
+glownest | Glowstone Nest | In the Nether, under the glowstone on the ceiling. Look at one. | observe:productivebees:glowstone_nest | productivebees:bee_cage | xp=2 from=resources:quartz
+goldnest | Nether Gold Nest | A nest in the nether gold ore. Look at one, and mind the piglins. | observe:productivebees:nether_gold_nest | productivebees:bee_cage | xp=2 from=rho:glownest
+natcompass | Find the Biome | Nature's Compass meets bees: every nest needs its own place. Pick a desert, swamp or mountain in the compass and follow it. | naturescompass:naturescompass | productivebees:bee_cage*2 | xp=2 from=rho:ashy
+resources:draconic | Dragon Bees | Draconic Bees live in the obsidian pillars of the End. A dragon egg and a beehive make the Dragon Egg Hive: put them in it for draconic combs. In the End they need no flower. | dim:minecraft:the_end ; productivebees:dragon_egg_hive | productivebees:bee_cage*4 | xp=8 from=rho:gembee
+endnest | End Stone Nest | End Stone Nests sit on the islands of the End. Look at one before you go home. | observe:productivebees:end_stone_nest | productivebees:bee_cage | xp=3 from=resources:draconic
+-* Two ways to iron
+ironseeds | Iron Without Bees | Mystical Agriculture meets bees: Iron Seeds grow iron essence on farmland. No flower, no hive. Press R on them. Try both and keep the one you like. | mysticalagriculture:iron_seeds | minecraft:bone_meal*16 | xp=4 from=rho:ironspin
+compare | Bees or Seeds | Bees need a flower, a hive and a spinner, but they go on alone. Seeds need farmland and harvesting. Many families do both: bees for metals, seeds for the rest. | check | minecraft:iron_ingot*8 | icon=mysticalagriculture:iron_seeds from=rho:ironseeds
+steelbees | Bee Steel | GregTech meets bees: iron from your bees is the start of GregTech steel. Make a few steel ingots from bee iron. | gtceu:steel_ingot*4 | minecraft:coal*16 | xp=3 from=rho:ironspin
+-~ Breeding tools
+sturdy | Sturdy Cage | The Sturdy Bee Cage comes back empty when you let the bee out, the plain one is gone. It has no recipe: look in the chests of villages, mineshafts and Nether fortresses. | productivebees:sturdy_bee_cage | productivebees:bee_cage*2 | xp=2 from=resources:breeder
+power | Power for the Nursery | Pipez meets Productive Bees: the Breeding Chamber needs FE power. Run energy pipes to it from any generator. No power, no babies. | pipez:energy_pipe*4 | minecraft:redstone*16 | xp=2 from=resources:breeder
+beebomb | Bee Bomb | Put caged bees, up to ten, and a Bee Bomb in the crafting grid. Throw it, and they all come out where it lands. A moving van for bees. | productivebees:bee_bomb | productivebees:bee_cage*2 | xp=2 from=resources:breeder
+conversion | Bee Conversion | Some bees change when you use an item on them. EMI has a page for bee conversion. Often cheaper than breeding. | check | productivebees:honey_treat*4 | xp=3 icon=productivebees:bee_cage from=resources:ironbee
+treatstick | Treat on a Stick | For the Bumble Bee, a big bee of the plains. Put a saddle on it, sit down and hold the stick: it flies where you look. Right-click for more speed. | productivebees:treat_on_a_stick | minecraft:stick*4 | from=rho:ashy
+moremetals | More Metals | Gold, copper, tin: once you have iron, other metal bees are a breeding or two away. The same two parents also give a Copper Bee. Search a bee in EMI and press R. | check | productivebees:bee_cage*4 | xp=5 icon=minecraft:gold_ingot from=rho:gembee
+@botania:powder
+
+== Genes and Jars | productivebees:gene | Teach a bee to work in the rain | shape=comb scene=genes
+-- From one bee to a better bee
+gbottle | Squashed Bee | Put glass bottles in a Bottler. Leave one free block above it, then a piston that looks down. Get a grown bee into the gap and switch the piston on. The bottle holds its genes. It is not kind to that bee. | productivebees:gene_bottle | productivebees:bee_cage*2 | xp=2
+gene | A Gene Sample | Spin the squashed material in a centrifuge. Out come Gene Samples. Each one holds one trait, like temper or weather, and how strong it is. | productivebees:gene | productivebees:honey_treat*2 | xp=2
+indexer | Gene Indexer | A cupboard for genes. Give it a redstone signal and it joins small samples of the same gene into purer ones. A pure gene works at the first try. | productivebees:gene_indexer | productivebees:gene_bottle*2 | xp=3
+treat | Honey Treat | A Honey Treat is a bee snack. Press R on it to make it. Feed it to a bee and the bee is happy. Feed it with a gene and the bee learns. | productivebees:honey_treat*4 | minecraft:honey_bottle*4
+genetreat | A Treat With a Gene | Put a gene sample and a honey treat in the crafting grid. Then right-click a bee with it. A weak gene may need a second treat. | check | productivebees:honey_treat*4 | xp=3 icon=productivebees:gene
+weather | Rain or Shine | Find a weather gene and feed it to a good bee. Now it works in the rain. The hive of a family with a weather bee never sits still. | check | productivebees:gene_bottle*2 | xp=4 icon=minecraft:water_bucket
+incubator | BaBee Incubator | The Incubator helps baby bees grow up. It wants power, a baby bee in a cage and twenty honey treats. Baby bees do no work, so do not leave them waiting. | productivebees:incubator | productivebees:honey_treat*8 | xp=3
+sampler | Pokey Sampler | Upgrade: Pokey pokey gene sampler goes in a hive and takes gene samples from the bees inside. No more squashing. | productivebees:upgrade_bee_sampler | productivebees:upgrade_base | xp=4
+jar | The Best Bee in a Jar | A Bee Jar shows your best bee. Your hand cannot fill it: place the jar, put a hopper on top, and drop the caged bee in the hopper. Then go to bed. | productivebees:jar_oak | productivebees:bee_cage*2 | xp=8 shape=gear size=1.5
+-~ Treats
+xpbottles | The Bees Teach You | GregTech meets Productive Bees: in the MV assembler, four honey treats and sixteen glass bottles become sixteen bottles o' enchanting. | minecraft:experience_bottle*16 | minecraft:glass_bottle*16 | xp=4 from=rho:treat
+royal | Royal Treat | Botania meets bees: one honey treat, two Botania mana powder and one honeycomb make two Royal Treats, anywhere in the grid. The modular hive likes them. | modularbees:royal_treat*2 | botania:mana_powder*2 | xp=4 from=rho:treat
+ender | Ender Treat | A treat for odd bees. Press R on it to make it and U to see where it goes. | modularbees:ender_treat | minecraft:ender_pearl*2 | xp=3 from=rho:royal
+soul | Soul Treat | The treat of the Nether. Press R on it, and U to see where it goes. | modularbees:soul_treat | minecraft:soul_sand*4 | xp=3 from=rho:ender
+drawers | A Drawer of Treats | Storage Drawers meets bees: keep honey treats in one drawer next to the incubator. Right-click puts them in, left-click takes them out. | storagedrawers:oak_full_drawers_1 | productivebees:honey_treat*4 | xp=1 from=rho:treat
+tnttreat | Treats With a Bang | A trick of this pack: drop one honeycomb block and one gunpowder next to TNT and light it. Six honey treats land nearby. Stand well back. | productivebees:honey_treat*6 | minecraft:honeycomb_block*2 | xp=3 from=rho:genetreat
+-~ Genes worth having
+temper | Calm Bees | The temper gene makes a bee calm. A calm bee does not sting when you work at its hive. Good for hives next to the front door. | check | minecraft:honey_bottle*2 | xp=2 icon=productivebees:gene from=rho:gene
+productive | Busy Bees | The productivity gene gives more from every trip. It works with the productivity upgrade, not in place of it. | check | productivebees:honey_treat*4 | xp=3 icon=productivebees:upgrade_productivity from=rho:gene
+night | Night Shift | The behavior gene sets when a bee works: by day, by night, or both. Feed both to your best bee and the hive never sleeps. | check | minecraft:torch*16 | xp=3 icon=minecraft:clock from=rho:weather
+endurance | Tough Bees | The endurance gene gives a bee more health. Bees that fly far from home need it. | check | productivebees:honey_treat*4 | xp=2 icon=minecraft:golden_apple from=rho:indexer
+sharegene | Share a Gene | A gene sample is an item. Put the spares in a chest for the family, so their bees learn too. | check | productivebees:gene_bottle | icon=minecraft:chest from=rho:indexer
+-~ Babies and jars
+babyfeed | Grow Up Faster | Feed a baby bee a flower and it grows up sooner. Faster than waiting, slower than the incubator. | check | minecraft:dandelion*8 | icon=minecraft:dandelion from=rho:incubator
+incpipe | Treats by Pipe | Pipez meets Productive Bees: a pipe from the treat drawer to the incubator keeps it full. Wrench the drawer end. | pipez:item_pipe*4 | productivebees:honey_treat*4 | xp=2 from=rho:incubator
+petrified | Honey Turned Stone | Petrified Honey is a building block in many colors. An Amber Bee makes it from Honey Blocks. It is sweet only to look at. | productivebees:petrified_honey*4 | minecraft:honey_bottle*4 | shape=heart from=rho:jar
+jarshelf | A Shelf of Jars | One jar for every kind of bee you have. A small zoo, and nobody needs to feed it. | productivebees:jar_oak*3 | productivebees:bee_cage*2 | xp=2 shape=heart from=rho:jar
+@psi:harvest
+@gamma:gshiny
+
+== The Modular Hive | modularbees:modular_beehive_core | One big hive, one big spinner, no pipes | shape=ring scene=modhive
+-- Building the big hive
+jelly | Honey Jelly | Spin Honey Blocks in a centrifuge. About one block in ten gives Honey Jelly, but then ten at once. It is the glue of the modular hive. | modularbees:honey_jelly*4 | minecraft:honey_block*4 | xp=2
+resources:plank | Scented Planks | Honey Jelly, planks and wax make Scented Planks. Press R on them to see the shape. Every part of the big hive starts here. | modularbees:scented_plank*8 | minecraft:honey_block*4 | xp=4
+parts | Structure Boxes | Beehive Structure Boxes are the walls of the big hive. Press R on one. The cube takes many, so make the planks in bulk. | modularbees:modular_beehive_part*8 | modularbees:scented_plank*8 | xp=2
+core | The Core | The Modular Beehive block is the brain of the cube. It goes in the middle of one side, where you can reach it. It wants the Simulator and the not BaBee upgrades. | modularbees:modular_beehive_core | modularbees:modular_beehive_part*4 | xp=3
+alveary | Where Bees Live | The Modular Alveary takes the place of one structure box. Right-click it with a caged bee to move the bee in. It holds five grown bees. Bees that live alone, like the Ashy Mining Bee, cannot move in. | modularbees:modular_beehive_alveary | productivebees:bee_cage*2 | xp=2
+mfeeder | Flowers Inside | The Modular Feeder takes the place of another box. Put the flowers of your bees in it. No flowers outside needed. | modularbees:modular_beehive_feeder | minecraft:poppy*8 | xp=2
+export | Combs Out | The Beehive Export Hatch takes the place of a third box. Combs come out here into a pipe or chest next to it. | modularbees:modular_export | minecraft:chest*2 | xp=2
+resources:modhive | Build the Cube | 3 x 3 x 3 blocks, not hollow: also a box in the very middle. The core in the middle of one side, boxes everywhere else. Swap boxes for the alveary, feeder and export hatch. Right-click the core. If it stays shut, it tells you which block is wrong. | modularbees:modular_beehive_core ; modularbees:modular_beehive_alveary ; modularbees:modular_beehive_feeder | modularbees:modular_beehive_part*8 ; choice:resources:bee_loot | xp=10 shape=gear size=1.5
+cparts | Centrifuge Walls | Centrifuge Structure Walls are the walls of the second cube. Press R on one. You need twenty-one, and they want Wither Skull Chips. | modularbees:modular_centrifuge_part*8 | modularbees:scented_plank*8 | xp=2
+resources:modcent | Mega Spinner | A second 3 x 3 x 3 cube, core in the middle of one side. The top and middle layer are full. The bottom layer has only its four corners, like legs. The core costs netherite and an Inactive Dragon Egg. | modularbees:modular_centrifuge_core | modularbees:modular_centrifuge_part*8 | xp=10 shape=gear size=1.5
+meexport | Straight to AE2 | GregTech meets AE2 and bees: the HV assembler makes the ME Export Hatch from four boxes, two acolyte circuits and an ME Interface. Swap it for a box, cable it, and combs go into storage. AE2 is chapter Sigma. | modularbees:me_beehive_export | ae2:fluix_glass_cable*8 | xp=10 shape=gear size=1.5
+-~ Hive parts
+resources:overclock | Caffeinated Bees | The Beehive Overclocker takes the place of a box. It speeds up the hive. It needs FE power and an electrode inside. More bees wear the electrode out faster. | modularbees:modular_beehive_overclocker ; modularbees:electrode_iron | modularbees:electrode_gold | xp=6 optional from=resources:modhive
+stacker | Beehive Stacker | A part for a big cube with many bees. The hive can hold more combs before it is full. The Bee Union card wants four of them. | modularbees:modular_beehive_stacker | modularbees:modular_beehive_part*4 | xp=4 from=resources:modhive
+rack | Upgrade Rack | The Beehive Upgrade Rack takes the place of a box. Five more upgrades fit in here and work for the whole cube, at 60 percent of their strength. | modularbees:modular_beehive_rack | productivebees:upgrade_base | xp=3 from=resources:modhive
+treater | The Treater | The Beehive Treater takes treats and gives them to the bees inside. Fed bees make more combs. Press U on it to see which treats it takes. | modularbees:modular_treater | modularbees:royal_treat*2 | xp=3 from=rho:alveary
+frames | Frames | A Frame Housing takes the place of a box, and three frames go in it. Each frame changes the hive a little and wears out. The Efficient Frame saves power. | modularbees:modular_frame_housing ; modularbees:efficient_frame | modularbees:scented_plank*8 | xp=4 from=rho:alveary
+dragonhive | Modular Dragon Hive | Collects dragon breath from Draconic Bees in the big cube. It is made from a Dragon Egg Hive. It is one of the last parts, so wait until the rest runs well. | modularbees:modular_dragon_hive | modularbees:modular_beehive_part*4 | xp=8 optional from=resources:overclock
+-~ Spinner parts
+resources:beelink | Comb Express | Put a Beehive Link on the hive and a Centrifuge Link on the centrifuge, each in place of one box. With the Link Wand, click the Beehive Link first, then the other. Up to 32 blocks apart. Combs now jump over with no pipe. | modularbees:beehive_link ; modularbees:centrifuge_link ; modularbees:link_wand | modularbees:modular_export | xp=6 optional from=resources:modcent
+heater | Centrifuge Heater | With a heater and power the modular centrifuge is three times as fast and takes comb blocks, but the wax burns away. Only one fits in a cube. The Bee Union card wants three. | modularbees:modular_centrifuge_heater | modularbees:modular_centrifuge_part*4 | xp=4 from=resources:modcent
+gearbox | Gearbox | It burns wax, and the modular centrifuge spins more combs at once. Swap it in for one wall. With a heater there is no wax for it. | modularbees:modular_centrifuge_gearbox | modularbees:modular_centrifuge_part*4 | xp=3 from=resources:modcent
+speed2 | Speed II | Upgrade: Speed II, the faster speed upgrade of Modular Bees. Put it in an upgrade rack. | modularbees:upgrade_time_2 | productivebees:upgrade_time | xp=4 from=rho:gearbox
+-~ The royal road and the network
+prod2 | Productivity Beta | GregTech meets both bee mods: in the HV assembler, one Productivity Alpha, two royal treats and an acolyte circuit make Beta. No dragon parts needed. | productivebees:upgrade_productivity_2 | modularbees:royal_treat*4 | xp=6 from=rho:parts
+prod3 | Productivity Gamma | The same in the EV assembler: one Beta, four royal treats and an adept circuit make Gamma. | productivebees:upgrade_productivity_3 | modularbees:royal_treat*6 | xp=10 from=rho:prod2
+prod4 | Productivity Omega | The IV assembler: one Gamma, six royal treats and a lord circuit from chapter Chi make Omega. The Bee Union card wants four. | productivebees:upgrade_productivity_4 | productivebees:upgrade_productivity_3 | xp=20 from=rho:prod3
+mecent | Spinner to AE2 | The ME Export Hatch of the centrifuge sends what it spins straight into AE2. Press R on it. Swap it in for one wall and cable it. | modularbees:me_centrifuge_export | ae2:fluix_glass_cable*8 | xp=8 from=rho:meexport
+singularity | Singularities | AE2 meets this pack: drop a block of Pressed Ender Pearls and a fluix block next to TNT and light it. Four singularities land nearby. | ae2:singularity*4 | minecraft:tnt*2 | xp=6 from=rho:mecent
+compactor | Seven Pockets | The Deep Pocket Compactor wants Dense Cobblestone, an adept circuit, two singularities, the Large Pocket Compactor, Mekanism atomic alloy and a Draconium Core. See chapter Psi. | sithcompanion:compactor_3 | ae2:singularity*2 | xp=20 shape=hexagon size=1.35 from=rho:singularity
+@silly:bee_union_membership_card
+@storage:interface

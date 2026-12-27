@@ -1,0 +1,1329 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "eta_4"
+	group: "0A95FE9EA6DBF7D4"
+	icon: {
+		Count: 1b
+		id: "minecraft:spawner"
+	}
+	id: "3D6778C0D8BA5380"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/eta_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "4C86220D7961D5EE"
+			linked_quest: "1DDBAAD7BD676000"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "1DC286EF1F492846"
+			linked_quest: "0259FD7C7EF9DAA2"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "55C9041359C1B4E5"
+			title: "Spawner Seeker"
+			x: 14.2d
+			y: 4.0d
+			description: [
+				"Cyclic's Spawner Seeker finds the monster cages near you underground. Use it, then dig toward the one it shows."
+			]
+			rewards: [
+				{
+					id: "0607F3EC6D66B78C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3A808796AA5B0365"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "5CCC7246009EB5C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2A2AD41548A57DFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:spawner_seeker"
+					}
+				}
+			]
+		}
+		{
+			id: "2188E7E341E5ECD0"
+			title: "Silk Touch"
+			x: 14.8d
+			y: 5.98d
+			description: [
+				"Silk Touch lets a pickaxe take blocks as they are. Get the book from the table or a librarian, then join it to a pickaxe on the anvil."
+			]
+			dependencies: [
+				"55C9041359C1B4E5"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:enchanted_book"
+			}
+			rewards: [
+				{
+					id: "1C8673EB3FD41435"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "724B7ACAD9E64D5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 8
+				}
+				{
+					id: "34744E7354E85B08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "43910ECA7B6A1E56"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4CD89C369E5F33B3"
+			title: "Take the Cage"
+			x: 14.2d
+			y: 7.96d
+			description: [
+				"With Apotheosis, a Silk Touch pickaxe mines a spawner, and it keeps its mob. It wears the pickaxe by 100, so use a healthy one. Light up the cave first."
+			]
+			dependencies: [
+				"2188E7E341E5ECD0"
+			]
+			rewards: [
+				{
+					id: "616DDFD1AF7AA279"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "031FC7C1702A53A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "30F50C7D8B06FBDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2C5803761D229954"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "50B2696208833E43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spawner"
+					}
+				}
+			]
+		}
+		{
+			id: "7FE47F1C87EA8FA1"
+			title: "A Dark Room"
+			x: 14.2d
+			y: 11.92d
+			description: [
+				"Place it in a closed room at home, with space around it. Monsters come out only in the dark, and only while a player is within 16 blocks."
+			]
+			dependencies: [
+				"4CD89C369E5F33B3"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:spawner"
+			}
+			rewards: [
+				{
+					id: "4A6D197A396C8C4F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0A5A92DE9DDDD485"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_bricks"
+					}
+					count: 32
+				}
+				{
+					id: "2DFD1EDED9F85CF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20544B54C8062DF8"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "565A2B0544DE9C62"
+			title: "Another Mob"
+			x: 14.8d
+			y: 13.9d
+			description: [
+				"Click the spawner with a spawn egg and it makes that mob instead. The Capturing enchantment on a sword gives a small chance of an egg, 0.4 percent for each level."
+			]
+			dependencies: [
+				"7FE47F1C87EA8FA1"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:zombie_spawn_egg"
+			}
+			rewards: [
+				{
+					id: "3D2FA3E9DE165B92"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "40EC0931E71B67DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "0E5173C093C61D3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "68BEE04A4C500368"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "68763FE5D09615AF"
+			title: "Tune It"
+			x: 19.2d
+			y: 13.9d
+			description: [
+				"Click the spawner with certain items to change it: faster, more mobs, wider reach, no darkness needed. Press U on the spawner to see each item and what it changes."
+			]
+			dependencies: [
+				"565A2B0544DE9C62"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:clock"
+			}
+			rewards: [
+				{
+					id: "16F8451F67C87100"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2656093C8365176B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "5DBC73DF8F3A4877"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7BA824EA7E32F264"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "510E4446A7769536"
+			title: "Mob Masher"
+			x: 19.2d
+			y: 9.94d
+			description: [
+				"Mob Grinding Utils meets the Apotheosis spawner: put Mob Mashers where the mobs land, and give them a redstone signal: a lever will do. The mobs drop loot and experience as if you hit them."
+				""
+				"{\"text\": \"Helper page: The Job: Mob Drops\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/mobs.md\"}}"
+			]
+			dependencies: [
+				"68763FE5D09615AF"
+			]
+			rewards: [
+				{
+					id: "1A283180654FD316"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "56367866869E7450"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "11EC47D005FA96E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5E0CAB154701A88F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:saw"
+					}
+				}
+			]
+		}
+		{
+			id: "0D332AD4C2965A89"
+			title: "Pick It All Up"
+			x: 18.6d
+			y: 7.96d
+			description: [
+				"The Absorption Hopper sucks in drops and experience around it. Open it to choose which sides push them out, into a chest or a tank."
+				""
+				"{\"text\": \"Helper page: The Job: Mob Drops\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/mobs.md\"}}"
+			]
+			dependencies: [
+				"510E4446A7769536"
+			]
+			rewards: [
+				{
+					id: "5D16BA9405446E33"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0F1C00C3D6224B4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "06375BDB26B34A2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "45313ACD8E17D8B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:absorption_hopper"
+					}
+				}
+			]
+		}
+		{
+			id: "22784CE0CEAF40BB"
+			title: "A Cage That Pays"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"Spawner, masher, hopper and a chest, together: your first monster farm. Stay within 16 blocks and it works while you do other things."
+			]
+			dependencies: [
+				"0D332AD4C2965A89"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:spawner"
+			}
+			rewards: [
+				{
+					id: "41D7B147A6F779E9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2A24923D3FB6803B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "773C445193793E6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4CAAECCE6CCEC862"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0527935AED7A86AC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "45A58AE6FFEDE86F"
+			title: "Reroll the Dice"
+			x: 19.2d
+			y: 5.98d
+			description: [
+				"The Simple Reforging Table rolls new affixes on an item, up to Rare. It costs levels, rarity materials and Sigils of Rebirth. Press U on it to see the price."
+				""
+				"{\"text\": \"Helper page: Apotheosis: gems and spawners\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/apotheosis-gems.md\"}}"
+			]
+			dependencies: [
+				"22784CE0CEAF40BB"
+			]
+			rewards: [
+				{
+					id: "541F099FADB4F351"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0A915309EEADE4EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:sigil_of_rebirth"
+					}
+					count: 8
+				}
+				{
+					id: "79BD919E2FC136CB"
+					type: "choice"
+					table_id: 1723578602767655970L
+				}
+				{
+					id: "562464D56DA9BBE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "0892D252EA834843"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "09197539F84E60EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:simple_reforging_table"
+					}
+				}
+			]
+		}
+		{
+			id: "3C86660CA4E3B946"
+			title: "Sigil of Rebirth"
+			x: 20.8d
+			y: 7.96d
+			description: [
+				"Each reforge uses Sigils of Rebirth. Press R on one to make more before you run out."
+			]
+			dependencies: [
+				"45A58AE6FFEDE86F"
+			]
+			rewards: [
+				{
+					id: "3EEAD3DD47D2D7DC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "152F091AC3C9A80B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:common_material"
+					}
+					count: 4
+				}
+				{
+					id: "352069722DCC4139"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1A71BC0B3EE1A3F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:sigil_of_rebirth"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "579403F246135BB8"
+			title: "Epic Upgrade"
+			x: 21.4d
+			y: 9.94d
+			description: [
+				"Epic and Mythic need the full Reforging Table. It takes a simple one, a netherite ingot and two Arcane Sands, so salvage Epic gear first."
+				""
+				"{\"text\": \"Helper page: Enchanting Room\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/enchanting.md\"}}"
+			]
+			dependencies: [
+				"3C86660CA4E3B946"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "52C5458182296122"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "5E8EBE2D277C831E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:epic_material"
+					}
+					count: 8
+				}
+				{
+					id: "775FD1AE132114BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0E1D27676A58A116"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "490D5E858716C98F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:reforging_table"
+					}
+				}
+			]
+		}
+		{
+			id: "50417C43EBDD8BA4"
+			title: "Augmenting Table"
+			x: 20.8d
+			y: 11.92d
+			description: [
+				"It upgrades or rerolls one affix at a time, for Sigils of Enhancement. Its recipe needs a Nether Star and two Godforged Pearls, so it comes after the Wither, see Phi."
+			]
+			dependencies: [
+				"579403F246135BB8"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "60B8CE2614829352"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "0930F78169984458"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:rare_material"
+					}
+					count: 2
+				}
+				{
+					id: "2B26F9900B059D9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3D40EC8C379E6065"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A437B4DD1E6FFC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:augmenting_table"
+					}
+				}
+			]
+		}
+		{
+			id: "2A775823D88E3BD7"
+			title: "A Boss Walks By"
+			x: 20.8d
+			y: 4.0d
+			description: [
+				"Apotheosis bosses spawn in the world: a strong mob with a name, full gear and far more health. Fight in good armor. It drops affix gear."
+			]
+			dependencies: [
+				"22784CE0CEAF40BB"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:iron_sword"
+			}
+			rewards: [
+				{
+					id: "7DB1731FCAA923B2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "48CCBE280738E819"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "40AA9958DA636B08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4CF2658006BC98DB"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "76B52D9C6F56FD3B"
+			title: "Call a Boss"
+			x: 21.4d
+			y: 5.98d
+			description: [
+				"Ars Nouveau meets Apotheosis: a totem of undying, rotten flesh and bones on the Enchanting Apparatus make a Boss Summoner. Use it where you are ready to fight."
+			]
+			dependencies: [
+				"2A775823D88E3BD7"
+			]
+			rewards: [
+				{
+					id: "104B7B0C54A385B1"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "33F809A89AFA3473"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "40BDD8F284EF046F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3FD66B7F57C2A1EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "042E0C7AB284CE2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:boss_summoner"
+					}
+				}
+			]
+		}
+		{
+			id: "55E7B20E1EAE3A3F"
+			title: "Godforged Pearl"
+			x: 16.4d
+			y: 4.0d
+			description: [
+				"Salvage a Mythic item for this pearl. Bosses are the best place to find Mythic gear."
+			]
+			dependencies: [
+				"22784CE0CEAF40BB"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "38EA599B6806FD86"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "0019739D1CF0D6DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:epic_material"
+					}
+					count: 2
+				}
+				{
+					id: "08E589EA22526BBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7505B5057540A739"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3F61C916490C06F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:mythic_material"
+					}
+				}
+			]
+		}
+		{
+			id: "250A3FD6D31BDD4F"
+			title: "The Top Shelf"
+			x: 17.0d
+			y: 5.98d
+			description: [
+				"Mythic is the highest tier that drops here. The items list also shows Ancient, one step above. Nothing drops it in this pack, so stop looking. Tick this and enjoy your free evening."
+			]
+			dependencies: [
+				"55E7B20E1EAE3A3F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "apotheosis:mythic_material"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "0828791E5963A27D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "6077BEA92C5C1E3E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:mythic_material"
+					}
+				}
+				{
+					id: "26A8F8D0FC724172"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "71240BD227B88931"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2F0FE3E71A314798"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "515485F5D83471C7"
+			title: "Not the Only Cage"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"Other mods build spawners of their own. You need only one. Pick the one from the mod you already play."
+				""
+				"{\"text\": \"Helper page: Mob Grinding Utils\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mob-farms.md\"}}"
+			]
+			dependencies: [
+				"4CD89C369E5F33B3"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mob_grinding_utils:entity_spawner"
+			}
+			rewards: [
+				{
+					id: "502BCF1FEC1F5F4A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5D846BFFA3C7B4AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "688239340BC3D80A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19DDF861BF0CF5C9"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "336618433486D408"
+			title: "Life Aggregator"
+			x: 16.4d
+			y: 7.96d
+			description: [
+				"Botania's way to move a cage: click a spawner with the Life Aggregator and it becomes an item you can place again. Needs Botania parts, see Nu."
+			]
+			dependencies: [
+				"515485F5D83471C7"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "017E6B34FF9E61E4"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "606BF0EEC5F6FB39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "7AB1F8F3289579DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "52A9B73E53445B5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B84E13D08769764"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:spawner_mover"
+					}
+				}
+			]
+		}
+		{
+			id: "5B78EEC1A1F419EE"
+			title: "Life Imbuer"
+			x: 12.6d
+			y: 9.94d
+			description: [
+				"Botania meets the spawner: a Life Imbuer under a spawner keeps it working with nobody near, as long as mana flows in. Needs Botania parts, see Nu."
+			]
+			dependencies: [
+				"515485F5D83471C7"
+			]
+			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "4ECBFC3A84F3DF1A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "3CCCA16444D94050"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "6BCB61CA27A0D729"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "69F6473943AF739A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2FD41D015C2048B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:spawner_claw"
+					}
+				}
+			]
+		}
+		{
+			id: "177DF8C25B9790A6"
+			title: "Soulium Spawner"
+			x: 18.6d
+			y: 11.92d
+			description: [
+				"Mystical Agriculture's spawner. Feed it mob essence, like zombie essence, and it makes that mob. Needs Soulium, see Pi."
+			]
+			dependencies: [
+				"515485F5D83471C7"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "5C2065DF687EF2C7"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1EFEFA262EB7B57B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 16
+				}
+				{
+					id: "50CB3AC9D0AEB3DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2C4814F8FEC0F436"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3D89335222420CAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_spawner"
+					}
+				}
+			]
+		}
+		{
+			id: "1C3709F7722E4EA5"
+			title: "Stabilized Spawner"
+			x: 17.0d
+			y: 13.9d
+			description: [
+				"Draconic Evolution's own spawner. It takes a Mob Soul and power, and better cores make it faster. Needs Draconic parts, see Chi."
+			]
+			dependencies: [
+				"515485F5D83471C7"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "21FF4374F8AE3AD3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4BB1F239BD6A5D48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "7FF55BAD0FA7149E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6EEB4122EB48868A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "75782E16EBC96502"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:stabilized_spawner"
+					}
+				}
+			]
+		}
+		{
+			id: "6888EE21AC46B1C8"
+			title: "RFTools Spawner"
+			x: 14.8d
+			y: 9.94d
+			description: [
+				"It builds mobs from syringe samples and power. Press U on it to follow the chain."
+			]
+			dependencies: [
+				"515485F5D83471C7"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "7DCAAD9514E14C28"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "18A8DB5B4AD15907"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "5CAA8CD919BA4732"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "537AC6FC69CFBF00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2D98873023708A40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:spawner"
+					}
+				}
+			]
+		}
+		{
+			id: "79E0FEF36F1D439D"
+			title: "Mob in a Pocket"
+			x: 16.4d
+			y: 11.92d
+			description: [
+				"Industrial Foregoing's Mob Imprisonment Tool picks up a mob and lets it go where you click. Its Mob Duplicator copies that mob with Essence. Needs Plastic, see Upsilon."
+			]
+			dependencies: [
+				"515485F5D83471C7"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7DC2DD4185883E01"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0E872488E504592A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "15C25E4889D8EF91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "75883EE7ADCAB166"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_imprisonment_tool"
+					}
+				}
+			]
+		}
+	]
+	title: "Tame the Spawner"
+}

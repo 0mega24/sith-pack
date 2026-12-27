@@ -1,0 +1,1360 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "epsilon_4"
+	group: "6F128787035F7F80"
+	icon: {
+		Count: 1b
+		id: "appliedtacz:gun_smith_table"
+	}
+	id: "1FC6474791BB9B1A"
+	images: [
+		{
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/epsilon_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "6A9368B1EBC52FF3"
+			linked_quest: "54C5449C2481810B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "60A15562EC7267E4"
+			linked_quest: "57ACD8AB04D37D0F"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "413B3E90EBC58505"
+			title: "First, a Network"
+			x: 2.6d
+			y: 9.95d
+			description: [
+				"Everything on this page plugs into an ME network from Applied Energistics 2, with power and free channels. If you have none yet, build that first: it is chapter Sigma."
+				"{\"text\": \"Build the first network\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"54C5449C2481810B\"}}"
+				""
+				"{\"text\": \"Helper page: Channels (Forget Them)\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper ae2/channels.md\"}}"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "ae2:controller"
+			}
+			rewards: [
+				{
+					id: "421FA2302E7657A4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "200ED73E581A740D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "08A6D4C131874844"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "750653C8A28A9972"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "20FE048627E5EF9F"
+			title: "ME Gun Smith Table"
+			x: 4.38d
+			y: 12.1d
+			description: [
+				"Applied TaCZ joins AE2 and TaCZ. This table works like the normal one, but it takes the materials straight from your network. Put it on a cable."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"413B3E90EBC58505"
+			]
+			rewards: [
+				{
+					id: "3B83E73718EC4A30"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1472878333FABDC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_crystal"
+					}
+					count: 8
+				}
+				{
+					id: "78C8A056E693237B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7D3E41386EF28D4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "120FF2A37F442A2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:gun_smith_table"
+					}
+				}
+			]
+		}
+		{
+			id: "76FC10C7B34A2FA0"
+			title: "ME Ammo Workbench"
+			x: 6.16d
+			y: 9.95d
+			description: [
+				"The same trick for rounds: copper and gunpowder come out of the network, no chest digging. Put it on a cable."
+			]
+			dependencies: [
+				"20FE048627E5EF9F"
+			]
+			rewards: [
+				{
+					id: "2AF437BFA0721F31"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3048722EE15E2B79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "09C2BBD283207299"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6D62E1107894A388"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3B840DBAE561A676"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:ammo_workbench"
+					}
+				}
+			]
+		}
+		{
+			id: "2955BC0D6518A9A4"
+			title: "ME Attach. Workbench"
+			x: 7.94d
+			y: 12.1d
+			description: [
+				"And for parts: scopes, grips and silencers from network materials. Put it on a cable too."
+			]
+			dependencies: [
+				"76FC10C7B34A2FA0"
+			]
+			rewards: [
+				{
+					id: "5A343745B5460359"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "149818DB7EB72C78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "357ED2ABE9840477"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "194F272A77C6682A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6A67E5D2568748F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:attachment_workbench"
+					}
+				}
+			]
+		}
+		{
+			id: "222C58BB037AAE3C"
+			title: "TaCZ Pattern Terminal"
+			x: 9.72d
+			y: 9.95d
+			description: [
+				"This terminal writes gun, ammo and part recipes onto blank patterns. Put it on a cable like any other terminal and right-click it."
+			]
+			dependencies: [
+				"2955BC0D6518A9A4"
+			]
+			rewards: [
+				{
+					id: "279283357A95F407"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "16E4CA0899FB94DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 16
+				}
+				{
+					id: "07A69E372328DBB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4CCEA16F3F777C92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "492663629BDF7ABF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:tacz_pattern_encoding_terminal"
+					}
+				}
+			]
+		}
+		{
+			id: "4A100061D0B57282"
+			title: "Write a Pattern"
+			x: 11.5d
+			y: 12.1d
+			description: [
+				"Put a blank pattern in the terminal, pick a round, and encode it. One pattern teaches the network one recipe. Start with the round your gun takes."
+				""
+				"{\"text\": \"Helper page: Level 4: Make It When Asked\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-order.md\"}}"
+			]
+			dependencies: [
+				"222C58BB037AAE3C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "ae2:blank_pattern"
+			}
+			rewards: [
+				{
+					id: "340028D954DFE961"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4577FA3C5E9A2BC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 4
+				}
+				{
+					id: "5813AFBD8F4C198B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "00C75874E29BB613"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1D900A22411A4FE0"
+			title: "A Crafting CPU"
+			x: 13.28d
+			y: 9.95d
+			description: [
+				"The network needs a place to think before it crafts. Put a 1k Crafting Storage block on a cable: that alone is the smallest crafting CPU."
+				""
+				"{\"text\": \"Helper page: Level 4: Make It When Asked\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-order.md\"}}"
+			]
+			dependencies: [
+				"4A100061D0B57282"
+			]
+			rewards: [
+				{
+					id: "27DCA12C553BBBE1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "52D7B1B2645A6A91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:calculation_processor"
+					}
+					count: 2
+				}
+				{
+					id: "5ABD3AEC17A86BE7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "68EB7DD50A407E2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:1k_crafting_storage"
+					}
+				}
+			]
+		}
+		{
+			id: "6ED4BDB7233A323E"
+			title: "Ammo Assembler"
+			x: 15.06d
+			y: 12.1d
+			description: [
+				"The Ammo Assembly Assembler crafts rounds from patterns. Put your ammo patterns inside and connect it to a cable. Keep copper and gunpowder in the network."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"1D900A22411A4FE0"
+			]
+			rewards: [
+				{
+					id: "1D140597F0241F5F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2D1109EB596C642D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 32
+				}
+				{
+					id: "0DC9273618C9CCCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 64
+				}
+				{
+					id: "31F91097323176E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7FF7C777D24E9EC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "18FF5E7DB12C600E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:tacz_assembler_ammo"
+					}
+				}
+			]
+		}
+		{
+			id: "47B723470C888B94"
+			title: "Ask for Rounds"
+			x: 16.84d
+			y: 9.95d
+			description: [
+				"In the terminal, click a round that can be crafted, pick how many, and start. The assembler does the rest while you eat."
+			]
+			dependencies: [
+				"6ED4BDB7233A323E"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "tacz:ammo"
+				tag: {AmmoId:"tacz:9mm"}
+			}
+			rewards: [
+				{
+					id: "6FFC323EBD7B6D20"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7A32EE202538D6A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "676B042E384C7698"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4E74289E3D58FA0C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2B54793250FB91EE"
+			title: "Gun Assembler"
+			x: 18.62d
+			y: 12.1d
+			description: [
+				"The Gun Smith Assembler does the same for whole guns: gun patterns inside, a cable to it. Now the network builds guns when you ask."
+			]
+			dependencies: [
+				"47B723470C888B94"
+			]
+			rewards: [
+				{
+					id: "7B8FC6CA10BFAB4C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2370EE228232EAA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:calculation_processor"
+					}
+					count: 4
+				}
+				{
+					id: "39EA59F6A55BF8C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "56FBC71B9AF1C5A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0767A2CCAFB425A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:tacz_assembler_gun"
+					}
+				}
+			]
+		}
+		{
+			id: "78DD2E37D649C513"
+			title: "Wireless Ammo Box"
+			x: 20.4d
+			y: 9.95d
+			description: [
+				"It fills your gun from the network while you walk around, near a Wireless Access Point. GregTech meets AE2 here: an MV Assembler makes it from a wireless receiver, an ammo box and a 4k cell part."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"2B54793250FB91EE"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "316B3AF17B95241D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "7CD33C54E51C41F2"
+					type: "choice"
+					table_id: 5022767072614568282L
+				}
+				{
+					id: "7A9678300DD80C1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "644D3ED74CC68B55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5A95AAF7F1AB3166"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "applied_ammo_box:ammo_box"
+					}
+				}
+			]
+		}
+		{
+			id: "1279FE306223A07B"
+			title: "Attachment Assembler"
+			x: 20.6d
+			y: 14.25d
+			description: [
+				"Patterns for scopes and grips go inside, a cable goes to it. Same idea, smaller parts."
+			]
+			dependencies: [
+				"2B54793250FB91EE"
+			]
+			rewards: [
+				{
+					id: "03CBA1736FDFA147"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2DAD949B5E7B8B1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:calculation_processor"
+					}
+					count: 4
+				}
+				{
+					id: "53208E927DE5756F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4FE1F80DB9A8275C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "732FC06BBAEEBCE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:tacz_assembler_attachment"
+					}
+				}
+			]
+		}
+		{
+			id: "42BB19AFEEBE1E50"
+			title: "Universal Assembler"
+			x: 18.325d
+			y: 14.25d
+			description: [
+				"One AE2 machine for guns, parts and rounds. GregTech builds it: the HV Circuit Assembler, from engineering processors, a Gun Smith Table and a robot arm."
+			]
+			dependencies: [
+				"1279FE306223A07B"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "10F7C42E39CB0218"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "4EE477D0454409DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:engineering_processor"
+					}
+					count: 2
+				}
+				{
+					id: "5765566345EDA2CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7CC610D885219A27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "44442CC47BED4712"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:tacz_assembler_universal"
+					}
+				}
+			]
+		}
+		{
+			id: "25D1F07B35CA49C1"
+			title: "Access Point"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"The Wireless Ammo Box only works near one. Put the access point on a cable in the middle of your base, where it reaches the most."
+			]
+			dependencies: [
+				"47B723470C888B94"
+			]
+			rewards: [
+				{
+					id: "6DD23C95C71CF2B9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "46AFD64B63EF5D1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "19A3490BBDB3B9B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "421B79381DED2261"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:wireless_access_point"
+					}
+				}
+			]
+		}
+		{
+			id: "0D49A5CBF1386382"
+			title: "Always Stocked"
+			x: 20.6d
+			y: 4.0d
+			description: [
+				"ME Requester meets Applied TaCZ: tell the requester to keep, say, two hundred rounds. When you take some, it asks the assembler for more."
+				""
+				"{\"text\": \"Helper page: AE2: small helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-helpers.md\"}}"
+			]
+			dependencies: [
+				"47B723470C888B94"
+			]
+			rewards: [
+				{
+					id: "723EB2C5AA17BC1B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1A557A325835D983"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "4B8DB7F78E45EF92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6DD414A2B38A8E11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E7E0217EB26CA18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "merequester:requester"
+					}
+				}
+			]
+		}
+		{
+			id: "0A8909C5B99F7DBD"
+			title: "A Box for Everyone"
+			x: 20.6d
+			y: 8.0d
+			description: [
+				"Each person in the family wants their own Wireless Ammo Box. They all draw from the same network, so keep it stocked."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"78DD2E37D649C513"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "29C01027D662D1D7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5AA08C0D7A17398E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_crystal"
+					}
+					count: 8
+				}
+				{
+					id: "3C67CA59FB767A65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6A69EA944BC99BBB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4521EB6AB06AE8EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "applied_ammo_box:ammo_box"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "228442D10A69F767"
+			title: "Extended Gun Assembler"
+			x: 13.775d
+			y: 14.25d
+			description: [
+				"Eight gun assemblers around a calculation processor make one that works much faster. Build it when one gun at a time is too slow."
+			]
+			dependencies: [
+				"2B54793250FB91EE"
+			]
+			shape: "gear"
+			size: 1.5d
+			optional: true
+			rewards: [
+				{
+					id: "4C9AF7FA6EF07B15"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "4B66C8F07F2C413A"
+					type: "choice"
+					table_id: 5022767072614568282L
+				}
+				{
+					id: "46D5416A7B602B0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "539C4FD3D1C17DB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "24F2EB302367CE32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:extended_tacz_assembler_gun"
+					}
+				}
+			]
+		}
+		{
+			id: "52F654581F8C6B8C"
+			title: "Extended Ammo Assembler"
+			x: 11.5d
+			y: 14.25d
+			description: [
+				"Eight ammo assemblers around a calculation processor. For families who shoot a lot."
+			]
+			dependencies: [
+				"228442D10A69F767"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "29EDC6281CAFE6DF"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "2CBA6C5467E4F675"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 64
+				}
+				{
+					id: "6843DB4F0E50D4B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "1A28514F79E9B835"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "687F131EBEA10C88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:extended_tacz_assembler_ammo"
+					}
+				}
+			]
+		}
+		{
+			id: "7DF944132E6FB860"
+			title: "Extended Parts Assembler"
+			x: 16.05d
+			y: 14.25d
+			description: [
+				"Eight attachment assemblers around a calculation processor."
+			]
+			dependencies: [
+				"228442D10A69F767"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "545B08C3ADE68206"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "1D671E968F8260D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 8
+				}
+				{
+					id: "0AC681572553ED7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "66E791FF7F4A074F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "176B9ABC531EA340"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appliedtacz:extended_tacz_assembler_attachment"
+					}
+				}
+			]
+		}
+		{
+			id: "2046BEB94417B50D"
+			title: "Gunpowder by Hand"
+			x: 2.4d
+			y: 8.0d
+			description: [
+				"Creepers drop gunpowder. Hit, step back, hit. Fine for a start, tiring for a factory."
+			]
+			dependencies: [
+				"76FC10C7B34A2FA0"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "742CFA41423FBDAE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "31C72BCBF0B313F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "014E7431A35DBBC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "72870CB2718B3FD2"
+					type: "kill"
+					entity: "minecraft:creeper"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:creeper"}
+					}
+				}
+			]
+		}
+		{
+			id: "5394B2C36FB03DA3"
+			title: "Copper in Bulk"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Rounds eat copper. Keep a few blocks of it in the network, and smelt every copper ore you find."
+			]
+			dependencies: [
+				"76FC10C7B34A2FA0"
+			]
+			rewards: [
+				{
+					id: "57173E0BD3EBCDE2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4EB683A683FF536A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "7A623FF38B145FB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3A3ED1B5B6DB1E5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_block"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5C10BFD816D1611C"
+			title: "Deep Learner"
+			x: 2.4d
+			y: 14.25d
+			description: [
+				"Hostile Neural Networks: put a data model in the Deep Learner and carry it. Each creeper you kill teaches the model a little."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"2046BEB94417B50D"
+			]
+			rewards: [
+				{
+					id: "49B1137D427B88C4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "18C7047F21275AD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "6AAC16A7CFE5A6CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "481175D4B13A2D65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:deep_learner"
+					}
+				}
+			]
+		}
+		{
+			id: "3EBA3367025624BC"
+			title: "Simulation Chamber"
+			x: 4.675d
+			y: 14.25d
+			description: [
+				"Put the trained creeper model in the Simulation Chamber and give it power. It makes predictions while you do other things."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"5C10BFD816D1611C"
+			]
+			rewards: [
+				{
+					id: "341093A1966DF3CD"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "676B6484130A6EA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "51C2D27927E38276"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "419E738B2F21DCC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "43EF53FD965C0EFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:sim_chamber"
+					}
+				}
+			]
+		}
+		{
+			id: "7A9C141EC10D190C"
+			title: "Loot Fabricator"
+			x: 6.95d
+			y: 14.25d
+			description: [
+				"Hostile Neural Networks meets TaCZ: the Loot Fabricator turns creeper predictions into gunpowder for your rounds. Not a single creeper needed."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"3EBA3367025624BC"
+			]
+			rewards: [
+				{
+					id: "146687A546BC840E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "259A34D69B1CC0B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "48FC268D725BA544"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "0FD808ED07053C8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "266A555ACF66F345"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:loot_fabricator"
+					}
+				}
+			]
+		}
+	]
+	title: "The Gun Factory"
+}

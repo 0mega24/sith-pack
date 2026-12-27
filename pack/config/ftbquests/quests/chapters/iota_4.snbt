@@ -1,0 +1,1333 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "iota_4"
+	group: "773F0C28C140F185"
+	icon: {
+		Count: 1b
+		id: "computercraft:turtle_normal"
+	}
+	id: "1C982732CBC201F7"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/iota_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "1310B1168AC6ABCC"
+			linked_quest: "54C5449C2481810B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "4C7C5B89AF063CD4"
+			title: "Hello World"
+			x: 14.2d
+			y: 4.0d
+			description: [
+				"Place the computer and right-click it. Type help and press Enter. Put a disk drive next to it and a floppy disk in the drive: the disk carries programs to another computer."
+				""
+				"{\"text\": \"Helper page: Computers and turtles\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/computers.md\"}}"
+			]
+			rewards: [
+				{
+					id: "14FC43FEC324D26E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "644C58539BD84756"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "34CA8A40F977B4EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3D00AE6AACA03157"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:computer_normal"
+					}
+				}
+				{
+					id: "62CC541043FD0C3E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:disk_drive"
+					}
+				}
+				{
+					id: "77D16F66DD163CD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:disk"
+					}
+				}
+			]
+		}
+		{
+			id: "0FEC4AA3A160A6ED"
+			title: "Your First Program"
+			x: 14.2d
+			y: 7.96d
+			description: [
+				"Type edit hello. Write print(\"Hello\") on the first line. Press Ctrl, choose Save, then Exit. Type hello to run it. Programs here are in Lua, a small programming language."
+				""
+				"{\"text\": \"Helper page: Computers and turtles\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/computers.md\"}}"
+			]
+			dependencies: [
+				"4C7C5B89AF063CD4"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "computercraft:computer_normal"
+			}
+			rewards: [
+				{
+					id: "23878A5D2C7FF2CD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "05650D64CF9420A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "2FCF3BDAFAC09F0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "759C2BEA1BE4BE7F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6B7756C6C82A7486"
+			title: "Give It a Name"
+			x: 14.8d
+			y: 9.94d
+			description: [
+				"Type label set mybox. The name shows on the item when you break the computer and carry it, so you know which one is which. The files travel with it."
+			]
+			dependencies: [
+				"0FEC4AA3A160A6ED"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:name_tag"
+			}
+			rewards: [
+				{
+					id: "137B391A67EDB799"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "719E84347360F85D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 4
+				}
+				{
+					id: "79446A91D2022DC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2A96177F7B5A6BCF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "37EED92E4D356B01"
+			title: "Runs at Start"
+			x: 14.8d
+			y: 13.9d
+			description: [
+				"Save a program named startup. The computer runs it each time it starts, also after the server restarts."
+			]
+			dependencies: [
+				"6B7756C6C82A7486"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "computercraft:disk"
+			}
+			rewards: [
+				{
+					id: "6522A6C4C09900CB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4A89DBC531C7F102"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "5264BBEBB6D9E0D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5343EF432788A650"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "57E18D5C33860E35"
+			title: "Redstone Out"
+			x: 19.2d
+			y: 13.9d
+			description: [
+				"Put a redstone lamp against the back of the computer, the side without the screen. Type redstone set back true. The lamp lights. This is how a computer works doors and farms."
+			]
+			dependencies: [
+				"37EED92E4D356B01"
+			]
+			rewards: [
+				{
+					id: "76DDF60673DE9385"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6BAC785640FD4067"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "26CD0C25EB905CEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3F3AA72657D8879F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_lamp"
+					}
+				}
+			]
+		}
+		{
+			id: "32D95CECDD7B073E"
+			title: "Turtle"
+			x: 19.2d
+			y: 9.94d
+			description: [
+				"A turtle is a computer that moves. Put coal in its first slot, open it and type refuel. Every step costs fuel."
+				""
+				"{\"text\": \"Helper page: Computers and turtles\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/computers.md\"}}"
+			]
+			dependencies: [
+				"57E18D5C33860E35"
+			]
+			rewards: [
+				{
+					id: "56478FDA9F820CAB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5F06B8DAABF9881A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_pickaxe"
+					}
+				}
+				{
+					id: "75E6D970FBDF1605"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "12059AC247528844"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "599DB12715FA667A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:turtle_normal"
+					}
+				}
+			]
+		}
+		{
+			id: "2EE8820F5BCE770F"
+			title: "Drive It"
+			x: 18.6d
+			y: 7.96d
+			description: [
+				"Type go forward 3, then go up 1, then go left. A turtle goes where you send it and stops at a wall. Give it a label too, so you know it from the others."
+				""
+				"{\"text\": \"Helper page: Computers and turtles\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/computers.md\"}}"
+			]
+			dependencies: [
+				"32D95CECDD7B073E"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "computercraft:turtle_normal"
+			}
+			rewards: [
+				{
+					id: "59BD52B1709D1CD8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2A5ED48B05253B90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "10F05B8792A7E1FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4EECE8B1A2F61432"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "742F53D54491C700"
+			title: "Mining Turtle"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"Craft the turtle with a diamond pickaxe beside it: now it digs. Type excavate 3. It digs a 3 by 3 hole down to bedrock and brings back what it finds. The mistake: too little fuel."
+			]
+			dependencies: [
+				"2EE8820F5BCE770F"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:diamond_pickaxe"
+			}
+			rewards: [
+				{
+					id: "52CF49B857704F68"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2D4C4DC0F79C2212"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 4
+				}
+				{
+					id: "1705045208BFE939"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "27FE7D9D3C39AABB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "29CFF5FDFDE4BFD3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "08E02F352E85B481"
+			title: "Two for One"
+			x: 12.0d
+			y: 4.0d
+			description: [
+				"In this pack one GregTech basic circuit, with stone, redstone and glass, makes two computers. GregTech meets ComputerCraft."
+				""
+				"{\"text\": \"Helper page: Computers and turtles\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/computers.md\"}}"
+			]
+			dependencies: [
+				"4C7C5B89AF063CD4"
+			]
+			rewards: [
+				{
+					id: "4D657BC6F0EBE099"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2A7E0056D53A3D16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:disk"
+					}
+					count: 2
+				}
+				{
+					id: "4DF55AF02720BA18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "075925C42A7EC031"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:computer_normal"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3B76DB58FB2A42C1"
+			title: "Big Screen"
+			x: 12.6d
+			y: 5.98d
+			description: [
+				"Put advanced monitors side by side in a rectangle: they join into one color screen. Type monitor and the side, then a program, to show it there."
+			]
+			dependencies: [
+				"4C7C5B89AF063CD4"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2A33823D12488F78"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "43BE46DB4CD1A398"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:speaker"
+					}
+				}
+				{
+					id: "18A622C0E0C02173"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0C7549AB462CDA2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:monitor_advanced"
+					}
+					count: 4L
+				}
+				{
+					id: "50E6FB27852A1ECE"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "computercraft:monitor_advanced"
+				}
+			]
+		}
+		{
+			id: "2CF3E22FCEDCA787"
+			title: "Pocket Computer"
+			x: 16.4d
+			y: 4.0d
+			description: [
+				"A computer you carry. Right-click with it in your hand. It runs the same programs."
+			]
+			dependencies: [
+				"4C7C5B89AF063CD4"
+			]
+			rewards: [
+				{
+					id: "62B870DC8F3CC9AE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "672F3CEC85676934"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "351CDC09B2C392A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "075D1B66FFF08CEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:pocket_computer_normal"
+					}
+				}
+			]
+		}
+		{
+			id: "0A10647A1C863223"
+			title: "Printer"
+			x: 14.8d
+			y: 5.98d
+			description: [
+				"Put paper and a dye in the printer next to the computer. In edit, press Ctrl and choose Print. You get a printed page."
+			]
+			dependencies: [
+				"0FEC4AA3A160A6ED"
+			]
+			rewards: [
+				{
+					id: "116642A6F080C264"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0404B906A97750BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 16
+				}
+				{
+					id: "47A9859C4726A5D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "72399C1A860F9198"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:printer"
+					}
+				}
+			]
+		}
+		{
+			id: "48C80F7EC9FCA1ED"
+			title: "Modems"
+			x: 18.6d
+			y: 11.92d
+			description: [
+				"A wired modem on a block, joined by cable, lets the computer use that block. Right-click a modem to connect it. A wireless modem talks without cable."
+			]
+			dependencies: [
+				"57E18D5C33860E35"
+			]
+			rewards: [
+				{
+					id: "2DB4238EFCB38391"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "46AD7DEB9EEA9A9B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:computer_advanced"
+					}
+				}
+				{
+					id: "73D7E837FBA53740"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1F360E99D3EE1B86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:wired_modem_full"
+					}
+					count: 2L
+				}
+				{
+					id: "740B4E5486E84D18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:cable"
+					}
+					count: 8L
+				}
+				{
+					id: "761714D788B8F479"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:wireless_modem_normal"
+					}
+				}
+			]
+		}
+		{
+			id: "096171118022D4B7"
+			title: "Two Computers Talk"
+			x: 16.4d
+			y: 11.92d
+			description: [
+				"Give two computers a wireless modem each. Type chat host home on one, and chat join home and your name on the other. Now you can type to each other."
+			]
+			dependencies: [
+				"48C80F7EC9FCA1ED"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "computercraft:wireless_modem_normal"
+			}
+			rewards: [
+				{
+					id: "0C37E92A47E8F7B9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "52E7A6793E6E6E69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:wireless_modem_normal"
+					}
+				}
+				{
+					id: "63022BDC3A8D5419"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5DC721F23389F946"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "244EB47258E02B92"
+			title: "Ender Modem"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"A wireless modem with no range limit. It even reaches other dimensions."
+			]
+			dependencies: [
+				"096171118022D4B7"
+			]
+			rewards: [
+				{
+					id: "3DD4052757C0E6F5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "21B7DD765DC99FD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "05F00B465B739C62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "70CF9DF4D00DFCA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:wireless_modem_advanced"
+					}
+				}
+			]
+		}
+		{
+			id: "11F99E7D7A07CD74"
+			title: "Advanced Computer"
+			x: 14.2d
+			y: 11.92d
+			description: [
+				"It shows colors and you can use the mouse. Advanced monitors and turtles work the same way."
+			]
+			dependencies: [
+				"37EED92E4D356B01"
+			]
+			rewards: [
+				{
+					id: "46E1D9B7BC4DA1CC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "210B0033568892DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "242FD370EE1578D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "163AFA9CF8175E39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:computer_advanced"
+					}
+				}
+			]
+		}
+		{
+			id: "295E384886EC33E2"
+			title: "A Long Time Ago"
+			x: 12.0d
+			y: 11.92d
+			description: [
+				"On an advanced computer, type redirection. It is a small puzzle game about routing. It only looks like work."
+			]
+			dependencies: [
+				"11F99E7D7A07CD74"
+			]
+			shape: "heart"
+			icon: {
+				Count: 1b
+				id: "computercraft:monitor_advanced"
+			}
+			rewards: [
+				{
+					id: "0CC0A4FB8DBE7570"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "73128DC9E6B479F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 8
+				}
+				{
+					id: "0DC4B743AE5B22EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2FAEC7657C61691F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6C5ACC901439EF29"
+			title: "Games Inside"
+			x: 12.6d
+			y: 9.94d
+			description: [
+				"Type worm for a snake game, or adventure for a text game. Both come with every computer."
+				""
+				"{\"text\": \"Helper page: Computers and turtles\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/computers.md\"}}"
+			]
+			dependencies: [
+				"6B7756C6C82A7486"
+			]
+			shape: "heart"
+			icon: {
+				Count: 1b
+				id: "computercraft:computer_normal"
+			}
+			rewards: [
+				{
+					id: "63F7C14F436562BC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6728260EDE0F3F23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 4
+				}
+				{
+					id: "6A2720B7D2920931"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5F007729C403C3A6"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "02B68C3F8F4621FC"
+			title: "10 PRINT TOAST"
+			x: 16.4d
+			y: 7.96d
+			description: [
+				"Bread, redstone and a floppy disk. It runs no program at all. It is a keepsake."
+			]
+			dependencies: [
+				"0FEC4AA3A160A6ED"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "40C180CD6625513B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "129C53EF2277D748"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 4
+				}
+				{
+					id: "1C198B35A0092196"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "401C4959A95FE13D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:breakfast_program"
+					}
+				}
+			]
+		}
+		{
+			id: "4F103CB091F5BE0C"
+			title: "Other Tools"
+			x: 19.2d
+			y: 5.98d
+			description: [
+				"Craft a turtle with a diamond axe to cut trees, or a diamond hoe to farm. One tool on each side is allowed."
+			]
+			dependencies: [
+				"2EE8820F5BCE770F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:diamond_hoe"
+			}
+			rewards: [
+				{
+					id: "2A42177D4ADD277C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "39B5D2C7F7E216CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond_axe"
+					}
+				}
+				{
+					id: "2DA8ECFDE82FDBA9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4D299B1C89827B28"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1CBA5C429FD176E5"
+			title: "Sixth Sense"
+			x: 20.8d
+			y: 7.96d
+			description: [
+				"Advanced Peripherals gives your code new senses. The chat box reads and writes chat, the player detector finds players, the environment detector reads weather and time. Put them next to the computer."
+				""
+				"{\"text\": \"Helper page: Computers and turtles\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/computers.md\"}}"
+			]
+			dependencies: [
+				"32D95CECDD7B073E"
+			]
+			rewards: [
+				{
+					id: "6DF09D067E9A8530"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "66AE7BB21E7A6B98"
+					type: "choice"
+					table_id: 648988210068620307L
+				}
+				{
+					id: "2092966B00271AC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "1FAA477B7393D5EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "55326EF3F61BF191"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:peripheral_casing"
+					}
+					count: 3L
+				}
+				{
+					id: "60E05DE85EBA79A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:chat_box"
+					}
+				}
+				{
+					id: "1DB1AFE59C6C0EA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:player_detector"
+					}
+				}
+				{
+					id: "69092556EDACCFC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:environment_detector"
+					}
+				}
+			]
+		}
+		{
+			id: "5BA8431C6B8213D0"
+			title: "ME Bridge"
+			x: 21.4d
+			y: 9.94d
+			description: [
+				"Put it on your ME network and next to a computer. Your code can now count and order items. In this pack the MV assembler makes it from an advanced computer and an ME interface: AE2 meets ComputerCraft. ME Interface: see Sigma."
+				""
+				"{\"text\": \"Helper page: Computers and turtles\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/computers.md\"}}"
+			]
+			dependencies: [
+				"1CBA5C429FD176E5"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "28CF5C4BCD9A2F6A"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "566AC130DCC57A21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "computercraft:monitor_advanced"
+					}
+					count: 8
+				}
+				{
+					id: "63735AA50AB2E1D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "6495AD5133EDC5D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62691705738C9AFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:me_bridge"
+					}
+				}
+			]
+		}
+		{
+			id: "40F0C3A714D58843"
+			title: "Energy Detector"
+			x: 20.8d
+			y: 11.92d
+			description: [
+				"It sits between a cable and a machine and tells your code how much power flows through."
+			]
+			dependencies: [
+				"5BA8431C6B8213D0"
+			]
+			rewards: [
+				{
+					id: "6CAAD4D22402BDB5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "152E56D78CC0DF4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "5286BA84A7FF6DD9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "595D1D4D2BC0788C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:energy_detector"
+					}
+				}
+			]
+		}
+		{
+			id: "6A18A0BE6184A313"
+			title: "Ore Finder"
+			x: 20.8d
+			y: 4.0d
+			description: [
+				"The geo scanner lists the ores around it for your code. Put it next to a computer, or on a turtle that digs."
+			]
+			dependencies: [
+				"742F53D54491C700"
+			]
+			rewards: [
+				{
+					id: "588020BC2B93268F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2451F081376E81CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "606DB0D108B20719"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0F273B84D9CADD00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:geo_scanner"
+					}
+				}
+			]
+		}
+		{
+			id: "13B0630622BFC04C"
+			title: "Weak Automata Core"
+			x: 17.0d
+			y: 5.98d
+			description: [
+				"A turtle upgrade from Advanced Peripherals. It lets a turtle use items and touch the world more like a player. Press R and U on it."
+			]
+			dependencies: [
+				"742F53D54491C700"
+			]
+			rewards: [
+				{
+					id: "1563334EC4DF5F4E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "283F4603B5F9ABE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+				}
+				{
+					id: "3CA1CDDCE7C4B962"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "14A505B5FD205C13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:weak_automata_core"
+					}
+				}
+			]
+		}
+	]
+	title: "Hello, Turtle"
+}

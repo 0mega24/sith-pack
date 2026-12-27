@@ -1,0 +1,1592 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "mu_4"
+	group: "07650712D64BAD64"
+	icon: {
+		Count: 1b
+		id: "mekanismgenerators:fission_reactor_casing"
+	}
+	id: "122A76DA9A36C842"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/mu_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "51DB6583A272C7F1"
+			linked_quest: "744662ECB49D2E4F"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "591E83C985F1A290"
+			linked_quest: "22AE98232DA9BC65"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "72EA353A3C60371A"
+			title: "Suit Up"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Good news: this pack turned radiation off. The suit and the counter are for looks. The bad news: a reactor that overheats still blows up, with your house. Read the next steps slowly."
+			]
+			rewards: [
+				{
+					id: "36A3411B90571886"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1D8553D1107123EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:dosimeter"
+					}
+				}
+				{
+					id: "603A87B1BEA2DDA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4FBE0BAC334CDCE3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_mask"
+					}
+				}
+				{
+					id: "6C65239C0F98A707"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_gown"
+					}
+				}
+				{
+					id: "3112D051A6BB3995"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_pants"
+					}
+				}
+				{
+					id: "1E6DE2D2CD777866"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hazmat_boots"
+					}
+				}
+				{
+					id: "3F4D7F3FC505DCD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:geiger_counter"
+					}
+				}
+			]
+		}
+		{
+			id: "6C2BC3F5D39F328F"
+			title: "Fissile Fuel"
+			x: 10.696d
+			y: 5.328d
+			description: [
+				"Uranium goes through a few chemical machines and ends in the Isotopic Centrifuge as fissile fuel, the reactor's food. Press R on fissile fuel and follow it back one machine at a time."
+			]
+			dependencies: [
+				"72EA353A3C60371A"
+			]
+			rewards: [
+				{
+					id: "1FDA1886581F2266"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1149255AD473FC70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_lead"
+					}
+					count: 16
+				}
+				{
+					id: "4B920E35FF8D8357"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1B6C9AD0C8CEF67E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2E58CCD3D374299F"
+					type: "observation"
+					observe_type: 1
+					timer: 0L
+					to_observe: "#forge:ores/uranium"
+				}
+				{
+					id: "0E5170EDA4F7C53C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:yellow_cake_uranium"
+					}
+					count: 4L
+				}
+				{
+					id: "070862AE7CA4A581"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:isotopic_centrifuge"
+					}
+				}
+			]
+		}
+		{
+			id: "0FD6DB2DF78561C2"
+			title: "Reactor Walls"
+			x: 13.972d
+			y: 5.573d
+			description: [
+				"The fission reactor is a hollow box of Fission Reactor Casing. 5 wide, 5 deep and 5 high is a good first size. Flat walls, not edges, may use Reactor Glass so you can look in."
+			]
+			dependencies: [
+				"6C2BC3F5D39F328F"
+			]
+			rewards: [
+				{
+					id: "5368A0E6C3EA71AC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0FA75AEA63ABE96E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					count: 8
+				}
+				{
+					id: "66EDC408659FC499"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "147367F52C8F8264"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:reactor_glass"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "46F558B8EEDA169A"
+			title: "Fuel and Rods"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"Inside the box, stack Fission Fuel Assemblies into columns. Put one Control Rod Assembly on top of each column, touching the roof. A few columns are plenty to start."
+				""
+				"{\"text\": \"Helper page: Fission Reactor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/fission.md\"}}"
+			]
+			dependencies: [
+				"0FD6DB2DF78561C2"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanismgenerators:fission_fuel_assembly"
+			}
+			rewards: [
+				{
+					id: "3E0214F15F6E9740"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4609F6321E0D43D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_fuel_assembly"
+					}
+					count: 2
+				}
+				{
+					id: "0728CC36C3E249B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0AAEC0FA4575EFED"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4B5A995966F79F62"
+			title: "Reactor Ports"
+			x: 17.944d
+			y: 9.862d
+			description: [
+				"Swap wall blocks for Fission Reactor Ports. Sneak and right-click a port with the Configurator to set its job: one takes fuel and water in, one gives steam out, one gives waste out."
+				""
+				"{\"text\": \"Helper page: Fission Reactor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/fission.md\"}}"
+			]
+			dependencies: [
+				"46F558B8EEDA169A"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanismgenerators:fission_reactor_port"
+			}
+			rewards: [
+				{
+					id: "39943A86FEAEB307"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "495C15289E353D4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_mechanical_pipe"
+					}
+					count: 16
+				}
+				{
+					id: "675DFAB3975A879F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "57ED518F262EBE04"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1F74A615722D272D"
+			title: "Start It Low"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"Water in first, then fuel. Set a very low burn rate and press Activate. Never run it without water, and never let the waste fill up: it melts down and blows a hole in your base."
+				""
+				"{\"text\": \"Helper page: Fission Reactor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/fission.md\"}}"
+			]
+			dependencies: [
+				"4B5A995966F79F62"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6323F4EE46F636BC"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "7458A19612EFCE41"
+					type: "choice"
+					table_id: 3971777155910611191L
+				}
+				{
+					id: "3A9FA39A755B760A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "1285E0885090679E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "60FD6CBFCC71D9CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					count: 32L
+				}
+				{
+					id: "37CDAA60DCAE36DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_fuel_assembly"
+					}
+					count: 4L
+				}
+				{
+					id: "6A5AE0851593B431"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:control_rod_assembly"
+					}
+					count: 4L
+				}
+				{
+					id: "02659984FBC9C18F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_reactor_port"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "154E85254ECC2B2B"
+			title: "Turbine: the Shaft"
+			x: 12.304d
+			y: 12.772d
+			description: [
+				"The Industrial Turbine turns steam into power. Build a hollow box of Turbine Casing. Stack Turbine Rotors up from the middle of the floor, and put two blades on each rotor."
+			]
+			dependencies: [
+				"1F74A615722D272D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanismgenerators:turbine_rotor"
+			}
+			rewards: [
+				{
+					id: "7345B764BD37D878"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "676CCA0FDA59E20D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:turbine_blade"
+					}
+					count: 4
+				}
+				{
+					id: "25DA0ED5C05B94D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0CE11081EB7B8E82"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3C8CE64A3554E00C"
+			title: "Turbine: the Top"
+			x: 9.028d
+			y: 12.527d
+			description: [
+				"Put the Rotational Complex on top of the rotor column. Fill the rest of that layer, inside the walls, with Pressure Dispersers. Put Electromagnetic Coils right above the complex, touching it."
+			]
+			dependencies: [
+				"154E85254ECC2B2B"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanismgenerators:rotational_complex"
+			}
+			rewards: [
+				{
+					id: "65D6A656DFA2BC59"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "085BAE5AC20E4195"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pressure_disperser"
+					}
+					count: 8
+				}
+				{
+					id: "0AD4F39B8679A911"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "617BE48E5C915B8C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "257889B59A7369E8"
+			title: "Turbine: Vents, Valves"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"Above the disperser layer, swap wall or roof blocks for Turbine Vents. Below it, swap a wall block for a Turbine Valve and pipe the reactor's steam in there."
+			]
+			dependencies: [
+				"3C8CE64A3554E00C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanismgenerators:turbine_vent"
+			}
+			rewards: [
+				{
+					id: "74B6B776862066F1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "058291FFD4F24E43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:turbine_valve"
+					}
+					count: 2
+				}
+				{
+					id: "4337078BD8A7472A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "049A0457C63B6965"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3A446A19E057B283"
+			title: "Full Steam Ahead"
+			x: 5.056d
+			y: 8.238d
+			description: [
+				"When it forms, steam in means power out: take the power from a valve with a cable. Saturating Condensers above the dispersers turn steam back into water for the reactor."
+			]
+			dependencies: [
+				"257889B59A7369E8"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "254D9595796D8B6C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2142D72BC092234E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pressure_disperser"
+					}
+					count: 16
+				}
+				{
+					id: "7EBEA8A72C5736A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4879149F6B7A854B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "38040CDEFF5420B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:turbine_casing"
+					}
+					count: 16L
+				}
+				{
+					id: "0C9922D877609509"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:turbine_rotor"
+					}
+					count: 5L
+				}
+				{
+					id: "2E07CEE7C0CAC382"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:turbine_blade"
+					}
+					count: 10L
+				}
+				{
+					id: "351216E25A2EA4DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:rotational_complex"
+					}
+				}
+				{
+					id: "2970D9303224DD02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:electromagnetic_coil"
+					}
+					count: 4L
+				}
+				{
+					id: "0DDB8AAD8685588C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:saturating_condenser"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "57EDAD9C5DD5133E"
+			title: "Waste Into Pellets"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Nuclear waste is still worth something. The Isotopic Centrifuge turns it into plutonium; the Solar Neutron Activator turns it into polonium under open sky. Press R on the pellets. HDPE sheets: see Upsilon."
+			]
+			dependencies: [
+				"1F74A615722D272D"
+			]
+			rewards: [
+				{
+					id: "7AFE0CA56528BA10"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "581A1914BE54A57A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hdpe_sheet"
+					}
+					count: 16
+				}
+				{
+					id: "703E74CBE269134C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "370B71568FEA76F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "34EDDC8F29B3FFC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:solar_neutron_activator"
+					}
+				}
+				{
+					id: "51B9C6472193205E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_plutonium"
+					}
+				}
+				{
+					id: "7D5BA02EA6CA0E34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_polonium"
+					}
+				}
+			]
+		}
+		{
+			id: "54048CD2830FA977"
+			title: "SPS: the Box"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"The Supercritical Phase Shifter, SPS, turns polonium into antimatter. Build it as a hollow box of SPS Casing, with SPS Ports in the walls for polonium in and antimatter out."
+			]
+			dependencies: [
+				"57EDAD9C5DD5133E"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:sps_casing"
+			}
+			rewards: [
+				{
+					id: "0DC899232E479467"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "120BAA8E9DB83743"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:sps_casing"
+					}
+					count: 8
+				}
+				{
+					id: "1DE0C2F6E2F71B58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5B23E8FC5BAB6997"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "100400CC34C93A81"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3336B1A15666F5EB"
+			title: "SPS: the Coil"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"Put the Supercharged Coil inside the box, against an SPS Port, and run power into that port from outside. It needs a lot: build the turbine and a big battery first."
+			]
+			dependencies: [
+				"54048CD2830FA977"
+			]
+			rewards: [
+				{
+					id: "7664D54801F63AD4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "609242A8CA1AE329"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:sps_port"
+					}
+				}
+				{
+					id: "3787637F74104BDA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2F3CB19CD9255D85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "25338B292D7BCF14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:supercharged_coil"
+					}
+				}
+			]
+		}
+		{
+			id: "60B51509739ED3C8"
+			title: "Antimatter"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Feed polonium in and wait. A single antimatter pellet takes a long time and a mountain of power. The last tiers of Mekanism are paid in it."
+			]
+			dependencies: [
+				"3336B1A15666F5EB"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "748A14369EC95F40"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "4A5F83A2A19C062F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_polonium"
+					}
+					count: 4
+				}
+				{
+					id: "443E24C925A163E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7862FBA6D96C4942"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4C2C3F14AB16753C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:sps_casing"
+					}
+					count: 32L
+				}
+				{
+					id: "465C7DD306521D52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:sps_port"
+					}
+					count: 3L
+				}
+				{
+					id: "4562313E94A95B37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:supercharged_coil"
+					}
+				}
+				{
+					id: "4ACC203382597836"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:pellet_antimatter"
+					}
+				}
+				{
+					id: "515EB634105C5E82"
+					type: "advancement"
+					advancement: "mekanism:antimatter"
+				}
+			]
+		}
+		{
+			id: "275526480E7C1DE6"
+			title: "Jar Lid"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"A part made just for this pack: steel casings, plastic, glass and refined obsidian in a crafting table. It is rated for one small singularity. Keep it for the jar."
+			]
+			dependencies: [
+				"60B51509739ED3C8"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "5E57BF46C1592D0D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "71A31FBB5FC3F384"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hdpe_sheet"
+					}
+					count: 4
+				}
+				{
+					id: "34693771AB9EBA6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "777CB99E07B970A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1D9843C506FF2900"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:jar_lid"
+					}
+				}
+			]
+		}
+		{
+			id: "226B105D1BA41DFC"
+			title: "Waste Barrel"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Put a Radioactive Waste Barrel on the waste port. It stores the waste and slowly makes it harmless, so the reactor never fills up while you sleep."
+			]
+			dependencies: [
+				"275526480E7C1DE6"
+			]
+			rewards: [
+				{
+					id: "354E158529840CD3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "71E851EAFCA08362"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_lead"
+					}
+					count: 8
+				}
+				{
+					id: "3030F4658C0CE952"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "55751DA94553D451"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:radioactive_waste_barrel"
+					}
+				}
+			]
+		}
+		{
+			id: "0294CD7CCF78AF9F"
+			title: "Logic Adapter"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Swap a wall block for a Fission Reactor Logic Adapter. It turns the reactor's state into redstone. Read its modes in its window: one can stop the reactor when it gets hurt."
+				""
+				"{\"text\": \"Helper page: Fission Reactor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/fission.md\"}}"
+			]
+			dependencies: [
+				"226B105D1BA41DFC"
+			]
+			rewards: [
+				{
+					id: "3CFBDC3C08F79A25"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "48817FCCD97B4967"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "5ADE5070FFCCE354"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "599B943E47CC6DD1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fission_reactor_logic_adapter"
+					}
+				}
+			]
+		}
+		{
+			id: "46318FFBFC4CDBB6"
+			title: "Deuterium"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"An Electric Pump with a Filter Upgrade pumps heavy water instead of plain water. The Electrolytic Separator splits heavy water into deuterium, half of fusion fuel."
+			]
+			dependencies: [
+				"3A446A19E057B283"
+			]
+			rewards: [
+				{
+					id: "3403FEAF8B6DC2B4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1DEA1CC73AEF0B80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:electric_pump"
+					}
+				}
+				{
+					id: "465434F4B24C7173"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "004D159BC6F7900C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_filter"
+					}
+				}
+			]
+		}
+		{
+			id: "11B6228AA5252A35"
+			title: "Tritium"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Lithium from the brine tower goes to the Solar Neutron Activator, under open sky, and comes out as tritium, the other half. Press R on tritium to check the step between."
+			]
+			dependencies: [
+				"46318FFBFC4CDBB6"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "mekanism:solar_neutron_activator"
+			}
+			rewards: [
+				{
+					id: "1BDE7E3B0CA29E8C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "427BBCD3E0F347F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_chemical_tank"
+					}
+				}
+				{
+					id: "78E1C47FB4EA2DC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2619B61B9C888EEB"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "15607034600691AC"
+			title: "D-T Fuel"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"A Chemical Infuser joins deuterium and tritium into D-T fuel. Fill a Hohlraum with it: put the Hohlraum in the item slot of a chemical tank that holds the fuel."
+			]
+			dependencies: [
+				"46318FFBFC4CDBB6"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "mekanismgenerators:hohlraum"
+			}
+			rewards: [
+				{
+					id: "7DB01F2D2CBEDF15"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1D36385E3A2CBF4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_chemical_tank"
+					}
+				}
+				{
+					id: "242995315EB08391"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "22E14A042FC4FBD7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "07A3ABF0BC564EAC"
+			title: "Fusion: the Frame"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"The fusion reactor is not a plain box. Look up a picture of the Mekanism fusion reactor before the first block; it saves an hour. Frame blocks for the body, the controller on top."
+			]
+			dependencies: [
+				"46318FFBFC4CDBB6"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "mekanismgenerators:fusion_reactor_frame"
+			}
+			rewards: [
+				{
+					id: "110B2E84E3F5D38D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "02A407C7542D0CC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fusion_reactor_frame"
+					}
+					count: 8
+				}
+				{
+					id: "422AC8EEF8DAD20A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3AC9EC8BA9738DB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "639E0FD63FE22980"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "43C3203B1E0E2573"
+			title: "Fusion: the Laser"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Put the Laser Focus Matrix in a wall. Outside, point a Laser Amplifier at it, and fill the amplifier from Lasers until it is charged."
+			]
+			dependencies: [
+				"46318FFBFC4CDBB6"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "77BE42321BA152EE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5DE7A0BD7E7B2B7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:laser_amplifier"
+					}
+				}
+				{
+					id: "39FE1E403FFB0B24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "55DCC35F5FBDC99A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "713A079F7DA06431"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:laser"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0B2FB9A2508A0CE1"
+			title: "Star in a Box"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Put the filled Hohlraum in the controller and let the amplifier fire. Once lit, feed D-T fuel through the reactor ports and take the power out."
+			]
+			dependencies: [
+				"46318FFBFC4CDBB6"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "086B0F3C24E2161C"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "537143C781249397"
+					type: "choice"
+					table_id: 7709075396923877038L
+				}
+				{
+					id: "761765AAA07AC784"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "794E59845E870E6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3BC5555002D36E57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+				}
+				{
+					id: "2717EF33AA5D4E40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:fusion_reactor_frame"
+					}
+					count: 32L
+				}
+				{
+					id: "229594613ED8C343"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:laser_focus_matrix"
+					}
+				}
+				{
+					id: "5E0B7804879B57E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:hohlraum"
+					}
+				}
+				{
+					id: "63AADAE8394B4E6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:laser_amplifier"
+					}
+				}
+			]
+		}
+		{
+			id: "7B1A46AEF184C8B5"
+			title: "Gas Power"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Not ready for atoms? Mekanism's Gas-Burning Generator burns hydrogen, or far better, ethylene. Mekanism, GregTech and Powah meet in its second recipe; press R on it."
+			]
+			dependencies: [
+				"72EA353A3C60371A"
+			]
+			rewards: [
+				{
+					id: "0E272321FF457E12"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "68A45D109F7D0CA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:electrolytic_core"
+					}
+				}
+				{
+					id: "713D304E5046CFA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "68EF196D38A82C7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "208F637953CFFBEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:gas_burning_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "2C3089046A26C8C4"
+			title: "Plastic Blocks"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"GregTech and Mekanism Additions meet: an LV assembler stretches HDPE pellets and rubber plates into a pile of plastic blocks. Good for a clean, bright reactor room."
+				""
+				"{\"text\": \"Helper page: Mekanism tools, plastic and balloons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-tools.md\"}}"
+			]
+			dependencies: [
+				"7B1A46AEF184C8B5"
+			]
+			rewards: [
+				{
+					id: "3C6CC51CB40E536A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0DF76D068647DD59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hdpe_pellet"
+					}
+					count: 4
+				}
+				{
+					id: "071181113BFAF801"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6A3F2A90BA5DBB18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismadditions:white_plastic"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "25C4FDCCFB5356EA"
+			title: "Glass by the Stack"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"GregTech, Mekanism and Sith Companion meet: an HV assembler makes a full stack of Reactor Glass from compressed lead, glass and enriched iron."
+			]
+			dependencies: [
+				"0FD6DB2DF78561C2"
+			]
+			rewards: [
+				{
+					id: "09C7D1CE6082CA78"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4B6F89D126F096DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:reactor_glass"
+					}
+					count: 8
+				}
+				{
+					id: "33B8940815A3C185"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "47BB7A39CAF9CBDE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:lead_ingot_1"
+					}
+				}
+			]
+		}
+	]
+	title: "Fission, Fusion, Antimatter"
+}

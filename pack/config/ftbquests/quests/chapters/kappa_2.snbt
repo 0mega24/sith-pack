@@ -10,25 +10,42 @@
 	id: "718CBC714D022D06"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/kappa_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "0207B689EACC6D9F"
+			linked_quest: "73027A3606C4CE8A"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "480E6A3EAFA165AB"
+			linked_quest: "57482C7526034F12"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "0435F24BD6C0E8FD"
 			title: "Paste Makes Waste"
-			x: 2.85d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Mix coal, clay and lava into Dielectric Paste. Every Powah machine starts from this goo."
+				"Dielectric Paste is the goo every Powah machine starts from. Press R on it: coal, clay and lava make a stack. Then turn paste into Dielectric Casing."
+				""
+				"{\"text\": \"Helper page: Powah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/powah.md\"}}"
 			]
 			rewards: [
 				{
@@ -79,10 +96,10 @@
 		{
 			id: "394CBC29B6E3ABC7"
 			title: "Tiny But Mighty"
-			x: 6.675d
-			y: 4.3d
+			x: 10.696d
+			y: 5.328d
 			description: [
-				"Craft a basic capacitor and split it into tiny ones. Then pick a first generator."
+				"Capacitors set the tier of every Powah recipe. Craft a basic one, then press R on the tiny capacitor: the starter machines use those."
 			]
 			dependencies: [
 				"0435F24BD6C0E8FD"
@@ -127,10 +144,15 @@
 		{
 			id: "0DD54A600778FB40"
 			title: "Fuel Around"
-			x: 11.137d
-			y: 4.3d
+			x: 13.972d
+			y: 5.573d
 			description: [
-				"It burns furnace fuel and is the easy choice."
+				"The Starter Furnator burns furnace fuel and makes power. It is the easy first Powah generator. Put it near where the orb will stand."
+				""
+				"{\"text\": \"Helper page: Powah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/powah.md\"}}"
+			]
+			dependencies: [
+				"394CBC29B6E3ABC7"
 			]
 			rewards: [
 				{
@@ -169,30 +191,88 @@
 			]
 		}
 		{
-			id: "2D711536B49A156A"
-			title: "Lava Lunch"
-			x: 14.962d
-			y: 4.3d
+			id: "5513CB481574239A"
+			title: "Powah Cable"
+			x: 16.939d
+			y: 6.926d
 			description: [
-				"It burns lava, so use a pump or a tank to keep it fed."
+				"Powah cables join to anything that takes power. Run them from the Furnator to the place for the orb."
+			]
+			dependencies: [
+				"0DD54A600778FB40"
 			]
 			rewards: [
 				{
-					id: "1BF87168462A44E3"
+					id: "22480A652206526B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "10A74FA5B5BE9684"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+				{
+					id: "06B790CC42A0345A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "52DA09D14848766F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_cable_starter"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "7C32D5FD33DA3675"
+			title: "Rods Around the Orb"
+			x: 17.944d
+			y: 9.862d
+			description: [
+				"Place the Energizing Orb. Put rods at most 4 blocks away and run cable to the rods. Power the rods, not the orb: that is the mistake everybody makes once."
+				""
+				"{\"text\": \"Helper page: Powah: Energizing Orb\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-orb.md\"}}"
+			]
+			dependencies: [
+				"5513CB481574239A"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "powah:energizing_rod_starter"
+			}
+			rewards: [
+				{
+					id: "16DD4E244AEA0078"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "198EA135B5A654DB"
+					id: "7FF1F0701C364291"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:bucket"
+						id: "powah:energizing_rod_starter"
 					}
-					count: 4
+					count: 2
 				}
 				{
-					id: "38CD91FFA49C1C83"
+					id: "3B33AAE0B948D32D"
 					type: "item"
 					item: {
 						Count: 1b
@@ -203,70 +283,27 @@
 			]
 			tasks: [
 				{
-					id: "4FF432A8D06C8FBF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "powah:magmator_starter"
-					}
-				}
-			]
-		}
-		{
-			id: "42F8CA003CC832E2"
-			title: "Hot And Cold"
-			x: 18.787d
-			y: 4.3d
-			description: [
-				"Put it on a heat source such as lava and give it water. You need blaze powder to craft it."
-			]
-			rewards: [
-				{
-					id: "361661DE7BFBA05C"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "753970FBFD24052B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:blaze_powder"
-					}
-					count: 8
-				}
-				{
-					id: "09060C1CBF7FC9CE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "104DF804FD4E1037"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "powah:thermo_generator_starter"
-					}
+					id: "76EC3747D8F81650"
+					type: "checkmark"
 				}
 			]
 		}
 		{
 			id: "76D493C88ED33912"
-			title: "Orb-viously"
-			x: 1.83d
-			y: 7.55d
+			title: "The Energizing Orb"
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"Rods beam power into the orb and change the items inside. Iron and gold become Energized Steel."
+				"Right-click the orb with each item; an empty hand takes them out. The rods beam power until the recipe is done. Start with iron and gold: they become Energized Steel. Press U on the orb to see every recipe."
+				""
+				"{\"text\": \"Helper page: Powah: Energizing Orb\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-orb.md\"}}"
+			]
+			dependencies: [
+				"7C32D5FD33DA3675"
 			]
 			dependency_requirement: "one_completed"
-			shape: "hexagon"
-			size: 1.35d
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "2CFF26CA90396674"
@@ -327,72 +364,15 @@
 			]
 		}
 		{
-			id: "4A2ACDAB38C41EF6"
-			title: "Hard Cell"
-			x: 4.89d
-			y: 7.55d
+			id: "7998633360BE2485"
+			title: "Crystal Clear"
+			x: 12.304d
+			y: 12.772d
 			description: [
-				"Hardened cells and cables store and move far more power."
+				"Energize blaze powder into Blazing crystals and a diamond into a Niotic crystal. Each Powah tier needs its own crystal, and each costs more power."
 			]
 			dependencies: [
 				"76D493C88ED33912"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "7348F0FAAE6DFDCB"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "418DDB4EC2DE2D9D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "powah:steel_energized"
-					}
-					count: 8
-				}
-				{
-					id: "03CA18A7D72933C2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "2D3632599D556FFE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "powah:energy_cell_hardened"
-					}
-				}
-				{
-					id: "3DB2AE8A42285A46"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "powah:energy_cable_hardened"
-					}
-					count: 8L
-				}
-			]
-		}
-		{
-			id: "7998633360BE2485"
-			title: "Crystal Clear"
-			x: 7.95d
-			y: 7.55d
-			description: [
-				"Energize blaze powder and diamonds, because each tier of Powah needs its own crystal."
-			]
-			dependencies: [
-				"4A2ACDAB38C41EF6"
 			]
 			rewards: [
 				{
@@ -450,18 +430,76 @@
 			]
 		}
 		{
-			id: "13151DDED088EFBB"
-			title: "Glow Big"
-			x: 11.01d
-			y: 7.55d
+			id: "4A2ACDAB38C41EF6"
+			title: "Hard Cell"
+			x: 9.028d
+			y: 12.527d
 			description: [
-				"Build one reactor from 36 reactor blocks and feed it uraninite. Add coolant for more output."
+				"An Energy Cell stores power; hardened cells and cables move far more. Put a cell between the generators and the machines, so a quiet hour does not stop the orb."
 			]
 			dependencies: [
 				"7998633360BE2485"
 			]
-			shape: "diamond"
-			size: 1.35d
+			rewards: [
+				{
+					id: "7348F0FAAE6DFDCB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "418DDB4EC2DE2D9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:steel_energized"
+					}
+					count: 8
+				}
+				{
+					id: "03CA18A7D72933C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2D3632599D556FFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_cell_hardened"
+					}
+				}
+				{
+					id: "3DB2AE8A42285A46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_cable_hardened"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "13151DDED088EFBB"
+			title: "Glow Big"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"Mine uraninite deep down. Place 36 reactor blocks as a solid block 3 wide, 3 deep and 4 high; it forms by itself. Feed it uraninite. Coolant, such as water, gives more output."
+				""
+				"{\"text\": \"Helper page: Powah: Reactor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-reactor.md\"}}"
+			]
+			dependencies: [
+				"4A2ACDAB38C41EF6"
+			]
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "7D1E8271671C8C89"
@@ -518,16 +556,16 @@
 		{
 			id: "6D7DC467173780BC"
 			title: "Nitro Boost"
-			x: 14.07d
-			y: 7.55d
+			x: 5.056d
+			y: 8.238d
 			description: [
-				"The top Powah material costs a Nether Star and a large power supply."
+				"Nitro is the top Powah crystal. It costs a Nether Star and a lot of power, so use better rods first. Press R on it to see the orb recipe."
 			]
 			dependencies: [
 				"13151DDED088EFBB"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "2C1FCCCEC05896C5"
@@ -579,13 +617,631 @@
 			]
 		}
 		{
+			id: "2D711536B49A156A"
+			title: "Lava Lunch"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"The Magmator burns lava. Fill it from a bucket, or let a pump keep it full. Good next to a lava lake."
+				""
+				"{\"text\": \"Helper page: Powah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/powah.md\"}}"
+			]
+			dependencies: [
+				"0DD54A600778FB40"
+			]
+			rewards: [
+				{
+					id: "1BF87168462A44E3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "198EA135B5A654DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 4
+				}
+				{
+					id: "38CD91FFA49C1C83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4FF432A8D06C8FBF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:magmator_starter"
+					}
+				}
+			]
+		}
+		{
+			id: "19013DC6F5DFF095"
+			title: "Better Furnator"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Each Powah machine comes in tiers named after the crystals: starter, basic, hardened and up. A higher tier makes more. Press R on it."
+			]
+			dependencies: [
+				"2D711536B49A156A"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "28B00B889CF383F5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2BC9C2A657299579"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_basic"
+					}
+					count: 2
+				}
+				{
+					id: "203E423F35BAC52F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3391441C4EC24D5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:furnator_basic"
+					}
+				}
+			]
+		}
+		{
+			id: "410530907C1E8F96"
+			title: "Wired by GregTech"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"GregTech and Powah meet: an LV assembler makes two basic capacitors from red alloy plates, paste and copper. Press R on the capacitor to see it."
+			]
+			dependencies: [
+				"0435F24BD6C0E8FD"
+			]
+			rewards: [
+				{
+					id: "297A323FEE85D415"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5A308A4B99A826FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:red_alloy_plate"
+					}
+					count: 2
+				}
+				{
+					id: "057DE07DBCDCB8F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2509DE8FB9CB6B69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_basic"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2B3BA3BC587957CD"
+			title: "Plates, Not Crystals"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"In the assembler each better capacitor takes a metal plate plus a part from another mod: Mekanism alloy, Ars Nouveau source gem, Botania mana pearl. Press R to find yours."
+			]
+			dependencies: [
+				"394CBC29B6E3ABC7"
+			]
+			rewards: [
+				{
+					id: "2E04223F27460D0A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5AD8EC017EAAD3A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_plate"
+					}
+					count: 4
+				}
+				{
+					id: "29257469B3B40BFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "35A0F58F9388E1E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_hardened"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "29FB61076BC53B11"
+			title: "Diamond Split in Two"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Ars Nouveau and Powah meet: energize one diamond with two Source Gems and you get two Niotic crystals for the diamond, not one."
+			]
+			dependencies: [
+				"7998633360BE2485"
+			]
+			rewards: [
+				{
+					id: "1C1389926C303A33"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6F3A522C8319A535"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "22F49499E04A027B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5B7BCF869EAD4A0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_niotic"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4A5AF43C3E1C1C95"
+			title: "Spirit in a Chamber"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Ars Nouveau's Imbuement Chamber turns a Blazing crystal into a Spirited one. It needs Source from a jar nearby, and patience."
+			]
+			dependencies: [
+				"7998633360BE2485"
+			]
+			rewards: [
+				{
+					id: "34741459662C7565"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1850236CB96899EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_blazing"
+					}
+					count: 4
+				}
+				{
+					id: "6116A17E3700D7B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "708B191E99BA428C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0067A54340002C64"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_spirited"
+					}
+				}
+			]
+		}
+		{
+			id: "140071F3A3470128"
+			title: "Upgrade, Not Rebuild"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Flux Networks and Powah meet: in a GregTech assembler, a cell, two capacitors and flux dust make the next cell. Keep the old cell in the recipe; no need to start over."
+			]
+			dependencies: [
+				"4A2ACDAB38C41EF6"
+			]
+			rewards: [
+				{
+					id: "1E467CDF2418519F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3D7159666F185354"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_dust"
+					}
+					count: 8
+				}
+				{
+					id: "68C326E3C43E937A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "648ADCB0C75BD31A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "25C1BAB0AC13AB4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_cell_blazing"
+					}
+				}
+			]
+		}
+		{
+			id: "234D1E9F93C18711"
+			title: "Reactor, Next Tier"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Swap reactor blocks up in the assembler with a capacitor and a Mekanism alloy. You do not craft the blocks again from paste."
+				""
+				"{\"text\": \"Helper page: Powah: Reactor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-reactor.md\"}}"
+			]
+			dependencies: [
+				"13151DDED088EFBB"
+			]
+			rewards: [
+				{
+					id: "4F674CD5FA8C2EC7"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "560893BBB8603178"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
+					count: 4
+				}
+				{
+					id: "4FCD31E7DA1DB047"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "513C937036AF4FCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7E91F49F4F43286C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:reactor_hardened"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "511E0CEE54AD01A4"
+			title: "Six from One Star"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"GregTech and Powah meet: the Electric Blast Furnace turns a Blazing crystal and a Nether Star into six Nitro crystals."
+			]
+			dependencies: [
+				"6D7DC467173780BC"
+			]
+			rewards: [
+				{
+					id: "2BE1DD6B3EAD234F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4D8516BB221B1AEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_blazing"
+					}
+					count: 4
+				}
+				{
+					id: "7EA07B91010B665D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2A0C9802B31F76DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B494185C6DCDE4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_nitro"
+					}
+					count: 6L
+				}
+			]
+		}
+		{
+			id: "3A34FA048DC45F83"
+			title: "The Powah Manual"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"The book lists every Powah machine and how to build the reactor. Read it in bed."
+				""
+				"{\"text\": \"Helper page: Powah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/powah.md\"}}"
+			]
+			dependencies: [
+				"0435F24BD6C0E8FD"
+			]
+			rewards: [
+				{
+					id: "0188894216E42CCC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5CD039CC4DEED52A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+				{
+					id: "7B34E6563688185F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1EFBC173229A4DB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:book"
+					}
+				}
+			]
+		}
+		{
+			id: "7C4CA1EEE667CE29"
+			title: "Lightning Snowball"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Energize a snowball, then throw it. Lightning strikes where it lands. Not near the house, and not near the dog."
+			]
+			dependencies: [
+				"76D493C88ED33912"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "362150AD138B6060"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6DD34E9EE09A4A1C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:snowball"
+					}
+					count: 16
+				}
+				{
+					id: "1758FE48D5997F59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2F9927F34783B40F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:charged_snowball"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "582832C05431C2A2"
+			title: "Charge in a Chest"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"The Energy Hopper charges the items inside the box it points into. Put tools in a chest, put the hopper on it, give it power."
+			]
+			dependencies: [
+				"4A2ACDAB38C41EF6"
+			]
+			rewards: [
+				{
+					id: "3ED1F84886EEFAFC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "69FD54BB2D5DB10A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+				}
+				{
+					id: "649012D751B8D4C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "383C5E8EA8CB405F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_hopper_starter"
+					}
+				}
+			]
+		}
+		{
 			id: "06E98EF928AC56E9"
 			title: "Long Distance Relationship"
-			x: 18.15d
-			y: 7.55d
+			x: 5.071d
+			y: 14.0d
 			description: [
-				"Ender cells share their power over any distance."
+				"Ender Cells on the same channel share one store of power, at any distance. Put one at home and one at the mine."
 			]
+			dependencies: [
+				"4A2ACDAB38C41EF6"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -629,6 +1285,101 @@
 						id: "powah:ender_cell_basic"
 					}
 					count: 2L
+				}
+			]
+		}
+		{
+			id: "32D0BFE2434FDF04"
+			title: "Charge on the Go"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"The Player Transmitter charges what you carry. Right-click a Binding Card to bind it to you, then put it in the transmitter."
+			]
+			dependencies: [
+				"06E98EF928AC56E9"
+			]
+			rewards: [
+				{
+					id: "368DF0F6B8139A9F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "47E61C85D1325344"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_basic"
+					}
+					count: 2
+				}
+				{
+					id: "3E1D76C186DC8E45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2943246A03BD9A44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:binding_card"
+					}
+				}
+			]
+		}
+		{
+			id: "03A6D138205EE727"
+			title: "Cold Feet"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Dry Ice is the coolant the reactor likes best. Press R on it, and keep a stack next to the reactor."
+			]
+			dependencies: [
+				"13151DDED088EFBB"
+			]
+			rewards: [
+				{
+					id: "004BC7F5A098E897"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "34883A08073074D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:packed_ice"
+					}
+					count: 8
+				}
+				{
+					id: "434AFCB517AE87F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "63886639E369CB61"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:dry_ice"
+					}
+					count: 4L
 				}
 			]
 		}

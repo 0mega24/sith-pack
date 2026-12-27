@@ -1,0 +1,1532 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "mu_5"
+	group: "07650712D64BAD64"
+	icon: {
+		Count: 1b
+		id: "mekanism_extras:cosmic_control_circuit"
+	}
+	id: "1777574D71D7623F"
+	images: [
+		{
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/mu_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "616F5D8AFBE21EDF"
+			linked_quest: "365D5F0539EF1852"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "1C682330BC77BC63"
+			linked_quest: "773473573ED8157D"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "6DFD8D834B149EC8"
+			title: "Overclocked"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"Infuse atomic alloy with uranium to get Hypercharged Alloy, then craft Overclocked circuits. Evolved Mekanism starts here, one tier past Ultimate."
+				""
+				"{\"text\": \"Helper page: Mekanism after Ultimate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-extras.md\"}}"
+			]
+			rewards: [
+				{
+					id: "32431207053DBB99"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "5CF5F24FB385BCF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:overclocked_tier_installer"
+					}
+					count: 2
+				}
+				{
+					id: "455B2F25B5B12420"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "69BB65B2AF17BFAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "28E8F7DC79D3312B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:alloy_hypercharged"
+					}
+					count: 4L
+				}
+				{
+					id: "295DC2C5D0E62ADD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:overclocked_control_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7EE0D2FC99B85A79"
+			title: "Overclocked Factory"
+			x: 4.578d
+			y: 11.3d
+			description: [
+				"Sneak and right-click an Ultimate factory with the Overclocked Tier Installer, as you did with the first installer. The factory gets more slots and more speed."
+			]
+			dependencies: [
+				"6DFD8D834B149EC8"
+			]
+			rewards: [
+				{
+					id: "3EF1D6318AC90818"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "28F52E602CF1F69D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:alloy_hypercharged"
+					}
+					count: 2
+				}
+				{
+					id: "195493FF98ED2516"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1430987C8050BBB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "03329616644C5670"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:overclocked_enriching_factory"
+					}
+				}
+			]
+		}
+		{
+			id: "0AF9F1024C4433BC"
+			title: "Quantum"
+			x: 6.556d
+			y: 9.15d
+			description: [
+				"Make Subatomic Alloy in Mekanism's Antiprotonic Nucleosynthesizer. It eats antimatter, so the SPS of the last page comes first. Then craft Quantum circuits."
+			]
+			dependencies: [
+				"7EE0D2FC99B85A79"
+			]
+			rewards: [
+				{
+					id: "4C9076DDFC2E18D5"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "2171733BD7DE712E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:alloy_subatomic"
+					}
+					count: 4
+				}
+				{
+					id: "3ADA0761DB86611E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "122B3E4596126BC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "33E2441380B468E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:antiprotonic_nucleosynthesizer"
+					}
+				}
+				{
+					id: "78C9696B1F2AA556"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:quantum_control_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "514BA83BA5B4E334"
+			title: "The Alloyer"
+			x: 8.533d
+			y: 11.3d
+			description: [
+				"Evolved Mekanism's Alloyer joins several items into an alloy. Press U on it to see what it makes; the later tiers lean on it."
+			]
+			dependencies: [
+				"0AF9F1024C4433BC"
+			]
+			rewards: [
+				{
+					id: "6CDB8F020BB2C245"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "536AA91AF606024C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:alloy_subatomic"
+					}
+					count: 2
+				}
+				{
+					id: "1F095CA37704EAD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "29EC5D9274591753"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "15B03B8BACC50C0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:alloyer"
+					}
+				}
+			]
+		}
+		{
+			id: "7DA52B927B900E0F"
+			title: "APT: the Casing"
+			x: 10.511d
+			y: 9.15d
+			description: [
+				"The APT is a big Evolved Mekanism machine built from many blocks, like the reactors. Its body is APT Casing. Press U on the casing to see how it fits together."
+			]
+			dependencies: [
+				"514BA83BA5B4E334"
+			]
+			rewards: [
+				{
+					id: "0E7E6A1DA12881EE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4D74D2FB336BF5FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:apt_port"
+					}
+				}
+				{
+					id: "4AA10D9A42FB863C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "659428F446F379FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5AA526093B7F60BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:apt_casing"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "26B4207E81D8433B"
+			title: "APT: the Ports"
+			x: 12.489d
+			y: 11.3d
+			description: [
+				"Swap casing blocks in its walls for APT Ports. Set each port with the Configurator, like the reactor ports: something in, something out. Then give it power."
+			]
+			dependencies: [
+				"7DA52B927B900E0F"
+			]
+			rewards: [
+				{
+					id: "2CE38B01598DB91F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "48CEF41AEE8BBC58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_pressurized_tube"
+					}
+					count: 16
+				}
+				{
+					id: "2CE44DFE347A1A27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "080B4A114074F641"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5AD29CBB43FB8AE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:apt_port"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "5FEB0E8887AB4779"
+			title: "Better Gold"
+			x: 14.467d
+			y: 9.15d
+			description: [
+				"The APT makes Better Gold from gold ingots and spent nuclear waste, so you need a running fission reactor. Gold that went to a good school."
+			]
+			dependencies: [
+				"26B4207E81D8433B"
+			]
+			rewards: [
+				{
+					id: "78FC642F6FF1994D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "5B750B88D48B73C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_block"
+					}
+					count: 2
+				}
+				{
+					id: "51A6AB3BBAD203FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4F52EBB67C73446B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "09AF816141354FEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:ingot_better_gold"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0A4B0F17329CCEE4"
+			title: "The Chemixer"
+			x: 16.444d
+			y: 11.3d
+			description: [
+				"Evolved Mekanism's Chemixer mixes chemicals with items. Press U on it to see its recipes. It wants Singular Alloy and Dense circuits: craft both first, from Better Gold."
+			]
+			dependencies: [
+				"5FEB0E8887AB4779"
+			]
+			rewards: [
+				{
+					id: "629F8D3932DAE49A"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0D58F639F546D5C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_chemical_tank"
+					}
+					count: 2
+				}
+				{
+					id: "40CB21BA126B5BA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7CEEC1FCF47BFBCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "055FB98B07019314"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:chemixer"
+					}
+				}
+			]
+		}
+		{
+			id: "378D2C8BFBA1A246"
+			title: "Plaslitherite"
+			x: 18.422d
+			y: 9.15d
+			description: [
+				"Make Plaslitherite in the Chemixer. Press R on the ingot and follow it back: it is a long road, so start a few at once."
+			]
+			dependencies: [
+				"0A4B0F17329CCEE4"
+			]
+			rewards: [
+				{
+					id: "1E22E2DF890A8ABE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "061A810B785AE410"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 4
+				}
+				{
+					id: "2AAAEA86483FBCD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "5086B72894C510A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1FADF28FE0E9EBCB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:ingot_plaslitherite"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3846383AC4A81C65"
+			title: "Multiversal"
+			x: 20.4d
+			y: 11.3d
+			description: [
+				"Singular Alloy needs Better Gold; Exoversal Alloy needs Plaslitherite. With both, craft Dense and then Multiversal circuits, the top of Evolved Mekanism."
+			]
+			dependencies: [
+				"378D2C8BFBA1A246"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "087680D2BC9AF9EA"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "1E5FE48247A7FDF9"
+					type: "choice"
+					table_id: 1135025482972856958L
+				}
+				{
+					id: "787F5E1539217D41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0533D8DE93D15702"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6C9C9811A54F36FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:dense_control_circuit"
+					}
+					count: 2L
+				}
+				{
+					id: "5EBF84EE27D18176"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:multiversal_control_circuit"
+					}
+				}
+			]
+		}
+		{
+			id: "25008D3EBB792659"
+			title: "Absolutely Radiant"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Mekanism Extras is the other road past Ultimate. Compress glowstone with uranium oxide, enrich it, and infuse atomic alloy with it for Radiance Alloy. Then Absolute circuits."
+				""
+				"{\"text\": \"Helper page: Mekanism after Ultimate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-extras.md\"}}"
+			]
+			dependencies: [
+				"6DFD8D834B149EC8"
+			]
+			rewards: [
+				{
+					id: "63A4CE7E03B083D1"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4441DB045DFDD8B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:absolute_tier_installer"
+					}
+					count: 2
+				}
+				{
+					id: "64E6026237F2F277"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3EDE488F95C14412"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17CA9C525381ECC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:alloy_radiance"
+					}
+					count: 4L
+				}
+				{
+					id: "7EDE58E55C1A4BF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:absolute_control_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "58EFB0478A84A184"
+			title: "Absolute Factory"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"Sneak and right-click an Ultimate factory with the Absolute Tier Installer. Pick one road for each factory: Evolved or Extras, they do not stack."
+			]
+			dependencies: [
+				"25008D3EBB792659"
+			]
+			rewards: [
+				{
+					id: "1F004BDA90F9382F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4404361A13BEF32F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:alloy_radiance"
+					}
+					count: 2
+				}
+				{
+					id: "0AFFCB9E7F652E95"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "39616D3B8357BD1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "75CE12F85E1C21F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:absolute_enriching_factory"
+					}
+				}
+			]
+		}
+		{
+			id: "08099D1B289B7989"
+			title: "Two for One"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"GregTech and Mekanism Extras meet: an assembler joins a Mekanism circuit, a GregTech processor and two alloys into two circuits of the next tier. The crafting table gives one."
+			]
+			dependencies: [
+				"58EFB0478A84A184"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism_extras:supreme_control_circuit"
+			}
+			rewards: [
+				{
+					id: "35C1D6EFE0D06780"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "39C6B9D8C247E443"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:alloy_radiance"
+					}
+					count: 2
+				}
+				{
+					id: "52AB3C1FD3EC7C8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "297239BF5F661EEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "485E32ABECFD8440"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4025BB5232EE2F0E"
+			title: "Supreme Heat"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"React a netherite ingot with lava and superheated sodium for a molten gas. React that with lava and enriched radiance, and infuse radiance alloy with it: Thermonuclear Alloy."
+			]
+			dependencies: [
+				"08099D1B289B7989"
+			]
+			rewards: [
+				{
+					id: "3448A26DF13D75BA"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "7148C03EE31CD2CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:enriched_radiance"
+					}
+					count: 16
+				}
+				{
+					id: "05C801D623C4AF6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "48B960D4057B6B58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "279FA75BD5BAFCED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:alloy_thermonuclear"
+					}
+					count: 4L
+				}
+				{
+					id: "72A56977D999BE43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:supreme_control_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "13A283F37EE7DDC4"
+			title: "To Infinity"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Shining and Spectrum Alloy cost antimatter. Craft Cosmic circuits first, then Infinite ones, the top of Mekanism Extras."
+				""
+				"{\"text\": \"Helper page: Mekanism after Ultimate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-extras.md\"}}"
+			]
+			dependencies: [
+				"4025BB5232EE2F0E"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "25963913A24482CA"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5B6A930D2C0FCCED"
+					type: "choice"
+					table_id: 5249307569145263411L
+				}
+				{
+					id: "3E0A28B6E1935638"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "1E5E670FCEE95A07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6A46E2F6B8F483CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:cosmic_control_circuit"
+					}
+					count: 2L
+				}
+				{
+					id: "5F4FABDF4B876C94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:infinite_control_circuit"
+					}
+				}
+			]
+		}
+		{
+			id: "1C04788B7332D944"
+			title: "Naquadah Reactor"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"It is built like the Mekanism fusion reactor, from Naquadah Reactor Casing, with ports and a controller, the next step. The casing takes lead blocks and antimatter: press R."
+			]
+			dependencies: [
+				"13A283F37EE7DDC4"
+			]
+			rewards: [
+				{
+					id: "6162018FA858DC53"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "7CBA98C367323510"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:ingot_naquadah"
+					}
+					count: 4
+				}
+				{
+					id: "3BCB56B013D7961B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "753693E523122305"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5C436E7A577F0AD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:naquadah_reactor_casing"
+					}
+					count: 8L
+				}
+				{
+					id: "703D7BFBF1BD8C57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:naquadah_reactor_port"
+					}
+				}
+			]
+		}
+		{
+			id: "673AC67D569817B6"
+			title: "Naquadah"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Mine naquadah deep in the Overworld, or in the End where there is more. It feeds the biggest reactor of Mekanism Extras."
+				""
+				"{\"text\": \"Helper page: Mekanism after Ultimate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-extras.md\"}}"
+			]
+			dependencies: [
+				"1C04788B7332D944"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "06F756A0A97DDD80"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "76FD7B223016D742"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:ingot_naquadah"
+					}
+					count: 16
+				}
+				{
+					id: "0B0EE16ECD4E57AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "547DD52799E9D4FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "60690199DA895568"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+				{
+					id: "415ADAA35D79C9E5"
+					type: "observation"
+					observe_type: 1
+					timer: 0L
+					to_observe: "#forge:ores/naquadah"
+				}
+				{
+					id: "57065F3B21DB2DB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:naquadah_reactor_controller"
+					}
+				}
+			]
+		}
+		{
+			id: "031E791FE27A1536"
+			title: "Naquadah Hohlraum"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"Like fusion, it starts from a filled hohlraum, the Naquadah one. Press R on it for the fuel."
+			]
+			dependencies: [
+				"673AC67D569817B6"
+			]
+			rewards: [
+				{
+					id: "7ADEC1CDCB25E885"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6073715ADE3E8DCC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:ingot_naquadah"
+					}
+					count: 4
+				}
+				{
+					id: "47B41563169ACDF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "1CE47092CA358791"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "56B11CD40252D870"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:naquadah_hohlraum"
+					}
+				}
+			]
+		}
+		{
+			id: "2A72229239E7DA68"
+			title: "Powah Crystals"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Powah and Mekanism meet: a Combiner joins atomic alloy with a Niotic crystal for two Radiance Alloy, or with a Spirited crystal for two Hypercharged Alloy."
+			]
+			dependencies: [
+				"6DFD8D834B149EC8"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "223A7CDC07BE0967"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "60F2672670AC9B69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 2
+				}
+				{
+					id: "5E87AF72DCD48C97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2A4546D856B05176"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "78B93A0A74521CFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_niotic"
+					}
+				}
+				{
+					id: "392EDB53023E40B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_spirited"
+					}
+				}
+			]
+		}
+		{
+			id: "5658BB35FFADB3B5"
+			title: "The Second Road"
+			x: 2.4d
+			y: 4.0d
+			description: [
+				"Every later alloy can also be made in a Combiner with a GregTech, Draconic Evolution or Avaritia part, such as naquadah dust or a neutron nugget. Press R on an alloy to see both ways."
+			]
+			dependencies: [
+				"0AF9F1024C4433BC"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "evolvedmekanism:alloy_subatomic"
+			}
+			rewards: [
+				{
+					id: "0B44E9A9C3B06C79"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "18AD0EC40F184E5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 4
+				}
+				{
+					id: "3C3FA10E7909A746"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2785EEEBDB9F824B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "08184FF3FCDA538F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "74096A1A0A6C1AEB"
+			title: "Ludicrous Speed"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Mekanism Empowered goes past eight speed upgrades. Empowered Speed goes on top of the eight normal ones; Empowered Energy cuts the power cost again."
+				""
+				"{\"text\": \"Helper page: Mekanism after Ultimate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-extras.md\"}}"
+			]
+			dependencies: [
+				"7EE0D2FC99B85A79"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "18F94B8C6F660F9D"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "09DE6BE005BF8653"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_empowered:upgrade_auto_inserter"
+					}
+					count: 2
+				}
+				{
+					id: "3F18ED4CE40E512A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "600E0906C93A7903"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6CCFBAFA2044E445"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_empowered:upgrade_empowered_speed"
+					}
+				}
+				{
+					id: "1489316EF1A59908"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_empowered:upgrade_empowered_energy"
+					}
+				}
+			]
+		}
+		{
+			id: "336CD4C9E47BE5B9"
+			title: "Upgrades by Powah"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"GregTech, Powah and Mekanism meet: an HV assembler turns an Energy Tablet, a normal upgrade and two Niotic crystals into its Empowered version."
+				""
+				"{\"text\": \"Helper page: Mekanism after Ultimate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-extras.md\"}}"
+			]
+			dependencies: [
+				"74096A1A0A6C1AEB"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism_empowered:upgrade_empowered_speed"
+			}
+			rewards: [
+				{
+					id: "48EA843FCA89472E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "34A8AE9758B9FF18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_niotic"
+					}
+					count: 2
+				}
+				{
+					id: "78F883FB5106913D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "76B60263F02C5AB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1651C49244DC89A6"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "64C2AC55104D955D"
+			title: "Small Helpers"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Mekanism Empowered also has Fast Item Eject, Fast Item Insert, Auto Insert and I/O Capacity. Each does what its name says; read the tooltip first."
+			]
+			dependencies: [
+				"7EE0D2FC99B85A79"
+			]
+			rewards: [
+				{
+					id: "769BF8427BBC175C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "558BF2D04D835C90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_empowered:upgrade_io_capacity"
+					}
+				}
+				{
+					id: "7AE4E801E6F57FC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "15749C99529AC843"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_empowered:upgrade_fast_item_eject"
+					}
+				}
+			]
+		}
+		{
+			id: "54435605FFC12CAC"
+			title: "A Bigger Drive"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"Evolved Mekanism makes QIO drives far bigger than the Mekanism ones. Swap one into the Drive Array."
+			]
+			dependencies: [
+				"514BA83BA5B4E334"
+			]
+			rewards: [
+				{
+					id: "5538E92C5967837B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "63C999E5B618AE13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:qio_drive_base"
+					}
+				}
+				{
+					id: "2466AC291E8C9272"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "12C8892E5DB0A6D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7AEEF333873D9759"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:qio_drive_boosted"
+					}
+				}
+			]
+		}
+		{
+			id: "0845A43D250831D3"
+			title: "Better Gold Paxel"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"Pickaxe, axe and shovel in one, made of Better Gold. It is the shiniest tool you own."
+			]
+			dependencies: [
+				"5FEB0E8887AB4779"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "0F1DD9535E88B24D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3B2014A173BF17FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:ingot_better_gold"
+					}
+				}
+				{
+					id: "27072850FDB65110"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "68F3D7E5AD35937B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:better_gold_paxel"
+					}
+				}
+			]
+		}
+	]
+	title: "Evolved and Extras"
+}

@@ -10,10 +10,10 @@
 	id: "7901D8D25AF5C9CE"
 	images: [
 		{
-			x: 10.5d
-			y: 8.8d
-			width: 24.5d
-			height: 20.533d
+			x: 11.5d
+			y: 11.5d
+			width: 26.833d
+			height: 26.833d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/market_1.png"
 			order: -1
@@ -25,13 +25,16 @@
 		{
 			id: "53D6E7CDFCD37598"
 			title: "Open for Business"
-			x: 2.213d
-			y: 4.3d
+			x: 3.05d
+			y: 8.9d
 			description: [
 				"Quests and bounties pay coins. This is where you spend them."
 				"Click an offer, press the coins to pay, then take your goods. The offer opens again at once."
 				"The number below a name is the price."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			shape: "gear"
 			size: 1.35d
 			icon: {
@@ -60,12 +63,14 @@
 		{
 			id: "7EE34FA349BA05A5"
 			title: "Six Coins"
-			x: 6.037d
-			y: 4.3d
+			x: 6.95d
+			y: 8.9d
 			description: [
 				"Bronze, silver, gold, platinum, kyber, infinity."
 				"Nine of one make one of the next. It works the other way too: put one coin in the grid and get nine smaller ones."
+				"Keep some: the seals, the Lord Circuit and the creative items take coins too."
 			]
+			hide_dependency_lines: true
 			shape: "circle"
 			icon: {
 				Count: 1b
@@ -92,12 +97,13 @@
 		{
 			id: "08E0A792574FFDB9"
 			title: "Need Coins?"
-			x: 4.125d
-			y: 6.55d
+			x: 5.0d
+			y: 11.1d
 			description: [
 				"Look for the bounty pages lower in this list. Those jobs never run out."
 				"{\"text\": \"Show me the jobs\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2D73A7AB891E2A95\"}}"
 			]
+			hide_dependency_lines: true
 			shape: "circle"
 			icon: {
 				Count: 1b
@@ -115,8 +121,9 @@
 		{
 			id: "02F7A38F8AD3D91E"
 			title: "Steak Night"
-			x: 9.544d
-			y: 4.3d
+			x: 10.525d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:cooked_beef"
@@ -151,8 +158,9 @@
 		{
 			id: "1566CCD2C18EF8D5"
 			title: "Bread"
-			x: 12.731d
-			y: 4.3d
+			x: 13.775d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:bread"
@@ -187,8 +195,9 @@
 		{
 			id: "55373415A2BE100D"
 			title: "Emergency Cake"
-			x: 15.919d
-			y: 4.3d
+			x: 17.025d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:cake"
@@ -222,8 +231,9 @@
 		{
 			id: "38C5B62FE56DF2EE"
 			title: "Golden Carrots"
-			x: 19.106d
-			y: 4.3d
+			x: 20.275d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:golden_carrot"
@@ -258,8 +268,9 @@
 		{
 			id: "273AE6BE57808CB9"
 			title: "Golden Apples"
-			x: 11.137d
-			y: 6.55d
+			x: 12.15d
+			y: 11.1d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:golden_apple"
@@ -294,11 +305,14 @@
 		{
 			id: "40931BBFCD2EB1B2"
 			title: "Shiny Carrot"
-			x: 14.325d
-			y: 6.55d
+			x: 15.4d
+			y: 11.1d
 			description: [
 				"An enchanted golden carrot. Rabbits would riot."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "midashunger:enchanted_golden_carrot"
@@ -332,11 +346,14 @@
 		{
 			id: "684108949C69D8AA"
 			title: "Full Heal"
-			x: 17.512d
-			y: 6.55d
+			x: 18.65d
+			y: 11.1d
 			description: [
 				"Full health and a full belly, right now. Cheaper than a funeral."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:heart_of_the_sea"
@@ -375,8 +392,9 @@
 		{
 			id: "780DC45DB9987B4E"
 			title: "Torches"
-			x: 1.575d
-			y: 9.8d
+			x: 2.4d
+			y: 14.25d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:torch"
@@ -411,8 +429,9 @@
 		{
 			id: "01946BC0ADF6DF0E"
 			title: "Ladders"
-			x: 4.125d
-			y: 9.8d
+			x: 5.0d
+			y: 14.25d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:ladder"
@@ -447,11 +466,14 @@
 		{
 			id: "5ADA1A66B55F2135"
 			title: "Panic Blocks"
-			x: 6.675d
-			y: 9.8d
+			x: 7.6d
+			y: 14.25d
 			description: [
 				"A stack of stone to pillar up, wall off or bridge over. Creepers hate this trick."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:cobbled_deepslate"
@@ -486,8 +508,9 @@
 		{
 			id: "2EF56F0D1B19BDEB"
 			title: "Scaffolding"
-			x: 9.225d
-			y: 9.8d
+			x: 10.2d
+			y: 14.25d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:scaffolding"
@@ -522,11 +545,14 @@
 		{
 			id: "4C6DC67896F9CC7B"
 			title: "Water Bucket"
-			x: 11.775d
-			y: 9.8d
+			x: 12.8d
+			y: 14.25d
 			description: [
 				"Puts out fire, breaks falls, ends arguments with lava."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:water_bucket"
@@ -560,11 +586,14 @@
 		{
 			id: "445EFB5E8F61EB9D"
 			title: "Escape Pearls"
-			x: 14.325d
-			y: 9.8d
+			x: 15.4d
+			y: 14.25d
 			description: [
 				"Throw, teleport, regret nothing."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:ender_pearl"
@@ -599,8 +628,9 @@
 		{
 			id: "7D3CC6858A40ED7C"
 			title: "Arrows"
-			x: 16.875d
-			y: 9.8d
+			x: 18.0d
+			y: 14.25d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:arrow"
@@ -635,10 +665,12 @@
 		{
 			id: "7496DA81022D0D87"
 			title: "Rockets"
-			x: 19.425d
-			y: 9.8d
+			x: 20.6d
+			y: 14.25d
 			description: [
 				"For your wings."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
 			dependencies: [
 				"00E6632B2BB60B9F"
@@ -679,8 +711,9 @@
 		{
 			id: "0A95122E1B50A635"
 			title: "Glass"
-			x: 1.575d
-			y: 13.05d
+			x: 2.4d
+			y: 17.4d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:glass"
@@ -715,8 +748,9 @@
 		{
 			id: "0B127CEAAEB72AB3"
 			title: "Wool"
-			x: 4.125d
-			y: 13.05d
+			x: 5.0d
+			y: 17.4d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:white_wool"
@@ -751,8 +785,9 @@
 		{
 			id: "2AEC0F97ABD66563"
 			title: "Oak Logs"
-			x: 6.675d
-			y: 13.05d
+			x: 7.6d
+			y: 17.4d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:oak_log"
@@ -787,8 +822,9 @@
 		{
 			id: "1CD090AF4A40B6F3"
 			title: "Bricks"
-			x: 9.225d
-			y: 13.05d
+			x: 10.2d
+			y: 17.4d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:bricks"
@@ -823,8 +859,9 @@
 		{
 			id: "3D22243A10F074E2"
 			title: "Quartz Blocks"
-			x: 1.575d
-			y: 15.3d
+			x: 2.4d
+			y: 19.6d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:quartz_block"
@@ -859,8 +896,9 @@
 		{
 			id: "76D4BCD693BB0480"
 			title: "Concrete"
-			x: 4.125d
-			y: 15.3d
+			x: 5.0d
+			y: 19.6d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:white_concrete"
@@ -895,8 +933,9 @@
 		{
 			id: "558C33E8CCA474C9"
 			title: "Lanterns"
-			x: 6.675d
-			y: 15.3d
+			x: 7.6d
+			y: 19.6d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:lantern"
@@ -931,8 +970,9 @@
 		{
 			id: "24C01CCAE0346F80"
 			title: "Dye Box"
-			x: 9.225d
-			y: 15.3d
+			x: 10.2d
+			y: 19.6d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:red_dye"
@@ -1007,8 +1047,9 @@
 		{
 			id: "32C7D8AB283BFCEA"
 			title: "String"
-			x: 11.775d
-			y: 13.05d
+			x: 12.8d
+			y: 17.4d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:string"
@@ -1043,8 +1084,9 @@
 		{
 			id: "0D95B165946D3F4C"
 			title: "Coal"
-			x: 14.325d
-			y: 13.05d
+			x: 15.4d
+			y: 17.4d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:coal"
@@ -1079,8 +1121,9 @@
 		{
 			id: "36D0F3D5B502130E"
 			title: "Leather"
-			x: 16.875d
-			y: 13.05d
+			x: 18.0d
+			y: 17.4d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:leather"
@@ -1115,8 +1158,9 @@
 		{
 			id: "3EE1A1CBCE973AAD"
 			title: "Redstone"
-			x: 19.425d
-			y: 13.05d
+			x: 20.6d
+			y: 17.4d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:redstone"
@@ -1151,8 +1195,9 @@
 		{
 			id: "232C6836AAAE04C0"
 			title: "Lapis"
-			x: 11.775d
-			y: 15.3d
+			x: 12.8d
+			y: 19.6d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:lapis_lazuli"
@@ -1187,8 +1232,9 @@
 		{
 			id: "63F4AB89B2D8B919"
 			title: "Slime Balls"
-			x: 14.325d
-			y: 15.3d
+			x: 15.4d
+			y: 19.6d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:slime_ball"
@@ -1223,8 +1269,9 @@
 		{
 			id: "2215ACA061C3C95F"
 			title: "Nether Quartz"
-			x: 16.875d
-			y: 15.3d
+			x: 18.0d
+			y: 19.6d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:quartz"
@@ -1259,8 +1306,9 @@
 		{
 			id: "18A5ABB446F4FF7B"
 			title: "Iron"
-			x: 19.425d
-			y: 15.3d
+			x: 20.6d
+			y: 19.6d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:iron_ingot"

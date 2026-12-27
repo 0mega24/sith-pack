@@ -10,25 +10,42 @@
 	id: "0ABACB78C69D8B86"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/upsilon_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "485CFFA03DD33511"
+			linked_quest: "2E95DFD28E633B32"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "2D90446EE1229696"
+			linked_quest: "0E7BE2AEFF643407"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "5FB1801309D818DD"
 			title: "Break Stuff"
-			x: 2.212d
-			y: 4.3d
+			x: 2.6d
+			y: 9.95d
 			description: [
-				"The Block Breaker breaks the block in front of it. Point it away from your house."
+				"The Simple Block Breaker breaks the block in front of it. Put a pickaxe or another tool inside, or it does nothing. Press Render Area to see which block it hits. Point it away from your house."
+				""
+				"{\"text\": \"Helper page: Just Dire Things\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/just-dire-things.md\"}}"
 			]
 			rewards: [
 				{
@@ -67,12 +84,65 @@
 			]
 		}
 		{
+			id: "6FF3CFF90229A91D"
+			title: "When It Works"
+			x: 5.143d
+			y: 9.95d
+			description: [
+				"Every Just Dire Things machine has a redstone button in its screen. It decides how the machine listens to redstone. If a machine sits still, look at that button first."
+			]
+			dependencies: [
+				"5FB1801309D818DD"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:redstone_torch"
+			}
+			rewards: [
+				{
+					id: "1AC7C20B2036DA0A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "07A1327FAA62E079"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lever"
+					}
+					count: 4
+				}
+				{
+					id: "6709282978ED37AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6C993681790D9698"
+					type: "checkmark"
+				}
+			]
+		}
+		{
 			id: "2FDDEF2966C04F0C"
 			title: "Place Stuff"
-			x: 6.037d
-			y: 4.3d
+			x: 7.686d
+			y: 9.95d
 			description: [
-				"The Block Placer puts blocks down. Pair it with a breaker and you have a cobble farm, a tree farm, a lifestyle."
+				"The Simple Block Placer puts the blocks inside it down in front of it. A placer and a breaker aimed at the same spot make a small farm."
+				""
+				"{\"text\": \"Helper page: Just Dire Things\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/just-dire-things.md\"}}"
+			]
+			dependencies: [
+				"6FF3CFF90229A91D"
 			]
 			rewards: [
 				{
@@ -113,10 +183,15 @@
 		{
 			id: "7FD6D53E2F8FABA6"
 			title: "Click Stuff"
-			x: 9.862d
-			y: 4.3d
+			x: 10.229d
+			y: 9.95d
 			description: [
-				"The Clicker right-clicks for you. Levers, cows, villagers. It does not get bored."
+				"The Simple Clicker right-clicks with the item inside it: levers, doors, animals. You can set how long it holds the click. It does not get bored."
+				""
+				"{\"text\": \"Helper page: Just Dire Things\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/just-dire-things.md\"}}"
+			]
+			dependencies: [
+				"2FDDEF2966C04F0C"
 			]
 			rewards: [
 				{
@@ -155,12 +230,63 @@
 			]
 		}
 		{
+			id: "31B6D623397651CC"
+			title: "A Cow Machine"
+			x: 12.771d
+			y: 9.95d
+			description: [
+				"Put two cows in a small pen. Place a Clicker facing them with wheat inside. It feeds the cows and they get calves. Keep the pen small, or the clicker misses."
+			]
+			dependencies: [
+				"7FD6D53E2F8FABA6"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:wheat"
+			}
+			rewards: [
+				{
+					id: "3A26DE2AED248F60"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1D6C39E1287CA976"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat"
+					}
+					count: 32
+				}
+				{
+					id: "72A94670EBE09AA9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "647401E00562C06B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
 			id: "4695693C71C1760D"
 			title: "Watch Stuff"
-			x: 2.212d
-			y: 6.55d
+			x: 15.314d
+			y: 9.95d
 			description: [
-				"The Sensor sends a redstone signal when it sees a block or a mob it knows."
+				"The Simple Sensor gives a redstone signal when it sees a block or a mob that you set in its filter. Put it next to the machine it should start."
+			]
+			dependencies: [
+				"31B6D623397651CC"
 			]
 			rewards: [
 				{
@@ -201,10 +327,13 @@
 		{
 			id: "01F756672C33F965"
 			title: "Pick Up After Yourself"
-			x: 6.037d
-			y: 6.55d
+			x: 17.857d
+			y: 9.95d
 			description: [
-				"The Item Collector pulls dropped items in. Your mob farm floor will thank you."
+				"Click the side of a chest to place the Item Collector on it. It pulls dropped items around it into that chest. Your farm floor will thank you."
+			]
+			dependencies: [
+				"4695693C71C1760D"
 			]
 			rewards: [
 				{
@@ -243,76 +372,18 @@
 			]
 		}
 		{
-			id: "1ACE4B982638CA12"
-			title: "Fluid Logistics"
-			x: 9.862d
-			y: 6.55d
-			description: [
-				"A Fluid Collector and a Fluid Placer. Drain the ocean, one bucket at a time. Very fast buckets."
-			]
-			rewards: [
-				{
-					id: "76EF22D954E24BAC"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "4210432BB1C5C930"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bucket"
-					}
-					count: 4
-				}
-				{
-					id: "49A0223DE3550A7D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "130D5B4B46C68B50"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "4D5C445E98B4F150"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:fluidcollectort1"
-					}
-				}
-				{
-					id: "162B58E406C00243"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:fluidplacert1"
-					}
-				}
-			]
-		}
-		{
 			id: "49322EDD3723ACDC"
 			title: "Smarter Machines"
-			x: 2.212d
-			y: 8.8d
+			x: 20.4d
+			y: 9.95d
 			description: [
-				"Tier 2 breaker, placer and clicker. They use power, act faster and reach farther. They also read filters."
+				"The Advanced Breaker, Placer and Clicker run on FE, work faster and read filters. A GregTech Assembler (MV) also makes each one from a Simple one, a Celestigem and an MV Robot Arm."
 			]
-			shape: "hexagon"
-			size: 1.35d
+			dependencies: [
+				"01F756672C33F965"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "62B96C52A36806C3"
@@ -374,40 +445,42 @@
 			]
 		}
 		{
-			id: "52B3BD81DC5D8055"
-			title: "Remote Inventory"
-			x: 6.037d
-			y: 8.8d
+			id: "1ACE4B982638CA12"
+			title: "Fluid Logistics"
+			x: 4.675d
+			y: 12.1d
 			description: [
-				"The Player Accessor lets pipes reach into a player's inventory. Ask before you use it on a friend."
+				"The Fluid Collector picks up fluid in front of it, the Fluid Placer puts it down. Drain a lake or fill a moat, one very fast bucket at a time."
 			]
-			optional: true
+			dependencies: [
+				"2FDDEF2966C04F0C"
+			]
 			rewards: [
 				{
-					id: "527B6344AF4E1443"
+					id: "76EF22D954E24BAC"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 5
 				}
 				{
-					id: "274B6943B8251815"
+					id: "4210432BB1C5C930"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:ender_pearl"
+						id: "minecraft:bucket"
 					}
-					count: 8
+					count: 4
 				}
 				{
-					id: "40F5F8E230A63C0C"
+					id: "49A0223DE3550A7D"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
+					count: 5
 				}
 				{
-					id: "1BC2309EDE90DDEA"
+					id: "130D5B4B46C68B50"
 					type: "item"
 					item: {
 						Count: 1b
@@ -418,11 +491,161 @@
 			]
 			tasks: [
 				{
-					id: "3BF56CCC41626337"
+					id: "4D5C445E98B4F150"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "justdirethings:playeraccessor"
+						id: "justdirethings:fluidcollectort1"
+					}
+				}
+				{
+					id: "162B58E406C00243"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:fluidplacert1"
+					}
+				}
+			]
+		}
+		{
+			id: "76059414E91E1130"
+			title: "Settings Copier"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"The Machine Settings Copier copies the area, filters and redstone of one machine to the next. Set up one machine well, then copy it."
+			]
+			dependencies: [
+				"2FDDEF2966C04F0C"
+			]
+			rewards: [
+				{
+					id: "57022E58A85827DA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "46D972745714D097"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "0FAEB848888FE995"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1B9FD4643D03EED9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:machinesettingscopier"
+					}
+				}
+			]
+		}
+		{
+			id: "060DD808DEAB178C"
+			title: "Drop Stuff"
+			x: 9.225d
+			y: 12.1d
+			description: [
+				"The Simple Dropper throws the items inside it out into the world, at the speed you set in its screen."
+			]
+			dependencies: [
+				"7FD6D53E2F8FABA6"
+			]
+			rewards: [
+				{
+					id: "04A324AA4019A0AC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "00C14DF491B107A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "552522DA2635B49B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "69F587F1BD486BBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:droppert1"
+					}
+				}
+			]
+		}
+		{
+			id: "234680831A800BC4"
+			title: "Cyclic Clicks Too"
+			x: 11.5d
+			y: 12.1d
+			description: [
+				"Cyclic has its own clicker, the Item User. Here a GregTech Assembler (MV) makes it from amber, an electric motor and a dispenser. Two mods, one finger."
+				""
+				"{\"text\": \"Helper page: Cyclic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cyclic.md\"}}"
+			]
+			dependencies: [
+				"7FD6D53E2F8FABA6"
+			]
+			rewards: [
+				{
+					id: "44DAE662BABFE121"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1712040373132A52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:gem_amber"
+					}
+					count: 2
+				}
+				{
+					id: "02D54A69654FC7D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0DD120736F5C1968"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:user"
 					}
 				}
 			]
@@ -430,10 +653,15 @@
 		{
 			id: "57C6E8E1114B3481"
 			title: "XP Piggy Bank"
-			x: 9.862d
-			y: 8.8d
+			x: 20.6d
+			y: 6.0d
 			description: [
-				"The Experience Holder stores your levels and gives them back. Enchanting without the grind."
+				"The Experience Holder keeps your levels in a block. Put them in before a risky trip, take them out to enchant."
+				""
+				"{\"text\": \"Helper page: Experience, stored and spent\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/experience.md\"}}"
+			]
+			dependencies: [
+				"01F756672C33F965"
 			]
 			rewards: [
 				{
@@ -481,12 +709,129 @@
 			]
 		}
 		{
-			id: "0D4E8A253B850CF9"
-			title: "Pokemob"
-			x: 14.325d
-			y: 4.3d
+			id: "52B3BD81DC5D8055"
+			title: "Remote Inventory"
+			x: 20.6d
+			y: 8.0d
 			description: [
-				"The Creature Catcher holds one mob. Throw it again to let the mob out. Do not put a creeper in your pocket."
+				"The Player Accessor lets pipes of any mod, like Mekanism, reach into one player's inventory. Ask before you use it on a friend."
+			]
+			dependencies: [
+				"01F756672C33F965"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "527B6344AF4E1443"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "274B6943B8251815"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "40F5F8E230A63C0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1BC2309EDE90DDEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3BF56CCC41626337"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:playeraccessor"
+					}
+				}
+			]
+		}
+		{
+			id: "4082E836D39D96AE"
+			title: "Turtle Brains"
+			x: 18.325d
+			y: 12.1d
+			description: [
+				"Advanced Peripherals cores make ComputerCraft turtles smarter. Here a GregTech Assembler (HV) makes the End Automata Core with a Celestigem: three mods in one part."
+			]
+			dependencies: [
+				"49322EDD3723ACDC"
+			]
+			rewards: [
+				{
+					id: "7BE412C4B1883491"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "687644A5A6EB9704"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "4FDB9BDD46A9CE3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "0C3AE8D3B2B3022C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "541E4EC5BD3A8BDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advancedperipherals:end_automata_core"
+					}
+				}
+			]
+		}
+		{
+			id: "0D4E8A253B850CF9"
+			title: "Mob in a Ball"
+			x: 13.775d
+			y: 12.1d
+			description: [
+				"Throw the Creature Catcher at a mob to catch it. Throw it again to let the mob out. Do not carry a creeper home."
+			]
+			dependencies: [
+				"31B6D623397651CC"
 			]
 			rewards: [
 				{
@@ -536,10 +881,13 @@
 		{
 			id: "24580AFEB355B8B1"
 			title: "Return to Sender"
-			x: 18.15d
-			y: 4.3d
+			x: 2.4d
+			y: 8.0d
 			description: [
-				"The Totem of Death Recall takes you back to where you died. Your stuff is still there. Probably."
+				"After you die, use the Totem of Death Recall and it takes you back to the spot. Get your things quickly."
+			]
+			dependencies: [
+				"6FF3CFF90229A91D"
 			]
 			rewards: [
 				{
@@ -588,12 +936,14 @@
 		{
 			id: "118A624433A7F3AA"
 			title: "Rocket Stick"
-			x: 14.325d
-			y: 6.55d
+			x: 2.4d
+			y: 12.1d
 			description: [
-				"The Blazejet Wand throws you forward. Aim first. Then aim again."
+				"The Blazejet Wand throws you forward where you look. Aim first. Then aim again."
 			]
-			shape: "diamond"
+			dependencies: [
+				"5FB1801309D818DD"
+			]
 			rewards: [
 				{
 					id: "3F4B7A7A6BB1601A"
@@ -642,12 +992,14 @@
 		{
 			id: "61341DEF05CA6E45"
 			title: "Walk Through Walls"
-			x: 18.15d
-			y: 6.55d
+			x: 3.3d
+			y: 14.8d
 			description: [
-				"The Voidshift Wand moves you through solid blocks. Walls are now a suggestion."
+				"The Voidshift Wand moves you through solid blocks. Look at what is behind the wall before you go, and never use it near lava."
 			]
-			shape: "diamond"
+			dependencies: [
+				"118A624433A7F3AA"
+			]
 			rewards: [
 				{
 					id: "6647C29472E726D9"
@@ -696,12 +1048,14 @@
 		{
 			id: "74A2889DD41C54E1"
 			title: "Make Your Own Door"
-			x: 14.325d
-			y: 8.8d
+			x: 5.643d
+			y: 14.8d
 			description: [
-				"The Eclipse Gate Wand opens a hole in a wall for a short time. Anyone can walk through it. Anyone."
+				"The Eclipsegate Wand opens a hole in a wall for a short time. Anyone can walk through it, so not in your own front wall."
 			]
-			shape: "diamond"
+			dependencies: [
+				"61341DEF05CA6E45"
+			]
 			rewards: [
 				{
 					id: "18AC936EC5A8F244"
@@ -749,12 +1103,16 @@
 		}
 		{
 			id: "53FECD7B4563BD15"
-			title: "Recolor Everything"
-			x: 18.15d
-			y: 8.8d
+			title: "Change Its Kind"
+			x: 6.95d
+			y: 12.1d
 			description: [
-				"The Polymorphic Wand changes the color of wool, glass and more. Interior design, now with magic."
+				"The Polymorphic Wand changes a mob into another mob of its kind: animals into animals, monsters into monsters. You do not get to choose. Neither does the cow."
 			]
+			dependencies: [
+				"2FDDEF2966C04F0C"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -803,13 +1161,17 @@
 		}
 		{
 			id: "09605576D0AF2397"
-			title: "Now You're Thinking"
-			x: 1.787d
-			y: 12.05d
+			title: "Two Doors"
+			x: 20.6d
+			y: 12.1d
 			description: [
-				"Blazegold and an eye of ender make a Portal Gun. Shoot two portals and walk between them."
+				"Blazegold and an eye of ender make the Portal Gun. Shoot one portal, then the other, and walk between them."
+				""
+				"{\"text\": \"Helper page: Just Dire Things\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/just-dire-things.md\"}}"
 			]
-			shape: "hexagon"
+			dependencies: [
+				"49322EDD3723ACDC"
+			]
 			rewards: [
 				{
 					id: "24AAE5E1CE701FB4"
@@ -857,11 +1219,11 @@
 		}
 		{
 			id: "17DE8255E1AE2D2E"
-			title: "Thinking With Fluids"
-			x: 4.762d
-			y: 12.05d
+			title: "Portal Fluid"
+			x: 19.7d
+			y: 14.8d
 			description: [
-				"A Portal Fluid Catalyst in polymorphic fluid makes unstable portal fluid. Tier 3 Goo makes it stable."
+				"Throw a Portal Fluid Catalyst into Polymorphic Fluid. The result is unstable: put VoidShimmer Goo next to it to make it stable."
 			]
 			dependencies: [
 				"09605576D0AF2397"
@@ -914,16 +1276,14 @@
 		{
 			id: "72026D123894DF85"
 			title: "Portal Gun Mk II"
-			x: 7.737d
-			y: 12.05d
+			x: 17.357d
+			y: 14.8d
 			description: [
-				"Fill its canister with portal fluid. Portals now reach far, far away."
+				"Fill its canister with Portal Fluid. Now the portals reach far, far away."
 			]
 			dependencies: [
 				"17DE8255E1AE2D2E"
 			]
-			shape: "hexagon"
-			size: 1.35d
 			rewards: [
 				{
 					id: "4DC6E4689D871913"
@@ -972,12 +1332,14 @@
 		{
 			id: "11810A7487DD5548"
 			title: "Time Is a Crystal"
-			x: 10.659d
-			y: 12.05d
+			x: 16.05d
+			y: 12.1d
 			description: [
-				"Tier 4 Goo turns Budding Amethyst into a Budding Time Crystal. Wait for it to grow. Patience is the irony here."
+				"Shadowpulse Goo turns Budding Amethyst into a Budding Time Crystal. Budding Amethyst cannot be moved, so carry the goo to a geode. Mine the crystals when they are grown."
 			]
-			shape: "octagon"
+			dependencies: [
+				"49322EDD3723ACDC"
+			]
 			rewards: [
 				{
 					id: "432A7E2909F05EAB"
@@ -1025,72 +1387,15 @@
 			]
 		}
 		{
-			id: "358B33F769EE4AEC"
-			title: "Speed It Up"
-			x: 13.528d
-			y: 12.05d
+			id: "279CBED84EF0852F"
+			title: "Liquid Time"
+			x: 12.671d
+			y: 14.8d
 			description: [
-				"The Time Wand makes crops, furnaces and machines go faster. Your farm is now on espresso."
+				"Throw a Time Crystal into Polymorphic Fluid to make Time Fluid. Do not drink it. You will be late."
 			]
 			dependencies: [
 				"11810A7487DD5548"
-			]
-			shape: "diamond"
-			rewards: [
-				{
-					id: "71BA3D7AC2004E0D"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "526A87036CD6DA1E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bone_meal"
-					}
-					count: 64
-				}
-				{
-					id: "585B2996A2F432EA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "6679AE459006AB32"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "1B84A03E7F9339A2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:time_wand"
-					}
-				}
-			]
-		}
-		{
-			id: "279CBED84EF0852F"
-			title: "Liquid Time"
-			x: 16.397d
-			y: 12.05d
-			description: [
-				"Throw a Time Crystal into polymorphic fluid. Do not drink it. You will be late."
-			]
-			dependencies: [
-				"358B33F769EE4AEC"
 			]
 			rewards: [
 				{
@@ -1138,18 +1443,74 @@
 			]
 		}
 		{
-			id: "4562EB9388146FBC"
-			title: "The Paradox Machine"
-			x: 19.266d
-			y: 12.05d
+			id: "358B33F769EE4AEC"
+			title: "Speed It Up"
+			x: 10.329d
+			y: 14.8d
 			description: [
-				"Eclipse Alloy, time crystals and liquid time. It undoes things. Use it with care. Or with no care, then use it again."
+				"Charge the Time Wand with power and fill it with Time Fluid. Then click a crop, a furnace or a machine and it works faster for a while. Your farm is now on espresso."
 			]
 			dependencies: [
 				"279CBED84EF0852F"
 			]
+			rewards: [
+				{
+					id: "71BA3D7AC2004E0D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "526A87036CD6DA1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 64
+				}
+				{
+					id: "585B2996A2F432EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6679AE459006AB32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1B84A03E7F9339A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:time_wand"
+					}
+				}
+			]
+		}
+		{
+			id: "4562EB9388146FBC"
+			title: "The Paradox Machine"
+			x: 7.986d
+			y: 14.8d
+			description: [
+				"It takes a snapshot of an area and brings back the raw ores and mobs that were there. Nothing else, so not your house. Each time costs a lot of power and Time Fluid."
+			]
+			dependencies: [
+				"358B33F769EE4AEC"
+			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "1E024857AE5689DE"

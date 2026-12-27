@@ -10,10 +10,10 @@
 	id: "64F65DA64D067C58"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 9.5d
+			width: 26.833d
+			height: 22.167d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/market_5.png"
 			order: -1
@@ -25,11 +25,14 @@
 		{
 			id: "3B1BD2DA3B7FC1D3"
 			title: "Bronze Box"
-			x: 2.0d
-			y: 4.3d
+			x: 2.833d
+			y: 8.9d
 			description: [
 				"Something small. Sometimes something not so small."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "kubejs:bronze_coin"
@@ -60,8 +63,9 @@
 		{
 			id: "3D77562DFDFDB7EE"
 			title: "Silver Box"
-			x: 5.4d
-			y: 4.3d
+			x: 6.3d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "kubejs:silver_coin"
@@ -92,8 +96,9 @@
 		{
 			id: "7BFB58AC75A907AF"
 			title: "Gold Box"
-			x: 8.8d
-			y: 4.3d
+			x: 9.767d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "kubejs:gold_coin"
@@ -124,8 +129,9 @@
 		{
 			id: "65783121DD6C47C5"
 			title: "Platinum Box"
-			x: 2.0d
-			y: 6.55d
+			x: 2.833d
+			y: 11.1d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "kubejs:platinum_coin"
@@ -156,8 +162,9 @@
 		{
 			id: "3F9341AA974E409F"
 			title: "Kyber Box"
-			x: 5.4d
-			y: 6.55d
+			x: 6.3d
+			y: 11.1d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "kubejs:kyber_coin"
@@ -188,11 +195,12 @@
 		{
 			id: "1C5BCE22C23DAEC8"
 			title: "Infinity Box"
-			x: 8.8d
-			y: 6.55d
+			x: 9.767d
+			y: 11.1d
 			description: [
 				"Everything in here is worth it. Probably."
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "kubejs:infinity_coin"
@@ -223,8 +231,9 @@
 		{
 			id: "24EDF6F1180DE020"
 			title: "Second Chance"
-			x: 12.2d
-			y: 4.3d
+			x: 13.233d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:totem_of_undying"
@@ -258,11 +267,14 @@
 		{
 			id: "01B5B3A9852B0FC6"
 			title: "Notch Apple"
-			x: 15.6d
-			y: 4.3d
+			x: 16.7d
+			y: 8.9d
 			description: [
 				"The legendary snack. Eat it before the boss, not after."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:enchanted_golden_apple"
@@ -296,11 +308,14 @@
 		{
 			id: "5D2415B358814482"
 			title: "Eternal Steak"
-			x: 19.0d
-			y: 4.3d
+			x: 20.167d
+			y: 8.9d
 			description: [
 				"Food that never runs out. Never cook again."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "artifacts:eternal_steak"
@@ -334,11 +349,14 @@
 		{
 			id: "575A03D54120E8D6"
 			title: "Crystal Heart"
-			x: 12.2d
-			y: 6.55d
+			x: 13.233d
+			y: 11.1d
 			description: [
 				"More hearts, as long as you wear it."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "artifacts:crystal_heart"
@@ -372,11 +390,14 @@
 		{
 			id: "7773C54BE0EDA58B"
 			title: "Cloud in a Bottle"
-			x: 15.6d
-			y: 6.55d
+			x: 16.7d
+			y: 11.1d
 			description: [
 				"Jump again in the air."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "artifacts:cloud_in_a_bottle"
@@ -410,8 +431,8 @@
 		{
 			id: "496069261342BF5F"
 			title: "Spare Wings"
-			x: 19.0d
-			y: 6.55d
+			x: 20.167d
+			y: 11.1d
 			dependencies: [
 				"00E6632B2BB60B9F"
 			]
@@ -450,11 +471,14 @@
 		{
 			id: "2FD557822B10DFB5"
 			title: "Nether Star"
-			x: 1.575d
-			y: 9.8d
+			x: 2.4d
+			y: 14.25d
 			description: [
 				"A Wither's worth of loot, without the Wither."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:nether_star"
@@ -488,8 +512,8 @@
 		{
 			id: "5AF6CE7DF79B9E1F"
 			title: "Netherite"
-			x: 4.125d
-			y: 9.8d
+			x: 5.0d
+			y: 14.25d
 			dependencies: [
 				"60B109467167A853"
 			]
@@ -528,8 +552,8 @@
 		{
 			id: "3BC5572CBA65DEB7"
 			title: "Shulker Boxes"
-			x: 6.675d
-			y: 9.8d
+			x: 7.6d
+			y: 14.25d
 			dependencies: [
 				"67394ED0B4A8B034"
 			]
@@ -569,8 +593,8 @@
 		{
 			id: "38EE25436452FA7E"
 			title: "Gaia Spirits"
-			x: 9.225d
-			y: 9.8d
+			x: 10.2d
+			y: 14.25d
 			dependencies: [
 				"5E6646DDD27AAF80"
 			]
@@ -610,8 +634,8 @@
 		{
 			id: "5A556A0CC18C5978"
 			title: "Warden Tendril"
-			x: 2.85d
-			y: 12.05d
+			x: 3.7d
+			y: 16.45d
 			dependencies: [
 				"706FD312DAE9855F"
 			]
@@ -650,8 +674,8 @@
 		{
 			id: "37C5CC57BAAF5DA1"
 			title: "Draconium"
-			x: 5.4d
-			y: 12.05d
+			x: 6.3d
+			y: 16.45d
 			dependencies: [
 				"6057747A9519B2E7"
 			]
@@ -691,8 +715,8 @@
 		{
 			id: "6B8E54C9D17C7795"
 			title: "Mythic Material"
-			x: 7.95d
-			y: 12.05d
+			x: 8.9d
+			y: 16.45d
 			dependencies: [
 				"579403F246135BB8"
 			]
@@ -732,8 +756,8 @@
 		{
 			id: "3BC5F5759918EAF3"
 			title: "Awakened Draconium"
-			x: 11.775d
-			y: 9.8d
+			x: 12.8d
+			y: 14.25d
 			dependencies: [
 				"1C64A7A891B31315"
 			]
@@ -773,8 +797,8 @@
 		{
 			id: "7B8353C043F87D0D"
 			title: "Antimatter"
-			x: 14.325d
-			y: 9.8d
+			x: 15.4d
+			y: 14.25d
 			dependencies: [
 				"60B51509739ED3C8"
 			]
@@ -814,8 +838,8 @@
 		{
 			id: "27023382F5A30914"
 			title: "Nitro Crystals"
-			x: 16.875d
-			y: 9.8d
+			x: 18.0d
+			y: 14.25d
 			dependencies: [
 				"6D7DC467173780BC"
 			]
@@ -855,8 +879,8 @@
 		{
 			id: "2850DB54DE719754"
 			title: "Chaos Shard"
-			x: 19.425d
-			y: 9.8d
+			x: 20.6d
+			y: 14.25d
 			dependencies: [
 				"28E99F81B0474D25"
 			]
@@ -895,8 +919,8 @@
 		{
 			id: "5583C04A210CEEA9"
 			title: "Neutronium"
-			x: 13.05d
-			y: 12.05d
+			x: 14.1d
+			y: 16.45d
 			dependencies: [
 				"0411EED8BCDA63E3"
 			]
@@ -936,8 +960,8 @@
 		{
 			id: "369E1485A46C1B19"
 			title: "Infinity Catalyst"
-			x: 15.6d
-			y: 12.05d
+			x: 16.7d
+			y: 16.45d
 			dependencies: [
 				"0743A9FB5932FE3B"
 			]
@@ -976,10 +1000,12 @@
 		{
 			id: "5D1F35E427B6D57F"
 			title: "Infinity Ingot"
-			x: 18.15d
-			y: 12.05d
+			x: 19.3d
+			y: 16.45d
 			description: [
 				"You could make one. But you could also not."
+				""
+				"{\"text\": \"Helper page: Re-Avaritia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/avaritia.md\"}}"
 			]
 			dependencies: [
 				"7D22DB6D2436C92B"

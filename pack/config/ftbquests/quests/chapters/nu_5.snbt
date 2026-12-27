@@ -1,0 +1,1307 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "nu_5"
+	group: "57595D2AC74AFF00"
+	icon: {
+		Count: 1b
+		id: "botania:flight_tiara"
+	}
+	id: "40B9FA889E1BA4BC"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/nu_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "6A728772AB69B08E"
+			linked_quest: "6D7DC467173780BC"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "16970556DCCA50F9"
+			linked_quest: "05AB2D0952F28D6B"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "31BE2DE2A407E48C"
+			title: "Mana Pickaxe"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"A Manasteel Pickaxe fixes itself with mana from a tablet or ring in your bag. Carry one, and it does not break."
+			]
+			rewards: [
+				{
+					id: "6C5CE8FD3CF4816F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "204F5E83B1180D10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "28F01981FE6195F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "192EF56934DC5649"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_pick"
+					}
+				}
+			]
+		}
+		{
+			id: "4C92541AF390B981"
+			title: "Band of Mana"
+			x: 11.5d
+			y: 5.3d
+			description: [
+				"A ring that stores mana for your tools. Rings go in the Curios slots: open your bag and click the Curios tab. Fill the ring in a pool first."
+			]
+			dependencies: [
+				"31BE2DE2A407E48C"
+			]
+			rewards: [
+				{
+					id: "170DB36C6580DA78"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6511E0EEBF3EE007"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+				}
+				{
+					id: "3F5EF3AAF41BA13E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5F3815DD388E1DFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_ring"
+					}
+				}
+			]
+		}
+		{
+			id: "3595D91EA15F9CE2"
+			title: "Band of Aura"
+			x: 15.518d
+			y: 6.075d
+			description: [
+				"This ring makes a little mana by itself while you wear it, and fills your tools and tablets. Slow, but free."
+			]
+			dependencies: [
+				"4C92541AF390B981"
+			]
+			rewards: [
+				{
+					id: "5B02EFB7C65388C3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2A993A0B7C2FE7CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 8
+				}
+				{
+					id: "2536AAABD20D1FC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6D2B654D08BF031E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:aura_ring"
+					}
+				}
+			]
+		}
+		{
+			id: "247A625E760326D9"
+			title: "Ring of Magnet"
+			x: 18.1d
+			y: 9.05d
+			description: [
+				"Items on the ground fly to you while you wear it. Sneak to stop it for a moment."
+			]
+			dependencies: [
+				"3595D91EA15F9CE2"
+			]
+			rewards: [
+				{
+					id: "2A360D9529F2330F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2BAE00030B1B4ACD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "0A7730F623F26BEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2B1B7EF82AC920CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:magnet_ring"
+					}
+				}
+			]
+		}
+		{
+			id: "0F6D1783B782EF9C"
+			title: "Rod of the Lands"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"Right-click to place dirt, paid with mana. Never run out of blocks for a bridge again."
+			]
+			dependencies: [
+				"247A625E760326D9"
+			]
+			rewards: [
+				{
+					id: "4D6A58B38CE1DA61"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "637317DBA46658D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dirt"
+					}
+					count: 32
+				}
+				{
+					id: "748231FD946CDB51"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "45FC4679FA039413"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:dirt_rod"
+					}
+				}
+			]
+		}
+		{
+			id: "21E433CA290B2F96"
+			title: "Walking Sash"
+			x: 11.5d
+			y: 12.8d
+			description: [
+				"The Sojourner's Sash makes you walk faster and step up full blocks. It goes in the belt slot."
+			]
+			dependencies: [
+				"0F6D1783B782EF9C"
+			]
+			rewards: [
+				{
+					id: "37CA52BE21441AD7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0DAE91F2A80F36E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sugar"
+					}
+					count: 8
+				}
+				{
+					id: "7A9ACBEE4BAB34CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5BE9787C91A6C232"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:travel_belt"
+					}
+				}
+			]
+		}
+		{
+			id: "772AFA28F12E7A55"
+			title: "Rod of the Skies"
+			x: 7.482d
+			y: 12.025d
+			description: [
+				"Right-click to fly up high in a jump. It needs a rest after each use. You take no fall damage for a short time after it."
+			]
+			dependencies: [
+				"21E433CA290B2F96"
+			]
+			rewards: [
+				{
+					id: "0E41CA5C8E43F3E9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "677CBA0E27C1AF66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 8
+				}
+				{
+					id: "7F7C2EFBB253AAE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7836A79A3907AE18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:tornado_rod"
+					}
+				}
+			]
+		}
+		{
+			id: "5E5AC6493D3C198F"
+			title: "Fly Royal"
+			x: 4.9d
+			y: 9.05d
+			description: [
+				"The Flugel Tiara lets you fly, paid with mana and made with Gaia Spirits. Your flight time runs out while you fly. Land before the bar is empty, or you fall."
+			]
+			dependencies: [
+				"772AFA28F12E7A55"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "5EF86FCDC58F75EC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2F6A6BD17E215046"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_tablet"
+					}
+				}
+				{
+					id: "0D05097FD23E876D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "22EA5429FAEB27FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05C5483485F81881"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:flight_tiara"
+					}
+				}
+			]
+		}
+		{
+			id: "62F92E77EA89DE31"
+			title: "Super Plate"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"The Mana Infuser of Mythic Botany is a better plate for the elven metal. It takes four season runes too. Floor: gold blocks on the four sides, shimmerrock in the middle and the corners."
+				""
+				"{\"text\": \"Helper page: Mythic Botany and Botanic Additions\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mythic-botany.md\"}}"
+			]
+			dependencies: [
+				"40E25371D68F9A5C"
+			]
+			rewards: [
+				{
+					id: "32A8CCB8D4B856A6"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1594483419F5C849"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elementium_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "446D7FF4A4D9F4DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7483E383F2F1DF86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1211C00317E8B73A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:mana_infuser"
+					}
+				}
+			]
+		}
+		{
+			id: "2FC63A192CDDA2C9"
+			title: "Elf Metal"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Drop elementium, dragonstone and pixie dust on the infuser and feed it 1,500,000 mana for one ingot. Fill your pool well before you start."
+				""
+				"{\"text\": \"Helper page: Mythic Botany and Botanic Additions\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mythic-botany.md\"}}"
+			]
+			dependencies: [
+				"62F92E77EA89DE31"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1776FE913797812D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2063839EDCA05F5C"
+					type: "choice"
+					table_id: 3053806398455524751L
+				}
+				{
+					id: "5D941816EA40DC9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "1BD48ED7A03372B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "304F3DA88204AFCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:alfsteel_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "2DAC82B318C32477"
+			title: "Alf Shatterer"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"The alfsteel pickaxe is the terrasteel one, made better. The smithing needs an Alfsteel Upgrade: a witch killed with an elementium sword drops it now and then."
+			]
+			dependencies: [
+				"62F92E77EA89DE31"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "382DAC3D4BFA27F7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "56D7175D2935ECD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:alfsteel_nugget"
+					}
+					count: 4
+				}
+				{
+					id: "0A1083F8B7DB9569"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1EA9D26BA093122C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5C0859548D7745E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:alfsteel_pick"
+					}
+				}
+			]
+		}
+		{
+			id: "675037CCBC869663"
+			title: "Alfsteel Armor"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Armor of the elven metal, the best of Botania. Start with the chestplate. Each piece uses up one Alfsteel Upgrade."
+			]
+			dependencies: [
+				"62F92E77EA89DE31"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "3CC2388D20CE6587"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "404C9099D1C4F8BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:alfsteel_nugget"
+					}
+					count: 4
+				}
+				{
+					id: "14E611CF21DE578B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6BD096BE3E608A32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3C8CCC7856F77793"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:alfsteel_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "02EC97B73359E063"
+			title: "Mana Lapis"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Botanic Additions adds more to Botania. In this pack a mana pool turns lapis into Mana Lapis. Its other blocks start here."
+			]
+			dependencies: [
+				"4C92541AF390B981"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7C9CFBA1638C9688"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3A8CA772087108BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+				{
+					id: "1395436130363B56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2CDE4B217F64D64C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicadds:mana_lapis"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2B2C99868BF25876"
+			title: "Goddess Alloy"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Gaiasteel is the top metal of Botanic Additions. Press R for the Botania way, or Powah meets Botania: energize a Gaia ingot, terrasteel and a Nitro crystal for two."
+				""
+				"{\"text\": \"Helper page: Mythic Botany and Botanic Additions\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mythic-botany.md\"}}"
+			]
+			dependencies: [
+				"02EC97B73359E063"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "1CEA0376E96AFEC1"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "090B70A024A918C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 4
+				}
+				{
+					id: "194480BEFA3D0476"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7436649C40A237F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "54B70B1FC147A01A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicadds:gaiasteel_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "269257303A9A745B"
+			title: "Gaia Band of Mana"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"The biggest mana ring of Botanic Additions. Wear it in a ring slot and your tools have mana for a long time."
+			]
+			dependencies: [
+				"2B2C99868BF25876"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "3D83E48641C425DA"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "66375864E2669BA9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicadds:gaiasteel_nugget"
+					}
+					count: 4
+				}
+				{
+					id: "3B91AE3A220D729E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "0151D96512379DCC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "649C06C79977EBBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicadds:mana_ring_gaia"
+					}
+				}
+			]
+		}
+		{
+			id: "78F3D9FA99B43E02"
+			title: "Sculk Petal"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Throw a spore blossom in a pool with 100,000 mana and it comes back as a Sculk Petal of Botanic Additions."
+			]
+			dependencies: [
+				"3595D91EA15F9CE2"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "288EFB0032B94ECF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4345917FA21FA2BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spore_blossom"
+					}
+				}
+				{
+					id: "1BCD98303A1B6FB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "754C48C29882F9AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicadds:sculk_petal"
+					}
+				}
+			]
+		}
+		{
+			id: "78C1BB4DA8583316"
+			title: "Shifting Crust"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Rod of the Shifting Crust swaps blocks. Sneak and right-click a block to pick it, then right-click other blocks to change them into it."
+			]
+			dependencies: [
+				"0F6D1783B782EF9C"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "45E9B4E4BD553E06"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2D2DB079A7DF5F98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_bricks"
+					}
+					count: 32
+				}
+				{
+					id: "0AE95E57F655397E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "27C8AC826B3B9D9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:exchange_rod"
+					}
+				}
+			]
+		}
+		{
+			id: "22CDD695BCC8DB1F"
+			title: "Rainbow Bridge"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Rod of the Bifrost makes a rainbow bridge in front of you that fades after a while. You can walk on it over gaps."
+			]
+			dependencies: [
+				"0F6D1783B782EF9C"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0442930192B80EA7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4C6DA878C326100E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:dragonstone"
+					}
+					count: 2
+				}
+				{
+					id: "3C5B261B740E0DC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2ECC104FD720E149"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7E8D98B5159E3916"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rainbow_rod"
+					}
+				}
+			]
+		}
+		{
+			id: "40E25371D68F9A5C"
+			title: "Viking Credentials"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"The Rune of Asgard is a Mythic Botany rune of the nine worlds. A netherite ingot, the Rod of the Bifrost and three runes on the altar make it. The Mana Infuser needs it."
+			]
+			dependencies: [
+				"22CDD695BCC8DB1F"
+			]
+			rewards: [
+				{
+					id: "7465C5EDEBEBA94D"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "7113816B1AE6C6E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+				{
+					id: "47FC94BDDCA60F23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "5A31B8E1F642A33F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "684A091144F6F170"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:asgard_rune"
+					}
+				}
+			]
+		}
+		{
+			id: "093A1FAE33B283E0"
+			title: "Greatest Band"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Mythic Botany's Greatest Band of Mana holds more mana than any Botania ring. It needs an Alfsteel Upgrade, like the Alf Shatterer."
+			]
+			dependencies: [
+				"4C92541AF390B981"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0F6EC4F943E74A43"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6F65ABDBC20D1416"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "3BC3E94530630E08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5EFDED08EB854E08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "124741548EBE6CA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:mana_ring_greatest"
+					}
+				}
+			]
+		}
+		{
+			id: "08DFA8DD5D4407DD"
+			title: "Ring of the Mantle"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"It makes you mine faster while you wear it, and pays with mana."
+			]
+			dependencies: [
+				"31BE2DE2A407E48C"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5A8FC8835F1C29EC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0055D4530A9B1C01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 8
+				}
+				{
+					id: "6B348D6368A64C6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7AF0DE270BDFA4C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mining_ring"
+					}
+				}
+			]
+		}
+		{
+			id: "5939504773A04492"
+			title: "Ring of Far Reach"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"You reach blocks a few steps farther away. Nice for building high walls."
+			]
+			dependencies: [
+				"247A625E760326D9"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "750C128A060C8468"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "786BF8CF5845CC6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:scaffolding"
+					}
+					count: 16
+				}
+				{
+					id: "295FD52659328FA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "39FD68A966A23BF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:reach_ring"
+					}
+				}
+			]
+		}
+		{
+			id: "066E0A85911D05E8"
+			title: "Dice of Fate"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Gaia called with a Gaia Spirit Ingot instead of terrasteel is harder, and can drop this dice. Roll it for a relic you do not have yet."
+			]
+			dependencies: [
+				"5E5AC6493D3C198F"
+			]
+			shape: "heart"
+			optional: true
+			rewards: [
+				{
+					id: "41630B6C4D4B9D4C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "05A135326846DFE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 4
+				}
+				{
+					id: "76A11948729B568E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7EB7EAE7B558A0B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "320ECCC9F1B1D718"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:dice"
+					}
+				}
+			]
+		}
+		{
+			id: "12A4CA8C6FFEE9CE"
+			title: "Mana Enchanter"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"It puts enchantments from books on tools. In this pack it also takes enchantments that usually clash, like Mending with Infinity. Open its Lexica page to build it."
+			]
+			dependencies: [
+				"31BE2DE2A407E48C"
+			]
+			shape: "heart"
+			icon: {
+				Count: 1b
+				id: "botania:enchanter"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "09862A12594ABB40"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1169227A8865E854"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 4
+				}
+				{
+					id: "577FC86BAD58DA10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5ADCB35F35032559"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "07FA1074386C478A"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "Rods, Rings and Relics"
+}

@@ -10,25 +10,35 @@
 	id: "0CBE673C5DFCD51A"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omicron_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "52121C851A8F0BBA"
+			linked_quest: "016B4BF59A5F8F5B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "406344DD2A141259"
 			title: "Small Sacrifice"
-			x: 2.85d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"The Sacrificial Dagger hurts you to fill the altar, so keep your health up. Bandages not included."
+				"Blood Magic is magic paid with your own health. Craft the Sacrificial Knife and right-click with it: each use takes a bit of health. Eat well first, and never use it when your hearts are low."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
 			]
 			rewards: [
 				{
@@ -69,16 +79,16 @@
 		{
 			id: "665EE6E99C9EB33A"
 			title: "Altar of Ouch"
-			x: 6.675d
-			y: 4.3d
+			x: 10.354d
+			y: 5.357d
 			description: [
-				"Stand next to the Blood Altar and use the dagger. Put an item in it to turn Life Essence into magic."
+				"Place the Blood Altar and use the knife right next to it. Your blood fills it as Life Essence, the power of this mod, LP for short. Then right-click an item into it, and the altar turns it into something new."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
 			]
 			dependencies: [
 				"406344DD2A141259"
 			]
-			shape: "hexagon"
-			size: 1.35d
 			rewards: [
 				{
 					id: "42209DAC8E19880D"
@@ -117,10 +127,12 @@
 		{
 			id: "166F5B65E3697692"
 			title: "Orb Weaver"
-			x: 6.675d
-			y: 6.55d
+			x: 13.375d
+			y: 5.454d
 			description: [
-				"Put a diamond in the altar for a Weak Blood Orb. Bind it to yourself and put it back to fill your Soul Network."
+				"Fill the altar, then put a diamond in: it becomes a Weak Blood Orb. Right-click with the orb to bind it to you. Put it back in the altar, and it moves LP into your Soul Network, a store of LP only you can use."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
 			]
 			dependencies: [
 				"665EE6E99C9EB33A"
@@ -164,10 +176,12 @@
 		{
 			id: "63B8FA39E2F44471"
 			title: "Clean Slate"
-			x: 2.85d
-			y: 6.55d
+			x: 16.207d
+			y: 6.422d
 			description: [
-				"Put stone in the altar for Blank Slates, which are in almost every recipe."
+				"Put plain stone in the altar, the kind you get by smelting cobblestone. It comes out as a Blank Slate. Slates go into almost every Blood Magic recipe, so make a few extra."
+				""
+				"{\"text\": \"Helper page: The Job: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/blood.md\"}}"
 			]
 			dependencies: [
 				"166F5B65E3697692"
@@ -210,14 +224,70 @@
 			]
 		}
 		{
+			id: "0630FC096D258680"
+			title: "Blank Runes"
+			x: 18.064d
+			y: 8.658d
+			description: [
+				"Craft a few Blank Runes. Press R on one to see the recipe: it uses stone, Blank Slates and your Blood Orb. The orb is not used up; it comes back to you."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"63B8FA39E2F44471"
+			]
+			rewards: [
+				{
+					id: "2AC7073572019C63"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2469A6600957D170"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone"
+					}
+					count: 16
+				}
+				{
+					id: "647F4F0FD6498F8B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "112A2743B357D352"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:blankrune"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
 			id: "78FB811D98868902"
 			title: "Eight More Runes"
-			x: 11.137d
-			y: 4.3d
+			x: 16.84d
+			y: 11.254d
 			description: [
-				"Put 8 runes around the block under the altar. Blank Runes count, and upgrade runes add bonuses."
+				"Tier 2: put 8 runes in a ring around the block right under the altar, at the same height as that block. Blank Runes count, and upgrade runes add bonuses. The altar stays in the middle, one block above the ring."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
 			]
-			size: 1.35d
+			dependencies: [
+				"0630FC096D258680"
+			]
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "00BBBC3DE58AB560"
@@ -258,16 +328,16 @@
 		{
 			id: "1BFE9730DD3AA71B"
 			title: "Apprentice Orb"
-			x: 14.962d
-			y: 4.3d
+			x: 14.132d
+			y: 12.489d
 			description: [
-				"Put a redstone block in a tier 2 altar. A better orb unlocks better recipes, and a smugger look."
+				"Put a redstone block in the tier 2 altar. The Apprentice Blood Orb holds more LP than the weak one, and many new recipes ask for it. Bind it and fill it the same way."
 			]
 			dependencies: [
 				"78FB811D98868902"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "1648352BBB9F33ED"
@@ -312,10 +382,10 @@
 		{
 			id: "44E3A3C70EA76157"
 			title: "Reinforced Resolve"
-			x: 18.787d
-			y: 4.3d
+			x: 11.097d
+			y: 12.793d
 			description: [
-				"Put a Blank Slate in a tier 2 altar. Better runes and ritual stones need the result."
+				"Put a Blank Slate in the tier 2 altar to get a Reinforced Slate. Better runes, sigils and ritual stones need it."
 			]
 			dependencies: [
 				"1BFE9730DD3AA71B"
@@ -358,17 +428,70 @@
 			]
 		}
 		{
-			id: "082992E6908C1F1C"
-			title: "Altared State"
-			x: 18.787d
-			y: 6.55d
+			id: "4CA2B0BB9956CAFF"
+			title: "The Second Ring"
+			x: 8.15d
+			y: 12.281d
 			description: [
-				"Add a ring of 20 more runes one layer down, with four corner pillars capped in glowstone. Interior design, but ominous."
+				"Tier 3 adds 20 runes one layer below the first ring. Lay them in a square three blocks out from the middle: five runes on each side. Leave the four corners empty for now."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
 			]
 			dependencies: [
 				"44E3A3C70EA76157"
 			]
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:blankrune"
+			}
+			rewards: [
+				{
+					id: "6D9F20B710FCED8A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "555CAB3C7AE4604B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone"
+					}
+					count: 32
+				}
+				{
+					id: "60ADD1ED5BC3C6A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "751F516B751B9E8F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "082992E6908C1F1C"
+			title: "Altared State"
+			x: 5.619d
+			y: 10.752d
+			description: [
+				"On each corner of the second ring, stand two blocks of any stone, then a glowstone block on top. The glowstone must end up one block higher than the altar. If it is lower, the pillar is too short."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"4CA2B0BB9956CAFF"
+			]
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "66CFD2EFB03E40EC"
@@ -427,16 +550,16 @@
 		{
 			id: "796B91F7D48F51A1"
 			title: "Magician Orb"
-			x: 14.962d
-			y: 6.55d
+			x: 5.172d
+			y: 7.985d
 			description: [
-				"Put a gold block in a tier 3 altar. Rabbit and hat sold separately."
+				"Put a gold block in the tier 3 altar for the Magician Blood Orb. If the altar will not take it, one block of the build is wrong. Check the pillar corners first, that is where everybody slips."
 			]
 			dependencies: [
 				"082992E6908C1F1C"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "121A12BE704F624C"
@@ -479,220 +602,66 @@
 			]
 		}
 		{
-			id: "296406B6716CFB69"
-			title: "Soak the Slate"
-			x: 11.137d
-			y: 6.55d
+			id: "38F735DDE5BAC41A"
+			title: "Mind Your Hearts"
+			x: 7.643d
+			y: 4.0d
 			description: [
-				"Put a Reinforced Slate in the tier 3 altar for an Imbued Slate. The reaction chamber and better runes need it."
+				"The knife can kill you. Watch your hearts, eat between cuts, and stop at half health. A Regeneration potion lets you cut more often."
 			]
 			dependencies: [
-				"796B91F7D48F51A1"
+				"406344DD2A141259"
 			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:golden_apple"
+			}
 			rewards: [
 				{
-					id: "38E54809A08CEE0C"
+					id: "6DBA057FDB6C5CF0"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 1
 				}
 				{
-					id: "1582078F8A8AED64"
+					id: "44ED4B6B8C9FFEE8"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:iron_block"
+						id: "minecraft:cooked_beef"
 					}
-					count: 2
+					count: 8
 				}
 				{
-					id: "75B83AAA036F2A37"
+					id: "5758D4CD7859A9C3"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "18761B0F9E4B25A0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "17C48DCF54A0E2A5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:infusedslate"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "3D75525CFFFCB4BC"
-			title: "Need for Speed"
-			x: 1.575d
-			y: 9.8d
-			description: [
-				"Swap side Blank Runes in the ring for Speed Runes to craft faster. The corners give no bonus until tier 3."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "08C61EBBBDA16679"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "0B0B7C443A955812"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:blankrune"
-					}
-					count: 2
-				}
-				{
-					id: "007018BBD29BCE2F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "2FB59BD3F0ECF867"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:speedrune"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "1BB4012F882CE8B5"
-			title: "Volunteer Someone Else"
-			x: 4.125d
-			y: 9.8d
-			description: [
-				"The Dagger of Sacrifice kills mobs within 2 blocks of the altar and takes their blood instead of yours. Volunteers are not asked."
-			]
-			rewards: [
-				{
-					id: "61D72DFBD5EC2DC6"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "03EE4636A2534CCE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:blankrune"
-					}
-					count: 4
-				}
-				{
-					id: "0CA0F44F064B86DA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "75017E35CE9BDF6E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:daggerofsacrifice"
-					}
-				}
-			]
-		}
-		{
-			id: "72F74A3AA1CA9340"
-			title: "Virtual Bloodbath"
-			x: 6.675d
-			y: 9.8d
-			description: [
-				"The Virtual Sacrificer from Sanguine Networks turns a mob data model and power into Life Essence. Sneak right-click the altar, then the machine, with the Wrench."
-			]
-			rewards: [
-				{
-					id: "02F835BFCDCF42FD"
-					type: "xp_levels"
-					xp_levels: 7
-				}
-				{
-					id: "32BF595544D967DC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "hostilenetworks:blank_data_model"
-					}
-				}
-				{
-					id: "01719A33A5B63F23"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 7
-				}
-				{
-					id: "76E838F5835C6742"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0F3A2E78891EFFCD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sanguine_networks:virtual_sacrificer"
-					}
-				}
-				{
-					id: "6D3A8E1631CF2BAE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sanguine_networks:wrench"
-					}
+					id: "17BEF9A26273A0B1"
+					type: "checkmark"
 				}
 			]
 		}
 		{
 			id: "61A635DF0BCFBF8E"
 			title: "Calm Before Cuts"
-			x: 9.225d
-			y: 9.8d
+			x: 5.071d
+			y: 4.0d
 			description: [
-				"Stand near the Incense Altar for much bigger gains from your dagger. A glowing dagger, held then released, takes 90% of your health at once."
+				"Place the Incense Altar near your Blood Altar and stand within five blocks of it until your knife shines. Then hold right-click: one cut takes nearly all your health and gives far more LP. Eat before the next."
 			]
+			dependencies: [
+				"38F735DDE5BAC41A"
+			]
+			shape: "diamond"
+			size: 1.1d
 			optional: true
 			rewards: [
 				{
@@ -731,30 +700,86 @@
 			]
 		}
 		{
-			id: "5724F4BA53D124B8"
-			title: "Ash and Dash"
-			x: 11.775d
-			y: 9.8d
+			id: "557E3A03A057C5FE"
+			title: "Incense Paths"
+			x: 2.5d
+			y: 4.0d
 			description: [
-				"The Alchemy Table crafts with the LP of the orb inside it, including reagents and Arcane Ashes."
+				"Rings of Blood Magic path blocks around the Incense Altar let more calm things count, like crops, water and fire. Open its page in the guide book to see how the rings go."
 			]
+			dependencies: [
+				"38F735DDE5BAC41A"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
 			rewards: [
 				{
-					id: "6715FE2A6925DB2E"
+					id: "03FAE691A8E5343E"
 					type: "xp_levels"
-					xp_levels: 4
+					xp_levels: 2
 				}
 				{
-					id: "1E04767BB366B697"
+					id: "01199E387C54A002"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:gunpowder"
+						id: "minecraft:wheat_seeds"
 					}
 					count: 16
 				}
 				{
-					id: "60E9F1A005E97F15"
+					id: "6FD7AB328C83154E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "75C0A870010EA2FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:woodbrickpath"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1BB4012F882CE8B5"
+			title: "Volunteer Someone Else"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"The Dagger of Sacrifice kills a mob standing close to the altar and puts its blood in, not yours. Lure mobs next to the altar first. Volunteers are not asked."
+			]
+			dependencies: [
+				"38F735DDE5BAC41A"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "61D72DFBD5EC2DC6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "03EE4636A2534CCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:blankrune"
+					}
+					count: 4
+				}
+				{
+					id: "0CA0F44F064B86DA"
 					type: "item"
 					item: {
 						Count: 1b
@@ -765,48 +790,188 @@
 			]
 			tasks: [
 				{
-					id: "5B003E8863A784F1"
+					id: "75017E35CE9BDF6E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:alchemytable"
-					}
-				}
-				{
-					id: "22694E5A792DD4D4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:arcaneashes"
+						id: "bloodmagic:daggerofsacrifice"
 					}
 				}
 			]
 		}
 		{
-			id: "67C10EED86AB5A76"
-			title: "Blood Test"
-			x: 14.325d
-			y: 9.8d
+			id: "51023AC1E8BC77DA"
+			title: "Werewolf Parts"
+			x: 17.929d
+			y: 14.0d
 			description: [
-				"Draw an array with Arcane Ashes, add redstone, then a Blank Slate. The Divination Sigil reads the altar, no lab coat needed."
+				"Blood Magic meets EvilCraft: a tier 2 altar turns a bone into a Werewolf Bone, rotten flesh into Werewolf Fur, and a wither rose into a Poison Sac. No full moon needed."
+			]
+			dependencies: [
+				"78FB811D98868902"
 			]
 			rewards: [
 				{
-					id: "5D745F5F092F517F"
+					id: "2E80CBE37DAB2CF6"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 2
 				}
 				{
-					id: "6361B8BF349BA8D6"
+					id: "1E43813A753503B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 8
+				}
+				{
+					id: "63D96FC869AAB2A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "721B166518FEC84E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:werewolf_bone"
+					}
+				}
+			]
+		}
+		{
+			id: "7E6C113B94C910F3"
+			title: "Bottled Wisdom"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Put a bookshelf in a tier 2 altar. It comes out as 16 Bottles o' Enchanting. Throw them to get the experience."
+			]
+			dependencies: [
+				"78FB811D98868902"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "66C583B49B08AC2D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6D514DB4609FB01D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bookshelf"
+					}
+					count: 2
+				}
+				{
+					id: "32274D01979B9CF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3C0E36BC2C44BD14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "28705BBC5D880C1B"
+			title: "Deepslate Slates"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Put a cobbled deepslate slab in the altar instead of stone, and you get two Blank Slates for one. Deep mines are full of it."
+				""
+				"{\"text\": \"Helper page: The Job: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/blood.md\"}}"
+			]
+			dependencies: [
+				"63B8FA39E2F44471"
+			]
+			rewards: [
+				{
+					id: "0B119C4EC80157FD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "42F0EFAAFABEF016"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobbled_deepslate_slab"
+					}
+					count: 16
+				}
+				{
+					id: "6B1E2CC32B7F67B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "708434E7F809F6CE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "bloodmagic:blankslate"
 					}
-					count: 4
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1409E9408DFAD332"
+			title: "Slates From Steel"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"GregTech meets Blood Magic: a GregTech steel block in a tier 2 altar gives four Reinforced Slates at once, for less LP each."
+			]
+			dependencies: [
+				"44E3A3C70EA76157"
+			]
+			rewards: [
+				{
+					id: "1EA1C7AABB9FA062"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 				{
-					id: "53DFAC80613421E4"
+					id: "00C0035B801CFEEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_block"
+					}
+				}
+				{
+					id: "5AEF589C367B075E"
 					type: "item"
 					item: {
 						Count: 1b
@@ -817,109 +982,267 @@
 			]
 			tasks: [
 				{
-					id: "7F57303124CD1643"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:divinationsigil"
-					}
-				}
-			]
-		}
-		{
-			id: "5B19BAD316FDED62"
-			title: "Tap Water"
-			x: 16.875d
-			y: 9.8d
-			description: [
-				"The Water and Lava Sigils place liquids using your Soul Network. Aim the lava one with care."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "2B218C603B7FCDC3"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "2FF7CBB02DF9E9A9"
+					id: "3BAB2EBA5B1330A6"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "bloodmagic:reinforcedslate"
 					}
-					count: 2
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "441713BE810DF529"
+			title: "Slates in the Infuser"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"EvilCraft meets Blood Magic: the Blood Infuser of EvilCraft turns a Blank Slate into a Reinforced Slate with EvilCraft blood. Your altar stays free for other work."
+			]
+			dependencies: [
+				"44E3A3C70EA76157"
+				"07C2A5505155B799"
+				"07C2A5505155B799"
+			]
+			rewards: [
+				{
+					id: "5E48C65A4DC63DAF"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 				{
-					id: "3A6A00C3F834FB4C"
+					id: "243FD33194E951AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4
+				}
+				{
+					id: "135ECFE8FEE4CA4D"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 4
+					count: 3
 				}
 			]
 			tasks: [
 				{
-					id: "2C7D9A14D9777F16"
+					id: "10F26E0E04961CB5"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:watersigil"
+						id: "bloodmagic:reinforcedslate"
 					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "1FCDC4B5C4151D11"
+			title: "Wither Skulls"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Sith Companion meets Blood Magic: press 160 bones in the Matter Press, then put the pressed bone in a tier 3 altar. Two Wither Skeleton Skulls come out, no Nether fortress needed."
+			]
+			dependencies: [
+				"082992E6908C1F1C"
+			]
+			rewards: [
+				{
+					id: "128C19993FDA6485"
+					type: "xp_levels"
+					xp_levels: 5
 				}
 				{
-					id: "3D402ED336158558"
+					id: "09BAB0A482E54DBA"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:lavasigil"
+						id: "minecraft:bone"
+					}
+					count: 32
+				}
+				{
+					id: "091FC1A8ECCB2CE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2B0D7374605BB074"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "743F3FA3389B11F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7D94374404BBDCFF"
+			title: "Your Soul Network"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Right-click with a bound orb: it takes a heart and puts 200 LP in your Soul Network. The Divination Sigil, used in the air, shows how much you have. Sigils and rituals take LP from here; if it is empty, they take your health."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"166F5B65E3697692"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:weakbloodorb"
+			}
+			rewards: [
+				{
+					id: "0AE14A0A2DFE7C6A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4AA91C4251DF283A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:blankslate"
+					}
+					count: 2
+				}
+				{
+					id: "213FE4DC39DA738D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4853AE7C9EA0F71A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "293D54D790C34411"
+			title: "Pen That Writes Red"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"A keepsake of this pack: a feather, two redstone, an iron nugget and your Weak Blood Orb. Press R on it to see the shape. The ink is not ink."
+			]
+			dependencies: [
+				"7D94374404BBDCFF"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "06D9EAFA498C0A9E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "42033C32AA196559"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 4
+				}
+				{
+					id: "0B4834BE4748ACD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "534224C5AF497EB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:red_pen"
 					}
 				}
 			]
 		}
 		{
-			id: "13F3200A8C19A954"
-			title: "Frequent Flyer"
-			x: 19.425d
-			y: 9.8d
+			id: "4C176207C46801C9"
+			title: "Glowstone Hunt"
+			x: 7.643d
+			y: 14.0d
 			description: [
-				"The Air Sigil launches you where you look and costs LP. It does not soften the landing."
+				"Glowstone hangs from the ceiling of the Nether. Break it for dust and craft four dust into a block. Witches drop the dust too, if the Nether is too far."
 			]
-			optional: true
+			dependencies: [
+				"4CA2B0BB9956CAFF"
+			]
 			rewards: [
 				{
-					id: "0B3C324AC45016A5"
+					id: "6894D941DF3CD116"
 					type: "xp_levels"
-					xp_levels: 4
+					xp_levels: 2
 				}
 				{
-					id: "3E6D5C710971A03B"
+					id: "37BD5C56E87DC872"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:ghast_tear"
+						id: "minecraft:glowstone_dust"
 					}
+					count: 8
 				}
 				{
-					id: "5521147C5AC23EFF"
+					id: "6F5EEAC7019E89DE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 4
+					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "2734BC24D49348A2"
+					id: "425CD33D1EDFF4ED"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:airsigil"
+						id: "minecraft:glowstone"
 					}
+					count: 4L
 				}
 			]
 		}

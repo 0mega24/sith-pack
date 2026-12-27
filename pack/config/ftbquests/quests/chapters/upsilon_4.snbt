@@ -10,25 +10,42 @@
 	id: "19389839CE951484"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/upsilon_4.png"
 			order: -1
 		}
 	]
 	order_index: 3
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "72669F1656C34F4D"
+			linked_quest: "4EC451202FD8270C"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "2776A0D0E391FBC2"
+			linked_quest: "1E1CD6BE99612152"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "074F58568E26DA16"
 			title: "Tree Tapper"
-			x: 4.763d
-			y: 4.3d
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"Put a log in front of the Fluid Extractor to tap latex. The Latex Processing Unit needs water too."
+				"Craft a Pity Machine Frame, then a Fluid Extractor. Place it facing a log: it taps latex, even without power. The Latex Processing Unit turns latex and water into tiny dry rubber. It wants power: see the next step."
+				""
+				"{\"text\": \"Helper page: Industrial Foregoing\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/industrial-foregoing.md\"}}"
 			]
 			rewards: [
 				{
@@ -83,15 +100,64 @@
 			]
 		}
 		{
-			id: "0898D81A104CEFC2"
-			title: "Fantastic Plastic"
-			x: 8.588d
-			y: 4.3d
+			id: "63FEB536621F3C5F"
+			title: "First Power"
+			x: 4.578d
+			y: 11.3d
 			description: [
-				"Smelt dry rubber. Nearly every Foregoing machine wants plastic."
+				"The Pitiful Generator burns furnace fuel and makes a little FE. It is built on the same Pity Machine Frame. Cable it to your Industrial Foregoing machines."
 			]
 			dependencies: [
 				"074F58568E26DA16"
+			]
+			rewards: [
+				{
+					id: "766C374D723BC43B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2106BE66AF9716AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "0A1D44986183DDA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "02C9BEF564B0DC0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:pitiful_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "0898D81A104CEFC2"
+			title: "Fantastic Plastic"
+			x: 6.556d
+			y: 9.15d
+			description: [
+				"Smelt Dry Rubber into Plastic. Nearly every Industrial Foregoing machine wants plastic, so keep the tree tapper running."
+				""
+				"{\"text\": \"Helper page: Industrial Foregoing\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/industrial-foregoing.md\"}}"
+			]
+			dependencies: [
+				"63FEB536621F3C5F"
 			]
 			rewards: [
 				{
@@ -133,10 +199,12 @@
 		{
 			id: "6203EFB05590B300"
 			title: "Dissolve And Evolve"
-			x: 12.412d
-			y: 4.3d
+			x: 8.533d
+			y: 11.3d
 			description: [
-				"It combines items with fluid. Use it with latex to make the Simple Machine Frame."
+				"The Dissolution Chamber mixes items with a fluid. Put in the items and latex that R shows, and you get a Simple Machine Frame for better machines."
+				""
+				"{\"text\": \"Helper page: Industrial Foregoing\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/industrial-foregoing.md\"}}"
 			]
 			dependencies: [
 				"0898D81A104CEFC2"
@@ -195,18 +263,110 @@
 			]
 		}
 		{
-			id: "3E15E2F998D12BA2"
-			title: "Frame And Fortune"
-			x: 16.238d
-			y: 4.3d
+			id: "47EEC98ABDBA61A2"
+			title: "Plant Sower"
+			x: 10.511d
+			y: 9.15d
 			description: [
-				"Combine a Simple Frame with netherite scrap and pink slime fluid. It opens mob and laser machines."
+				"It plants the seeds inside it in the area in front of it. Click the area button in its screen to see that area. Put it at the edge of a field."
 			]
 			dependencies: [
 				"6203EFB05590B300"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			rewards: [
+				{
+					id: "1175D502C64A9DC1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1B88A88F1AB81282"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "2999C01E67EED6B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "37E548C681A3DFF6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plant_sower"
+					}
+				}
+			]
+		}
+		{
+			id: "0C6E0E95EF9C1E12"
+			title: "Plant Gatherer"
+			x: 12.489d
+			y: 11.3d
+			description: [
+				"It breaks grown crops and trees in the area in front of it. Aim it at the same field as the Sower, and the field farms itself. Pipe the harvest to a chest."
+			]
+			dependencies: [
+				"47EEC98ABDBA61A2"
+			]
+			rewards: [
+				{
+					id: "1072C460F06D7701"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "20B7819D904AB858"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "6FEBE42FA4743727"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "236C7AFC30A9D0E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plant_gatherer"
+					}
+				}
+			]
+		}
+		{
+			id: "3E15E2F998D12BA2"
+			title: "Frame And Fortune"
+			x: 14.467d
+			y: 9.15d
+			description: [
+				"The Advanced Machine Frame also comes from the Dissolution Chamber: press R. It needs liquid pink slime, which the Mob Slaughter Factory makes from mobs. It opens the mob and laser machines."
+			]
+			dependencies: [
+				"0C6E0E95EF9C1E12"
+			]
 			rewards: [
 				{
 					id: "759588D3B366B704"
@@ -249,12 +409,73 @@
 			]
 		}
 		{
+			id: "712080DBAEACCC05"
+			title: "Ore Laser Base"
+			x: 16.444d
+			y: 11.3d
+			description: [
+				"The Ore Laser Base is where the ore comes out. Place it with room around it, because the drills come next."
+				""
+				"{\"text\": \"Helper page: Industrial Foregoing\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/industrial-foregoing.md\"}}"
+			]
+			dependencies: [
+				"3E15E2F998D12BA2"
+			]
+			rewards: [
+				{
+					id: "0AFC029EB3AF8414"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "236CFE70BE6727FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 2
+				}
+				{
+					id: "06B62C612B1265EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "16BA00333173B884"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1C0CF4527154EB41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:ore_laser_base"
+					}
+				}
+			]
+		}
+		{
 			id: "26734F5A1802DEC0"
 			title: "Laser Focus"
-			x: 1.575d
-			y: 7.55d
+			x: 18.422d
+			y: 9.15d
 			description: [
-				"Point powered Laser Drills at an ore or fluid base. A lens picks what comes out more often."
+				"Place Laser Drills close to the base, each one pointing at it, and give the drills FE. The base then makes ore. A lens in the base makes one kind come up more often."
+			]
+			dependencies: [
+				"712080DBAEACCC05"
 			]
 			rewards: [
 				{
@@ -310,66 +531,18 @@
 			]
 		}
 		{
-			id: "52BFB787C702D072"
-			title: "Bottomless Box"
-			x: 4.125d
-			y: 7.55d
+			id: "00E185C0CA8F386E"
+			title: "Infinity And Beyond"
+			x: 20.4d
+			y: 11.3d
 			description: [
-				"It holds a huge stack of one item. Just one, it is picky."
+				"Make a Supreme Machine Frame, an Infinity Charger and the Infinity Drill. The drill digs bigger holes the more FE it holds, so leave it in the charger between jobs."
 			]
 			dependencies: [
 				"26734F5A1802DEC0"
 			]
-			optional: true
-			rewards: [
-				{
-					id: "0DC6AABEE82C5775"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "16D01603BFE24A58"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:chest"
-					}
-					count: 8
-				}
-				{
-					id: "119F58704AAE8754"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "5AB5DAD666349A1F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "industrialforegoing:common_black_hole_unit"
-					}
-				}
-			]
-		}
-		{
-			id: "00E185C0CA8F386E"
-			title: "Infinity And Beyond"
-			x: 6.675d
-			y: 7.55d
-			description: [
-				"The Infinity Drill grows with power, so charge it in the Infinity Charger."
-			]
-			dependencies: [
-				"52BFB787C702D072"
-			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "5DDD18A2D8200E65"
@@ -428,250 +601,804 @@
 			]
 		}
 		{
-			id: "6B9BE37E80F12421"
-			title: "Bottled Time"
-			x: 9.225d
-			y: 7.55d
+			id: "6341673378ECBC31"
+			title: "Mekanism Plastic"
+			x: 6.95d
+			y: 13.45d
 			description: [
-				"Time in a Bottle speeds up machines and crops. It works from a Curios slot."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "6417368ED8F3B7E9"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "73765ADE3035B3C7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:clock"
-					}
-				}
-				{
-					id: "2E6EC72FD4AC6B27"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "00BB770786C21517"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "tiab:time_in_a_bottle"
-					}
-				}
-			]
-		}
-		{
-			id: "34B98AF91466D029"
-			title: "Save That Buff"
-			x: 11.775d
-			y: 7.55d
-			description: [
-				"Right-click a Potion Filter while a potion effect is active. It needs 1 hour of that effect in total, so brew in bulk."
-			]
-			rewards: [
-				{
-					id: "1B95598FCE44581D"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "2BF12F542259791C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:emerald_block"
-					}
-				}
-				{
-					id: "2F309384E128E56B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "7CABAD8569EC181D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "pylons:potion_filter"
-					}
-				}
-			]
-		}
-		{
-			id: "3711CB6C6BF92C56"
-			title: "Forever Buffs"
-			x: 14.325d
-			y: 7.55d
-			description: [
-				"Put the filled filter in an Infusion Pylon. You get that potion effect forever."
-			]
-			rewards: [
-				{
-					id: "0D4E20A96D3F7038"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "06FDCF7828292D70"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:nether_wart"
-					}
-					count: 8
-				}
-				{
-					id: "7904AA773A28A0C4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:blaze_powder"
-					}
-					count: 8
-				}
-				{
-					id: "7CEA1132830B1061"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "61678E68E7BF4C93"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "pylons:infusion_pylon"
-					}
-				}
-			]
-		}
-		{
-			id: "7D2B41311D83648D"
-			title: "Handle With Care"
-			x: 16.875d
-			y: 7.55d
-			description: [
-				"Craft it from a diamond, iron and a stick, and use it fast: after 10 seconds in your inventory it starts to hurt you. Never drop it, because that kills you."
-			]
-			rewards: [
-				{
-					id: "71A66F4429B6DFA4"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "23F62F2B8FF22AE7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "miniutilities:destruction_pickaxe"
-					}
-				}
-				{
-					id: "114FDDB5D191E9EF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "00B672D2276C51EB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "miniutilities:unstable_ingot"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "2C1F05AA54AAD15A"
-			title: "Earn Your Wings"
-			x: 19.425d
-			y: 7.55d
-			description: [
-				"Kill the Wither for the star, then craft creative flight in a ring. Pack your best gear for the fight."
+				"Mekanism plastic counts too: its Enrichment Chamber turns one HDPE Sheet into two Industrial Foregoing Plastic. Good when the tree tapper is slow."
 			]
 			dependencies: [
-				"7D2B41311D83648D"
+				"0898D81A104CEFC2"
 			]
-			shape: "heart"
-			size: 1.35d
 			rewards: [
 				{
-					id: "2F27C6D7F94C5D57"
+					id: "62117C0436FB7D9D"
 					type: "xp_levels"
-					xp_levels: 20
+					xp_levels: 4
 				}
 				{
-					id: "2C1211A9C4E88281"
-					type: "choice"
-					table_id: 8527461993332726426L
+					id: "5572553AAAF7B95A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plastic"
+					}
+					count: 4
 				}
 				{
-					id: "7C241F37C2925F96"
+					id: "7ED62721004D647A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4C3E92042CB269BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:hdpe_sheet"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "5EF082F0EF65AE53"
+			title: "Rubber Frames"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Short on latex? The Dissolution Chamber makes 2 Pity Frames from 4 GregTech Rubber Plates, 2 iron ingots and some latex. GregTech rubber, Foregoing frame."
+				""
+				"{\"text\": \"Helper page: Industrial Foregoing\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/industrial-foregoing.md\"}}"
+			]
+			dependencies: [
+				"6341673378ECBC31"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "285BFDE437331D0B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6421DC98C7AD7FFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:rubber_plate"
+					}
+					count: 4
+				}
+				{
+					id: "311F95020E4254AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6026A88D3E66BAAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:machine_frame_pity"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7380520D01D7D1E7"
+			title: "Pink Slime"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"In this pack the Dissolution Chamber makes 64 Pink Slime from one compressed slime ball, 4 pink dye and lava (press R). The Advanced Frame wants the liquid kind, not these."
+			]
+			dependencies: [
+				"6341673378ECBC31"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6BDD31B1FEA23F55"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2B9638D26A836C43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:pink_dye"
+					}
+					count: 8
+				}
+				{
+					id: "09A14A65CB744C24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "15AF7D6796E29734"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 5
+					count: 1
 				}
+			]
+			tasks: [
 				{
-					id: "55CA4782E3323DB5"
+					id: "641779F46CDDC6A9"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "industrialforegoing:pink_slime"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3404B9DC1CCD23F4"
+			title: "Faster Machines"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"Addons go into the addon slots of a machine. Speed makes it work faster, Efficiency makes it use less FE, Processing does more at once."
+			]
+			dependencies: [
+				"6203EFB05590B300"
+			]
+			rewards: [
+				{
+					id: "5546BA333652B255"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3D1EF571F2F4DFEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:efficiency_addon_1"
+					}
+				}
+				{
+					id: "79793B5271E9AE87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2878D7F7A0145125"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:speed_addon_1"
+					}
+				}
+			]
+		}
+		{
+			id: "740C0A11AD34E4EC"
+			title: "Bigger Area"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"A Range Addon makes the work area of a machine larger. Put one in your Sower and one in your Gatherer."
+			]
+			dependencies: [
+				"0C6E0E95EF9C1E12"
+			]
+			rewards: [
+				{
+					id: "6CB1357334F7E630"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "329DE2110C9B4711"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "62996AB79C857BD1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6931853220DBEFFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:range_addon0"
+					}
+				}
+			]
+		}
+		{
+			id: "62B1D0E9686281A8"
+			title: "Speed Tier 3"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Mekanism meets Industrial Foregoing: a GregTech Assembler (HV) makes Speed Tier 3 from a Speed Tier 2 addon and Reinforced Alloy. Tier 4 wants Atomic Alloy (EV)."
+			]
+			dependencies: [
+				"3404B9DC1CCD23F4"
+			]
+			rewards: [
+				{
+					id: "499F21930A3963F7"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "232D3EE88017E611"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_reinforced"
+					}
+					count: 2
+				}
+				{
+					id: "68A93731241C47F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "02F6C8C72758DB17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19FC6DED5087A520"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mifa:speed_addon_3"
+					}
+				}
+			]
+		}
+		{
+			id: "399E230C29228475"
+			title: "Tier 3 Addons"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"A GregTech Assembler (HV) makes them from a Tier 2 addon and Reinforced Alloy. Efficiency adds a Powah Niotic Crystal, Processing adds 4 AE2 Engineering Processors."
+			]
+			dependencies: [
+				"62B1D0E9686281A8"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "06D73148845DC12E"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "032C787171C455ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_niotic"
+					}
+				}
+				{
+					id: "41CE20288247E8F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1F4A1713846692BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "64AF7D5E0C481BFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mifa:efficiency_addon_3"
+					}
+				}
+				{
+					id: "3460D8539B4EBD47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mifa:processing_addon_3"
+					}
+				}
+			]
+		}
+		{
+			id: "52BFB787C702D072"
+			title: "Bottomless Box"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"A Black Hole Unit holds a huge stack of one item. Just one kind, it is picky. Good for cobblestone and seeds."
+			]
+			dependencies: [
+				"0898D81A104CEFC2"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0DC6AABEE82C5775"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "16D01603BFE24A58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 8
+				}
+				{
+					id: "119F58704AAE8754"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5AB5DAD666349A1F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:common_black_hole_unit"
+					}
+				}
+			]
+		}
+		{
+			id: "187F09F5888AECD9"
+			title: "Bottomless Tank"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"The Black Hole Tank does the same for one fluid. Good for latex, or for the liquid pink slime of the Advanced Frame."
+			]
+			dependencies: [
+				"52BFB787C702D072"
+			]
+			rewards: [
+				{
+					id: "6200B97EC09EA17D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4A227D95291025BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "66967A1C34E19059"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3C8473CB9CFAAD77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:common_black_hole_tank"
+					}
+				}
+			]
+		}
+		{
+			id: "6A401A13501F5559"
+			title: "Mob Crusher"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"It kills the mobs in the area in front of it and turns their XP into Essence, a liquid. Put it at the bottom of a mob farm."
+				""
+				"{\"text\": \"Helper page: Industrial Foregoing\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/industrial-foregoing.md\"}}"
+			]
+			dependencies: [
+				"3E15E2F998D12BA2"
+			]
+			rewards: [
+				{
+					id: "09CAD976301CFCF3"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7FC83D17D1FD4A7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:range_addon0"
+					}
+				}
+				{
+					id: "6EAD184866D66328"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "44FC5FF0A3D39058"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A8128224442CFED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_crusher"
+					}
+				}
+			]
+		}
+		{
+			id: "7B49C8DCA6DA3099"
+			title: "Power From Plants"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"The Bioreactor turns crops and saplings into Biofuel, and the Biofuel Generator burns it for FE. Your Plant Gatherer can feed it."
+			]
+			dependencies: [
+				"63FEB536621F3C5F"
+			]
+			rewards: [
+				{
+					id: "4AB83ABB579382AC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1E7E772F48B4E4CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "0D5E312E10143731"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1294063E2ACCC020"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5517F089404F2EB1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:bioreactor"
+					}
+				}
+				{
+					id: "29D8D67C383AC9B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:biofuel_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "56A9A964F38BE459"
+			title: "Fluid Laser"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"The Fluid Laser Base works like the ore one, but brings up fluids. The same Laser Drills feed it."
+			]
+			dependencies: [
+				"712080DBAEACCC05"
+			]
+			rewards: [
+				{
+					id: "54EA5EE449949C51"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1F4C99CBE52EE5B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 4
+				}
+				{
+					id: "33DF077832B414E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7F0AC455D37585D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "484745D82D52078D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:fluid_laser_base"
+					}
+				}
+			]
+		}
+		{
+			id: "7F21A1ABEF84AE98"
+			title: "Stone Factory"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"The Material StoneWork Factory makes cobblestone from water and lava, then turns it into the stone you pick."
+			]
+			dependencies: [
+				"3E15E2F998D12BA2"
+			]
+			rewards: [
+				{
+					id: "72B4E2435C17B66C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2DE09E3FF896CA5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+				{
+					id: "7EA6335B7BAFFD79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "06D62DEB6573EAC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "193C6ADA15140CBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:material_stonework_factory"
+					}
+				}
+			]
+		}
+		{
+			id: "218A2C5CB66DBBA9"
+			title: "Conveyor Belts"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"Conveyor Belts move items and mobs along a line. Press U on a belt to see its upgrades, like one that pulls from a chest."
+			]
+			dependencies: [
+				"47EEC98ABDBA61A2"
+			]
+			rewards: [
+				{
+					id: "62788701FDC3FF0C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "51859E1E1F14FB45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "55F35577BA78F528"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "7229326EAD4F7CC3"
-					type: "kill"
-					entity: "minecraft:wither"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:wither"}
-					}
-				}
-				{
-					id: "1E8EE38EEEE21F46"
+					id: "154159D8FC0C388C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "miniutilities:angel_ring"
+						id: "industrialforegoing:conveyor"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "59D4A1AB86740EF4"
+			title: "Take It Off"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"The Enchantment Extractor moves the enchantments from an item onto a book. Good for gear you no longer wear."
+			]
+			dependencies: [
+				"3E15E2F998D12BA2"
+			]
+			rewards: [
+				{
+					id: "0AFE3E42B18C9BFE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "574D8B67F1446736"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 4
+				}
+				{
+					id: "39EC5811172D9E38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "201EFFFE88FF3E05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6D2BA8504DCDDACC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:enchantment_extractor"
 					}
 				}
 			]

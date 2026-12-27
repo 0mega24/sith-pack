@@ -10,26 +10,95 @@
 	id: "306F6D0FCB6278C3"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/nu_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "54C379C0094B1A7D"
+			linked_quest: "44E3A3C70EA76157"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
+		{
+			id: "34EFBB1B5A5CD8F7"
+			title: "Shiny Wood"
+			x: 8.8d
+			y: 4.0d
+			description: [
+				"Craft livingwood with glowstone dust to get Glimmering Livingwood. The elf gate needs three of it, plus plain livingwood for the rest of the frame."
+			]
+			rewards: [
+				{
+					id: "6F8868365CB6D678"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0F1CDE275825CBA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 8
+				}
+				{
+					id: "607790CCD40CF97F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2F287D2F672E7CA9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:glimmering_livingwood"
+					}
+					count: 3L
+				}
+				{
+					id: "400B595E9152A702"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingwood"
+					}
+					count: 8L
+				}
+			]
+		}
 		{
 			id: "70441241BB3D8D47"
 			title: "Elf Express"
-			x: 2.85d
-			y: 4.3d
+			x: 8.2d
+			y: 5.98d
 			description: [
-				"Build the livingwood gateway with two Natura Pylons, each above a mana pool. Check the Lexica for the shape, then wand the core."
+				"Build a ring of livingwood around a 3 by 3 hole. The Elven Gateway Core goes in the middle of the bottom row. Glimmering wood goes in the middle of the top and both sides. Leave the four corners empty."
+				""
+				"{\"text\": \"Helper page: Botania: Portal to Alfheim\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/elven-portal.md\"}}"
 			]
+			dependencies: [
+				"34EFBB1B5A5CD8F7"
+			]
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "23BBEB0E8F43E7F3"
@@ -85,15 +154,65 @@
 			]
 		}
 		{
-			id: "74F9066624B8B01E"
-			title: "Fair Trade"
-			x: 6.675d
-			y: 4.3d
+			id: "416189438185B47A"
+			title: "Open the Gate"
+			x: 8.8d
+			y: 7.96d
 			description: [
-				"Trade two manasteel ingots through the portal for one elementium ingot. The elves call this a bargain."
+				"Put a mana pool on each side of the gate, within five blocks, with a Natura Pylon on top of each. Then right-click the core with the wand. Opening takes 200,000 mana, and each item you trade 500."
+				""
+				"{\"text\": \"Helper page: Botania: Portal to Alfheim\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/elven-portal.md\"}}"
 			]
 			dependencies: [
 				"70441241BB3D8D47"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "botania:natura_pylon"
+			}
+			rewards: [
+				{
+					id: "02BDE297B46F3A0E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "44F5BD10AF0E2724"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "586AC2D45D566651"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1D194E80B458100B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "74F9066624B8B01E"
+			title: "Fair Trade"
+			x: 8.8d
+			y: 11.92d
+			description: [
+				"Throw manasteel ingots into the open gate. The elves throw Elementium back, a pink metal. Fewer come out than go in."
+			]
+			dependencies: [
+				"416189438185B47A"
 			]
 			rewards: [
 				{
@@ -144,10 +263,10 @@
 		{
 			id: "72E74EA81C9C639F"
 			title: "Fairy Currency"
-			x: 10.5d
-			y: 4.3d
+			x: 8.2d
+			y: 13.9d
 			description: [
-				"Trade mana pearls through the portal for pixie dust. No pixies were consulted."
+				"Throw mana pearls into the gate for Pixie Dust. The Gaia Pylons and many rings need it."
 			]
 			dependencies: [
 				"74F9066624B8B01E"
@@ -190,117 +309,73 @@
 			]
 		}
 		{
-			id: "6B73D8E8A8D52F5B"
-			title: "Dragon Free"
-			x: 14.325d
-			y: 4.3d
+			id: "7FB843B436695665"
+			title: "Alfsteel, Early"
+			x: 3.8d
+			y: 13.9d
 			description: [
-				"Trade mana diamonds through the portal for dragonstone. Disappointingly, no dragon is involved."
+				"In this pack the Gaia Pylons need alfsteel. Put elementium, terrasteel and a Mekanism Atomic Alloy (see Mu) on the runic altar with 20,000 mana: one ingot. The four pylons use eight nuggets."
+				""
+				"{\"text\": \"Helper page: Mythic Botany and Botanic Additions\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mythic-botany.md\"}}"
 			]
 			dependencies: [
 				"72E74EA81C9C639F"
 			]
 			rewards: [
 				{
-					id: "57585C1127667165"
+					id: "2CA95FDC2E766C99"
 					type: "xp_levels"
-					xp_levels: 4
+					xp_levels: 6
 				}
 				{
-					id: "1C372EDB0A8B1C4B"
+					id: "08B9C411DF2D29A2"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:mana_diamond"
+						id: "mekanism:alloy_atomic"
 					}
-					count: 4
 				}
 				{
-					id: "0D424A3605911010"
+					id: "3EBE4CFC7200DFB1"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 4
+					count: 6
+				}
+				{
+					id: "2790ADB9F3AC2296"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "09EEF9CFCFB30142"
+					id: "2390036B465F2903"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:dragonstone"
+						id: "mythicbotany:alfsteel_ingot"
 					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "3DBEF02FEC46877E"
-			title: "Dream Big"
-			x: 18.15d
-			y: 4.3d
-			description: [
-				"Trade livingwood through the portal for dreamwood. The elven spreader is made from it."
-			]
-			dependencies: [
-				"6B73D8E8A8D52F5B"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "063D1F461B2EDCBD"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "7D8C0A6CC2D1C5C3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:livingwood_log"
-					}
-					count: 16
-				}
-				{
-					id: "542CDE4D074B71E8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "14CCBD70C7A0A3B3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:dreamwood"
-					}
-					count: 8L
-				}
-				{
-					id: "6898AED9F8E5396B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:elven_spreader"
-					}
+					count: 2L
 				}
 			]
 		}
 		{
 			id: "22EDAB686172ECF8"
 			title: "Pylon the Pressure"
-			x: 2.213d
-			y: 7.55d
+			x: 4.4d
+			y: 11.92d
 			description: [
-				"Place four Gaia Pylons around an active beacon to build the ritual of Gaia. It looks festive until something shows up."
+				"Mythic Botany changes this recipe: Alfsteel Pylons, pixie dust and elementium. Put a lit beacon down. The four pylons go on the diagonals: four blocks out both ways, one block higher than the beacon."
+			]
+			dependencies: [
+				"7FB843B436695665"
 			]
 			rewards: [
 				{
@@ -357,18 +432,66 @@
 			]
 		}
 		{
-			id: "6258E51AEB0BED3F"
-			title: "Mother of Battles"
-			x: 6.037d
-			y: 7.55d
+			id: "17DC737F174EA35C"
+			title: "Clear the Arena"
+			x: 4.4d
+			y: 7.96d
 			description: [
-				"Sneak right-click the beacon with a terrasteel ingot to start the boss fight. Bring elementium armor, because the beacon effect is disabled."
+				"The fight needs a flat, solid floor for 12 blocks around the beacon, and empty air five blocks up. Trees or walls stop it from starting. The game must not be on Peaceful. Wear your best armor and bring food."
 			]
 			dependencies: [
 				"22EDAB686172ECF8"
 			]
-			shape: "octagon"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:beacon"
+			}
+			rewards: [
+				{
+					id: "5648E4E0882A2E25"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "28FD062C19C610FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "73F31523807C0D0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3160E0883025E17A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6258E51AEB0BED3F"
+			title: "Mother of Battles"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"Sneak and right-click the beacon with a terrasteel ingot. The Guardian of Gaia comes, with copies of you. Stay inside the arena: if you run far, she pulls you back."
+			]
+			dependencies: [
+				"17DC737F174EA35C"
+			]
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "3B771744AC394866"
@@ -416,16 +539,16 @@
 		{
 			id: "5E6646DDD27AAF80"
 			title: "Bottled Goddess"
-			x: 6.037d
-			y: 9.8d
+			x: 4.4d
+			y: 4.0d
 			description: [
-				"Craft four Gaia Spirits around a terrasteel ingot. She is not getting those back."
+				"She drops Gaia Spirits. Craft four of them around a terrasteel ingot for a Gaia Spirit Ingot, the metal of the best Botania gear."
 			]
 			dependencies: [
 				"6258E51AEB0BED3F"
 			]
-			shape: "diamond"
-			size: 1.35d
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "70D9315E9C933C60"
@@ -472,292 +595,370 @@
 			]
 		}
 		{
-			id: "5E5AC6493D3C198F"
-			title: "Fly Royal"
-			x: 2.213d
-			y: 9.8d
+			id: "3DBEF02FEC46877E"
+			title: "Dream Big"
+			x: 6.6d
+			y: 7.96d
 			description: [
-				"The Flügel Tiara gives flight that runs on mana and is made with Gaia Spirits, feathers and ender air bottles. It overloads after about thirty seconds nonstop, so land first."
+				"Throw livingwood into the gate for dreamwood. The Elven Mana Spreader is made of it and shoots faster and farther."
 			]
 			dependencies: [
-				"5E6646DDD27AAF80"
+				"416189438185B47A"
 			]
-			shape: "heart"
-			size: 1.35d
-			rewards: [
-				{
-					id: "5EF86FCDC58F75EC"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "2F6A6BD17E215046"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:mana_tablet"
-					}
-				}
-				{
-					id: "0D05097FD23E876D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "22EA5429FAEB27FC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "05C5483485F81881"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:flight_tiara"
-					}
-				}
-			]
-		}
-		{
-			id: "40E25371D68F9A5C"
-			title: "Viking Credentials"
-			x: 9.544d
-			y: 7.55d
-			description: [
-				"The Rune of Asgard is a tier 4 rune of the nine worlds. It needs netherite and the Rod of the Bifrost."
-			]
-			rewards: [
-				{
-					id: "7465C5EDEBEBA94D"
-					type: "xp_levels"
-					xp_levels: 7
-				}
-				{
-					id: "7113816B1AE6C6E9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:netherite_scrap"
-					}
-					count: 2
-				}
-				{
-					id: "47FC94BDDCA60F23"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 7
-				}
-				{
-					id: "5A31B8E1F642A33F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "684A091144F6F170"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mythicbotany:asgard_rune"
-					}
-				}
-			]
-		}
-		{
-			id: "62F92E77EA89DE31"
-			title: "Super Plate"
-			x: 12.731d
-			y: 7.55d
-			description: [
-				"The Mana Infuser is the upgraded plate and needs its own platform. Check the Lexica before you start stacking blocks."
-			]
-			dependencies: [
-				"40E25371D68F9A5C"
-			]
-			rewards: [
-				{
-					id: "32A8CCB8D4B856A6"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "1594483419F5C849"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:elementium_ingot"
-					}
-					count: 8
-				}
-				{
-					id: "446D7FF4A4D9F4DD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "7483E383F2F1DF86"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "1211C00317E8B73A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mythicbotany:mana_infuser"
-					}
-				}
-			]
-		}
-		{
-			id: "2FC63A192CDDA2C9"
-			title: "Elf Metal"
-			x: 15.919d
-			y: 7.55d
-			description: [
-				"Infuse elementium, dragonstone and pixie dust with a huge amount of mana. Your pools will notice."
-			]
-			dependencies: [
-				"62F92E77EA89DE31"
-			]
-			shape: "diamond"
-			size: 1.35d
-			rewards: [
-				{
-					id: "1776FE913797812D"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "2063839EDCA05F5C"
-					type: "choice"
-					table_id: 3053806398455524751L
-				}
-				{
-					id: "5D941816EA40DC9D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "1BD48ED7A03372B8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "304F3DA88204AFCD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mythicbotany:alfsteel_ingot"
-					}
-				}
-			]
-		}
-		{
-			id: "2B2C99868BF25876"
-			title: "Goddess Alloy"
-			x: 19.106d
-			y: 7.55d
-			description: [
-				"Infuse dragonstone, pixie dust and a Gaia Spirit Ingot to make Gaiasteel from Botanic Additions."
-			]
-			dependencies: [
-				"2FC63A192CDDA2C9"
-			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
-					id: "1CEA0376E96AFEC1"
+					id: "063D1F461B2EDCBD"
 					type: "xp_levels"
-					xp_levels: 12
+					xp_levels: 4
 				}
 				{
-					id: "090B70A024A918C0"
+					id: "7D8C0A6CC2D1C5C3"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:life_essence"
+						id: "botania:livingwood_log"
+					}
+					count: 16
+				}
+				{
+					id: "542CDE4D074B71E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "14CCBD70C7A0A3B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:dreamwood"
+					}
+					count: 8L
+				}
+				{
+					id: "6898AED9F8E5396B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elven_spreader"
+					}
+				}
+			]
+		}
+		{
+			id: "50FE471CA2742AAA"
+			title: "Elvenwood"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"Botanic Additions meets Botania: throw a livingwood log in a pool with 100,000 mana and it comes out as four Elvenwood, a wood of Botanic Additions."
+			]
+			dependencies: [
+				"3DBEF02FEC46877E"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5B6EEC2FCABBABD4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5EEAA90ABC78300C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingwood_log"
+					}
+					count: 8
+				}
+				{
+					id: "319738DF7A092DE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "687293AD16C0B38F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicadds:elvenwood_log"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "51D39EFDA578FAF1"
+			title: "Elves Like Slates"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"Blood Magic meets Botania: throw a Reinforced Slate and four blocks of quartz into the gate, and the elves give back five Elven Quartz. Do it twice."
+			]
+			dependencies: [
+				"416189438185B47A"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "255381C3D6690A9F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "192A0804AA6BA81D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 16
+				}
+				{
+					id: "3E1266A83FE14128"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "129E64ECE13376CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elf_quartz"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3428A4E36A792A2B"
+			title: "Elven Glass"
+			x: 13.1d
+			y: 4.0d
+			description: [
+				"Throw Mana Glass into the gate for Elven Glass. It is pretty, and mana bursts pass through it too."
+			]
+			dependencies: [
+				"51D39EFDA578FAF1"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "037D9676203CBFB5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "36A8D8CCB78BDD8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_glass"
+					}
+					count: 8
+				}
+				{
+					id: "2BC4D1A485488AAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "25AE2D5A9F164473"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elf_glass"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6B73D8E8A8D52F5B"
+			title: "Dragon Free"
+			x: 6.0d
+			y: 13.9d
+			description: [
+				"Throw mana diamonds into the gate for Dragonstone. It goes into the best rods and the Gaia Pylon."
+			]
+			dependencies: [
+				"72E74EA81C9C639F"
+			]
+			rewards: [
+				{
+					id: "57585C1127667165"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1C372EDB0A8B1C4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_diamond"
 					}
 					count: 4
 				}
 				{
-					id: "194480BEFA3D0476"
+					id: "0D424A3605911010"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "09EEF9CFCFB30142"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:dragonstone"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "20AC52B05D7ED5FF"
+			title: "Conjuration Catalyst"
+			x: 10.4d
+			y: 13.9d
+			description: [
+				"Place it under a pool. Some things thrown in then come out as two, like snowballs or netherrack. Press U on it for the list."
+			]
+			dependencies: [
+				"72E74EA81C9C639F"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0F926AB0E30CB43E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5A215FA395081A75"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:pixie_dust"
+					}
+					count: 2
+				}
+				{
+					id: "29ED9F34DDDFC6B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 3
 				}
+			]
+			tasks: [
 				{
-					id: "7436649C40A237F1"
+					id: "1073CF29AFFF2D6A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "botania:conjuration_catalyst"
+					}
+				}
+			]
+		}
+		{
+			id: "4EE906BEB19AB0CF"
+			title: "Elven Knowledge"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"Throw your Lexica Botania into the open gate. It comes back with the elven pages added."
+				""
+				"{\"text\": \"Helper page: Botania\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/botania.md\"}}"
+			]
+			dependencies: [
+				"74F9066624B8B01E"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "botania:lexicon"
+			}
+			rewards: [
+				{
+					id: "6A00699042FB3A5B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "725FA5AC31788DF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:pixie_dust"
+					}
+					count: 2
+				}
+				{
+					id: "5B334D8CB18854AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "54B70B1FC147A01A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botanicadds:gaiasteel_ingot"
-					}
+					id: "10A6881B82658AFF"
+					type: "checkmark"
 				}
 			]
 		}
 		{
 			id: "52323908CA63EC34"
 			title: "Drink and Know"
-			x: 19.106d
-			y: 9.8d
+			x: 10.4d
+			y: 5.98d
 			description: [
-				"Fill the Gjallarhorn at a Branch of Yggdrasil and drink it to understand rune rituals. Study has never been this easy."
+				"Mythic Botany adds a world of elves. A Horn of the Wild in a pool becomes the Gjallarhorn. Fill it at a Branch of Yggdrasil that holds some mana, then drink: now you know how rune rituals work."
 			]
 			dependencies: [
-				"2B2C99868BF25876"
+				"416189438185B47A"
 			]
 			rewards: [
 				{
@@ -804,10 +1005,10 @@
 		{
 			id: "659021F71A778E8B"
 			title: "Mead Me There"
-			x: 15.919d
-			y: 9.8d
+			x: 11.0d
+			y: 7.96d
 			description: [
-				"A rune ritual makes Kvasir's blood and costs a wandering trader. Mix the blood with honey, and try not to think about it."
+				"A rune ritual on the Rune Holders makes Blood of Kvasir; honey turns it into the mead. It takes a Wandering Trader and a Fimbultyr Tablet, which only the hard Gaia drops: see Phi. Drink from Mimir's well before that fight."
 			]
 			dependencies: [
 				"52323908CA63EC34"
@@ -860,16 +1061,16 @@
 		{
 			id: "7F7D319BB9AFB0E0"
 			title: "Elf Visit"
-			x: 12.731d
-			y: 9.8d
+			x: 10.4d
+			y: 9.94d
 			description: [
-				"Drink the mead, then step into your Elven Gateway. Watch for witches and illusioners after dark."
+				"Drink the mead, then walk into your open Elven Gateway. You arrive in Alfheim. Watch for witches and illusioners after dark."
 			]
 			dependencies: [
 				"659021F71A778E8B"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "6CA36428D28258E2"
@@ -911,14 +1112,15 @@
 		{
 			id: "2E69CE6B2A765C30"
 			title: "Elvish House Call"
-			x: 9.544d
-			y: 9.8d
+			x: 11.0d
+			y: 11.92d
 			description: [
-				"Find a house of the elves in Alfheim. Wipe your boots."
+				"Find a house of the elves in Alfheim. There are chests inside. Wipe your boots."
 			]
 			dependencies: [
 				"7F7D319BB9AFB0E0"
 			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -959,6 +1161,212 @@
 					id: "28EB0634EE196BDE"
 					type: "structure"
 					structure: "mythicbotany:elven_house"
+				}
+			]
+		}
+		{
+			id: "21C20BFA680DDAA5"
+			title: "Elf Ore"
+			x: 13.1d
+			y: 13.9d
+			description: [
+				"Alfheim has ores of its own. Mine Elementium Ore there, and you need fewer trades at the gate."
+			]
+			dependencies: [
+				"2E69CE6B2A765C30"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "4A075A8845C56B8A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1DBF525A22B235A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_pickaxe"
+					}
+				}
+				{
+					id: "0A60A7D69D2303EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "667739BD6F397482"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:raw_elementium"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "15E4F04B35B73CFB"
+			title: "Pink Armor"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"Elementium armor sends out pixies that fight for you when you get hit. Good armor for the Gaia fight."
+			]
+			dependencies: [
+				"74F9066624B8B01E"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "1F1E09F88087CB2A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1634D5F68794CF68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elementium_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "0ACAB590674136AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "045E9CD3C1FAD076"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:elementium_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "491CCD13D0B96107"
+			title: "Spare Spirits"
+			x: 1.6d
+			y: 5.98d
+			description: [
+				"Fight Gaia again for more spirits. Everything late in Botania wants them."
+			]
+			dependencies: [
+				"6258E51AEB0BED3F"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5746A4B00C72A1AC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "71AAE8DF16B98DED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "4761E4FDF359609E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1826066735974468"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6D2D82303AFD3B83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "21E6E6BA212F2FCA"
+			title: "Gaia Spreader"
+			x: 6.6d
+			y: 4.0d
+			description: [
+				"The best spreader. Its shots carry the most mana and fly the farthest."
+			]
+			dependencies: [
+				"5E6646DDD27AAF80"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2984C59C9B704619"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6B4989967A4B4882"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "0EA651E7FE2AAB91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0AD89C8A207E04A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:gaia_spreader"
+					}
 				}
 			]
 		}

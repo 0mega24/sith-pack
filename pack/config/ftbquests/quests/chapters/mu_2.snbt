@@ -5,47 +5,161 @@
 	group: "07650712D64BAD64"
 	icon: {
 		Count: 1b
-		id: "mekanismgenerators:fission_reactor_casing"
+		id: "mekanism:clump_iron"
 	}
 	id: "09D24A4F6CCF5013"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/mu_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "6AD89DCABBF48F2B"
+			linked_quest: "6EDEDA14868EB912"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "0D520E828343EE58"
+			linked_quest: "6D3BA215DF8466CB"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "7B1A46AEF184C8B5"
-			title: "Gas Money"
-			x: 1.894d
-			y: 4.3d
+			id: "0D57C7BD7E2E5470"
+			title: "Double: Enrichment"
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"Burn hydrogen from an Electrolytic Separator, or ethylene for far more power."
+				"The Enrichment Chamber makes two dusts from one ore block. Smelt the dust. Keep this machine: every later step is added in front of it, not instead of it."
+				""
+				"{\"text\": \"Helper page: Mekanism: More Metal from One Ore\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/ores.md\"}}"
 			]
 			rewards: [
 				{
-					id: "0E272321FF457E12"
+					id: "6C1764875FBC3000"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7CE61C23FB945A40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+				}
+				{
+					id: "03C5653727D06963"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "129ADAB79C6E5C21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:enrichment_chamber"
+					}
+				}
+			]
+		}
+		{
+			id: "52F1F87ECC72D2A8"
+			title: "Oxygen from Water"
+			x: 4.218d
+			y: 11.3d
+			description: [
+				"Pipe water into the Electrolytic Separator. It splits water into hydrogen and oxygen. Open its side tab to see which face gives oxygen, and run a pressurized tube from there."
+			]
+			dependencies: [
+				"0D57C7BD7E2E5470"
+			]
+			rewards: [
+				{
+					id: "52098BB0A6008D70"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "632B3003B28839C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_mechanical_pipe"
+					}
+					count: 8
+				}
+				{
+					id: "0E0456512558C96B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "06CAFD1A8F74FC73"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_pressurized_tube"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1E3578F8AD2F3842"
+			title: "Triple: Purification"
+			x: 5.836d
+			y: 9.15d
+			description: [
+				"The Purification Chamber takes the oxygen from the tube and turns one ore block into three clumps. The clumps need the Crusher next, so build one too."
+				""
+				"{\"text\": \"Helper page: Mekanism: More Metal from One Ore\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/ores.md\"}}"
+			]
+			dependencies: [
+				"52F1F87ECC72D2A8"
+			]
+			rewards: [
+				{
+					id: "1AD62902C002B1D7"
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
-					id: "68A45D109F7D0CA2"
+					id: "3CE1B73A5D790C3C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:electrolytic_core"
+						id: "mekanism:basic_pressurized_tube"
 					}
+					count: 16
 				}
 				{
-					id: "713D304E5046CFA7"
+					id: "0C9B9B0945634770"
 					type: "item"
 					item: {
 						Count: 1b
@@ -54,7 +168,7 @@
 					count: 5
 				}
 				{
-					id: "68EF196D38A82C7C"
+					id: "50A58F6664E87058"
 					type: "item"
 					item: {
 						Count: 1b
@@ -65,25 +179,223 @@
 			]
 			tasks: [
 				{
-					id: "208F637953CFFBEE"
+					id: "5A451A2C6F61445F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanismgenerators:gas_burning_generator"
+						id: "mekanism:purification_chamber"
+					}
+				}
+				{
+					id: "323A9428E31A68ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:crusher"
+					}
+				}
+			]
+		}
+		{
+			id: "669E01CA968D5276"
+			title: "Clump, Dust, Ingot"
+			x: 7.455d
+			y: 11.3d
+			description: [
+				"Clumps go into the Crusher and come out as dirty dust. Dirty dust goes into the Enrichment Chamber and comes out clean. Then smelt it. Each machine feeds the next."
+			]
+			dependencies: [
+				"1E3578F8AD2F3842"
+			]
+			rewards: [
+				{
+					id: "2278A674B85969BD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0FAF026A1092EADA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:clump_iron"
+					}
+					count: 6
+				}
+				{
+					id: "1E91E3961E0502FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2CF99635764D707C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:dirty_dust_iron"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "3704D715AF29453D"
+			title: "Brine Tower: Floor"
+			x: 9.073d
+			y: 9.15d
+			description: [
+				"Step four needs brine, which is very salty water. A tower makes it from water and heat. Start with a solid floor of Thermal Evaporation Blocks, 4 by 4."
+			]
+			dependencies: [
+				"669E01CA968D5276"
+			]
+			rewards: [
+				{
+					id: "646FCE2F65BE80F8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "262F5C676DFFE34D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_block"
+					}
+					count: 8
+				}
+				{
+					id: "08CD2FADCFAEE855"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4E65F1074FB23E05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_block"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "78ED98AC50E8E410"
+			title: "Brine Tower: Walls"
+			x: 10.691d
+			y: 11.3d
+			description: [
+				"Build walls on the edge of the floor so a 2 by 2 hole stays open in the middle. Go up at least 3 layers and leave the top open. Then put four Advanced Solar Generators on the top corners: they heat it. Without heat, no brine."
+			]
+			dependencies: [
+				"3704D715AF29453D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:thermal_evaporation_block"
+			}
+			rewards: [
+				{
+					id: "0842D116F703A321"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "50BAE104573A1740"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_block"
+					}
+					count: 16
+				}
+				{
+					id: "530401AF9554B5EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "41F2499D4F4A0E20"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4CD5DACF659A644E"
+			title: "Brine Tower: Control"
+			x: 12.309d
+			y: 9.15d
+			description: [
+				"Swap one wall block for the Thermal Evaporation Controller. Open it: if the tower is right, it shows its heat. If not, look at the corners and the hole."
+			]
+			dependencies: [
+				"78ED98AC50E8E410"
+			]
+			rewards: [
+				{
+					id: "1931A0AFBD985E0D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5CF6C219F9BBFC5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_valve"
+					}
+				}
+				{
+					id: "43D30C981551F75C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "288F6C3227DC5A26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_controller"
 					}
 				}
 			]
 		}
 		{
 			id: "5A64EA6DEE90D083"
-			title: "Salty Tower"
-			x: 5.081d
-			y: 4.3d
+			title: "Brine Tower: Valves"
+			x: 13.927d
+			y: 11.3d
 			description: [
-				"Build a solar-heated tower to turn water into brine, then a second one to turn brine into lithium. Any power source will do for your base."
+				"Swap two wall blocks for valves. Pipe water into one; set the pipe at the other to pull with the Configurator, and brine comes out. Brine sent through again gives lithium for fusion."
 			]
 			dependencies: [
-				"7B1A46AEF184C8B5"
+				"4CD5DACF659A644E"
 			]
 			dependency_requirement: "one_completed"
 			rewards: [
@@ -150,530 +462,200 @@
 			]
 		}
 		{
-			id: "72EA353A3C60371A"
-			title: "Suit Up"
-			x: 8.078d
-			y: 4.3d
+			id: "502755334158A54D"
+			title: "Hydrogen Chloride"
+			x: 15.545d
+			y: 9.15d
 			description: [
-				"Wear the full Hazmat Suit near anything radioactive. Do this before you touch the reactor."
+				"A second Electrolytic Separator splits brine into chlorine and sodium. A Chemical Infuser then joins the chlorine with hydrogen from water into hydrogen chloride."
+			]
+			dependencies: [
+				"5A64EA6DEE90D083"
 			]
 			rewards: [
 				{
-					id: "36A3411B90571886"
+					id: "4376AE67E9E51D4A"
 					type: "xp_levels"
 					xp_levels: 4
 				}
 				{
-					id: "1D8553D1107123EA"
+					id: "157D4453A5151024"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:dosimeter"
-					}
-				}
-				{
-					id: "603A87B1BEA2DDA1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "4FBE0BAC334CDCE3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:hazmat_mask"
-					}
-				}
-				{
-					id: "6C65239C0F98A707"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:hazmat_gown"
-					}
-				}
-				{
-					id: "3112D051A6BB3995"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:hazmat_pants"
-					}
-				}
-				{
-					id: "1E6DE2D2CD777866"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:hazmat_boots"
-					}
-				}
-				{
-					id: "3F4D7F3FC505DCD3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:geiger_counter"
-					}
-				}
-			]
-		}
-		{
-			id: "6C2BC3F5D39F328F"
-			title: "Yellow Cake Walk"
-			x: 10.883d
-			y: 4.3d
-			description: [
-				"Turn yellow cake into uranium oxide, then hexafluoride, and spin it in the Isotopic Centrifuge. Despite the name, do not serve it."
-			]
-			dependencies: [
-				"72EA353A3C60371A"
-			]
-			rewards: [
-				{
-					id: "1FDA1886581F2266"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "1149255AD473FC70"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:ingot_lead"
-					}
-					count: 16
-				}
-				{
-					id: "4B920E35FF8D8357"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "mekanism:basic_pressurized_tube"
 					}
 					count: 8
 				}
 				{
-					id: "1B6C9AD0C8CEF67E"
+					id: "6041B98C2F02A4F6"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "2E58CCD3D374299F"
-					type: "observation"
-					observe_type: 1
-					timer: 0L
-					to_observe: "#forge:ores/uranium"
-				}
-				{
-					id: "0E5170EDA4F7C53C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:yellow_cake_uranium"
-					}
-					count: 4L
-				}
-				{
-					id: "070862AE7CA4A581"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:isotopic_centrifuge"
-					}
-				}
-			]
-		}
-		{
-			id: "1F74A615722D272D"
-			title: "Hot Topic"
-			x: 13.688d
-			y: 4.3d
-			description: [
-				"Never run it without coolant, or it melts down and poisons the area. Start at a low burn rate and give the waste an exit."
-			]
-			dependencies: [
-				"6C2BC3F5D39F328F"
-			]
-			shape: "gear"
-			size: 1.35d
-			rewards: [
-				{
-					id: "6323F4EE46F636BC"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "7458A19612EFCE41"
-					type: "choice"
-					table_id: 3971777155910611191L
-				}
-				{
-					id: "3A9FA39A755B760A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "1285E0885090679E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "60FD6CBFCC71D9CA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:fission_reactor_casing"
-					}
-					count: 32L
-				}
-				{
-					id: "37CDAA60DCAE36DB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:fission_fuel_assembly"
-					}
-					count: 4L
-				}
-				{
-					id: "6A5AE0851593B431"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:control_rod_assembly"
-					}
-					count: 4L
-				}
-				{
-					id: "02659984FBC9C18F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:fission_reactor_port"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "3A446A19E057B283"
-			title: "Full Steam Ahead"
-			x: 16.492d
-			y: 4.3d
-			description: [
-				"Feed it the reactor steam for huge power. The condensers hand the water back, which is very polite of them."
-			]
-			dependencies: [
-				"1F74A615722D272D"
-			]
-			rewards: [
-				{
-					id: "254D9595796D8B6C"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "2142D72BC092234E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:pressure_disperser"
-					}
-					count: 16
-				}
-				{
-					id: "7EBEA8A72C5736A6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "4879149F6B7A854B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "38040CDEFF5420B5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:turbine_casing"
-					}
-					count: 16L
-				}
-				{
-					id: "0C9922D877609509"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:turbine_rotor"
-					}
-					count: 5L
-				}
-				{
-					id: "2E07CEE7C0CAC382"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:turbine_blade"
-					}
-					count: 10L
-				}
-				{
-					id: "351216E25A2EA4DC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:rotational_complex"
-					}
-				}
-				{
-					id: "2970D9303224DD02"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:electromagnetic_coil"
-					}
-					count: 4L
-				}
-				{
-					id: "0DDB8AAD8685588C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:saturating_condenser"
-					}
-					count: 8L
-				}
-			]
-		}
-		{
-			id: "57EDAD9C5DD5133E"
-			title: "Waste Not"
-			x: 19.297d
-			y: 4.3d
-			description: [
-				"Turn nuclear waste into plutonium in the Centrifuge and polonium in the Solar Neutron Activator."
-			]
-			dependencies: [
-				"3A446A19E057B283"
-			]
-			rewards: [
-				{
-					id: "7AFE0CA56528BA10"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "581A1914BE54A57A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:hdpe_sheet"
-					}
-					count: 16
-				}
-				{
-					id: "703E74CBE269134C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "370B71568FEA76F3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "34EDDC8F29B3FFC3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:solar_neutron_activator"
-					}
-				}
-				{
-					id: "51B9C6472193205E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:pellet_plutonium"
-					}
-				}
-				{
-					id: "7D5BA02EA6CA0E34"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:pellet_polonium"
-					}
-				}
-			]
-		}
-		{
-			id: "0B2FB9A2508A0CE1"
-			title: "Star In A Box"
-			x: 1.894d
-			y: 7.55d
-			description: [
-				"Fill a Hohlraum with D-T fuel and put it in the controller. Then fire a charged laser at the focus matrix to ignite."
-			]
-			shape: "gear"
-			size: 1.35d
-			rewards: [
-				{
-					id: "086B0F3C24E2161C"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "537143C781249397"
-					type: "choice"
-					table_id: 7709075396923877038L
-				}
-				{
-					id: "761765AAA07AC784"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "794E59845E870E6F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3BC5555002D36E57"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:fusion_reactor_controller"
-					}
-				}
-				{
-					id: "2717EF33AA5D4E40"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:fusion_reactor_frame"
-					}
-					count: 32L
-				}
-				{
-					id: "229594613ED8C343"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:laser_focus_matrix"
-					}
-				}
-				{
-					id: "5E0B7804879B57E0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanismgenerators:hohlraum"
-					}
-				}
-				{
-					id: "63AADAE8394B4E6C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:laser_amplifier"
-					}
-				}
-			]
-		}
-		{
-			id: "60B51509739ED3C8"
-			title: "Anti Up"
-			x: 5.081d
-			y: 7.55d
-			description: [
-				"The SPS turns polonium into antimatter. It eats enormous power, so have the turbine and matrix ready."
-			]
-			dependencies: [
-				"0B2FB9A2508A0CE1"
-			]
-			shape: "diamond"
-			size: 1.35d
-			rewards: [
-				{
-					id: "748A14369EC95F40"
-					type: "xp_levels"
-					xp_levels: 20
-				}
-				{
-					id: "4A5F83A2A19C062F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:pellet_polonium"
+						id: "kubejs:bronze_coin"
 					}
 					count: 4
 				}
+			]
+			tasks: [
 				{
-					id: "443E24C925A163E8"
+					id: "29391600A20EF533"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:chemical_infuser"
+					}
+				}
+			]
+		}
+		{
+			id: "5CB32A5E05233D23"
+			title: "Four: Injection"
+			x: 17.164d
+			y: 11.3d
+			description: [
+				"The Chemical Injection Chamber takes hydrogen chloride and turns one ore block into four shards. Shards go into the Purification Chamber, and the line you built does the rest."
+				""
+				"{\"text\": \"Helper page: Mekanism: More Metal from One Ore\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/ores.md\"}}"
+			]
+			dependencies: [
+				"502755334158A54D"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "38B8C7FCF89ADB1C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6DA9C46086FF5CFD"
+					type: "choice"
+					table_id: 4016628042973399540L
+				}
+				{
+					id: "05C57BD861230329"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "1C560BEC75EC9553"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5D6752C5CC82CCC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:chemical_injection_chamber"
+					}
+				}
+			]
+		}
+		{
+			id: "68C7D8FF732B1B00"
+			title: "Sulfuric Acid"
+			x: 18.782d
+			y: 9.15d
+			description: [
+				"Step five dissolves ore in sulfuric acid. It starts with sulfur in a Chemical Oxidizer and takes a few gas steps after that. Press R on sulfuric acid and follow it back."
+			]
+			dependencies: [
+				"5CB32A5E05233D23"
+			]
+			rewards: [
+				{
+					id: "7CC03857E5B8B167"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "10A71DD4BA48AC48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_chemical_tank"
+					}
+				}
+				{
+					id: "23ED056BE0D9E7CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 5
 				}
 				{
-					id: "7862FBA6D96C4942"
+					id: "659AEC79AFD3C8C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2D41295549ED3C17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:chemical_oxidizer"
+					}
+				}
+			]
+		}
+		{
+			id: "2460E21D07A2C8FB"
+			title: "Five: Dissolution"
+			x: 20.4d
+			y: 11.3d
+			description: [
+				"Dissolve ore in the Chemical Dissolution Chamber, wash the slurry with water in the Chemical Washer, and grow crystals in the Chemical Crystallizer. Crystals go into the injection chamber."
+				""
+				"{\"text\": \"Helper page: Mekanism: More Metal from One Ore\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/ores.md\"}}"
+			]
+			dependencies: [
+				"68C7D8FF732B1B00"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "52525D2F187EB854"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "5DDC85EB8AEAB8CC"
+					type: "choice"
+					table_id: 355527614086556277L
+				}
+				{
+					id: "718F3DD85D4A053B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "02CDF14A96D9E8F5"
 					type: "item"
 					item: {
 						Count: 1b
@@ -684,71 +666,351 @@
 			]
 			tasks: [
 				{
-					id: "4C2C3F14AB16753C"
+					id: "5BD9E1D739B9B8B3"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:sps_casing"
+						id: "mekanism:chemical_dissolution_chamber"
 					}
-					count: 32L
 				}
 				{
-					id: "465C7DD306521D52"
+					id: "1C25AF23E24EA185"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:sps_port"
+						id: "mekanism:chemical_washer"
 					}
-					count: 3L
 				}
 				{
-					id: "4562313E94A95B37"
+					id: "733C0E0CB8335410"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:supercharged_coil"
+						id: "mekanism:chemical_crystallizer"
 					}
-				}
-				{
-					id: "4ACC203382597836"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:pellet_antimatter"
-					}
-				}
-				{
-					id: "515EB634105C5E82"
-					type: "advancement"
-					advancement: "mekanism:antimatter"
 				}
 			]
 		}
 		{
-			id: "1C3DA53BB2E85A6E"
-			title: "Beam Me Over"
-			x: 8.078d
-			y: 7.55d
+			id: "1D8F29369006B2B1"
+			title: "Dump the Extra Gas"
+			x: 5.643d
+			y: 15.8d
 			description: [
-				"Build a frame, set the same frequency on two teleporters, and give both power. Walking is now optional."
+				"The separator stops when one of its tanks is full. If you do not need that gas, press the dump button under its tank. Everybody loses an hour to this once."
 			]
-			optional: true
+			dependencies: [
+				"52F1F87ECC72D2A8"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:electrolytic_separator"
+			}
 			rewards: [
 				{
-					id: "2D5B812FEFA37446"
+					id: "7BA7E42F8F09A00D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "46A75C431E7A6E72"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_chemical_tank"
+					}
+				}
+				{
+					id: "5A0265CE902E55DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "41B8771F9F343E4F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1F257C0F126A5E2E"
+			title: "Electric Pump"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"Place it over a wide pool of water and give it power. It pumps water into a pipe or a tank, so the separator never waits for a bucket."
+			]
+			dependencies: [
+				"52F1F87ECC72D2A8"
+			]
+			rewards: [
+				{
+					id: "383418BD5679B832"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "04A7485D9FBC00CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_mechanical_pipe"
+					}
+					count: 8
+				}
+				{
+					id: "75F50BC296132512"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2C818B867BF2AB9E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:electric_pump"
+					}
+				}
+			]
+		}
+		{
+			id: "5E5460373EA547DE"
+			title: "Chemical Tank"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"A tank keeps gas between two machines, so nothing stops when one is slow. Tubes push gas in; its side tab sets which face gives it back."
+			]
+			dependencies: [
+				"52F1F87ECC72D2A8"
+			]
+			rewards: [
+				{
+					id: "073412C1FA637195"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1AE58B34D618E4B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_pressurized_tube"
+					}
+					count: 8
+				}
+				{
+					id: "1D3F43521AEF84ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "23395B916C6455DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_chemical_tank"
+					}
+				}
+			]
+		}
+		{
+			id: "40F63B09026C207E"
+			title: "Gas Upgrade"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Put a Gas Upgrade in the upgrade tab of the Purification or Injection Chamber. It makes the machine use less gas."
+			]
+			dependencies: [
+				"1E3578F8AD2F3842"
+			]
+			rewards: [
+				{
+					id: "62DBAF4E1182802E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0A66BD7F3A19C95F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_pressurized_tube"
+					}
+					count: 8
+				}
+				{
+					id: "009D9D7A5AFEEC38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5ECCAFE8649C0BBB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_gas"
+					}
+				}
+			]
+		}
+		{
+			id: "2454313008F50C0B"
+			title: "Factories"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"A Tier Installer turns a machine into a factory in place: sneak and right-click the Enrichment Chamber with it. A factory works on three items side by side."
+			]
+			dependencies: [
+				"669E01CA968D5276"
+			]
+			rewards: [
+				{
+					id: "1D51261C34687548"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "455B5F37D1360F76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_control_circuit"
+					}
+					count: 4
+				}
+				{
+					id: "606AB9E4E18E2E57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2E1944C84A1BCF4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_tier_installer"
+					}
+				}
+				{
+					id: "207004D7C1657E78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_enriching_factory"
+					}
+				}
+			]
+		}
+		{
+			id: "78838149C11B7C4D"
+			title: "Joint Installers"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"This pack's joint circuits meet Mekanism: an assembler makes a tier installer from planks, two redstone and one joint circuit, in place of four control circuits. Press R on the installer. See Nu and Xi for its parts."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"2454313008F50C0B"
+			]
+			rewards: [
+				{
+					id: "0BF8912E0040DF5F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "379BCD11010DB7D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_tier_installer"
+					}
+				}
+				{
+					id: "0EEEC6FCBC82ED8B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3963D478DD217C3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:acolyte_circuit"
+					}
+				}
+			]
+		}
+		{
+			id: "27536B6DDAA7867F"
+			title: "Adept Circuit"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"The second joint part, where six mods meet: an acolyte circuit, Mekanism circuits, AE2 processors, a Powah crystal, Blood Magic slate and Botania elementium. It makes the better installers."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"78838149C11B7C4D"
+			]
+			rewards: [
+				{
+					id: "46F87587BD4BCB39"
 					type: "xp_levels"
 					xp_levels: 6
 				}
 				{
-					id: "2CD75981B9F4C30C"
+					id: "5216CC3D1C91EF78"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:portable_teleporter"
+						id: "mekanism:advanced_tier_installer"
 					}
 				}
 				{
-					id: "3DADF1B6350DF122"
+					id: "2E2F90544089129D"
 					type: "item"
 					item: {
 						Count: 1b
@@ -757,7 +1019,7 @@
 					count: 6
 				}
 				{
-					id: "3FC26DCF71382CA3"
+					id: "142277C61E3B345F"
 					type: "item"
 					item: {
 						Count: 1b
@@ -768,295 +1030,349 @@
 			]
 			tasks: [
 				{
-					id: "1E5D05A57DC77BBE"
+					id: "64037FB215BDC1DB"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:teleporter"
-					}
-				}
-				{
-					id: "7C2A0CAADA125BDD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:teleporter_frame"
-					}
-					count: 9L
-				}
-			]
-		}
-		{
-			id: "77E4B7D2E1A199DE"
-			title: "Cloud Storage"
-			x: 10.883d
-			y: 7.55d
-			description: [
-				"A Drive Array holds the drives and a Dashboard shows the items, linked by a frequency. No chest wall required."
-			]
-			rewards: [
-				{
-					id: "63CE6A848483038C"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "068CF3A05C693AD5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:qio_drive_base"
-					}
-					count: 2
-				}
-				{
-					id: "69886EA7E8F976EA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "4B8325D0B17A00CA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "2E8607B066C126F6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:qio_drive_array"
-					}
-				}
-				{
-					id: "07E91B39D63EBB80"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:qio_drive_base"
-					}
-				}
-				{
-					id: "18252658343188B7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:qio_dashboard"
+						id: "kubejs:adept_circuit"
 					}
 				}
 			]
 		}
 		{
-			id: "2CD05C6A286D5737"
-			title: "Up And Away"
-			x: 13.688d
-			y: 7.55d
+			id: "0F87FFDC96F78217"
+			title: "Ore Blocks Count"
+			x: 9.225d
+			y: 13.45d
 			description: [
-				"Fill it with hydrogen and fly. Watch the tank before you cross a gap."
+				"The two, three, four and five count ore blocks. Raw ore gives other numbers; press U on raw iron to compare. A Silk Touch pickaxe brings the whole ore block home."
 			]
-			optional: true
+			dependencies: [
+				"669E01CA968D5276"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:iron_ore"
+			}
 			rewards: [
 				{
-					id: "044EB7FF9BA2E994"
+					id: "1C8987D5DBEC9C0F"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 1
 				}
 				{
-					id: "47D56C8D7BAD476B"
+					id: "24E5A2354D766786"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:free_runners"
-					}
-				}
-				{
-					id: "3ACB5D76A66942AC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "3E30C5C246A573FF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0E0170A2CA727E02"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:jetpack"
-					}
-				}
-				{
-					id: "260A73A6782BEBEC"
-					type: "advancement"
-					advancement: "mekanism:hydrogen_powered_flight"
-				}
-			]
-		}
-		{
-			id: "2F4F43FF83D3ED0B"
-			title: "Take It Apart"
-			x: 16.492d
-			y: 7.55d
-			description: [
-				"This powered multitool digs, chops and fights while it has charge."
-			]
-			rewards: [
-				{
-					id: "282F258C10A11158"
-					type: "xp_levels"
-					xp_levels: 7
-				}
-				{
-					id: "7B7D31D2F1CC34A3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:energy_tablet"
+						id: "minecraft:iron_ore"
 					}
 					count: 4
 				}
 				{
-					id: "1541BB8D62335D11"
+					id: "6AA4017A7DC17695"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 7
-				}
-				{
-					id: "634D4C321CA052E3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "696EB90300FE2DEA"
+					id: "7C0FDCCE791EA6DF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "49CA132D4485DDCA"
+			title: "Redstone by the Crate"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Sith Companion and Mekanism meet: put a compressed redstone block in the Enrichment Chamber for a full stack of enriched redstone. One press fills an infuser."
+			]
+			dependencies: [
+				"0D57C7BD7E2E5470"
+			]
+			rewards: [
+				{
+					id: "7EDD18B2B013CFA7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "646AAE7EE41505D0"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:atomic_disassembler"
+						id: "mekanism:enriched_redstone"
+					}
+					count: 8
+				}
+				{
+					id: "485BA7EC80711EFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5AC2D977E57E385C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:redstone_1"
 					}
 				}
 			]
 		}
 		{
-			id: "3C9FBA8E7A7CB3D4"
-			title: "Dressed To Mek"
-			x: 19.297d
-			y: 7.55d
+			id: "1BBADA60970AA81D"
+			title: "Carbon by the Crate"
+			x: 2.4d
+			y: 4.0d
 			description: [
-				"Install modules in the armor at a Modification Station and keep it charged. It is the only outfit with a loading bar."
+				"The same trick with compressed coal gives a stack of enriched carbon. That is a steel mill's worth of carbon in one slot."
 			]
-			shape: "octagon"
-			size: 1.35d
+			dependencies: [
+				"0D57C7BD7E2E5470"
+			]
 			rewards: [
 				{
-					id: "0E7E463EB73C599B"
+					id: "63F169B81DB6ACBA"
 					type: "xp_levels"
-					xp_levels: 20
+					xp_levels: 3
 				}
 				{
-					id: "19F006696F859EC8"
-					type: "choice"
-					table_id: 6995691328967763248L
-				}
-				{
-					id: "00CA6D8718776D59"
+					id: "18B16634A4BDBDB9"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "mekanism:enriched_carbon"
 					}
-					count: 5
+					count: 8
 				}
 				{
-					id: "290ADDA057086949"
+					id: "719460F250A2BF65"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "044E3FEABDB70160"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:coal_1"
+					}
+				}
+			]
+		}
+		{
+			id: "1A9962593D478F07"
+			title: "Diamond by the Crate"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Compressed diamond in the Enrichment Chamber gives a stack of enriched diamond, for reinforced alloy by the dozen."
+			]
+			dependencies: [
+				"0D57C7BD7E2E5470"
+			]
+			rewards: [
+				{
+					id: "0281FDE477007456"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "33385B4CFCC1ACA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:enriched_diamond"
+					}
+					count: 8
+				}
+				{
+					id: "2BC07FB54FBE8CD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "598CF82D98FF0739"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:diamond_1"
+					}
+				}
+			]
+		}
+		{
+			id: "1D34EFF660C58FFF"
+			title: "A Bigger Tower"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"GregTech and More Thermal Evaporation meet: an MV assembler makes four better tower blocks from steel plates, copper and two Mekanism tower blocks. Press U on them."
+				""
+				"{\"text\": \"Helper page: Mekanism after Ultimate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-extras.md\"}}"
+			]
+			dependencies: [
+				"5A64EA6DEE90D083"
+			]
+			rewards: [
+				{
+					id: "5B49FA854E2A7BD0"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0804B489F3263BC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:thermal_evaporation_block"
+					}
+					count: 8
+				}
+				{
+					id: "140D2CE609290D1F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "328306ECCCDF2BBC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "morethermalevaporation:basic_thermal_evaporation_block"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "658682378A295F57"
+			title: "Sodium on the Side"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Splitting brine also gives sodium. Keep it in a tank if you like: the fission page can use it as a coolant. If not, dump it, or the separator stops."
+			]
+			dependencies: [
+				"502755334158A54D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:basic_chemical_tank"
+			}
+			rewards: [
+				{
+					id: "0FB4693FADF698A8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6C616319894717A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_chemical_tank"
+					}
+				}
+				{
+					id: "3D53AF9B43250A4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0BD033851D8F1E43"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7F451C5A4A3D3367"
+			title: "Sulfur from GregTech"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"GregTech and Mekanism meet: GregTech sulfur dust goes straight into the Chemical Oxidizer. Mine sulfur ore, or press U on sulfur dust for other sources."
+			]
+			dependencies: [
+				"68C7D8FF732B1B00"
+			]
+			rewards: [
+				{
+					id: "4201277C1B75575C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "74DF577F95AB7EBB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:sulfur_dust"
+					}
+					count: 8
+				}
+				{
+					id: "33735B0AC4AD35A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "598F0EF8441B292F"
+					id: "0DAEFF2A54B1DA1F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:mekasuit_helmet"
+						id: "gtceu:sulfur_dust"
 					}
-				}
-				{
-					id: "39D16B508230A3C1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:mekasuit_bodyarmor"
-					}
-				}
-				{
-					id: "68A867AE4CFE7CFF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:mekasuit_pants"
-					}
-				}
-				{
-					id: "2C490DC052AB321F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:mekasuit_boots"
-					}
-				}
-				{
-					id: "23DF235421C19E17"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:meka_tool"
-					}
-				}
-				{
-					id: "1E33BAF4D1ACA17F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:modification_station"
-					}
+					count: 8L
 				}
 			]
 		}
 	]
-	title: "Fission, Fusion, Antimatter"
+	title: "Double, Triple, Five Times"
 }

@@ -10,23 +10,31 @@
 	id: "20357F0BB24853B8"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/alpha_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "199D6C3BE28D5DBE"
+			linked_quest: "3ED85A104664A83D"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "0917C26EFE377344"
 			title: "Punch a Tree"
-			x: 1.787d
-			y: 4.3d
+			x: 14.2d
+			y: 4.0d
 			description: [
 				"Hold left-click on a trunk until it breaks. Your fist is a fine axe today."
 			]
@@ -70,8 +78,8 @@
 		{
 			id: "4C8E33B4463EE7DA"
 			title: "Planks"
-			x: 4.762d
-			y: 4.3d
+			x: 14.8d
+			y: 5.98d
 			description: [
 				"Open your bag with E. Put a log in the small grid and take four planks out. Any wood works."
 			]
@@ -118,8 +126,8 @@
 		{
 			id: "1342F676FDB2B733"
 			title: "A Bigger Grid"
-			x: 7.737d
-			y: 4.3d
+			x: 14.2d
+			y: 7.96d
 			description: [
 				"Four planks in a square make a crafting table. Place it and right-click it. Now you have nine slots."
 			]
@@ -127,7 +135,7 @@
 				"4C8E33B4463EE7DA"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "3E26FF25F5DC2985"
@@ -167,8 +175,8 @@
 		{
 			id: "03D29E090A239E2B"
 			title: "First Pickaxe"
-			x: 7.737d
-			y: 6.55d
+			x: 14.8d
+			y: 9.94d
 			description: [
 				"Three planks across the top, two sticks below. Stone gives you nothing without one."
 			]
@@ -214,8 +222,8 @@
 		{
 			id: "4C5A708301D0D7C1"
 			title: "Stone"
-			x: 4.762d
-			y: 6.55d
+			x: 14.2d
+			y: 11.92d
 			description: [
 				"Dig into the nearest grey hill. Never dig straight down."
 			]
@@ -262,8 +270,8 @@
 		{
 			id: "3FBD4F783F4E9132"
 			title: "A Better Pickaxe"
-			x: 1.787d
-			y: 6.55d
+			x: 14.8d
+			y: 13.9d
 			description: [
 				"The same shape in stone. It is faster, and it can mine iron."
 			]
@@ -309,8 +317,8 @@
 		{
 			id: "1A7E43F2BAECCCD3"
 			title: "Coal"
-			x: 1.787d
-			y: 8.8d
+			x: 19.2d
+			y: 13.9d
 			description: [
 				"Black dots in stone. It burns, and it makes light."
 			]
@@ -357,8 +365,8 @@
 		{
 			id: "5EE17F1D3F38B1EE"
 			title: "Let There Be Light"
-			x: 4.762d
-			y: 8.8d
+			x: 18.6d
+			y: 11.92d
 			description: [
 				"Coal on a stick makes four torches. Monsters do not appear where there is light."
 			]
@@ -403,60 +411,15 @@
 			]
 		}
 		{
-			id: "494A8E1E07F10B90"
-			title: "The First Torch"
-			x: 7.737d
-			y: 8.8d
+			id: "0681FE1DAA8D2F97"
+			title: "A Door"
+			x: 19.2d
+			y: 9.94d
 			description: [
-				"Three torches, a glass bottle and a plank. Keep this one. It will help with something very silly, many hours from now."
+				"Four walls, a roof and a door are a house. Zombies knock, but they stay outside."
 			]
 			dependencies: [
 				"5EE17F1D3F38B1EE"
-			]
-			shape: "hexagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "31708588CA4EAE9F"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "75079776EAD4CECF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "15BD035F7782D543"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "3EAF251289DD429D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:first_torch"
-					}
-				}
-			]
-		}
-		{
-			id: "0681FE1DAA8D2F97"
-			title: "A Door"
-			x: 10.5d
-			y: 4.3d
-			description: [
-				"Four walls, a roof and a door are a house. Zombies knock, but they stay outside."
 			]
 			rewards: [
 				{
@@ -497,8 +460,8 @@
 		{
 			id: "38B48AD70B0004F7"
 			title: "Three Wool"
-			x: 13.05d
-			y: 4.3d
+			x: 18.6d
+			y: 7.96d
 			description: [
 				"Find white sheep. Shears are kinder than a sword, but we have no iron yet."
 			]
@@ -545,8 +508,8 @@
 		{
 			id: "53A6A9831361A3CD"
 			title: "A Bed"
-			x: 13.05d
-			y: 6.55d
+			x: 19.2d
+			y: 5.98d
 			description: [
 				"Three wool above three planks. Any color, as long as all three match."
 			]
@@ -592,8 +555,8 @@
 		{
 			id: "252FDBE5FE397EEB"
 			title: "Skip the Night"
-			x: 10.5d
-			y: 6.55d
+			x: 18.6d
+			y: 4.0d
 			description: [
 				"Right-click the bed after sunset. Only one of you has to sleep. You also wake up here if you die."
 			]
@@ -601,7 +564,7 @@
 				"53A6A9831361A3CD"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "7221F8EF2A7E5777"
@@ -643,10 +606,13 @@
 		{
 			id: "1E741B214D3F67A7"
 			title: "A Chest"
-			x: 17.512d
-			y: 4.3d
+			x: 17.0d
+			y: 5.98d
 			description: [
 				"Eight planks in a ring. Put the good things in it before you go out."
+			]
+			dependencies: [
+				"4C8E33B4463EE7DA"
 			]
 			rewards: [
 				{
@@ -687,13 +653,13 @@
 		{
 			id: "33C0E61D41BD47F9"
 			title: "A Barrel"
-			x: 17.512d
-			y: 6.55d
+			x: 12.0d
+			y: 7.96d
 			description: [
 				"It holds as much as a chest, and it opens under a low roof."
 			]
 			dependencies: [
-				"1E741B214D3F67A7"
+				"1342F676FDB2B733"
 			]
 			rewards: [
 				{
@@ -734,13 +700,13 @@
 		{
 			id: "58685A66B7B633CA"
 			title: "Label It"
-			x: 17.512d
-			y: 8.8d
+			x: 21.4d
+			y: 9.94d
 			description: [
 				"Write on a sign what is inside. Future you says thanks."
 			]
 			dependencies: [
-				"33C0E61D41BD47F9"
+				"0681FE1DAA8D2F97"
 			]
 			rewards: [
 				{
@@ -779,12 +745,63 @@
 			]
 		}
 		{
+			id: "494A8E1E07F10B90"
+			title: "The First Torch"
+			x: 20.8d
+			y: 11.92d
+			description: [
+				"Three torches, a glass bottle and a plank. Keep this one. It will help with something very silly, many hours from now."
+			]
+			dependencies: [
+				"5EE17F1D3F38B1EE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "31708588CA4EAE9F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "75079776EAD4CECF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "15BD035F7782D543"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3EAF251289DD429D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:first_torch"
+					}
+				}
+			]
+		}
+		{
 			id: "737F1E222EAD6DD6"
 			title: "A Shovel"
-			x: 1.575d
-			y: 12.05d
+			x: 16.4d
+			y: 11.92d
 			description: [
 				"For dirt, sand and gravel. One stone, two sticks."
+			]
+			dependencies: [
+				"4C5A708301D0D7C1"
 			]
 			rewards: [
 				{
@@ -825,13 +842,13 @@
 		{
 			id: "35AB81EAA45A7748"
 			title: "An Axe"
-			x: 4.125d
-			y: 12.05d
+			x: 17.0d
+			y: 13.9d
 			description: [
 				"Trees fall much faster. It also hits hard, but slowly."
 			]
 			dependencies: [
-				"737F1E222EAD6DD6"
+				"3FBD4F783F4E9132"
 			]
 			rewards: [
 				{
@@ -872,13 +889,13 @@
 		{
 			id: "766EE80590D4BEF7"
 			title: "A Sword"
-			x: 6.675d
-			y: 12.05d
+			x: 12.6d
+			y: 13.9d
 			description: [
 				"Wait until the small bar under the crosshair is full before each swing. A full swing hurts far more."
 			]
 			dependencies: [
-				"35AB81EAA45A7748"
+				"3FBD4F783F4E9132"
 			]
 			rewards: [
 				{
@@ -919,10 +936,15 @@
 		{
 			id: "78A413648152650D"
 			title: "A Furnace"
-			x: 9.225d
-			y: 12.05d
+			x: 12.0d
+			y: 11.92d
 			description: [
 				"Eight cobblestone in a ring. Food goes on top, fuel goes below."
+				""
+				"{\"text\": \"Helper page: The Job: Smelting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/smelting.md\"}}"
+			]
+			dependencies: [
+				"4C5A708301D0D7C1"
 			]
 			rewards: [
 				{
@@ -963,13 +985,13 @@
 		{
 			id: "1A831AB7549D477B"
 			title: "Dinner, Raw"
-			x: 11.775d
-			y: 12.05d
+			x: 16.4d
+			y: 7.96d
 			description: [
 				"A cow, a pig, a sheep or a chicken. You can eat it raw, but you will not enjoy it."
 			]
 			dependencies: [
-				"78A413648152650D"
+				"38B48AD70B0004F7"
 			]
 			rewards: [
 				{
@@ -1011,13 +1033,13 @@
 		{
 			id: "12CC041565FC791A"
 			title: "Dinner, Cooked"
-			x: 14.325d
-			y: 12.05d
+			x: 12.6d
+			y: 9.94d
 			description: [
 				"One piece of coal cooks eight pieces of meat."
 			]
 			dependencies: [
-				"1A831AB7549D477B"
+				"78A413648152650D"
 			]
 			rewards: [
 				{
@@ -1059,13 +1081,13 @@
 		{
 			id: "65E1CAC5A65CDF17"
 			title: "No Coal? No Problem"
-			x: 16.875d
-			y: 12.05d
+			x: 21.4d
+			y: 13.9d
 			description: [
-				"Burn a log in the furnace. Charcoal does everything coal does."
+				"Burn a log in the furnace. It burns as long as coal, and it makes torches too."
 			]
 			dependencies: [
-				"12CC041565FC791A"
+				"1A7E43F2BAECCCD3"
 			]
 			rewards: [
 				{
@@ -1107,13 +1129,13 @@
 		{
 			id: "743EE7039AD5FF3D"
 			title: "A Campfire"
-			x: 19.425d
-			y: 12.05d
+			x: 17.0d
+			y: 9.94d
 			description: [
 				"It cooks four pieces at once and needs no fuel. Do not stand in it."
 			]
 			dependencies: [
-				"65E1CAC5A65CDF17"
+				"5EE17F1D3F38B1EE"
 			]
 			rewards: [
 				{

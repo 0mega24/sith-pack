@@ -1,0 +1,1438 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "phi_5"
+	group: "03A93FF69178A378"
+	icon: {
+		Count: 1b
+		id: "minecraft:totem_of_undying"
+	}
+	id: "3BACD07DA46FFD75"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/phi_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "50B111FC62EC2EDB"
+			linked_quest: "31C093ADD41AAD62"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "56AD6DE9093041AB"
+			title: "Pack the Kit"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Before a boss: full armor, a sword and a bow, food, golden apples, milk, blocks to build with and a bed. Keep it all in one chest by the door, and fill it again after each fight."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:chest"
+			}
+			rewards: [
+				{
+					id: "07451F76B0ED8E54"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "45DBAE162FAF7852"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+				}
+				{
+					id: "084D3465D7FAD4DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "36818E5348865023"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "76C4DA05822D6169"
+			title: "A Netherite Sword"
+			x: 10.696d
+			y: 5.328d
+			description: [
+				"A diamond sword, a netherite ingot and a Netherite Upgrade template at a Smithing Table. It keeps the enchantments of the diamond sword."
+			]
+			dependencies: [
+				"56AD6DE9093041AB"
+			]
+			rewards: [
+				{
+					id: "083B19F25353858D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "26DB96C219501597"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "10449F28AF5154BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "36C0E6BAA4C3333D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2D5682E352EED324"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "271E37815D0DAD39"
+			title: "Good Food"
+			x: 13.972d
+			y: 5.573d
+			description: [
+				"Golden carrots fill you up for a long time. A gold nugget ring around a carrot makes one. Eat before the fight, not during it."
+			]
+			dependencies: [
+				"76C4DA05822D6169"
+			]
+			rewards: [
+				{
+					id: "40B3B3A181C80EB5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "63FB076112629162"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carrot"
+					}
+					count: 16
+				}
+				{
+					id: "1D91319290843145"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "35B3916ADF7196C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "4F6388435EB1DC59"
+			title: "Strength"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"Blaze powder in an awkward potion. Your hits do more for a few minutes. Drink it just before the boss appears."
+			]
+			dependencies: [
+				"271E37815D0DAD39"
+			]
+			rewards: [
+				{
+					id: "5C8656584C7B517F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "15AE8B5C360ECF8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 2
+				}
+				{
+					id: "131D034CA9EE986F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3EF1D2B3E6C2C72F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:strength"}
+					}
+				}
+			]
+		}
+		{
+			id: "59E8B59D8519898F"
+			title: "Rude Wizard"
+			x: 17.944d
+			y: 9.862d
+			description: [
+				"Evokers live in woodland mansions and come in late raid waves. They call vexes (small flying ghosts) and fangs from the ground. Hit the evoker first. It drops a Totem of Undying."
+			]
+			dependencies: [
+				"4F6388435EB1DC59"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "55952366DA7DCF3A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "10146EB9E840F6D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "1ABA484C47767995"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "17E944B2869F0B34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "78CD2F6BCB47B38B"
+					type: "kill"
+					entity: "minecraft:evoker"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:evoker"}
+					}
+				}
+			]
+		}
+		{
+			id: "6CC02B71B5BCD163"
+			title: "Plan B"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"A Totem of Undying saves you from death once. Open your inventory, then the Curios tab, and put it in the Charm slot: Curios lets it work without being in your hand."
+			]
+			dependencies: [
+				"59E8B59D8519898F"
+			]
+			rewards: [
+				{
+					id: "0B9F5D5160D0F761"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "41584A55FA7FC444"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "16E69B19794B5103"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "664D52786F1E9ECC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1498C308C44B9950"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+				}
+			]
+		}
+		{
+			id: "0526204423939A2B"
+			title: "Deep Dive"
+			x: 12.304d
+			y: 12.772d
+			description: [
+				"Find an Ocean Monument: a big building of green stone under deep ocean. Drink night vision and water breathing before you dive. Holding your breath is not a strategy."
+			]
+			dependencies: [
+				"6CC02B71B5BCD163"
+			]
+			rewards: [
+				{
+					id: "7629ACA05500DE55"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1346E7CAD45BAEBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:turtle_helmet"
+					}
+				}
+				{
+					id: "0F32BEEEDFA7F68B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "626DE1F23CEE12E7"
+					type: "structure"
+					structure: "betteroceanmonuments:ocean_monument"
+				}
+			]
+		}
+		{
+			id: "3EF69D8DD7FAD3A5"
+			title: "Grumpy Fish"
+			x: 9.028d
+			y: 12.527d
+			description: [
+				"An Elder Guardian lives inside the monument. It gives you Mining Fatigue so you cannot break blocks; milk removes it for a while. Kill one."
+			]
+			dependencies: [
+				"0526204423939A2B"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7995B848287CCABB"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4F68E50B9ECB5B6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:heart_of_the_sea"
+					}
+				}
+				{
+					id: "67D2D51C12BD619A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nautilus_shell"
+					}
+					count: 8
+				}
+				{
+					id: "240DDC35C2145E07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sponge"
+					}
+					count: 16
+				}
+				{
+					id: "38ACCE1FA02D7A5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "38499B249523BA2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "259075079F39AD39"
+					type: "kill"
+					entity: "minecraft:elder_guardian"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:elder_guardian"}
+					}
+				}
+			]
+		}
+		{
+			id: "23C385D05CC038CD"
+			title: "Name Tag Villains"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"Some monsters in this pack have a name and glowing gear. They are Apotheosis mini bosses, much stronger than the rest. Kill one and take its gear. They dressed up just for you."
+			]
+			dependencies: [
+				"3EF69D8DD7FAD3A5"
+			]
+			rewards: [
+				{
+					id: "060AB0D84B0462CE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "38D1696B37925C65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:sigil_of_socketing"
+					}
+					count: 3
+				}
+				{
+					id: "573BE8B900C12EC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7C28E83313902C6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "35DD74A36284E497"
+					type: "advancement"
+					advancement: "apotheosis:affix/boss"
+				}
+			]
+		}
+		{
+			id: "5148CC0A0DD33C3A"
+			title: "Slayer of All"
+			x: 5.056d
+			y: 8.238d
+			description: [
+				"The Wither, the Dragon, the Warden, the Elder Guardian and all four mutants are dead. Gaia and the Chaos Guardian are still waiting, so do not unpack yet."
+			]
+			dependencies: [
+				"23C385D05CC038CD"
+				"0DF4388B8745132B"
+				"706FD312DAE9855F"
+				"044771BF2C31A2B3"
+				"3F77EE2394598612"
+				"78495D448DC5EA7C"
+				"248A7D762FE71EE0"
+				"7AE725D9418A216D"
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:wither_skeleton_skull"
+			}
+			rewards: [
+				{
+					id: "4A65BC1D0603BD70"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "3D82879DE64A0AB7"
+					type: "choice"
+					table_id: 6476378861922318050L
+				}
+				{
+					id: "705F124F04D3F49B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "3CA89929A38AC0F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "21A31AF8173C4189"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "01702C007B978F1F"
+			title: "Woodland Mansion"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"A huge dark house in a dark oak forest. A cartographer villager sells a map to one. Evokers live inside, so it is the other way to totems besides a raid."
+			]
+			dependencies: [
+				"59E8B59D8519898F"
+			]
+			rewards: [
+				{
+					id: "3BA1C5A70C3C378A"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2EC9D0AE66E50C44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "251FA8C10A33CC86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "608EF73A348C2C56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "40AC719149628411"
+					type: "structure"
+					structure: "minecraft:mansion"
+				}
+			]
+		}
+		{
+			id: "6DE0278F62A6093A"
+			title: "Little Ghosts"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Vexes fly through walls and vanish after a while. Back into a corner so they come from the front, and hit them as they arrive."
+			]
+			dependencies: [
+				"01702C007B978F1F"
+			]
+			shape: "pentagon"
+			size: 1.1d
+			rewards: [
+				{
+					id: "649CE1A0DF56ED70"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4F6FEB518CD80A45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "162744F44B7436BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "71FD217A5A85C38B"
+					type: "kill"
+					entity: "minecraft:vex"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:vex"}
+					}
+				}
+			]
+		}
+		{
+			id: "58CBDE5D5C107876"
+			title: "A Spare Totem"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Keep a second totem in a chest by your bed. When the first one breaks, the next fight still has a Plan B."
+			]
+			dependencies: [
+				"01702C007B978F1F"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "31F12859569A5041"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "033C2702E0AB6CB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "74369A1D7F6D1090"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7A72836758A771D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2E49B408FB330D67"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "10F94B9722A45655"
+			title: "Night Vision"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"An awkward potion with a golden carrot. You see in the dark and under water. The monument is very dark inside."
+			]
+			dependencies: [
+				"0526204423939A2B"
+			]
+			rewards: [
+				{
+					id: "6FBA1B1B461BBDA8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "27C0A1D04E24369D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 4
+				}
+				{
+					id: "2DC437264D91FB05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "066CF1A44E6F6C79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:night_vision"}
+					}
+				}
+			]
+		}
+		{
+			id: "32F49D2297A03188"
+			title: "Water Breathing"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"An awkward potion with a pufferfish. You do not need air for a while. Drink it at the surface, then dive."
+			]
+			dependencies: [
+				"0526204423939A2B"
+			]
+			rewards: [
+				{
+					id: "37A123F1E10FFC52"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1F4038A3B3761BAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:pufferfish"
+					}
+					count: 2
+				}
+				{
+					id: "5C226622683A5016"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "78EEEB992E761407"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:water_breathing"}
+					}
+				}
+			]
+		}
+		{
+			id: "4D9A5892617E8698"
+			title: "Dry Sponges"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"The sponges from the monument are wet. Smelt them in a furnace to dry them. A dry sponge soaks up the water around it."
+			]
+			dependencies: [
+				"3EF69D8DD7FAD3A5"
+			]
+			rewards: [
+				{
+					id: "70EFD96DB0F08EB9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4374944AD4542F68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 8
+				}
+				{
+					id: "06D24083A600DBB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "10E61EE47042F156"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sponge"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "553AA421450573AE"
+			title: "Conduit"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"A Heart of the Sea in the middle, eight nautilus shells around it. Under water it gives you air, night vision and faster digging."
+			]
+			dependencies: [
+				"3EF69D8DD7FAD3A5"
+			]
+			rewards: [
+				{
+					id: "2DC6A5F69F3C0C15"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2FF9DC2A291343EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine"
+					}
+					count: 16
+				}
+				{
+					id: "382F5B9B83C50E2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3A7A712DD19897E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "023CF33933335039"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:conduit"
+					}
+				}
+			]
+		}
+		{
+			id: "19073AB971359160"
+			title: "Conduit Frame"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Place the conduit under water and build rings of prismarine around it, with water between. At least 16 blocks make it work. The one mistake: air around it, it needs water."
+			]
+			dependencies: [
+				"553AA421450573AE"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:prismarine"
+			}
+			rewards: [
+				{
+					id: "625C1D04AC114BB2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4AECE84FD5191C65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine"
+					}
+					count: 16
+				}
+				{
+					id: "655BAF0708B79C2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5ED5481D7AF4EB56"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "79A1581C9D20CB05"
+			title: "Salvaging Table"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Apotheosis gear you do not want goes on the Salvaging Table. It breaks the gear into materials for better gear."
+				""
+				"{\"text\": \"Helper page: Apotheosis: gems and spawners\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/apotheosis-gems.md\"}}"
+			]
+			dependencies: [
+				"23C385D05CC038CD"
+			]
+			rewards: [
+				{
+					id: "62603CC8AB1C6B5F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7D01E3F149805263"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:common_material"
+					}
+					count: 8
+				}
+				{
+					id: "3437E63775239DD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7EB7FD7F28C43391"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:salvaging_table"
+					}
+				}
+			]
+		}
+		{
+			id: "3B513EEE4CD63B1C"
+			title: "Reforging Table"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"It rolls new bonuses for a piece of Apotheosis gear. It costs levels, rarity materials and Sigils of Rebirth. Try it on gear you like but do not love."
+				""
+				"{\"text\": \"Helper page: Enchanting Room\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/enchanting.md\"}}"
+			]
+			dependencies: [
+				"23C385D05CC038CD"
+			]
+			rewards: [
+				{
+					id: "46C2EEE2AEEAF765"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5308D9596554B09A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 8
+				}
+				{
+					id: "1424A54D27D08100"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4E28FF7E9B07131F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:reforging_table"
+					}
+				}
+			]
+		}
+		{
+			id: "6DB598F482EE7D24"
+			title: "A Socket for a Gem"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Put a Sigil of Socketing and your gear in a Smithing Table to add a socket. Then put a gem in the socket the same way. The gem says what it does."
+			]
+			dependencies: [
+				"23C385D05CC038CD"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "apotheosis:sigil_of_socketing"
+			}
+			rewards: [
+				{
+					id: "008021A3185676AE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "76E9410799A0E107"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 4
+				}
+				{
+					id: "7F0D45C0BEECE087"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "36B2FEA6D7DC2113"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "65ACA73524FD34BD"
+			title: "Shield Up"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"A shield in your left hand (F). Hold right-click to block a hit from the front. An axe hit can knock it out of your hand for a moment."
+			]
+			dependencies: [
+				"56AD6DE9093041AB"
+			]
+			rewards: [
+				{
+					id: "552E49959E5DC3DD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "39868F4E66BD7EF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "7A1B55FCA0393D28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1687071C229C6A46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shield"
+					}
+				}
+			]
+		}
+		{
+			id: "639E8A045A75CBA3"
+			title: "Glowing Arrows"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Powah meets archery. Four arrows and glowstone dust in a powered Energizing Orb make eight spectral arrows. A hit makes the target glow through walls."
+			]
+			dependencies: [
+				"56AD6DE9093041AB"
+			]
+			rewards: [
+				{
+					id: "33DD29E7C7A7EB94"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "75997F47CF5362F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 8
+				}
+				{
+					id: "36E1EEA2BBC8AB34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5056CB0786CE9FF6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spectral_arrow"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3FBBEFD2BF91E3D9"
+			title: "Cooking Table"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Cooking for Blockheads. The Cooking Table shows every meal you can make from what you carry. Build it into a kitchen with a fridge and it uses those too."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
+			]
+			dependencies: [
+				"271E37815D0DAD39"
+			]
+			rewards: [
+				{
+					id: "76D40EC2B05DAE68"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "44D971ECE56C67E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "789937A629D826D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4365342B27E83B88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:cooking_table"
+					}
+				}
+			]
+		}
+		{
+			id: "5FBDDCA92C0C24CC"
+			title: "Botanical Brewery"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Botania meets potions. The Brewery fills a Managlass Vial with a potion, paid with mana. One vial drinks more than once. Press R on it."
+			]
+			dependencies: [
+				"4F6388435EB1DC59"
+			]
+			rewards: [
+				{
+					id: "4442AA4F9E727A8D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1F3B0DDB0CE7C0A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:vial"
+					}
+					count: 2
+				}
+				{
+					id: "0F7162B539E391AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "0A75CA37DA3185A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "06CFCD8622DAE042"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:brewery"
+					}
+				}
+			]
+		}
+		{
+			id: "62D54E767E0656AB"
+			title: "Ability Bottle"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"EvilCraft meets Everlasting Abilities. A glass bottle and a Dark Gem make an Ability Bottle. Press U on it to see how it keeps an ability for later."
+				""
+				"{\"text\": \"Helper page: Artifacts, relics and abilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/artifacts-relics.md\"}}"
+			]
+			dependencies: [
+				"4F6388435EB1DC59"
+			]
+			rewards: [
+				{
+					id: "7EAF14443ABE1B1B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6085C31C8CBDC450"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 2
+				}
+				{
+					id: "799DC68E3108112C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "72BB77814224CABB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "everlastingabilities:ability_bottle"
+					}
+				}
+			]
+		}
+		{
+			id: "34A18E2975D64471"
+			title: "Runner-Up Crown"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"The keepsake of this chapter, for everything that lost to you. Gold nuggets on the corners of the top row, gold ingots on both sides of a Wither Skeleton skull, three gold ingots below."
+			]
+			dependencies: [
+				"5148CC0A0DD33C3A"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "003554CADFFD4604"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "446212DA9B9E6A0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "01D22102FDA7E6BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "31934C06F4A6D50F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:runner_up_crown"
+					}
+				}
+			]
+		}
+	]
+	title: "Arena Day"
+}

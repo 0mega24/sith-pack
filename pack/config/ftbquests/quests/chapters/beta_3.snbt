@@ -10,25 +10,131 @@
 	id: "22C77FE1C202EBA2"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/beta_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "069BD51FFFC82D93"
+			linked_quest: "12078B503DD2C28F"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
+		{
+			id: "4E0204BF85BB7913"
+			title: "Copper Chest"
+			x: 2.6d
+			y: 9.95d
+			description: [
+				"A chest with a metal edge and more room. An upgrade changes a chest without emptying it."
+			]
+			rewards: [
+				{
+					id: "3793FF3B93A36658"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2CD6BCE408C9B85D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "1A48637FEA4445DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B46BF799465C094"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironchest:copper_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "21C2BF5CB4806C66"
+			title: "Iron Chest"
+			x: 5.143d
+			y: 9.95d
+			description: [
+				"Double chest, single block."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
+			]
+			dependencies: [
+				"4E0204BF85BB7913"
+			]
+			rewards: [
+				{
+					id: "430630B43E38842B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "210A1BEED8A1C5CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "20FF86057249D848"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5BE35C4969269B6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironchest:iron_chest"
+					}
+				}
+			]
+		}
 		{
 			id: "2EEDEEFCCFD5053D"
 			title: "One Drawer, One Thing"
-			x: 2.212d
-			y: 4.3d
+			x: 7.686d
+			y: 9.95d
 			description: [
 				"A drawer holds a lot of one item and shows it on the front. Right-click puts in, left-click takes out."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
+			]
+			dependencies: [
+				"21C2BF5CB4806C66"
 			]
 			rewards: [
 				{
@@ -69,8 +175,8 @@
 		{
 			id: "5F7AEDC6BFA1CCE6"
 			title: "Four Small Ones"
-			x: 6.037d
-			y: 4.3d
+			x: 10.229d
+			y: 9.95d
 			description: [
 				"The same block in four parts, for things you have less of."
 			]
@@ -116,10 +222,12 @@
 		{
 			id: "05481DE89A94EBF1"
 			title: "Room for More"
-			x: 9.862d
-			y: 4.3d
+			x: 12.771d
+			y: 9.95d
 			description: [
-				"Crouch and click a drawer with an upgrade. Copper first."
+				"Click a drawer with the upgrade in your hand. Do not crouch. Copper first."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
 			]
 			dependencies: [
 				"5F7AEDC6BFA1CCE6"
@@ -171,8 +279,8 @@
 		{
 			id: "094AFB203C6BA871"
 			title: "Lock It"
-			x: 9.862d
-			y: 6.55d
+			x: 15.314d
+			y: 9.95d
 			description: [
 				"With the key, an empty drawer remembers what belongs in it."
 			]
@@ -216,18 +324,67 @@
 			]
 		}
 		{
-			id: "116E069E373BA397"
-			title: "The Controller"
-			x: 6.037d
-			y: 6.55d
+			id: "6D90300A2A57ADA8"
+			title: "Enough Cobblestone"
+			x: 17.857d
+			y: 9.95d
 			description: [
-				"Put it against a wall of drawers. Click it twice, and your whole bag sorts itself into them."
+				"A drawer with this upgrade throws away what does not fit. It never fills up, and it never stops a farm."
 			]
 			dependencies: [
 				"094AFB203C6BA871"
 			]
+			rewards: [
+				{
+					id: "5A0E49A3D5B055A9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "71CA9FDDC1A70B0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 4
+				}
+				{
+					id: "73E1BD842BABF188"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "03C514F546EC1748"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:void_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "116E069E373BA397"
+			title: "The Controller"
+			x: 20.4d
+			y: 9.95d
+			description: [
+				"Put it against a wall of drawers. Click it twice, and your whole bag sorts itself into them."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
+			]
+			dependencies: [
+				"6D90300A2A57ADA8"
+			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "5B74FC6726C815BC"
@@ -274,148 +431,10 @@
 			]
 		}
 		{
-			id: "6D90300A2A57ADA8"
-			title: "Enough Cobblestone"
-			x: 2.212d
-			y: 6.55d
-			description: [
-				"A drawer with this upgrade throws away what does not fit. It never fills up, and it never stops a farm."
-			]
-			dependencies: [
-				"116E069E373BA397"
-			]
-			rewards: [
-				{
-					id: "5A0E49A3D5B055A9"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "71CA9FDDC1A70B0A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:obsidian"
-					}
-					count: 4
-				}
-				{
-					id: "73E1BD842BABF188"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "03C514F546EC1748"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "storagedrawers:void_upgrade"
-					}
-				}
-			]
-		}
-		{
-			id: "4E0204BF85BB7913"
-			title: "Copper Chest"
-			x: 14.325d
-			y: 4.3d
-			description: [
-				"A chest with a metal edge and more room. An upgrade changes a chest without emptying it."
-			]
-			rewards: [
-				{
-					id: "3793FF3B93A36658"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "2CD6BCE408C9B85D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:copper_ingot"
-					}
-					count: 8
-				}
-				{
-					id: "1A48637FEA4445DD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "5B46BF799465C094"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ironchest:copper_chest"
-					}
-				}
-			]
-		}
-		{
-			id: "21C2BF5CB4806C66"
-			title: "Iron Chest"
-			x: 18.15d
-			y: 4.3d
-			description: [
-				"Double chest, single block."
-			]
-			dependencies: [
-				"4E0204BF85BB7913"
-			]
-			rewards: [
-				{
-					id: "430630B43E38842B"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "210A1BEED8A1C5CC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:iron_ingot"
-					}
-					count: 8
-				}
-				{
-					id: "20FF86057249D848"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "5BE35C4969269B6E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ironchest:iron_chest"
-					}
-				}
-			]
-		}
-		{
 			id: "272180F97B736EC3"
 			title: "Gold Chest"
-			x: 18.15d
-			y: 6.55d
+			x: 2.4d
+			y: 8.0d
 			description: [
 				"More again. It also looks expensive, because it is."
 			]
@@ -461,8 +480,8 @@
 		{
 			id: "49C41EF442A8FC7C"
 			title: "Diamond Chest"
-			x: 14.325d
-			y: 6.55d
+			x: 2.4d
+			y: 6.0d
 			description: [
 				"The last size. Nobody has filled one in a day. Is that a challenge?"
 			]
@@ -517,10 +536,15 @@
 		{
 			id: "4C7DD376F7DDCC21"
 			title: "A Smart Barrel"
-			x: 1.575d
-			y: 9.8d
+			x: 5.643d
+			y: 14.8d
 			description: [
 				"It takes upgrades like a backpack does, and it stays put."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
+			]
+			dependencies: [
+				"4E0204BF85BB7913"
 			]
 			rewards: [
 				{
@@ -561,8 +585,8 @@
 		{
 			id: "76286CC2782B2AE9"
 			title: "Tidy by Itself"
-			x: 4.125d
-			y: 9.8d
+			x: 10.329d
+			y: 14.8d
 			description: [
 				"The compacting upgrade turns nine ingots into a block when they arrive."
 			]
@@ -608,8 +632,8 @@
 		{
 			id: "54394CA481C26D47"
 			title: "It Picks Things Up"
-			x: 6.675d
-			y: 9.8d
+			x: 12.671d
+			y: 14.8d
 			description: [
 				"A barrel with a magnet eats what falls next to it. Good under a mob farm."
 			]
@@ -655,8 +679,8 @@
 		{
 			id: "6D1F4EE4491C7945"
 			title: "Taller Stacks"
-			x: 5.4d
-			y: 12.05d
+			x: 13.775d
+			y: 12.1d
 			description: [
 				"Every slot holds more of the same."
 			]
@@ -701,10 +725,12 @@
 		{
 			id: "4E36C032F33F0179"
 			title: "All Barrels, One Block"
-			x: 2.85d
-			y: 12.05d
+			x: 18.325d
+			y: 12.1d
 			description: [
 				"The storage controller joins the barrels around it, and hoppers can use it."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
 			]
 			dependencies: [
 				"6D1F4EE4491C7945"
@@ -757,11 +783,15 @@
 		{
 			id: "1EC5519F2FFD132F"
 			title: "A Box That Remembers"
-			x: 9.225d
-			y: 9.8d
+			x: 2.4d
+			y: 4.0d
 			description: [
 				"Break it, and everything stays inside. You find the shells in the End, so this can wait."
 			]
+			dependencies: [
+				"49C41EF442A8FC7C"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -811,10 +841,15 @@
 		{
 			id: "07B039E1D951B9F8"
 			title: "Packing Tape"
-			x: 11.775d
-			y: 9.8d
+			x: 2.4d
+			y: 12.1d
 			description: [
 				"Tape a full chest and carry it away."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
+			]
+			dependencies: [
+				"4E0204BF85BB7913"
 			]
 			rewards: [
 				{
@@ -855,10 +890,15 @@
 		{
 			id: "5BB4A14C71C77CCF"
 			title: "A Hopper"
-			x: 9.225d
-			y: 12.05d
+			x: 20.6d
+			y: 12.1d
 			description: [
 				"Items fall in at the top and come out at the end of the pipe. Crouch to place it against a chest."
+				""
+				"{\"text\": \"Helper page: Level 1: Hoppers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/hoppers.md\"}}"
+			]
+			dependencies: [
+				"116E069E373BA397"
 			]
 			rewards: [
 				{
@@ -900,10 +940,15 @@
 		{
 			id: "7FDEAEA2E1B56F9D"
 			title: "A Trash Can"
-			x: 11.775d
-			y: 12.05d
+			x: 16.05d
+			y: 12.1d
 			description: [
 				"It is gone. Do not test this with your sword."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"6D90300A2A57ADA8"
 			]
 			rewards: [
 				{
@@ -944,10 +989,13 @@
 		{
 			id: "3BFA1D6DAAAB350B"
 			title: "Pick It Up for Me"
-			x: 14.325d
-			y: 9.8d
+			x: 9.225d
+			y: 12.1d
 			description: [
 				"New blocks go into the backpack, not into your hands."
+			]
+			dependencies: [
+				"2EEDEEFCCFD5053D"
 			]
 			rewards: [
 				{
@@ -988,10 +1036,13 @@
 		{
 			id: "6B43463A8F06A2E9"
 			title: "A Table in Your Bag"
-			x: 16.875d
-			y: 9.8d
+			x: 6.95d
+			y: 12.1d
 			description: [
 				"Craft from the backpack, anywhere."
+			]
+			dependencies: [
+				"2EEDEEFCCFD5053D"
 			]
 			rewards: [
 				{
@@ -1031,10 +1082,13 @@
 		{
 			id: "6AE9910970C958E0"
 			title: "It Feeds You"
-			x: 19.425d
-			y: 9.8d
+			x: 11.5d
+			y: 12.1d
 			description: [
 				"Put food in the backpack. It serves you before you get hungry."
+			]
+			dependencies: [
+				"5F7AEDC6BFA1CCE6"
 			]
 			rewards: [
 				{
@@ -1075,10 +1129,13 @@
 		{
 			id: "4902F30C8F1E5AFF"
 			title: "No More Dirt"
-			x: 14.325d
-			y: 12.05d
+			x: 20.6d
+			y: 8.0d
 			description: [
 				"Choose what you never want to see again. It disappears on pickup."
+			]
+			dependencies: [
+				"6D90300A2A57ADA8"
 			]
 			rewards: [
 				{
@@ -1119,10 +1176,13 @@
 		{
 			id: "0F53001B6363C6F6"
 			title: "Music on Your Back"
-			x: 16.875d
-			y: 12.05d
+			x: 7.986d
+			y: 14.8d
 			description: [
 				"A jukebox in your backpack. Your friends hear it too. Sorry, friends."
+			]
+			dependencies: [
+				"6AE9910970C958E0"
 			]
 			rewards: [
 				{
@@ -1162,10 +1222,13 @@
 		{
 			id: "5927C86D89523D56"
 			title: "A Better Bag"
-			x: 19.425d
-			y: 12.05d
+			x: 4.675d
+			y: 12.1d
 			description: [
-				"Put the backpack in the middle of four gold ingots and more. What is inside stays inside."
+				"Put an iron backpack in the middle of eight gold ingots. What is inside stays inside."
+			]
+			dependencies: [
+				"21C2BF5CB4806C66"
 			]
 			rewards: [
 				{

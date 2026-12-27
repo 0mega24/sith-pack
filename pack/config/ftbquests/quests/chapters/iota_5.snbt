@@ -1,0 +1,1289 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "iota_5"
+	group: "773F0C28C140F185"
+	icon: {
+		Count: 1b
+		id: "packagedauto:encoder"
+	}
+	id: "559FA1249DFEA19A"
+	images: [
+		{
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/iota_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "0DCCB89E303B113F"
+			linked_quest: "6B759BA6478D6545"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "0A2C247A39E42446"
+			linked_quest: "2E547D22A8631136"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "304639D5F0414B5F"
+			title: "Recipe Encoder"
+			x: 2.6d
+			y: 9.95d
+			description: [
+				"Packaged Auto crafts recipes that are too big for a pattern, and it works without AE2. The encoder writes a recipe onto a recipe holder."
+				""
+				"{\"text\": \"Helper page: Packaged Auto\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/packaged-auto.md\"}}"
+			]
+			rewards: [
+				{
+					id: "2A8BA92D4C250D17"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "75457C3DF14DBB8B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:recipe_holder"
+					}
+					count: 2
+				}
+				{
+					id: "60672A369915E8CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4591BA48D3491748"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:encoder"
+					}
+				}
+			]
+		}
+		{
+			id: "61EE7912AC0CB9CF"
+			title: "Write a Recipe"
+			x: 5.143d
+			y: 9.95d
+			description: [
+				"Put a recipe holder in the encoder, lay out the recipe in the grid, and press encode. Or open the recipe in EMI and press its fill button."
+				""
+				"{\"text\": \"Helper page: Packaged Auto\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/packaged-auto.md\"}}"
+			]
+			dependencies: [
+				"304639D5F0414B5F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "packagedauto:recipe_holder"
+			}
+			rewards: [
+				{
+					id: "08854CDAB05B06B8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1BA9F0B0BF586DF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:recipe_holder"
+					}
+				}
+				{
+					id: "0E25B55433962495"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3245DE47ECA26CBE"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "73CDA517FF24D519"
+			title: "Pack and Unpack"
+			x: 7.686d
+			y: 9.95d
+			description: [
+				"Put the holder in a packager. It turns the parts of one recipe into a single package. The unpackager opens a package and puts the parts into the machine next to it. Both need power."
+				""
+				"{\"text\": \"Helper page: Packaged Auto\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/packaged-auto.md\"}}"
+			]
+			dependencies: [
+				"61EE7912AC0CB9CF"
+			]
+			rewards: [
+				{
+					id: "3133436FF479BA6B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "30D125C0A07B6D22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:me_package_component"
+					}
+				}
+				{
+					id: "4B44FC9BFDECBBF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6975640E461EE325"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "07CD74454B4FD438"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:packager"
+					}
+				}
+				{
+					id: "47523BCB7D722788"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:unpackager"
+					}
+				}
+			]
+		}
+		{
+			id: "626B24A8D4AD7AC4"
+			title: "Package Crafter"
+			x: 10.229d
+			y: 9.95d
+			description: [
+				"It crafts one 3 by 3 recipe. Put it against the unpackager, which hands it the parts from the package. The result goes into a chest beside the crafter. Both need power."
+			]
+			dependencies: [
+				"73CDA517FF24D519"
+			]
+			rewards: [
+				{
+					id: "29AA4B6BA4058EED"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0B8DA8959ADAF674"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:recipe_holder"
+					}
+					count: 2
+				}
+				{
+					id: "0F8B4D282126A317"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7058E8A759E203C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "2E53BA1A7F954662"
+			title: "Basic Package Crafter"
+			x: 12.771d
+			y: 9.95d
+			description: [
+				"Packaged crafters make Extended Crafting table recipes. The HV assembler builds them from a package crafter, the table and a robot arm: GregTech meets Packaged Auto."
+				""
+				"{\"text\": \"Helper page: Packaged Auto\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/packaged-auto.md\"}}"
+			]
+			dependencies: [
+				"626B24A8D4AD7AC4"
+			]
+			rewards: [
+				{
+					id: "099A2B4173B9793F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3EE379CC91809F11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:redstone_catalyst"
+					}
+					count: 2
+				}
+				{
+					id: "5DC65D67360CC47F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "528C43F91CF4D984"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0904A77D76A3D4DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:basic_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "068CFA4156EE46B4"
+			title: "Five by Five"
+			x: 15.314d
+			y: 9.95d
+			description: [
+				"The advanced package crafter does the recipes of the advanced table, 5 by 5. Same recipe idea: a package crafter, the table and an HV robot arm. Advanced table: see Psi."
+			]
+			dependencies: [
+				"2E53BA1A7F954662"
+			]
+			rewards: [
+				{
+					id: "3AFF53C907DF69A0"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "5A0DB5ACDEEA0887"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_robot_arm"
+					}
+				}
+				{
+					id: "2ED0DB101B519EB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "044CB2CD44D61E92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2230746ED5D704FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:advanced_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "01B6DE4962C280EB"
+			title: "Seven by Seven"
+			x: 17.857d
+			y: 9.95d
+			description: [
+				"The elite package crafter does the elite table, 7 by 7. Big recipes now run while you sleep."
+			]
+			dependencies: [
+				"068CFA4156EE46B4"
+			]
+			rewards: [
+				{
+					id: "7C7D3FCEB618977C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "675FCC9BDBE76484"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_robot_arm"
+					}
+				}
+				{
+					id: "3EC469872773FF99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2D2190BA945E9A80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "72ED3267BE0286B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:elite_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "061CC4F7700F8EFC"
+			title: "Nine by Nine"
+			x: 20.4d
+			y: 9.95d
+			description: [
+				"The ultimate package crafter does 9 by 9 recipes. Its recipe wants a Holocron instead of a table. The usual mistake: it needs power, like every crafter here. Holocron: see Psi."
+			]
+			dependencies: [
+				"01B6DE4962C280EB"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "5320B7DDEE487A00"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "17D22D764BF4B7CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:marked_pedestal"
+					}
+					count: 4
+				}
+				{
+					id: "2020E452D2075454"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6E40AE0908E5C3A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "042A79F6059D2ED2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:ultimate_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "7838CF04BDC8FD27"
+			title: "RFTools Crafter"
+			x: 4.675d
+			y: 12.1d
+			description: [
+				"Put a recipe in one of its recipe slots and the parts in its inventory. With power it crafts by itself, and pipes can feed it and empty it."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
+			]
+			dependencies: [
+				"304639D5F0414B5F"
+			]
+			rewards: [
+				{
+					id: "74579E5B2A21D52E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3B16E508441FEA39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbase:machine_frame"
+					}
+				}
+				{
+					id: "3876D969034E5B86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3A074DF22A81F7A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:crafter1"
+					}
+				}
+			]
+		}
+		{
+			id: "5B97D9F48924DCBC"
+			title: "Crafter Tier 3"
+			x: 5.643d
+			y: 14.8d
+			description: [
+				"In the MV assembler a tier 1 crafter and an AE2 molecular assembler make the last tier, with more recipe slots. AE2 meets RFTools."
+			]
+			dependencies: [
+				"7838CF04BDC8FD27"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "30C32689612CA29E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "094FDC58D3A6B256"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:crafter1"
+					}
+				}
+				{
+					id: "7864C5212AB6A4A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7D2C0B8F4615E133"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:crafter3"
+					}
+				}
+			]
+		}
+		{
+			id: "13F9B0A6BF222748"
+			title: "Assemblicator"
+			x: 2.4d
+			y: 12.1d
+			description: [
+				"Mekanism's crafter. Lay out a recipe in its grid and save it onto a crafting formula. With power and parts it crafts the same thing again and again. Casing and circuit: see Mu."
+			]
+			dependencies: [
+				"7838CF04BDC8FD27"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "69603A6F95B18AB5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7847E1F051627A57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:crafting_formula"
+					}
+					count: 2
+				}
+				{
+					id: "1232380A125FBC7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7FCB3D26E53C4F11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:formulaic_assemblicator"
+					}
+				}
+			]
+		}
+		{
+			id: "7CEE824DA1C667B3"
+			title: "Crafting Formula"
+			x: 3.3d
+			y: 14.8d
+			description: [
+				"A formula keeps one recipe. Make one for each thing you craft often, and swap them in and out."
+			]
+			dependencies: [
+				"7838CF04BDC8FD27"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "5E5AB990BAB3FF1F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4891BFC5B1E83FE7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_control_circuit"
+					}
+				}
+				{
+					id: "70918BE99B6922E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "66F47224D4DD50D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:crafting_formula"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "4E69CCFF4E04DBEB"
+			title: "Cyclic Crafter"
+			x: 6.95d
+			y: 12.1d
+			description: [
+				"Cyclic's crafting machine. Lay out the recipe in its window, put the parts in, give it power."
+			]
+			dependencies: [
+				"7838CF04BDC8FD27"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "450198A8D3C934A7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "212516444C5C7EC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "48B42B47D692AC60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6EAB4A398ADCBF15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "70C92C846C9AB573"
+			title: "Auto Crafting Table"
+			x: 11.5d
+			y: 12.1d
+			description: [
+				"Extended Crafting's own answer. Lay out the recipe, save it, and turn on auto craft. It needs power. One table, one recipe at a time: the other way to the same goal. Black iron: see Psi."
+			]
+			dependencies: [
+				"7838CF04BDC8FD27"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "292ECE4CCB838C8A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "23ED499D02E70D79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:black_iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "497B883CC3C870DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6ED73AEB394A0DB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:basic_auto_table"
+					}
+				}
+			]
+		}
+		{
+			id: "35B8A7A5BE6CF3A9"
+			title: "Packages by Pipe"
+			x: 2.4d
+			y: 8.0d
+			description: [
+				"A package is an item like any other. Pipe it from the packager to the unpackager, so the unpackager and its crafter can stand anywhere."
+			]
+			dependencies: [
+				"73CDA517FF24D519"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "packagedauto:package"
+			}
+			rewards: [
+				{
+					id: "79EF710607BB6FEA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "57D53B287056AA92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 8
+				}
+				{
+					id: "0A54DA549580FE81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "03E840802EAB2BDE"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "179677856B4D6DD2"
+			title: "Package Distributor"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"It puts each part of a package into its own box. Right-click each target with a marker, then put the markers in the distributor."
+				""
+				"{\"text\": \"Helper page: Packaged Auto\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/packaged-auto.md\"}}"
+			]
+			dependencies: [
+				"73CDA517FF24D519"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0AC576AA1AC4AD47"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "525DA6FC54AABA29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "386A9FDE6D06634D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2C02C54C7C6BE210"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B4ECF12EA9E7C60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:distributor"
+					}
+				}
+				{
+					id: "159EA0ACC2907B0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:distributor_marker"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7B3767CC32E87435"
+			title: "Combination Crafter"
+			x: 18.325d
+			y: 12.1d
+			description: [
+				"It crafts the recipes of the Extended Crafting crafting core. Put marked pedestals around it on the same level, at most three blocks out."
+			]
+			dependencies: [
+				"01B6DE4962C280EB"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7D9B8FB9A1D6818B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "327E353E0523B9A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:marked_pedestal"
+					}
+					count: 4
+				}
+				{
+					id: "2E74470A83354BDA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "022B841A45C8E324"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "539DAC8DECDB96B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:combination_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "69CB405CE3669411"
+			title: "Packaged Fusion"
+			x: 20.6d
+			y: 8.0d
+			description: [
+				"This crafter does Draconic fusion recipes. Place marked injectors at least three blocks away from it, facing it. Give them power. Awakened Draconium: see Chi."
+				""
+				"{\"text\": \"Helper page: Packaged Auto\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/packaged-auto.md\"}}"
+			]
+			dependencies: [
+				"061CC4F7700F8EFC"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "77DE946C46B3AA7A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "045F7001DFEEA919"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:recipe_holder"
+					}
+					count: 4
+				}
+				{
+					id: "09A2C15F955E3EE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "589A6222B2DE584C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "763450D5CC879CFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packageddraconic:fusion_crafter"
+					}
+				}
+				{
+					id: "2A85DA4F7461FEC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packageddraconic:marked_draconium_injector"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "707AD254E634F59A"
+			title: "Feed the Assembler"
+			x: 9.225d
+			y: 12.1d
+			description: [
+				"Hold an LV conveyor module and right-click the side of a GT machine that touches a chest. Open it with a screwdriver and set it to import. The chest now feeds the machine. Its parts: see Lambda."
+			]
+			dependencies: [
+				"626B24A8D4AD7AC4"
+			]
+			rewards: [
+				{
+					id: "186F2FC5D7F13651"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "648AE4A047375026"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:basic_electronic_circuit"
+					}
+				}
+				{
+					id: "47A64B53D7D76958"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "491A5C11500ED45D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_conveyor_module"
+					}
+				}
+			]
+		}
+		{
+			id: "71F0D84BDD22A8BC"
+			title: "Programmed Circuit"
+			x: 7.986d
+			y: 14.8d
+			description: [
+				"Many GT recipes need a programmed circuit with a number. EMI shows it in the recipe. Put the circuit in the machine's circuit slot and set that number."
+			]
+			dependencies: [
+				"707AD254E634F59A"
+			]
+			rewards: [
+				{
+					id: "5C4615F784430DBB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5518633BA4B69FE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:basic_electronic_circuit"
+					}
+				}
+				{
+					id: "50A447B0C316BC64"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3A00C9D8C8785266"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:programmed_circuit"
+					}
+				}
+			]
+		}
+		{
+			id: "55CDF0C7E598FE91"
+			title: "Only the Right Parts"
+			x: 10.329d
+			y: 14.8d
+			description: [
+				"Put an item filter in a conveyor cover, so it moves only the items you list."
+			]
+			dependencies: [
+				"71F0D84BDD22A8BC"
+			]
+			rewards: [
+				{
+					id: "14D9D195127FE659"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "642A14331EFC2D8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_conveyor_module"
+					}
+				}
+				{
+					id: "114D754CC9903498"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6EDD84ED17DA18E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:item_filter"
+					}
+				}
+			]
+		}
+		{
+			id: "68926FFDAFDC78BE"
+			title: "Exact Amounts"
+			x: 12.671d
+			y: 14.8d
+			description: [
+				"A robot arm is a conveyor that counts. It can keep an exact number of items in the machine, so a crafter never gets too much."
+			]
+			dependencies: [
+				"55CDF0C7E598FE91"
+			]
+			rewards: [
+				{
+					id: "6FC39B29E0FC6D8D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3F9F3CBB2328DCC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:basic_electronic_circuit"
+					}
+				}
+				{
+					id: "1D19BE4844F6C5AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "565FE835E3FA72AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_robot_arm"
+					}
+				}
+			]
+		}
+		{
+			id: "3F86F5026ECB4C2B"
+			title: "Bigger Output Chest"
+			x: 16.05d
+			y: 12.1d
+			description: [
+				"In the GT assembler an iron chest and steel plates make a gold chest: half the metal of the normal recipe. Iron Chests meets GregTech."
+			]
+			dependencies: [
+				"068CFA4156EE46B4"
+			]
+			rewards: [
+				{
+					id: "3D73D872E0D28315"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2CBE726FB71324D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_plate"
+					}
+					count: 4
+				}
+				{
+					id: "2F56B7E3D3E6046D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "57DAF845AEE88E1B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironchest:gold_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "21C4335110856AB5"
+			title: "Drawer Upgrades"
+			x: 13.775d
+			y: 12.1d
+			description: [
+				"A storage drawer holds a lot of one item, good for crafter output. In this pack the assembler makes drawer upgrades from machine metals, like steel for iron."
+			]
+			dependencies: [
+				"70C92C846C9AB573"
+			]
+			rewards: [
+				{
+					id: "22E3E5D8DFDDB4C0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "17E8A4F66CCB2DEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:upgrade_template"
+					}
+					count: 2
+				}
+				{
+					id: "0D2DD019D5220FF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3CB710F32ADB3978"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:iron_storage_upgrade"
+					}
+				}
+			]
+		}
+	]
+	title: "Autocrafting Without AE2"
+}

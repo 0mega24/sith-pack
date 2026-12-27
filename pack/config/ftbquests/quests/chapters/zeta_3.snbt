@@ -1,0 +1,1395 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "zeta_3"
+	group: "4D413C49984E7DB3"
+	icon: {
+		Count: 1b
+		id: "artifacts:bunny_hoppers"
+	}
+	id: "75B9D40773432FC8"
+	images: [
+		{
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/zeta_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "05FA2BAEC6BE5723"
+			linked_quest: "082992E6908C1F1C"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "514DA9F0F4E2769E"
+			linked_quest: "12C83801A4DE645B"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "0173F356C2577AC2"
+			linked_quest: "474FB0119D567C78"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "19BB832DE24B9A4B"
+			title: "Room to Wear Things"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"Open your inventory and click the Curios button. Those slots are for rings, belts, charms and shoes. Artifacts and relics go there, not in your armor slots."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "artifacts:lucky_scarf"
+			}
+			rewards: [
+				{
+					id: "45E3E1B56E48F14F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "001FC5725FACED61"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 4
+				}
+				{
+					id: "7FA6C1CC2C59DA16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "04922BDC5B8D85CA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "59B65A997DF30819"
+			title: "Camp in a Cave"
+			x: 4.825d
+			y: 11.3d
+			description: [
+				"Deep caves hide small camps: a tent, lanterns and a chest. The chest may hold an artifact, a small thing to wear that has a power."
+			]
+			dependencies: [
+				"19BB832DE24B9A4B"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:lantern"
+			}
+			rewards: [
+				{
+					id: "3F454F8B3DF37681"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7D716BE6FAB06670"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "600A401805E43233"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "145671F71E775281"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4F77A2A2499801B4"
+			title: "That Chest Bit Me"
+			x: 7.05d
+			y: 9.15d
+			description: [
+				"Hit a camp chest once before you open it. A chest that bites back is a Mimic. Kill it, and it drops an artifact."
+			]
+			dependencies: [
+				"59B65A997DF30819"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "2D3E2AA420FC7AC6"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4596F4591FD23947"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_sword"
+					}
+				}
+				{
+					id: "33C86CF05878C912"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3CD73D50B6986FEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2C5E43A42C019E21"
+					type: "kill"
+					entity: "artifacts:mimic"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"artifacts:mimic"}
+					}
+				}
+			]
+		}
+		{
+			id: "4278D00C5BCF5647"
+			title: "Read a Relic"
+			x: 9.275d
+			y: 11.3d
+			description: [
+				"Point at a relic in your bag and hold the key that its text shows. A page opens with its powers and its level. A relic learns while you use it, and here you spend what it learned."
+			]
+			dependencies: [
+				"4F77A2A2499801B4"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "relics:relic_experience_bottle"
+			}
+			rewards: [
+				{
+					id: "78E45B85DE168413"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "56D6834B5B1B50E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:amethyst_shard"
+					}
+					count: 4
+				}
+				{
+					id: "19393D2207AB2451"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2BF9D3CA045D21FF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4D5C5B4A28F36C24"
+			title: "Belt and Braces"
+			x: 11.5d
+			y: 9.15d
+			description: [
+				"Relics come from chests and grow stronger as you use them. The Leather Belt adds relic slots. No luck in chests? Leather in a tier 3 Blood Altar makes one."
+				""
+				"{\"text\": \"Helper page: Artifacts, relics and abilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/artifacts-relics.md\"}}"
+			]
+			dependencies: [
+				"4278D00C5BCF5647"
+			]
+			rewards: [
+				{
+					id: "7D3C4731738953F5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2128A93FF79745BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 8
+				}
+				{
+					id: "1F902D7018691E47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1AC043EDB694C412"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5854EA43F9DDB406"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:leather_belt"
+					}
+				}
+			]
+		}
+		{
+			id: "036013C800FA77F3"
+			title: "Relic Experience"
+			x: 13.725d
+			y: 11.3d
+			description: [
+				"This bottle gives experience to your relics. An experience bottle in a tier 3 Blood Altar makes one."
+			]
+			dependencies: [
+				"4D5C5B4A28F36C24"
+			]
+			rewards: [
+				{
+					id: "492270823CB6CB35"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "14BD28B8B140D0F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "1F6F9360CF77DEB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0EE796951E6C1E45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:relic_experience_bottle"
+					}
+				}
+			]
+		}
+		{
+			id: "534FD4A476860DCE"
+			title: "Call a Relic"
+			x: 15.95d
+			y: 9.15d
+			description: [
+				"Put an arrow in a tier 3 Blood Altar with 10000 Life Essence: out comes the Arrow Quiver. Press U on the altar to see all twenty relics it can call. The altar is in Omicron."
+			]
+			dependencies: [
+				"036013C800FA77F3"
+			]
+			rewards: [
+				{
+					id: "14462B428AE1A68D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7C260C9F19C9B175"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "0581D1B4E0A128C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "30F5FB930A9EC7D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6FD676F970D8BA17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:arrow_quiver"
+					}
+				}
+			]
+		}
+		{
+			id: "7EBF7A31F9987F54"
+			title: "Epic Leftovers"
+			x: 18.175d
+			y: 11.3d
+			description: [
+				"Break epic (purple) gear on the Apotheosis Salvaging Table and keep the epic material. The next quest needs it. It is explained in Eta."
+			]
+			dependencies: [
+				"534FD4A476860DCE"
+			]
+			rewards: [
+				{
+					id: "1D4A7E46AEF24752"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "512CE9AF4D20CC3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:rare_material"
+					}
+					count: 2
+				}
+				{
+					id: "7B034BA7DFFE9B67"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "60B1CDD3D50F53FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B64DE4CBB2BCC78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:epic_material"
+					}
+				}
+			]
+		}
+		{
+			id: "26D1F771E4CB58EB"
+			title: "Bottled Cloud"
+			x: 20.4d
+			y: 9.15d
+			description: [
+				"Epic material, a feather, a Botania mana diamond and two Ars source gems on the Ars apparatus make a Cloud in a Bottle: one more jump in the air. Press R on it to see what goes where. The apparatus is in Xi."
+			]
+			dependencies: [
+				"7EBF7A31F9987F54"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "06AE9F66F20F1062"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "56E998E7D4561A94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 8
+				}
+				{
+					id: "7822CFAFF98FC6E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "27C4C382528A05D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "32FE1FAC8DD5E218"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:cloud_in_a_bottle"
+					}
+				}
+			]
+		}
+		{
+			id: "05AB2D0952F28D6B"
+			title: "Hop to It"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Bunny Hoppers go on your feet in a Curios slot. You jump higher and take no fall damage. A slime block on the apparatus makes them too. Boing."
+				""
+				"{\"text\": \"Helper page: Artifacts, relics and abilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/artifacts-relics.md\"}}"
+			]
+			dependencies: [
+				"4F77A2A2499801B4"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "1BB86D121AE89EB3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0DACA7D7263DCF00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rabbit_foot"
+					}
+					count: 2
+				}
+				{
+					id: "7A8551461DA4C2EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "66839B6688F00499"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "008C1A7EAC451953"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:bunny_hoppers"
+					}
+				}
+			]
+		}
+		{
+			id: "519DD8AA668227DC"
+			title: "Hands On"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"Digging Claws let bare hands dig faster and break harder blocks. Find them in chests, or make them from an iron pickaxe on the apparatus."
+				""
+				"{\"text\": \"Helper page: Artifacts, relics and abilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/artifacts-relics.md\"}}"
+			]
+			dependencies: [
+				"4F77A2A2499801B4"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "032048248FCDD69C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5EB0DCCE2FF0F27A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "57CAB126DB255CC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0EDF3AFA9B3FD599"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3595D3B80854657D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:digging_claws"
+					}
+				}
+			]
+		}
+		{
+			id: "438822A3AA178F5C"
+			title: "Everlasting Beef"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"Eat it and it is still there. It needs a short rest between bites."
+			]
+			dependencies: [
+				"59B65A997DF30819"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2CEC59A18D662E3F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3D86A7F69FE2DF13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "5A8CC931AD24F0C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "27FAFA033F1B1F96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:everlasting_beef"
+					}
+				}
+			]
+		}
+		{
+			id: "753D0C8BB7963FED"
+			title: "Umbrella"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Hold it and you fall slowly. It also keeps the rain off, which matters to nobody but you."
+			]
+			dependencies: [
+				"59B65A997DF30819"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "43974A417F4C0482"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "28899E033DF185FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 4
+				}
+				{
+					id: "57FBCCACAB9C9E38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0BA9A03FEA3395A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:umbrella"
+					}
+				}
+			]
+		}
+		{
+			id: "01E81497400C2527"
+			title: "Night Goggles"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Night Vision Goggles go on your head in a Curios slot. Caves look like noon."
+			]
+			dependencies: [
+				"19BB832DE24B9A4B"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7EA616D2C9D3012B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0387E85862088C0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "1B8815DCAE67F67D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "120011D4E285BF81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:night_vision_goggles"
+					}
+				}
+			]
+		}
+		{
+			id: "1C8FCD505CB86B3F"
+			title: "Lucky Scarf"
+			x: 2.4d
+			y: 4.0d
+			description: [
+				"Wear it around your neck, and your tools get one more level of Fortune."
+			]
+			dependencies: [
+				"19BB832DE24B9A4B"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "293ACB8A65993E12"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7993F93A13AB8EA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4
+				}
+				{
+					id: "4E17E8A9879467E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0F12BC915668F1A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:lucky_scarf"
+					}
+				}
+			]
+		}
+		{
+			id: "147AAA358F3849CB"
+			title: "Whoopee Cushion"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Wear it and sneak. That is the whole power. Everyone laughs anyway."
+			]
+			dependencies: [
+				"19BB832DE24B9A4B"
+			]
+			shape: "heart"
+			optional: true
+			rewards: [
+				{
+					id: "794266B530FADFEB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "74F789576F9DA311"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "526FC23C9F9E6D78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0406137AC8508E5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:whoopee_cushion"
+					}
+				}
+			]
+		}
+		{
+			id: "7C1DFECBF9226D84"
+			title: "Choose, Do Not Hope"
+			x: 17.357d
+			y: 15.8d
+			description: [
+				"Chests are luck. The apparatus and the Blood Altar are choice. Press U on epic material for every artifact you can make, and on the altar for every relic. Pick one below."
+			]
+			dependencies: [
+				"7EBF7A31F9987F54"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "artifacts:crystal_heart"
+			}
+			rewards: [
+				{
+					id: "4D845F59B3899661"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "331A8D16E51995E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "5A3AACD5DF7F26CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6AA32E46067948C0"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7F3634E4D5787839"
+			title: "Universal Attractor"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"A Simple Magnets basic magnet on the apparatus becomes this. Wear it and dropped items fly to you. Simple Magnets meets Artifacts."
+			]
+			dependencies: [
+				"7C1DFECBF9226D84"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6496F68B5FC86476"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0D802A053EB0311B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "1C1DD3D78D8EE73E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "63FB81A1F4A5A22B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6FC5800F0A53E51C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:universal_attractor"
+					}
+				}
+			]
+		}
+		{
+			id: "26130141652B4663"
+			title: "Running Shoes"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"A redstone block on the apparatus makes them. You run faster and step up whole blocks without a jump."
+				""
+				"{\"text\": \"Helper page: Artifacts, relics and abilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/artifacts-relics.md\"}}"
+			]
+			dependencies: [
+				"7C1DFECBF9226D84"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "5A1F7D0D3212B7A4"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "43F24FDB3C988A8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "0B0F5316FA6A5D1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4B011B05BDA25649"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "34C42E4A5E9EF118"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:running_shoes"
+					}
+				}
+			]
+		}
+		{
+			id: "3E621438A6486D05"
+			title: "Crystal Heart"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"A glistering melon slice on the apparatus makes it. More hearts, all the time."
+			]
+			dependencies: [
+				"7C1DFECBF9226D84"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "30F8930555DDC4A8"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2D68CA1D9257597D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glistering_melon_slice"
+					}
+					count: 2
+				}
+				{
+					id: "605D1AABE7D7443A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "42DC0231FC011E7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B449C6896B85996"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "artifacts:crystal_heart"
+					}
+				}
+			]
+		}
+		{
+			id: "546ECC59AC2FC990"
+			title: "Magma Walker"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Magma cream in a tier 3 Blood Altar calls these boots. Point at it and hold the key that its text shows to read what it can do."
+			]
+			dependencies: [
+				"7C1DFECBF9226D84"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "64DFFAA5557EBB7A"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "15165E8AA2C69C55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:magma_cream"
+					}
+					count: 4
+				}
+				{
+					id: "4507FE7004A5767A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "620DD3B2025FA6C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "67D52838C22FAAFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:magma_walker"
+					}
+				}
+			]
+		}
+		{
+			id: "7B065DC95F76FA3C"
+			title: "Aqua Walker"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"A lily pad in a tier 3 Blood Altar calls these boots for walking on water. Point at it and hold the key that its text shows to read what it can do."
+			]
+			dependencies: [
+				"7C1DFECBF9226D84"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3A7261064A05EF0C"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "14B4F59C6E333F5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lily_pad"
+					}
+					count: 4
+				}
+				{
+					id: "04585447E273464D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "2000CA4ED5CE563E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6DD01BE189F886A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:aqua_walker"
+					}
+				}
+			]
+		}
+		{
+			id: "580B67DA2ADC1749"
+			title: "Mirror, Mirror"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"Use it to go back to your respawn point, if that is within its range. Leveling it makes the range bigger. It keeps its opinions to itself."
+				""
+				"{\"text\": \"Helper page: Artifacts, relics and abilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/artifacts-relics.md\"}}"
+			]
+			dependencies: [
+				"4278D00C5BCF5647"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2EBA6C1A8ABC7DF2"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3F94AD1312208439"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_scroll"
+					}
+					count: 4
+				}
+				{
+					id: "16D24D06662CBE9E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3C365C4E3FA0630B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "440899074E1AE62C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:magic_mirror"
+					}
+				}
+			]
+		}
+		{
+			id: "6CD85C672F4AF59B"
+			title: "Roller Skates"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"A relic from chests, for going fast. Point at it and hold the key that its text shows to read what it can do."
+			]
+			dependencies: [
+				"4D5C5B4A28F36C24"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "635E6E4C36100B89"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "50CED10E9E56478A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 8
+				}
+				{
+					id: "600C6BBF8CCB0650"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "747B8AEFEBD742C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:roller_skates"
+					}
+				}
+			]
+		}
+		{
+			id: "38DA910D7B1FC42A"
+			title: "Midnight Robe"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"A relic from chests that hides you in the dark. Point at it and hold the key that its text shows to read what it can do."
+			]
+			dependencies: [
+				"4278D00C5BCF5647"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7F33836B37C66F90"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "64291C78791C9549"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:black_wool"
+					}
+					count: 4
+				}
+				{
+					id: "4BA6197B142A707E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "56AF1DEDC1E6CC3C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "22703B569CE843EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "relics:midnight_robe"
+					}
+				}
+			]
+		}
+	]
+	title: "Artifacts and Relics"
+}

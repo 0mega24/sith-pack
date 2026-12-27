@@ -10,88 +10,43 @@
 	id: "40D099362F220FD2"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/tau_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
-	quests: [
+	quest_links: [
 		{
-			id: "286CD5CCB172C49D"
-			title: "Hands-On Research"
-			x: 1.734d
-			y: 4.3d
-			description: [
-				"Kill 100 zombies yourself. Mob Masher kills do not count for this quest, so grab a sword."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "0E5509E00C034859"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "60EFF4810611E0BD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mob_grinding_utils:saw_upgrade_looting"
-					}
-					count: 3
-				}
-				{
-					id: "040C7765932CCDC4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "7C3E59E15262DE0C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "69F057A7E62920E8"
-					type: "kill"
-					entity: "minecraft:zombie"
-					value: 100L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:zombie"}
-					}
-				}
-			]
+			id: "6FE7BEF9D80E3D88"
+			linked_quest: "665EE6E99C9EB33A"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
 		}
+		{
+			id: "02479D38131FCC11"
+			linked_quest: "099B23E5E53BCE45"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
 		{
 			id: "4B8B82822CC9B702"
 			title: "Study Hall"
-			x: 4.603d
-			y: 4.3d
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"Kill mobs with a data model in your Deep Learner to train it. It is homework you do with a sword."
+				"Hostile Neural Networks fakes monster fights. The Deep Learner holds data models. Keep it in your inventory: each mob you kill teaches the model of that mob inside."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
 			]
-			dependencies: [
-				"286CD5CCB172C49D"
-			]
-			shape: "hexagon"
-			size: 1.35d
 			rewards: [
 				{
 					id: "1296472C4C4FD899"
@@ -131,10 +86,12 @@
 		{
 			id: "536F68C8FEFD9DE1"
 			title: "Tune In"
-			x: 7.472d
-			y: 4.3d
+			x: 4.825d
+			y: 11.3d
 			description: [
-				"Right-click a mob with the Model Framework to tune it, then put it in the Deep Learner."
+				"Right-click a mob with a Model Framework. It turns into a Data Model of that mob. Open the Deep Learner and put the model in."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
 			]
 			dependencies: [
 				"4B8B82822CC9B702"
@@ -177,14 +134,15 @@
 		{
 			id: "0AE68E5E3F34790E"
 			title: "First Lessons"
-			x: 10.341d
-			y: 4.3d
+			x: 7.05d
+			y: 9.15d
 			description: [
-				"A Faulty model has 0% accuracy. Deliver the killing blow until it is Basic."
+				"A new model is Faulty, and a Faulty model will not run in a chamber. Kill zombies yourself with the zombie model in the learner. Hover over the model to see its tier."
 			]
 			dependencies: [
 				"536F68C8FEFD9DE1"
 			]
+			shape: "pentagon"
 			rewards: [
 				{
 					id: "130357CC4118764E"
@@ -227,10 +185,15 @@
 		{
 			id: "5E754B12349A0F41"
 			title: "Matrix Stockpile"
-			x: 13.263d
-			y: 4.3d
+			x: 9.275d
+			y: 11.3d
 			description: [
-				"Every simulation uses up one Prediction Matrix. Make plenty."
+				"Every run in the Simulation Chamber uses up one Prediction Matrix. Press R on it for the recipe and make a good pile."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"0AE68E5E3F34790E"
 			]
 			rewards: [
 				{
@@ -270,18 +233,70 @@
 			]
 		}
 		{
-			id: "58498AB77A80FBB8"
-			title: "Pretend Fighting"
-			x: 16.238d
-			y: 4.3d
+			id: "734283EA2AAF9115"
+			title: "Power In"
+			x: 11.5d
+			y: 9.15d
 			description: [
-				"A trained model in the Simulation Chamber uses power to make predictions, and it also gains data. All the monsters stay imaginary."
+				"The chamber runs on FE power. Any generator from the power chapter works. Bring the power over with Pipez Energy Pipes, and put the chamber at the end."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
 			]
 			dependencies: [
 				"5E754B12349A0F41"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			rewards: [
+				{
+					id: "1B65FDA0669E0BC1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "36C5BFDA8F7AB436"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "22878F07EE3E4D03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "741CE2FE01DB6099"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:energy_pipe"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "58498AB77A80FBB8"
+			title: "Pretend Fighting"
+			x: 13.725d
+			y: 11.3d
+			description: [
+				"Put the model and the matrices into the Simulation Chamber. With power it makes Predictions of that mob, and the model keeps learning. No monster ever shows up."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"734283EA2AAF9115"
+			]
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "64380E955A69B80B"
@@ -333,15 +348,65 @@
 			]
 		}
 		{
-			id: "0E3545A8A116356C"
-			title: "Loot Printer"
-			x: 19.213d
-			y: 4.3d
+			id: "1FC404CA2C6D81E6"
+			title: "A Few Predictions"
+			x: 15.95d
+			y: 9.15d
 			description: [
-				"The Loot Fabricator turns mob predictions into the drops you choose."
+				"Each run gives a Prediction of that mob, unless the model misses. Better models miss less. You also get Generalized Predictions on the side."
 			]
 			dependencies: [
 				"58498AB77A80FBB8"
+			]
+			rewards: [
+				{
+					id: "0259B33F48DF0194"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "72D3CC59F6C1D8C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 8
+				}
+				{
+					id: "6719917070F2C539"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0E0546F5C6E023E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0E3545A8A116356C"
+			title: "Loot Printer"
+			x: 18.175d
+			y: 11.3d
+			description: [
+				"Put Predictions into the Loot Fabricator and click the drop you want. With power it turns each Prediction into that drop."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"1FC404CA2C6D81E6"
 			]
 			rewards: [
 				{
@@ -389,12 +454,765 @@
 			]
 		}
 		{
+			id: "586FA526CC226F91"
+			title: "A Row of Chambers"
+			x: 20.4d
+			y: 9.15d
+			description: [
+				"One chamber is a hobby. Each chamber holds one model, and they can share one power line. Build a row, and the loot comes from four fights at once."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"0E3545A8A116356C"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "3A70FA4F6375BBA4"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "7ECEE1BA090D424F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 32
+				}
+				{
+					id: "22AEC0A66BE8FB10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6D1E2DDC6E51E55B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3B0BD0600C3C62BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:sim_chamber"
+					}
+					count: 4L
+				}
+				{
+					id: "6581B1415BE868D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:loot_fabricator"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "410158CB762179BB"
+			title: "No Holes Please"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"Train a Creeper model: kill creepers with it in the Deep Learner. Its Predictions print gunpowder, and nothing ever explodes."
+			]
+			dependencies: [
+				"4B8B82822CC9B702"
+			]
+			hide_dependency_lines: true
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "7E3A8061BC8BC77F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "33423F9FEC239F55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+				}
+				{
+					id: "098C0F03C614ABD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7B1D28EA22E1A769"
+					type: "kill"
+					entity: "minecraft:creeper"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:creeper"}
+					}
+				}
+			]
+		}
+		{
+			id: "21A2F84053F3441E"
+			title: "Webs to Order"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Train a Spider model. String for wool and bows, spider eyes for potions, and no spider in the house."
+			]
+			dependencies: [
+				"410158CB762179BB"
+			]
+			shape: "pentagon"
+			size: 1.1d
+			rewards: [
+				{
+					id: "162165CE86142473"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "44B0B1BA09A6C010"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+				}
+				{
+					id: "6BBF8E7971BE0552"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "071E2B3C5C0E8F8E"
+					type: "kill"
+					entity: "minecraft:spider"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:spider"}
+					}
+				}
+			]
+		}
+		{
+			id: "6E7591A95D8019CA"
+			title: "Pearls From Nowhere"
+			x: 17.357d
+			y: 15.8d
+			description: [
+				"Train an Enderman model. Ender pearls are slow to farm by hand. Do not look them in the eyes while you train it."
+			]
+			dependencies: [
+				"410158CB762179BB"
+			]
+			shape: "pentagon"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7A3FCC58F4317E71"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "05496B32A491B6EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+				}
+				{
+					id: "084053492D2B4A73"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "12AA54D93D78E31C"
+					type: "kill"
+					entity: "minecraft:enderman"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:enderman"}
+					}
+				}
+			]
+		}
+		{
+			id: "09E811014638F9CE"
+			title: "Blaze Lessons"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Train a Blaze model in the Nether. Blaze rods for brewing and machines, printed at home."
+			]
+			dependencies: [
+				"410158CB762179BB"
+			]
+			hide_dependency_lines: true
+			shape: "pentagon"
+			size: 1.1d
+			rewards: [
+				{
+					id: "55AAEF488CC58285"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "057D2C5CC39E9775"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+				}
+				{
+					id: "43D7B3B751973FFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "779F50606F4FEE4C"
+					type: "kill"
+					entity: "minecraft:blaze"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:blaze"}
+					}
+				}
+			]
+		}
+		{
+			id: "6557DB510A3C4E36"
+			title: "Skulls on Paper"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"Train a Wither Skeleton model in a Nether fortress. The Loot Fabricator can print their skulls, and three skulls build the Wither."
+			]
+			dependencies: [
+				"410158CB762179BB"
+			]
+			shape: "pentagon"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6BAF2D17AE5B5961"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4286608517492759"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+				}
+				{
+					id: "3A10C5CDDEF455B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "65D6C264A1027FA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20D820D539B912D4"
+					type: "kill"
+					entity: "minecraft:wither_skeleton"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither_skeleton"}
+					}
+				}
+			]
+		}
+		{
+			id: "73A4BCEB0EB3442C"
+			title: "Slate Matrices"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"Blood Magic meets Hostile Neural Networks: a Blank Slate in the matrix recipe gives three times as many. Press R on the Prediction Matrix and look for the slate."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"5E754B12349A0F41"
+			]
+			rewards: [
+				{
+					id: "66AC19DE076422CE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6E6D1302C651FBDE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:blankslate"
+					}
+					count: 2
+				}
+				{
+					id: "50E87CA3F31FCD21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "72EE3DDC97445A4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 48L
+				}
+			]
+		}
+		{
+			id: "342F59C45D31049B"
+			title: "Circuit Models"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"A GregTech Assembler at MV makes four Model Frameworks at once from a clock, Mekanism Basic Control Circuits and amethyst. Good when you want a model of every mob."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"536F68C8FEFD9DE1"
+			]
+			rewards: [
+				{
+					id: "394CAE3BCC9CBED4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "48E30A449C2C14B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_control_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "65FE56FB44D73F78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3400FC75BF2DF1A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "49655C5AFBCE8085"
+			title: "A First Taste"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"No chamber yet? A GregTech Assembler at LV makes Generalized Predictions from matrices, lapis and a mob drop like rotten flesh. Press R on a Generalized Prediction."
+			]
+			dependencies: [
+				"5E754B12349A0F41"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "09A0D85C6FE6C28F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "30BF540B3BAFB76B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 8
+				}
+				{
+					id: "7E73CD70B64B2337"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "013D61A0F0A22B95"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:overworld_prediction"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3B1C0A29FB11E914"
+			title: "Bottled Lessons"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"In a GregTech Assembler at MV, Overworld Predictions and empty glass bottles become Bottles o' Enchanting. Throw one and pick up the XP. Learning from fights that never happened."
+			]
+			dependencies: [
+				"58498AB77A80FBB8"
+			]
+			rewards: [
+				{
+					id: "6B02B788BEC90BF1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "65AAC3DF688A4634"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "3874B4359F9EA832"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "02D326D13E675665"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 24L
+				}
+			]
+		}
+		{
+			id: "79CEB7F67323529A"
+			title: "Blood From Data"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Sanguine Networks joins Hostile Neural Networks and Blood Magic: a data model in the Virtual Sacrificer fills a nearby Blood Altar, with no knife and no mob. Its recipe needs an EvilCraft Dark Power Gem."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"58498AB77A80FBB8"
+			]
+			rewards: [
+				{
+					id: "7BC0B58AEE2AE47C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "35EC3A2EA8A78C1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:blankslate"
+					}
+					count: 4
+				}
+				{
+					id: "727D3E9435D9FFC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4DEBD351777F8C05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "12B6B6C0814AB231"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sanguine_networks:virtual_sacrificer"
+					}
+				}
+			]
+		}
+		{
+			id: "6792B3B530FFE1D1"
+			title: "Better Models"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"Hover over a model: it shows its tier and how much data the next one needs. Basic, Advanced, Superior, Self Aware. Each tier misses less, so leave the chambers running."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"58498AB77A80FBB8"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "hostilenetworks:data_model"
+			}
+			rewards: [
+				{
+					id: "0339E294F677760E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1C8BE8E2E25AB92A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 8
+				}
+				{
+					id: "3D21B75EF30A737D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7566F01AF467EF8C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "135D7F4AA9088E91"
+			title: "Exit Interview"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"A keepsake: the form a zombie fills in when it leaves your farm. Paper, flesh, ink, a bone, a feather and a Model Framework. Press R on it. Reason for leaving: sunlight."
+			]
+			dependencies: [
+				"536F68C8FEFD9DE1"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "4920B14A0D16E630"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1E57F74EB82965F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ink_sac"
+					}
+					count: 2
+				}
+				{
+					id: "7BAC4B5124F171D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "551B64493C22B16C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:exit_interview"
+					}
+				}
+			]
+		}
+		{
+			id: "286CD5CCB172C49D"
+			title: "Hands-On Research"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Kill 100 zombies yourself, with the zombie model in the learner. That is plenty of data. Masher kills do not count for this quest, so grab a sword."
+			]
+			dependencies: [
+				"0AE68E5E3F34790E"
+			]
+			shape: "pentagon"
+			optional: true
+			rewards: [
+				{
+					id: "0E5509E00C034859"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "60EFF4810611E0BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:saw_upgrade_looting"
+					}
+					count: 3
+				}
+				{
+					id: "040C7765932CCDC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7C3E59E15262DE0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "69F057A7E62920E8"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 100L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:zombie"}
+					}
+				}
+			]
+		}
+		{
 			id: "4F8068072E2BE336"
 			title: "Hotter Predictions"
-			x: 3.487d
-			y: 7.55d
+			x: 20.6d
+			y: 6.0d
 			description: [
-				"4 Overworld Predictions around netherrack make a Nether Prediction."
+				"Models of Nether mobs, like the Blaze, give Nether Predictions on the side. Press R on one for other ways to make it, and U to see the Nether things it turns into."
+			]
+			dependencies: [
+				"1FC404CA2C6D81E6"
 			]
 			rewards: [
 				{
@@ -445,13 +1263,14 @@
 		{
 			id: "29675C2BDE0D2254"
 			title: "Ender Matter"
-			x: 7.312d
-			y: 7.55d
+			x: 20.6d
+			y: 4.0d
 			description: [
-				"4 Nether Predictions around End Stone make an Ender Prediction. Craft it into End materials."
+				"Models of End mobs, like the Enderman, give Ender Predictions. Press R on one for other ways to make it. Press U: they turn into End things without the trip to the End."
 			]
-			shape: "octagon"
-			size: 1.35d
+			dependencies: [
+				"4F8068072E2BE336"
+			]
 			rewards: [
 				{
 					id: "32C8B423B0905D45"
@@ -493,142 +1312,6 @@
 					item: {
 						Count: 1b
 						id: "hostilenetworks:end_prediction"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "6AE0554B5B833D8F"
-			title: "Copy And Crush"
-			x: 13.688d
-			y: 7.55d
-			description: [
-				"The Mob Duplicator copies a mob held in the Imprisonment Tool, and the Crusher turns it into drops and essence."
-			]
-			rewards: [
-				{
-					id: "0D0018E76937ABBE"
-					type: "xp_levels"
-					xp_levels: 7
-				}
-				{
-					id: "676FB4D6639B0B44"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:ghast_tear"
-					}
-					count: 2
-				}
-				{
-					id: "1D20EFC01668FC18"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 7
-				}
-				{
-					id: "7142344C6A65BEAC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "40032C903B1F6EFB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "industrialforegoing:mob_imprisonment_tool"
-					}
-				}
-				{
-					id: "16465023B0977163"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "industrialforegoing:mob_duplicator"
-					}
-				}
-				{
-					id: "6F04FA6A08672C17"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "industrialforegoing:mob_crusher"
-					}
-				}
-			]
-		}
-		{
-			id: "4EC451202FD8270C"
-			title: "Soul Searching"
-			x: 17.512d
-			y: 7.55d
-			description: [
-				"Build the Soul Laser with sculk parts from the Deep Dark. Walk softly there, because the Warden has excellent hearing."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "3FB2C07F1EBC1B5B"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "6C429D4DDDEAF505"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "industrialforegoingsouls:soul_surge"
-					}
-				}
-				{
-					id: "2AE5F03BF1E1036A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "4517EAA4C257BE73"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "7936D534BB42EC43"
-					type: "biome"
-					biome: "minecraft:deep_dark"
-				}
-				{
-					id: "3FC0F7E5C613BD46"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "industrialforegoingsouls:soul_laser_base"
-					}
-				}
-				{
-					id: "4E6518680954C94F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "industrialforegoingsouls:soul_network_pipe"
 					}
 					count: 4L
 				}

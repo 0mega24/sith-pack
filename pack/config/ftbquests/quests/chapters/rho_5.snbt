@@ -1,0 +1,1499 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "rho_5"
+	group: "0504FFC1968DDE0B"
+	icon: {
+		Count: 1b
+		id: "modularbees:modular_beehive_core"
+	}
+	id: "475D292FA31283CD"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/rho_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "5F1DE46F79541AF5"
+			linked_quest: "0AAF482BBA03772A"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "7DF8EDD8803E605F"
+			linked_quest: "49FE2C84EAC96384"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "796D56A6E58B16F0"
+			title: "Honey Jelly"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Spin Honey Blocks in a centrifuge. About one block in ten gives Honey Jelly, but then ten at once. It is the glue of the modular hive."
+			]
+			rewards: [
+				{
+					id: "1F46F2D1B7B1D80F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "318457EB2A9183E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_block"
+					}
+					count: 4
+				}
+				{
+					id: "005C9F33423C4A7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6BC2408688D10601"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:honey_jelly"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "49C238EA17ED8B7E"
+			title: "Scented Planks"
+			x: 10.354d
+			y: 5.357d
+			description: [
+				"Honey Jelly, planks and wax make Scented Planks. Press R on them to see the shape. Every part of the big hive starts here."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"796D56A6E58B16F0"
+			]
+			rewards: [
+				{
+					id: "2B6D71E1C98EB1ED"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "75A985B99B970D34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_block"
+					}
+					count: 4
+				}
+				{
+					id: "380F612EA77E7EC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2B9DF158CEA5D8D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:scented_plank"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "63214FFF9AACF45D"
+			title: "Structure Boxes"
+			x: 13.375d
+			y: 5.454d
+			description: [
+				"Beehive Structure Boxes are the walls of the big hive. Press R on one. The cube takes many, so make the planks in bulk."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"49C238EA17ED8B7E"
+			]
+			rewards: [
+				{
+					id: "13AB1C42250967E6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "71ECE2D6308C4D05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:scented_plank"
+					}
+					count: 8
+				}
+				{
+					id: "1239E263477CA435"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0BC099C9FD3840E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_part"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "2194359E0B356863"
+			title: "The Core"
+			x: 16.207d
+			y: 6.422d
+			description: [
+				"The Modular Beehive block is the brain of the cube. It goes in the middle of one side, where you can reach it. It wants the Simulator and the not BaBee upgrades."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"63214FFF9AACF45D"
+			]
+			rewards: [
+				{
+					id: "421D16BAAF7ADC3E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "58B20CF166543A9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_part"
+					}
+					count: 4
+				}
+				{
+					id: "4ED70059F70196F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "36AA3174E9894072"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_core"
+					}
+				}
+			]
+		}
+		{
+			id: "4DD1D118CDFD63C8"
+			title: "Where Bees Live"
+			x: 18.064d
+			y: 8.658d
+			description: [
+				"The Modular Alveary takes the place of one structure box. Right-click it with a caged bee to move the bee in. It holds five grown bees. Bees that live alone, like the Ashy Mining Bee, cannot move in."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"2194359E0B356863"
+			]
+			rewards: [
+				{
+					id: "3D0A33A9539F93B4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "76103D647FB01E2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "48D096D3771B408B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6129141C8E26FF8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_alveary"
+					}
+				}
+			]
+		}
+		{
+			id: "63E04BA68F279DA9"
+			title: "Flowers Inside"
+			x: 16.84d
+			y: 11.254d
+			description: [
+				"The Modular Feeder takes the place of another box. Put the flowers of your bees in it. No flowers outside needed."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"4DD1D118CDFD63C8"
+			]
+			rewards: [
+				{
+					id: "7DAC41EEE9A972B0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6951731E2F935D2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 8
+				}
+				{
+					id: "04989614897726C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "446D5A94E6425B75"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_feeder"
+					}
+				}
+			]
+		}
+		{
+			id: "493AEFF354138FFB"
+			title: "Combs Out"
+			x: 14.132d
+			y: 12.489d
+			description: [
+				"The Beehive Export Hatch takes the place of a third box. Combs come out here into a pipe or chest next to it."
+			]
+			dependencies: [
+				"63E04BA68F279DA9"
+			]
+			rewards: [
+				{
+					id: "42BF4BD9C700D360"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4D1DA1C2B72B973E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "567578B2BB4A4E36"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "73526EDB3EDD9DB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_export"
+					}
+				}
+			]
+		}
+		{
+			id: "33F1F7A479162506"
+			title: "Build the Cube"
+			x: 11.097d
+			y: 12.793d
+			description: [
+				"3 x 3 x 3 blocks, not hollow: also a box in the very middle. The core in the middle of one side, boxes everywhere else. Swap boxes for the alveary, feeder and export hatch. Right-click the core. If it stays shut, it tells you which block is wrong."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"493AEFF354138FFB"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1216E9A9797DEE0D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "22A8AFD910B0778E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_part"
+					}
+					count: 8
+				}
+				{
+					id: "4497493571206F65"
+					type: "choice"
+					table_id: 1490489862947335401L
+				}
+				{
+					id: "47C8C58FB945657E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0527AE0291861F52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B15CBDF5D6ECA85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_core"
+					}
+				}
+				{
+					id: "26D3FA2B7ACCE827"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_alveary"
+					}
+				}
+				{
+					id: "4CD36A2BDE13E65A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_feeder"
+					}
+				}
+			]
+		}
+		{
+			id: "649064046F88362C"
+			title: "Centrifuge Walls"
+			x: 8.15d
+			y: 12.281d
+			description: [
+				"Centrifuge Structure Walls are the walls of the second cube. Press R on one. You need twenty-one, and they want Wither Skull Chips."
+			]
+			dependencies: [
+				"33F1F7A479162506"
+			]
+			rewards: [
+				{
+					id: "61E506570728EE06"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "70B84E2B1D173C5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:scented_plank"
+					}
+					count: 8
+				}
+				{
+					id: "551B9E5D81786B02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6B823F6AD32E6EC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_centrifuge_part"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "56DABB5918F707B6"
+			title: "Mega Spinner"
+			x: 5.619d
+			y: 10.752d
+			description: [
+				"A second 3 x 3 x 3 cube, core in the middle of one side. The top and middle layer are full. The bottom layer has only its four corners, like legs. The core costs netherite and an Inactive Dragon Egg."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"649064046F88362C"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1B5E9A2826AF5A73"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4C1534CC505AC3D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_centrifuge_part"
+					}
+					count: 8
+				}
+				{
+					id: "17805CD427267223"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7730D609A5AC321C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7DE3B1A4892A09FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_centrifuge_core"
+					}
+				}
+			]
+		}
+		{
+			id: "474809731ACC793A"
+			title: "Straight to AE2"
+			x: 5.172d
+			y: 7.985d
+			description: [
+				"GregTech meets AE2 and bees: the HV assembler makes the ME Export Hatch from four boxes, two acolyte circuits and an ME Interface. Swap it for a box, cable it, and combs go into storage. AE2 is chapter Sigma."
+			]
+			dependencies: [
+				"56DABB5918F707B6"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "401B248EF5109751"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6BD8C9D266A32B85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 8
+				}
+				{
+					id: "79A61248F34358C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "661BBBBCDB255B85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4078F48B0980786E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:me_beehive_export"
+					}
+				}
+			]
+		}
+		{
+			id: "3279DFDAFAE78F78"
+			title: "Caffeinated Bees"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"The Beehive Overclocker takes the place of a box. It speeds up the hive. It needs FE power and an electrode inside. More bees wear the electrode out faster."
+			]
+			dependencies: [
+				"33F1F7A479162506"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0CB00289EE5090EE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7CAF8B5804F081FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:electrode_gold"
+					}
+				}
+				{
+					id: "77C1EDB41F2B932E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4E1B2CA9BC373E9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0212133365D21410"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_overclocker"
+					}
+				}
+				{
+					id: "417AFF2DE66B99A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:electrode_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "41F50AB1FD7D33CD"
+			title: "Beehive Stacker"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"A part for a big cube with many bees. The hive can hold more combs before it is full. The Bee Union card wants four of them."
+			]
+			dependencies: [
+				"33F1F7A479162506"
+			]
+			rewards: [
+				{
+					id: "52AA8E414E734331"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "47F6B48014277194"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_part"
+					}
+					count: 4
+				}
+				{
+					id: "25302C162EAF293C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1D11C9487221A801"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_stacker"
+					}
+				}
+			]
+		}
+		{
+			id: "691B6DCC19B839F2"
+			title: "Upgrade Rack"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"The Beehive Upgrade Rack takes the place of a box. Five more upgrades fit in here and work for the whole cube, at 60 percent of their strength."
+			]
+			dependencies: [
+				"33F1F7A479162506"
+			]
+			rewards: [
+				{
+					id: "4140C9D13A9768B6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1841E6E9084C046F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_base"
+					}
+				}
+				{
+					id: "17EB92E491D424CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7A0EA24E0F75D133"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_rack"
+					}
+				}
+			]
+		}
+		{
+			id: "23644914F9F6D6DD"
+			title: "The Treater"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"The Beehive Treater takes treats and gives them to the bees inside. Fed bees make more combs. Press U on it to see which treats it takes."
+			]
+			dependencies: [
+				"4DD1D118CDFD63C8"
+			]
+			rewards: [
+				{
+					id: "7C620FBB3644218F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "134896CE3A6A3A6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:royal_treat"
+					}
+					count: 2
+				}
+				{
+					id: "25FD251BFF541647"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0BB70485A0E6ECFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_treater"
+					}
+				}
+			]
+		}
+		{
+			id: "79BE72FE3BA4289D"
+			title: "Frames"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"A Frame Housing takes the place of a box, and three frames go in it. Each frame changes the hive a little and wears out. The Efficient Frame saves power."
+			]
+			dependencies: [
+				"4DD1D118CDFD63C8"
+			]
+			rewards: [
+				{
+					id: "2534585DB9C81CC1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "375FE4F2A150E9E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:scented_plank"
+					}
+					count: 8
+				}
+				{
+					id: "06A343F22D5E520C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7EE382D66387F517"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_frame_housing"
+					}
+				}
+				{
+					id: "2463EFE9BFF4BDFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:efficient_frame"
+					}
+				}
+			]
+		}
+		{
+			id: "2EF04AE3B4091AEC"
+			title: "Modular Dragon Hive"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Collects dragon breath from Draconic Bees in the big cube. It is made from a Dragon Egg Hive. It is one of the last parts, so wait until the rest runs well."
+			]
+			dependencies: [
+				"3279DFDAFAE78F78"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "1B7A78BD9979C5B3"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4F108C141C078150"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_part"
+					}
+					count: 4
+				}
+				{
+					id: "56B24F47C2F4D480"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "40227FE5F82CAF27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0C0EC747C812A292"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_dragon_hive"
+					}
+				}
+			]
+		}
+		{
+			id: "4D29CE23DCA218D5"
+			title: "Comb Express"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Put a Beehive Link on the hive and a Centrifuge Link on the centrifuge, each in place of one box. With the Link Wand, click the Beehive Link first, then the other. Up to 32 blocks apart. Combs now jump over with no pipe."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"56DABB5918F707B6"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0F033D911301FD2B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "10792FE4A3DC182B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_export"
+					}
+				}
+				{
+					id: "3B1674E9212D00A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5F6FBE2DEDCFE7C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "521A49CE3546E24E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:beehive_link"
+					}
+				}
+				{
+					id: "7D7C9B2995F2D7C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:centrifuge_link"
+					}
+				}
+				{
+					id: "031F299515EFDBDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:link_wand"
+					}
+				}
+			]
+		}
+		{
+			id: "7ABC3FB8D6B72C28"
+			title: "Centrifuge Heater"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"With a heater and power the modular centrifuge is three times as fast and takes comb blocks, but the wax burns away. Only one fits in a cube. The Bee Union card wants three."
+			]
+			dependencies: [
+				"56DABB5918F707B6"
+			]
+			rewards: [
+				{
+					id: "3C29B2D7C885F2CD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "352C6EAA11B76955"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_centrifuge_part"
+					}
+					count: 4
+				}
+				{
+					id: "369078364B14CC4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "741A846B1CEC32B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_centrifuge_heater"
+					}
+				}
+			]
+		}
+		{
+			id: "74A1C1A60C16ECE8"
+			title: "Gearbox"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"It burns wax, and the modular centrifuge spins more combs at once. Swap it in for one wall. With a heater there is no wax for it."
+			]
+			dependencies: [
+				"56DABB5918F707B6"
+			]
+			rewards: [
+				{
+					id: "7A8E4C22FE06D801"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "43CC0947141C8617"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_centrifuge_part"
+					}
+					count: 4
+				}
+				{
+					id: "3C066F49975E061B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "48307FCB36E40B55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_centrifuge_gearbox"
+					}
+				}
+			]
+		}
+		{
+			id: "7C14A5D918B48529"
+			title: "Speed II"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Upgrade: Speed II, the faster speed upgrade of Modular Bees. Put it in an upgrade rack."
+			]
+			dependencies: [
+				"74A1C1A60C16ECE8"
+			]
+			rewards: [
+				{
+					id: "0C2991D20F3D2F62"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4E7D4C9E577DFE8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_time"
+					}
+				}
+				{
+					id: "27DA799EA32C9E4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "33E1E73183B327DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:upgrade_time_2"
+					}
+				}
+			]
+		}
+		{
+			id: "62FACEA3666DD08C"
+			title: "Productivity Beta"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"GregTech meets both bee mods: in the HV assembler, one Productivity Alpha, two royal treats and an acolyte circuit make Beta. No dragon parts needed."
+			]
+			dependencies: [
+				"63214FFF9AACF45D"
+			]
+			rewards: [
+				{
+					id: "64B1E14812C9F38F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "580F5C30FB1B6DFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:royal_treat"
+					}
+					count: 4
+				}
+				{
+					id: "659594DCFB9C028B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4164C8B79F4961DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "150121423BF22E1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_productivity_2"
+					}
+				}
+			]
+		}
+		{
+			id: "1250D0B8107AA775"
+			title: "Productivity Gamma"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"The same in the EV assembler: one Beta, four royal treats and an adept circuit make Gamma."
+			]
+			dependencies: [
+				"62FACEA3666DD08C"
+			]
+			rewards: [
+				{
+					id: "7F94C3B2C80BAA8A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "3CA820377FCB2A6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:royal_treat"
+					}
+					count: 6
+				}
+				{
+					id: "03AE463AA40C52CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "23E70869AD53D734"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0FB406FB797386B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_productivity_3"
+					}
+				}
+			]
+		}
+		{
+			id: "57DAE0D86BB010C3"
+			title: "Productivity Omega"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"The IV assembler: one Gamma, six royal treats and a lord circuit from chapter Chi make Omega. The Bee Union card wants four."
+			]
+			dependencies: [
+				"1250D0B8107AA775"
+			]
+			rewards: [
+				{
+					id: "626349DD02B26522"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "6EC8CD004EFF9FCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_productivity_3"
+					}
+				}
+				{
+					id: "606A5624AD0F04FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1C234FBCFDEB9C05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3CBCA8BB0F024F22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_productivity_4"
+					}
+				}
+			]
+		}
+		{
+			id: "6B211385878BA6C6"
+			title: "Spinner to AE2"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"The ME Export Hatch of the centrifuge sends what it spins straight into AE2. Press R on it. Swap it in for one wall and cable it."
+			]
+			dependencies: [
+				"474809731ACC793A"
+			]
+			rewards: [
+				{
+					id: "152E8DD796374A68"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5222258227C9D37B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 8
+				}
+				{
+					id: "59029DA6EAE2574E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "37BB412D997D00D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2C9B3C9BD7DCE930"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:me_centrifuge_export"
+					}
+				}
+			]
+		}
+		{
+			id: "74C0B458060D9BEC"
+			title: "Singularities"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"AE2 meets this pack: drop a block of Pressed Ender Pearls and a fluix block next to TNT and light it. Four singularities land nearby."
+			]
+			dependencies: [
+				"6B211385878BA6C6"
+			]
+			rewards: [
+				{
+					id: "1BD7A59E4047B952"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7E3EEB24CF99DECB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2
+				}
+				{
+					id: "36F635C1E9A3DD3E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "77FFFC9B1258494F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1C095CDB07C0BAF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "272F140A93E7C65F"
+			title: "Seven Pockets"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"The Deep Pocket Compactor wants Dense Cobblestone, an adept circuit, two singularities, the Large Pocket Compactor, Mekanism atomic alloy and a Draconium Core. See chapter Psi."
+			]
+			dependencies: [
+				"74C0B458060D9BEC"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "7B0E1C2BF61922F0"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "1455F126D74E872D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+					count: 2
+				}
+				{
+					id: "566F372B5B9BEFCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2E3EF8DB970A197D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7637D362A88C6536"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:compactor_3"
+					}
+				}
+			]
+		}
+	]
+	title: "The Modular Hive"
+}

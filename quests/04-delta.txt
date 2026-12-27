@@ -1,37 +1,39 @@
 # Delta | Digging and Metals | gtceu:raw_cassiterite | #d08a4e
 
-== Going Down | minecraft:ladder | How to come back with more than you took along
--- Pack for a cave
+== Going Down | minecraft:ladder | How to come back with more than you took along | shape=side scene=shaft
+-- Pack for a cave, then dig
 pick2 | Two Pickaxes | One breaks. It always breaks at the bottom. | minecraft:iron_pickaxe*2 | minecraft:iron_ingot*4
 snacks | Snacks | Take more than you think. | minecraft:cooked_beef*16 | minecraft:bread*8
 torches | Torches on the Left | Place every torch on the left wall. On the way home they are all on your right. | minecraft:torch*64 | minecraft:coal*16
-bucket | Take Water | Water turns lava into stone, stops a fire and lets you swim up a wall. | minecraft:water_bucket | minecraft:bucket*2 | shape=gear size=1.35
 blocks | A Stack of Anything | To close a hole, or to build a bridge over one. | minecraft:cobblestone*64 | minecraft:ladder*16
--- How to dig
+bucket | Take Water | Water turns lava into stone, stops a fire and lets you swim up a wall. | minecraft:water_bucket | minecraft:bucket*2
 stairs | Never Straight Down | Dig a staircase. You can walk out of a staircase. | check | minecraft:stone_stairs*16 | icon=minecraft:stone_stairs
 listen | Listen | Water, lava, zombies: you hear a cave before you see it. | check | minecraft:note_block | icon=minecraft:note_block
 gravel | Gravel Falls | Hold a torch under it: a falling block breaks on a torch. | minecraft:gravel*16 | minecraft:flint*8
 deep | Below Zero | Under height zero the stone turns dark and hard. Diamonds like it there. | minecraft:cobbled_deepslate*32 | minecraft:deepslate_tiles*16 | xp=2
-bottom | Bedrock | The floor of the world. Nothing breaks it. Almost nothing. | observe:minecraft:bedrock|minecraft:bedrock | minecraft:diamond | xp=3
+bottom | Bedrock | The floor of the world. Nothing breaks it. Almost nothing. | observe:minecraft:bedrock|minecraft:bedrock | minecraft:diamond | xp=3 shape=gear size=1.35
 -~ Kinds of caves
-mineshaft | An Old Mine | Rails, cobwebs, chests in carts. The small spiders are the bad ones. | structure:#minecraft:mineshaft | minecraft:rail*32 | xp=3
-lush | The Green Cave | Glow berries, moss and axolotls. The nicest place under the ground. | biome:minecraft:lush_caves | minecraft:glow_berries*16 | xp=3
-drip | The Pointed Cave | Look up. Do not stand below the thing you looked at. | biome:minecraft:dripstone_caves | minecraft:pointed_dripstone*8 | xp=3
-geode | A Crystal Egg | A round shell of basalt, full of amethyst. | minecraft:amethyst_shard*8 | minecraft:spyglass | xp=2
-dark | The Quiet Place | Blue plants, no monsters. Crouch. Do not run, do not open anything. Leave. | biome:minecraft:deep_dark | minecraft:sculk*8 | xp=5 optional
-spawner | A Cage That Turns | It makes monsters until you light it up. Do not break it: later it becomes a farm. | observe:minecraft:spawner|minecraft:spawner | minecraft:experience_bottle*8 | xp=3
+mineshaft | An Old Mine | Rails, cobwebs, chests in carts. The small spiders are the bad ones. | structure:#minecraft:mineshaft | minecraft:rail*32 | xp=3 from=delta:stairs
+lush | The Green Cave | Glow berries, moss and axolotls. The nicest place under the ground. | biome:minecraft:lush_caves | minecraft:glow_berries*16 | xp=3 from=delta:listen
+drip | The Pointed Cave | Look up. Do not stand below the thing you looked at. | biome:minecraft:dripstone_caves | minecraft:pointed_dripstone*8 | xp=3 from=delta:gravel
+geode | A Crystal Egg | A round shell of basalt, full of amethyst. | minecraft:amethyst_shard*8 | minecraft:spyglass | xp=2 from=delta:deep
+dark | The Quiet Place | Blue plants, no monsters. Crouch. Do not run, do not open anything. Leave. | biome:minecraft:deep_dark | minecraft:sculk*8 | xp=5 optional from=delta:deep
+spawner | A Cage That Turns | It makes monsters until you light it up. Do not break it: later it becomes a farm. | observe:minecraft:spawner|minecraft:spawner | minecraft:experience_bottle*8 | xp=3 from=delta:torches
 -~ Get around down there
-ladder | A Ladder | It also holds back water. | minecraft:ladder*32 | minecraft:vine*8
-rope | A Rope | Hang it from the top. Click it to make it longer. | quark:rope*8 | minecraft:lantern
-feather | Slow Falling | Water below you works too, if you aim well. | minecraft:hay_block | minecraft:feather*8
-light | Light From Far Away | It throws torches where you look. | cyclic:torch_launcher | minecraft:torch*64 | xp=2
-nightv | See in the Dark | A golden carrot in an awkward potion. Or buy twenty minutes in the shop. | check | minecraft:golden_carrot*4 | icon=minecraft:potion
-glowing | A Lamp on Your Head | The Glowing Helmet lights the way. | cyclic:glowing_helmet | minecraft:glowstone_dust*16 | xp=3
-home | Home, Now | Type /home. First type /sethome where you live. | check | minecraft:ender_pearl*2 | icon=minecraft:red_bed
-graves | Lost Something? | If things go wrong you keep your bag. The next cave is not worse for it. | check | minecraft:torch*32 | icon=minecraft:skeleton_skull
+ladder | A Ladder | It also holds back water. | minecraft:ladder*32 | minecraft:vine*8 | from=delta:blocks
+rope | A Rope | Hang it from the top. Click it to make it longer. | quark:rope*8 | minecraft:lantern | from=delta:ladder
+feather | Slow Falling | Water below you works too, if you aim well. | minecraft:hay_block | minecraft:feather*8 | from=delta:bucket
+light | Light From Far Away | It throws torches where you look. | cyclic:torch_launcher | minecraft:torch*64 | xp=2 from=delta:torches
+nightv | See in the Dark | A golden carrot in an awkward potion. Or buy twenty minutes in the shop. | check | minecraft:golden_carrot*4 | icon=minecraft:potion from=delta:snacks
+glowing | A Lamp on Your Head | The Vision Helmet lets you see in the dark. Right-click turns it on and off. The glowstone in it is from the Nether, see Theta. | cyclic:glowing_helmet | minecraft:glowstone_dust*16 | xp=3 from=delta:nightv
+home | Home, Now | Type /home. First type /sethome where you live. | check | minecraft:ender_pearl*2 | icon=minecraft:red_bed from=delta:bottom
+graves | Lost Something? | If things go wrong you keep your bag. The next cave is not worse for it. | check | minecraft:torch*32 | icon=minecraft:skeleton_skull from=delta:pick2
+@start:diamond
+@start:torch
 
-== What Shines | minecraft:raw_iron | Which stone it is, and what it is good for
+== What Shines | minecraft:raw_iron | Which stone it is, and what it is good for | shape=stage scene=orewall
 -- The first six
+levels | Ask EMI | Search an ore and press R. It shows at which height the ore lives. | check | minecraft:paper*8 | icon=minecraft:spyglass
 iron | Iron | Orange dots. Tools, buckets, machines, everything. | minecraft:raw_iron*32 | minecraft:iron_ingot*8
 copper | Copper | Orange and green. For wires, pipes and roofs that turn green. | minecraft:raw_copper*32 | minecraft:lightning_rod
 gold | Gold | For apples, rails and circuits. Too soft for a pickaxe. | minecraft:raw_gold*8 | minecraft:gold_ingot*4 | xp=2
@@ -39,115 +41,121 @@ redstone | Redstone | It glows when you touch it. It is the electricity of this 
 lapis | Lapis | Blue. The enchanting table eats three at a time. | minecraft:lapis_lazuli*32 | minecraft:book*4 | xp=2
 diamond | Diamonds | Deep down, near lava. You remember the first one. | minecraft:diamond*3 | minecraft:diamond*2 | xp=4 shape=gear size=1.35
 -~ Metals for machines
-tin | Tin | From cassiterite, or as it is. Three copper and one tin make bronze. | gtceu:raw_cassiterite*16 | gtceu:tin_ingot*8 | xp=2
-lead | Lead | Heavy and soft. Good against radiation, bad for soup. | gtceu:raw_lead*8 | gtceu:lead_ingot*8 | xp=2
-silver | Silver | Look where the lead is. | gtceu:raw_silver*8 | gtceu:silver_ingot*4 | xp=2
-nickel | Nickel | For heating coils and strong steel. | gtceu:raw_nickel*8 | gtceu:nickel_ingot*4 | xp=2
-osmium | Osmium | Pale blue. Every Mekanism machine wants it. | mekanism:raw_osmium*16 | mekanism:ingot_osmium*8 | xp=2
-uranium | Uranium | Green. Leave it in the chest for now. | mekanism:raw_uranium*4 | gtceu:lead_ingot*8 | xp=3
+tin | Tin | From cassiterite, or as it is. Three copper and one tin make bronze. | gtceu:raw_cassiterite*16 | gtceu:tin_ingot*8 | xp=2 from=delta:copper
+lead | Lead | Heavy and soft. Good against radiation, bad for soup. | gtceu:raw_lead*8 | gtceu:lead_ingot*8 | xp=2 from=delta:iron
+silver | Silver | Look where the GregTech lead is: they share the galena vein. | gtceu:raw_silver*8 | gtceu:silver_ingot*4 | xp=2 from=delta:lead
+nickel | Nickel | For heating coils and strong steel. | gtceu:raw_nickel*8 | gtceu:nickel_ingot*4 | xp=2 from=delta:iron
+osmium | Osmium | Pale blue. Every Mekanism machine wants it. | mekanism:raw_osmium*16 | mekanism:ingot_osmium*8 | xp=2 from=delta:gold
+uranium | Uranium | Green. Leave it in the chest for now. | mekanism:raw_uranium*4 | gtceu:lead_ingot*8 | xp=3 from=delta:osmium
 -~ Stones that are not metal
-quartz | Certus Quartz | White-blue crystals for storage networks. | ae2:certus_quartz_crystal*8 | ae2:sky_dust*2 | xp=2
-sulfur | Sulfur | Yellow. It burns, it smells, and gunpowder needs it. | gtceu:raw_sulfur*8 | minecraft:gunpowder*8 | xp=2
-salt | Rock Salt | For chemistry, much later. Not for the kitchen. | gtceu:raw_rock_salt*8 | minecraft:baked_potato*8 | xp=2
-apatite | Apatite | Blue-green, and plants like it. | gtceu:raw_apatite*8 | minecraft:bone_meal*32 | xp=2
-draconium | Draconium | Purple, in the End and very deep. Keep every single piece. | draconicevolution:draconium_dust*4 | minecraft:ender_pearl*4 | xp=4
-emerald | Emeralds | In mountains, one at a time. A villager is the faster way. | minecraft:emerald*4 | minecraft:emerald*4 | xp=2
+quartz | Certus Quartz | White-blue crystals for storage networks. They grow inside fallen meteorites, see Sigma. | ae2:certus_quartz_crystal*8 | ae2:sky_dust*2 | xp=2 from=delta:lapis
+sulfur | Sulfur | Yellow, and only in the Nether. It burns, it smells, and gunpowder needs it. | gtceu:raw_sulfur*8 | minecraft:gunpowder*8 | xp=2 from=delta:redstone
+salt | Rock Salt | For chemistry, much later. Not for the kitchen. | gtceu:raw_rock_salt*8 | minecraft:baked_potato*8 | xp=2 from=delta:sulfur
+apatite | Apatite | Blue-green, and plants like it. | gtceu:raw_apatite*8 | minecraft:bone_meal*32 | xp=2 from=delta:lapis
+draconium | Draconium | Purple, in the End and very deep. Keep every single piece. | draconicevolution:draconium_dust*4 | minecraft:ender_pearl*4 | xp=4 from=delta:diamond
+emerald | Emeralds | In mountains, one at a time. A villager is the faster way. | minecraft:emerald*4 | minecraft:emerald*4 | xp=2 from=delta:diamond
 -- Find it faster
-levels | Ask EMI | Search an ore and press U. It shows at which height the ore lives. | check | minecraft:paper*8 | icon=minecraft:spyglass
-vein | Veins | GregTech ore comes in large veins, many kinds together. Found one? Mark it on the map with B. | check | minecraft:map | icon=gtceu:raw_chalcopyrite
-prospect | The Prospector | Hold it and see what is in the ground near you. | cyclic:prospector | minecraft:iron_ingot*8 | xp=3
-scan | A Picture of the Ground | This one shows a whole map of the ore below. It wants power. | gtceu:prospector.lv | gtceu:lv_lithium_battery | xp=5 optional
-block9 | Nine in One | Nine raw ore in one block. Your bag says thanks. | minecraft:raw_iron_block | minecraft:raw_copper_block | xp=2
-fortune | Fortune | An enchantment for the pickaxe: one ore, more metal. | minecraft:enchanted_book{StoredEnchantments:[{id:"minecraft:fortune",lvl:1s}]} | minecraft:lapis_lazuli*32 | xp=4
+vein | Veins | GregTech ore comes in large veins, many kinds together. Found one? Open the map and double-click the place to mark it. | check | minecraft:map | icon=gtceu:raw_chalcopyrite from=delta:levels
+prospect | The Prospector | Click a wall or the ground with it. It tells you which ores are behind that block. | cyclic:prospector | minecraft:iron_ingot*8 | xp=3 from=delta:vein
+scan | A Picture of the Ground | This one shows a whole map of the ore below. It wants power. | gtceu:prospector.lv | gtceu:lv_lithium_battery | xp=5 optional from=delta:prospect
+block9 | Nine in One | Nine raw ore in one block. Your bag says thanks. | minecraft:raw_iron_block | minecraft:raw_copper_block | xp=2 from=delta:iron
+fortune | Fortune | An enchantment for the pickaxe: one ore, more metal. | minecraft:enchanted_book{StoredEnchantments:[{id:"minecraft:fortune",lvl:1s}]} | minecraft:lapis_lazuli*32 | xp=4 from=delta:diamond
+@start:iron
+@gregtech:nether
 
-== Better Than a Pickaxe | mininggadgets:mininggadget_simple | From three diamonds to a laser
--- The diamond step
+== Better Than a Pickaxe | mininggadgets:mininggadget_simple | From three diamonds to a laser | shape=side scene=gadgets
+-- From diamond to laser
 start:diapick | Serious Pickaxe | Only diamond or better mines obsidian and ancient debris. Your iron pick can sit this one out. | minecraft:diamond_pickaxe | minecraft:diamond*2 | xp=3
-power:paxel | Three In One | A Mekanism Tools paxel is a pickaxe, axe and shovel in one. Your hotbar can breathe again. | mekanismtools:osmium_paxel | minecraft:iron_ingot*16 | xp=2 optional
-power:mgadget | Pew Pew Mining | Charge it with power and mine a big area at once. | mininggadgets:mininggadget_simple | mekanism:energy_tablet | xp=3 shape=gear size=1.35
--~ More than one block at a time
-ultimine | The Whole Vein | Hold the key next to the 1 and break one block. The rest of the vein comes along. It costs a little hunger. | check | minecraft:cooked_beef*8 | icon=minecraft:diamond_ore
 minehammer | Three by Three | A GregTech mining hammer breaks nine blocks at once. | gtceu:iron_mining_hammer | minecraft:iron_ingot*8 | xp=2
-vtnt | TNT | Light it, count to three from far away. | minecraft:tnt*4 | minecraft:gunpowder*8 | xp=2
-pickarang | Pickarang | Throw it. It mines on the way, and it comes back. | quark:pickarang | minecraft:diamond | xp=5
-otnt | A Bigger Boom | Obsidian TNT, for obsidian problems. | mekanismadditions:obsidian_tnt*2 | minecraft:obsidian*8 | xp=3
--* Upgrade the gadget
+power:mgadget | Pew Pew Mining | Charge it with power and mine a big area at once. | mininggadgets:mininggadget_simple | mekanism:energy_tablet | xp=3 shape=gear size=1.35
 gtable | A Table for Gadgets | Put the Mining Gadget in here, and upgrades next to it. | mininggadgets:modificationtable | mininggadgets:upgrade_empty*2 | xp=3
-gmagnet | Magnet | What you mine flies to you. | mininggadgets:upgrade_magnet | minecraft:ender_pearl*4 | xp=2
-gsize | Three by Three | The laser gets wide. | mininggadgets:upgrade_size_1 | minecraft:diamond*2 | xp=4
-gvoid | No Cobblestone | Choose what the laser should forget. | mininggadgets:upgrade_void_junk | minecraft:obsidian*4 | xp=2
-glight | Light Behind You | It leaves small lights where you mined. | mininggadgets:upgrade_light_placer | minecraft:glowstone*4 | xp=2
-gfort | Fortune | More from each ore. | mininggadgets:upgrade_fortune_1 | minecraft:lapis_block*2 | xp=4
-gsilk | Silk Touch | The block as it is: glass stays glass. | mininggadgets:upgrade_silk | minecraft:glass*32 | xp=3
-gfreeze | Freeze | Lava turns to stone before it reaches you. | mininggadgets:upgrade_freezing | minecraft:packed_ice*8 | xp=3
+gsize | Three by Three | The laser gets wide: three by three blocks. | mininggadgets:upgrade_size_1 | minecraft:diamond*2 | xp=4
+disas | A Pocket Laser | The Atomic Disassembler has modes. One of them removes veins. It needs refined obsidian, see Mu. | mekanism:atomic_disassembler | mekanism:alloy_infused*8 | xp=5
+power:miner | Dig It | Pick your ores and it mines them from a huge area. Very lazy, very good. Its parts are in Mu. | mekanism:digital_miner | mekanism:upgrade_speed*8 | xp=8 shape=gear size=1.5
+-~ More than one block at a time
+ultimine | The Whole Vein | Hold the key next to the 1 and break one block. The rest of the vein comes along. It costs a little hunger. | check | minecraft:cooked_beef*8 | icon=minecraft:diamond_ore from=delta:minehammer
+vtnt | TNT | Light it, count to three from far away. | minecraft:tnt*4 | minecraft:gunpowder*8 | xp=2 from=delta:minehammer
+pickarang | Pickarang | Throw it. It mines on the way, and it comes back. | quark:pickarang | minecraft:diamond | xp=5 from=start:diapick
+otnt | A Bigger Boom | Obsidian TNT, for obsidian problems. | mekanismadditions:obsidian_tnt*2 | minecraft:obsidian*8 | xp=3 from=delta:vtnt
+power:paxel | Three In One | A Mekanism Tools paxel is a pickaxe, axe and shovel in one. Your hotbar can breathe again. | mekanismtools:osmium_paxel | minecraft:iron_ingot*16 | xp=2 optional from=start:diapick
+-* Upgrade the gadget
+gmagnet | Magnet | What you mine flies to you. | mininggadgets:upgrade_magnet | minecraft:ender_pearl*4 | xp=2 from=delta:gtable
+gvoid | No Cobblestone | Choose what the laser should forget. | mininggadgets:upgrade_void_junk | minecraft:obsidian*4 | xp=2 from=delta:gmagnet
+glight | Light Behind You | It leaves small lights where you mined. Needs glowstone, see Theta. | mininggadgets:upgrade_light_placer | minecraft:glowstone*4 | xp=2 from=power:mgadget
+gfort | Fortune | More metal from each ore block you mine. | mininggadgets:upgrade_fortune_1 | minecraft:lapis_block*2 | xp=4 from=delta:gtable
+gsilk | Silk Touch | The block as it is: glass stays glass. | mininggadgets:upgrade_silk | minecraft:glass*32 | xp=3 from=delta:gtable
+gfreeze | Freeze | Lava turns to stone before it reaches you. | mininggadgets:upgrade_freezing | minecraft:packed_ice*8 | xp=3 from=delta:gsize
 -~ Holes that dig themselves
-power:miner | Dig It | Pick your ores and it mines them from a huge area. Very lazy, very good. | mekanism:digital_miner | mekanism:upgrade_speed*8 | xp=8 shape=diamond size=1.5
-power:builder | Bob The Builder | The RFTools Builder can quarry, copy and move whole areas. | rftoolsbuilder:builder | rftoolsbuilder:shape_card_def | xp=4
-utility:rf_quarry | Quarry On | Set the area in the card, put it in the Builder, and give it a chest and power. | rftoolsbuilder:builder ; rftoolsbuilder:shape_card_quarry | choice:utility:builder | xp=8 shape=hexagon size=1.5
-power:drill | Something From Nothing | Power the Laser Drill and it makes ores from the void. The void has not complained yet. | industrialforegoing:ore_laser_base | industrialforegoing:plastic*16 | xp=5
-utility:quarry | Quantum Dig | Give it power and collect the mined resources from its top face. Opinium cores gate the recipe. | miniutilities:quantum_quarry | choice:utility:quarry | xp=18 shape=gear size=1.5
-mdebris | The Best Metal | Ancient debris hides at height 15 in the Nether. Beds explode there. People use that. | minecraft:ancient_debris | minecraft:gold_ingot*4 | xp=5
-nether9 | Netherite Pickaxe | It does not burn in lava. You do. | minecraft:netherite_pickaxe | minecraft:diamond*4 | xp=6
-disas | A Pocket Laser | The Atomic Disassembler has modes. One of them removes veins. | mekanism:atomic_disassembler | mekanism:alloy_infused*8 | xp=5
+power:builder | Bob The Builder | The RFTools Builder can quarry, copy and move whole areas. The machine frame is in Iota. | rftoolsbuilder:builder | rftoolsbuilder:shape_card_def | xp=4 from=power:miner
+utility:rf_quarry | Quarry On | Set the area in the card, put it in the Builder, and give it a chest and power. | rftoolsbuilder:builder ; rftoolsbuilder:shape_card_quarry | choice:utility:builder | xp=8 shape=hexagon size=1.5 from=power:builder
+power:drill | Something From Nothing | Power the Laser Drill and it makes ores from the void. The void has not complained yet. Needs Plastic and an advanced frame, see Upsilon. | industrialforegoing:ore_laser_base | industrialforegoing:plastic*16 | xp=5 from=power:miner
+utility:quarry | Quantum Dig | Give it power and collect the mined resources from its top face. Opinium cores gate the recipe. | miniutilities:quantum_quarry | choice:utility:quarry | xp=18 shape=gear size=1.5 from=power:miner
+mdebris | The Best Metal | Ancient debris hides at height 15 in the Nether. Beds explode there. People use that. | minecraft:ancient_debris | minecraft:gold_ingot*4 | xp=5 from=start:diapick
+nether9 | Netherite Pickaxe | A diamond pickaxe, a netherite ingot and a template on a smithing table. The template is in Epsilon. It does not burn in lava. You do. | minecraft:netherite_pickaxe | minecraft:diamond*4 | xp=6 from=delta:mdebris
+@start:nether
+@power:cube
 
-== Hot Stuff | minecraft:blast_furnace | Ore in, metal out, and how to get more of it
+== Hot Stuff | minecraft:blast_furnace | Ore in, metal out, and how to get more of it | shape=side scene=forge
 -- Faster furnaces
 blastf | A Blast Furnace | Twice as fast, only for ore and metal. | minecraft:blast_furnace | minecraft:coal*16
-copperf | Copper Furnace | Put a plate on a normal furnace and it is a better one. Nothing falls out. | ironfurnaces:copper_furnace | minecraft:copper_ingot*16 | xp=2
-ironf | Iron Furnace | Faster again. | ironfurnaces:iron_furnace | minecraft:iron_ingot*8 | xp=2
-goldf | Gold Furnace | Faster again, and shiny. | ironfurnaces:gold_furnace | minecraft:gold_ingot*8 | xp=3
-diaf | Diamond Furnace | You will not wait for iron again. | ironfurnaces:diamond_furnace | minecraft:diamond*2 | xp=5 shape=gear size=1.35
-nethf | Netherite Furnace | It eats a stack while you say furnace. | ironfurnaces:netherite_furnace | minecraft:netherite_scrap*2 | xp=8 optional
--~ Teach a furnace tricks
-fblast | Blasting Augment | The furnace becomes a blast furnace, and keeps its speed. | ironfurnaces:augment_blasting | minecraft:iron_ingot*8 | xp=2
-fsmoke | Smoking Augment | The same for food. | ironfurnaces:augment_smoking | minecraft:cooked_beef*8 | xp=2
-ffuel | Fuel Augment | Slower, but the coal lasts longer. | ironfurnaces:augment_fuel | minecraft:coal_block | xp=2
-fspeed | Speed Augment | Faster, but the coal does not last. | ironfurnaces:augment_speed | minecraft:sugar*16 | xp=2
-fgen | A Furnace That Makes Power | The Generator Augment turns fuel into electricity. A very easy first generator. | ironfurnaces:augment_generator | minecraft:coal_block*2 | xp=4 shape=hexagon
--~ What burns
-lavaf | A Bucket of Lava | It burns for a hundred items. You get the bucket back. | minecraft:lava_bucket | minecraft:bucket*2
-coalb | Coal Blocks | Nine coal, but it burns as long as ten. | minecraft:coal_block*4 | minecraft:coal*16
-charb | Charcoal | Trees never run out. | minecraft:charcoal*32 | minecraft:oak_sapling*4
-blazef | Blaze Rods | Twelve items for each rod. A blaze farm runs a kitchen. | minecraft:blaze_rod*4 | minecraft:blaze_powder*4 | xp=2
--- More metal from one ore
 dbl0 | Crush It First | Ore, then dust, then metal. Dust gives more. That is the whole secret of the next ten chapters. | check | minecraft:flint*8 | icon=gtceu:iron_dust
-hammer | By Hand | A GregTech hammer crushes raw ore in the crafting grid. | gtceu:iron_hammer | gtceu:iron_file | xp=2
-crusher | By Machine | Mekanism's Enrichment Chamber makes two dusts from one ore. | mekanism:enrichment_chamber | mekanism:energy_tablet | xp=4 shape=gear size=1.35
-bronze | Your First Alloy | Three copper and one tin. Bronze starts GregTech. | gtceu:bronze_ingot*8 | gtceu:tin_ingot*4 | xp=2
-steel | Your First Steel | Iron that went through more than you did. | gtceu:steel_ingot*4 | minecraft:coal_block | xp=3
+hammer | By Hand | Drop an anvil on raw ore and it becomes crushed ore. A GregTech hammer and crushed ore in the crafting grid make dust, and dust smelts into metal. | gtceu:iron_hammer | gtceu:iron_file | xp=2
+copperf | Copper Furnace | Eight copper around a normal furnace. The Stone to Copper Upgrade does the same to one that already stands: crouch and click it. | ironfurnaces:copper_furnace | minecraft:copper_ingot*16 | xp=2
+ironf | Iron Furnace | Faster again than the copper one. | ironfurnaces:iron_furnace | minecraft:iron_ingot*8 | xp=2
+goldf | Gold Furnace | Faster again, and very shiny. It wants a whole gold block too. | ironfurnaces:gold_furnace | minecraft:gold_ingot*8 | xp=3
+diaf | Diamond Furnace | You will not wait for iron again. | ironfurnaces:diamond_furnace | minecraft:diamond*2 | xp=5 shape=gear size=1.35
+-~ Teach a furnace tricks
+fblast | Blasting Augment | The furnace becomes a blast furnace, and keeps its speed. | ironfurnaces:augment_blasting | minecraft:iron_ingot*8 | xp=2 from=delta:copperf
+fsmoke | Smoking Augment | The same trick, but for food. | ironfurnaces:augment_smoking | minecraft:cooked_beef*8 | xp=2 from=delta:fblast
+ffuel | Fuel Augment | Slower, but the coal lasts longer. | ironfurnaces:augment_fuel | minecraft:coal_block | xp=2 from=delta:ironf
+fspeed | Speed Augment | Faster, but the coal does not last. | ironfurnaces:augment_speed | minecraft:sugar*16 | xp=2 from=delta:ffuel
+fgen | A Furnace That Makes Power | The Generator Augment turns fuel into electricity. A very easy first generator. | ironfurnaces:augment_generator | minecraft:coal_block*2 | xp=4 shape=hexagon from=delta:goldf
+-~ What burns
+lavaf | A Bucket of Lava | It burns for a hundred items. You get the bucket back. | minecraft:lava_bucket | minecraft:bucket*2 | from=delta:blastf
+coalb | Coal Blocks | Nine coal, but it burns as long as ten. | minecraft:coal_block*4 | minecraft:coal*16 | from=delta:blastf
+charb | Charcoal | Smelt a log. Trees never run out. | minecraft:charcoal*32 | minecraft:oak_sapling*4 | from=delta:coalb
+blazef | Blaze Rods | Twelve items for each rod. A blaze farm runs a kitchen. | minecraft:blaze_rod*4 | minecraft:blaze_powder*4 | xp=2 from=delta:lavaf
+-- More metal from one ore
+crusher | By Machine | Mekanism's Enrichment Chamber makes two dusts from one ore block, or four from three raw ore. Its casing and circuits are in Mu. | mekanism:enrichment_chamber | mekanism:energy_tablet | xp=4 shape=gear size=1.35 from=delta:hammer
+bronze | Your First Alloy | Three copper and one tin. Bronze starts GregTech. | gtceu:bronze_ingot*8 | gtceu:tin_ingot*4 | xp=2 from=delta:hammer
+steel | Your First Steel | Iron that went through more than you did. | gtceu:steel_ingot*4 | minecraft:coal_block | xp=3 from=delta:bronze
 -~ Good to have
-bars | Iron Bars | Six iron, sixteen bars. Good windows for bad neighborhoods. | minecraft:iron_bars*16 | minecraft:iron_ingot*4
-anvil | An Anvil | Thirty-one iron, and it is worth it: repair, name, combine. It also falls on things. | minecraft:anvil | minecraft:iron_block | xp=2
-netherup | Netherite | Four scrap, four gold. Then a smithing table and a template. | minecraft:netherite_ingot | minecraft:gold_ingot*8 | xp=5
-stack | A Wall of Iron | Sixteen blocks of iron. Take a picture. | minecraft:iron_block*16 | minecraft:iron_block*4 | xp=5
+bars | Iron Bars | Six iron, sixteen bars. Good windows for bad neighborhoods. | minecraft:iron_bars*16 | minecraft:iron_ingot*4 | from=delta:ironf
+anvil | An Anvil | Thirty-one iron, and it is worth it: repair, name, combine. It also falls on things. | minecraft:anvil | minecraft:iron_block | xp=2 from=delta:ironf
+netherup | Netherite | Four scrap, four gold. Then a smithing table and a template. | minecraft:netherite_ingot | minecraft:gold_ingot*8 | xp=5 from=delta:diaf
+nethf | Netherite Furnace | It eats a stack while you say furnace. | ironfurnaces:netherite_furnace | minecraft:netherite_scrap*2 | xp=8 optional from=delta:netherup
+stack | A Wall of Iron | Sixteen blocks of iron. Take a picture. | minecraft:iron_block*16 | minecraft:iron_block*4 | xp=5 from=delta:steel
+@gregtech:bronze
+@gregtech:smacerator
 
-== No Machine Needed | minecraft:anvil | The whole world is a crafting table
+== No Machine Needed | minecraft:anvil | The whole world is a crafting table | shape=ring scene=worldcraft
 -- Loud
-blast | One Big Bang | Drop an iron block and a coal block, light TNT next to them and stand back. Twelve steel. | gtceu:steel_ingot*12 | minecraft:tnt*4 | xp=3 shape=gear size=1.5 icon=minecraft:tnt
+emi | It Is All in EMI | Search the thing you want. A recipe with TNT, a drop of water or a bolt in it needs no machine. | check | minecraft:paper*8 | icon=minecraft:knowledge_book
 glass | Too Hot for a Furnace | Sandstone and coal under TNT. Sixteen glass. | minecraft:glass*16 | minecraft:tnt*2
 tnt | TNT From TNT | One TNT and one gunpowder in a blast give four TNT. It is official now. | minecraft:tnt*4 | minecraft:gunpowder*16 | xp=2
 pressure | Pressure Makes Diamonds | A coal block and one gunpowder. Two diamonds, some of them in the wall. | minecraft:diamond*2 | minecraft:coal_block*2 | xp=3
 read | A Book Bursts | A book, lapis and glowstone in a blast: eight bottles of experience. | minecraft:experience_bottle*8 | minecraft:book*4 | xp=2
 chest | A Chest From Everywhere | One obsidian, one pearl, one TNT. An ender chest lies in the hole. | minecraft:ender_chest | minecraft:obsidian*4 | xp=3
-duplicator | The Honest Duplicator | TNT and power in, more TNT out. No glitch, no shame. | sithcompanion:honest_duplicator | minecraft:tnt*8 | xp=3
+blast | One Big Bang | Drop an iron block and a coal block, light TNT next to them and stand back. Twelve steel. | gtceu:steel_ingot*12 | minecraft:tnt*4 | xp=3 shape=gear size=1.5 icon=minecraft:tnt
 -~ Heavy
-plate | Falling Anvil | Drop an anvil on ingots and they become plates. Three blocks up is plenty. | gtceu:iron_plate*4 | minecraft:iron_ingot*8 | xp=2 icon=minecraft:anvil
-squeeze | Piston and Obsidian | A piston that pushes items against obsidian squeezes them together. | check | minecraft:piston*2 | icon=minecraft:piston
-fall | Mind Your Head | The anvil does not care who stands below. | check | minecraft:iron_helmet | icon=minecraft:iron_helmet
+plate | Falling Anvil | Drop an anvil on ingots and they become plates. Three blocks up is plenty. | gtceu:iron_plate*4 | minecraft:iron_ingot*8 | xp=2 icon=minecraft:anvil from=delta:emi
+squeeze | Piston and Obsidian | A piston that pushes items against obsidian squeezes them together. | check | minecraft:piston*2 | icon=minecraft:piston from=delta:plate
+fall | Mind Your Head | The anvil does not care who stands below. | check | minecraft:iron_helmet | icon=minecraft:iron_helmet from=delta:pressure
 -~ Wet
-soak | Leave It in the Pond | Dirt and wheat seeds in water become grass. Gravel and bone meal become clay. | minecraft:clay | minecraft:clay_ball*32 | icon=minecraft:water_bucket
-grass | Grass, Please | Dirt and seeds in a pond. Wait a little. | minecraft:grass_block*4 | minecraft:dirt*32
-shell | Washed Up | An iron nugget and prismarine crystals. The water gives you a shell. | minecraft:nautilus_shell | minecraft:prismarine_crystals*4 | xp=2
-obsid | Cold Lava | Cobblestone and a dark gem in water make eight obsidian. | minecraft:obsidian*8 | minecraft:crying_obsidian*2 | xp=2
+soak | Leave It in the Pond | Dirt and wheat seeds in water become grass. Gravel and bone meal become clay. | minecraft:clay | minecraft:clay_ball*32 | icon=minecraft:water_bucket from=delta:emi
+grass | Grass, Please | Dirt and seeds in a pond. Wait a little. | minecraft:grass_block*4 | minecraft:dirt*32 | from=delta:soak
+shell | Washed Up | An iron nugget and prismarine crystals. The water gives you a shell. | minecraft:nautilus_shell | minecraft:prismarine_crystals*4 | xp=2 from=delta:glass
+obsid | Cold Lava | Cobblestone and a dark gem in water make eight obsidian. | minecraft:obsidian*8 | minecraft:crying_obsidian*2 | xp=2 from=delta:chest
 -~ Strange
-storm | Bottle a Storm | Lightning hits a rod and mixes what lies below it. | check | minecraft:lightning_rod*2 | icon=minecraft:lightning_rod
-void | Lost and Found | Some things that fall out of the world come back changed, at the nearest lodestone. | check | minecraft:lodestone | icon=minecraft:lodestone xp=2
-feed | Feed It | Animals eat what you drop next to them. Some give something back. | check | minecraft:golden_carrot*4 | icon=minecraft:golden_carrot
-dance | Dance for the Plants | Crouch five times near the items, or play a record. More dancers, more result. | check | minecraft:jukebox | icon=minecraft:jukebox
-emi | It Is All in EMI | Search the thing you want. A recipe with TNT, a drop of water or a bolt in it needs no machine. | check | minecraft:paper*8 | icon=minecraft:knowledge_book
+storm | Bottle a Storm | Lightning hits a rod and mixes what lies below it. | check | minecraft:lightning_rod*2 | icon=minecraft:lightning_rod from=delta:read
+void | Lost and Found | Some things that fall out of the world come back changed, at the nearest lodestone. | check | minecraft:lodestone | icon=minecraft:lodestone xp=2 from=delta:chest
+feed | Feed It | Animals eat what you drop next to them. Some give something back. | check | minecraft:golden_carrot*4 | icon=minecraft:golden_carrot from=delta:tnt
+dance | Dance for the Plants | Crouch five times near the items, or play a record. More dancers, more result. | check | minecraft:jukebox | icon=minecraft:jukebox from=delta:grass
 -~ Keep these
-foreman | Foreman's Tag | Proof of a proper hole in the ground. Keep it. | kubejs:foreman_tag | kubejs:silver_coin | xp=2 shape=hexagon
-press | Too Much Stone? | The Matter Press packs 160 cobblestone into one. You can open it again. | sithcompanion:matter_press | minecraft:cobblestone*64 | xp=4
-pcobble | Pressed Cobblestone | One hundred and sixty in one slot. | sithcompanion:cobblestone_1 | minecraft:chest*2 | xp=2
-pocket | The Press in Your Pocket | Click it with an item. It packs that item while you mine. | sithcompanion:compactor | minecraft:redstone_block*2 | xp=5
-bigbang | One Bang, 160 Steel | One pressed iron, one pressed coal, one TNT. Take a step back. Then another one. | sithcompanion:steel_ingot_1 | minecraft:tnt*8 | xp=6 shape=gear size=1.35
+foreman | Foreman's Tag | Proof of a proper hole in the ground. Keep it. | kubejs:foreman_tag | kubejs:silver_coin | xp=2 shape=hexagon from=delta:emi
+duplicator | The Honest Duplicator | Put TNT on top of it and a button on its side. Each push drops one lit copy below, and the TNT on top stays. It needs infused alloy, see Mu. | sithcompanion:honest_duplicator | minecraft:tnt*8 | xp=3 from=delta:tnt
+press | Too Much Stone? | The Matter Press packs 160 cobblestone into one. You can open it again. | sithcompanion:matter_press | minecraft:cobblestone*64 | xp=4 from=delta:blast
+pcobble | Pressed Cobblestone | One hundred and sixty in one slot. | sithcompanion:cobblestone_1 | minecraft:chest*2 | xp=2 from=delta:press
+pocket | The Press in Your Pocket | In your bag, pick up an item and right-click the Compactor with it. It packs that item while you mine, and keeps 64 loose ones. | sithcompanion:compactor | minecraft:redstone_block*2 | xp=5 from=delta:pcobble
+bigbang | One Bang, 160 Steel | One pressed iron, one pressed coal, one TNT. Take a step back. Then another one. | sithcompanion:steel_ingot_1 | minecraft:tnt*8 | xp=6 shape=gear size=1.35 from=delta:blast
+@beta:fountain

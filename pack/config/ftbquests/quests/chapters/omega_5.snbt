@@ -1,0 +1,1341 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "omega_5"
+	group: "5354B9603C2E7036"
+	icon: {
+		Count: 1b
+		id: "kubejs:trophy_of_wasted_time"
+	}
+	id: "4EC17AE623660E63"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/omega_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "12D6526A2B2C9FD9"
+			linked_quest: "4967F5E87303FD19"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "78688A3DFCE09E22"
+			title: "Alpha: A Table"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Make one crafting table, as on your first day: four planks in a square. Put it where the trophy will stand."
+			]
+			rewards: [
+				{
+					id: "0B9BEAA6F9D5C9D6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7991BA38D95F1A30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "701E11846B88D5F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "59A6E14D8EED9F72"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:crafting_table"
+					}
+				}
+			]
+		}
+		{
+			id: "3730C2980E7855FA"
+			title: "Gamma: A Cake"
+			x: 10.354d
+			y: 5.357d
+			description: [
+				"One cake from the Gamma kitchen. Press R if you forgot. Bring it to the party, and keep the buckets."
+			]
+			dependencies: [
+				"78688A3DFCE09E22"
+			]
+			rewards: [
+				{
+					id: "513D3B4E7AA0238A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3186D79AB7291F88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "3E3C25D146068C07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7E124AA181E52120"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+			]
+		}
+		{
+			id: "728003E5B439026A"
+			title: "Delta: A Diamond"
+			x: 13.375d
+			y: 5.454d
+			description: [
+				"One diamond, from deep down near lava, like the first time. You remember the first one."
+			]
+			dependencies: [
+				"3730C2980E7855FA"
+			]
+			rewards: [
+				{
+					id: "0014AE14A0F37232"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0801AAF90796A95E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "74CA5F81603C2118"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "30EEC3E145751119"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+				}
+			]
+		}
+		{
+			id: "12102783EB3C190F"
+			title: "Theta: An Ender Eye"
+			x: 16.207d
+			y: 6.422d
+			description: [
+				"An ender pearl and blaze powder. Twelve of these once found the End."
+			]
+			dependencies: [
+				"728003E5B439026A"
+			]
+			rewards: [
+				{
+					id: "190DB4286C9FDBA4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "12C2D1EC96C27271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "520E3D831287C773"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "342E9817FBC2633E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_eye"
+					}
+				}
+			]
+		}
+		{
+			id: "7F08B1456701D1D7"
+			title: "Lambda: LV Hull"
+			x: 18.064d
+			y: 8.658d
+			description: [
+				"One LV Machine Hull, the first real GregTech step. Press R if you forgot. You burned a wire that week, probably."
+			]
+			dependencies: [
+				"12102783EB3C190F"
+			]
+			rewards: [
+				{
+					id: "1FA21BC18BBC461C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7679E330B8744DA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "1B2FBE395DC0D99D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "27FEEBA0B2F3282C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_machine_hull"
+					}
+				}
+			]
+		}
+		{
+			id: "63851A54FC33C3F1"
+			title: "Mu: The Infuser"
+			x: 16.84d
+			y: 11.254d
+			description: [
+				"One Metallurgic Infuser, the first Mekanism machine that mattered. Press R if you forgot."
+			]
+			dependencies: [
+				"7F08B1456701D1D7"
+			]
+			rewards: [
+				{
+					id: "4059887E67C4E0C7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "333EC636A8BD64DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "69767C0D9229A98E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "65A832AD2932FD03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:metallurgic_infuser"
+					}
+				}
+			]
+		}
+		{
+			id: "2897709FC3B36EE5"
+			title: "Nu: Manasteel"
+			x: 14.132d
+			y: 12.489d
+			description: [
+				"One Manasteel ingot: iron dropped in a Botania mana pool. The first magic that worked."
+			]
+			dependencies: [
+				"63851A54FC33C3F1"
+			]
+			rewards: [
+				{
+					id: "4D4820AD0B96392B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "46DD35E7DA18E551"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "3E743E1299E37B70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "745BC9A4A2AF41DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "4EBDD6E2CDF97EE3"
+			title: "Sigma: A 1k Cell"
+			x: 11.097d
+			y: 12.793d
+			description: [
+				"One small AE2 storage cell. It holds less than a chest. It was the start of the one screen for everything."
+				""
+				"{\"text\": \"Helper page: Your First Network\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper ae2/first-network.md\"}}"
+			]
+			dependencies: [
+				"2897709FC3B36EE5"
+			]
+			rewards: [
+				{
+					id: "252BFB7C17E1B8A0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3E1FF09B7597EB80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "7C552011E2AA8A06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F7C9CA7D917B460"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_1k"
+					}
+				}
+			]
+		}
+		{
+			id: "4ABF14CAA1529608"
+			title: "Chi: Draconium Core"
+			x: 8.15d
+			y: 12.281d
+			description: [
+				"One Draconium Core, from the chapter with the very large lizard and the guardian who is not a morning person."
+				""
+				"{\"text\": \"Helper page: Draconic Evolution\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/draconic.md\"}}"
+			]
+			dependencies: [
+				"4EBDD6E2CDF97EE3"
+			]
+			rewards: [
+				{
+					id: "04A11168C50B1B28"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6E9081CB98F18EFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "143D27DCA0E9B98F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1161714163FFBB6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_core"
+					}
+				}
+			]
+		}
+		{
+			id: "0D76CA34FF9020A6"
+			title: "Psi: Acolyte Circuit"
+			x: 5.619d
+			y: 10.752d
+			description: [
+				"One Acolyte Circuit, the first of the three. GregTech, Botania and Ars Nouveau in one small part."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"4ABF14CAA1529608"
+			]
+			rewards: [
+				{
+					id: "7D2CFD436320AEB8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7EEDD798A04249DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "60826465DE9857E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "252A31D295DB8D7D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:acolyte_circuit"
+					}
+				}
+			]
+		}
+		{
+			id: "2FBA7AEE167B9CBB"
+			title: "Trophy of Wasted Time"
+			x: 5.172d
+			y: 7.985d
+			description: [
+				"The Ultimate Table (9x9): the Monument, the Overkill Ingot, the Golden Potato, the Toaster and the rest, on a pile of Crystal Matrix. Press R for it all. Put it where visitors can see it."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
+			]
+			dependencies: [
+				"0D76CA34FF9020A6"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "4EBA9829FDD34FDE"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					id: "3555A674FF2A0F81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 24
+				}
+				{
+					id: "543DEC84F9B8B229"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0EC935F647BC3E82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:infinity_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "526FEB1122876DE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:trophy_of_wasted_time"
+					}
+				}
+			]
+		}
+		{
+			id: "1C206B30D1F54038"
+			title: "Beta: A Flower Pot"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Three bricks in a V. Put a flower in it and set it next to the trophy. A base is a home when something grows in it."
+			]
+			dependencies: [
+				"78688A3DFCE09E22"
+			]
+			rewards: [
+				{
+					id: "794CB4B13648F32D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "77FDF226F7A52E10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "3611C4A5AFABDBFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2BC11CD2B216F32A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flower_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "3D733D3CA9B36A39"
+			title: "Epsilon: A Shield"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Six planks and one iron. It stopped a lot of arrows for you."
+			]
+			dependencies: [
+				"728003E5B439026A"
+			]
+			rewards: [
+				{
+					id: "1FF6013F8E2969BC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "06C94F582B59CD0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "584AC69C2922CFF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6ED33AA65758B0A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shield"
+					}
+				}
+			]
+		}
+		{
+			id: "270BC9F179B07F6B"
+			title: "Zeta: The Compass"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"One Explorer's Compass. Point it at a place you never visited, and go there this weekend."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"728003E5B439026A"
+			]
+			rewards: [
+				{
+					id: "0CCAB421FD89DB84"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1B3079893B21537E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "1FD6E886FB4EE23D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "16F02FF6AEF3179A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "explorerscompass:explorerscompass"
+					}
+				}
+			]
+		}
+		{
+			id: "18B6FF5AF54E3D42"
+			title: "Eta: Enchanting"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"One enchanting table: a book, two diamonds and four obsidian. Where everything got shiny."
+				""
+				"{\"text\": \"Helper page: Enchanting Room\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/enchanting.md\"}}"
+			]
+			dependencies: [
+				"12102783EB3C190F"
+			]
+			rewards: [
+				{
+					id: "60FBDC833F979425"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "578759B3BE29F6B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "4745BA846D5467E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "76A0442794E8F745"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanting_table"
+					}
+				}
+			]
+		}
+		{
+			id: "2E0606A68B1DD3B8"
+			title: "Pi: Inferium"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"One Inferium Essence, the first crop of Mystical Agriculture. It still grows somewhere in your base, probably."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-agriculture.md\"}}"
+			]
+			dependencies: [
+				"3730C2980E7855FA"
+			]
+			rewards: [
+				{
+					id: "1EE1C7851EFE3E5C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "53686682F3795A37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "4EA436C0A9C558D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F248CB05370D65A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+				}
+			]
+		}
+		{
+			id: "39438EF46BDDA114"
+			title: "Rho: A Honey Treat"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"One Honey Treat for the bees. They made iron for years, and nobody told them not to."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/bees.md\"}}"
+			]
+			dependencies: [
+				"3730C2980E7855FA"
+			]
+			rewards: [
+				{
+					id: "1BA4129977A6900D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3EEFF0679E7AF368"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "29DC9951E94AD7EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "01165C14DBB04D65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+				}
+			]
+		}
+		{
+			id: "34916ED55911506E"
+			title: "Iota: A Laser Node"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"One LaserIO node. Things went where you wanted while you did something else."
+				""
+				"{\"text\": \"Helper page: LaserIO\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/laserio.md\"}}"
+			]
+			dependencies: [
+				"7F08B1456701D1D7"
+			]
+			rewards: [
+				{
+					id: "6D2D3E50AFD89075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "54A780290A234A15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "045077311F76C337"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "408CF451FC717B82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:laser_node"
+					}
+				}
+			]
+		}
+		{
+			id: "4837D7539C80F502"
+			title: "Kappa: The Orb"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"One Powah Energizing Orb, where your first crystals got charged. Press R if you forgot."
+				""
+				"{\"text\": \"Helper page: Powah: Energizing Orb\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-orb.md\"}}"
+			]
+			dependencies: [
+				"7F08B1456701D1D7"
+			]
+			rewards: [
+				{
+					id: "2BEBE1C879AB8FA4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "67FD2115AC796F13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "32B67172EB84F5A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0F07FBA37DEEEEA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energizing_orb"
+					}
+				}
+			]
+		}
+		{
+			id: "1235035E86BBE1C1"
+			title: "Upsilon: Ferricore"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"One Ferricore ingot from Just Dire Things. The goo did the work, you took the credit."
+				""
+				"{\"text\": \"Helper page: Just Dire Things\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/just-dire-things.md\"}}"
+			]
+			dependencies: [
+				"63851A54FC33C3F1"
+			]
+			rewards: [
+				{
+					id: "3129D02BC08BCF18"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6FAEBFF3426C8B66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "1976A4E08D27DFD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "33AF3FF7D75CDDD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:ferricore_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "50F4D7D0A1C89EA1"
+			title: "Xi: A Spell Book"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"One Novice Spell Book from Ars Nouveau. Two words, and something broke."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-nouveau.md\"}}"
+			]
+			dependencies: [
+				"2897709FC3B36EE5"
+			]
+			rewards: [
+				{
+					id: "3C2A7E967CAD7AA1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2F96138D142F6F0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "4D0034F1DD9B39E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7863D7B03370BA9B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:novice_spell_book"
+					}
+				}
+			]
+		}
+		{
+			id: "185C3724061B8A2C"
+			title: "Omicron: Blood Orb"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"One Weak Blood Orb. The altar asked for blood, and it was polite about it."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"2897709FC3B36EE5"
+			]
+			rewards: [
+				{
+					id: "2A06B5E03DCEAF51"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7C78ED67C44DB2BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "6860BB29CE1DF65F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "696FC013BE5775F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:weakbloodorb"
+					}
+				}
+			]
+		}
+		{
+			id: "3607D0F1E99DAA16"
+			title: "Tau: A Data Model"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"One blank Hostile Neural Networks data model. All of the loot and none of the teeth."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"4EBDD6E2CDF97EE3"
+			]
+			rewards: [
+				{
+					id: "7542C3C684B17229"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "56A592AE5C249557"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "392BBA5444DC10BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2C9AD1C54455CABD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+				}
+			]
+		}
+		{
+			id: "0C4375CE8AB6C50A"
+			title: "Phi: A Nether Star"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"One Nether Star. The Wither had three heads, and none of them liked you."
+			]
+			dependencies: [
+				"4ABF14CAA1529608"
+			]
+			rewards: [
+				{
+					id: "65FB924034CC34FA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "49B2BDA962C0C583"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 2
+				}
+				{
+					id: "37DAFA2119388D15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5A3CB688943284BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+				}
+			]
+		}
+		{
+			id: "613D370E37F202BF"
+			title: "Go Outside"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Close the game and go outside. There is a sky there too, and the draw distance is excellent."
+			]
+			dependencies: [
+				"2FBA7AEE167B9CBB"
+			]
+			shape: "heart"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "minecraft:sunflower"
+			}
+			rewards: [
+				{
+					id: "0AEC47177B2B6A24"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "270E8066831317D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sunflower"
+					}
+				}
+				{
+					id: "3B39342DC1998341"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42AC1E32327A6E8F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "48483B4E39F25FF8"
+			title: "Group Photo"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"[\"\", \"Stand everyone around the trophy. F1 hides the screen, \", {\"keybind\": \"key.screenshot\", \"color\": \"yellow\"}, \" takes the picture. Send it to someone who never played.\"]"
+			]
+			dependencies: [
+				"2FBA7AEE167B9CBB"
+			]
+			shape: "heart"
+			icon: {
+				Count: 1b
+				id: "minecraft:painting"
+			}
+			rewards: [
+				{
+					id: "25DEF9A89D6E0E6C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "018567AA6C8F188C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:painting"
+					}
+				}
+				{
+					id: "2844E14E3C1D3048"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4F594F9A2EBF7602"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0B7F7DE5E1902DDA"
+			title: "Show Someone"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Give a friend a tour of the base. Start at the keepsake shelf and end at the trophy. Do not explain GregTech."
+			]
+			dependencies: [
+				"2FBA7AEE167B9CBB"
+			]
+			shape: "heart"
+			icon: {
+				Count: 1b
+				id: "minecraft:player_head"
+			}
+			rewards: [
+				{
+					id: "790C2BF30E89CCD0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0C376E43CD85A4AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "3EE39F80589BFDF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "51E0E72633BE46EA"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "The Last Quest"
+}

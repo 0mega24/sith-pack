@@ -10,25 +10,35 @@
 	id: "193FDBD9A28A36A1"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/nu_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "6AA9C7C08AC79750"
+			linked_quest: "016B4BF59A5F8F5B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "2B03A86B20DBFD84"
 			title: "Read the Leaves"
-			x: 1.757d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"The Lexica Botania is your guide to all of it, so put it in your Akashic Tome. Yes, there will be reading."
+				"The Lexica Botania is the guide book of Botania, a mod of magic flowers. Craft it from a book and a sapling, or open it in your Akashic Tome. Every flower you meet has a page."
+				""
+				"{\"text\": \"Helper page: Botania\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/botania.md\"}}"
 			]
 			rewards: [
 				{
@@ -69,10 +79,10 @@
 		{
 			id: "71DBEB7458E6D2FC"
 			title: "Petal Pusher"
-			x: 4.671d
-			y: 4.3d
+			x: 10.696d
+			y: 5.328d
 			description: [
-				"Pick Mystical Flowers and craft them into petals, starting with the white ones. Mother Nature will get over it."
+				"Mystical Flowers grow wild in 16 colors on grass. Pick some and put one in the crafting grid to get petals. Start with white. Shears or bone meal on grass get you more flowers."
 			]
 			dependencies: [
 				"2B03A86B20DBFD84"
@@ -117,10 +127,12 @@
 		{
 			id: "1DF69CF2BBA05F0A"
 			title: "Flower Soup"
-			x: 7.586d
-			y: 4.3d
+			x: 13.972d
+			y: 5.573d
 			description: [
-				"Fill the Petal Apothecary with water, throw in petals, then throw in seeds to finish the flower. Do not drink the broth."
+				"The Petal Apothecary is a stone basin. Right-click it with a water bucket, throw in the petals with Q, then throw in one wheat seed. The new flower pops out. Press R on a flower to see its petals."
+				""
+				"{\"text\": \"Helper page: Botania: First Mana\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/mana.md\"}}"
 			]
 			dependencies: [
 				"71DBEB7458E6D2FC"
@@ -164,15 +176,17 @@
 		{
 			id: "57DFD4E07803849E"
 			title: "Pure Daisy"
-			x: 10.5d
-			y: 4.3d
+			x: 16.939d
+			y: 6.926d
 			description: [
-				"Plant it, surround it with stone and logs, and give it a minute to make livingrock and livingwood. Flowers doing masonry. Nature is healing."
+				"Plant the Pure Daisy on grass or dirt and put logs or stone in the eight blocks around it. After a short wait they turn into livingwood and livingrock. Do not stand on those blocks."
+				""
+				"{\"text\": \"Helper page: Botania: First Mana\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/mana.md\"}}"
 			]
 			dependencies: [
 				"1DF69CF2BBA05F0A"
 			]
-			shape: "hexagon"
+			shape: "gear"
 			size: 1.35d
 			rewards: [
 				{
@@ -211,63 +225,15 @@
 			]
 		}
 		{
-			id: "7050D7D73F572115"
-			title: "Stick with It"
-			x: 13.414d
-			y: 4.3d
+			id: "5E22DC26E3F54265"
+			title: "Knock on Livingwood"
+			x: 17.944d
+			y: 9.862d
 			description: [
-				"The Wand of the Forest reads mana, binds flowers and turns spreaders. Keep it on your hotbar."
+				"Put eight logs around the Pure Daisy and wait. Livingwood is the wood of Botania: twigs, spreaders and the elf gate all need it."
 			]
 			dependencies: [
 				"57DFD4E07803849E"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "4A50A17B7845DC3A"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "3A9E0D0935DE7E44"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:white_petal"
-					}
-					count: 8
-				}
-				{
-					id: "3F8C3C974D1BF252"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "1896024F585F912B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:twig_wand"
-					}
-				}
-			]
-		}
-		{
-			id: "5E22DC26E3F54265"
-			title: "Knock on Livingwood"
-			x: 16.329d
-			y: 4.3d
-			description: [
-				"Put logs in the eight blocks around the Pure Daisy. They come out alive, which raises questions."
-			]
-			dependencies: [
-				"7050D7D73F572115"
 			]
 			rewards: [
 				{
@@ -309,10 +275,10 @@
 		{
 			id: "47205AA96D50C8DD"
 			title: "Rock Alive"
-			x: 19.243d
-			y: 4.3d
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"Put plain stone next to a Pure Daisy and wait for livingrock. It is the liveliest rock you will meet."
+				"Swap the logs for plain stone. Cobblestone does not work, so smelt it first. Livingrock makes pools, altars and plates."
 			]
 			dependencies: [
 				"5E22DC26E3F54265"
@@ -355,12 +321,66 @@
 			]
 		}
 		{
+			id: "7050D7D73F572115"
+			title: "Stick with It"
+			x: 12.304d
+			y: 12.772d
+			description: [
+				"The Wand of the Forest is made of livingwood twigs and two petals. It shows how much mana a block holds and links blocks together. Keep it on your hotbar."
+				""
+				"{\"text\": \"Helper page: Botania: First Mana\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/mana.md\"}}"
+			]
+			dependencies: [
+				"47205AA96D50C8DD"
+			]
+			rewards: [
+				{
+					id: "4A50A17B7845DC3A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3A9E0D0935DE7E44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:white_petal"
+					}
+					count: 8
+				}
+				{
+					id: "3F8C3C974D1BF252"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1896024F585F912B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:twig_wand"
+					}
+				}
+			]
+		}
+		{
 			id: "58B6EA7AD0BB5142"
 			title: "Burn Baby Bloom"
-			x: 1.894d
-			y: 7.55d
+			x: 9.028d
+			y: 12.527d
 			description: [
-				"The Endoflame burns dropped fuel into mana, and in this pack it takes the fuel at once. Table manners were never on offer."
+				"Mana is the power of Botania, and the Endoflame makes it. Drop coal or wood next to it. In this pack it eats the fuel at once and keeps the heat, so you can drop a whole stack."
+				""
+				"{\"text\": \"Helper page: Botania: First Mana\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/mana.md\"}}"
+			]
+			dependencies: [
+				"7050D7D73F572115"
 			]
 			rewards: [
 				{
@@ -401,10 +421,12 @@
 		{
 			id: "781F77C9781BBD01"
 			title: "Spread the Love"
-			x: 5.081d
-			y: 7.55d
+			x: 6.061d
+			y: 11.174d
 			description: [
-				"The Mana Spreader fires mana in bursts. Sneak right-click it with the Wand of the Forest to aim it, because it will not guess."
+				"The Mana Spreader shoots the flower's mana to a pool. Place it a few blocks from the flowers. With the wand in Bind Mode, sneak and right-click the spreader, then sneak and right-click the pool. Unaimed, it shoots into a wall."
+				""
+				"{\"text\": \"Helper page: Botania: First Mana\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/mana.md\"}}"
 			]
 			dependencies: [
 				"58B6EA7AD0BB5142"
@@ -448,16 +470,18 @@
 		{
 			id: "55453BBADBFCF5D0"
 			title: "Pool Party"
-			x: 5.081d
-			y: 9.8d
+			x: 5.056d
+			y: 8.238d
 			description: [
-				"The Mana Pool stores mana from spreaders, and items dropped in get infused. Pools here hold far more than normal, so no swimsuit is big enough."
+				"The Mana Pool keeps mana. Put it where the spreader aims and watch it fill. Pools in this pack hold a thousand times more than normal, so one pool is plenty for a long time."
+				""
+				"{\"text\": \"Helper page: Botania: First Mana\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/mana.md\"}}"
 			]
 			dependencies: [
 				"781F77C9781BBD01"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "7ABA6AE6BB165C8A"
@@ -502,10 +526,10 @@
 		{
 			id: "32033D609795BCB6"
 			title: "Bright Sparks"
-			x: 1.894d
-			y: 9.8d
+			x: 2.3d
+			y: 9.0d
 			description: [
-				"Put one spark on a pool and one on the plate, and mana flows between them very fast. Faster than a spreader will ever admit."
+				"A spark moves mana with no aiming. Right-click a pool with one, and a second on whatever needs mana, like the plate later. Sparks talk to sparks up to 12 blocks away."
 			]
 			dependencies: [
 				"55453BBADBFCF5D0"
@@ -550,10 +574,13 @@
 		{
 			id: "3B10FA0932C01B8B"
 			title: "Steel Yourself"
-			x: 8.588d
-			y: 7.55d
+			x: 2.3d
+			y: 6.5d
 			description: [
-				"Throw iron ingots into a filled pool to make Manasteel, the base metal of Botania. It is iron after a spa day."
+				"Throw iron ingots into a pool that has mana. They come out as Manasteel, the main metal of Botania. Mana is spent on each one, so watch the level."
+			]
+			dependencies: [
+				"55453BBADBFCF5D0"
 			]
 			rewards: [
 				{
@@ -593,30 +620,33 @@
 			]
 		}
 		{
-			id: "210EE297B20AFAA5"
-			title: "Magic Dust"
-			x: 12.412d
-			y: 7.55d
+			id: "355F24AF7B815449"
+			title: "Steel Into Manasteel"
+			x: 2.5d
+			y: 4.0d
 			description: [
-				"Infuse gunpowder, redstone, glowstone dust or sugar into Mana Powder. The element runes need it."
+				"GregTech meets Botania: throw a GregTech steel ingot in the pool instead of iron, and you get two manasteel for one. Good use for spare steel."
+			]
+			dependencies: [
+				"3B10FA0932C01B8B"
 			]
 			rewards: [
 				{
-					id: "00EE8EA7C9F50550"
+					id: "5AAC76D397BE4A2D"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "4F991CE0DC15DDA3"
+					id: "1B67F0844F159DAA"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:redstone"
+						id: "gtceu:steel_ingot"
 					}
-					count: 32
+					count: 2
 				}
 				{
-					id: "23D3750114AB2D09"
+					id: "2C365D9B5B230A12"
 					type: "item"
 					item: {
 						Count: 1b
@@ -627,23 +657,73 @@
 			]
 			tasks: [
 				{
-					id: "67B5D0F2B0CD2136"
+					id: "76080E6B4928FBFB"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:mana_powder"
+						id: "botania:manasteel_ingot"
 					}
-					count: 8L
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3903946D185BE2E1"
+			title: "A Block at a Time"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Throw a whole iron block, or a GregTech steel block, in the pool to get a Manasteel Block in one go. The pool needs a lot of mana for it."
+			]
+			dependencies: [
+				"355F24AF7B815449"
+			]
+			rewards: [
+				{
+					id: "2D17542403E4A32D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "00FA327EEC865BC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 2
+				}
+				{
+					id: "7EF7FEC54070F3E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "143398A3DBFDC37E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_block"
+					}
 				}
 			]
 		}
 		{
 			id: "6B0AC2CB4E91B9C8"
 			title: "Shiny Upgrades"
-			x: 8.588d
-			y: 9.8d
+			x: 7.643d
+			y: 4.0d
 			description: [
-				"Infuse an ender pearl and a diamond in the pool. Both come out bluer and more expensive."
+				"Throw an ender pearl in the pool for a Mana Pearl, and a diamond for a Mana Diamond. Both are needed for terrasteel later."
+			]
+			dependencies: [
+				"55453BBADBFCF5D0"
 			]
 			rewards: [
 				{
@@ -692,13 +772,162 @@
 			]
 		}
 		{
+			id: "210EE297B20AFAA5"
+			title: "Magic Dust"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Throw gunpowder, redstone, glowstone dust or sugar in the pool. Each one turns into Mana Powder. The runic altar wants it."
+			]
+			dependencies: [
+				"6B0AC2CB4E91B9C8"
+			]
+			rewards: [
+				{
+					id: "00EE8EA7C9F50550"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4F991CE0DC15DDA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 32
+				}
+				{
+					id: "23D3750114AB2D09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "67B5D0F2B0CD2136"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6C2F99064CA50638"
+			title: "Glowing String"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Throw string in the pool to get Mana Infused String. It makes bows, spreader parts and one nice ribbon."
+			]
+			dependencies: [
+				"210EE297B20AFAA5"
+			]
+			rewards: [
+				{
+					id: "5697840E72C62E3A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7A2396E0CDBB73BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 8
+				}
+				{
+					id: "3ED24D52BC4E8FAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "552EF50FE8F87EE0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_string"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0BB0F42013650EE5"
+			title: "Florist Ribbon"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"A keepsake of this pack. Press R on it: mana string, a pink tulip and manasteel. It ties a bouquet too big for two hands."
+			]
+			dependencies: [
+				"6C2F99064CA50638"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "7A38C77B380288C7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1A19857C7902B642"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:pink_tulip"
+					}
+					count: 4
+				}
+				{
+					id: "5B5CBB76E9F33E56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6A1FE99DC50FBC4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:florist_ribbon"
+					}
+				}
+			]
+		}
+		{
 			id: "3E6E0027AD325DE1"
 			title: "Mana to Go"
-			x: 12.412d
-			y: 9.8d
+			x: 5.071d
+			y: 14.0d
 			description: [
-				"The Mana Tablet carries mana, and tools and rings drain it from your inventory. It is a battery that never asks for a cable."
+				"The Mana Tablet is a mana battery for your bag. Throw it in the pool to fill it, and tools and rings drink from it. To empty it back, sneak and right-click the pool with the wand to turn the flow, then throw it in."
 			]
+			dependencies: [
+				"781F77C9781BBD01"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -739,11 +968,15 @@
 		{
 			id: "02AC1E22CF85693E"
 			title: "Thirsty Flower"
-			x: 15.919d
-			y: 7.55d
+			x: 10.214d
+			y: 14.0d
 			description: [
-				"Hydroangeas drink the water around them for passive mana. They wither after a few days, so plan on replacements."
+				"Hydroangeas drink still water near them. Dig a small pond and put them around it. They wilt after a few days, so make new ones now and then."
 			]
+			dependencies: [
+				"58B6EA7AD0BB5142"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -783,11 +1016,16 @@
 		{
 			id: "74FCA57D7A5A7E1C"
 			title: "Hot Flower"
-			x: 19.106d
-			y: 7.55d
+			x: 7.643d
+			y: 14.0d
 			description: [
-				"The Thermalily is a strong lava generator, and here it does not drink lava while it cools down. Keep the lava where it cannot reach you."
+				"The Thermalily drinks lava for a lot of mana. In this pack it does not use up the lava while it rests. Put the lava in a pit with a wall, so it cannot spread to you."
 			]
+			dependencies: [
+				"02AC1E22CF85693E"
+			]
+			shape: "diamond"
+			size: 1.1d
 			optional: true
 			rewards: [
 				{
@@ -825,31 +1063,86 @@
 			]
 		}
 		{
-			id: "6E17E32C3454C149"
-			title: "Tidy Petals"
-			x: 15.919d
-			y: 9.8d
+			id: "64626573AFA4DA89"
+			title: "Snack Flower"
+			x: 12.786d
+			y: 14.0d
 			description: [
-				"The Hopperhock is a functional flower that sucks dropped items into a chest next to it. Finally, a roommate who cleans."
+				"The Gourmaryllis eats food that you drop next to it. Give it a different food each time: the same food again and again gives less."
 			]
+			dependencies: [
+				"02AC1E22CF85693E"
+			]
+			shape: "diamond"
+			size: 1.1d
 			optional: true
 			rewards: [
 				{
-					id: "131A3FF7E8F6E147"
+					id: "60723D6F656C396D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4BDB9CD804074CCF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 16
+				}
+				{
+					id: "0C9BAAD5D97F33FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "559262525B13C715"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:gourmaryllis"
+					}
+				}
+			]
+		}
+		{
+			id: "7786A506C39534A9"
+			title: "Rose of Experience"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"The Rosa Arcana turns experience orbs near it into mana. Put it where your mob farm drops orbs, and you trade levels for mana."
+			]
+			dependencies: [
+				"02AC1E22CF85693E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "01F83DA132B272BB"
 					type: "xp_levels"
 					xp_levels: 3
 				}
 				{
-					id: "51960197C9B46B84"
+					id: "312A94CF002725A1"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:open_crate"
+						id: "minecraft:experience_bottle"
 					}
-					count: 2
+					count: 8
 				}
 				{
-					id: "5A24F2E58D7179E7"
+					id: "19AB8E3D5F53DBBD"
 					type: "item"
 					item: {
 						Count: 1b
@@ -860,64 +1153,156 @@
 			]
 			tasks: [
 				{
-					id: "0E374AA91B181668"
+					id: "603A5F0B257DCAD5"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:hopperhock"
+						id: "botania:rosa_arcana"
 					}
 				}
 			]
 		}
 		{
-			id: "0257AFF3B3B192AD"
-			title: "Mine Your Garden"
-			x: 19.106d
-			y: 9.8d
+			id: "631E1A4DF2A9FECF"
+			title: "Flower Food"
+			x: 10.214d
+			y: 4.0d
 			description: [
-				"The Orechid turns nearby stone into ores for mana. Your pickaxe may feel replaced."
+				"Floral Fertilizer is made of petals and bone meal. Right-click grass with it and Mystical Flowers grow around. Faster than walking around looking."
+			]
+			dependencies: [
+				"71DBEB7458E6D2FC"
 			]
 			rewards: [
 				{
-					id: "09986432DA35781B"
+					id: "09F4DEFDA4CB97C6"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 1
 				}
 				{
-					id: "59AAA0BC9F0CDE14"
+					id: "3875DC9FCC14BF86"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:stone"
+						id: "minecraft:bone_meal"
 					}
-					count: 64
+					count: 16
 				}
 				{
-					id: "3313C324C6271118"
+					id: "47547FCE6A8B1707"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "6E84B7889AB35367"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "7A41DE9FDBCD826B"
+					id: "1487B048FCEAF521"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:orechid"
+						id: "botania:fertilizer"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "71149C0DF9AB1D3F"
+			title: "Mana Glass"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Put glass around the Pure Daisy too. In this pack it turns into Mana Glass, no pool needed. Mana bursts can fly through it."
+			]
+			dependencies: [
+				"57DFD4E07803849E"
+			]
+			rewards: [
+				{
+					id: "33D5C9B5971807A2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "31CE0822BFFDED63"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 16
+				}
+				{
+					id: "64D90FB3B047B278"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1BBD54FE1064619F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_glass"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "001457566BEB5D3E"
+			title: "Lens on a Spreader"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"A Mana Lens goes in the spreader to change the shot. Right-click the spreader with it. Press U on a lens to see the others, like faster or longer shots."
+			]
+			dependencies: [
+				"781F77C9781BBD01"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "3D603C1B3C65AF36"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6DD4DDED38267CE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 4
+				}
+				{
+					id: "2907F68F59661757"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "300BA19674F32145"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:lens_normal"
 					}
 				}
 			]

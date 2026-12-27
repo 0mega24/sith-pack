@@ -10,10 +10,10 @@
 	id: "6B1B2420D197799F"
 	images: [
 		{
-			x: 10.5d
-			y: 8.8d
-			width: 24.5d
-			height: 20.533d
+			x: 11.5d
+			y: 11.5d
+			width: 26.833d
+			height: 26.833d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/market_6.png"
 			order: -1
@@ -25,13 +25,14 @@
 		{
 			id: "2D73A7AB891E2A95"
 			title: "Help Wanted"
-			x: 3.487d
-			y: 4.3d
+			x: 4.35d
+			y: 8.9d
 			description: [
 				"Do the job, take the coins, and the job opens again."
 				"The number below a name is the pay."
 				"Later pages pay better. Their jobs open as you get further in the book."
 			]
+			hide_dependency_lines: true
 			shape: "gear"
 			size: 1.35d
 			icon: {
@@ -50,13 +51,16 @@
 		{
 			id: "2E8832C2F8E3001A"
 			title: "Lazy Is Good"
-			x: 3.487d
-			y: 6.55d
+			x: 4.35d
+			y: 11.1d
 			description: [
 				"A farm that works while you sleep earns coins while you sleep."
 				"A Quest Mailbox takes the goods from a hopper or a pipe, so you never carry a thing."
 				"{\"text\": \"Show me the mailbox\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3C36737F7B8D455A\"}}"
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
 			]
+			hide_dependency_lines: true
 			shape: "circle"
 			icon: {
 				Count: 1b
@@ -74,8 +78,9 @@
 		{
 			id: "03EE07E87ECB242F"
 			title: "Zombie Cleanup"
-			x: 8.078d
-			y: 4.3d
+			x: 9.03d
+			y: 8.9d
+			hide_dependency_lines: true
 			shape: "hexagon"
 			optional: true
 			can_repeat: true
@@ -108,8 +113,9 @@
 		{
 			id: "6B607DA2537A8DE7"
 			title: "Too Many Legs"
-			x: 10.883d
-			y: 4.3d
+			x: 11.89d
+			y: 8.9d
+			hide_dependency_lines: true
 			shape: "hexagon"
 			optional: true
 			can_repeat: true
@@ -142,8 +148,9 @@
 		{
 			id: "2124AC645901AA0B"
 			title: "Beach Patrol"
-			x: 13.688d
-			y: 4.3d
+			x: 14.75d
+			y: 8.9d
+			hide_dependency_lines: true
 			shape: "hexagon"
 			optional: true
 			can_repeat: true
@@ -176,8 +183,9 @@
 		{
 			id: "482CAE956C9D161E"
 			title: "Bone Collector"
-			x: 16.492d
-			y: 4.3d
+			x: 17.61d
+			y: 8.9d
+			hide_dependency_lines: true
 			shape: "hexagon"
 			optional: true
 			can_repeat: true
@@ -210,11 +218,12 @@
 		{
 			id: "3300FD51BB751C46"
 			title: "Hiss Off"
-			x: 19.297d
-			y: 4.3d
+			x: 20.47d
+			y: 8.9d
 			description: [
 				"Ten creepers, zero craters. Bows recommended."
 			]
+			hide_dependency_lines: true
 			shape: "hexagon"
 			optional: true
 			can_repeat: true
@@ -247,8 +256,9 @@
 		{
 			id: "3F2F5ACBED63B492"
 			title: "No Sleep"
-			x: 9.48d
-			y: 6.55d
+			x: 10.46d
+			y: 11.1d
+			hide_dependency_lines: true
 			shape: "hexagon"
 			optional: true
 			can_repeat: true
@@ -281,8 +291,9 @@
 		{
 			id: "369BCD7A9FBBBB4A"
 			title: "Sticky Shoes"
-			x: 12.285d
-			y: 6.55d
+			x: 13.32d
+			y: 11.1d
+			hide_dependency_lines: true
 			shape: "hexagon"
 			optional: true
 			can_repeat: true
@@ -315,8 +326,9 @@
 		{
 			id: "4E6FDD4C33CB83B7"
 			title: "Potion Police"
-			x: 15.09d
-			y: 6.55d
+			x: 16.18d
+			y: 11.1d
+			hide_dependency_lines: true
 			shape: "hexagon"
 			optional: true
 			can_repeat: true
@@ -349,8 +361,9 @@
 		{
 			id: "3A5AFAD22AAC9938"
 			title: "Do Not Look"
-			x: 17.895d
-			y: 6.55d
+			x: 19.04d
+			y: 11.1d
+			hide_dependency_lines: true
 			shape: "hexagon"
 			optional: true
 			can_repeat: true
@@ -383,8 +396,9 @@
 		{
 			id: "28546AD0E42E5A96"
 			title: "Harvest Day"
-			x: 1.575d
-			y: 9.8d
+			x: 2.4d
+			y: 14.25d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -415,8 +429,9 @@
 		{
 			id: "7FD8793B0FF7B813"
 			title: "Carrot Crate"
-			x: 4.125d
-			y: 9.8d
+			x: 5.0d
+			y: 14.25d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -447,8 +462,9 @@
 		{
 			id: "41233389C12972BC"
 			title: "Potato Sack"
-			x: 6.675d
-			y: 9.8d
+			x: 7.6d
+			y: 14.25d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -479,8 +495,9 @@
 		{
 			id: "038327EF88AD21FD"
 			title: "Melon Slices"
-			x: 9.225d
-			y: 9.8d
+			x: 10.2d
+			y: 14.25d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -511,8 +528,9 @@
 		{
 			id: "1F02B0FFDE04BC54"
 			title: "Pumpkin Patch"
-			x: 11.775d
-			y: 9.8d
+			x: 12.8d
+			y: 14.25d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -543,8 +561,9 @@
 		{
 			id: "30315E5148A7DE19"
 			title: "Sugar Rush"
-			x: 2.85d
-			y: 12.05d
+			x: 3.7d
+			y: 16.45d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -575,8 +594,9 @@
 		{
 			id: "50DD3316C6007F78"
 			title: "Egg Basket"
-			x: 5.4d
-			y: 12.05d
+			x: 6.3d
+			y: 16.45d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -607,8 +627,9 @@
 		{
 			id: "7B7DA49C5CB3FBBB"
 			title: "Bear Trap"
-			x: 7.95d
-			y: 12.05d
+			x: 8.9d
+			y: 16.45d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -639,8 +660,9 @@
 		{
 			id: "4033C8E5C8275D0B"
 			title: "Bakery Order"
-			x: 10.5d
-			y: 12.05d
+			x: 11.5d
+			y: 16.45d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -671,11 +693,12 @@
 		{
 			id: "509A76FA860C170D"
 			title: "Rock Bottom"
-			x: 14.325d
-			y: 9.8d
+			x: 15.4d
+			y: 14.25d
 			description: [
 				"A stack of cobble for a coin. Cheap on purpose: generators never sleep."
 			]
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -706,8 +729,9 @@
 		{
 			id: "5A2714554EFC1354"
 			title: "Timber!"
-			x: 16.875d
-			y: 9.8d
+			x: 18.0d
+			y: 14.25d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -738,8 +762,9 @@
 		{
 			id: "688C595DE8E09CE2"
 			title: "Sandbox"
-			x: 19.425d
-			y: 9.8d
+			x: 20.6d
+			y: 14.25d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -770,8 +795,9 @@
 		{
 			id: "7A89BB103F6C58AF"
 			title: "Clay Day"
-			x: 14.325d
-			y: 12.05d
+			x: 15.4d
+			y: 16.45d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -802,8 +828,9 @@
 		{
 			id: "14F5DDEA3DE6DDE6"
 			title: "Copper Kettle"
-			x: 16.875d
-			y: 12.05d
+			x: 18.0d
+			y: 16.45d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -834,8 +861,9 @@
 		{
 			id: "6C1C32F5B37CAF89"
 			title: "Winter Coal"
-			x: 19.425d
-			y: 12.05d
+			x: 20.6d
+			y: 16.45d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -866,8 +894,9 @@
 		{
 			id: "7A93E8EC6D60EC33"
 			title: "Leftovers"
-			x: 2.0d
-			y: 15.3d
+			x: 2.833d
+			y: 19.6d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -898,8 +927,9 @@
 		{
 			id: "33F2F894F657A8BD"
 			title: "Bone Delivery"
-			x: 5.4d
-			y: 15.3d
+			x: 6.3d
+			y: 19.6d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -930,8 +960,9 @@
 		{
 			id: "6072BF7AFF12B65A"
 			title: "Loose Ends"
-			x: 8.8d
-			y: 15.3d
+			x: 9.767d
+			y: 19.6d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -962,8 +993,9 @@
 		{
 			id: "7375804C15E978C4"
 			title: "With Care"
-			x: 12.2d
-			y: 15.3d
+			x: 13.233d
+			y: 19.6d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -994,8 +1026,9 @@
 		{
 			id: "0EE18D8102CFAD32"
 			title: "Sea Glass"
-			x: 15.6d
-			y: 15.3d
+			x: 16.7d
+			y: 19.6d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [
@@ -1026,8 +1059,9 @@
 		{
 			id: "451B6C649FC8AAB8"
 			title: "Ink for the Pen"
-			x: 19.0d
-			y: 15.3d
+			x: 20.167d
+			y: 19.6d
+			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			rewards: [

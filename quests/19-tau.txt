@@ -1,40 +1,162 @@
 # Tau | Mobs on Tap | hostilenetworks:sim_chamber | #7fae5a
 
-== The Dark Room | mob_grinding_utils:saw | They fall in. Loot falls out
--- The room
-mobs:tinted | Keep It Dark | Tinted Glass lets you see into the farm and lets no light in. Mobs need the dark. | mob_grinding_utils:tinted_glass*16 | minecraft:glass*16 | optional
-mobs:fan | Blow Them Away | A Mob Fan blows mobs into a kill zone. It needs a redstone signal. | mob_grinding_utils:fan | mob_grinding_utils:fan_upgrade_speed | xp=2
-mobs:spikes | Pointy Floor | Spikes kill mobs and keep their XP drops. They do not count as player kills. | mob_grinding_utils:spikes*4 | minecraft:iron_ingot*8 | xp=2
-mobs:saw | Meet the Masher | The Mob Masher needs redstone and takes enchant upgrades. Its kills count as player kills for drops, but not for kill quests. | mob_grinding_utils:saw | minecraft:redstone_block*2 ; choice:mobs:saw_loot | xp=5 shape=gear size=1.5
-mobs:conveyor | Mob Treadmill | The conveyor moves mobs and items sideways to the blades. Nobody gets to skip this workout. | mob_grinding_utils:entity_conveyor*8 | minecraft:slime_ball*8 | optional
--~ Make it better
-mobs:fanup | Bigger Wind | Upgrades make the fan reach wider, higher and farther. | mob_grinding_utils:fan_upgrade_width ; mob_grinding_utils:fan_upgrade_height | mob_grinding_utils:fan_upgrade_speed*2 | xp=2 optional
-mobs:looting | Loot Booster | Each Looting upgrade in the Masher adds one level of Looting. | mob_grinding_utils:saw_upgrade_looting | mob_grinding_utils:saw_upgrade_sharpness | xp=3 optional
-mobs:behead | Heads Will Roll | With Beheading upgrades the Masher drops heads, Wither Skeleton skulls too. | mob_grinding_utils:saw_upgrade_beheading | minecraft:golden_helmet | xp=4 optional
-mobs:inhibit | Stay Put | The Ender Inhibitor stops teleports within 8 blocks. Endermen stay in your farm, whether they like it or not. | mob_grinding_utils:ender_inhibitor_on | minecraft:ender_pearl*8 | xp=3 optional
--- Collect it
-mobs:hopper | Mob Vacuum | The Absorption Hopper collects drops and XP from a big area. Items go to chests and XP fluid to tanks. | mob_grinding_utils:absorption_hopper | minecraft:glass*8 | xp=3
-mobs:absup | Longer Reach | Each upgrade adds 1 to the hopper radius, up to 6. | mob_grinding_utils:absorption_upgrade | mob_grinding_utils:absorption_upgrade | xp=2 optional
-mobs:tank | XP Soup | Set the hopper to push fluid into a Singularity Tank next to it. | mob_grinding_utils:tank | minecraft:obsidian*4 | xp=2
-mobs:xp | XP on Tap | Put the XP Tap on the side of the tank. It turns the fluid back into XP orbs. | mob_grinding_utils:xp_tap | mob_grinding_utils:solid_xp_mould_blank | xp=3
-mobs:solid | Edible Experience | The XP Solidifier turns fluid XP and a mould into jelly babies you can eat. Studying has never tasted better. | mob_grinding_utils:xpsolidifier ; mob_grinding_utils:solid_xp_baby*4 | mob_grinding_utils:xp_solidifier_upgrade*2 | xp=4
+== The Dark Room | mob_grinding_utils:saw | They fall in. Loot falls out | shape=side scene=darkroom
+@blood:darkgem
+-- Build the room
+dark:rules | Where Monsters Start | Monsters appear on solid blocks where the light is 0: no torch, no sun. They need two free blocks above the floor. Press F3 and look for the light level where you stand. | check | minecraft:torch*16 | icon=minecraft:zombie_head
+dark:caves | Light the Caves | Only so many monsters can exist at a time. Put torches in every cave under and around your farm, so the monsters appear in the farm and not down there. | minecraft:torch*32 | minecraft:coal*8 | xp=2
+dark:room | A Dark Box | Build a room of solid blocks, about 9 by 9 and two blocks high, with a roof and no torches inside. Two blocks keep Endermen out, they need three. Put slabs on the roof, so nothing spawns up there. | minecraft:cobblestone*64 | minecraft:stone_slab*32 | xp=2
+mobs:fan | Blow Them Away | Put a Mob Fan on one wall, facing into the room, and put a lever on it. It only blows with a redstone signal. A bare fan blows one row, about five blocks far. Give it upgrades, or add more fans, to sweep the whole room. | mob_grinding_utils:fan | mob_grinding_utils:fan_upgrade_speed | xp=2
+mobs:saw | Meet the Masher | Put the Mob Masher on the floor in that corner, with a lever too. Its kills count as player kills, so mobs drop XP and rare loot. They do not count for kill quests in this book. | mob_grinding_utils:saw | minecraft:redstone_block*2 ; choice:mobs:saw_loot | xp=5 shape=gear size=1.5
+mobs:hopper | Mob Vacuum | Put the Absorption Hopper under the floor next to the Masher, with a chest under it. It picks up drops and XP around it. Open it to choose which side pushes items out. Simple Magnets meets GregTech: an LV Assembler makes it from a hand magnet. | mob_grinding_utils:absorption_hopper | minecraft:glass*8 | xp=3
+dark:afk | Step Away | Monsters only appear 24 blocks or more from you, and they vanish past 128. Wait about 30 blocks away. Standing next to the farm is the mistake everybody makes: nothing comes. | check | minecraft:cooked_beef*8 | icon=minecraft:clock xp=2
+dark:loot | Loot Falls Out | Let it run while you do something else, then bring this from the chest. Press U on each drop to see what it is good for. | minecraft:rotten_flesh*16 ; minecraft:bone*16 ; minecraft:string*8 ; minecraft:gunpowder*4 | minecraft:chest*2 | xp=5 shape=gear size=1.5
+-- Bottle the XP
+mobs:tank | XP Soup | Put a Singularity Tank next to the Absorption Hopper. In the hopper screen, set that side to push fluid. The XP it collects flows in as a liquid. | mob_grinding_utils:tank | minecraft:obsidian*4 | xp=2 from=mobs:hopper
+mobs:xp | XP on Tap | Put the XP Tap on the side of the tank and right-click it to open it. The liquid comes out as XP orbs at your feet. Right-click again to close it. | mob_grinding_utils:xp_tap | mob_grinding_utils:solid_xp_mould_blank | xp=3 from=mobs:tank
+mobs:solid | Edible Experience | The XP Solidifier fills a mould with liquid XP from the tank. Use the Jelly Baby mould: you can eat them for XP, and the Entity Spawner burns them. Studying never tasted better. | mob_grinding_utils:xpsolidifier ; mob_grinding_utils:solid_xp_baby*4 | mob_grinding_utils:xp_solidifier_upgrade*2 | xp=4 from=mobs:xp
 -- Spawn on demand
-mobs:feed | Chicken Science | Swab a mob, then craft the used swab with seeds and fluid XP. A chicken that eats it gives the mob egg, and that is the last thing it does. | mob_grinding_utils:mob_swab ; mob_grinding_utils:gm_chicken_feed | mob_grinding_utils:mob_swab*2 | xp=4
-mobs:spawner | Spawn on Demand | Give the Entity Spawner a mob egg and feed it XP jelly babies. It spawns that mob with no cage. | mob_grinding_utils:entity_spawner | mob_grinding_utils:solid_xp_baby*16 ; choice:mobs:spawner_loot | xp=10 shape=diamond size=1.5
+mobs:feed | Chicken Science | Right-click a mob with a Mob Swab. Press R on GM Chicken Feed: it needs the used swab, seeds and liquid XP. A chicken that eats it lays that mob's egg, and that is the last thing it does. | mob_grinding_utils:mob_swab ; mob_grinding_utils:gm_chicken_feed | mob_grinding_utils:mob_swab*2 | xp=4 from=mobs:solid
+mobs:spawner | Spawn on Demand | Put the mob egg in the Entity Spawner and feed it XP Jelly Babies. It spawns that mob with no cage. Place it inside the Dark Room, so the fan catches what comes out. | mob_grinding_utils:entity_spawner | mob_grinding_utils:solid_xp_baby*16 ; choice:mobs:spawner_loot | xp=10 shape=gear size=1.5 from=mobs:feed
+-~ Make it better
+mobs:tinted | Keep It Dark | Tinted Glass lets you look into the farm and lets no light in. Use it for a window in the wall or the roof. Normal glass lets light in. | mob_grinding_utils:tinted_glass*16 | minecraft:glass*16 | optional from=dark:room
+dark:dreadful | Dreadful Dirt | Monsters spawn on Dreadful Dirt by themselves while it is dark. This pack makes three from dirt, Mini Utilities Cursed Earth and an EvilCraft Dark Gem. Use it as the farm floor. | mob_grinding_utils:dreadful_dirt*3 | miniutilities:cursed_earth*2 | xp=3 from=dark:room
+mobs:inhibit | Stay Put | For Endermen, make the room three blocks high. They teleport away when hurt; an Ender Inhibitor near the farm stops that, so they stay in the wind. Right-click it to turn it on. | mob_grinding_utils:ender_inhibitor_on | minecraft:ender_pearl*8 | xp=3 optional from=dark:room
+dark:megatorch | Not Near the Farm | A Torchmaster Mega Torch stops monsters spawning in a wide circle around it. Wonderful at home. Put it far from the farm, or the farm goes quiet and you will not know why. | torchmaster:megatorch | minecraft:torch*16 | xp=2 from=dark:caves
+mobs:conveyor | Mob Treadmill | Entity Conveyors carry mobs and items along. Use them where the wind does not reach, like around a corner. Nobody gets to skip this workout. | mob_grinding_utils:entity_conveyor*8 | minecraft:slime_ball*8 | optional from=mobs:fan
+mobs:fanup | Bigger Wind | Put upgrades into the fan: Width and Height make the wind wider and taller, the Distance (speed) one makes it reach further. A big room needs all three. A GregTech Assembler at LV also makes fan upgrades from steel plates, two at a time. | mob_grinding_utils:fan_upgrade_width ; mob_grinding_utils:fan_upgrade_height | mob_grinding_utils:fan_upgrade_speed*2 | xp=2 optional from=mobs:fan
+mobs:spikes | Pointy Floor | Iron Spikes hurt every mob that stands on them. Use them as a cheap killer before you have a Masher, or under it to finish mobs off. Watch your own feet. | mob_grinding_utils:spikes*4 | minecraft:iron_ingot*8 | xp=2 from=mobs:saw
+mobs:looting | Loot Booster | Each Looting upgrade in the Masher adds one level of Looting. A GregTech Assembler at LV makes Masher upgrades from steel plates and an EvilCraft Dark Gem, two at a time. | mob_grinding_utils:saw_upgrade_looting | mob_grinding_utils:saw_upgrade_sharpness | xp=3 optional from=mobs:saw
+mobs:behead | Heads Will Roll | With Beheading upgrades the Masher can drop mob heads, Wither Skeleton skulls too. Three of those skulls build the Wither. | mob_grinding_utils:saw_upgrade_beheading | minecraft:golden_helmet | xp=4 optional from=mobs:looting
+mobs:absup | Longer Reach | Each Absorption Radius Upgrade makes the hopper reach one block farther. Handy when drops land all over the floor. | mob_grinding_utils:absorption_upgrade | mob_grinding_utils:absorption_upgrade | xp=2 optional from=mobs:hopper
+dark:jumbo | A Bigger Tank | The Jumbo Tank holds far more liquid XP than the Singularity Tank. Swap it in when the first one is full. | mob_grinding_utils:jumbo_tank | mob_grinding_utils:solid_xp_baby*4 | xp=3 from=mobs:hopper
+dark:muffler | Too Loud | Place a Wither Boss Death Muffler where you fight the Wither. Its huge noises get much quieter around it. Your family will thank you. | mob_grinding_utils:wither_muffler | minecraft:white_wool*4 | shape=heart from=dark:afk
 
-== Pretend Monsters | hostilenetworks:deep_learner | All of the loot and none of the teeth
--- Learn
-mobs:farm | Hands-On Research | Kill 100 zombies yourself. Mob Masher kills do not count for this quest, so grab a sword. | kill:minecraft:zombie*100 | mob_grinding_utils:saw_upgrade_looting*3 | xp=8 optional
-mobs:learner | Study Hall | Kill mobs with a data model in your Deep Learner to train it. It is homework you do with a sword. | hostilenetworks:deep_learner | minecraft:clay_ball*8 | xp=2 shape=hexagon size=1.5
-mobs:model | Tune In | Right-click a mob with the Model Framework to tune it, then put it in the Deep Learner. | hostilenetworks:blank_data_model | minecraft:golden_apple | xp=2
-mobs:train | First Lessons | A Faulty model has 0% accuracy. Deliver the killing blow until it is Basic. | kill:minecraft:zombie*10 | hostilenetworks:prediction_matrix*16 | xp=3
--- Simulate
-mobs:matrix | Matrix Stockpile | Every simulation uses up one Prediction Matrix. Make plenty. | hostilenetworks:prediction_matrix*16 | minecraft:clay_ball*16 | xp=2
-mobs:sim | Pretend Fighting | A trained model in the Simulation Chamber uses power to make predictions, and it also gains data. All the monsters stay imaginary. | hostilenetworks:sim_chamber | hostilenetworks:prediction_matrix*32 ; choice:mobs:model_loot | xp=8 shape=hexagon size=1.5
-mobs:fab | Loot Printer | The Loot Fabricator turns mob predictions into the drops you choose. | hostilenetworks:loot_fabricator | minecraft:redstone_block*4 | xp=6
+== Pretend Monsters | hostilenetworks:deep_learner | All of the loot and none of the teeth | shape=stage scene=hnn
+@blood:altar
+@power:heatgen
+-- Teach a model
+mobs:learner | Study Hall | Hostile Neural Networks fakes monster fights. The Deep Learner holds data models. Keep it in your inventory: each mob you kill teaches the model of that mob inside. | hostilenetworks:deep_learner | minecraft:clay_ball*8 | xp=2
+mobs:model | Tune In | Right-click a mob with a Model Framework. It turns into a Data Model of that mob. Open the Deep Learner and put the model in. | hostilenetworks:blank_data_model | minecraft:golden_apple | xp=2
+mobs:train | First Lessons | A new model is Faulty, and a Faulty model will not run in a chamber. Kill zombies yourself with the zombie model in the learner. Hover over the model to see its tier. | kill:minecraft:zombie*10 | hostilenetworks:prediction_matrix*16 | xp=3
+mobs:matrix | Matrix Stockpile | Every run in the Simulation Chamber uses up one Prediction Matrix. Press R on it for the recipe and make a good pile. | hostilenetworks:prediction_matrix*16 | minecraft:clay_ball*16 | xp=2
+net:power | Power In | The chamber runs on FE power. Any generator from the power chapter works. Bring the power over with Pipez Energy Pipes, and put the chamber at the end. | pipez:energy_pipe*8 | minecraft:redstone*16
+mobs:sim | Pretend Fighting | Put the model and the matrices into the Simulation Chamber. With power it makes Predictions of that mob, and the model keeps learning. No monster ever shows up. | hostilenetworks:sim_chamber | hostilenetworks:prediction_matrix*32 ; choice:mobs:model_loot | xp=8 shape=gear size=1.5
+net:prediction | A Few Predictions | Each run gives a Prediction of that mob, unless the model misses. Better models miss less. You also get Generalized Predictions on the side. | hostilenetworks:prediction*8 | hostilenetworks:prediction_matrix*8 | xp=2
+mobs:fab | Loot Printer | Put Predictions into the Loot Fabricator and click the drop you want. With power it turns each Prediction into that drop. | hostilenetworks:loot_fabricator | minecraft:redstone_block*4 | xp=6
+net:row | A Row of Chambers | One chamber is a hobby. Each chamber holds one model, and they can share one power line. Build a row, and the loot comes from four fights at once. | hostilenetworks:sim_chamber*4 ; hostilenetworks:loot_fabricator*2 | hostilenetworks:prediction_matrix*32 | xp=10 shape=gear size=1.5
+-* Pick the next mob
+net:creeper | No Holes Please | Train a Creeper model: kill creepers with it in the Deep Learner. Its Predictions print gunpowder, and nothing ever explodes. | kill:minecraft:creeper*10 | hostilenetworks:blank_data_model | xp=3 from=mobs:learner
+net:spider | Webs to Order | Train a Spider model. String for wool and bows, spider eyes for potions, and no spider in the house. | kill:minecraft:spider*10 | hostilenetworks:blank_data_model | xp=3 from=mobs:train
+net:enderman | Pearls From Nowhere | Train an Enderman model. Ender pearls are slow to farm by hand. Do not look them in the eyes while you train it. | kill:minecraft:enderman*10 | hostilenetworks:blank_data_model | xp=4 from=mobs:fab
+net:blaze | Blaze Lessons | Train a Blaze model in the Nether. Blaze rods for brewing and machines, printed at home. | kill:minecraft:blaze*10 | hostilenetworks:blank_data_model | xp=4 from=mobs:fab
+net:wither | Skulls on Paper | Train a Wither Skeleton model in a Nether fortress. The Loot Fabricator can print their skulls, and three skulls build the Wither. | kill:minecraft:wither_skeleton*10 | hostilenetworks:blank_data_model | xp=5 from=mobs:fab
+-~ Help from other mods
+net:slate | Slate Matrices | Blood Magic meets Hostile Neural Networks: a Blank Slate in the matrix recipe gives three times as many. Press R on the Prediction Matrix and look for the slate. | hostilenetworks:prediction_matrix*48 | bloodmagic:blankslate*2 | xp=3 from=mobs:matrix
+net:circuit | Circuit Models | A GregTech Assembler at MV makes four Model Frameworks at once from a clock, Mekanism Basic Control Circuits and amethyst. Good when you want a model of every mob. | hostilenetworks:blank_data_model*4 | mekanism:basic_control_circuit*2 | xp=3 from=mobs:model
+net:taste | A First Taste | No chamber yet? A GregTech Assembler at LV makes Generalized Predictions from matrices, lapis and a mob drop like rotten flesh. Press R on a Generalized Prediction. | hostilenetworks:overworld_prediction*8 | minecraft:lapis_lazuli*8 | xp=3 from=mobs:matrix
+net:bottles | Bottled Lessons | In a GregTech Assembler at MV, Overworld Predictions and empty glass bottles become Bottles o' Enchanting. Throw one and pick up the XP. Learning from fights that never happened. | minecraft:experience_bottle*24 | minecraft:glass_bottle*16 | xp=4 from=mobs:sim
+net:sacrifice | Blood From Data | Sanguine Networks joins Hostile Neural Networks and Blood Magic: a data model in the Virtual Sacrificer fills a nearby Blood Altar, with no knife and no mob. Its recipe needs an EvilCraft Dark Power Gem. | sanguine_networks:virtual_sacrificer | bloodmagic:blankslate*4 | xp=10 from=mobs:sim
+net:tiers | Better Models | Hover over a model: it shows its tier and how much data the next one needs. Basic, Advanced, Superior, Self Aware. Each tier misses less, so leave the chambers running. | check | hostilenetworks:prediction_matrix*8 | icon=hostilenetworks:data_model xp=2 from=mobs:sim
+kubejs:exit_interview | Exit Interview | A keepsake: the form a zombie fills in when it leaves your farm. Paper, flesh, ink, a bone, a feather and a Model Framework. Press R on it. Reason for leaving: sunlight. | kubejs:exit_interview | minecraft:ink_sac*2 | xp=3 shape=hexagon size=1.35 from=mobs:model
 -~ Hotter and darker
-mobs:nether | Hotter Predictions | 4 Overworld Predictions around netherrack make a Nether Prediction. | hostilenetworks:nether_prediction*4 | minecraft:end_stone*4 | xp=5
-mobs:ender | Ender Matter | 4 Nether Predictions around End Stone make an Ender Prediction. Craft it into End materials. | hostilenetworks:end_prediction*4 | minecraft:shulker_shell*2 | xp=10 shape=octagon size=1.5
--~ Industrial animals
-utility:mobfarm | Copy And Crush | The Mob Duplicator copies a mob held in the Imprisonment Tool, and the Crusher turns it into drops and essence. | industrialforegoing:mob_imprisonment_tool ; industrialforegoing:mob_duplicator ; industrialforegoing:mob_crusher | minecraft:ghast_tear*2 | xp=7
-utility:souls | Soul Searching | Build the Soul Laser with sculk parts from the Deep Dark. Walk softly there, because the Warden has excellent hearing. | biome:minecraft:deep_dark ; industrialforegoingsouls:soul_laser_base ; industrialforegoingsouls:soul_network_pipe*4 | industrialforegoingsouls:soul_surge | xp=12 optional
+mobs:farm | Hands-On Research | Kill 100 zombies yourself, with the zombie model in the learner. That is plenty of data. Masher kills do not count for this quest, so grab a sword. | kill:minecraft:zombie*100 | mob_grinding_utils:saw_upgrade_looting*3 | xp=8 optional from=mobs:train
+mobs:nether | Hotter Predictions | Models of Nether mobs, like the Blaze, give Nether Predictions on the side. Press R on one for other ways to make it, and U to see the Nether things it turns into. | hostilenetworks:nether_prediction*4 | minecraft:end_stone*4 | xp=5 from=net:prediction
+mobs:ender | Ender Matter | Models of End mobs, like the Enderman, give Ender Predictions. Press R on one for other ways to make it. Press U: they turn into End things without the trip to the End. | hostilenetworks:end_prediction*4 | minecraft:shulker_shell*2 | xp=10 from=mobs:nether
+
+== Glass Spawners | minecraft:spawner | Real cages, copied mobs and boxed ghosts | shape=ring scene=glassspawn
+@start:enchanter
+@blood:spirit_furnace
+@utility:advframe
+-- Move a spawner
+glass:find | Find a Cage | A Monster Spawner is a black cage with a tiny spinning mob inside. Look in small mossy rooms underground, in mineshafts and in Nether fortresses. Torches on and around it stop it while you work. | check | minecraft:torch*16 | icon=minecraft:spawner xp=2
+glass:silk | Silk Hands | A pickaxe with Silk Touch picks blocks up whole. Get it at the enchanting table, or put a Silk Touch book on your pickaxe at an anvil. | check | minecraft:lapis_lazuli*8 | icon=minecraft:enchanted_book
+glass:spawner | Take It Home | Mine the spawner with Silk Touch. With Apotheosis it drops as an item, with its mob still inside. Clear the room first, the other mobs are not done with you. | minecraft:spawner | minecraft:torch*16 | xp=5
+glass:near | Stay Close | Place it in a dark room like the Dark Room. A spawner only works while a player is within 16 blocks. Waiting far away is the mistake everybody makes here: stay close. | check | minecraft:cooked_beef*8 | icon=minecraft:clock xp=2
+glass:modify | Feed the Cage | Apotheosis lets you right-click a spawner with items to change it: faster, more mobs, no player needed, and more. Press U on the Monster Spawner to see each item. | check | minecraft:redstone*8 | icon=minecraft:spawner xp=3
+glass:capture | Catch an Egg | Apotheosis adds the Capturing enchantment for weapons. Mobs you kill with it sometimes drop their spawn egg. Look for it at the enchanting table. | check | minecraft:book*2 | icon=minecraft:zombie_spawn_egg xp=2
+glass:egg | Change the Mob | Right-click the spawner with a spawn egg, and it spawns that mob from now on. Pick the mob whose drops you want most. | check | minecraft:bone*16 | icon=minecraft:skeleton_spawn_egg xp=2
+glass:room | Mash Under It | Mob Grinding Utils meets the Apotheosis spawner. Build the Dark Room machines around it: upgraded fans to push the mobs together, the Masher there, and the Absorption Hopper under the floor. | check | mob_grinding_utils:absorption_upgrade | icon=mob_grinding_utils:saw xp=3
+glass:boss | Call a Boss | Ars Nouveau meets Apotheosis: a Totem of Undying, rotten flesh and bones in the Enchanting Apparatus make a Boss Summoner. Use it in a wide, open place, dressed for a fight. | apotheosis:boss_summoner | minecraft:golden_apple*2 | xp=10 shape=gear size=1.5
+-- Copy and crush
+utility:mobfarm | Copy And Crush | Industrial Foregoing: right-click a mob with the Imprisonment Tool. Put the tool in the Mob Duplicator, which makes copies of that mob with Essence. The Mob Crusher next to the copies kills them. They need Plastic: see Upsilon. | industrialforegoing:mob_imprisonment_tool ; industrialforegoing:mob_duplicator ; industrialforegoing:mob_crusher | minecraft:ghast_tear*2 | xp=7 shape=gear size=1.5 from=glass:spawner
+glass:essence | Essence Loop | The Mob Crusher turns kills into Essence, the liquid XP of Industrial Foregoing. Pipe it back into the Duplicator, and the farm pays for itself. | check | minecraft:bucket*2 | icon=industrialforegoing:essence_bucket xp=3 from=utility:mobfarm
+glass:range | Wider Area | Range Addons make the working area of an Industrial Foregoing machine bigger. Click the area button in its screen to see the box it works in. | industrialforegoing:range_addon0 | minecraft:redstone*8 | xp=2 from=glass:essence
+utility:souls | Soul Searching | Find the Deep Dark and build the Soul Laser with its sculk parts. Soul Pipes carry the souls to Industrial Foregoing machines. The laser is in Upsilon. Walk softly, the Warden has excellent hearing. | biome:minecraft:deep_dark ; industrialforegoingsouls:soul_laser_base ; industrialforegoingsouls:soul_network_pipe*4 | industrialforegoingsouls:soul_surge | xp=12 optional from=glass:range
+glass:slaughter | Meat and Slime | The Mob Slaughter Factory turns mobs into Liquid Meat and Pink Slime instead of drops. Pink Slime is what the Advanced Machine Frame of Industrial Foregoing needs. It wants Plastic: see Upsilon. | industrialforegoing:mob_slaughter_factory | minecraft:bucket*2 | xp=4 from=glass:room
+glass:meat | Dinner Is Served | Fill the Meat Feeder with Liquid Meat and keep it in your bag. It feeds you when you get hungry. Do not ask what is in it. | industrialforegoing:meat_feeder | minecraft:bread*4 | shape=heart from=glass:slaughter
+glass:detector | Count the Mobs | The Mob Detector gives a redstone signal that grows with the number of mobs in its area. Use it to stop the Duplicator when the room is full. It wants Plastic: see Upsilon. | industrialforegoing:mob_detector | minecraft:comparator | xp=2 from=glass:room
+-~ Boxed spirits
+glass:box | Box of Ghosts | When a mob dies, an EvilCraft Vengeance Spirit, its angry ghost, may rise. A Box of Eternal Closure near it draws the spirit in. Origins of Darkness, the EvilCraft book, shows how. | evilcraft:box_of_eternal_closure | evilcraft:dark_gem*4 | xp=4 from=glass:capture
+glass:reanimator | Spirit to Egg | The Spirit Reanimator turns a boxed spirit into a spawn egg of that mob, with blood and a plain egg. EvilCraft meets Apotheosis: that egg changes your spawner. | evilcraft:spirit_reanimator | minecraft:egg*8 | xp=5 from=glass:box
+glass:spiked | Spiked Plate | Mobs on an EvilCraft Spiked Plate get hurt, and their blood runs into a tank under the plate. Use it as the floor under a spawner, and you farm blood too. | evilcraft:spiked_plate | evilcraft:dark_tank | xp=3 from=glass:near
+glass:necro | Raise a Helper | The EvilCraft Necromancer Staff calls zombies out of the ground to fight for you. Aim it at monsters, not at your family. | evilcraft:necromancer_staff | minecraft:rotten_flesh*8 | shape=heart from=glass:find
+-~ Other cages
+glass:soulium | Soulium Spawner | Mystical Agriculture has its own spawner. Fill the Soulium Spawner with mob essence, like Zombie Essence, and it spawns that mob. No dungeon needed. | mysticalagriculture:soulium_spawner | mysticalagriculture:inferium_essence*16 | xp=5 from=glass:spawner
+glass:barterer | Piglin in a Box | Easy Piglins: sneak and right-click a piglin to pick it up, then put it in the Barterer. Give it gold and it trades by itself. A GregTech Assembler at LV makes it with half the gold. | easy_piglins:barterer | minecraft:gold_ingot*8 | xp=4 from=glass:egg
+glass:blaze | Blaze Cage | Nether fortresses have blaze spawners. Build your farm around one there, or carry it home. Blaze rods are worth the trouble: brewing, power and more. | minecraft:blaze_rod*16 | minecraft:magma_cream*4 | xp=4 from=glass:find
+glass:totem | A Spare Life | Evokers in mansions and raids drop the Totem of Undying. One goes into the Boss Summoner, and one belongs in your other hand during the fight. | minecraft:totem_of_undying | minecraft:golden_apple | xp=5 from=glass:boss
+
+== Drops for Everyone | minecraft:rotten_flesh | Every drop is wanted somewhere. Press U to see where | shape=stage scene=drops
+@bosses:skulls
+@resources:mobseed
+-- Sort the pile
+drops:look | Ask the Book | Point at any drop and press U. EMI lists every recipe that uses it, from every mod. Almost nothing from your farm is junk. | check | minecraft:chest*2 | icon=minecraft:knowledge_book
+drops:flesh | Rotten Flesh | Zombies drop it. A GregTech Assembler makes Generalized Predictions with it, and it goes into the Boss Summoner. Do not eat it unless you must. | minecraft:rotten_flesh*16 | minecraft:bread*4
+drops:bone | Bones | Skeletons drop them. Bone meal makes crops grow, and Bone Blocks go into the Beheading upgrade. | minecraft:bone*16 | minecraft:bone_meal*16
+drops:string | String | Spiders drop it. Bows, fishing rods, wool and many machine recipes want it. | minecraft:string*16 | minecraft:lead*2
+drops:eye | Spider Eyes | Spiders drop these too. They go into potions, and into the Arthropod upgrade for the Masher. | minecraft:spider_eye*8 | minecraft:sugar*4
+drops:gunpowder | Gunpowder | Creepers drop it, if they die before they explode. TNT, fireworks for flying, and a long list of recipes. | minecraft:gunpowder*16 | minecraft:paper*8
+drops:pearl | Ender Pearls | Endermen drop them. Throw one to teleport, or make Eyes of Ender. An Ender Inhibitor keeps Endermen in the farm. | minecraft:ender_pearl*8 | minecraft:blaze_powder*4 | xp=2
+drops:blaze | Blaze Rods | Blazes drop them in the Nether. Brewing, blaze powder, and fuel for many machines. | minecraft:blaze_rod*8 | minecraft:cobblestone*16 | xp=2
+drops:heads | Mob Heads | With Beheading upgrades in the Masher, mobs sometimes drop their heads. Wear one, hang one on the wall, or put one on a note block: it plays that mob's sound. | minecraft:skeleton_skull | minecraft:note_block | xp=2
+drops:goal | Something for Everyone | Bring a good pile of each from the farm. Then put each kind in its own labelled chest, so you find it when a recipe asks. | minecraft:rotten_flesh*32 ; minecraft:bone*32 ; minecraft:string*16 ; minecraft:gunpowder*8 | minecraft:chest*4 ; minecraft:oak_sign*4 | xp=5 shape=gear size=1.5
+-~ Where it goes
+drops:zombiehead | Just the Head | AE2 meets Hostile Neural Networks: drop rotten flesh and a Prediction Matrix on the floor together and set off TNT beside them. A Zombie Head comes out. Stand back. You probably did not need the rest. | minecraft:zombie_head | minecraft:rotten_flesh*8 | xp=2 from=drops:flesh
+drops:mystic | Flesh Seeds | Mystical Agriculture grows mob drops as crops. Zombie Seeds grow Zombie Essence, and that crafts into rotten flesh. Press R on the seeds for the recipe. | mysticalagriculture:zombie_seeds | mysticalagriculture:inferium_essence*16 | xp=3 from=drops:flesh
+drops:boneblock | Bone Blocks | Nine bones make a Bone Block. In a GregTech Assembler at LV, steel plates, a Bone Block and an EvilCraft Dark Gem make two Beheading upgrades. | minecraft:bone_block*4 | gtceu:steel_plate*2 | xp=2 from=drops:bone
+drops:arthropod | Spider Smasher | The Arthropod upgrade makes the Masher hit spiders much harder. GregTech Assembler at LV: steel plates, a spider eye and an EvilCraft Dark Gem. | mob_grinding_utils:saw_upgrade_arthropod | minecraft:spider_eye*4 | xp=3 from=drops:eye
+drops:wool | Wool Without Sheep | Four string in a square make a block of white wool. Beds and carpets, no shears needed. | minecraft:white_wool*8 | minecraft:lime_dye*4 | from=drops:string
+drops:tnt | Blood TNT | Blood Magic's Alchemy Table makes two TNT from gunpowder, redstone and cutting fluid. For mining, not for the house. | minecraft:tnt*2 | minecraft:gunpowder*4 | xp=3 from=drops:gunpowder
+drops:endereye | Eyes of Ender | An ender pearl and blaze powder make an Eye of Ender. Throw it up and follow where it flies: it leads to the End portal. | minecraft:ender_eye*4 | minecraft:ender_pearl*2 | xp=3 from=drops:pearl
+drops:fire | Fire Teeth | The Fire upgrade sets mobs on fire, so meat drops cooked. GregTech Assembler at LV: steel plates, blaze powder and an EvilCraft Dark Gem. | mob_grinding_utils:saw_upgrade_fire | minecraft:blaze_powder*4 | xp=3 from=drops:blaze
+drops:brewing | Brewing Stand | One blaze rod on three cobblestone makes a Brewing Stand. Blaze powder is its fuel. Potions start here. | minecraft:brewing_stand | minecraft:glass_bottle*6 | xp=2 from=drops:blaze
+drops:witherskull | Three Black Skulls | Wither Skeletons drop these, more often with the Beheading upgrade. Three of them on soul sand build the Wither. | minecraft:wither_skeleton_skull*3 | minecraft:soul_sand*4 | xp=10 from=drops:heads
+drops:snowgolem | Two Snowmen | Blood Magic's Alchemy Table turns a Pressed Pumpkin (from the Matter Press) and four snow blocks into two Snow Golem eggs. Press R on the egg. They throw snowballs at monsters, very bravely. | minecraft:snow_golem_spawn_egg*2 | minecraft:snowball*16 | shape=heart from=drops:heads
+-- Keep the XP
+drops:pearls | XP Pearls | Mini Utilities Experience Pearls hold XP. A GregTech Assembler at MV makes four from an egg, Bottles o' Enchanting and an emerald. Use one to get the XP back. | miniutilities:experience_pearl*4 | minecraft:emerald*2 | xp=4 from=drops:goal
+drops:bigpearl | Pearls in Pearls | One compressed pearl holds nine pearls, the next 81, the next 729. GregTech Assemblers at HV, EV and IV make them with Field Generators and Mystical Agriculture essence. | miniutilities:experience_pearl_1x | minecraft:lapis_block*4 | xp=20 optional from=drops:pearls
+drops:suffering | Well of Suffering | Blood Magic's Well of Suffering ritual hurts the mobs near your Blood Altar and fills the altar with their blood. Build it next to a spawner room. | check | bloodmagic:ritualstone*4 | icon=bloodmagic:altar xp=5 from=drops:goal
+
+== The Quiet Factory | ae2:storage_bus | Everything on the network, running while you sleep | shape=stage scene=quiet
+@storage:controller
+@power:fluxpoint
+@storage:provider
+-- Wire it up
+quiet:chunk | Keep It Loaded | Craft a Basic Chunk Loader, then put it in the grid: it splits into nine Single ones. Each keeps its chunk running when nobody is near. Machines keep going. Natural monsters do not: they only appear near a player. | chunkloaders:single_chunk_loader | minecraft:ender_pearl*2 | xp=3
+quiet:cable | Run a Cable | Lay cable from your AE2 network to the farm. Fluix Glass Cable is fine. Every bus on this page sits on that cable. | ae2:fluix_glass_cable*16 | ae2:quartz_fiber*4 | xp=2
+quiet:storagebus | Loot on the Network | Put a Storage Bus on the cable, facing the chest under the Absorption Hopper. AE2 meets Mob Grinding Utils: the loot now shows up in your terminal. | ae2:storage_bus | ae2:fluix_glass_cable*8 | xp=3
+quiet:import | Empty the Printer | Put an Import Bus on the Loot Fabricator. It pulls the printed drops into the network, so Hostile Neural Networks fills your AE2 drives. | ae2:import_bus | minecraft:redstone*8 | xp=3
+quiet:fluidcell | A Cell for Liquids | A Fluid Storage Cell in your ME Drive holds liquids: XP, Essence, blood. The terminal shows them next to your items. | ae2:fluid_storage_cell_1k | minecraft:bucket*2 | xp=3
+quiet:xptank | Tanks Too | Put a second Storage Bus on the Singularity Tank. Its liquid XP is now on the network as well, ready for any machine that wants it. | check | ae2:fluix_glass_cable*8 | icon=mob_grinding_utils:tank xp=2
+quiet:feed | Matrix Delivery | Put an Export Bus on the Simulation Chamber and set it to Prediction Matrix. It keeps the chamber fed from the network. No more running back with a stack. | ae2:export_bus | hostilenetworks:prediction_matrix*16 | xp=4
+quiet:emitter | Enough Is Enough | A Level Emitter watches one item. Type a number and set it to give redstone while you have less than that. Wire it to the Masher: the farm stops when you have enough. | ae2:level_emitter | minecraft:redstone*8 | xp=4
+quiet:screen | All Quiet | Open the terminal at home. Drops, Predictions, XP and Essence all show up, and nobody had to stand in the dark. That is the whole factory. | check | minecraft:cake | icon=ae2:terminal xp=10 shape=gear size=1.5
+-* Other ways to move it
+quiet:pipes | Or Just Pipes | No AE2 yet? Pipez Item Pipes carry drops from the hopper to a chest far away. The pipe end at the hopper must pull: set it with the Pipez Wrench. | pipez:item_pipe*16 | pipez:wrench | xp=2 from=quiet:cable
+quiet:collector | Floor Sweeper | The Item Collector picks up items lying in a box around it. Use one where drops land out of the hopper's reach, and empty it with a bus or a pipe. | itemcollectors:basic_collector | minecraft:hopper | xp=2 from=quiet:storagebus
+quiet:autotrader | Auto Trader | Easy Villagers: a GregTech Assembler at MV makes the Auto Trader from a Trader, an emerald block and a hopper. It trades by itself. Put an Import Bus on it. | easy_villagers:auto_trader | minecraft:emerald*8 | xp=5 from=quiet:import
+-~ Tanks and feeders
+quiet:blackhole | Essence Barrel | An Industrial Foregoing Black Hole Tank holds a huge amount of one liquid. Fill one with Essence from the Mob Crusher. Its machine frame is taught in Upsilon. | industrialforegoing:common_black_hole_tank | minecraft:bucket*2 | xp=4 from=quiet:fluidcell
+quiet:applicator | Essence at Work | The Enchantment Applicator puts enchanted books on tools and pays with Essence instead of your levels. Pipe Essence in from the Black Hole Tank. It wants Plastic: see Upsilon. | industrialforegoing:enchantment_applicator | minecraft:book*4 | xp=4 from=quiet:blackhole
+quiet:fluidpipe | Liquid Lines | Pipez Fluid Pipes move liquid XP from the hopper into tanks, and Essence from the Crusher back to the Duplicator. | pipez:fluid_pipe*8 | minecraft:bucket | xp=2 from=quiet:fluidcell
+quiet:pylon | Experience Pylon | The Cyclic Experience Pylon gathers XP orbs near it and stores them. Open it to take levels out or put them in. It fits well next to the XP Tap. | cyclic:experience_pylon | minecraft:experience_bottle*8 | xp=4 from=quiet:xptank
+quiet:solidauto | Jelly Line | Pipe liquid XP into the XP Solidifier. Then an Export Bus puts the jelly babies into the Entity Spawner. The spawner now feeds itself. | check | mob_grinding_utils:solid_xp_baby*8 | icon=mob_grinding_utils:solid_xp_baby xp=5 from=quiet:feed
+quiet:matrices | Matrices on Order | Put a Prediction Matrix pattern in a Pattern Provider next to a Molecular Assembler. Then you can order matrices in the terminal, and AE2 crafts them. | ae2:pattern_provider | hostilenetworks:prediction_matrix*8 | xp=4 from=quiet:feed
+-~ Odds and ends
+quiet:flux | Power Without Wires | A Flux Point from Flux Networks powers the chambers and machines at the farm. No long cable from the generators. | fluxnetworks:flux_point | minecraft:redstone*8 | xp=3 from=quiet:chunk
+quiet:afk | Someone Must Be Near | Dark rooms and real spawners need a player nearby. Simulation Chambers and the Duplicator do not. So build the dark farm close to where you spend your time. | check | minecraft:cooked_beef*8 | icon=minecraft:red_bed xp=2 from=quiet:chunk
+quiet:loader | A Bigger Loader | The Basic Chunk Loader keeps a wider square of chunks around it loaded. Good when the factory grows past one chunk. | chunkloaders:basic_chunk_loader | minecraft:ender_pearl*2 | xp=3 from=quiet:chunk
+quiet:trash | Too Much Flesh | Put a Storage Bus on an Item Trash Can and set its filter to the junk you never use, like rotten flesh. Give that bus the lowest priority. | trashcans:item_trash_can | minecraft:lava_bucket | xp=2 from=quiet:emitter
+quiet:wireless | Pocket Terminal | Put a Wireless Access Point on the network and carry a Wireless Terminal. Check the farm loot from anywhere in range. | ae2:wireless_access_point | ae2:fluix_glass_cable*8 | xp=4 from=quiet:screen
+quiet:monitor | Show the Count | A Storage Monitor shows how many of one thing you have. Put one by the door, set to liquid XP or Prediction Matrices. | ae2:storage_monitor | minecraft:glow_ink_sac*2 | xp=2 from=quiet:fluidcell

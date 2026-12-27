@@ -1,0 +1,1484 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "psi_4"
+	group: "6C47D32CF15B6366"
+	icon: {
+		Count: 1b
+		id: "mekanism:digital_miner"
+	}
+	id: "4F0A84E2546F0593"
+	images: [
+		{
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/psi_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "0422CA4B0A6D4953"
+			linked_quest: "30FEF87726268F7C"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "71963B653E132BE8"
+			linked_quest: "57482C7526034F12"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "596B9E1F3A32C10A"
+			linked_quest: "30E49E6098D4578E"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "50992653726FD6AC"
+			title: "The Hub"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"Pick a long empty floor next to your ME network. Place an ME Interface at one end. Everything that comes off the line goes back into the network through it."
+			]
+			rewards: [
+				{
+					id: "385FDFD5DE433936"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "066FA348B9F96B1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_smart_cable"
+					}
+					count: 16
+				}
+				{
+					id: "1D004E54527AFBB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4B9858F537C578A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:interface"
+					}
+				}
+			]
+		}
+		{
+			id: "4043C504F8CD8A1F"
+			title: "Item Tubes"
+			x: 4.38d
+			y: 11.3d
+			description: [
+				"Mekanism's Logistical Transporters carry items. Lay a line of them above where the machines will stand, and end it on the ME Interface. Mekanism meets AE2: what the tube carries lands in the network."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"50992653726FD6AC"
+			]
+			rewards: [
+				{
+					id: "6EA40B7ED1AF86B7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "598C9028497FC828"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 8
+				}
+				{
+					id: "2C2BFAEA4B304A13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6947118E8E0525EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "28A22B5DE2ADB505"
+			title: "Power Line"
+			x: 6.16d
+			y: 9.15d
+			description: [
+				"Place an Energy Cube near the line and run Universal Cable from it along the floor. Fill the cube from your generators. This is FE, the power most mods use."
+				""
+				"{\"text\": \"Helper page: Mekanism: The Colored Sides\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/sides.md\"}}"
+			]
+			dependencies: [
+				"4043C504F8CD8A1F"
+			]
+			rewards: [
+				{
+					id: "782013A577660A91"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6FC3599D7CFE99FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 8
+				}
+				{
+					id: "6CABFEDA581D559C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "49025AB43FA2B835"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_energy_cube"
+					}
+				}
+				{
+					id: "13228ED45577E72B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "2E6A91E470EB2922"
+			title: "FE to EU"
+			x: 7.94d
+			y: 11.3d
+			description: [
+				"GregTech machines only take EU, their own power. The Energy Converter changes FE into EU: hit it with a soft mallet to switch it. Feed it from the cable. LV machines want LV: anything higher and they explode."
+				""
+				"{\"text\": \"Helper page: FE to EU\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper greg/converter.md\"}}"
+			]
+			dependencies: [
+				"28A22B5DE2ADB505"
+			]
+			rewards: [
+				{
+					id: "66C8ABAFA899B112"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4F39EE5F618C2691"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tin_single_cable"
+					}
+					count: 8
+				}
+				{
+					id: "3B63095C24DD55C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6521CC6CBCCE9173"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "78DA6192485D1713"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_1a_energy_converter"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "18A6E5CF4B96982C"
+			title: "Crush It"
+			x: 9.72d
+			y: 9.15d
+			description: [
+				"A GregTech Macerator turns raw ore into crushed ore. Run an ME cable under the line, and put an AE2 Export Bus on it right under the macerator, set to raw iron. It pushes ore up into the machine."
+				""
+				"{\"text\": \"Helper page: The Job: The Big Line\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ore-line.md\"}}"
+			]
+			dependencies: [
+				"2E6A91E470EB2922"
+			]
+			rewards: [
+				{
+					id: "7C0F7F2E8B0E5CB9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0F3589898738CE30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
+					}
+					count: 2
+				}
+				{
+					id: "12B9A51F378E1F0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "26E417405CD0229A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_macerator"
+					}
+				}
+				{
+					id: "76DA6790F50068E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "29999FD77454E687"
+			title: "Wash It"
+			x: 11.5d
+			y: 11.3d
+			description: [
+				"The Ore Washer cleans crushed ore. It needs water piped in. Press R on purified ore: if the recipe shows a programmed circuit, put one in the circuit slot with that number. An export bus under it, set to crushed ore, feeds it."
+				""
+				"{\"text\": \"Helper page: The Job: The Big Line\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ore-line.md\"}}"
+			]
+			dependencies: [
+				"18A6E5CF4B96982C"
+			]
+			rewards: [
+				{
+					id: "3D6A55A565EEFA75"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2720EEDD67A21E32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
+					}
+					count: 2
+				}
+				{
+					id: "33C8398F4C092B15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "416D5049DB1BF1AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_ore_washer"
+					}
+				}
+				{
+					id: "1E52C1900BA6A8AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:programmed_circuit"
+					}
+				}
+			]
+		}
+		{
+			id: "09373BDA4B33ED79"
+			title: "Crush It Again"
+			x: 13.28d
+			y: 9.15d
+			description: [
+				"A second Macerator, with its own export bus under it, set to purified ore. It grinds the washed ore into purified dust. One machine per step keeps the line simple."
+				""
+				"{\"text\": \"Helper page: The Job: The Big Line\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ore-line.md\"}}"
+			]
+			dependencies: [
+				"29999FD77454E687"
+			]
+			rewards: [
+				{
+					id: "5CBEFB14BAD30F60"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "179B616BE38DE7B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:purified_iron_ore"
+					}
+					count: 8
+				}
+				{
+					id: "1D6855922F0EBEC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "523C41FE5B8B7B10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_macerator"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "510A8E7D91841637"
+			title: "Spin It"
+			x: 15.06d
+			y: 11.3d
+			description: [
+				"A GregTech Centrifuge, with an export bus under it set to that dust, turns it into iron dust and now and then splits off a dust of another metal, like tin. You keep the main dust and the extras."
+				""
+				"{\"text\": \"Helper page: The Job: The Big Line\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ore-line.md\"}}"
+			]
+			dependencies: [
+				"09373BDA4B33ED79"
+			]
+			rewards: [
+				{
+					id: "63303310475F0A1B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0460B98BD95E0729"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_dust"
+					}
+					count: 8
+				}
+				{
+					id: "54A9FCBACF925FFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3027E85E887CE08A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_centrifuge"
+					}
+				}
+			]
+		}
+		{
+			id: "08C891A0DBF1393E"
+			title: "Melt It"
+			x: 16.84d
+			y: 9.15d
+			description: [
+				"Mekanism's Smelting Factory is a furnace that works on several items at once. Put it last, with an export bus under it set to iron dust. In its side settings, make the bottom an input and the top an output."
+			]
+			dependencies: [
+				"510A8E7D91841637"
+			]
+			rewards: [
+				{
+					id: "714002458F857100"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5DA1130FFA88DC7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+				}
+				{
+					id: "1FE61920F7AD379D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "47FB3FBD4224F347"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "12F7F83D73B0ADCF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_smelting_factory"
+					}
+				}
+			]
+		}
+		{
+			id: "1F6FBC105BC551F7"
+			title: "Pull From the Top"
+			x: 18.62d
+			y: 11.3d
+			description: [
+				"Connect the tube to the top of every machine. Right-click each of those tube pieces with the Configurator until it says pull. The tube takes the results out and carries them to the interface."
+				""
+				"{\"text\": \"Helper page: Mekanism: The Colored Sides\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/sides.md\"}}"
+			]
+			dependencies: [
+				"08C891A0DBF1393E"
+			]
+			rewards: [
+				{
+					id: "071F0A6815A70FCC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4DD34FA268D21B5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 8
+				}
+				{
+					id: "1BDEE81A4F893233"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4D84CB9502FA3E58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:configurator"
+					}
+				}
+			]
+		}
+		{
+			id: "7582052AD789E7CD"
+			title: "The Line Runs"
+			x: 20.4d
+			y: 9.15d
+			description: [
+				"Put raw iron into the network. The buses push it from machine to machine, the tube brings each result home, and iron ingots plus some extras show up in your terminal. Then go to bed."
+			]
+			dependencies: [
+				"1F6FBC105BC551F7"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:iron_ingot"
+			}
+			rewards: [
+				{
+					id: "340A3C7579D63A9E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "1B2589FA3C1E4EEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_dust"
+					}
+					count: 16
+				}
+				{
+					id: "76F7AF1C28A5364D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2DD87B9BB89FBB04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5147E0A5A92CEAA2"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0B5DBC28D34C3AB0"
+			title: "Miner Into the Tube"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"The Digital Miner digs your chosen ores from a large area. Turn on auto-eject in its screen. Look at the miner: one small port is for items. Start a tube on that port and lead it to the line."
+			]
+			dependencies: [
+				"4043C504F8CD8A1F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:digital_miner"
+			}
+			rewards: [
+				{
+					id: "4E01863662EDFD9C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "78DD9B3050FF815F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+				}
+				{
+					id: "269DDD19CD34F1C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5614457142917222"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5991DAA6A666A6F5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6B077F4CB69CAF26"
+			title: "Backpack Drop-Off"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Back from a mining trip? Crouch and right-click the ground to place your backpack next to the tube. Set that tube piece to pull: it empties the bag into the network. It takes the sandwich too."
+				""
+				"{\"text\": \"Helper page: Backpacks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/backpacks.md\"}}"
+			]
+			dependencies: [
+				"0B5DBC28D34C3AB0"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "sophisticatedbackpacks:backpack"
+			}
+			rewards: [
+				{
+					id: "7B1389A2E1C99A60"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1E484AAA1578B314"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+				}
+				{
+					id: "16EC220C3914F5C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7B6E9F2A20732D12"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "72C8995AE271371C"
+			title: "Blast Furnace"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"The Electric Blast Furnace is a multiblock of heatproof casings and two rings of coils. Press U on the controller: EMI shows the shape. Cupronickel coils are hot enough for steel."
+				""
+				"{\"text\": \"Helper page: Electric Blast Furnace\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper greg/ebf.md\"}}"
+			]
+			dependencies: [
+				"7582052AD789E7CD"
+			]
+			rewards: [
+				{
+					id: "71CD4D9C655382FB"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1CB4055A5EDA3B0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:heatproof_machine_casing"
+					}
+					count: 4
+				}
+				{
+					id: "31EB572E447F516F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6AFE234D1AA6C3A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20C3FB45935A0CA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:electric_blast_furnace"
+					}
+				}
+				{
+					id: "282BF723689D47BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:cupronickel_coil_block"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "02261FD9D584DB51"
+			title: "Buses and Hatches"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Swap casings in the bottom layer for an input bus, an output bus, an input hatch for fluids and an energy hatch. The EMI preview shows which spots may hold them. Steel wants an MV energy hatch, with an MV converter."
+			]
+			dependencies: [
+				"72C8995AE271371C"
+			]
+			rewards: [
+				{
+					id: "769B7782CBAD4E48"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "76C4F190AFF6A8EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_energy_input_hatch"
+					}
+				}
+				{
+					id: "2A977F27D7B99993"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "69246098F69700BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7A8D8FEBD0637445"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_input_bus"
+					}
+				}
+				{
+					id: "75753855E52D7573"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_output_bus"
+					}
+				}
+				{
+					id: "5A114C34124A9C43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_input_hatch"
+					}
+				}
+			]
+		}
+		{
+			id: "225F3A5427572207"
+			title: "Fix It First"
+			x: 17.357d
+			y: 15.8d
+			description: [
+				"A new maintenance hatch starts broken, and the furnace will not start until you repair them: click it with the tools it asks for, or use duct tape. The muffler goes on top and needs open air in front."
+				""
+				"{\"text\": \"Helper page: Electric Blast Furnace\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper greg/ebf.md\"}}"
+			]
+			dependencies: [
+				"02261FD9D584DB51"
+			]
+			rewards: [
+				{
+					id: "57FFC03846695768"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2ADFC7414C6198CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:duct_tape"
+					}
+					count: 2
+				}
+				{
+					id: "1588E83FB2F3C57F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "21DA7DC904BB1AE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "598A616F4D1F7FCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:maintenance_hatch"
+					}
+				}
+				{
+					id: "3DBA3BEF42C16E8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_muffler_hatch"
+					}
+				}
+			]
+		}
+		{
+			id: "5C8CE3178040B9B1"
+			title: "A Tank of Oxygen"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"In the blast furnace, steel is an iron ingot and oxygen: press R on steel to check. Keep a tank of oxygen piped into the input hatch. Press U on oxygen in EMI to see who makes it."
+			]
+			dependencies: [
+				"225F3A5427572207"
+			]
+			rewards: [
+				{
+					id: "6E7A249D7F21301C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "57B59C7D74453BBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_dust"
+					}
+					count: 16
+				}
+				{
+					id: "21D68E07050A7FCC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0B1CAAF21435B634"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0C8CF820CABA5C8D"
+					type: "fluid"
+					fluid: "gtceu:oxygen"
+					amount: 1000L
+				}
+			]
+		}
+		{
+			id: "013C30ED55E84E09"
+			title: "Pattern Provider"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Put an AE2 Pattern Provider against the input bus. Encode a processing pattern: iron ingot in, steel ingot out. Put a tube on the output bus, set it to pull, and lead it to the interface."
+				""
+				"{\"text\": \"Helper page: Level 4: Make It When Asked\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-order.md\"}}"
+			]
+			dependencies: [
+				"5C8CE3178040B9B1"
+			]
+			rewards: [
+				{
+					id: "77823CA2C7A7F6A9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "57B97649CFE6E8BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 4
+				}
+				{
+					id: "494B3083E90094EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "10810EFA5B17BC57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "72E7870E581D647D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_provider"
+					}
+				}
+				{
+					id: "03253294FBCA63A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+				}
+			]
+		}
+		{
+			id: "348D1FA333AF3048"
+			title: "Steel on Demand"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"Ask the terminal for steel. The network sends iron ingots, the furnace bakes them with oxygen, the tube brings the steel home. You need a crafting CPU for orders. The iron comes from your own line."
+			]
+			dependencies: [
+				"013C30ED55E84E09"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "gtceu:steel_ingot"
+			}
+			rewards: [
+				{
+					id: "3E4EE2EAE10F7F29"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "7E976EA9EBB7FFC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_block"
+					}
+					count: 2
+				}
+				{
+					id: "54A110FE8FF3F8D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "71FB66E25DBEB96D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2C4861E25809FADB"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6F68731AA39FA9BC"
+			title: "Water for the Washer"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"Mekanism meets GregTech: an Electric Pump on top of a big pool of water, and Mechanical Pipe from the pump to the Ore Washer."
+			]
+			dependencies: [
+				"29999FD77454E687"
+			]
+			rewards: [
+				{
+					id: "1DB2B9783A5EFCFE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "15AEEB4B51B6F908"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_mechanical_pipe"
+					}
+					count: 8
+				}
+				{
+					id: "6E63DDDF2E67FD44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0C62BD445AB8029F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:electric_pump"
+					}
+				}
+				{
+					id: "692A09DC2374F04B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_mechanical_pipe"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "4296CBB4F2F40D8C"
+			title: "Faster Buses"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"An Acceleration Card in an export bus makes it move more at once. Put the first one in the bus under the first macerator: that is where the line waits."
+			]
+			dependencies: [
+				"18A6E5CF4B96982C"
+			]
+			rewards: [
+				{
+					id: "4ABD2D49DA653C76"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "13C7568714AE613D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:speed_card"
+					}
+				}
+				{
+					id: "70F9B91A04ABE20C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "421FAF96539EBF14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:speed_card"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "66B7FD0033E6B1CB"
+			title: "Soft Mallet"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"The soft mallet has one more job: right-click a GregTech machine with it to pause it, and again to start it. Useful while you rebuild the line."
+			]
+			dependencies: [
+				"2E6A91E470EB2922"
+			]
+			rewards: [
+				{
+					id: "50BCE0B19F3FFF31"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1834EDEA245C22E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tin_single_cable"
+					}
+					count: 4
+				}
+				{
+					id: "2C8AF4AB0338A944"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "08A66C09D24D61D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:rubber_mallet"
+					}
+				}
+			]
+		}
+		{
+			id: "18FDB7AC4AA5D8BA"
+			title: "The Extras"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"Crushing, washing and spinning now and then give a whole dust of another metal, like nickel and tin. They land in the network too. Smelt them like the iron, or keep them for GregTech alloys."
+			]
+			dependencies: [
+				"510A8E7D91841637"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "gtceu:tiny_nickel_dust"
+			}
+			rewards: [
+				{
+					id: "0A87FB243A3DB5B1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1EA2582C37AB0E26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_dust"
+					}
+					count: 8
+				}
+				{
+					id: "5EDAF850F7BBD185"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "56618125D69EC71C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "02B55CB2F295278E"
+			title: "A Bigger Factory"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Right-click the Smelting Factory with an Advanced Tier Installer. It becomes an Advanced Smelting Factory in place, with more slots."
+			]
+			dependencies: [
+				"08C891A0DBF1393E"
+			]
+			rewards: [
+				{
+					id: "157E0325C94896AF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "585976A7CC4049F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:upgrade_speed"
+					}
+				}
+				{
+					id: "6B6506B3162AAEAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "41BFECEF4EF985B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A41F1918D92CE3C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:advanced_smelting_factory"
+					}
+				}
+			]
+		}
+		{
+			id: "48E7073316013774"
+			title: "Stop When Full"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"AE2 meets Mekanism: a Level Emitter gives a redstone signal when you hold enough raw ore. Set the miner's redstone mode so that a signal stops it."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
+			]
+			dependencies: [
+				"0B5DBC28D34C3AB0"
+			]
+			rewards: [
+				{
+					id: "425833774BC1322F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "59236FD9E273E5B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_smart_cable"
+					}
+					count: 8
+				}
+				{
+					id: "1DF4776A04352205"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5B2341CB561CA9BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:level_emitter"
+					}
+				}
+			]
+		}
+		{
+			id: "3CF2DC6BDD7E7C4C"
+			title: "Press the Ingots"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"The Matter Press meets AE2: an export bus feeds iron ingots into a Matter Press, and a pulling tube brings Pressed Iron home. It takes every ingot, so turn it on only when you have plenty."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"7582052AD789E7CD"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "sithcompanion:matter_press"
+			}
+			rewards: [
+				{
+					id: "08E69524CCBAB292"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5AB79A459A9BCC2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+					count: 2
+				}
+				{
+					id: "0B19BC11E4B990A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0F6196D49C69E6B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "04A1F8AF8B853044"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "The Big Line"
+}

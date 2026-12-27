@@ -1,0 +1,1334 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "chi_4"
+	group: "481C1D159629642A"
+	icon: {
+		Count: 1b
+		id: "draconicevolution:module_core"
+	}
+	id: "7298E0EE3CF8BADE"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/chi_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "29C15920D5B01216"
+			linked_quest: "00E6632B2BB60B9F"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "437EC71BCAF61DDF"
+			linked_quest: "5E6646DDD27AAF80"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "0249CB63B28BC3EC"
+			title: "Module Core"
+			x: 14.2d
+			y: 4.0d
+			description: [
+				"Every module starts as a Module Core. Press R on it. Make four: they go fast."
+			]
+			rewards: [
+				{
+					id: "6C665C4CAFD11FA0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "44D80AF3ADEBB3F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "66E839A5A6341AB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "650C0E71BA5FF966"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "37ADFFCEB90ECF18"
+			title: "Open the Grid"
+			x: 14.2d
+			y: 7.96d
+			description: [
+				"With a Draconic tool or the chestpiece on you, press Shift and C. If that does nothing, look for \"Tool Modules\" in Options, Controls. The grid is where modules go."
+				""
+				"{\"text\": \"Helper page: Draconic Evolution\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/draconic.md\"}}"
+			]
+			dependencies: [
+				"0249CB63B28BC3EC"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:wyvern_chestpiece"
+			}
+			rewards: [
+				{
+					id: "6745A54594CB916A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "033AF24F0BA6A7CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 4
+				}
+				{
+					id: "41C160033C914857"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3D4620499BC7B7A6"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2D97226D2627CB1B"
+			title: "Energy Module"
+			x: 14.8d
+			y: 9.94d
+			description: [
+				"More battery. Drag it into a free spot in the grid. Bigger tiers of armor have bigger grids, and some modules take more than one cell."
+			]
+			dependencies: [
+				"37ADFFCEB90ECF18"
+			]
+			rewards: [
+				{
+					id: "66D8CB03B20D8DDD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "20D9A662216E60CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+				}
+				{
+					id: "515038AF2B4BF688"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4A1BF57D2317C0D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_draconium_energy"
+					}
+				}
+			]
+		}
+		{
+			id: "7DC728D64AECF8FF"
+			title: "Shield Control"
+			x: 14.8d
+			y: 13.9d
+			description: [
+				"The shield only works with a Shield Control module in the chestpiece. Without it, the capacity modules do nothing. Put this one in first. Its recipe wants a Dragon Heart, so visit the Ender Dragon."
+			]
+			dependencies: [
+				"2D97226D2627CB1B"
+			]
+			rewards: [
+				{
+					id: "477012309491A97E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "411C3E0F4193253D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+				}
+				{
+					id: "42D2DA4BBBF3983C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6427F4350DF0FE7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5BC67E1390924026"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_shield_control"
+					}
+				}
+			]
+		}
+		{
+			id: "76CFD920F3D3EF75"
+			title: "Thicker Shield"
+			x: 19.2d
+			y: 13.9d
+			description: [
+				"Shield Capacity modules raise how much damage the shield soaks. Every hit on the shield costs power, so add energy modules too."
+			]
+			dependencies: [
+				"7DC728D64AECF8FF"
+			]
+			rewards: [
+				{
+					id: "350644F4FD98E568"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "5CB5B7A6CD7133B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_shield_recovery"
+					}
+				}
+				{
+					id: "5CC77DB701E2BD12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "119E3D0FE28D0A27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "734359CE79D82FAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_shield_capacity"
+					}
+				}
+			]
+		}
+		{
+			id: "6F83A96981B19726"
+			title: "Learn to Fly"
+			x: 19.2d
+			y: 9.94d
+			description: [
+				"The Wyvern Flight module turns the chestpiece into an Elytra that never wears out: jump, press jump again in the air and glide. Forward and sprint speed you up. Hovering comes with the Draconic one."
+			]
+			dependencies: [
+				"76CFD920F3D3EF75"
+			]
+			rewards: [
+				{
+					id: "55B9CBD9A7388018"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "27FF59826D470869"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_energy"
+					}
+				}
+				{
+					id: "1F83FAD25C459B58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "11FAB63F3E61E25D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1E7BA7EF1650E999"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_flight"
+					}
+				}
+			]
+		}
+		{
+			id: "1B513A9CF721F3C2"
+			title: "Second Chances"
+			x: 18.6d
+			y: 7.96d
+			description: [
+				"The Undying module saves you from a deadly hit and then has to recharge. It is empty right after it saved you, so do not try your luck twice in a row."
+			]
+			dependencies: [
+				"6F83A96981B19726"
+			]
+			rewards: [
+				{
+					id: "7477D9F45B1D56C8"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "79B44F8CB1A01939"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+				}
+				{
+					id: "7DECBF67D69E4C9B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6D71DEAF8CB8ABF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0FD3F1A8B7975689"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_undying"
+					}
+				}
+			]
+		}
+		{
+			id: "58AE95629F867B9E"
+			title: "A Full Chestpiece"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"Shield control, shield capacity, energy, flight and undying, all in one Wyvern chestpiece. Charge it and go outside."
+				""
+				"{\"text\": \"Helper page: Draconic Evolution\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/draconic.md\"}}"
+			]
+			dependencies: [
+				"1B513A9CF721F3C2"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "draconicevolution:wyvern_chestpiece"
+			}
+			rewards: [
+				{
+					id: "0D8A5B0D206FAFDC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1AF3938B6D3DBEB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+					count: 2
+				}
+				{
+					id: "1A75DECB3110A3AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7C7B68EF6C0EE3D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5FF5A2F30F26D2C6"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5C2E05167591C3AE"
+			title: "Damage Module"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"More damage for a sword or staff. Bows take their own projectile modules. Swords also take an AOE module to hit everything around you."
+			]
+			dependencies: [
+				"2D97226D2627CB1B"
+			]
+			rewards: [
+				{
+					id: "67EB261B1EDC4F0A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "03CF6F723595C378"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+				}
+				{
+					id: "76E464AB45497559"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "58BEDF1244ECF052"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_draconium_damage"
+					}
+				}
+			]
+		}
+		{
+			id: "049872136CD380C2"
+			title: "AOE Module"
+			x: 16.4d
+			y: 4.0d
+			description: [
+				"In a pickaxe it digs a bigger square at once. In a sword it hits a wider area. Change its size in the tool's settings."
+			]
+			dependencies: [
+				"0249CB63B28BC3EC"
+			]
+			rewards: [
+				{
+					id: "03E35F504AA2A9D2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7E99997B25B79B7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+				}
+				{
+					id: "27B07D2FA754B621"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "30E2DAA2C1CEFE5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "639DDF6E1BA7AA94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_aoe"
+					}
+				}
+			]
+		}
+		{
+			id: "47C52FC5BF97B8DB"
+			title: "Speed Module"
+			x: 12.0d
+			y: 4.0d
+			description: [
+				"A pickaxe with it digs faster, a chestpiece with it runs faster. Yes, the same module."
+			]
+			dependencies: [
+				"0249CB63B28BC3EC"
+			]
+			rewards: [
+				{
+					id: "6069DFC81BEFC158"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "202C8C81309B2BD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+				}
+				{
+					id: "7DA465BC9655A072"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "635369E44E629D2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5B13D475CE8EC84C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_speed"
+					}
+				}
+			]
+		}
+		{
+			id: "5FC46A9F373F2E6D"
+			title: "Junk Filter"
+			x: 17.0d
+			y: 5.98d
+			description: [
+				"Its full name is Selective Incineration Module. It burns the blocks you do not want while you dig, like dirt and cobblestone. Set the list in its settings before you trust it."
+			]
+			dependencies: [
+				"049872136CD380C2"
+			]
+			rewards: [
+				{
+					id: "083352DEEEE7852C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "01178501DC05447A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 32
+				}
+				{
+					id: "7B139E0A57BAFC52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5D06D4D53FB63D80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_junk_filter"
+					}
+				}
+			]
+		}
+		{
+			id: "5860EE073546F2DC"
+			title: "Ender Collection"
+			x: 12.6d
+			y: 5.98d
+			description: [
+				"What you dig goes straight into your Ender Chest. Your bag stays empty."
+			]
+			dependencies: [
+				"47C52FC5BF97B8DB"
+			]
+			rewards: [
+				{
+					id: "4367D3CC0E47D952"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "013FD12176CA02C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_chest"
+					}
+				}
+				{
+					id: "3922BC658ECA40E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "42BA7239A0D03B0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "24F7EB6ED55F5A25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_ender_collection"
+					}
+				}
+			]
+		}
+		{
+			id: "7F83ED2007D4BC30"
+			title: "Tree Harvester"
+			x: 14.8d
+			y: 5.98d
+			description: [
+				"An axe with this cuts the whole tree at once. Stand to the side."
+			]
+			dependencies: [
+				"0249CB63B28BC3EC"
+			]
+			rewards: [
+				{
+					id: "72DAE70EADBC1A72"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6852603A1AFD47D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_sapling"
+					}
+					count: 8
+				}
+				{
+					id: "2C3857002D07E680"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "73DEB7C1545A6FF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_tree_harvest"
+					}
+				}
+			]
+		}
+		{
+			id: "4F55D874E7A4FF81"
+			title: "Motors for Speed"
+			x: 12.0d
+			y: 11.92d
+			description: [
+				"GregTech meets Draconic. An HV Assembler makes a Speed module from a Module Core, two HV Electric Motors and a draconium ingot. Higher tiers use better motors."
+			]
+			dependencies: [
+				"2D97226D2627CB1B"
+			]
+			rewards: [
+				{
+					id: "4225E7CAF4EC8359"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "174415189D4BE136"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_electric_motor"
+					}
+					count: 2
+				}
+				{
+					id: "23B6ECCE2D8AA523"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "48E222E6F676DF48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "64C7352661E82E1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_assembler"
+					}
+				}
+			]
+		}
+		{
+			id: "066C7DE5819EC2BE"
+			title: "Batteries for Energy"
+			x: 12.6d
+			y: 13.9d
+			description: [
+				"Powah meets Draconic. In a GregTech Assembler, a Module Core, two Blazing Batteries and a draconium ingot make an Energy module. Niotic batteries make the Wyvern one."
+			]
+			dependencies: [
+				"4F55D874E7A4FF81"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "2AF3EA1ACE934962"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7C27FB53F36D3954"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+				}
+				{
+					id: "7E352B261F049CF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "12B2E808AD8934F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5BC0B86212BC1836"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:battery_blazing"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "73E299E0E1ACAE13"
+			title: "Magic for Damage"
+			x: 12.6d
+			y: 9.94d
+			description: [
+				"EvilCraft meets Draconic. In a GregTech Assembler, a Module Core, two Dark Power Gems and a draconium ingot make a Damage module. Terrasteel from Botania makes the Wyvern one."
+			]
+			dependencies: [
+				"4F55D874E7A4FF81"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7B23E7906569D11B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6D7A94B22DDB8A5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+				}
+				{
+					id: "6E99840F5BDF2EB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5791824D9FD8F329"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4D29ED024C6D49F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_power_gem"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "07E6CE282A7A6D46"
+			title: "Wyvern by Machine"
+			x: 12.0d
+			y: 7.96d
+			description: [
+				"Botania meets Draconic. An EV Assembler makes the Wyvern Damage module from a Module Core, two terrasteel ingots and a Wyvern Core. Press U on the Wyvern Core to see the other EV recipes."
+			]
+			dependencies: [
+				"4F55D874E7A4FF81"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "20296DEB9CD90E9A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "016CC660B34293E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terrasteel_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "118648CA0DEF00AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "0214B2263DF00B97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2B854065DBC52807"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_damage"
+					}
+				}
+			]
+		}
+		{
+			id: "642D370581A68FB2"
+			title: "Shield Recovery"
+			x: 18.6d
+			y: 11.92d
+			description: [
+				"The shield refills faster after a hit. Good next to capacity, not instead of it."
+			]
+			dependencies: [
+				"76CFD920F3D3EF75"
+			]
+			rewards: [
+				{
+					id: "516B053C43EED1A6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2C8A7E66CA155365"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+				}
+				{
+					id: "6A4638EB310C05DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0D4BEC71DB2D951D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_shield_recovery"
+					}
+				}
+			]
+		}
+		{
+			id: "6A72511ED740D23D"
+			title: "Large Shield Capacity"
+			x: 17.0d
+			y: 13.9d
+			description: [
+				"A bigger capacity module that takes more cells. Press R on it. Check your free space in the grid first."
+			]
+			dependencies: [
+				"76CFD920F3D3EF75"
+			]
+			rewards: [
+				{
+					id: "4958F53C917A6698"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "59E385C60CD88E3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:module_core"
+					}
+				}
+				{
+					id: "41C20C33D2202BDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "033CF9C7DDC99200"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5CD86454086135C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_large_shield_capacity"
+					}
+				}
+			]
+		}
+		{
+			id: "5F6729FA4D61DF91"
+			title: "Night Vision"
+			x: 14.2d
+			y: 11.92d
+			description: [
+				"Caves look like noon. It costs a little power."
+			]
+			dependencies: [
+				"7DC728D64AECF8FF"
+			]
+			rewards: [
+				{
+					id: "1259D28F2F078224"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5978E2D46D4F0F65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+				{
+					id: "5B5AE4C9BCC5E089"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "457E649CF7D61C17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_night_vision"
+					}
+				}
+			]
+		}
+		{
+			id: "0797388CB0716091"
+			title: "Auto Feed"
+			x: 16.4d
+			y: 11.92d
+			description: [
+				"It eats food from your bag when you get hungry and saves some for later. You still have to pack the food."
+			]
+			dependencies: [
+				"7DC728D64AECF8FF"
+			]
+			rewards: [
+				{
+					id: "217ECC583DA0C3EA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "692132B3CD9A4981"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "119760716C756819"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "04026E8137392917"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_draconium_auto_feed"
+					}
+				}
+			]
+		}
+		{
+			id: "67208BF2F1A7072B"
+			title: "Jump Module"
+			x: 21.4d
+			y: 9.94d
+			description: [
+				"You jump higher. You still land with the same knees, so keep the flight module handy."
+			]
+			dependencies: [
+				"6F83A96981B19726"
+			]
+			rewards: [
+				{
+					id: "7CA444EC3ADE7C58"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "54E7FCAD8BAFA7D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 8
+				}
+				{
+					id: "4A71CEA21DEDD2D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "566E350604442558"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_draconium_jump"
+					}
+				}
+			]
+		}
+		{
+			id: "1F5F4C12138F0D06"
+			title: "Hill Step"
+			x: 19.2d
+			y: 5.98d
+			description: [
+				"You walk up full blocks like stairs. Hills stop being a problem."
+			]
+			dependencies: [
+				"1B513A9CF721F3C2"
+			]
+			rewards: [
+				{
+					id: "2334AE87411A99DB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3FD25597AC3FFC6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_stairs"
+					}
+					count: 16
+				}
+				{
+					id: "2AEE4F6F37EEC99B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "17CBAA899C9FAB97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_hill_step"
+					}
+				}
+			]
+		}
+		{
+			id: "1814258799EFC5DC"
+			title: "Aqua Adapt"
+			x: 20.8d
+			y: 4.0d
+			description: [
+				"You dig at full speed under water. Good for ocean bases."
+			]
+			dependencies: [
+				"58AE95629F867B9E"
+			]
+			rewards: [
+				{
+					id: "289A1BC49584D715"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "08631869A7A2ABAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_shard"
+					}
+					count: 8
+				}
+				{
+					id: "53FFEAAA76881467"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "11B406F38ADE9CA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:item_wyvern_aqua_adapt"
+					}
+				}
+			]
+		}
+	]
+	title: "Modules"
+}

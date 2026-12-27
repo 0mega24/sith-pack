@@ -1,21 +1,160 @@
 # Eta | Enchanting and Gems | apotheosis:library | #a274d8
 
-== Books and Shelves | minecraft:enchanting_table | The number on the table is up to you
--- To level thirty and past it
-start:enchanter | Magic Table | Spend levels and lapis on enchantments. This pack's table also shows Eterna, Quanta and Arcana, in case you missed homework. | minecraft:enchanting_table ; minecraft:lapis_lazuli*16 | minecraft:lapis_lazuli*32 | xp=4
-start:books | Fill the Shelves | Put bookshelves two blocks from the table with air between them. More Eterna means higher levels, no reading required. | minecraft:bookshelf*15 | minecraft:experience_bottle*16 | xp=4
-start:level30 | Magic Number | Fifteen shelves are enough for level 30. Enchant something at that level and act like you planned it. | adv:apotheosis:enchanting/30ench | minecraft:anvil | xp=8 shape=hexagon
-exploration:deepshelf | Deep Reading | Put deepslate around a row of books. This shelf is the first step to stronger enchanting. | apotheosis:dormant_deepshelf | minecraft:book*12 | xp=5 optional
-utility:cy_books | Book It | The Disenchanter moves enchantments onto books, one at a time. The Cyclic Anvil repairs gear with power. | cyclic:disenchanter ; cyclic:anvil | minecraft:book*16 | xp=7 optional
+== Books and Shelves | minecraft:enchanting_table | The first table, and the road to level thirty | shape=side scene=library_low
+-- To level thirty
+obsidian | Black Rock | Pour water over still lava and it turns into obsidian. Only a diamond pickaxe can mine it. Never stand below the lava while you pour. | minecraft:obsidian*4 | minecraft:diamond | xp=2
+book | Books | A book is paper and leather. Paper comes from sugar cane, leather from cows. Press R on a book to see the recipe. | minecraft:book*3 | minecraft:leather*3
+start:enchanter | Magic Table | Press R on the table for its recipe. Place it in the middle of a room, with two free blocks on every side: the shelves go there later. It eats lapis, the blue stone. | minecraft:enchanting_table ; minecraft:lapis_lazuli*16 | minecraft:lapis_lazuli*32 | xp=4
+first | The First Spell | Open the table. Tool in the left slot, lapis in the right. Three lines appear: the number is the level you need. Hover a line to see a clue, then click it. You pay some levels and some lapis. | stat:minecraft:enchant_item|minecraft:enchanting_table | minecraft:lapis_lazuli*8 | xp=2
+start:books | Fill the Shelves | Bookshelves give the table more power. Put them on the ring two blocks away from it, on the floor or one block higher. The block between shelf and table must stay empty air. | minecraft:bookshelf*15 | minecraft:experience_bottle*16 | xp=4
+gap | Nothing in Between | The mistake everybody makes: a torch, a carpet or a slab between table and shelf, and that shelf stops counting. Keep the ring of air empty, and hang the lights from the ceiling. | check | minecraft:lantern*2 | icon=minecraft:torch
+eterna | Three Numbers | This table shows three numbers. Eterna is how high the levels go. Quanta makes the result swing stronger or weaker. Arcana brings more and rarer enchantments. Plain bookshelves give only Eterna. | check | minecraft:lapis_lazuli*16 | icon=apotheosis:hellshelf
+start:level30 | Magic Number | Fifteen bookshelves are enough for level 30. Get thirty levels, pick the bottom line and enchant. A book works too: it can go on any tool later. | adv:apotheosis:enchanting/30ench | minecraft:anvil | xp=8 shape=gear size=1.5
+-~ The anvil
+anvil | Heavy Iron | An anvil repairs, joins and names things. It falls like sand, so do not place it over your head. Press R for the recipe. | minecraft:anvil | minecraft:iron_ingot*4 | xp=2 from=start:level30
+combine | Two Into One | Put two books with the same enchantment and level on the anvil: one book comes out a level higher. A book with a tool puts the enchantment on the tool. | check | minecraft:book*4 | icon=minecraft:enchanted_book from=eta:anvil
+repair | Patch It Up | Put a worn tool on the anvil with what it is made of, diamonds for a diamond pickaxe. It keeps its enchantments. The crafting grid repairs too, but throws them away. | check | minecraft:diamond | icon=minecraft:diamond_pickaxe from=start:level30
+penalty | The Price Climbs | Each time an item goes through the anvil, the next time costs more. So join the books with each other first, and put the finished book on the tool once. | check | minecraft:experience_bottle*8 | icon=minecraft:anvil from=eta:combine
+worn | Cracks | An anvil wears out with use: chipped, then damaged, then gone. Mine a chipped one and keep iron ready for the next. | minecraft:chipped_anvil | minecraft:iron_block | xp=2 optional from=start:level30
+-* Take it back off
+grind | Grindstone | A grindstone takes every enchantment off an item and gives some experience back. It takes all of them, not one, and curses stay on. Press R for the recipe. | minecraft:grindstone | minecraft:experience_bottle*4 | xp=2 from=eta:first
+curse | Read the Label | Red lines in a tooltip are curses. Binding keeps armor stuck on you until it breaks. Read a book before you join it to your best tool. | check | minecraft:milk_bucket | icon=minecraft:enchanted_book from=eta:first
+utility:cy_books | Book It | Cyclic's Disenchanter moves the enchantments of an item onto plain books, one at a time, with power. Its friend the Powered Diamond Anvil repairs gear with power alone. The books fit the Apotheosis library later. | cyclic:disenchanter ; cyclic:anvil | minecraft:book*16 | xp=7 optional from=eta:grind
+extract | Tome of Extraction | On the anvil, an item and this tome give one book with all of the item's enchantments, and you keep the item. It is made by a high infusion from better scrapping tomes: see the Big Library page, then press R. | apotheosis:extraction_tome | minecraft:book*2 | xp=3 from=start:enchanter
+scrap | Tome of Scrapping | The cheap way: on the anvil it tears an item apart and keeps some of its enchantments as a book. Use it on loot you would throw away anyway. | apotheosis:scrap_tome | minecraft:book*2 | xp=2 from=start:enchanter
+ifextract | Machine Reader | Industrial Foregoing meets Apotheosis: the Enchantment Extractor pulls enchantments off items onto books with power, no anvil and no levels. Needs Plastic, see Upsilon. | industrialforegoing:enchantment_extractor | minecraft:book*8 | xp=4 optional from=utility:cy_books
+-~ Shelves by the stack
+cane | Sugar Cane Patch | Sugar cane grows on sand or dirt right next to water. Break it above the bottom block and it grows back. Three cane in a row make three paper. | minecraft:sugar_cane*32 | minecraft:paper*9 | from=eta:book
+leather | Cows for Leather | Cows drop leather. Feed two of them wheat to get a calf, so the herd stays. Each bookshelf needs three books, so you need more leather than you think. | minecraft:leather*9 | minecraft:wheat*16 | from=eta:book
+pressedshelf | Sixty-Four at Once | GregTech meets the pressed items of this pack: one pressed sugar cane and one pressed leather in an LV Assembler make sixty-four bookshelves. Press R on a bookshelf and find the Assembler page. | minecraft:bookshelf*64 | minecraft:lapis_lazuli*32 | xp=5 optional from=start:books
+quarkshelf | Any Wood Will Do | Quark adds a bookshelf for every kind of wood. The Apotheosis table counts them like oak ones, so build the room in the color you like. | quark:spruce_bookshelf*4 | minecraft:spruce_log*16 | from=start:books
+enbook | Save It for Later | Put a plain book in the table instead of a tool. The enchantment waits on the book until you join it to something on the anvil. | minecraft:enchanted_book | minecraft:book*4 | xp=2 from=eta:first
+tome | One Kind Only | The Tome of the Miners gets only pickaxe enchantments at the table. Enchant the tome, then join it to your pickaxe on the anvil. There is a tome for each kind of gear. | apotheosis:pickaxe_tome | minecraft:book*4 | xp=3 from=start:enchanter
+@beta:mending
 
-== Gems and Affixes | apotheosis:gem_cutting_table | Loot with a name, and how to make it better
--- Fancy loot
-exploration:affix | Fancy Loot | Gear from chests and bosses can carry Apothic affixes, so find one. Plain swords are so last dungeon. | adv:apotheosis:affix/root | minecraft:iron_ingot*16 | xp=5
-exploration:salvage | Reduce and Reuse | The Salvaging Table breaks unwanted affix gear into rarity materials. Nothing goes to waste. | apotheosis:salvaging_table ; apotheosis:common_material*4 | minecraft:smooth_stone*16 | xp=6
-exploration:reforge | Reroll the Dice | The Simple Reforging Table rolls new affixes, up to Rare. It costs levels, rarity materials and Sigils of Rebirth. | apotheosis:simple_reforging_table | apotheosis:sigil_of_rebirth*8 ; choice:exploration:gear | xp=8 shape=hexagon size=1.5
-exploration:epicforge | Epic Upgrade | Epic and higher rarities need the full Reforging Table. Its recipe takes netherite and Arcane Sands. | apotheosis:reforging_table | apotheosis:epic_material*8 | xp=15 shape=gear size=1.5
--- Gems
-exploration:gem | Rock Collection | Gems come from chests, bosses and sometimes mobs you kill yourself. Combine one with an item in a smithing table, and choose wisely, because removing it is costly. | apotheosis:gem | minecraft:anvil | xp=5
-exploration:dust | Anvil Crunch | Drop a spare gem on the ground and let a falling anvil crush it. Very scientific. | apotheosis:gem_dust*4 | minecraft:copper_ingot*16 | xp=4
-exploration:cutting | Gem Surgery | Raise a gem's rarity with Gem Dust, rarity materials and a second gem. The spare does not make it. | apotheosis:gem_cutting_table | apotheosis:gem_dust*4 | xp=5
-exploration:socket | Make Room | A Sigil of Socketing adds a gem slot to an item. Crafting it needs dragon breath, so somebody has to go bottle it. | apotheosis:sigil_of_socketing | apotheosis:gem_fused_slate*8 | xp=8
+== Gems and Affixes | apotheosis:gem_cutting_table | Loot with a name, and how to make it better | shape=ring scene=gems
+-- Gems in sockets
+exploration:affix | Fancy Loot | Some gear from chests, bosses and strong mobs has a colored name and extra lines in its tooltip. Those lines are affixes: free bonuses. Pick one up to finish this. | adv:apotheosis:affix/root | minecraft:iron_ingot*16 | xp=5
+rarity | What the Color Means | The color of the name is the rarity: Common, Uncommon, Rare, Epic, Mythic, and Ancient at the very top. A higher rarity has more and stronger affixes. | check | apotheosis:common_material*2 | icon=apotheosis:rare_material
+exploration:gem | A Gem | Gems drop from bosses, chests and sometimes from mobs you kill yourself. Each kind gives a different bonus, and its tooltip says which bonus on which gear. | apotheosis:gem | minecraft:anvil | xp=5
+sockets | Find a Socket | Gear with room for a gem shows an empty socket in its tooltip. Affix loot often has one. Plain crafted gear has none, until the Sigil at the end of this road. | check | minecraft:iron_ingot*4 | icon=minecraft:smithing_table
+socketed | Set the Stone | Put the item and the gem in a smithing table. Press U on the gem to see the exact slots. Choose with care: the gem stays in until a Sigil of Withdrawal takes it out. | check | apotheosis:gem_dust*2 | icon=apotheosis:gem
+exploration:dust | Anvil Crunch | Put a spare gem on the floor. Build two blocks up next to it and place an anvil against the top block, over the gem. It falls and crushes the gem into Gem Dust. | apotheosis:gem_dust*4 | minecraft:copper_ingot*16 | xp=4
+exploration:cutting | Gem Surgery | The Gem Cutting Table raises a gem's rarity. It takes the gem, a second gem of the same kind and rarity, Gem Dust and rarity materials. The second gem is used up. | apotheosis:gem_cutting_table | apotheosis:gem_dust*4 | xp=5
+slate | Gem-Fused Slate | Gem Dust pressed into stone. It is the base of the Sigils on this page. Press R on it for the recipe. | apotheosis:gem_fused_slate | apotheosis:gem_dust*2 | xp=3
+withdraw | Change Your Mind | A Sigil of Withdrawal takes the gems back out of an item in the smithing table, so they can go into better gear. It is made with Gem-Fused Slate. | apotheosis:sigil_of_withdrawal | apotheosis:gem_dust*2 | xp=4
+exploration:socket | Make Room | A Sigil of Socketing adds one socket to an item in the smithing table, even to crafted gear. Press R on it for the recipe, and save it for your best sword. | apotheosis:sigil_of_socketing | apotheosis:gem_fused_slate*8 | xp=8 shape=gear size=1.5
+-- Salvage
+exploration:salvage | Reduce and Reuse | Put unwanted affix gear in the Salvaging Table and it breaks into rarity materials, one kind for each rarity. Common gear gives Mysterious Scrap Metal. | apotheosis:salvaging_table ; apotheosis:common_material*4 | minecraft:smooth_stone*16 | xp=6 from=exploration:dust
+fabric | Timeworn Fabric | Salvage Uncommon gear for this. The reforging and gem tables both eat it. | apotheosis:uncommon_material*4 | apotheosis:common_material*4 | xp=3 from=exploration:salvage
+shard | Luminous Shard | Rare gear salvages into Luminous Crystal Shards. Keep them for the gem table. | apotheosis:rare_material*2 | apotheosis:uncommon_material*4 | xp=5 from=eta:fabric
+sands | Arcane Sands | Epic gear salvages into Arcane Sands. Keep a few: the big Reforging Table and some artifact recipes want them. | apotheosis:epic_material*2 | apotheosis:rare_material*2 | xp=8 from=eta:shard
+-* Shortcuts from other mods
+darkgem | Dark Gems | EvilCraft's Dark Gems come from dark ore deep underground. They start two shortcuts on this page. | evilcraft:dark_gem*4 | minecraft:iron_ingot*4 | xp=2 from=exploration:affix
+scrapcraft | Scrap Without Salvage | EvilCraft meets Apotheosis: a Dark Gem, two iron ingots and a string, in any order in the grid, give two Mysterious Scrap Metal. | check | minecraft:string*4 | icon=apotheosis:common_material from=eta:darkgem
+boom | Open With Care | A chest, a Naturalist fur and a Dark Gem on the floor next to lit TNT come out as two Luminous Crystal Shards. Light the TNT and walk well away. | check | minecraft:tnt*2 | icon=minecraft:tnt xp=3 from=exploration:cutting
+artifact | Sands for an Artifact | Ars Nouveau and Botania meet Apotheosis: Arcane Sands, a mana diamond, two source gems and one matching item on the Enchanting Apparatus make an artifact. Press R on an artifact to see its item. | check | ars_nouveau:source_gem*2 | icon=apotheosis:epic_material xp=5 from=eta:sands
+charm | A Charm for Potions | Three potions of one kind and blaze powder make a Potion Charm. Right-click it to switch it on: it keeps that effect on you from its own Curios slot, and wears out slowly. | apotheosis:potion_charm | minecraft:glass_bottle*3 | xp=4 optional from=exploration:socket
+-~ Arrows and odd things
+ironarrow | Iron Mining Arrow | Made at a Fletching Table. It breaks the block it hits. Shoot ore from far away, then go and pick it up. | apotheosis:iron_mining_arrow*4 | minecraft:arrow*16 | xp=2 from=exploration:affix
+diamondarrow | Diamond Mining Arrow | The same as the iron one, for harder blocks. | apotheosis:diamond_mining_arrow*2 | minecraft:arrow*16 | xp=3 optional from=eta:ironarrow
+explosive | Explosive Arrow | Made at a Fletching Table with fire charges. It explodes where it lands. Never shoot it at your own house. | apotheosis:explosive_arrow*4 | minecraft:arrow*16 | xp=2 shape=heart from=eta:sockets
+broadhead | Broadhead Arrow | A wide tip that makes the target bleed for a while after the hit. | apotheosis:broadhead_arrow*4 | minecraft:arrow*16 | xp=2 from=eta:sockets
+gemread | Which Gem Where | A gem does something different on a sword, a bow, armor or a tool. Hover it and read every line before you set it in. | check | apotheosis:gem_dust*2 | icon=apotheosis:gem from=exploration:gem
+@bosses:wither
+
+== The Big Library | apotheosis:library | Shelves past thirty and a library for your books | shape=ring scene=library
+-- Past thirty
+hellshelf | Hellshelf | The first shelf past plain books, from the Nether: more Eterna, plus Quanta. Press R for the recipe. Industrial Foregoing also makes it: two bookshelves and two amethyst with Essence in the Dissolution Chamber. | apotheosis:hellshelf*2 | minecraft:nether_bricks*16 | xp=4
+seashelf | Seashelf | The ocean shelf: more Eterna, plus Arcana. Press R on it for the recipe. Mix both kinds around the table. | apotheosis:seashelf*2 | minecraft:prismarine_shard*8 | xp=4
+library | The Library | The Enchantment Library stores books. Ars Nouveau meets Apotheosis: the Enchanting Apparatus makes it from an enchanting table, two Hellshelves and two Seashelves. Press R to see both recipes. | apotheosis:library | minecraft:book*8 | xp=6
+deposit | Feed the Library | Put enchanted books in, and it keeps their enchantments as points. Take out a book of any level you have points for. The mistake: it never goes past the best book you put in. | check | minecraft:experience_bottle*8 | icon=minecraft:enchanted_book
+infuse | Infusion | Some items change when you enchant them at exact numbers. Press U on the enchanting table: EMI lists each infusion and the numbers it needs. Start with a Hellshelf: fifteen of them around the table are enough. | apotheosis:infused_hellshelf | apotheosis:hellshelf*2 | xp=6
+fifty | Past Thirty | Better shelves push the table far past level 30: each point of Eterna is worth two levels. Build until a line reads 50, then enchant at it. | check | minecraft:experience_bottle*16 | icon=apotheosis:infused_hellshelf xp=5
+endshelf | Endshelf | The shelves from the End come after the Nether and sea ones. They need Infused Dragon's Breath: see Infused Breath on this page. Press R on them. | apotheosis:endshelf*2 | minecraft:end_stone*16 | xp=10
+ender_library | Library of Alexandria | The big library holds much higher levels. GregTech and AE2 meet here: an HV Assembler builds it from a library, four Engineering Processors and two ender chests. | apotheosis:ender_library | minecraft:book*16 | xp=20 shape=gear size=1.5
+-* Shelves from Essence
+essence | Liquid Experience | Essence is liquid experience from Industrial Foregoing, made by the Mob Crusher. Carry a bucket or a tank of it. The Dissolution Chamber uses it for the shelves here. | fluid:industrialforegoing:essence*1000 | minecraft:bucket*2 | xp=3 from=eta:hellshelf
+blazing | Blazing Hellshelf | Industrial Foregoing meets Apotheosis: two nether bricks, two bookshelves and a blaze rod with Essence in the Dissolution Chamber. The usual way is an infusion. | apotheosis:blazing_hellshelf | minecraft:blaze_rod*2 | xp=5 from=eta:essence
+glowing | Glowing Hellshelf | The same chamber and the same bricks and shelves, with glowstone in place of the blaze rod. | apotheosis:glowing_hellshelf | minecraft:glowstone*4 | xp=5 from=eta:hellshelf
+heart | Heart of the Sea | Ars Nouveau meets the sea: throw a prismarine shard and a Water Essence into water, and they come back as a Heart of the Sea. | minecraft:heart_of_the_sea | minecraft:prismarine_shard*4 | xp=4 from=eta:seashelf
+heartshelf | Heart-Forged Seashelf | Two prismarine bricks, two bookshelves and the Heart of the Sea, with Essence, in the Dissolution Chamber. | apotheosis:heart_seashelf | minecraft:prismarine_crystals*4 | xp=6 from=eta:seashelf
+crystalshelf | Crystalline Seashelf | The same as the Heart-Forged one, with prismarine crystals in place of the heart. | apotheosis:crystal_seashelf | minecraft:prismarine_bricks*4 | xp=5 from=eta:seashelf
+-~ Special shelves
+exploration:deepshelf | Deep Reading | The Dormant Deepshelf starts the deep shelves. Press R for its recipe, then press U on it to see the infusion that wakes it up. | apotheosis:dormant_deepshelf | minecraft:book*12 | xp=5 optional from=eta:infuse
+treasure | Treasure Shelf | Built around an infused Deepshelf, it lets the table give treasure enchantments, like Mending, that normally come only from loot and trades. | apotheosis:treasure_shelf | minecraft:lapis_lazuli*16 | xp=8 from=eta:fifty
+filter | Filter Shelf | Put up to six books with one enchantment each in the Seashelf of Aquatic Filtration. While it stands there, the table does not give those enchantments. Good against Bane of Arthropods. | apotheosis:filtering_shelf | minecraft:book*4 | xp=5 from=eta:fifty
+sight | More Clues | The Hellshelf of Sight shows more of what each line will give before you click. | apotheosis:sightshelf | minecraft:lapis_lazuli*16 | xp=4 from=eta:fifty
+rectifier | No Bad Luck | The Shelf of Seabound Rectification keeps Quanta from pulling your enchantment down. It can still swing up. | apotheosis:rectifier | minecraft:prismarine_shard*8 | xp=5 from=eta:endshelf
+breath | Infused Breath | Enchant a bottle of dragon's breath at the right numbers for Infused Dragon's Breath. Press U on it to see which shelves want it. | apotheosis:infused_breath | minecraft:glass_bottle*8 | xp=10 optional from=eta:infuse
+trident | A Trident | Craft an Inert Trident, then infuse it in the table: it wakes up as a real trident. Press U on it for the numbers. | minecraft:trident | minecraft:prismarine_shard*8 | xp=5 optional from=eta:infuse
+ancient | One Level Higher | Quark's Ancient Tomes hide in dungeon chests. On the anvil, join one to a book or item that has that enchantment at its top level, and it goes one level higher. | quark:ancient_tome | minecraft:experience_bottle*8 | xp=8 optional from=eta:deposit
+cursebreak | Curse Breaker | Blood Magic meets Apothic: a Nether Star in a tier 3 Blood Altar becomes a Curse Breaker. In your inventory, pick it up and right-click it onto a cursed item. | apothic_infnite:curse_breaker | minecraft:milk_bucket | xp=15 optional from=eta:deposit
+bookmark | A Bookmark | Lapis, two string, a library and red wool make this keepsake. Press R for the shape. It marks page one of far too many. | kubejs:bookmark | kubejs:silver_coin | xp=3 shape=hexagon size=1.35 from=eta:library
+@ars:apparatus
+@utility:dissolve
+@bosses:breath
+
+== Tame the Spawner | minecraft:spawner | Move a monster cage home, and beat its bosses | shape=side scene=spawner
+-- Bring the cage home
+seeker | Spawner Seeker | Cyclic's Spawner Seeker finds the monster cages near you underground. Use it, then dig toward the one it shows. | cyclic:spawner_seeker | minecraft:torch*32 | xp=2
+silk | Silk Touch | Silk Touch lets a pickaxe take blocks as they are. Get the book from the table or a librarian, then join it to a pickaxe on the anvil. | check | minecraft:lapis_lazuli*8 | xp=3 icon=minecraft:enchanted_book
+takecage | Take the Cage | With Apotheosis, a Silk Touch pickaxe mines a spawner, and it keeps its mob. It wears the pickaxe by 100, so use a healthy one. Light up the cave first. | minecraft:spawner | minecraft:torch*16 | xp=5
+place | A Dark Room | Place it in a closed room at home, with space around it. Monsters come out only in the dark, and only while a player is within 16 blocks. | check | minecraft:stone_bricks*32 | icon=minecraft:spawner
+egg | Another Mob | Click the spawner with a spawn egg and it makes that mob instead. The Capturing enchantment on a sword gives a small chance of an egg, 0.4 percent for each level. | check | minecraft:experience_bottle*8 | icon=minecraft:zombie_spawn_egg
+modify | Tune It | Click the spawner with certain items to change it: faster, more mobs, wider reach, no darkness needed. Press U on the spawner to see each item and what it changes. | check | minecraft:redstone*8 | icon=minecraft:clock
+masher | Mob Masher | Mob Grinding Utils meets the Apotheosis spawner: put Mob Mashers where the mobs land, and give them a redstone signal: a lever will do. The mobs drop loot and experience as if you hit them. | mob_grinding_utils:saw | minecraft:iron_ingot*8 | xp=4
+hopper | Pick It All Up | The Absorption Hopper sucks in drops and experience around it. Open it to choose which sides push them out, into a chest or a tank. | mob_grinding_utils:absorption_hopper | minecraft:chest*2 | xp=4
+farm | A Cage That Pays | Spawner, masher, hopper and a chest, together: your first monster farm. Stay within 16 blocks and it works while you do other things. | check | minecraft:experience_bottle*16 | icon=minecraft:spawner xp=10 shape=gear size=1.5
+-- Reforging
+exploration:reforge | Reroll the Dice | The Simple Reforging Table rolls new affixes on an item, up to Rare. It costs levels, rarity materials and Sigils of Rebirth. Press U on it to see the price. | apotheosis:simple_reforging_table | apotheosis:sigil_of_rebirth*8 ; choice:exploration:gear | xp=8 from=eta:farm
+rebirth | Sigil of Rebirth | Each reforge uses Sigils of Rebirth. Press R on one to make more before you run out. | apotheosis:sigil_of_rebirth*4 | apotheosis:common_material*4 | xp=3 from=exploration:reforge
+exploration:epicforge | Epic Upgrade | Epic and Mythic need the full Reforging Table. It takes a simple one, a netherite ingot and two Arcane Sands, so salvage Epic gear first. | apotheosis:reforging_table | apotheosis:epic_material*8 | xp=15 shape=gear size=1.5 from=eta:rebirth
+augment | Augmenting Table | It upgrades or rerolls one affix at a time, for Sigils of Enhancement. Its recipe needs a Nether Star and two Godforged Pearls, so it comes after the Wither, see Phi. | apotheosis:augmenting_table | apotheosis:rare_material*2 | xp=10 optional from=exploration:epicforge
+-~ Apothic bosses
+boss | A Boss Walks By | Apotheosis bosses spawn in the world: a strong mob with a name, full gear and far more health. Fight in good armor. It drops affix gear. | check | minecraft:golden_apple*2 | icon=minecraft:iron_sword from=eta:farm
+summoner | Call a Boss | Ars Nouveau meets Apotheosis: a totem of undying, rotten flesh and bones on the Enchanting Apparatus make a Boss Summoner. Use it where you are ready to fight. | apotheosis:boss_summoner | minecraft:golden_apple | xp=6 from=eta:boss
+mythic | Godforged Pearl | Salvage a Mythic item for this pearl. Bosses are the best place to find Mythic gear. | apotheosis:mythic_material | apotheosis:epic_material*2 | xp=20 optional from=eta:farm
+infinity | The Top Shelf | Mythic is the highest tier that drops here. The items list also shows Ancient, one step above. Nothing drops it in this pack, so stop looking. Tick this and enjoy your free evening. | check | apotheosis:mythic_material | xp=20 optional from=eta:mythic icon=apotheosis:mythic_material
+-* Other cages
+cages | Not the Only Cage | Other mods build spawners of their own. You need only one. Pick the one from the mod you already play. | check | minecraft:experience_bottle*4 | icon=mob_grinding_utils:entity_spawner from=eta:takecage
+aggregator | Life Aggregator | Botania's way to move a cage: click a spawner with the Life Aggregator and it becomes an item you can place again. Needs Botania parts, see Nu. | botania:spawner_mover | botania:manasteel_ingot*2 | xp=6 from=eta:takecage
+imbuer | Life Imbuer | Botania meets the spawner: a Life Imbuer under a spawner keeps it working with nobody near, as long as mana flows in. Needs Botania parts, see Nu. | botania:spawner_claw | botania:manasteel_ingot*2 | xp=8 from=eta:place
+soulium | Soulium Spawner | Mystical Agriculture's spawner. Feed it mob essence, like zombie essence, and it makes that mob. Needs Soulium, see Pi. | mysticalagriculture:soulium_spawner | mysticalagriculture:inferium_essence*16 | xp=8 from=eta:egg
+stabilized | Stabilized Spawner | Draconic Evolution's own spawner. It takes a Mob Soul and power, and better cores make it faster. Needs Draconic parts, see Chi. | draconicevolution:stabilized_spawner | minecraft:redstone*16 | xp=10 optional from=eta:egg
+rftspawner | RFTools Spawner | It builds mobs from syringe samples and power. Press U on it to follow the chain. | rftoolsutility:spawner | minecraft:redstone*16 | xp=10 optional from=eta:place
+prison | Mob in a Pocket | Industrial Foregoing's Mob Imprisonment Tool picks up a mob and lets it go where you click. Its Mob Duplicator copies that mob with Essence. Needs Plastic, see Upsilon. | industrialforegoing:mob_imprisonment_tool | minecraft:iron_ingot*4 | xp=3 from=eta:egg
+@delta:spawner
+@mobs:spawner
+
+== Levels for Free | sithcompanion:experience_fountain | Farms, bottles and a bank for your levels | shape=stage scene=fountain
+-- A farm for levels
+orbs | Green Sparks | Experience comes as small green orbs. Mobs drop them only when you, or a tool that acts like you, kill them. Coal, lapis and quartz ore drop some too. | check | minecraft:experience_bottle*4 | icon=minecraft:experience_bottle
+dreadful | Dreadful Dirt | Monsters appear on Mob Grinding Utils' Dreadful Dirt. Lay a few blocks in a dark, closed room. It is dirt, two Cursed Earth (see Xi) and an EvilCraft Dark Gem. | mob_grinding_utils:dreadful_dirt*4 | minecraft:dirt*16 | xp=3
+fan | Mob Fan | The fan blows mobs away from its face in a straight line while it has a redstone signal. Put it behind the dirt, facing the spot where you want the mobs. | mob_grinding_utils:fan | minecraft:iron_ingot*4 | xp=3
+spikes | Iron Spikes | Mobs pushed onto spikes get hurt. They drop normal loot, but no experience: that takes a masher or your own last hit. Do not walk on them yourself. | mob_grinding_utils:spikes*4 | minecraft:iron_ingot*4 | xp=3
+tank | Singularity Tank | Liquid experience needs a home. Put a Singularity Tank next to the Absorption Hopper from the spawner page, and set that side of the hopper to push out. | mob_grinding_utils:tank | minecraft:glass*8 | xp=4
+tap | XP Tap | Put the tap on the side of the tank and right-click it. Experience flows out as orbs at your feet. | mob_grinding_utils:xp_tap | minecraft:experience_bottle*4 | xp=3
+solid | Jelly Babies | The XP Solidifier turns liquid experience into XP Jelly Babies with a mould. Eat one for levels, or feed it to the Entity Spawner. | mob_grinding_utils:xpsolidifier | mob_grinding_utils:solid_xp_mould_baby | xp=5
+flesh | Pressed Rotten Flesh | Zombies leave a lot of rotten flesh. Press R on pressed flesh to see how to make it, then right-click the Experience Fountain with it: 160 experience points for one. | sithcompanion:rotten_flesh_1 | minecraft:experience_bottle*8 | xp=5
+bank | Level Bank | Crouch and click the Experience Fountain with an empty hand to put all your levels in. They are safe there, so do it before a risky fight. Stand on it without crouching to get them back. | check | minecraft:experience_bottle*16 | icon=sithcompanion:experience_fountain xp=10 shape=gear size=1.5
+-* Bottles from every mod
+bottle | Bottle o' Enchanting | Throw it, and it breaks into experience orbs. A cheap way to carry levels around. The quests next to this one are other mods that make them. | minecraft:experience_bottle*8 | minecraft:glass_bottle*8 | xp=1 from=eta:orbs
+altarbook | Blood Into Bottles | Blood Magic: a plain book in the Blood Altar becomes four bottles o' enchanting, and a bookshelf becomes sixteen. Press R on the bottle to see the altar tier. | check | minecraft:book*4 | icon=bloodmagic:altar xp=4 from=eta:orbs
+manabottle | Mana Into Bottles | Botania: throw a glass bottle into a Mana Pool that holds mana. It comes back as a bottle o' enchanting. | check | minecraft:glass_bottle*16 | icon=botania:mana_pool xp=3 from=eta:orbs
+energize | Lightning Into Bottles | Powah: the Energizing Orb turns two honey bottles and two lapis into twelve bottles o' enchanting. | check | minecraft:honey_bottle*2 | icon=powah:energizing_orb xp=4 from=eta:tap
+arsgem | Experience Gems | Ars Nouveau: the Imbuement Chamber turns a Source Gem into four Experience Gems. Use them for levels. A block of source gem gives eight greater ones. | ars_nouveau:experience_gem*4 | ars_nouveau:source_gem*2 | xp=3 from=eta:tap
+tnt | A Library in a Bang | A bookshelf, a lapis block and Gem Dust on the floor next to lit TNT become thirty-two bottles o' enchanting. Light it and step well back. | check | minecraft:tnt*2 | icon=minecraft:tnt xp=4 from=eta:flesh
+lapisbottle | Bottled Study | One pressed lapis and eight glass bottles in the crafting grid make sixty-four bottles o' enchanting. | check | minecraft:glass_bottle*8 | icon=sithcompanion:lapis_lazuli_1 xp=3 from=eta:flesh
+essbottle | Essence Into Bottles | GregTech meets Mystical Agriculture: an LV Assembler turns eight Inferium Essence and eight glass bottles into eight bottles o' enchanting. | check | minecraft:glass_bottle*8 | icon=mysticalagriculture:inferium_essence xp=3 from=eta:solid
+-~ Keep and carry
+xptome | XP Tome | A book, two bottles o' enchanting and a Cyclic amber, in any order, make the XP Tome. It stores your levels, so you can explore without worry. Its tooltip says how. | xpbook:xp_tome | minecraft:experience_bottle*4 | xp=3 from=eta:bank
+pylon | Experience Pylon | Cyclic's pylon pulls in experience orbs around it and keeps them as liquid. Click it with an empty hand or a bottle to take some out. Crouch on it to put yours in. | cyclic:experience_pylon | minecraft:experience_bottle*8 | xp=5 from=eta:tank
+crusher | Mob Crusher | Industrial Foregoing's Mob Crusher kills mobs in front of it and turns their experience into Essence. It needs power, and Plastic to build: see Upsilon. The Big Library page makes shelves from Essence. | industrialforegoing:mob_crusher | minecraft:bucket*2 | xp=6 from=eta:spikes
+pearl | Experience Pearls | GregTech meets Mini Utilities: an egg, eight bottles o' enchanting and an emerald in an MV Assembler make four Experience Pearls. Use one for its levels. | miniutilities:experience_pearl*4 | minecraft:egg*4 | xp=5 optional from=eta:bank
+seeds | Experience Seeds | Mystical Agriculture grows experience too. Plant the seeds on farmland, then press U on the essence to see what it turns into. | mysticalagriculture:experience_seeds | mysticalagriculture:inferium_essence*16 | xp=6 optional from=eta:solid
+monocle | Monocle | Wear the Mob Grinding Utils Monocle on your head to see the area that fans and hoppers cover. | mob_grinding_utils:monocle | minecraft:glass*4 | xp=2 from=eta:fan
+smelt | Cook for Levels | Taking cooked food and smelted ore out of a furnace gives a little experience. It adds up on a long day. | check | minecraft:coal*16 | icon=minecraft:furnace from=eta:bank
+@beta:fountain
+@utility:mobfarm
+@jdt:xpholder

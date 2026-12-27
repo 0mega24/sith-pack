@@ -10,23 +10,31 @@
 	id: "6553FE8B7D2E0B2C"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/gamma_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "6F1BACF70CD78C7E"
+			linked_quest: "0B87643241BBB7A1"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "6A834330A5E642EB"
 			title: "Seeds"
-			x: 2.0d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
 				"Hit tall grass. Now and then a seed falls out."
 			]
@@ -70,8 +78,8 @@
 		{
 			id: "4904DF8BF5A01CBD"
 			title: "A Hoe"
-			x: 5.4d
-			y: 4.3d
+			x: 12.075d
+			y: 5.314d
 			description: [
 				"Two stones, two sticks. It turns dirt into a field."
 			]
@@ -117,8 +125,8 @@
 		{
 			id: "731E57D4A529E31A"
 			title: "Water in the Middle"
-			x: 8.8d
-			y: 4.3d
+			x: 16.556d
+			y: 6.64d
 			description: [
 				"One block of water keeps four blocks in each direction wet."
 			]
@@ -164,10 +172,10 @@
 		{
 			id: "6C411AC6105D600A"
 			title: "Plant It"
-			x: 12.2d
-			y: 4.3d
+			x: 17.457d
+			y: 10.664d
 			description: [
-				"Click the wet field with seeds. Do not jump on it: feet turn a field back into dirt."
+				"Click the wet field with seeds. Keep it wet: a dry field turns back into dirt. Feet do no harm here while it is wet."
 			]
 			dependencies: [
 				"731E57D4A529E31A"
@@ -206,15 +214,63 @@
 			]
 		}
 		{
+			id: "5F426CFD07DC4430"
+			title: "Bone Meal"
+			x: 13.264d
+			y: 12.664d
+			description: [
+				"Crush a bone, throw it on a plant. The plant is in a hurry now."
+			]
+			dependencies: [
+				"6C411AC6105D600A"
+			]
+			rewards: [
+				{
+					id: "3B9907D8DC3E0CA3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "42FA3107A4DBAEB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 8
+				}
+				{
+					id: "4E6D56C1C96199F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7F79F751614F6CB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
 			id: "29A65FFEF492E0C5"
 			title: "Golden Means Ready"
-			x: 15.6d
-			y: 4.3d
+			x: 8.555d
+			y: 12.406d
 			description: [
 				"Right-click a ripe plant. You get the harvest, and it plants itself again."
 			]
 			dependencies: [
-				"6C411AC6105D600A"
+				"5F426CFD07DC4430"
 			]
 			rewards: [
 				{
@@ -256,8 +312,8 @@
 		{
 			id: "4AB63D36CB2E6B5C"
 			title: "Bread"
-			x: 19.0d
-			y: 4.3d
+			x: 4.981d
+			y: 9.637d
 			description: [
 				"Three wheat in a row. The first meal you did not have to chase."
 			]
@@ -265,7 +321,7 @@
 				"29A65FFEF492E0C5"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "00646562DC10170C"
@@ -306,10 +362,13 @@
 		{
 			id: "2DAEBAC760C6763D"
 			title: "Carrots"
-			x: 1.787d
-			y: 7.55d
+			x: 7.643d
+			y: 14.0d
 			description: [
 				"Zombies drop them, villages grow them. A carrot is its own seed."
+			]
+			dependencies: [
+				"29A65FFEF492E0C5"
 			]
 			rewards: [
 				{
@@ -351,10 +410,13 @@
 		{
 			id: "1B279895D4B3260C"
 			title: "Potatoes"
-			x: 4.762d
-			y: 7.55d
+			x: 10.214d
+			y: 14.0d
 			description: [
 				"The same as carrots, but better after an oven."
+			]
+			dependencies: [
+				"2DAEBAC760C6763D"
 			]
 			rewards: [
 				{
@@ -396,10 +458,13 @@
 		{
 			id: "6795126DFA5120E1"
 			title: "Beetroot"
-			x: 7.737d
-			y: 7.55d
+			x: 20.7d
+			y: 9.0d
 			description: [
-				"Six of them make a soup."
+				"Six of them make one bowl of soup."
+			]
+			dependencies: [
+				"6C411AC6105D600A"
 			]
 			rewards: [
 				{
@@ -440,10 +505,13 @@
 		{
 			id: "59B7A57BF006DBA4"
 			title: "Pumpkins"
-			x: 1.787d
-			y: 9.8d
+			x: 15.357d
+			y: 14.0d
 			description: [
 				"The stem stays, the pumpkin grows next to it. Leave it some room."
+			]
+			dependencies: [
+				"6C411AC6105D600A"
 			]
 			rewards: [
 				{
@@ -485,10 +553,13 @@
 		{
 			id: "276A73C84F71E6B7"
 			title: "Melons"
-			x: 4.762d
-			y: 9.8d
+			x: 12.786d
+			y: 14.0d
 			description: [
 				"Like a pumpkin, but you may eat it at once."
+			]
+			dependencies: [
+				"59B7A57BF006DBA4"
 			]
 			rewards: [
 				{
@@ -530,10 +601,13 @@
 		{
 			id: "32B0559702A33002"
 			title: "Sugar Cane"
-			x: 7.737d
-			y: 9.8d
+			x: 17.929d
+			y: 4.0d
 			description: [
 				"Next to water, on sand or dirt. Leave the lowest block, and it comes back."
+			]
+			dependencies: [
+				"731E57D4A529E31A"
 			]
 			rewards: [
 				{
@@ -575,10 +649,13 @@
 		{
 			id: "74903F37D883F6DE"
 			title: "Sweet Berries"
-			x: 1.787d
-			y: 12.05d
+			x: 10.214d
+			y: 4.0d
 			description: [
 				"They taste good and they have thorns. Foxes do not care."
+			]
+			dependencies: [
+				"6A834330A5E642EB"
 			]
 			rewards: [
 				{
@@ -620,10 +697,13 @@
 		{
 			id: "4C32871D5B894199"
 			title: "Cocoa"
-			x: 4.762d
-			y: 12.05d
+			x: 5.071d
+			y: 4.0d
 			description: [
 				"It hangs on jungle trees. For cookies."
+			]
+			dependencies: [
+				"6A834330A5E642EB"
 			]
 			rewards: [
 				{
@@ -665,10 +745,13 @@
 		{
 			id: "052C73B7DDA4AF9D"
 			title: "Bamboo"
-			x: 7.737d
-			y: 12.05d
+			x: 2.5d
+			y: 4.0d
 			description: [
 				"It grows while you look at it. Almost."
+			]
+			dependencies: [
+				"4C32871D5B894199"
 			]
 			rewards: [
 				{
@@ -708,61 +791,17 @@
 			]
 		}
 		{
-			id: "5F426CFD07DC4430"
-			title: "Bone Meal"
-			x: 10.819d
-			y: 7.55d
-			description: [
-				"Crush a bone, throw it on a plant. The plant is in a hurry now."
-			]
-			rewards: [
-				{
-					id: "3B9907D8DC3E0CA3"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "42FA3107A4DBAEB5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bone"
-					}
-					count: 8
-				}
-				{
-					id: "4E6D56C1C96199F3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "7F79F751614F6CB3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bone_meal"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
 			id: "3C9508267958D2DA"
 			title: "The Compost Bin"
-			x: 14.006d
-			y: 7.55d
+			x: 17.929d
+			y: 14.0d
 			description: [
 				"Leftovers in, bone meal out."
 			]
 			dependencies: [
 				"5F426CFD07DC4430"
 			]
+			hide_dependency_lines: true
 			rewards: [
 				{
 					id: "131D08E9354D1CFC"
@@ -802,10 +841,12 @@
 		{
 			id: "5BD208A5218F39BB"
 			title: "Green Fertilizer"
-			x: 14.006d
-			y: 9.8d
+			x: 20.7d
+			y: 11.5d
 			description: [
 				"From Farming for Blockheads. It makes the harvest larger."
+				""
+				"{\"text\": \"Helper page: Farm helpers and the market\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/farm-helpers.md\"}}"
 			]
 			dependencies: [
 				"3C9508267958D2DA"
@@ -849,10 +890,10 @@
 		{
 			id: "42AA158411448D45"
 			title: "A Sprinkler"
-			x: 10.819d
-			y: 9.8d
+			x: 20.7d
+			y: 6.5d
 			description: [
-				"It waters the plants around it, and they grow faster."
+				"Put water in it with a bucket. It waters the plants around it, and they grow faster. Press R: it wants a cauldron and terra glass."
 			]
 			dependencies: [
 				"5BD208A5218F39BB"
@@ -895,8 +936,8 @@
 		{
 			id: "6AACED7394EBC529"
 			title: "A Watering Can"
-			x: 12.412d
-			y: 12.05d
+			x: 20.5d
+			y: 4.0d
 			description: [
 				"Fill it, hold right-click over the field, watch."
 			]
@@ -942,10 +983,13 @@
 		{
 			id: "543250B54CA62841"
 			title: "Plant What You Cut"
-			x: 16.875d
-			y: 7.55d
+			x: 15.357d
+			y: 4.0d
 			description: [
 				"Leaves drop saplings. One back for each tree is a fair deal."
+			]
+			dependencies: [
+				"4904DF8BF5A01CBD"
 			]
 			rewards: [
 				{
@@ -987,8 +1031,8 @@
 		{
 			id: "16F667E5A71E70DA"
 			title: "A Very Large Tree"
-			x: 19.425d
-			y: 7.55d
+			x: 12.786d
+			y: 4.0d
 			description: [
 				"Four dark oak saplings in a square make one thick tree."
 			]
@@ -1035,10 +1079,12 @@
 		{
 			id: "587F95EC4F0C68B9"
 			title: "The Market"
-			x: 19.425d
-			y: 9.8d
+			x: 7.643d
+			y: 4.0d
 			description: [
 				"A shop for seeds and saplings. It wants emeralds. It has every plant that you can't find."
+				""
+				"{\"text\": \"Helper page: Farm helpers and the market\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/farm-helpers.md\"}}"
 			]
 			dependencies: [
 				"16F667E5A71E70DA"
@@ -1083,14 +1129,15 @@
 		{
 			id: "7D414B2A69CEBE41"
 			title: "A Real Farmer"
-			x: 16.875d
-			y: 9.8d
+			x: 2.3d
+			y: 6.5d
 			description: [
 				"Five hundred wheat. The bread problem is solved."
 			]
 			dependencies: [
 				"587F95EC4F0C68B9"
 			]
+			hide_dependency_lines: true
 			rewards: [
 				{
 					id: "5666E4BE550CD7F7"

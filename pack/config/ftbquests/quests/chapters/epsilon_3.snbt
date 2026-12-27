@@ -1,0 +1,1340 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "epsilon_3"
+	group: "6F128787035F7F80"
+	icon: {
+		Count: 1b
+		id: "tacz:gun_smith_table"
+	}
+	id: "46A49748F5D2497D"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/epsilon_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "7FEBE6F43F094859"
+			linked_quest: "5B6AB910475A9CF9"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "25B4A636E784B89E"
+			linked_quest: "6D3BA215DF8466CB"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "71B9DFE6E6FC3259"
+			title: "Real Guns"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Timeless and Classics Zero (TaCZ) adds real guns. First open Options, Controls, and find the TaCZ keys: reload, fire mode and refit. You will need them."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "tacz:gun_smith_table"
+			}
+			rewards: [
+				{
+					id: "7BF0087C713CB2AF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7EB5D52B0724D9B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 8
+				}
+				{
+					id: "63E0433804CDD886"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "72ED93D347E7ACE7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "65E87680C2F7EE00"
+			title: "Gun Smith Table"
+			x: 10.696d
+			y: 5.328d
+			description: [
+				"Press R on the Gun Smith Table for the recipe and place it in your workshop. Right-click it: every gun is listed by kind, with what it costs."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"71B9DFE6E6FC3259"
+			]
+			rewards: [
+				{
+					id: "36BE77ADADECD7A5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "19E8EACD60BD76A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "6388B5BBF4BB91F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 8
+				}
+				{
+					id: "5DEE8562BE7CE92A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "421C1A75B95EC976"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:gun_smith_table"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:gun_smith_table"
+						tag: {BlockId:"tacz:gun_smith_table"}
+					}
+				}
+			]
+		}
+		{
+			id: "4F863AD6A07C34FD"
+			title: "The First Pistol"
+			x: 13.972d
+			y: 5.573d
+			description: [
+				"Start with a pistol, like the Glock 17: it costs the least. Left-click shoots, right-click aims down the sights."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"65E87680C2F7EE00"
+			]
+			rewards: [
+				{
+					id: "79CF5BEFB3C13581"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "31050092025BDFC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 20
+				}
+				{
+					id: "228E9137653D59CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "3939074A9DACA576"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "01346105EE360AA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "56C6EEE181890794"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {GunId:"tacz:glock_17"}
+					}
+				}
+			]
+		}
+		{
+			id: "69E9DD7DC82B499C"
+			title: "Ammo Assembly Table"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"Rounds come from their own table, the Ammo Assembly Table. Make an Ammo Box too: it holds many rounds of one kind in one slot, and your gun reloads from it."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"4F863AD6A07C34FD"
+			]
+			rewards: [
+				{
+					id: "30348EFC3174C35A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "34376D226ACBBA7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 30
+				}
+				{
+					id: "0700115C6D0C5B7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 12
+				}
+				{
+					id: "6BD79542A4613A4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6AE3D0F8E688B35D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:ammo_box"
+					}
+				}
+				{
+					id: "2162E82D81FB0655"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:workbench_a"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:workbench_a"
+						tag: {BlockId:"tacz:ammo_workbench"}
+					}
+				}
+			]
+		}
+		{
+			id: "5249B072CCAAEF14"
+			title: "The Right Rounds"
+			x: 17.944d
+			y: 9.862d
+			description: [
+				"Hover over your gun: it says which round it takes. A Glock takes 9mm. Making the wrong round is the mistake everybody makes once."
+			]
+			dependencies: [
+				"69E9DD7DC82B499C"
+			]
+			rewards: [
+				{
+					id: "22BBC40A4BFBD1F6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "05EDDF6754B51BFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 32
+				}
+				{
+					id: "26DBEC324081954D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "5974368CDBE5A5BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4C7C24B75CFC5D30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:ammo"
+					}
+					count: 50L
+					icon: {
+						Count: 1b
+						id: "tacz:ammo"
+						tag: {AmmoId:"tacz:9mm"}
+					}
+				}
+			]
+		}
+		{
+			id: "24F3C751DAEF88CA"
+			title: "Target Practice"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"Place the Humanoid Target at the end of a long room and shoot it. It shows how hard each shot hits. Better a target than the cow."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"5249B072CCAAEF14"
+			]
+			rewards: [
+				{
+					id: "6FBB39948B75FAF1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4F71BF80303DABDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "6EEA2C0BF927B835"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "244EC170CF7501EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:target"
+					}
+				}
+			]
+		}
+		{
+			id: "6680FC8D6AE0EBD8"
+			title: "Aim for the Head"
+			x: 12.304d
+			y: 12.772d
+			description: [
+				"A hit on the head does more damage than a hit on the body. Try it on the target, then on something that moves."
+			]
+			dependencies: [
+				"24F3C751DAEF88CA"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:zombie_head"
+			}
+			rewards: [
+				{
+					id: "6CFCE6F8A6914D20"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "635BD3472457E4CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "675CCAE55EC00BD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "545848F1582295EB"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "062CF27446C4FD6C"
+			title: "Zombie Cleanup"
+			x: 9.028d
+			y: 12.527d
+			description: [
+				"Twenty zombies, with the gun. Go out at night and stay near a light, so you see them coming."
+			]
+			dependencies: [
+				"6680FC8D6AE0EBD8"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "1AE11D935EDE5A7F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "10EE713BA9BA9382"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "606EA4E91AE3F86F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6DD9C479C94D3AEC"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 20L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:zombie"}
+					}
+				}
+			]
+		}
+		{
+			id: "73613767AE3C2185"
+			title: "Attachment Table"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"This table makes sights, scopes, grips, stocks, bigger magazines and silencers. Right-click it to see which parts fit which guns."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"062CF27446C4FD6C"
+			]
+			rewards: [
+				{
+					id: "61A1EAA250408C7F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0DE1E13865E083C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "50BBBA2F8172BEF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "5ECB91E848B3C27F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "765C35CD1C7CBD62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:workbench_c"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:workbench_c"
+						tag: {BlockId:"tacz:attachment_workbench"}
+					}
+				}
+			]
+		}
+		{
+			id: "004C23FCC2D1BC75"
+			title: "Your Gun, Your Way"
+			x: 5.056d
+			y: 8.238d
+			description: [
+				"Hold the gun and press the refit key from Controls. Click a slot and pick a part. A scope helps far away, a grip keeps the gun steady, a silencer makes it quiet."
+			]
+			dependencies: [
+				"73613767AE3C2185"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "2AB345DB3E7CC595"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "01BE0490B6186D06"
+					type: "choice"
+					table_id: 2689721626760205418L
+				}
+				{
+					id: "46EECB70F44A347E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5BE741E395FF586E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1623DAC26FEE29F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:attachment"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:attachment"
+						tag: {AttachmentId:"tacz:grip_vertical_ranger"}
+					}
+				}
+			]
+		}
+		{
+			id: "47C998CFEA7EB8D2"
+			title: "A Second Gun"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Each kind of gun does one job well. Pick one below and build it at the Gun Smith Table. Remember: each one wants its own kind of round."
+			]
+			dependencies: [
+				"062CF27446C4FD6C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "tacz:modern_kinetic_gun"
+				tag: {GunId:"tacz:ak47"}
+			}
+			rewards: [
+				{
+					id: "6D3240C16480589E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "56B6B5B0011220D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "0AD9A4496440B98A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4593327355F0D0CC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "693A4E221C53F1F9"
+			title: "Shotgun"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Many small pellets: very strong up close, weak far away. Good for caves and doors."
+			]
+			dependencies: [
+				"47C998CFEA7EB8D2"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "tacz:modern_kinetic_gun"
+				tag: {GunId:"tacz:m870"}
+			}
+			rewards: [
+				{
+					id: "20188C3A752AC64B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "12A65B12ECBAEB6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "708B42A49590F779"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "63413B85FDB055E3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "16AE0ECEBCF009AA"
+			title: "Rifle"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Good at every distance. If you only keep one gun, keep this one."
+			]
+			dependencies: [
+				"47C998CFEA7EB8D2"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "tacz:modern_kinetic_gun"
+				tag: {GunId:"tacz:ak47"}
+			}
+			rewards: [
+				{
+					id: "74DDF7EA62AD513D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0B204978298B5454"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "63EB0AF8BB46DCE3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "47FA94693FEFCD00"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "768E9CD10BECF691"
+			title: "Submachine Gun"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Fires very fast and empties just as fast. Carry spare rounds in an ammo box."
+			]
+			dependencies: [
+				"47C998CFEA7EB8D2"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "tacz:modern_kinetic_gun"
+				tag: {GunId:"tacz:hk_mp5a5"}
+			}
+			rewards: [
+				{
+					id: "68791E19BE3DB550"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "45E315E950A001BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "4F57BC225AEC6094"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5D0FE45CBDAB5A8A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1AB8B3A8AE50E80A"
+			title: "Sniper Rifle"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"One slow and very hard shot. Put a scope on it and stay far away."
+			]
+			dependencies: [
+				"47C998CFEA7EB8D2"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "tacz:modern_kinetic_gun"
+				tag: {GunId:"tacz:ai_awp"}
+			}
+			rewards: [
+				{
+					id: "229A3C3B27AC53E0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "74894D699261AD61"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "0124E25C3567202E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7A4520A1349E8B38"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "631BA33FC528575F"
+			title: "Ammo Storage"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Iron Ammo Storage is a block that holds your spare rounds. Put it next to the Ammo Assembly Table, so they are close when you need them."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"69E9DD7DC82B499C"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "47946D3BA993E79E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "39A3CD039568E8CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 48
+				}
+				{
+					id: "7E923D02BC571C65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0C1024B4B9215C88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:ammo_storage"
+					}
+				}
+			]
+		}
+		{
+			id: "5AEFC3CEB053525B"
+			title: "Pegboard"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Hang it on a wall, then click it with a gun to hang the gun up. Guests will have questions."
+			]
+			dependencies: [
+				"4F863AD6A07C34FD"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "31D795C05BD18203"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "201F9C92D5037871"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:item_frame"
+					}
+					count: 4
+				}
+				{
+					id: "1B87E8CDD2051CB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0644C11926C8A044"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:gun_pegboard"
+					}
+				}
+			]
+		}
+		{
+			id: "1D164F3291EF9C8A"
+			title: "Glow Pegboard"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"The same pegboard, but it shines, so you find your guns in the dark."
+			]
+			dependencies: [
+				"5AEFC3CEB053525B"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2373CC2CF0339AA1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0AB4649BB840DA57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 4
+				}
+				{
+					id: "1C7BF70BDAFD7F3C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7ED43AAF0FFFC8AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:glow_gun_pegboard"
+					}
+				}
+			]
+		}
+		{
+			id: "3A14E377B81A80E3"
+			title: "Display Case"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"A glass case for your favorite gun. Purely for showing off."
+			]
+			dependencies: [
+				"004C23FCC2D1BC75"
+			]
+			shape: "heart"
+			optional: true
+			rewards: [
+				{
+					id: "3A551B89DB7A7309"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "239CF6F7F46726B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 4
+				}
+				{
+					id: "3C96917B358C8BCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "477074791DD2CF11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:gun_display_case"
+					}
+				}
+			]
+		}
+		{
+			id: "66E5ADCD7408D4A0"
+			title: "Ammo Box on Your Belt"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Curios meets TaCZ: in this pack the Ammo Box fits in a Curios slot, so it does not take a pocket. Open your inventory and use the small Curios button."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"69E9DD7DC82B499C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "tacz:ammo_box"
+			}
+			rewards: [
+				{
+					id: "5F20B8789024D632"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "426D1D19C1895D73"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 4
+				}
+				{
+					id: "01310317FE999BDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2CE0AF7C99DDE6F4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "322C7A9A61A22332"
+			title: "A Table by Machine"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"GregTech meets TaCZ: once you make steel, the LV Assembler builds a Gun Smith Table from steel plates, iron and a redstone block. Make one more for a friend."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"65E87680C2F7EE00"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5189F5F6798B067E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0430DE3D0437456E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+				}
+				{
+					id: "5DD62240B63ABDE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2ED8BC368249C754"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:gun_smith_table"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "554EC01E3B37D1E4"
+			title: "Gold Ammo Storage"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"GregTech meets Mekanism here: the MV Assembler builds it from steel plates, infused alloy and gold. It holds more than the iron one. The alloy is in Mu."
+			]
+			dependencies: [
+				"631BA33FC528575F"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "40CDBB56AD6A6FFD"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2F1A4DEF7DE3CB78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "17593BD6C908E5D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "24BCB75C347A6642"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3499ABDD844C9CF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:ammo_storage_gold"
+					}
+				}
+			]
+		}
+		{
+			id: "1C7080CBC11F1440"
+			title: "Diamond Ammo Storage"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"The HV Assembler upgrades the gold crate with reinforced alloy and diamonds. The biggest crate there is."
+			]
+			dependencies: [
+				"554EC01E3B37D1E4"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "1581C79F15B1F3F7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1243AFA0715E6CBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "4D0FBE37485772B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "5DFC8CDBCACFFB42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "29014326ED6D817D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:ammo_storage_diamond"
+					}
+				}
+			]
+		}
+		{
+			id: "71A7B2EEC83410D1"
+			title: "Moving Target"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"A target in a minecart. Put it on a rail loop and practice on something that does not stand still."
+			]
+			dependencies: [
+				"24F3C751DAEF88CA"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "6CF574CF5C2F3C0E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "15531F5F8B165ED6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rail"
+					}
+					count: 16
+				}
+				{
+					id: "121680703E86B7BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0CBEEDBB5D172AF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:target_minecart"
+					}
+				}
+			]
+		}
+	]
+	title: "Your First Gun"
+}

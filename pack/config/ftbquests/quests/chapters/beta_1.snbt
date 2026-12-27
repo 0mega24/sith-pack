@@ -10,245 +10,31 @@
 	id: "7E0465813A96986C"
 	images: [
 		{
-			x: 10.5d
-			y: 8.3d
-			width: 24.5d
-			height: 19.367d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/beta_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "0F97ECD19AEF082C"
+			linked_quest: "7EF276E47B1CF50A"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
-		{
-			id: "016B4BF59A5F8F5B"
-			title: "One Fat Book"
-			x: 1.787d
-			y: 4.3d
-			description: [
-				"Every mod's guide book fits inside this one; right-click to pick one. Shift+right-click a mod's block to switch to its book, and left-click the air to turn it back into the tome."
-			]
-			rewards: [
-				{
-					id: "0F5E931DBB73948E"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "0C01A788A7BE7E98"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:book"
-					}
-					count: 3
-				}
-				{
-					id: "4B3A7D7E16F53E19"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "633F14D9F1C4FA2C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "akashictome:tome"
-					}
-				}
-			]
-		}
-		{
-			id: "37DCA8E26BC2F584"
-			title: "Deep Pockets"
-			x: 4.762d
-			y: 4.3d
-			description: [
-				"A backpack takes upgrades later, like magnets and auto-pickup. Your pockets can finally relax."
-			]
-			shape: "gear"
-			size: 1.35d
-			rewards: [
-				{
-					id: "241C46D1D7C0EBC0"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "3109C0676FCD5EB2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sophisticatedbackpacks:iron_backpack"
-					}
-				}
-				{
-					id: "71A96F4202CA121A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "03B12E745152BE81"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sophisticatedbackpacks:backpack"
-					}
-				}
-			]
-		}
-		{
-			id: "70161D7B3A9D7ABB"
-			title: "Bed to Go"
-			x: 7.737d
-			y: 4.3d
-			description: [
-				"A bed that lives in your bag. It does not move the place where you wake up after dying."
-			]
-			rewards: [
-				{
-					id: "67BEB3360F0E296B"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "7221EED31E687EF7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:pumpkin_pie"
-					}
-					count: 4
-				}
-				{
-					id: "295A618350B6F4B0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "18F61BCCB3CC41B2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sleeping_bags:red_sleeping_bag"
-					}
-				}
-			]
-		}
-		{
-			id: "56183797481DAB2B"
-			title: "A Bigger Chest"
-			x: 3.275d
-			y: 6.55d
-			description: [
-				"Put two chests side by side. They become one with double the room."
-			]
-			rewards: [
-				{
-					id: "54EBE25636C27115"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "7F4DE39BEC234DDD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:oak_sign"
-					}
-					count: 2
-				}
-				{
-					id: "1CB3171C2D0BA446"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "596C5186A243DA08"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:chest"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "30B550C97C121C1D"
-			title: "The Same Chest Everywhere"
-			x: 6.25d
-			y: 6.55d
-			description: [
-				"Every ender chest opens the same box, and only you see your things in it."
-			]
-			rewards: [
-				{
-					id: "11B6636493B25FCB"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "302A037E301E68C7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:ender_pearl"
-					}
-					count: 4
-				}
-				{
-					id: "2BC4B6D8E7FA432A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "0CB321C4174CB85D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:ender_chest"
-					}
-				}
-			]
-		}
 		{
 			id: "3483C7D96E25DBC7"
 			title: "Four Walls"
-			x: 11.137d
-			y: 4.3d
+			x: 8.8d
+			y: 4.0d
 			description: [
 				"Stone does not burn, and creepers have trouble with it. Wood looks nicer. Do what you like."
 			]
@@ -292,8 +78,8 @@
 		{
 			id: "20019B0F6E63B30B"
 			title: "A Window"
-			x: 14.962d
-			y: 4.3d
+			x: 8.2d
+			y: 5.98d
 			description: [
 				"Smelt sand into glass, then six glass into sixteen panes."
 			]
@@ -340,8 +126,8 @@
 		{
 			id: "580ED05766BF212C"
 			title: "A Roof"
-			x: 18.787d
-			y: 4.3d
+			x: 8.8d
+			y: 7.96d
 			description: [
 				"Stairs make a good roof. Hold them, look at the edge, and they turn to face you."
 			]
@@ -388,8 +174,8 @@
 		{
 			id: "495388214DCA2485"
 			title: "Light Every Corner"
-			x: 16.875d
-			y: 6.55d
+			x: 8.8d
+			y: 11.92d
 			description: [
 				"Monsters appear only in full darkness. One torch lights a small room."
 			]
@@ -436,8 +222,8 @@
 		{
 			id: "2D7EA292BAC3BA44"
 			title: "A Fence"
-			x: 13.05d
-			y: 6.55d
+			x: 8.2d
+			y: 13.9d
 			description: [
 				"One and a half blocks high. Nothing on legs jumps over it, except a goat."
 			]
@@ -492,12 +278,14 @@
 		{
 			id: "35D5F5FB7520D876"
 			title: "Look Down"
-			x: 1.894d
-			y: 9.8d
+			x: 3.8d
+			y: 13.9d
 			description: [
 				"You see the floor more than any other part of the house."
 			]
-			hide_dependency_lines: true
+			dependencies: [
+				"2D7EA292BAC3BA44"
+			]
 			shape: "circle"
 			icon: {
 				Count: 1b
@@ -536,168 +324,15 @@
 			]
 		}
 		{
-			id: "2B4D1C8418657B90"
-			title: "Carpet"
-			x: 5.081d
-			y: 9.8d
-			description: [
-				"Two wool make three carpets. Bare feet approve."
-			]
-			dependencies: [
-				"35D5F5FB7520D876"
-			]
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "303532C70A7F48BB"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "1B285C67D11AF45E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:white_wool"
-					}
-					count: 4
-				}
-				{
-					id: "1B2773EDE80ACE0E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "132D4276C90C7113"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:white_carpet"
-					}
-					count: 9L
-				}
-			]
-		}
-		{
-			id: "2773BFBDA4CFB37E"
-			title: "Checkers"
-			x: 1.894d
-			y: 12.05d
-			description: [
-				"Polished diorite and polished deepslate, one of each, over and over."
-			]
-			dependencies: [
-				"35D5F5FB7520D876"
-			]
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "02C1C920ADB8F5A4"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "4EE695655311AFCB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:quartz_block"
-					}
-					count: 8
-				}
-				{
-					id: "2E40B97BE9685537"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "7851878F403E4A77"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:polished_diorite"
-					}
-					count: 8L
-				}
-				{
-					id: "3379D6EAEEC3C520"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:polished_deepslate"
-					}
-					count: 8L
-				}
-			]
-		}
-		{
-			id: "3EE2FA859B58569F"
-			title: "Moss"
-			x: 5.081d
-			y: 12.05d
-			description: [
-				"Bone meal on moss makes more moss. The floor grows."
-			]
-			dependencies: [
-				"35D5F5FB7520D876"
-			]
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "60CCA4403B07895C"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "5D6055F27F376622"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bone_meal"
-					}
-					count: 16
-				}
-				{
-					id: "7542B26947BAB335"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "6307E6A23DA3B645"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:moss_block"
-					}
-					count: 8L
-				}
-			]
-		}
-		{
 			id: "7FC5F34AD3472938"
 			title: "A Bedroom"
-			x: 8.588d
-			y: 9.8d
+			x: 3.8d
+			y: 9.94d
 			description: [
 				"A bed, a lamp and somewhere to put your shoes."
+			]
+			dependencies: [
+				"35D5F5FB7520D876"
 			]
 			rewards: [
 				{
@@ -754,10 +389,13 @@
 		{
 			id: "74E1B52FC660CFA7"
 			title: "A Workshop"
-			x: 12.412d
-			y: 9.8d
+			x: 4.4d
+			y: 7.96d
 			description: [
 				"Table, furnace, anvil, stonecutter: all in one place, so you stop looking for them."
+			]
+			dependencies: [
+				"7FC5F34AD3472938"
 			]
 			rewards: [
 				{
@@ -806,11 +444,18 @@
 		{
 			id: "6E563D865BD4894A"
 			title: "The House Critic"
-			x: 8.588d
-			y: 12.05d
+			x: 4.4d
+			y: 4.0d
 			description: [
 				"A card that scores the room you stand in, from one to ten. Once a day it also pays."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
 			]
+			dependencies: [
+				"74E1B52FC660CFA7"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "6123E93B3F9A15A0"
@@ -848,12 +493,415 @@
 			]
 		}
 		{
+			id: "016B4BF59A5F8F5B"
+			title: "One Fat Book"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"Every mod's guide book fits inside this one; right-click to pick one. Shift+right-click a mod's block to switch to its book, and left-click the air to turn it back into the tome."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"74E1B52FC660CFA7"
+			]
+			rewards: [
+				{
+					id: "0F5E931DBB73948E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0C01A788A7BE7E98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 3
+				}
+				{
+					id: "4B3A7D7E16F53E19"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "633F14D9F1C4FA2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "akashictome:tome"
+					}
+				}
+			]
+		}
+		{
+			id: "37DCA8E26BC2F584"
+			title: "Deep Pockets"
+			x: 1.6d
+			y: 9.94d
+			description: [
+				"A backpack takes upgrades later, like magnets and auto-pickup. Your pockets can finally relax."
+				""
+				"{\"text\": \"Helper page: Backpacks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/backpacks.md\"}}"
+			]
+			dependencies: [
+				"7FC5F34AD3472938"
+			]
+			shape: "gear"
+			size: 1.35d
+			rewards: [
+				{
+					id: "241C46D1D7C0EBC0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3109C0676FCD5EB2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+				}
+				{
+					id: "71A96F4202CA121A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "03B12E745152BE81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:backpack"
+					}
+				}
+			]
+		}
+		{
+			id: "70161D7B3A9D7ABB"
+			title: "Bed to Go"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"A bed that lives in your bag. It does not move the place where you wake up after dying."
+			]
+			dependencies: [
+				"7FC5F34AD3472938"
+			]
+			rewards: [
+				{
+					id: "67BEB3360F0E296B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7221EED31E687EF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:pumpkin_pie"
+					}
+					count: 4
+				}
+				{
+					id: "295A618350B6F4B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "18F61BCCB3CC41B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sleeping_bags:red_sleeping_bag"
+					}
+				}
+			]
+		}
+		{
+			id: "56183797481DAB2B"
+			title: "A Bigger Chest"
+			x: 10.4d
+			y: 5.98d
+			description: [
+				"Put two chests side by side. They become one with double the room."
+			]
+			dependencies: [
+				"3483C7D96E25DBC7"
+			]
+			rewards: [
+				{
+					id: "54EBE25636C27115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7F4DE39BEC234DDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_sign"
+					}
+					count: 2
+				}
+				{
+					id: "1CB3171C2D0BA446"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "596C5186A243DA08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "30B550C97C121C1D"
+			title: "The Same Chest Everywhere"
+			x: 11.0d
+			y: 7.96d
+			description: [
+				"Every ender chest opens the same box, and only you see your things in it."
+			]
+			dependencies: [
+				"56183797481DAB2B"
+			]
+			rewards: [
+				{
+					id: "11B6636493B25FCB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "302A037E301E68C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "2BC4B6D8E7FA432A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0CB321C4174CB85D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "2B4D1C8418657B90"
+			title: "Carpet"
+			x: 6.0d
+			y: 13.9d
+			description: [
+				"Two wool make three carpets. Bare feet approve."
+			]
+			dependencies: [
+				"35D5F5FB7520D876"
+			]
+			rewards: [
+				{
+					id: "303532C70A7F48BB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1B285C67D11AF45E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 4
+				}
+				{
+					id: "1B2773EDE80ACE0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "132D4276C90C7113"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_carpet"
+					}
+					count: 9L
+				}
+			]
+		}
+		{
+			id: "2773BFBDA4CFB37E"
+			title: "Checkers"
+			x: 1.6d
+			y: 13.9d
+			description: [
+				"Polished diorite and polished deepslate, one of each, over and over."
+			]
+			dependencies: [
+				"2B4D1C8418657B90"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "02C1C920ADB8F5A4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4EE695655311AFCB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz_block"
+					}
+					count: 8
+				}
+				{
+					id: "2E40B97BE9685537"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7851878F403E4A77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:polished_diorite"
+					}
+					count: 8L
+				}
+				{
+					id: "3379D6EAEEC3C520"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:polished_deepslate"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3EE2FA859B58569F"
+			title: "Moss"
+			x: 4.4d
+			y: 11.92d
+			description: [
+				"Bone meal on moss makes more moss. The floor grows."
+			]
+			dependencies: [
+				"2B4D1C8418657B90"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "60CCA4403B07895C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5D6055F27F376622"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "7542B26947BAB335"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6307E6A23DA3B645"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:moss_block"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
 			id: "7ADE6D5F31025186"
 			title: "Upstairs, Fast"
-			x: 12.412d
-			y: 12.05d
+			x: 8.2d
+			y: 9.94d
 			description: [
 				"Two elevator blocks above each other. Jump goes up, crouch goes down."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"580ED05766BF212C"
 			]
 			rewards: [
 				{
@@ -895,11 +943,15 @@
 		{
 			id: "59DA63DD5B04AF12"
 			title: "Glow Up"
-			x: 10.5d
-			y: 14.3d
+			x: 6.6d
+			y: 11.92d
 			description: [
-				"Craft HDPE sheets into Mekanism Additions glow panels to light a base."
+				"Craft HDPE sheets into Mekanism Additions glow panels to light a base. HDPE comes from Mekanism, see Mu."
 			]
+			dependencies: [
+				"495388214DCA2485"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -941,10 +993,15 @@
 		{
 			id: "0E23498C468EED2A"
 			title: "Block Party"
-			x: 15.919d
-			y: 9.8d
+			x: 11.0d
+			y: 4.0d
 			description: [
 				"Place many blocks at once. Your clicking finger sends its thanks."
+				""
+				"{\"text\": \"Helper page: Mining, building and wands\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/gadgets.md\"}}"
+			]
+			dependencies: [
+				"3483C7D96E25DBC7"
 			]
 			rewards: [
 				{
@@ -985,10 +1042,13 @@
 		{
 			id: "1BE3D63EF912AF07"
 			title: "A Builder's Wand"
-			x: 19.106d
-			y: 9.8d
+			x: 6.6d
+			y: 4.0d
 			description: [
 				"Click a wall and it grows by one row. It takes the blocks from your bag."
+			]
+			dependencies: [
+				"3483C7D96E25DBC7"
 			]
 			rewards: [
 				{
@@ -1029,11 +1089,15 @@
 		{
 			id: "336BCC993EEBC872"
 			title: "Item Magnet"
-			x: 15.919d
-			y: 12.05d
+			x: 2.2d
+			y: 11.92d
 			description: [
-				"The Item Dislocator pulls dropped items to you. Your knees will thank you."
+				"The Item Dislocator pulls dropped items to you. Your knees will thank you. It needs draconium, see Delta."
 			]
+			dependencies: [
+				"37DCA8E26BC2F584"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -1074,10 +1138,13 @@
 		{
 			id: "6468ACAE651E630B"
 			title: "Floating Foundation"
-			x: 19.106d
-			y: 12.05d
+			x: 6.6d
+			y: 7.96d
 			description: [
 				"You can place an Angel Block in mid air. Gravity files a complaint."
+			]
+			dependencies: [
+				"580ED05766BF212C"
 			]
 			rewards: [
 				{
@@ -1118,10 +1185,15 @@
 		{
 			id: "2E95DFD28E633B32"
 			title: "Helping Hands"
-			x: 17.512d
-			y: 14.3d
+			x: 2.2d
+			y: 7.96d
 			description: [
 				"The User right-clicks with an item, while the Breaker and Placer work on blocks."
+				""
+				"{\"text\": \"Helper page: Cyclic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cyclic.md\"}}"
+			]
+			dependencies: [
+				"74E1B52FC660CFA7"
 			]
 			rewards: [
 				{

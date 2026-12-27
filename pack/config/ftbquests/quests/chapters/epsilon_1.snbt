@@ -5,50 +5,207 @@
 	group: "6F128787035F7F80"
 	icon: {
 		Count: 1b
-		id: "tacz:ammo_box"
+		id: "minecraft:shield"
 	}
 	id: "67546B084FCCB098"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/epsilon_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "43975BD5397C0CCE"
+			linked_quest: "3EF21C3A0C518715"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "49A35AA1F0FA2801"
+			linked_quest: "7D58B36BDB857695"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "76335A1D80B101AA"
-			title: "Suit Up"
-			x: 2.85d
-			y: 4.3d
+			id: "006C3B5ADE791DAC"
+			title: "Wait for the Swing"
+			x: 8.8d
+			y: 4.0d
 			description: [
-				"Hard difficulty punishes bare skin. Bring a diamond sword and chestplate or better before you pick a fight."
+				"After each hit, a small sword under the crosshair fills up again. Hit when it is full. Fast clicking does almost no damage: that is the mistake everybody makes."
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:iron_sword"
+			}
 			rewards: [
 				{
-					id: "41FF29DC50646B1F"
+					id: "2F49B7896B111964"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 1
 				}
 				{
-					id: "124739B4DD2199F9"
+					id: "6C93F3C4069748F3"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "minecraft:cooked_beef"
 					}
-					count: 32
+					count: 8
 				}
 				{
-					id: "4C85B8FF6F82E71D"
+					id: "39289E82C64EED14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1CCB8D18FE0AFD3E"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6571F17F72497219"
+			title: "Jump and Hit"
+			x: 8.2d
+			y: 5.98d
+			description: [
+				"Jump, and hit while you fall down again. Little stars fly out: that is a critical hit, and it does more damage."
+			]
+			dependencies: [
+				"006C3B5ADE791DAC"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:stone_sword"
+			}
+			rewards: [
+				{
+					id: "0AECFE8FD2FF45BC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4DC4557E179EF562"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "3812C999056F86EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47D25D310B6031C5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "11E1DBFCCA64A2C9"
+			title: "Not Today"
+			x: 8.8d
+			y: 7.96d
+			description: [
+				"Hold a shield in your second hand (F moves an item there) and hold right-click. Let a skeleton shoot at you: arrows bounce off. An axe can knock the shield down for a moment."
+			]
+			dependencies: [
+				"6571F17F72497219"
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:shield"
+			}
+			rewards: [
+				{
+					id: "6BAE552F13D8CF46"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5B00FC051F2D7F75"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "7FD0BEB2BBB1F4CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "23674D9ACADBC7C1"
+					type: "advancement"
+					advancement: "minecraft:story/deflect_arrow"
+				}
+			]
+		}
+		{
+			id: "57FDD50F8BEFF151"
+			title: "Head to Toe"
+			x: 8.8d
+			y: 11.92d
+			description: [
+				"A full iron set: helmet, chestplate, leggings and boots. Right-click with a piece to put it on. Each piece takes a bit off every hit, so wear all four."
+			]
+			dependencies: [
+				"11E1DBFCCA64A2C9"
+			]
+			rewards: [
+				{
+					id: "01488F0A6171DFA2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "09B97B2370A0BCFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "5C3F62D3CEF8D789"
 					type: "item"
 					item: {
 						Count: 1b
@@ -59,30 +216,145 @@
 			]
 			tasks: [
 				{
-					id: "4396BC32D96570C1"
+					id: "5A6B816E5CB3D821"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:diamond_sword"
+						id: "minecraft:iron_helmet"
 					}
 				}
 				{
-					id: "39053F8BB2579360"
+					id: "15B3AD4FDD9AFC1A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:diamond_chestplate"
+						id: "minecraft:iron_chestplate"
 					}
+				}
+				{
+					id: "43C581E0623C9FD6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_leggings"
+					}
+				}
+				{
+					id: "220E3F7F5F431D3D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_boots"
+					}
+				}
+			]
+		}
+		{
+			id: "4376A6FBF7213881"
+			title: "Arrows"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"Flint on top, a stick in the middle, a feather below: four arrows. Flint falls out of gravel now and then."
+			]
+			dependencies: [
+				"57FDD50F8BEFF151"
+			]
+			rewards: [
+				{
+					id: "67C0FA84BA89CDD8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "795ACC90FDDD2C70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 8
+				}
+				{
+					id: "015343932E2E960C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5CA5DA526F348D99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "4F8D116F15E47C65"
+			title: "Take Aim"
+			x: 3.8d
+			y: 13.9d
+			description: [
+				"Hold right-click to pull the bow, let go to shoot. A full pull flies far and hits hard. For things far away, aim a little above them."
+			]
+			dependencies: [
+				"4376A6FBF7213881"
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:bow"
+			}
+			rewards: [
+				{
+					id: "25B728BBD05FC656"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "664129144CBA2782"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "000897C3F464BFE0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "112FCB16D249BD31"
+					type: "advancement"
+					advancement: "minecraft:adventure/shoot_arrow"
 				}
 			]
 		}
 		{
 			id: "7628AD5B4E623267"
 			title: "Arm's Length"
-			x: 6.675d
-			y: 4.3d
+			x: 3.8d
+			y: 9.94d
 			description: [
-				"Some bosses fly or hit hard up close, so bring a bow and plenty of arrows."
+				"Some fights are better from far away: creepers, witches, and every boss that flies. Bring a bow and a full stack of arrows."
+			]
+			dependencies: [
+				"4F8D116F15E47C65"
 			]
 			rewards: [
 				{
@@ -132,10 +404,13 @@
 		{
 			id: "31C093ADD41AAD62"
 			title: "Combat Snacks"
-			x: 4.762d
-			y: 6.55d
+			x: 4.4d
+			y: 7.96d
 			description: [
-				"Golden apples heal you and add extra hearts in the middle of a fight. Chew fast."
+				"Eight gold ingots around an apple make a golden apple. Eat one in a hard fight: it heals you and gives you extra yellow hearts for a while."
+			]
+			dependencies: [
+				"7628AD5B4E623267"
 			]
 			rewards: [
 				{
@@ -175,41 +450,35 @@
 			]
 		}
 		{
-			id: "65E87680C2F7EE00"
-			title: "Gunsmith Starter"
-			x: 11.137d
-			y: 4.3d
+			id: "76335A1D80B101AA"
+			title: "Suit Up"
+			x: 4.4d
+			y: 4.0d
 			description: [
-				"Craft the Gun Smith Table from logs, iron and an iron block. All guns are built there from raw materials."
+				"A diamond sword and a diamond chestplate. With these, the iron set, four golden apples and a bow, you are ready for your first real fight. Keep the iron pieces as spares."
 			]
-			shape: "hexagon"
-			size: 1.35d
+			dependencies: [
+				"31C093ADD41AAD62"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
-					id: "36BE77ADADECD7A5"
+					id: "41FF29DC50646B1F"
 					type: "xp_levels"
 					xp_levels: 3
 				}
 				{
-					id: "19E8EACD60BD76A6"
+					id: "124739B4DD2199F9"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:iron_ingot"
+						id: "minecraft:cooked_beef"
 					}
-					count: 16
+					count: 32
 				}
 				{
-					id: "6388B5BBF4BB91F5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:oak_log"
-					}
-					count: 8
-				}
-				{
-					id: "5DEE8562BE7CE92A"
+					id: "4C85B8FF6F82E71D"
 					type: "item"
 					item: {
 						Count: 1b
@@ -220,514 +489,150 @@
 			]
 			tasks: [
 				{
-					id: "421C1A75B95EC976"
+					id: "4396BC32D96570C1"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "tacz:gun_smith_table"
+						id: "minecraft:diamond_sword"
 					}
-					icon: {
+				}
+				{
+					id: "39053F8BB2579360"
+					type: "item"
+					item: {
 						Count: 1b
-						id: "tacz:gun_smith_table"
-						tag: {BlockId:"tacz:gun_smith_table"}
+						id: "minecraft:diamond_chestplate"
 					}
 				}
 			]
 		}
 		{
-			id: "4F863AD6A07C34FD"
-			title: "Pew Beginnings"
-			x: 14.962d
-			y: 4.3d
+			id: "74A4B2CD539724E6"
+			title: "Pick a Favorite"
+			x: 6.0d
+			y: 5.98d
 			description: [
-				"Start with a pistol or the short double barrel; they cost little iron. Check Controls for reload and fire mode keys."
+				"A sword is quick, an axe is slow and strong, a crossbow reaches far. Try one or try all. There is no wrong answer, only wrong timing."
 			]
 			dependencies: [
-				"65E87680C2F7EE00"
+				"006C3B5ADE791DAC"
 			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:iron_axe"
+			}
 			rewards: [
 				{
-					id: "79CF5BEFB3C13581"
+					id: "36BD43B71271FDCF"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 1
 				}
 				{
-					id: "31050092025BDFC7"
+					id: "2853F81DF149D545"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:copper_ingot"
-					}
-					count: 20
-				}
-				{
-					id: "228E9137653D59CF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:gunpowder"
+						id: "minecraft:stick"
 					}
 					count: 8
 				}
 				{
-					id: "3939074A9DACA576"
+					id: "32555D085DD7D3E1"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "01346105EE360AA1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "56C6EEE181890794"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "tacz:modern_kinetic_gun"
-					}
-					icon: {
-						Count: 1b
-						id: "tacz:modern_kinetic_gun"
-						tag: {GunId:"tacz:glock_17"}
-					}
+					id: "15D13EDBCF1EBA04"
+					type: "checkmark"
 				}
 			]
 		}
 		{
-			id: "69E9DD7DC82B499C"
-			title: "Bullet Bakery"
-			x: 18.787d
-			y: 4.3d
+			id: "40033E90AE89844B"
+			title: "The Axe"
+			x: 6.6d
+			y: 7.96d
 			description: [
-				"The Ammo Workbench recipe needs an ammo box. Each ammo type fits only its own guns, however hard you push."
+				"An iron axe hits harder than a sword, but it needs longer to fill up again. Hit a mob that holds a shield with it, and the shield goes down."
 			]
 			dependencies: [
-				"4F863AD6A07C34FD"
+				"74A4B2CD539724E6"
 			]
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
-					id: "30348EFC3174C35A"
+					id: "421CD7835A75F164"
 					type: "xp_levels"
-					xp_levels: 4
+					xp_levels: 1
 				}
 				{
-					id: "34376D226ACBBA7C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:copper_ingot"
-					}
-					count: 30
-				}
-				{
-					id: "0700115C6D0C5B7F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:gunpowder"
-					}
-					count: 12
-				}
-				{
-					id: "6BD79542A4613A4F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "6AE3D0F8E688B35D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "tacz:ammo_box"
-					}
-				}
-				{
-					id: "2162E82D81FB0655"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "tacz:workbench_a"
-					}
-					icon: {
-						Count: 1b
-						id: "tacz:workbench_a"
-						tag: {BlockId:"tacz:ammo_workbench"}
-					}
-				}
-			]
-		}
-		{
-			id: "5249B072CCAAEF14"
-			title: "Stock Up"
-			x: 18.787d
-			y: 6.55d
-			description: [
-				"Make a stack of rounds for your gun; copper and gunpowder make most of them. An empty gun is just an awkward club."
-			]
-			dependencies: [
-				"69E9DD7DC82B499C"
-			]
-			rewards: [
-				{
-					id: "22BBC40A4BFBD1F6"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "05EDDF6754B51BFE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:copper_ingot"
-					}
-					count: 32
-				}
-				{
-					id: "26DBEC324081954D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:gunpowder"
-					}
-					count: 16
-				}
-				{
-					id: "5974368CDBE5A5BB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "4C7C24B75CFC5D30"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "tacz:ammo"
-					}
-					count: 50L
-					icon: {
-						Count: 1b
-						id: "tacz:ammo"
-						tag: {AmmoId:"tacz:9mm"}
-					}
-				}
-			]
-		}
-		{
-			id: "24F3C751DAEF88CA"
-			title: "Bullseye Practice"
-			x: 14.962d
-			y: 6.55d
-			description: [
-				"A target shows your damage. Gunfire attracts monsters, so practice behind walls."
-			]
-			dependencies: [
-				"5249B072CCAAEF14"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "6FBB39948B75FAF1"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "4F71BF80303DABDF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:copper_ingot"
-					}
-					count: 16
-				}
-				{
-					id: "6EEA2C0BF927B835"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "244EC170CF7501EA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "tacz:target"
-					}
-				}
-			]
-		}
-		{
-			id: "062CF27446C4FD6C"
-			title: "Zombie Cleanup"
-			x: 11.137d
-			y: 6.55d
-			description: [
-				"Clear a night's worth of zombies; headshots do extra damage. They were not using those heads."
-			]
-			dependencies: [
-				"24F3C751DAEF88CA"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "1AE11D935EDE5A7F"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "10EE713BA9BA9382"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:gunpowder"
-					}
-					count: 16
-				}
-				{
-					id: "606EA4E91AE3F86F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "6DD9C479C94D3AEC"
-					type: "kill"
-					entity: "minecraft:zombie"
-					value: 20L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:zombie"}
-					}
-				}
-			]
-		}
-		{
-			id: "73613767AE3C2185"
-			title: "Bolt-On Shop"
-			x: 2.85d
-			y: 9.8d
-			description: [
-				"The Attachment Workbench builds sights, grips, magazines and silencers."
-			]
-			rewards: [
-				{
-					id: "61A1EAA250408C7F"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "0DE1E13865E083C1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:redstone"
-					}
-					count: 16
-				}
-				{
-					id: "50BBBA2F8172BEF5"
+					id: "4C975B09D9597F03"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "minecraft:iron_ingot"
 					}
-					count: 8
+					count: 2
 				}
 				{
-					id: "5ECB91E848B3C27F"
+					id: "3209DD3F0FE49BC0"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "765C35CD1C7CBD62"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "tacz:workbench_c"
-					}
-					icon: {
-						Count: 1b
-						id: "tacz:workbench_c"
-						tag: {BlockId:"tacz:attachment_workbench"}
-					}
-				}
-			]
-		}
-		{
-			id: "004C23FCC2D1BC75"
-			title: "Custom Job"
-			x: 6.675d
-			y: 9.8d
-			description: [
-				"Fit an attachment in the gun's refit screen. A silencer makes you much harder to hear, and your neighbors approve."
-			]
-			dependencies: [
-				"73613767AE3C2185"
-			]
-			shape: "hexagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "2AB345DB3E7CC595"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "01BE0490B6186D06"
-					type: "choice"
-					table_id: 2689721626760205418L
-				}
-				{
-					id: "46EECB70F44A347E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "5BE741E395FF586E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "1623DAC26FEE29F3"
+					id: "05AC619637DDAA37"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "tacz:attachment"
-					}
-					icon: {
-						Count: 1b
-						id: "tacz:attachment"
-						tag: {AttachmentId:"tacz:grip_vertical_ranger"}
+						id: "minecraft:iron_axe"
 					}
 				}
 			]
 		}
 		{
-			id: "631BA33FC528575F"
-			title: "Ammo Pantry"
-			x: 10.5d
-			y: 9.8d
+			id: "3F9F7DEFFF34005B"
+			title: "The Crossbow"
+			x: 4.4d
+			y: 11.92d
 			description: [
-				"Ammo Storage is a block that holds your spare rounds. Like a snack drawer, but louder."
+				"Hold right-click until it is loaded, then click to shoot. It stays loaded while you walk around. Press R on it for the recipe."
 			]
 			dependencies: [
-				"004C23FCC2D1BC75"
+				"74A4B2CD539724E6"
 			]
-			optional: true
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
-					id: "47946D3BA993E79E"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "39A3CD039568E8CE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:copper_ingot"
-					}
-					count: 48
-				}
-				{
-					id: "7E923D02BC571C65"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "0C1024B4B9215C88"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "tacz:ammo_storage"
-					}
-				}
-			]
-		}
-		{
-			id: "5AEFC3CEB053525B"
-			title: "Trophy Wall"
-			x: 14.325d
-			y: 9.8d
-			description: [
-				"Hang your collection on a pegboard. Guests will have questions."
-			]
-			dependencies: [
-				"631BA33FC528575F"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "31D795C05BD18203"
+					id: "7FCEC59D8C819563"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "201F9C92D5037871"
+					id: "4FAB9A7B10923779"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:item_frame"
+						id: "minecraft:arrow"
 					}
-					count: 4
+					count: 16
 				}
 				{
-					id: "1B87E8CDD2051CB8"
+					id: "34E53AD7E30DC5C5"
 					type: "item"
 					item: {
 						Count: 1b
@@ -738,53 +643,55 @@
 			]
 			tasks: [
 				{
-					id: "0644C11926C8A044"
+					id: "73B269EBB54BBC87"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "tacz:gun_pegboard"
+						id: "minecraft:crossbow"
 					}
 				}
 			]
 		}
 		{
-			id: "2385AF0B3D549736"
-			title: "Big Bore"
-			x: 18.15d
-			y: 9.8d
+			id: "60345ACF10024672"
+			title: "The Trident"
+			x: 6.6d
+			y: 4.0d
 			description: [
-				"Take on a Ravager with a rifle or a shotgun. It will not wait politely."
+				"You can't craft it. Drowned, the zombies that live in water, sometimes hold one and drop it. Throw it with right-click."
 			]
 			dependencies: [
-				"5AEFC3CEB053525B"
+				"74A4B2CD539724E6"
 			]
+			shape: "diamond"
+			size: 1.1d
 			optional: true
 			rewards: [
 				{
-					id: "15A7D499A75C2CAA"
+					id: "2FA48CFEDCE8C4DD"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 5
 				}
 				{
-					id: "347493A48703ADC2"
+					id: "516DFCCBAACF1202"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:gunpowder"
+						id: "minecraft:prismarine_shard"
 					}
-					count: 32
+					count: 8
 				}
 				{
-					id: "2A5D68A6853AC8A6"
+					id: "14035C76B85F08DE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 8
+					count: 5
 				}
 				{
-					id: "3133E8033F8C1FA3"
+					id: "4079A3CF4A1244E9"
 					type: "item"
 					item: {
 						Count: 1b
@@ -795,15 +702,583 @@
 			]
 			tasks: [
 				{
-					id: "05D1EDB417162C7F"
+					id: "486F258B2D3E9D11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:trident"
+					}
+				}
+			]
+		}
+		{
+			id: "690B3B7EA5DBD9C5"
+			title: "A Bow From a Twig"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"Botania meets More Bows and Arrows: one livingwood twig, two string and a blaze rod, a bone or an amethyst shard make a special bow. No plain bow needed. Any one of the three is enough. The twig is in Nu."
+				""
+				"{\"text\": \"Helper page: Bows, arrows and metal armor\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/bows-armor.md\"}}"
+			]
+			dependencies: [
+				"74A4B2CD539724E6"
+			]
+			dependency_requirement: "one_completed"
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "58F8C65B2226C6A0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7B81C1C3CAC4FB81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 4
+				}
+				{
+					id: "3BA481E3BF5238A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5FC4963F7CB09E6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:blaze_bow"
+					}
+				}
+				{
+					id: "17941DF26C432A69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:bone_bow"
+					}
+				}
+				{
+					id: "0EF51381C5323EBB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "more_bows_and_arrows:amethyst_bow"
+					}
+				}
+			]
+		}
+		{
+			id: "3697B920ABFB281F"
+			title: "The Armor Bar"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"Look above your hearts: little shirts show how much armor you wear. Full shirts, fewer lost hearts. Armor wears down, so mend it on an anvil."
+			]
+			dependencies: [
+				"57FDD50F8BEFF151"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:iron_chestplate"
+			}
+			rewards: [
+				{
+					id: "4E41213650B0C437"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7B96617133D36133"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "29BF3EEE5A7D50DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "59A8E6AF109A0B49"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "76B020A77A294E5F"
+			title: "Milk Fixes It"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"A bucket of milk removes every effect: poison, wither, and sadly also the good ones. Keep one in your bag for bad days."
+			]
+			dependencies: [
+				"31C093ADD41AAD62"
+			]
+			rewards: [
+				{
+					id: "013BC8EC91728E9D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "04C2A5A10D3057FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+				}
+				{
+					id: "438A8EC7D4CC14B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "12D4BFBA0797971B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "249B82CCDA0C9718"
+			title: "Glowing Arrows"
+			x: 1.6d
+			y: 9.94d
+			description: [
+				"Powah meets plain archery: four arrows and glowstone dust in a powered Energizing Orb (see Kappa) make eight spectral arrows. A mob hit by one glows through walls."
+			]
+			dependencies: [
+				"7628AD5B4E623267"
+			]
+			rewards: [
+				{
+					id: "0F4622D48C5A8E51"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0327731C8392787E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 4
+				}
+				{
+					id: "4400CB9AB1B02B13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "72988B0E831E05A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spectral_arrow"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6A179A4BD10CCAF6"
+			title: "The Shiny Apple"
+			x: 2.2d
+			y: 7.96d
+			description: [
+				"In this pack the enchanted golden apple can be crafted. It costs a lot of gold, so press R on it first. Save it for a boss."
+			]
+			dependencies: [
+				"31C093ADD41AAD62"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7FD8572CEABAE858"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "48509A4D425E830E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+				{
+					id: "60D05DE0FA9DB6B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "017A14DC5AF530E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "12AC979F020A4F95"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_golden_apple"
+					}
+				}
+			]
+		}
+		{
+			id: "175A2EEAE4819444"
+			title: "Gear With a Name"
+			x: 2.2d
+			y: 4.0d
+			description: [
+				"Some mobs drop gear with a colored name. That is Apotheosis: the color says how rare it is, and the lines below say what extra it does. Hover over it to read them."
+			]
+			dependencies: [
+				"76335A1D80B101AA"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "apotheosis:common_material"
+			}
+			rewards: [
+				{
+					id: "61642404B2E5FB2C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4E83E349D65FF091"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "513FE525F62030D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "14A10BB3C03583CD"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1A568D0606EB9194"
+			title: "Scrap It"
+			x: 1.6d
+			y: 5.98d
+			description: [
+				"EvilCraft meets Apotheosis: a dark gem, two iron ingots and a string make two common materials. A Salvaging Table also breaks named gear you do not want into these."
+			]
+			dependencies: [
+				"175A2EEAE4819444"
+			]
+			rewards: [
+				{
+					id: "2F1485C710836B83"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "772A45F7FB322F4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+				}
+				{
+					id: "5D02EBD4DD7F01F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6CF75D137C839640"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:common_material"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2B5E8EFC87EA2B8C"
+			title: "Wear What You Like"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"Cosmetic Armor Reworked gives you extra slots in the inventory for armor that only shows. It works with armor from every mod: wear Mekanism steel, look like leather."
+			]
+			dependencies: [
+				"57FDD50F8BEFF151"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:leather_chestplate"
+			}
+			rewards: [
+				{
+					id: "52B32B97D7582D7E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "07B22FBE824CC9C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather_helmet"
+					}
+				}
+				{
+					id: "73CAD45E1D84099F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0C80B4E1B27C0087"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "285708CC2094F495"
+			title: "Skeletons"
+			x: 11.0d
+			y: 7.96d
+			description: [
+				"Shield up, walk in close, lower the shield, hit, shield up again. They shoot faster than you think."
+			]
+			dependencies: [
+				"11E1DBFCCA64A2C9"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "1B5AB48E80231411"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6B6BC42DF17ECF62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "4690106ABC9553FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1DF4AA62B5CD8D2B"
 					type: "kill"
-					entity: "minecraft:ravager"
+					entity: "minecraft:skeleton"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:skeleton"}
+					}
+				}
+			]
+		}
+		{
+			id: "7CA63482402914D9"
+			title: "Enderman"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"Do not look at its face. If you do, stand under a roof two blocks high: it is too tall to follow you in."
+			]
+			dependencies: [
+				"006C3B5ADE791DAC"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "0288E3A8E7DD36C4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "596439C6BAC77F7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "0C73E04A471896BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5F2F2C88F868AC3B"
+					type: "kill"
+					entity: "minecraft:enderman"
 					value: 1L
 					icon: {
 						Count: 1b
 						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:ravager"}
+						tag: {EntityName:"minecraft:enderman"}
 					}
+				}
+			]
+		}
+		{
+			id: "62608803EE90F789"
+			title: "Long Shot"
+			x: 6.0d
+			y: 13.9d
+			description: [
+				"Hit a skeleton with an arrow from far away, at least fifty blocks. Use a hill and a full pull."
+			]
+			dependencies: [
+				"4F8D116F15E47C65"
+			]
+			size: 0.85d
+			icon: {
+				Count: 1b
+				id: "minecraft:bow"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "13C1B0043DF42CC7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "189CB7A3D4D4EFEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spectral_arrow"
+					}
+					count: 8
+				}
+				{
+					id: "3CEF961C057A93AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0B76550C6DE567E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "70821A43DA4D40AC"
+					type: "advancement"
+					advancement: "minecraft:adventure/sniper_duel"
 				}
 			]
 		}

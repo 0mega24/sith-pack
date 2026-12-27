@@ -5,48 +5,65 @@
 	group: "773F0C28C140F185"
 	icon: {
 		Count: 1b
-		id: "computercraft:turtle_normal"
+		id: "laserio:laser_node"
 	}
 	id: "75199C53B3240F38"
 	images: [
 		{
-			x: 10.5d
-			y: 3.3d
-			width: 24.5d
-			height: 7.7d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/iota_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "1D75588EE3C090F9"
+			linked_quest: "25F0905F4BCA8CEE"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "46D1B98906DE89D0"
+			linked_quest: "6BCF3CDB18927C28"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "4C7C5B89AF063CD4"
-			title: "Hello World"
-			x: 1.894d
-			y: 4.3d
+			id: "78642FFC70781FDF"
+			title: "Three Pipes"
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"Right-click it and type help. Programs are written in Lua, and disks carry them."
+				"Pipez has a pipe for items, one for fluids and one for power. Pipes join when they touch, and they connect to any box or machine they touch. Make a few of each."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
 			]
 			rewards: [
 				{
-					id: "14FC43FEC324D26E"
+					id: "04473690CA245FDD"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "644C58539BD84756"
+					id: "467891B89924DA4B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:gold_ingot"
+						id: "pipez:basic_upgrade"
 					}
-					count: 8
+					count: 2
 				}
 				{
-					id: "34CA8A40F977B4EC"
+					id: "697C5050B03B6823"
 					type: "item"
 					item: {
 						Count: 1b
@@ -57,179 +74,849 @@
 			]
 			tasks: [
 				{
-					id: "3D00AE6AACA03157"
+					id: "779A125173587151"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "computercraft:computer_normal"
-					}
-				}
-				{
-					id: "62CC541043FD0C3E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "computercraft:disk_drive"
-					}
-				}
-				{
-					id: "77D16F66DD163CD7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "computercraft:disk"
-					}
-				}
-			]
-		}
-		{
-			id: "3B76DB58FB2A42C1"
-			title: "The Big Screen"
-			x: 5.081d
-			y: 4.3d
-			description: [
-				"Join advanced monitors into one big color screen."
-			]
-			dependencies: [
-				"4C7C5B89AF063CD4"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "2A33823D12488F78"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "43BE46DB4CD1A398"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "computercraft:speaker"
-					}
-				}
-				{
-					id: "18A622C0E0C02173"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "0C7549AB462CDA2E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "computercraft:monitor_advanced"
-					}
-					count: 4L
-				}
-				{
-					id: "50E6FB27852A1ECE"
-					type: "observation"
-					observe_type: 0
-					timer: 0L
-					to_observe: "computercraft:monitor_advanced"
-				}
-			]
-		}
-		{
-			id: "48C80F7EC9FCA1ED"
-			title: "Dial Up"
-			x: 8.269d
-			y: 4.3d
-			description: [
-				"Right-click a wired modem to connect a block, or go wireless and skip the cable."
-			]
-			dependencies: [
-				"3B76DB58FB2A42C1"
-			]
-			rewards: [
-				{
-					id: "2DB4238EFCB38391"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "46AD7DEB9EEA9A9B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "computercraft:computer_advanced"
-					}
-				}
-				{
-					id: "73D7E837FBA53740"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "1F360E99D3EE1B86"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "computercraft:wired_modem_full"
-					}
-					count: 2L
-				}
-				{
-					id: "740B4E5486E84D18"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "computercraft:cable"
+						id: "pipez:item_pipe"
 					}
 					count: 8L
 				}
 				{
-					id: "761714D788B8F479"
+					id: "34B7C0FA0ECEFE5C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "computercraft:wireless_modem_normal"
+						id: "pipez:fluid_pipe"
+					}
+					count: 8L
+				}
+				{
+					id: "12B49E524C714994"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:energy_pipe"
+					}
+					count: 8L
+				}
+				{
+					id: "6C493FCC3C3EEAE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:wrench"
 					}
 				}
 			]
 		}
 		{
-			id: "32D95CECDD7B073E"
-			title: "Turtle Power"
-			x: 11.456d
-			y: 4.3d
+			id: "4D1D66BEE5ABE74A"
+			title: "Pull and Push"
+			x: 4.825d
+			y: 11.3d
 			description: [
-				"Give this robot fuel and a program, and it moves, digs and places."
+				"A pipe does nothing until you sneak and right-click one end with the wrench. That end now pulls from the box it touches, and every other end pushes. The mistake: two lines that touch become one, and the items mix."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
 			]
 			dependencies: [
-				"48C80F7EC9FCA1ED"
+				"78642FFC70781FDF"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "pipez:wrench"
+			}
 			rewards: [
 				{
-					id: "56478FDA9F820CAB"
+					id: "4052C1B672C4A757"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "63A05E6FA12B69E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 8
+				}
+				{
+					id: "01033195B83EDA53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "08B2F2C524B0905F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2EE95C686ADD2267"
+			title: "Laser Connector"
+			x: 7.05d
+			y: 9.15d
+			description: [
+				"LaserIO moves items, fluids and power by laser, with no pipe between. The laser connector is a part of many recipes here. Press U on it to see them."
+				""
+				"{\"text\": \"Helper page: LaserIO\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/laserio.md\"}}"
+			]
+			dependencies: [
+				"4D1D66BEE5ABE74A"
+			]
+			rewards: [
+				{
+					id: "1AAD432956A6EF50"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "34B47230964F6CC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:laser_wrench"
+					}
+				}
+				{
+					id: "0EDC4FA66D82A452"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "796E3A28BC947F40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:laser_connector"
+					}
+				}
+			]
+		}
+		{
+			id: "48648709405EBF0A"
+			title: "Nodes and Cards"
+			x: 9.275d
+			y: 11.3d
+			description: [
+				"Place a laser node against each box. A node does nothing by itself: cards in it do the work. One card pulls, the other puts in."
+				""
+				"{\"text\": \"Helper page: LaserIO\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/laserio.md\"}}"
+			]
+			dependencies: [
+				"2EE95C686ADD2267"
+			]
+			rewards: [
+				{
+					id: "106F149936592432"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "577801E033D2D467"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:logic_chip"
+					}
+					count: 4
+				}
+				{
+					id: "4F148ED4E19C0171"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "062336379D12744D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:laser_node"
+					}
+					count: 4L
+				}
+				{
+					id: "469F4C7B4FA566D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:card_item"
+					}
+					count: 2L
+				}
+				{
+					id: "041460E1E71A7103"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:card_energy"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2923AB8151E9D913"
+			title: "Link Two Nodes"
+			x: 11.5d
+			y: 9.15d
+			description: [
+				"Sneak and right-click one node with the laser wrench, then right-click the other, at most 8 blocks away. A laser beam now joins them. Nodes can link in a chain, so one far node can reach many."
+				""
+				"{\"text\": \"Helper page: LaserIO\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/laserio.md\"}}"
+			]
+			dependencies: [
+				"48648709405EBF0A"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "laserio:laser_wrench"
+			}
+			rewards: [
+				{
+					id: "72EB2CF575386F82"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0035E0CE6C73E42B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:laser_node"
+					}
+					count: 2
+				}
+				{
+					id: "696E365567F21C49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "18B79288011C7C42"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1329184D25FDD70D"
+			title: "Extract and Insert"
+			x: 13.725d
+			y: 11.3d
+			description: [
+				"Open a node and pick the tab of the side that touches the chest. Put an item card there and set it to extract. In the other node, set one to insert. The usual mistake: a card in the tab of a side that touches nothing."
+				""
+				"{\"text\": \"Helper page: LaserIO\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/laserio.md\"}}"
+			]
+			dependencies: [
+				"2923AB8151E9D913"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "laserio:card_item"
+			}
+			rewards: [
+				{
+					id: "29273C81F8697BC6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3EA9371377849D5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:card_item"
+					}
+					count: 2
+				}
+				{
+					id: "1891F63BE9E8B34E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "68657B59041A86AB"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2141BF0A2EF59A30"
+			title: "Logistics Nodes"
+			x: 15.95d
+			y: 9.15d
+			description: [
+				"Logistics Networks puts a node on each box and joins them by name, with no pipe and no laser. In this pack the node is made from fluix in the assembler, so AE2 meets Logistics Networks."
+				""
+				"{\"text\": \"Helper page: Logistics Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/logistics-networks.md\"}}"
+			]
+			dependencies: [
+				"1329184D25FDD70D"
+			]
+			rewards: [
+				{
+					id: "59EF8F539080A544"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3E1EC9D35C1EDE77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:iron_upgrade"
+					}
+					count: 2
+				}
+				{
+					id: "7EC72DAC08EC200B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3C8354F113D7639B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:logistics_node"
+					}
+					count: 4L
+				}
+				{
+					id: "5D50836DB9E326AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:wrench"
+					}
+				}
+			]
+		}
+		{
+			id: "62EBEFDC8CB860A4"
+			title: "Entangled Block"
+			x: 18.175d
+			y: 11.3d
+			description: [
+				"It acts as a block far away. Click the far chest with the binder, then click the entangled block. Pipes into it fill the far chest. Here it is made with a laser connector: LaserIO meets Entangled."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"2141BF0A2EF59A30"
+			]
+			rewards: [
+				{
+					id: "041FD208F7C3615B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "23EB933686C8B822"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "025A5A8B178C694A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0F530B4FF6A962B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "entangled:block"
+					}
+				}
+				{
+					id: "2A9A7F9A93C641EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "entangled:item"
+					}
+				}
+			]
+		}
+		{
+			id: "238113A15679B954"
+			title: "Tesseract"
+			x: 20.4d
+			y: 9.15d
+			description: [
+				"Make a channel in one tesseract and pick the same channel in the other. Set which one sends. Items, fluids and power go through. The GT assembler makes a pair from Entangled, Flux Networks and AE2 parts."
+				""
+				"{\"text\": \"Helper page: Chargers, tesseracts and pylons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/small-power.md\"}}"
+			]
+			dependencies: [
+				"62EBEFDC8CB860A4"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "6622E064FF680D78"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2BFE46F9D2AB78D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_core"
+					}
+					count: 2
+				}
+				{
+					id: "6AD83A42D41AFD86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1FAF798916B9CE32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1FBE389030B86A0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tesseract:tesseract"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "180059841AAA572C"
+			title: "Logistical Transporter"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Mekanism's item pipe. You can see the items ride along it. Mekanism machines push into it by themselves from their output side. Its circuit: see Mu."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"4D1D66BEE5ABE74A"
+			]
+			rewards: [
+				{
+					id: "259723D80FAF1DCD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "70ACDEE99789D0A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:configurator"
+					}
+				}
+				{
+					id: "5B32E7CB0DA6B009"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "28A2C80B38EB1ECE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "35577EB2ACE09B4E"
+			title: "The Configurator"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"To take from a chest, sneak and right-click the transporter end at the chest with the configurator until it says pull. The four choices are normal, push, pull and none."
+				""
+				"{\"text\": \"Helper page: Mekanism: The Colored Sides\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/sides.md\"}}"
+			]
+			dependencies: [
+				"180059841AAA572C"
+			]
+			rewards: [
+				{
+					id: "58A5D588472CF8DD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "111C1E29375C4FE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 8
+				}
+				{
+					id: "51B4C07846DA7628"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "62DFD8CFC3D95796"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:configurator"
+					}
+				}
+			]
+		}
+		{
+			id: "7A10186FF8A1CE83"
+			title: "Logistical Sorter"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"It takes items out of the chest behind it and sends them into the transporter in front. Each filter can paint its items a color, and colored items only use transporters of that color or with no color."
+			]
+			dependencies: [
+				"35577EB2ACE09B4E"
+			]
+			rewards: [
+				{
+					id: "2DFC69496F623694"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0ED0A1A61BBC3F8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_control_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "2993954DC2E6A7F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "52CCB67B27DC95FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:logistical_sorter"
+					}
+				}
+			]
+		}
+		{
+			id: "70C6EB6BFB9E335F"
+			title: "Last Way Out"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"Items take a restrictive transporter only when there is no other way. Use it for the line to the overflow chest."
+			]
+			dependencies: [
+				"7A10186FF8A1CE83"
+			]
+			rewards: [
+				{
+					id: "2EBE4F086F81A6DA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3662F78ADD7FFE51"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "7D9EE05C8BCD3E48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3A67EB97D8C19549"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:restrictive_transporter"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "077922A65B87A2E2"
+			title: "Redstone Gate"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"A diversion transporter lets items through only with a redstone signal, or only without one. Set it with the configurator."
+			]
+			dependencies: [
+				"70C6EB6BFB9E335F"
+			]
+			rewards: [
+				{
+					id: "39CB5A7EE9FF9854"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "44BA95F5827B77AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lever"
+					}
+				}
+				{
+					id: "5A388D6AEFF38DDE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "536C5D2731ADE192"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:diversion_transporter"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "612E722D08880644"
+			title: "Universal Pipe"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"One pipe that carries items, fluids, power and Mekanism gas at the same time. Use it where there is room for only one."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"78642FFC70781FDF"
+			]
+			rewards: [
+				{
+					id: "71C4949B34A32CC8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6BE184402FD3C307"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:basic_upgrade"
+					}
+				}
+				{
+					id: "57F6B2F70A308AD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2C648F95358984B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:universal_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "6505821A0440845F"
+			title: "Upgrades From Alloys"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"In the GT assembler a pipe upgrade, one Mekanism alloy and a LaserIO logic chip make the next upgrade. Three mods meet in one recipe."
+			]
+			dependencies: [
+				"4D1D66BEE5ABE74A"
+			]
+			rewards: [
+				{
+					id: "4E80CABD764921A1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "70FFED8446C7AA54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
+					count: 2
+				}
+				{
+					id: "7486D85CE322AC6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "364C5C0CDA294C86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:improved_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "19107DDED5DA07D7"
+			title: "Pipe Upgrades"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"Right-click the pulling end with an empty hand to open it, and put an upgrade in. Upgrades make the pipe faster and add filters and redstone control."
+			]
+			dependencies: [
+				"6505821A0440845F"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "42634BD681475FEF"
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
-					id: "5F06B8DAABF9881A"
+					id: "6E7423CBE1017552"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:diamond_pickaxe"
+						id: "pipez:filter_destination_tool"
 					}
 				}
 				{
-					id: "75E6D970FBDF1605"
+					id: "7ACC2B0E8F8C4BD2"
 					type: "item"
 					item: {
 						Count: 1b
@@ -238,7 +925,7 @@
 					count: 5
 				}
 				{
-					id: "12059AC247528844"
+					id: "2E67D2C79F0AEF54"
 					type: "item"
 					item: {
 						Count: 1b
@@ -249,129 +936,155 @@
 			]
 			tasks: [
 				{
-					id: "599DB12715FA667A"
+					id: "20ED5A5C5619904C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "computercraft:turtle_normal"
+						id: "pipez:advanced_upgrade"
 					}
+					count: 2L
 				}
 			]
 		}
 		{
-			id: "1CBA5C429FD176E5"
-			title: "Sixth Sense"
-			x: 14.963d
-			y: 4.3d
+			id: "7AA8D87A3BC57071"
+			title: "Nodes From Pipes"
+			x: 6.95d
+			y: 13.45d
 			description: [
-				"Advanced Peripherals lets your code read chat, find players and sense the world."
+				"In the LV assembler, Pipez item pipes, steel plates and redstone make two laser nodes. Old pipes become new lasers: GregTech meets LaserIO."
+				""
+				"{\"text\": \"Helper page: LaserIO\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/laserio.md\"}}"
 			]
-			shape: "diamond"
-			size: 1.35d
+			dependencies: [
+				"2EE95C686ADD2267"
+			]
 			rewards: [
 				{
-					id: "6DF09D067E9A8530"
+					id: "12665A2DB5141B78"
 					type: "xp_levels"
-					xp_levels: 7
+					xp_levels: 3
 				}
 				{
-					id: "66AE7BB21E7A6B98"
-					type: "choice"
-					table_id: 648988210068620307L
+					id: "7813E8B993B6AF9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:logic_chip"
+					}
+					count: 2
 				}
 				{
-					id: "2092966B00271AC5"
+					id: "4553D80B42E89397"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 7
-				}
-				{
-					id: "1FAA477B7393D5EB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 3
 				}
 			]
 			tasks: [
 				{
-					id: "55326EF3F61BF191"
+					id: "74DFA3E27070227C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "advancedperipherals:peripheral_casing"
+						id: "laserio:laser_node"
 					}
-					count: 3L
-				}
-				{
-					id: "60E05DE85EBA79A2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "advancedperipherals:chat_box"
-					}
-				}
-				{
-					id: "1DB1AFE59C6C0EA7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "advancedperipherals:player_detector"
-					}
-				}
-				{
-					id: "69092556EDACCFC9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "advancedperipherals:environment_detector"
-					}
+					count: 2L
 				}
 			]
 		}
 		{
-			id: "5BA8431C6B8213D0"
-			title: "Bridge The Gap"
-			x: 18.788d
-			y: 4.3d
+			id: "199B4BB4F2179B51"
+			title: "Cards From Pipes"
+			x: 11.5d
+			y: 13.45d
 			description: [
-				"Your code can now see and order from your AE2 network."
+				"In the LV assembler a red alloy plate, a logic chip and a pipe make two laser cards. A fluid pipe gives fluid cards, an energy pipe energy cards."
+				""
+				"{\"text\": \"Helper page: LaserIO\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/laserio.md\"}}"
 			]
 			dependencies: [
-				"1CBA5C429FD176E5"
+				"48648709405EBF0A"
 			]
+			rewards: [
+				{
+					id: "1A40FEC8825D0092"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "422A79D23C71A3FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:logic_chip"
+					}
+					count: 2
+				}
+				{
+					id: "6C9FF83DFC791BA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "059E44ABA713DC1F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:card_fluid"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "59617C99BA984B91"
+			title: "Faster Lasers"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"Put a card overclocker into a card to make that card faster. A node overclocker in the node speeds up the node."
+			]
+			dependencies: [
+				"48648709405EBF0A"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
-					id: "28CF5C4BCD9A2F6A"
+					id: "7F0CA544E019DC3A"
 					type: "xp_levels"
-					xp_levels: 9
+					xp_levels: 5
 				}
 				{
-					id: "566AC130DCC57A21"
+					id: "48DC4F6F0F6224C7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "computercraft:monitor_advanced"
+						id: "laserio:filter_basic"
 					}
-					count: 8
+					count: 2
 				}
 				{
-					id: "63735AA50AB2E1D5"
+					id: "687C8486CFFF274A"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 9
+					count: 5
 				}
 				{
-					id: "6495AD5133EDC5D0"
+					id: "59996AD2CB316FD0"
 					type: "item"
 					item: {
 						Count: 1b
@@ -382,15 +1095,281 @@
 			]
 			tasks: [
 				{
-					id: "62691705738C9AFF"
+					id: "18F8882ABF943BE8"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "advancedperipherals:me_bridge"
+						id: "laserio:overclocker_card"
 					}
+					count: 2L
+				}
+				{
+					id: "2A57F7EA35157D7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:overclocker_node"
+					}
+				}
+			]
+		}
+		{
+			id: "782B9DCF12348462"
+			title: "Filters in Cards"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"Put a filter into a card and only the listed items pass. A tag filter lets a whole group through, like all ores."
+			]
+			dependencies: [
+				"1329184D25FDD70D"
+			]
+			rewards: [
+				{
+					id: "1685756976B819CC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "086559C1BCAD7868"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:filter_basic"
+					}
+				}
+				{
+					id: "1BFED3F04E49112C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "49C2D99E7B6BF871"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:filter_tag"
+					}
+				}
+			]
+		}
+		{
+			id: "2677F11C26A2E584"
+			title: "Redstone by Laser"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"A redstone card sends a redstone signal from one node to another, through the same lasers."
+			]
+			dependencies: [
+				"2923AB8151E9D913"
+			]
+			rewards: [
+				{
+					id: "7E663D3E96E318CD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "722AFA44F9F12567"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "32D43503CFF8E72F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7210397E27122FF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "laserio:card_redstone"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "77F1180BA92BCB0D"
+			title: "Node Filters"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Filters decide what a logistics node takes or gives. Press U on the node to see which filters it takes."
+			]
+			dependencies: [
+				"2141BF0A2EF59A30"
+			]
+			rewards: [
+				{
+					id: "39BE42F17140C344"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6D3A0F08F9D1AAFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:iron_upgrade"
+					}
+				}
+				{
+					id: "0BEC9FFF7D678FB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "33E0F11D7CF9D9D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:tag_filter"
+					}
+				}
+			]
+		}
+		{
+			id: "6E1EDD22B875D249"
+			title: "Gas and Source"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"An iron upgrade with Mekanism alloy makes a chemical upgrade. With an Ars Nouveau source gem it makes a source upgrade. Each mod's own stuff then moves by node. Alloy: see Mu. Source Gems: see Xi."
+				""
+				"{\"text\": \"Helper page: Logistics Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/logistics-networks.md\"}}"
+			]
+			dependencies: [
+				"77F1180BA92BCB0D"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "5BDBFF38D6332D5D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3655AF36F94A24C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:iron_upgrade"
+					}
+				}
+				{
+					id: "79805A7405FE7471"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7280B4C90080B209"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:mekanism_chemical_upgrade"
+					}
+				}
+				{
+					id: "5BDDE8B290DFFE25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:ars_source_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "39BF2265B77934E9"
+			title: "Other Dimensions"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Put a dimensional upgrade in the nodes at both ends. Then items move between the Overworld, the Nether and anywhere else. It takes an End Crystal: see Phi."
+				""
+				"{\"text\": \"Helper page: Logistics Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/logistics-networks.md\"}}"
+			]
+			dependencies: [
+				"2141BF0A2EF59A30"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "504261DCD632398E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "0A244DD7863B9D3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:netherite_upgrade"
+					}
+				}
+				{
+					id: "4EC8AF376996C18A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "3FFB96BDC82988DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3AC7DC5FFC01D4FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "logisticsnetworks:dimensional_upgrade"
+					}
+					count: 2L
 				}
 			]
 		}
 	]
-	title: "Hello, Turtle"
+	title: "Pipes, Lasers, Nodes"
 }

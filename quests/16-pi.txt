@@ -1,44 +1,169 @@
 # Pi | Mystical Agriculture | mysticalagriculture:inferium_essence | #6fbf3a
 
-== Seeds of Everything | mysticalagriculture:inferium_essence | Grow iron. Water it. Harvest iron
--- The first seed
-resources:ess | Magic Dirt Juice | Mine Inferium Ore or kill mobs for Inferium Essence. It is the base of everything here, so hoard it. | mysticalagriculture:inferium_essence*16 | minecraft:wheat_seeds*8 | shape=gear size=1.5
-resources:seeds | Seed Money | Craft Inferium Seeds from essence and wheat seeds. They grow more essence, which is a very good interest rate. | mysticalagriculture:inferium_seeds | mysticalagriculture:inferium_essence*8 | xp=2
-resources:shard | Digging for Prosperity | Mine Prosperity Ore deep underground. Shards make seed bases and crystals. | mysticalagriculture:prosperity_shard*4 | minecraft:wheat_seeds*4 | xp=2
-resources:base | Blank Seeds | Put 4 shards around wheat seeds. Every resource seed starts from this base, a humble seed with big dreams. | mysticalagriculture:prosperity_seed_base*2 | minecraft:gold_ingot*4 | xp=2
-resources:crystal | Crystal Combiner | Use it to combine essence into the next tier. It wears out after 1000 uses. | mysticalagriculture:infusion_crystal | mysticalagriculture:inferium_essence*16 | xp=3
-resources:altar | Raise the Altar | Put the altar in the middle and 8 pedestals around it. Start a craft with a Wand or redstone. | mysticalagriculture:infusion_altar ; mysticalagriculture:infusion_pedestal*8 | mysticalagriculture:infusion_pedestal ; choice:resources:altar_loot | xp=5 shape=hexagon size=1.5
-resources:ironseed | Iron Orchard | Infuse a seed base with iron and Tertium Essence on the altar. Your pickaxe can retire from iron duty. | mysticalagriculture:iron_seeds | mysticalagriculture:prosperity_seed_base | xp=3
-resources:diaseed | Diamond Garden | Infuse a seed base with diamonds and Supremium Essence. Yes, really, you are growing diamonds. | mysticalagriculture:diamond_seeds | minecraft:diamond*2 | xp=5
--~ Faster fields
-resources:farmland | Fancy Dirt | Right-click farmland with essence. Resource crops give a second seed only on essence farmland. | mysticalagriculture:inferium_farmland*8 | minecraft:water_bucket | xp=2 optional
-resources:water | Splash Zone | Fill the can at a water source, then hold right-click on crops to speed them up. Your wrist is the engine. | mysticalagriculture:watering_can | minecraft:bone_meal*16 | optional
-resources:fert | Instant Crops | Bone meal does nothing on resource crops. This fertilizer grows them at once, for farmers who skip the waiting part. | mysticalagriculture:mystical_fertilizer*4 | minecraft:diamond | xp=2 optional
-resources:accel | Boost From Below | Put it below the farmland. It speeds up the first plant above it, and you can stack several. | mysticalagriculture:inferium_growth_accelerator*4 | mysticalagriculture:mystical_fertilizer*2 | xp=3 optional
--- Hands off
-resources:frame | Frame Job | Craft the core of the Mystical machines, such as the reprocessor, harvester and soul extractor. | mysticalagriculture:machine_frame | minecraft:iron_ingot*8 | xp=2 optional
-resources:harvester | Robot Farmhand | The Harvester burns solid fuel, harvests grown crops and replants them. It never asks for a lunch break. | mysticalagriculture:harvester | minecraft:coal_block*8 | xp=4 optional
--- Tiers
-resources:prud | Trade Up | Craft 4 lower essence with an Infusion Crystal in a crafting grid to get the next tier. | mysticalagriculture:prudentium_essence*32 | mysticalagriculture:prosperity_shard*8 | xp=3
-resources:tert | Third Tier's Charm | Make Tertium Essence for iron and many other metal seeds. | mysticalagriculture:tertium_essence*32 | mysticalagriculture:prudentium_essence*8 | xp=4
-resources:imp | Imperial Ambitions | Tier 4 essence unlocks seeds such as gold and blaze. | mysticalagriculture:imperium_essence*32 | mysticalagriculture:tertium_essence*8 | xp=6
-resources:sup | Supreme Juice | Supremium opens diamond seeds, the Master Crystal, Supremium gear and Awakening. It really does live up to the name. | mysticalagriculture:supremium_essence*32 | mysticalagriculture:imperium_essence*8 ; choice:resources:supremium_loot | xp=10 shape=diamond size=1.5
-resources:master | Forever Crystal | The Master Infusion Crystal never wears out. Finally, a lifetime warranty that means it. | mysticalagriculture:master_infusion_crystal | mysticalagriculture:supremium_essence*4 | xp=6
+== Seeds of Everything | mysticalagriculture:inferium_seeds | Plant a seed, harvest dirt, stone, then iron | shape=ring scene=farm
+-- From one seed to an altar
+resources:ess | Inferium Essence | Green dust from Inferium Ore, which hides in normal stone. Mobs drop it too. Everything in this chapter starts with it, so keep every bit. | mysticalagriculture:inferium_essence*16 | minecraft:wheat_seeds*8
+resources:seeds | Inferium Seeds | Press R on Inferium Seeds to see the recipe: essence and plain wheat seeds. The crop grows more essence, and the essence makes more seeds. | mysticalagriculture:inferium_seeds | mysticalagriculture:inferium_essence*8 | xp=2
+plant | Plant and Wait | Hoe some dirt next to water and plant the seed, like wheat. When it is grown, break it. The mistake: bone meal does nothing on these crops, so do not waste it. | check | minecraft:iron_hoe | icon=mysticalagriculture:inferium_seeds
+resources:shard | Prosperity Shards | Mine Prosperity Ore for shards. It hides low, from Y 24 down to Y -60. Press R on the ore in EMI to see it. Shards make seed bases and, later, ingots. | mysticalagriculture:prosperity_shard*4 | minecraft:wheat_seeds*4 | xp=2
+resources:base | The Seed Base | Press R on the Prosperity Seed Base to see the recipe. It is a blank seed: the altar turns it into a dirt seed, an iron seed, a diamond seed. | mysticalagriculture:prosperity_seed_base*2 | minecraft:gold_ingot*4 | xp=2
+wand | The Wand | Craft the Wand. You click the altar with it to start a craft. A redstone signal on the altar does the same job. | mysticalagriculture:wand | minecraft:redstone*8
+altarspot | Room for an Altar | Craft the Infusion Altar and place it in the middle of a flat, empty square, seven blocks by seven. The pedestals go around it, so keep that space clear. | check | mysticalagriculture:inferium_essence*8 | icon=mysticalagriculture:infusion_altar
+ring | Eight Pedestals | From the altar, count three blocks north, south, east and west: a pedestal on each. Then one on each diagonal, two blocks over and two across. Same height as the altar. | check | mysticalagriculture:prosperity_shard*4 | icon=mysticalagriculture:infusion_pedestal
+resources:altar | The Infusion Altar | The seed base goes on the altar, the other items on the pedestals, one item each. Then click the altar with the wand. If nothing happens, a pedestal is one block off. | mysticalagriculture:infusion_altar ; mysticalagriculture:infusion_pedestal*8 | mysticalagriculture:infusion_pedestal ; choice:resources:altar_loot | xp=5 shape=gear size=1.5
+firstseed | The First Real Seed | Make Dirt Seeds or Stone Seeds. Press R on one: it shows what goes on the altar and on the pedestals. The crop gives essence that you craft into the block itself. | mysticalagriculture:dirt_seeds ; mysticalagriculture:stone_seeds | mysticalagriculture:prosperity_seed_base*2 | xp=3 one shape=gear size=1.5
+-~ More essence
+mobs | Mobs Pay Too | Zombies, skeletons and their friends drop Inferium Essence now and then. One night of fighting fills a pocket. | kill:minecraft:zombie*10 | mysticalagriculture:inferium_essence*8 | xp=2 from=resources:ess
+block | Nine in a Block | Craft nine essence into an Inferium Block to save room in the chest. It crafts back into essence whenever you want. | mysticalagriculture:inferium_block | mysticalagriculture:inferium_essence*8 | from=resources:ess
+xpbottle | Bottled Experience | GregTech meets Mystical Agriculture: the LV Assembler fills glass bottles with Inferium Essence and gives Bottles o' Enchanting. Any essence farm is now an experience farm. | minecraft:experience_bottle*8 | minecraft:glass_bottle*8 | xp=3 from=resources:ess
+netherore | Ore in Other Worlds | Mystical Agradditions adds Inferium and Prosperity Ore to the Nether and the End. Mine it there when the Overworld runs dry. | dim:minecraft:the_nether | mysticalagriculture:prosperity_shard*4 | xp=2 from=resources:shard
+basebulk | Seed Bases by Machine | GregTech meets Mystical Agriculture: the LV Assembler makes seed bases from shards and wheat seeds, more of them than the crafting grid does. Press R on the base to see it. | mysticalagriculture:prosperity_seed_base*6 | mysticalagriculture:prosperity_shard*4 | xp=3 from=resources:base
+-* Pick your first crop
+wood | Wood Seeds | A field that grows logs. Handy when the nearest forest is far, or when you cut it all down. | mysticalagriculture:wood_seeds | minecraft:oak_sapling*4 | xp=2 from=pi:firstseed
+dirtcraft | Dirt on Demand | Harvest your dirt or stone crop and craft the essence into blocks. Press U on the essence to see how much it gives. A builder never runs out again. | minecraft:dirt*32 | minecraft:bone_meal*8 | from=pi:firstseed
+ice | Ice Seeds | Ice from a field, in any biome. Press U on Ice Essence to see all the cold things it makes. | mysticalagriculture:ice_seeds | minecraft:packed_ice*4 | xp=2 from=resources:altar
+deepslate | Deepslate Seeds | The dark stone from deep down, without the long walk. Good for building, and some recipes want it. | mysticalagriculture:deepslate_seeds | minecraft:cobbled_deepslate*16 | xp=2 from=resources:altar
+-~ Good to know
+field | Nine by Nine | One water block keeps the farmland wet for four blocks around it. So a square of nine by nine with water in the middle is the classic field. | check | minecraft:water_bucket | icon=minecraft:water_bucket from=resources:seeds
+stomp | Walk, Do Not Jump | Jumping on farmland turns it back into dirt and pops the seed out. Walk on it, or lay a path of slabs between the rows. | check | minecraft:oak_slab*16 | icon=minecraft:oak_slab from=pi:field
+light | Crops Need Light | Like wheat, these crops stop growing in the dark. Put torches around a field underground. | check | minecraft:torch*32 | icon=minecraft:torch from=pi:plant
+sickle | The Sickle | Swing a sickle at a grown crop and it breaks the crops around it too. You still plant again by hand. A Scythe does it better: right-click, and the plants stay in the ground. | mysticalagriculture:inferium_sickle ; mysticalagriculture:diamond_sickle | mysticalagriculture:inferium_essence*8 | xp=2 one from=pi:plant
+horn | Horn of the Wild | Botania meets Mystical Agriculture: blow the Horn of the Wild near a field and it breaks the plants all around you. Mind the flowers you wanted to keep. | botania:horn_grass | minecraft:wheat_seeds*8 | xp=2 optional from=pi:sickle
+emir | R on a Seed | Search a seed in EMI and press R: you see the altar recipe, the middle item and the eight pedestal items. On any essence, U shows everything it makes. | check | mysticalagriculture:inferium_essence*8 | icon=mysticalagriculture:prosperity_seed_base from=resources:base
+lever | A Lever Instead | Put a lever or a button next to the altar. One click starts the craft, just like the wand, and later a machine can do the clicking. | check | minecraft:lever | icon=minecraft:lever from=pi:wand
+@gamma:plant
+@ars:sourcelink
 
-== Souls and Awakening | mysticalagriculture:awakening_altar | Seeds that grow blazes, and what comes after Supremium
--- Souls
-resources:soulstone | Soul Searching | Mine the big Soulstone veins in the Nether. Soulium Ore hides inside them. | dim:minecraft:the_nether ; mysticalagriculture:soulstone_cobble*16 | minecraft:golden_apple | xp=3
-resources:soulium | Soul Metal | Combine 2 Soulium Dust with a Prosperity Ingot. | mysticalagriculture:soulium_ingot*4 | mysticalagriculture:soulium_dust*4 | xp=4
-resources:dagger | Jar of Souls | Keep a Soul Jar in your inventory and kill mobs with the dagger to fill it with their souls. Like making jam, but spookier. | mysticalagriculture:soulium_dagger ; mysticalagriculture:soul_jar | mysticalagriculture:soul_jar | xp=4
-resources:mobseed | Blaze Garden | Fill 4 Soul Jars with blaze souls and infuse them on the altar to make Blaze Seeds. Mob drops now grow on farmland, and the crops never shoot back. | mysticalagriculture:blaze_seeds | mysticalagriculture:soul_jar | xp=6
--- Armor
-resources:supgear | Supreme Style | Upgrade Imperium armor. Each essence armor piece takes augments. | mysticalagriculture:supremium_chestplate | mysticalagriculture:unattuned_augment | xp=8 optional
-resources:flight | Take Off | Put the augment into a Supremium chestplate at the Tinkering Table and you can fly. Do not take the chestplate off in mid-air. | mysticalagriculture:tinkering_table ; mysticalagriculture:flight_augment | mysticalagriculture:supremium_essence*8 | xp=10 optional
--- Awakened
-resources:cognizant | Smart Dust | Kill the Wither with a Mystical essence weapon that has Mystical Enlightenment. It drops Cognizant Dust. | kill:minecraft:wither ; mysticalagriculture:cognizant_dust*4 | minecraft:wither_skeleton_skull*2 | xp=12
-resources:elements | Elemental Gardening | Craft the four Agglomeratios, make their seeds and grow all four essences for the Awakening Altar. Weather now comes in crop form. | mysticalagriculture:air_essence*40 ; mysticalagriculture:earth_essence*40 ; mysticalagriculture:water_essence*40 ; mysticalagriculture:fire_essence*40 | mysticalagriculture:mystical_fertilizer*8 | xp=8
-resources:awaken | Wake the Altar | 4 pedestals take the items and 4 Essence Vessels take the elements. It makes the best Mystical gear. | mysticalagriculture:awakening_altar ; mysticalagriculture:awakening_pedestal*4 ; mysticalagriculture:essence_vessel*4 | mysticalagriculture:supremium_essence*8 | xp=8 shape=gear size=1.5
-resources:awkess | Fully Awake | Awaken a Supremium Block with Cognizant Dust and the elements, then uncraft it. No coffee involved. | mysticalagriculture:awakened_supremium_essence*9 | mysticalagriculture:prosperity_ingot*8 ; choice:resources:awakened_loot | xp=15 shape=diamond size=1.5
--- Past the top
-resources:ins | Beyond Supreme | 4 Supremium Essence and a crystal make one Insanium Essence, the Agradditions tier above Supremium. At least the name is honest. | mysticalagradditions:insanium_essence*16 | mysticalagradditions:insanium_farmland*4 | xp=12 shape=hexagon size=1.5
-resources:crux | Star Crop | Tier 6 crops grow only with their crux block under the farmland. Start with Nether Stars and enjoy farming boss loot. | mysticalagradditions:nether_star_crux ; mysticalagriculture:nether_star_seeds | mysticalagradditions:insanium_essence*8 | xp=20 shape=octagon size=1.5
+== Essence Ladder | mysticalagriculture:supremium_essence | Five tiers of essence, and better dirt for each | shape=side scene=ladder
+-- Climb the tiers
+resources:crystal | Infusion Crystal | Press R on the Infusion Crystal. In the crafting grid it joins four essence of one tier into one of the next. It wears out after 1000 uses, so keep a spare. | mysticalagriculture:infusion_crystal | mysticalagriculture:inferium_essence*16 | xp=3
+resources:prud | Prudentium | Put the crystal and four Inferium Essence in the grid: out comes one Prudentium. The crystal stays in the grid, a little more worn. | mysticalagriculture:prudentium_essence*32 | mysticalagriculture:prosperity_shard*8 | xp=3
+resources:tert | Tertium | Four Prudentium and the crystal make one Tertium. Many metal seeds want it. | mysticalagriculture:tertium_essence*32 | mysticalagriculture:prudentium_essence*8 | xp=4
+resources:ironseed | Iron Seeds | On the altar: a seed base in the middle, iron and Tertium Essence on the pedestals. Press R for the exact items. Iron from a field never runs out. | mysticalagriculture:iron_seeds | mysticalagriculture:prosperity_seed_base | xp=3
+resources:imp | Imperium | The fourth tier. Gold, blaze and many more seeds need it. | mysticalagriculture:imperium_essence*32 | mysticalagriculture:tertium_essence*8 | xp=6
+goldseed | Gold Seeds | The same as iron, one tier up. Press R on Gold Seeds to see the pedestal items. | mysticalagriculture:gold_seeds | mysticalagriculture:imperium_essence*4 | xp=4
+resources:sup | Supremium | The fifth and top tier of this mod. It makes diamond seeds, the Master Crystal, Supremium gear and, later, Awakening. | mysticalagriculture:supremium_essence*32 | mysticalagriculture:imperium_essence*8 ; choice:resources:supremium_loot | xp=10
+resources:diaseed | Diamond Seeds | A seed base, diamonds and Supremium Essence on the altar. Yes, you are growing diamonds now. | mysticalagriculture:diamond_seeds | minecraft:diamond*2 | xp=5 shape=gear size=1.5
+-~ Better dirt
+resources:farmland | Essence Farmland | Right-click farmland with essence to turn it into essence farmland. Only there do resource crops sometimes drop a second seed. | mysticalagriculture:inferium_farmland*8 | minecraft:water_bucket | xp=2 optional from=resources:crystal
+prudfarm | Farmland of a Tier | Each essence makes its own farmland. Hover a seed to see its tier and give it farmland of exactly that tier: then a second seed drops more often. Only Inferium Seeds like the highest one best. | mysticalagriculture:prudentium_farmland*4 | mysticalagriculture:prudentium_essence*4 | xp=2 from=resources:prud
+resources:water | Watering Can | Fill the can at a water source, then hold right-click on crops to speed them up. Your arm is the engine. | mysticalagriculture:watering_can | minecraft:bone_meal*16 | optional from=pi:prudfarm
+can2 | A Bigger Can | The cans of higher tiers water a bigger area. Press R on the Prudentium Watering Can. | mysticalagriculture:prudentium_watering_can | mysticalagriculture:prudentium_essence*4 | xp=2 optional from=resources:water
+resources:fert | Mystical Fertilizer | Bone meal does nothing on resource crops. Mystical Fertilizer grows them at once. Save it for the slow, expensive ones. | mysticalagriculture:mystical_fertilizer*4 | minecraft:diamond | xp=2 optional from=resources:farmland
+latexfert | Fertilizer From Latex | Industrial Foregoing meets Mystical Agriculture: the Dissolution Chamber makes Mystical Fertilizer from latex, Inferium Essence and its own fertilizer. The machine is in chapter Upsilon. | industrialforegoing:dissolution_chamber | mysticalagriculture:mystical_fertilizer*2 | xp=4 optional from=resources:fert
+resources:accel | Growth Accelerator | Put it under the farmland. It speeds up the plant above it, and you can stack several in a column, one under the other. | mysticalagriculture:inferium_growth_accelerator*4 | mysticalagriculture:mystical_fertilizer*2 | xp=3 optional from=resources:tert
+accelasm | Machine Accelerators | GregTech, Applied Energistics and Mystical Agriculture meet: the Assembler turns an AE2 Growth Accelerator, essence and stone into four Mystical accelerators. AE2 is in chapter Sigma. | ae2:growth_accelerator | mysticalagriculture:inferium_growth_accelerator*2 | xp=4 optional from=resources:accel
+-* Two ways up
+manaup | Mana Helps Up | Botania and Ars Nouveau meet here: on the altar, seven Prudentium, one manasteel ingot and one source gem make two Tertium. By crystal that costs eight. Press R on Tertium. | botania:manasteel_ingot*2 ; ars_nouveau:source_gem*2 | mysticalagriculture:prudentium_essence*4 | xp=4 from=resources:tert
+diamondup | Mana Diamonds | The same trick one tier up: seven Tertium, one mana diamond and one source gem on the altar make two Imperium. Press R on Imperium Essence. | botania:mana_diamond*2 ; ars_nouveau:source_gem*2 | mysticalagriculture:tertium_essence*4 | xp=5 from=resources:imp
+pearlup | Pearls for Imperium | Another altar recipe: three Tertium, four source gems and two mana pearls make one Imperium. Good when you have more magic than essence. | botania:mana_pearl*2 ; ars_nouveau:source_gem*4 | mysticalagriculture:tertium_essence*4 | xp=4 optional from=pi:diamondup
+terraup | Terrasteel Shortcut | Seven Imperium, one terrasteel ingot from Botania and one source gem from Ars Nouveau make two Supremium on the altar. Press R on Supremium Essence. | botania:terrasteel_ingot*2 ; ars_nouveau:source_gem*2 | mysticalagriculture:imperium_essence*4 | xp=6 from=resources:sup
+-~ Seeds on the way up
+tierlook | Which Tier? | Hover any seed: the tooltip shows its tier, one to five. That tells you which essence its recipe wants. | check | mysticalagriculture:inferium_essence*8 | icon=mysticalagriculture:prudentium_essence from=resources:crystal
+coalseed | Coal Seeds | Fuel from a field. Your furnaces will never wait again. | mysticalagriculture:coal_seeds | minecraft:coal*16 | xp=3 from=resources:prud
+copperseed | Copper Seeds | For wires, pipes and every early machine. | mysticalagriculture:copper_seeds | minecraft:copper_ingot*8 | xp=3 from=resources:tert
+redseed | Redstone Seeds | Redstone, and lots of it, for circuits and machines. | mysticalagriculture:redstone_seeds | minecraft:redstone*16 | xp=3 from=resources:ironseed
+resources:master | Master Crystal | The Master Infusion Crystal works like the normal one, but it never wears out. | mysticalagriculture:master_infusion_crystal | mysticalagriculture:supremium_essence*4 | xp=6 from=resources:sup
+emeraldseed | Emerald Seeds | Villagers love emeralds, and now so does your field. Press R for the recipe. | mysticalagriculture:emerald_seeds | minecraft:emerald*4 | xp=5 from=resources:diaseed
+@storage:growth
+@botania:manasteel
+
+== The Small Farm Factory | mysticalagriculture:harvester | Pots, machines and a network do the farming | shape=stage scene=potfarm
+-- Let it grow by itself
+potseed | A Seed in a Pot | A Botany Pot grows a seed without a field. Put the soil in first, then the seed. These seeds want essence farmland of their tier or higher, plain farmland will not do. Craft it: a hoe, the essence and dirt. | botanypots:terracotta_botany_pot | mysticalagriculture:inferium_essence*8 | xp=2
+hopperpot | A Pot That Empties | A Hopper Botany Pot drops its harvest into the chest or hopper right below it. Place the chest first, then the pot on top. | botanypots:terracotta_hopper_botany_pot | minecraft:chest*2 | xp=2
+potrow | A Row of Pots | Four hopper pots, four seeds, and the right essence farmland in each. Iron wants Tertium Farmland. One pot grows one seed: for more iron, make more pots. | botanypots:terracotta_hopper_botany_pot*4 | minecraft:hopper*4 | xp=3
+resources:frame | Machine Frame | Craft the frame. It is the core of every Mystical machine: the reprocessor, the harvester and the soul extractor. | mysticalagriculture:machine_frame | minecraft:iron_ingot*8 | xp=2 optional
+resources:harvester | The Harvester | It wants Soulium Ingots, see the next page. It cuts the three by three field in front of it and plants again. Stand in the field when you place it, so its front looks at the crops. Same height as the crops. Then give it coal. | mysticalagriculture:harvester | minecraft:coal_block*8 | xp=4 optional
+reproc | Seed Reprocessor | It turns one spare seed into two of its essence. The recipe wants Soulium Ingots, so do the next page first. | mysticalagriculture:seed_reprocessor | minecraft:coal_block*4 | xp=3
+upgrade | Machine Upgrade | Put an Inferium Machine Upgrade in a Mystical machine and it works faster. A harvester also reaches further. Press U on the upgrade to see where it fits. | mysticalagriculture:inferium_upgrade | mysticalagriculture:prudentium_essence*4 | xp=3
+import | Into the Network | Applied Energistics meets your pots: put an Import Bus on the chest under them. Everything they grow goes into your ME system. No network yet? See Sigma. | ae2:import_bus | mysticalagriculture:inferium_essence*16 | xp=3
+netfarm | The Farm Feeds You | Grow iron in pots, let the import bus pull it in, and find the essence in your terminal. You never have to walk to the field again. | mysticalagriculture:iron_essence*64 | mysticalagriculture:prosperity_seed_base*2 | xp=6 shape=gear size=1.5
+-~ More pots
+potwhich | What Goes in a Pot | Search a seed in EMI and press U: if a Botany Pot shows up, the seed grows in a pot, and you see which soil it wants. | check | minecraft:wheat_seeds*8 | icon=botanypots:terracotta_botany_pot from=pi:potseed
+inferpot | Essence While Asleep | Inferium Seeds on Inferium Farmland in a hopper pot make essence day and night. The cheapest farm here, and you need lots of essence. | mysticalagriculture:inferium_essence*64 | mysticalagriculture:inferium_seeds*2 | xp=2 from=pi:potseed
+cellar | A Farm in the Cellar | Pots need no water, so they fit anywhere: under the house, in a wall, on a shelf. | check | minecraft:torch*16 | icon=botanypots:terracotta_hopper_botany_pot from=pi:potseed
+potchest | Many Pots, One Chest | A pot only fills the block right under it. Put a hopper under each pot and point all hoppers into one chest. | check | minecraft:hopper*2 | icon=minecraft:hopper from=pi:hopperpot
+diapot | Diamonds in a Pot | Diamond seeds work in a pot too, on Supremium Farmland. A small pot, a big smile. | mysticalagriculture:diamond_essence*8 | minecraft:diamond | xp=5 from=pi:potrow
+-~ Machines
+furnace | Essence Furnace | The Inferium Furnace cooks faster than a normal furnace, and each tier is faster again. | mysticalagriculture:inferium_furnace | minecraft:coal*16 | xp=2 from=resources:frame
+fuel | Fuel for Machines | Mystical machines burn fuel in a fuel slot, like a furnace. Coal blocks last long. Mystical Agradditions adds essence coal: each tier burns twice as long as the one before. | mysticalagradditions:inferium_coal*8 | minecraft:coal_block*4 | xp=2 from=resources:harvester
+harvchest | Where the Harvest Goes | The harvester keeps what it cuts inside. Put a hopper or a pipe under it so the harvest flows into a chest. It is a good place for spare seeds too. | check | minecraft:hopper | icon=minecraft:hopper from=resources:harvester
+ifgather | Plant Gatherer | Industrial Foregoing meets Mystical Agriculture: the Plant Gatherer harvests these crops too, and runs on power instead of coal. It needs Plastic, see chapter Upsilon. | industrialforegoing:plant_gatherer | mysticalagriculture:inferium_essence*16 | xp=4 optional from=resources:harvester
+sower | Plant Sower | The Industrial Foregoing Plant Sower plants seeds back into the field. Pair it with the gatherer. It needs Plastic too. | industrialforegoing:plant_sower | mysticalagriculture:inferium_seeds*4 | xp=3 optional from=pi:ifgather
+pipe | Seeds to the Machine | Pipez meets Mystical Agriculture: run an item pipe from the harvest chest into the reprocessor, and spare seeds turn into essence by themselves. | pipez:item_pipe*8 | mysticalagriculture:inferium_essence*16 | xp=3 from=pi:reproc
+upgrade2 | A Better Upgrade | Each tier of upgrade is faster than the last. Press R on the Prudentium Machine Upgrade. | mysticalagriculture:prudentium_upgrade | mysticalagriculture:tertium_essence*4 | xp=3 from=pi:upgrade
+upgrade3 | Top Upgrade | The Supremium Machine Upgrade. Your machines are now in a hurry. | mysticalagriculture:supremium_upgrade | mysticalagriculture:supremium_essence*4 | xp=8 optional from=pi:upgrade2
+-* On the network
+storagebus | Look, Do Not Take | A Storage Bus on the chest lets the network see what is inside without moving it. Use it instead of the import bus if you like your chest full. | ae2:storage_bus | mysticalagriculture:inferium_essence*16 | xp=3 from=pi:import
+terminal | Search for Essence | Open the terminal and type essence. Every kind your pots grow is there, and the number keeps rising. | check | mysticalagriculture:prudentium_essence*4 | icon=ae2:terminal from=pi:import
+craftess | Ingots on Request | Make a crafting pattern that turns Iron Essence into iron ingots. Put it in a Pattern Provider with a Molecular Assembler beside it. Now the network crafts iron when you ask. | ae2:pattern_provider ; ae2:molecular_assembler | minecraft:iron_ingot*16 | xp=5 from=pi:netfarm
+@resources:pot
+@resources:elite
+@utility:cy_farm
+
+== Souls and Awakening | mysticalagriculture:awakening_altar | Mob seeds, the Wither, and the second altar | shape=ring scene=awaken
+-- Souls, then the second altar
+resources:soulstone | Soulstone | Go to the Nether and mine the big dark brown veins of Soulstone. Soulium Ore hides inside them. | dim:minecraft:the_nether ; mysticalagriculture:soulstone_cobble*16 | minecraft:golden_apple | xp=3
+souldust | Soulium Dust | Mine Soulium Ore inside the soulstone veins. It drops Soulium Dust. | mysticalagriculture:soulium_dust*4 | mysticalagriculture:soulstone_cobble*16 | xp=3
+resources:soulium | Soulium Ingot | Press R on the Soulium Ingot: dust and a Prosperity Ingot. It makes the dagger and the soul jars. | mysticalagriculture:soulium_ingot*4 | mysticalagriculture:soulium_dust*4 | xp=4
+resources:dagger | Jar and Dagger | Keep an empty Soul Jar in your bag and kill mobs with the Soulium Dagger: their souls go into the jar. The mistake: any other weapon gives no souls. | mysticalagriculture:soulium_dagger ; mysticalagriculture:soul_jar | mysticalagriculture:soul_jar | xp=4
+resources:mobseed | Blaze Seeds | Fill Soul Jars with blaze souls and put them on the altar with a seed base. A full jar holds ten blazes, and the recipe wants four full jars. Now blaze rods grow, and the crop never shoots back. | mysticalagriculture:blaze_seeds | mysticalagriculture:soul_jar | xp=6
+resources:cognizant | Cognizant Dust | The Wither drops Cognizant Dust only if the last hit comes from an essence sword, such as the Supremium Sword, with the enchantment Mystical Enlightenment. Get it at an enchanting table. Without it: no dust, no second altar. Fight far from home. | kill:minecraft:wither ; mysticalagriculture:cognizant_dust*4 | minecraft:wither_skeleton_skull*2 | xp=12
+resources:elements | Four Elements | First make the four seeds on the first altar, then grow Air, Earth, Water and Fire Essence. The Awakening Altar takes 10 of each for one block and 40 of each for armor, so start early. | mysticalagriculture:air_essence*40 ; mysticalagriculture:earth_essence*40 ; mysticalagriculture:water_essence*40 ; mysticalagriculture:fire_essence*40 | mysticalagriculture:mystical_fertilizer*8 | xp=8
+awakspot | The Awakening Altar | Craft it and place it in a flat, clear square, seven by seven, like the first altar. It works the same way: start it with the wand. | check | mysticalagriculture:supremium_essence*4 | icon=mysticalagriculture:awakening_altar
+awakring | Pedestals and Vessels | Four Awakening Pedestals go three blocks away, north, south, east and west. Four Essence Vessels go on the diagonals, two over and two across. | check | mysticalagriculture:supremium_essence*4 | icon=mysticalagriculture:essence_vessel
+resources:awaken | Wake the Altar | Items go on the four pedestals, one kind of element essence into each vessel, the main item on the altar. Then the wand. Press R on what you want to see which goes where. | mysticalagriculture:awakening_altar ; mysticalagriculture:awakening_pedestal*4 ; mysticalagriculture:essence_vessel*4 | mysticalagriculture:supremium_essence*8 | xp=8 shape=gear size=1.5
+resources:awkess | Awakened Supremium | Awaken a Supremium Block with four Cognizant Dust and ten of each element, then craft it back into essence. This is the stuff of the best gear. | mysticalagriculture:awakened_supremium_essence*9 | mysticalagriculture:prosperity_ingot*8 ; choice:resources:awakened_loot | xp=15 shape=gear size=1.5
+-* Two ways to Soulium
+bloodsoul | Soulium From Blood | Blood Magic meets Mystical Agriculture: one Soulium Dust in a tier 3 Blood Altar becomes a Soulium Ingot for 5000 Life Essence. No Prosperity Ingot, half the dust. | check | mysticalagriculture:soulium_dust*2 | xp=4 icon=bloodmagic:altar from=pi:souldust
+prosingot | Prosperity Ingot | The crafting way needs Prosperity Ingots. Press R on one to see the recipe. | mysticalagriculture:prosperity_ingot*2 | mysticalagriculture:prosperity_shard*4 | xp=2 from=pi:souldust
+energize | Charged Prosperity | Powah meets Mystical Agriculture: in the Energizing Orb, three shards and Energized Steel make two Prosperity Ingots. Cheaper than the grid. | powah:energizing_orb | mysticalagriculture:prosperity_shard*6 | xp=4 from=pi:prosingot
+-~ Mobs from a field
+zombieseed | Zombie Seeds | A small mob seed to learn on. Fill the jars with zombie souls, then the altar. Rotten flesh without the moaning. | mysticalagriculture:zombie_seeds | mysticalagriculture:soul_jar | xp=4 from=resources:dagger
+creeper | Creeper Seeds | Creeper essence makes gunpowder. The guns of TACZ and every firework want it. | mysticalagriculture:creeper_seeds | minecraft:gunpowder*16 | xp=4 from=pi:zombieseed
+jarfull | A Full Jar | Hover a Soul Jar to see whose souls are in it and how many. One jar holds one kind of mob only. | check | mysticalagriculture:soul_jar | icon=mysticalagriculture:soul_jar from=resources:dagger
+extractor | Soul Extractor | It turns mob drops into souls and fills a jar, no fight needed. It burns coal. Feed it from a Mob Grinding Utils farm and the souls come by themselves. | mysticalagriculture:soul_extractor | minecraft:rotten_flesh*16 | xp=5 from=resources:dagger
+cowseed | Cow Seeds | Leather and beef from a field. The cows are relieved. | mysticalagriculture:cow_seeds | minecraft:leather*8 | xp=4 from=resources:mobseed
+enderseed | Enderman Seeds | Ender pearls from a field, for travel and for many recipes. | mysticalagriculture:enderman_seeds | minecraft:ender_pearl*4 | xp=5 from=resources:mobseed
+witherskel | Wither Skeleton Seeds | Their essence makes Wither Skeleton Skulls. Three skulls build a Wither, and the Wither gives Cognizant Dust. | mysticalagriculture:wither_skeleton_seeds | minecraft:soul_sand*4 | xp=6 from=resources:mobseed
+skulls | Skulls From a Field | Craft three Wither Skeleton Skulls from essence. No more fortress hunts. | minecraft:wither_skeleton_skull*3 | minecraft:soul_sand*4 | xp=4 from=pi:witherskel
+-~ Getting ready
+soulbrick | Dark Bricks | Soulstone also makes bricks, slabs and stairs. A dark stone that looks good in a Nether base. | mysticalagriculture:soulstone_bricks*16 | mysticalagriculture:soulstone_cobble*16 | from=resources:soulstone
+apology | Dear Seed | A letter of the pack, made of paper, essence, wheat seeds, Soulium Dust and a poppy. Press R on it. Some seeds had a hard life. | kubejs:seed_apology | minecraft:poppy*4 | xp=2 shape=hexagon size=1.35 from=resources:soulium
+witherproof | Witherproof Blocks | The Wither cannot break these. Build a small room of them and fight in there. They want Wither Skeleton Essence, so grow those seeds first. | mysticalagriculture:witherproof_block*16 | minecraft:golden_apple*2 | xp=4 from=resources:cognizant
+fourseeds | Element Seeds | Make Air, Earth, Water and Fire Seeds on the altar. Press R on each for the parts. One small field of each is enough to start. | mysticalagriculture:air_seeds ; mysticalagriculture:earth_seeds ; mysticalagriculture:water_seeds ; mysticalagriculture:fire_seeds | mysticalagriculture:mystical_fertilizer*4 | xp=5 from=resources:cognizant
+@blood:altar
+@bosses:wither
+@utility:orb
+
+== Beyond Supremium | mysticalagradditions:insanium_essence | Insanium, star crops and the best armor | shape=side scene=insanium
+-- Tier six
+resources:ins | Insanium Essence | Mystical Agradditions adds a tier above Supremium: Insanium. Press R on Insanium Essence to see how to make it. | mysticalagradditions:insanium_essence*16 | mysticalagradditions:insanium_farmland*4 | xp=12
+insfarm | Insanium Farmland | Right-click farmland with Insanium Essence, as with the other tiers. Inferium Seeds give the most on it, and tier six seeds need it in a Botany Pot. | mysticalagradditions:insanium_farmland*4 | mysticalagradditions:insanium_essence*4 | xp=4
+insingot | Insanium Ingot | Press R on the Insanium Ingot. It makes the Agradditions tools and machine parts. | mysticalagradditions:insanium_ingot*2 | mysticalagradditions:insanium_essence*4 | xp=5
+cruxwhere | The Crux Goes Below | Tier six crops grow only with their crux block right under the farmland: crux, then farmland, then the seed on top. The mistake: crux beside the field does nothing. | check | mysticalagradditions:insanium_essence*4 | icon=mysticalagradditions:nether_star_crux
+resources:crux | Nether Star Crop | Make the Nether Star Crux and Nether Star Seeds. The crux wants two Withering Souls from the Wither. Plant as the last quest said. You are now farming boss loot. | mysticalagradditions:nether_star_crux ; mysticalagriculture:nether_star_seeds | mysticalagradditions:insanium_essence*8 | xp=20 shape=gear size=1.5
+starharvest | A Star From a Field | Harvest the crop and craft the essence into a Nether Star. Nine essence make one shard, and three shards make the star. | mysticalagriculture:nether_star_essence*4 | minecraft:nether_star | xp=8
+gaiacrux | Gaia Crop | Botania meets Mystical Agriculture: the Gaia Spirit Crux and Gaia Spirit Seeds grow the spirits of the Gaia boss. No more fights with the goddess. | mysticalagradditions:gaia_spirit_crux ; mysticalagriculture:gaia_spirit_seeds | botania:life_essence*2 | xp=15
+dragoncrux | Dragon Egg Crop | The Dragon Egg Crux and Dragon Egg Seeds. One egg per dragon was never enough. | mysticalagradditions:dragon_egg_crux ; mysticalagriculture:dragon_egg_seeds | minecraft:dragon_breath*4 | xp=15
+dracocrux | Awakened Draconium | Draconic Evolution meets Mystical Agriculture: with the Awakened Draconium Crux, the metal of Draconic gear grows on farmland. The crux wants a Dragon Heart and three awakened blocks. | mysticalagradditions:awakened_draconium_crux ; mysticalagriculture:awakened_draconium_seeds | draconicevolution:draconium_ingot*8 | xp=30 shape=gear size=1.5
+-- The best armor
+resources:supgear | Supremium Armor | Start with a diamond chestplate. Inferium ingots and gemstones turn it into Inferium armor, then go up tier by tier. Each piece has one slot for an augment. Press R on the chestplate. | mysticalagriculture:supremium_chestplate | mysticalagriculture:unattuned_augment | xp=8 optional from=pi:insingot
+augment | Your First Augment | Make the Speed I Augment from an Unattuned Augment on the altar. Augments add a power to armor or tools. This one goes in the leggings, at the Tinkering Table. | mysticalagriculture:speed_i_augment | mysticalagriculture:supremium_essence*4 | xp=5 optional from=resources:supgear
+nightaug | Night Vision | The Night Vision Augment goes in the helmet. Caves are now bright. | mysticalagriculture:night_vision_augment | minecraft:golden_carrot*8 | xp=5 optional from=pi:augment
+resources:flight | Flight | Put the Flight Augment into a Supremium chestplate at the Tinkering Table, and you can fly. It costs Nether Stars. The mistake: taking the chestplate off in mid-air. | mysticalagriculture:tinkering_table ; mysticalagriculture:flight_augment | mysticalagriculture:supremium_essence*8 | xp=10 optional from=pi:nightaug
+awkarmor | Awakened Armor | Awakened Supremium armor holds two augments a piece. Press R on the chestplate: it comes from the Awakening Altar. | mysticalagriculture:awakened_supremium_chestplate | mysticalagriculture:awakened_supremium_essence*4 | xp=15 optional from=resources:flight
+awksword | Awakened Sword | The best Mystical sword, with room for augments of its own. | mysticalagriculture:awakened_supremium_sword | mysticalagriculture:awakened_supremium_essence*4 | xp=15 optional from=pi:awkarmor
+-~ Odds and ends
+bossins | Insanium From Bosses | Botania and Draconic Evolution meet here: on the altar, Supremium with Gaia ingots, draconium ingots and Nether Stars makes four Insanium. Press R on Insanium Essence. | botania:gaia_ingot*2 ; draconicevolution:draconium_ingot*2 ; minecraft:nether_star*2 | mysticalagradditions:insanium_essence*4 | xp=10 optional from=resources:ins
+coal | Insanium Coal | Agradditions coal burns long in any furnace, and in fuel generators such as the Furnator of Powah. | mysticalagradditions:insanium_coal*4 | mysticalagradditions:supremium_coal*4 | xp=3 optional from=resources:ins
+apple | Insanium Apple | Each essence apple gives good effects when you eat it. The Insanium one gives the best. | mysticalagradditions:insanium_apple | minecraft:golden_apple*2 | xp=3 optional from=pi:insingot
+paxel | The Paxel | A pickaxe, an axe and a shovel in one tool. Press R on the Supremium Paxel. | mysticalagradditions:supremium_paxel | mysticalagriculture:supremium_essence*4 | xp=5 optional from=pi:insingot
+awkcan | The Best Watering Can | The Awakened Supremium Watering Can waters the biggest area of all. | mysticalagriculture:awakened_supremium_watering_can | mysticalagriculture:mystical_fertilizer*4 | xp=8 optional from=pi:insfarm
+awkupg | Awakened Upgrade | The best upgrade for the Mystical machines. | mysticalagriculture:awakened_supremium_upgrade | mysticalagriculture:awakened_supremium_essence*2 | xp=8 optional from=pi:cruxwhere
+withersoul | Withering Soul | About one Wither in three drops a Withering Soul. Keep it: the Nether Star Crux needs two. | mysticalagradditions:withering_soul | minecraft:wither_skeleton_skull | xp=4 optional from=pi:cruxwhere
+starfield | A Field of Stars | Nine Nether Star crops at once, all on their crux. Not needed. Very pretty. | mysticalagriculture:nether_star_essence*32 | minecraft:beacon | xp=20 optional shape=heart from=pi:starharvest
+dragonscale | Dragon Scale | The Ender Dragon drops eight scales. The Dragon Egg Crux takes four, the seeds take four more. The dragon does not miss them. | mysticalagradditions:dragon_scale | minecraft:dragon_breath*2 | xp=4 optional from=pi:gaiacrux
+@botania:gaia_fight
+@unkillable:draconium

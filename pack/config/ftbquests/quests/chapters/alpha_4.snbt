@@ -10,23 +10,31 @@
 	id: "1F84A60C3099F0B4"
 	images: [
 		{
-			x: 10.5d
-			y: 7.675d
-			width: 24.5d
-			height: 17.908d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/alpha_4.png"
 			order: -1
 		}
 	]
 	order_index: 3
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "59AA705F85184022"
+			linked_quest: "0F7A8A2D0FB721E1"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "3ED85A104664A83D"
 			title: "Go Below"
-			x: 1.757d
-			y: 4.3d
+			x: 14.2d
+			y: 4.0d
 			description: [
 				"Iron has orange dots. Look in caves, or dig a stair down to height 16. Leave torches on one side, so you find the way back."
 			]
@@ -70,8 +78,8 @@
 		{
 			id: "59440B26BC43CFC8"
 			title: "Iron Ingots"
-			x: 4.671d
-			y: 4.3d
+			x: 14.2d
+			y: 7.96d
 			description: [
 				"Raw iron and coal in a furnace. Almost everything in this pack starts with this metal."
 			]
@@ -79,7 +87,7 @@
 				"3ED85A104664A83D"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "57D00283F69050D1"
@@ -120,8 +128,8 @@
 		{
 			id: "131F6EA3E281E53D"
 			title: "Iron Pickaxe"
-			x: 7.586d
-			y: 4.3d
+			x: 14.8d
+			y: 9.94d
 			description: [
 				"It mines gold, redstone, lapis and diamonds. Stone can't."
 			]
@@ -167,8 +175,8 @@
 		{
 			id: "447D4A37384E7B2E"
 			title: "Gold"
-			x: 10.5d
-			y: 4.3d
+			x: 14.8d
+			y: 13.9d
 			description: [
 				"Soft, shiny, bad for tools. Good for apples, clocks and piglins."
 			]
@@ -215,8 +223,8 @@
 		{
 			id: "4C32FD28BD6A1D3A"
 			title: "Red Dust"
-			x: 13.414d
-			y: 4.3d
+			x: 19.2d
+			y: 13.9d
 			description: [
 				"Deep down, red dots that glow when you step on them. It moves doors, pistons and half of this book."
 			]
@@ -263,8 +271,8 @@
 		{
 			id: "15CEDF2C645F550E"
 			title: "Blue Stones"
-			x: 16.329d
-			y: 4.3d
+			x: 18.6d
+			y: 7.96d
 			description: [
 				"The enchanting table eats these. Keep a stack."
 			]
@@ -311,16 +319,16 @@
 		{
 			id: "5E39E4BE8CDB2649"
 			title: "Ooh, Shiny"
-			x: 19.243d
-			y: 4.3d
+			x: 18.6d
+			y: 4.0d
 			description: [
 				"Very deep, near height -58. Never dig the block under your feet down there: that light is lava."
 			]
 			dependencies: [
 				"15CEDF2C645F550E"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "38F394587670C2A4"
@@ -361,10 +369,13 @@
 		{
 			id: "2422DA98AB8D0911"
 			title: "Bucket of Water"
-			x: 2.212d
-			y: 7.55d
+			x: 14.8d
+			y: 5.98d
 			description: [
 				"It breaks your fall, puts out fire and turns lava into stone. Never leave home without it."
+			]
+			dependencies: [
+				"59440B26BC43CFC8"
 			]
 			rewards: [
 				{
@@ -405,13 +416,13 @@
 		{
 			id: "45F47DB7B029EEEC"
 			title: "Shears"
-			x: 6.037d
-			y: 7.55d
+			x: 12.0d
+			y: 7.96d
 			description: [
 				"Two iron. Wool from sheep, leaves from trees, and nobody gets hurt."
 			]
 			dependencies: [
-				"2422DA98AB8D0911"
+				"59440B26BC43CFC8"
 			]
 			rewards: [
 				{
@@ -452,13 +463,15 @@
 		{
 			id: "3E0DCE856DD7383F"
 			title: "Flint and Steel"
-			x: 9.862d
-			y: 7.55d
+			x: 16.4d
+			y: 7.96d
 			description: [
 				"Makes fire where you point. Fire does not spread here, so your house is safe from you."
+				""
+				"{\"text\": \"Helper page: Nether Portal\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/nether-portal.md\"}}"
 			]
 			dependencies: [
-				"45F47DB7B029EEEC"
+				"59440B26BC43CFC8"
 			]
 			rewards: [
 				{
@@ -499,13 +512,15 @@
 		{
 			id: "2932F256E90823A0"
 			title: "A Hopper"
-			x: 7.95d
-			y: 9.8d
+			x: 20.8d
+			y: 11.92d
 			description: [
 				"It carries items from the chest above into the box below. The first machine you own."
+				""
+				"{\"text\": \"Helper page: Level 1: Hoppers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/hoppers.md\"}}"
 			]
 			dependencies: [
-				"3E0DCE856DD7383F"
+				"4C32FD28BD6A1D3A"
 			]
 			rewards: [
 				{
@@ -546,8 +561,8 @@
 		{
 			id: "37B2ECEC58E27AC3"
 			title: "An Anvil"
-			x: 4.125d
-			y: 9.8d
+			x: 21.4d
+			y: 9.94d
 			description: [
 				"Repairs, names and joins. Also hurts, if it lands on you."
 			]
@@ -592,10 +607,13 @@
 		{
 			id: "72D1809BAEA319EB"
 			title: "Helmet"
-			x: 14.325d
-			y: 7.55d
+			x: 12.6d
+			y: 9.94d
 			description: [
-				"Five iron."
+				"Five iron. It goes in the top armor slot of your bag."
+			]
+			dependencies: [
+				"131F6EA3E281E53D"
 			]
 			rewards: [
 				{
@@ -636,8 +654,8 @@
 		{
 			id: "536175D0136D919B"
 			title: "Chestplate"
-			x: 18.15d
-			y: 7.55d
+			x: 12.0d
+			y: 11.92d
 			description: [
 				"Eight iron. If you make only one piece, make this one."
 			]
@@ -682,8 +700,8 @@
 		{
 			id: "19AFF8A4381BDAED"
 			title: "Boots"
-			x: 18.15d
-			y: 9.8d
+			x: 12.6d
+			y: 13.9d
 			description: [
 				"Four iron. Now a zombie takes half of what it took before."
 			]
@@ -729,13 +747,13 @@
 		{
 			id: "46E3FC9A9D78D400"
 			title: "Iron Sword"
-			x: 14.325d
-			y: 9.8d
+			x: 14.2d
+			y: 11.92d
 			description: [
-				"Two iron, one stick."
+				"Two iron, one stick. It hits harder than stone."
 			]
 			dependencies: [
-				"19AFF8A4381BDAED"
+				"131F6EA3E281E53D"
 			]
 			rewards: [
 				{
@@ -776,10 +794,13 @@
 		{
 			id: "299C8A93AD14548C"
 			title: "Copper"
-			x: 1.575d
-			y: 13.05d
+			x: 12.6d
+			y: 5.98d
 			description: [
 				"Orange and green. Early machines want a lot of it."
+			]
+			dependencies: [
+				"3ED85A104664A83D"
 			]
 			rewards: [
 				{
@@ -821,10 +842,13 @@
 		{
 			id: "7303B373016BB618"
 			title: "Strange Ores"
-			x: 4.125d
-			y: 13.05d
+			x: 16.4d
+			y: 4.0d
 			description: [
 				"Most colors you do not know belong to a machine. Take a few of each. Delta tells you which one is which."
+			]
+			dependencies: [
+				"3ED85A104664A83D"
 			]
 			shape: "circle"
 			icon: {
@@ -865,11 +889,15 @@
 		{
 			id: "174D29898E7BAB90"
 			title: "Purple Room"
-			x: 6.675d
-			y: 13.05d
+			x: 19.2d
+			y: 5.98d
 			description: [
 				"A round cave full of crystals. Break the clusters and leave the blocks that grow them."
 			]
+			dependencies: [
+				"15CEDF2C645F550E"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -910,10 +938,15 @@
 		{
 			id: "0B7E875A6B0217CC"
 			title: "Black Glass"
-			x: 9.225d
-			y: 13.05d
+			x: 20.8d
+			y: 4.0d
 			description: [
 				"Water on still lava. You need a diamond pickaxe, and patience."
+				""
+				"{\"text\": \"Helper page: Nether Portal\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/nether-portal.md\"}}"
+			]
+			dependencies: [
+				"5E39E4BE8CDB2649"
 			]
 			rewards: [
 				{
@@ -955,10 +988,13 @@
 		{
 			id: "1A45BFA7FEFB8D84"
 			title: "Windows"
-			x: 11.775d
-			y: 13.05d
+			x: 12.0d
+			y: 4.0d
 			description: [
 				"Sand in the furnace. A house with a window is a home."
+			]
+			dependencies: [
+				"3ED85A104664A83D"
 			]
 			rewards: [
 				{
@@ -1000,8 +1036,8 @@
 		{
 			id: "3092105A5F04AE07"
 			title: "Smoker"
-			x: 14.325d
-			y: 13.05d
+			x: 9.9d
+			y: 4.0d
 			description: [
 				"Cooks food twice as fast."
 			]
@@ -1047,13 +1083,13 @@
 		{
 			id: "78D99EF96EF20F98"
 			title: "Blast Furnace"
-			x: 16.875d
-			y: 13.05d
+			x: 17.0d
+			y: 9.94d
 			description: [
-				"Melts ore twice as fast."
+				"Melts ore twice as fast. Food does not go in this one."
 			]
 			dependencies: [
-				"3092105A5F04AE07"
+				"131F6EA3E281E53D"
 			]
 			rewards: [
 				{
@@ -1094,10 +1130,12 @@
 		{
 			id: "3DBCEE9DF03125B4"
 			title: "Iron Furnace"
-			x: 19.425d
-			y: 13.05d
+			x: 16.4d
+			y: 11.92d
 			description: [
 				"Put an iron ring around a normal furnace. It gets better with every metal."
+				""
+				"{\"text\": \"Helper page: Iron Furnaces\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/iron-furnaces.md\"}}"
 			]
 			dependencies: [
 				"78D99EF96EF20F98"

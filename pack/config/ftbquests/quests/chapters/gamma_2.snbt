@@ -10,23 +10,38 @@
 	id: "461C96E10D97D7C7"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/gamma_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "1FE349339C18BBC2"
+			linked_quest: "4FA1709E3EE20416"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "2FFB7EB002502AD5"
+			linked_quest: "03431BB2CDD122DD"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "2583A1CDEED23F45"
 			title: "Pot Luck"
-			x: 1.894d
-			y: 4.3d
+			x: 2.6d
+			y: 9.95d
 			description: [
 				"Put soil and a seed in a Botany Pot. It grows without any farmland or water."
 			]
@@ -63,18 +78,260 @@
 			]
 		}
 		{
-			id: "5829C727D1E11628"
-			title: "Lazy Farming"
-			x: 5.081d
-			y: 4.3d
+			id: "1CD52968A4929078"
+			title: "What Goes In"
+			x: 5.567d
+			y: 9.95d
 			description: [
-				"Put a seed and soil in a Hopper Botany Pot above a chest. It grows and drops the harvest into the chest, no hands needed."
+				"Almost everything with a seed. Look at a pot in EMI for the full list."
 			]
 			dependencies: [
 				"2583A1CDEED23F45"
 			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "botanypots:white_terracotta_botany_pot"
+			}
+			rewards: [
+				{
+					id: "714984634190C026"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7C8271C5B7037257"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dirt"
+					}
+					count: 8
+				}
+				{
+					id: "448DCF77853869EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "237D11DE08CA65B5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0C8E5537932CF956"
+			title: "Flowers in a Pot"
+			x: 8.533d
+			y: 9.95d
+			description: [
+				"For dyes, and later for Botania."
+			]
+			dependencies: [
+				"1CD52968A4929078"
+			]
+			rewards: [
+				{
+					id: "2132DA2127B72E4C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "23516237C0459B17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "07A28545E4361542"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0CD1BF0E40EFD0BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "0B822B9674953122"
+			title: "Cactus"
+			x: 11.5d
+			y: 9.95d
+			description: [
+				"It wants sand in the pot, not dirt."
+			]
+			dependencies: [
+				"0C8E5537932CF956"
+			]
+			rewards: [
+				{
+					id: "6E915DBEC6D023B2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "467F15C692B559F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:green_dye"
+					}
+					count: 8
+				}
+				{
+					id: "38E959B0E4A9A4CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "40429E1E7CBC6541"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cactus"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "5B69CEA658797BC4"
+			title: "A Tree in a Pot"
+			x: 14.467d
+			y: 9.95d
+			description: [
+				"A sapling in a pot gives logs. The tree is very small and does not mind."
+			]
+			dependencies: [
+				"0B822B9674953122"
+			]
+			rewards: [
+				{
+					id: "09D398D15C58301A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "460505ED585170B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_sapling"
+					}
+					count: 4
+				}
+				{
+					id: "594D69854444C613"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1A882E13A7169E85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_log"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "10CB50AC039AC980"
+			title: "Nether Wart"
+			x: 17.433d
+			y: 9.95d
+			description: [
+				"It wants soul sand. You need it for every potion."
+			]
+			dependencies: [
+				"5B69CEA658797BC4"
+			]
+			rewards: [
+				{
+					id: "398C85D1FB2BBE26"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "59B1217D2AA18C87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 8
+				}
+				{
+					id: "3A5EC4C76E687D45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7708A9A6AF437E30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "5829C727D1E11628"
+			title: "Lazy Farming"
+			x: 20.4d
+			y: 9.95d
+			description: [
+				"Put a seed and soil in a Hopper Botany Pot above a chest. It grows and drops the harvest into the chest, no hands needed."
+				""
+				"{\"text\": \"Helper page: The Job: Farm and Pots\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/farm.md\"}}"
+			]
+			dependencies: [
+				"10CB50AC039AC980"
+			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "298DBFD320A3C182"
@@ -114,10 +371,12 @@
 		{
 			id: "01BFB37D1E178D02"
 			title: "Pot Upgrade"
-			x: 5.081d
-			y: 6.55d
+			x: 18.325d
+			y: 12.1d
 			description: [
-				"The Elite pot grows twice as fast and gives twice the drops."
+				"The Elite pot grows eight times as fast and gives eight times the drops."
+				""
+				"{\"text\": \"Helper page: Botany Pots\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/botany-pots.md\"}}"
 			]
 			dependencies: [
 				"5829C727D1E11628"
@@ -161,14 +420,17 @@
 		{
 			id: "36E8E1990461299D"
 			title: "Overachieving Pot"
-			x: 1.894d
-			y: 6.55d
+			x: 17.357d
+			y: 14.8d
 			description: [
-				"The Ultra pot is six times faster with six times the drops. It costs a Nether Star, and it knows its worth."
+				"The Ultra pot is twenty-four times faster with twenty-four times the drops. It costs a Nether Star, and it knows its worth."
+				""
+				"{\"text\": \"Helper page: Botany Pots\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/botany-pots.md\"}}"
 			]
 			dependencies: [
 				"01BFB37D1E178D02"
 			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -215,259 +477,16 @@
 			]
 		}
 		{
-			id: "1CD52968A4929078"
-			title: "What Goes In"
-			x: 7.95d
-			y: 4.3d
-			description: [
-				"Almost everything with a seed. Look at a pot in EMI for the full list."
-			]
-			hide_dependency_lines: true
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "botanypots:white_terracotta_botany_pot"
-			}
-			rewards: [
-				{
-					id: "714984634190C026"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "7C8271C5B7037257"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:dirt"
-					}
-					count: 8
-				}
-				{
-					id: "448DCF77853869EC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "237D11DE08CA65B5"
-					type: "checkmark"
-				}
-			]
-		}
-		{
-			id: "5B69CEA658797BC4"
-			title: "A Tree in a Pot"
-			x: 10.5d
-			y: 4.3d
-			description: [
-				"A sapling in a pot gives logs. The tree is very small and does not mind."
-			]
-			dependencies: [
-				"1CD52968A4929078"
-			]
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "09D398D15C58301A"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "460505ED585170B9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:oak_sapling"
-					}
-					count: 4
-				}
-				{
-					id: "594D69854444C613"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "1A882E13A7169E85"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:oak_log"
-					}
-					count: 32L
-				}
-			]
-		}
-		{
-			id: "0C8E5537932CF956"
-			title: "Flowers in a Pot"
-			x: 7.95d
-			y: 6.55d
-			description: [
-				"For dyes, and later for Botania."
-			]
-			dependencies: [
-				"1CD52968A4929078"
-			]
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "2132DA2127B72E4C"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "23516237C0459B17"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bone_meal"
-					}
-					count: 16
-				}
-				{
-					id: "07A28545E4361542"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0CD1BF0E40EFD0BE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:poppy"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "0B822B9674953122"
-			title: "Cactus"
-			x: 10.5d
-			y: 6.55d
-			description: [
-				"It wants sand in the pot, not dirt."
-			]
-			dependencies: [
-				"1CD52968A4929078"
-			]
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "6E915DBEC6D023B2"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "467F15C692B559F4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:green_dye"
-					}
-					count: 8
-				}
-				{
-					id: "38E959B0E4A9A4CA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "40429E1E7CBC6541"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:cactus"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "10CB50AC039AC980"
-			title: "Nether Wart"
-			x: 7.95d
-			y: 8.8d
-			description: [
-				"It wants soul sand. You need it for every potion."
-			]
-			dependencies: [
-				"1CD52968A4929078"
-			]
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "398C85D1FB2BBE26"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "59B1217D2AA18C87"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:soul_sand"
-					}
-					count: 8
-				}
-				{
-					id: "3A5EC4C76E687D45"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "7708A9A6AF437E30"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:nether_wart"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
 			id: "7DD270DCB989C861"
 			title: "Chorus"
-			x: 10.5d
-			y: 8.8d
+			x: 20.6d
+			y: 8.0d
 			description: [
 				"It wants end stone. Eat one and you are somewhere else."
 			]
 			dependencies: [
-				"1CD52968A4929078"
+				"10CB50AC039AC980"
 			]
-			hide_dependency_lines: true
 			rewards: [
 				{
 					id: "3F9DDFCCF93D7B17"
@@ -508,10 +527,15 @@
 		{
 			id: "0E7BE2AEFF643407"
 			title: "Hands-Free Farming"
-			x: 14.325d
-			y: 4.3d
+			x: 20.6d
+			y: 12.1d
 			description: [
-				"Use the Harvester for crops, the Forester for trees and the Collector for the drops."
+				"Use the Harvester for crops, the Forester for trees and the Collector for the drops. Press R first: they are not cheap."
+				""
+				"{\"text\": \"Helper page: Cyclic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cyclic.md\"}}"
+			]
+			dependencies: [
+				"5829C727D1E11628"
 			]
 			rewards: [
 				{
@@ -577,11 +601,15 @@
 		{
 			id: "307394045DD39369"
 			title: "Green Thumb"
-			x: 18.15d
-			y: 4.3d
+			x: 13.775d
+			y: 12.1d
 			description: [
-				"The Sower plants and the Gatherer harvests the area in front of it."
+				"The Sower plants and the Gatherer harvests the area in front of it. Needs Plastic, see Upsilon."
 			]
+			dependencies: [
+				"5B69CEA658797BC4"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -630,10 +658,13 @@
 		{
 			id: "43934A1A9C733D16"
 			title: "Peat"
-			x: 14.325d
-			y: 6.55d
+			x: 2.4d
+			y: 12.1d
 			description: [
-				"Dig it wet, dry it in a furnace, burn it for a long time."
+				"Press R on Dry Peat Bog and craft some. Place it next to water and wait until it is soaked. Dig it, smelt it, and burn it in a generator."
+			]
+			dependencies: [
+				"1CD52968A4929078"
 			]
 			rewards: [
 				{
@@ -674,10 +705,15 @@
 		{
 			id: "7D846D45B1981FCA"
 			title: "Snad"
-			x: 18.15d
-			y: 6.55d
+			x: 11.5d
+			y: 12.1d
 			description: [
 				"Sand, spelled by someone in a hurry. Sugar cane and cactus grow faster on it."
+				""
+				"{\"text\": \"Helper page: Farm helpers and the market\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/farm-helpers.md\"}}"
+			]
+			dependencies: [
+				"0B822B9674953122"
 			]
 			rewards: [
 				{
@@ -719,10 +755,13 @@
 		{
 			id: "0A2E11BAE789FF0A"
 			title: "Rich Soil"
-			x: 14.325d
-			y: 8.8d
+			x: 4.675d
+			y: 12.1d
 			description: [
 				"Click a field with green fertilizer. Now it gives a larger harvest."
+			]
+			dependencies: [
+				"1CD52968A4929078"
 			]
 			rewards: [
 				{
@@ -766,10 +805,13 @@
 		{
 			id: "57F25EB2D56CE491"
 			title: "The Dispenser Trick"
-			x: 18.15d
-			y: 8.8d
+			x: 16.05d
+			y: 12.1d
 			description: [
 				"A dispenser with bone meal, a button, a plant. Click, click, tree."
+			]
+			dependencies: [
+				"5B69CEA658797BC4"
 			]
 			rewards: [
 				{
@@ -810,10 +852,13 @@
 		{
 			id: "11180D573D21EBF6"
 			title: "Bale It"
-			x: 1.575d
-			y: 12.05d
+			x: 15.014d
+			y: 14.8d
 			description: [
 				"Nine wheat in one block. It also saves you when you fall on it."
+			]
+			dependencies: [
+				"5829C727D1E11628"
 			]
 			rewards: [
 				{
@@ -855,8 +900,8 @@
 		{
 			id: "0440BE2C48241568"
 			title: "Bone Blocks"
-			x: 4.125d
-			y: 12.05d
+			x: 9.225d
+			y: 12.1d
 			description: [
 				"Nine bone meal, one block."
 			]
@@ -903,8 +948,8 @@
 		{
 			id: "53E8C7C2DDBB3D00"
 			title: "A Block of Snacks"
-			x: 6.675d
-			y: 12.05d
+			x: 5.643d
+			y: 14.8d
 			description: [
 				"Dried kelp burns for a very long time. It is also food. Choose."
 			]
@@ -951,10 +996,10 @@
 		{
 			id: "232B24A13441A7E9"
 			title: "Blue-Ribbon Potato Sack"
-			x: 9.225d
-			y: 12.05d
+			x: 10.329d
+			y: 14.8d
 			description: [
-				"Sixty-four potatoes, some paper, some string and a GregTech assembler. Keep it: a million potatoes is a lot, and this counts double."
+				"Seven crates of potatoes, some paper and some string, at a crafting table. It is a prize, not food. Hang it in the kitchen."
 			]
 			dependencies: [
 				"53E8C7C2DDBB3D00"
@@ -998,10 +1043,13 @@
 		{
 			id: "69FDD86D9F087BFB"
 			title: "One Double Chest"
-			x: 11.775d
-			y: 12.05d
+			x: 2.4d
+			y: 8.0d
 			description: [
 				"Three thousand carrots is what fits in one."
+			]
+			dependencies: [
+				"2583A1CDEED23F45"
 			]
 			rewards: [
 				{
@@ -1052,10 +1100,13 @@
 		{
 			id: "25687341300FFC03"
 			title: "Wool Without a Sheep"
-			x: 14.325d
-			y: 12.05d
+			x: 6.95d
+			y: 12.1d
 			description: [
 				"String from a spider, four for one wool. Or ask a sheep."
+			]
+			dependencies: [
+				"0C8E5537932CF956"
 			]
 			rewards: [
 				{
@@ -1097,10 +1148,13 @@
 		{
 			id: "29217A98F4BA8BE5"
 			title: "Ink, Bones and Sugar"
-			x: 16.875d
-			y: 12.05d
+			x: 20.6d
+			y: 6.0d
 			description: [
 				"Sixty-four of each. A good shelf looks like this."
+			]
+			dependencies: [
+				"10CB50AC039AC980"
 			]
 			rewards: [
 				{
@@ -1160,11 +1214,16 @@
 		{
 			id: "1EA7ECB156EDB01F"
 			title: "Sell It"
-			x: 19.425d
-			y: 12.05d
+			x: 2.4d
+			y: 6.0d
 			description: [
 				"The bounty board buys what you grow. It never says it has enough."
 				"{\"text\": \"Show me the jobs\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2D73A7AB891E2A95\"}}"
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
+			]
+			dependencies: [
+				"69FDD86D9F087BFB"
 			]
 			shape: "circle"
 			icon: {

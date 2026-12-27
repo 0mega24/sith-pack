@@ -5,47 +5,359 @@
 	group: "481C1D159629642A"
 	icon: {
 		Count: 1b
-		id: "draconicevolution:chaotic_core"
+		id: "draconicevolution:crafting_core"
 	}
 	id: "3EAB6657522FD0FC"
 	images: [
 		{
-			x: 10.5d
-			y: 3.3d
-			width: 24.5d
-			height: 7.7d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/chi_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "35FE27DB93C14C44"
+			linked_quest: "2FC63A192CDDA2C9"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "3211EB80275F02AC"
+			linked_quest: "25008D3EBB792659"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "713B91BEBD8C8DD5"
-			title: "Dragon Heartbreak"
-			x: 1.575d
-			y: 4.3d
+			id: "1FB2CF9B26AE8D9C"
+			title: "Place the Core"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Kill the Ender Dragon and take the Dragon Heart. Awakening needs one for each batch."
+				"Put the Fusion Crafting Core down in a room with at least three free blocks on all sides. Click it to open it: one slot for the middle item, one for the result."
+				""
+				"{\"text\": \"Helper page: Draconic: Fusion Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/fusion.md\"}}"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:crafting_core"
+			}
+			rewards: [
+				{
+					id: "500BA06CD74423FB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4529F98C48B6165D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone"
+					}
+					count: 4
+				}
+				{
+					id: "494CC11C506E8AAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "506FD134C476507E"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "00D146D68E66017D"
+			title: "Injectors Around It"
+			x: 11.04d
+			y: 5.309d
+			description: [
+				"Place the injectors at least three blocks from the core, with their front to the core and nothing solid between. Put four on each of two opposite sides. One that is too close stops the whole ring."
+				""
+				"{\"text\": \"Helper page: Draconic: Fusion Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/fusion.md\"}}"
+			]
+			dependencies: [
+				"1FB2CF9B26AE8D9C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:basic_crafting_injector"
+			}
+			rewards: [
+				{
+					id: "31224F7D006D3161"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6D30A633D85FEE1B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "500655467D1B631E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "403FE79476886E84"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "32482A18977FE763"
+			title: "One Item Each"
+			x: 14.7d
+			y: 5.77d
+			description: [
+				"Click an injector with an item to put it in. Each injector holds one item. The middle item of the recipe goes in the core instead."
+				""
+				"{\"text\": \"Helper page: Draconic: Fusion Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/fusion.md\"}}"
+			]
+			dependencies: [
+				"00D146D68E66017D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:basic_crafting_injector"
+			}
+			rewards: [
+				{
+					id: "4E6310F66D0BF4E9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "471895AE4DBC7AAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "3BCF6BFD16FD30DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2390782B18CDF610"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "784C6E9D932D58E5"
+			title: "First Power"
+			x: 17.682d
+			y: 7.737d
+			description: [
+				"The Draconic Generator burns coal and other fuel into power. It is slow, but it starts the ring. Later any power in the base will do."
+			]
+			dependencies: [
+				"32482A18977FE763"
 			]
 			rewards: [
 				{
-					id: "7040512FF3D1C5E5"
+					id: "598CD54F5A8E82BA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1D0EDB3082EFB970"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 4
+				}
+				{
+					id: "2ACAB913D0857B0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "08810B7CF1F7311D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:generator"
+					}
+				}
+			]
+		}
+		{
+			id: "66E29A0D1918A1D8"
+			title: "Power to Injectors"
+			x: 17.097d
+			y: 11.037d
+			description: [
+				"The injectors take the power, not the core. Run a cable to every injector. Mekanism Universal Cables work, so Mekanism feeds Draconic here."
+				""
+				"{\"text\": \"Helper page: Mekanism: The Colored Sides\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/sides.md\"}}"
+			]
+			dependencies: [
+				"784C6E9D932D58E5"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:basic_universal_cable"
+			}
+			rewards: [
+				{
+					id: "649F6877154BE486"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "098F01963452F06A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 16
+				}
+				{
+					id: "6A8F371FADB74160"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "00C6D8D184572340"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "68F52CBD7DDAD224"
+			title: "Press Start"
+			x: 13.811d
+			y: 12.563d
+			description: [
+				"Open the core. If the items fit a recipe, the result shows and the Craft button lights up. Press it and watch. Do not take items out while it works."
+				""
+				"{\"text\": \"Helper page: Draconic: Fusion Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/fusion.md\"}}"
+			]
+			dependencies: [
+				"66E29A0D1918A1D8"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:crafting_core"
+			}
+			rewards: [
+				{
+					id: "4B74B800587C81F1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "03DF51E20A9348CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_core"
+					}
+				}
+				{
+					id: "7D67AB3ACCC178D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0039320014D4BF64"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "58CD66A5B41E6F06"
+			title: "Quick Awakening"
+			x: 10.128d
+			y: 12.718d
+			description: [
+				"Mythic Botany and Powah meet Draconic. On Wyvern injectors, a Draconium Block in the core with two Alfsteel ingots and two Nitro Crystals makes two Awakened ingots, no dragon heart needed."
+			]
+			dependencies: [
+				"68F52CBD7DDAD224"
+			]
+			rewards: [
+				{
+					id: "20A98ADD020042A5"
 					type: "xp_levels"
 					xp_levels: 10
 				}
 				{
-					id: "382CEE452643C0ED"
+					id: "5AE7D041F1E95205"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "draconicevolution:draconium_block"
+						id: "powah:crystal_nitro"
 					}
+					count: 2
 				}
 				{
-					id: "74844586FC8B81F7"
+					id: "441C6647C7F6A56E"
 					type: "item"
 					item: {
 						Count: 1b
@@ -54,7 +366,7 @@
 					count: 2
 				}
 				{
-					id: "5E66D292D3665022"
+					id: "4CFC1A03D6084A17"
 					type: "item"
 					item: {
 						Count: 1b
@@ -65,94 +377,86 @@
 			]
 			tasks: [
 				{
-					id: "134931B50EE8E49F"
-					type: "kill"
-					entity: "minecraft:ender_dragon"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:ender_dragon"}
-					}
-				}
-				{
-					id: "753CC5BF27AD9054"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:dragon_heart"
-					}
-				}
-			]
-		}
-		{
-			id: "1C64A7A891B31315"
-			title: "Wake the Draconium"
-			x: 4.125d
-			y: 4.3d
-			description: [
-				"Fusion craft 4 Draconium Blocks with 6 Draconium Cores and a Dragon Heart on Wyvern injectors."
-			]
-			dependencies: [
-				"713B91BEBD8C8DD5"
-			]
-			rewards: [
-				{
-					id: "6CF54A6D9F23327E"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "62237129D1DF8F62"
+					id: "038A0B343EBEDA62"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "draconicevolution:awakened_draconium_ingot"
 					}
-					count: 2
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "762F376557B6C590"
+			title: "Draconic Core"
+			x: 6.634d
+			y: 11.583d
+			description: [
+				"A Nether Star in the core, four awakened ingots and four Wyvern Cores around it make the Draconic Core. Press R on it. The next injector tier and all Draconic gear need it."
+			]
+			dependencies: [
+				"58CD66A5B41E6F06"
+			]
+			rewards: [
+				{
+					id: "119F6DC9BB90783C"
+					type: "xp_levels"
+					xp_levels: 10
 				}
 				{
-					id: "26BFF915D49094B4"
+					id: "7EA711DE3AFD98A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_core"
+					}
+				}
+				{
+					id: "7A2123FC2BB5F661"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 3
+					count: 2
 				}
 				{
-					id: "1679478D6E0622B5"
+					id: "2975A7FB4EC7E8C4"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 2
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "631AE16754A74FC7"
+					id: "4449AF686F3BFC2B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "draconicevolution:awakened_draconium_ingot"
+						id: "draconicevolution:awakened_core"
 					}
-					count: 4L
 				}
 			]
 		}
 		{
 			id: "7F9C1255959EF790"
 			title: "Draconic Injectors"
-			x: 6.675d
-			y: 4.3d
+			x: 4.949d
+			y: 8.593d
 			description: [
-				"Draconic armor needs this injector tier."
+				"Upgrade your ring again. Draconic armor and tools are recipes of this tier, and the lowest injector decides what the ring can make."
+				""
+				"{\"text\": \"Helper page: Draconic: Fusion Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/fusion.md\"}}"
 			]
 			dependencies: [
-				"1C64A7A891B31315"
+				"762F376557B6C590"
 			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "6C10E856EB1B3DB9"
@@ -199,39 +503,147 @@
 			]
 		}
 		{
-			id: "0D96702321367070"
-			title: "Full Dragon"
-			x: 9.225d
-			y: 4.3d
+			id: "1F356D6684603F6D"
+			title: "Pipes Into Injectors"
+			x: 15.357d
+			y: 4.0d
 			description: [
-				"Upgrade the Wyvern chestpiece with netherite, awakened draconium and a Draconic Energy Controller."
+				"Mekanism meets Draconic again. A Logistical Transporter can push items into an injector. One pipe per injector, each with the right item."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
 			]
 			dependencies: [
-				"7F9C1255959EF790"
+				"32482A18977FE763"
 			]
-			shape: "hexagon"
-			size: 1.35d
 			rewards: [
 				{
-					id: "4B7212BEA0D54BF4"
+					id: "419E989AC7B6CA9B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "365EC39C605651AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_control_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "4CAEEEA785D0DDAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "41E1C0FF7BE23E10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_logistical_transporter"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "001ECE1A5DA59986"
+			title: "Network Into Injectors"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"AE2 meets Draconic. An ME Export Bus on each injector, set to one item, keeps the ring full from your storage. The second road to the same goal."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
+			]
+			dependencies: [
+				"1F356D6684603F6D"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3A9F0E57C47DCEC1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "15089ACFBEF7211C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:logic_processor"
+					}
+					count: 2
+				}
+				{
+					id: "257A38D755ED6908"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1DB561B2E70E058F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47D17D2BABBE5C1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2BC870E98F986D55"
+			title: "Fusion Package Crafter"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Packaged Auto meets Draconic, built in a GregTech EV Assembler. It does fusion crafting for your AE2 network, one package at a time. Press U on it to see what it works with."
+				""
+				"{\"text\": \"Helper page: Packaged Auto\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/packaged-auto.md\"}}"
+			]
+			dependencies: [
+				"1F356D6684603F6D"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "634EE9AC57A6916C"
 					type: "xp_levels"
 					xp_levels: 15
 				}
 				{
-					id: "0160767B49D87E2A"
+					id: "6A2737A307B02BE8"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "draconicevolution:item_draconic_shield_control"
+						id: "kubejs:adept_circuit"
 					}
 				}
 				{
-					id: "684C1D96B8E90B34"
-					type: "choice"
-					table_id: 5118783272519592840L
-				}
-				{
-					id: "6766DD862CB0A145"
+					id: "0454B75B756825B9"
 					type: "item"
 					item: {
 						Count: 1b
@@ -240,7 +652,7 @@
 					count: 3
 				}
 				{
-					id: "458089BE056DC643"
+					id: "3D1DFE6B322FAC82"
 					type: "item"
 					item: {
 						Count: 1b
@@ -251,43 +663,270 @@
 			]
 			tasks: [
 				{
-					id: "35DCD064D4FC05BB"
+					id: "66BFBD2D5ECDEA39"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "draconicevolution:draconic_chestpiece"
+						id: "packageddraconic:fusion_crafter"
 					}
 				}
 			]
 		}
 		{
-			id: "52F37CC6C7669BAA"
-			title: "Faster Wings"
-			x: 11.775d
-			y: 4.3d
+			id: "3243639C66FD261B"
+			title: "Marked Injectors"
+			x: 10.214d
+			y: 4.0d
 			description: [
-				"The Draconic Flight Module is the next step up from the Wyvern one."
+				"The Package Crafter uses its own Marked injectors. Press R on one: injector and one draconium dust, in a crafting grid."
 			]
 			dependencies: [
-				"0D96702321367070"
+				"1F356D6684603F6D"
 			]
-			optional: true
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
-					id: "4AB5039AF8760360"
+					id: "28E3C9C4EFB90AFE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6FB068117FC074D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_core"
+					}
+				}
+				{
+					id: "7C214ADEB2359BC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4DA7BB4EB7A2B4A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "792016298D86711A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packageddraconic:marked_wyvern_injector"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2A87C19EA7ECBB11"
+			title: "Lord Circuit"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Six mods in one circuit. On Wyvern injectors an Adept Circuit goes in the core; terrasteel, a draconium core, an ultimate control circuit, a quantum processor, supremium and demon slate go around it."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"68F52CBD7DDAD224"
+			]
+			rewards: [
+				{
+					id: "40D65D9AAAC4665A"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "6A8E43F6FF49C3F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:adept_circuit"
+					}
+				}
+				{
+					id: "7706753150E7D2CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "59A812A3C8ABFD46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0E98956746FD4473"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:lord_circuit"
+					}
+				}
+			]
+		}
+		{
+			id: "054A29E37D469813"
+			title: "A Second Draconic Core"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Mythic Botany, Mekanism Extras and NeoECOAE meet here. On Draconic injectors a Wyvern Core with alfsteel, radiance alloy and superconducting processors makes another Draconic Core."
+			]
+			dependencies: [
+				"7F9C1255959EF790"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:awakened_core"
+			}
+			rewards: [
+				{
+					id: "68AA846F25C8D5A5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "57A80310EAFE0154"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mythicbotany:alfsteel_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "33254E9E0F9F37E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "077F32C94ABBC474"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4CBC302C90255DC5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5896C5C50C6D1475"
+			title: "Wyvern Capacitor"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"A battery you carry. It charges the tools and armor in your bag. Press R for the recipe."
+			]
+			dependencies: [
+				"66E29A0D1918A1D8"
+			]
+			rewards: [
+				{
+					id: "69A209115B4ED80A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "58187AE3FF37B926"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_core"
+					}
+				}
+				{
+					id: "280E7636E83026F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "560A4C59914E6BE7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "31A71C8EB345B9E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_capacitor"
+					}
+				}
+			]
+		}
+		{
+			id: "3AD0FBA84A9C0AFB"
+			title: "Draconic Capacitor"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"The bigger pocket battery, made on Draconic injectors. Keep it in your bag on long trips."
+			]
+			dependencies: [
+				"7F9C1255959EF790"
+			]
+			rewards: [
+				{
+					id: "120095A4DBA82FFE"
 					type: "xp_levels"
 					xp_levels: 8
 				}
 				{
-					id: "14068DBBA9A77AA4"
+					id: "0B3CBE1C5BC04938"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "draconicevolution:item_draconic_energy"
+						id: "draconicevolution:awakened_draconium_ingot"
 					}
+					count: 2
 				}
 				{
-					id: "04577E823CEB2439"
+					id: "28BA598645A592C7"
 					type: "item"
 					item: {
 						Count: 1b
@@ -296,7 +935,7 @@
 					count: 8
 				}
 				{
-					id: "6EF0FCFA1918F46E"
+					id: "0A629564DC193E78"
 					type: "item"
 					item: {
 						Count: 1b
@@ -307,208 +946,404 @@
 			]
 			tasks: [
 				{
-					id: "5E0C327CF3B92456"
+					id: "3D45C5621256BB3A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "draconicevolution:item_draconic_flight"
+						id: "draconicevolution:draconic_capacitor"
 					}
 				}
 			]
 		}
 		{
-			id: "28E99F81B0474D25"
-			title: "Chaos Theory"
-			x: 14.325d
-			y: 4.3d
+			id: "105979C919B759A0"
+			title: "Awakened Dislocator"
+			x: 10.214d
+			y: 14.0d
 			description: [
-				"Chaos Islands are about 10000 blocks apart in the End. Break the Guardian's crystals, kill it, then mine the Chaos Crystal. The Guardian is weaker here, which is still not weak."
-			]
-			shape: "octagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "5E0FF6242EA8FB52"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "47382AF014DFF6A4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:large_chaos_frag"
-					}
-					count: 4
-				}
-				{
-					id: "47BDD1A8D9FE2B48"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "14FC39BB57A85794"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "57498F72AAF2F7BE"
-					type: "kill"
-					entity: "draconicevolution:draconic_guardian"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"draconicevolution:draconic_guardian"}
-					}
-				}
-				{
-					id: "6BBFA955D5D8D069"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:chaos_shard"
-					}
-				}
-			]
-		}
-		{
-			id: "68E03452746DF423"
-			title: "Egg Budget"
-			x: 16.875d
-			y: 4.3d
-			description: [
-				"Make the Chaotic Core, then 8 chaotic injectors for the armor. Each injector costs a Dragon Egg, so the dragon will be seeing you again."
+				"The bigger Item Dislocator. It pulls dropped items from further away. Press R on it."
 			]
 			dependencies: [
-				"28E99F81B0474D25"
+				"58CD66A5B41E6F06"
 			]
 			rewards: [
 				{
-					id: "6D2B98149FEED8E4"
+					id: "0010821B2813018C"
 					type: "xp_levels"
-					xp_levels: 20
+					xp_levels: 5
 				}
 				{
-					id: "640A4F43FD38F0C9"
+					id: "455F1AA4CE50F613"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "draconicevolution:awakened_draconium_ingot"
+						id: "minecraft:ender_pearl"
 					}
-					count: 4
+					count: 8
 				}
 				{
-					id: "6F3E23F1663AF3D2"
+					id: "408663CCCBA98198"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 5
 				}
 				{
-					id: "11EDFE139711573B"
+					id: "178B177961FB5867"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "07C0230903955700"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:advanced_magnet"
+					}
+				}
+			]
+		}
+		{
+			id: "51C5F0E4BA9CBF03"
+			title: "Mob Grinder"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"It hurts mobs in front of it while it has power. Put it in a mob farm with a chest beside it: it can collect the drops and the XP itself. The recipe wants a mob head."
+			]
+			dependencies: [
+				"784C6E9D932D58E5"
+			]
+			rewards: [
+				{
+					id: "4405B294FB588246"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1392C6D1BB09B689"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+					count: 2
+				}
+				{
+					id: "504C4EC79F86F0ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "125AE7692345FDDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:grinder"
+					}
+				}
+			]
+		}
+		{
+			id: "69E86EA0B35D7CFD"
+			title: "Disenchanter"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Put an enchanted item and a book in. The enchantment moves to the book, for some of your levels. Good for tools you want to retire."
+			]
+			dependencies: [
+				"1FB2CF9B26AE8D9C"
+			]
+			rewards: [
+				{
+					id: "7B158710927198E8"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "28EC03070A7A1C43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 4
+				}
+				{
+					id: "1CE91BA5DA8C982B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "106C97620EEF62A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:disenchanter"
+					}
+				}
+			]
+		}
+		{
+			id: "46AD1BB460147824"
+			title: "Celestial Manipulator"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"It changes the weather and the time of day. It needs power, and its recipe wants a Dragon Egg. Try not to make it night in the middle of a building job."
+			]
+			dependencies: [
+				"784C6E9D932D58E5"
+			]
+			rewards: [
+				{
+					id: "57A900589235B936"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "14FC18814AFB7DF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clock"
+					}
+				}
+				{
+					id: "4A42A6F209CF7DFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "76FC799D85A5C7E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:celestial_manipulator"
+					}
+				}
+			]
+		}
+		{
+			id: "1C053D26D2F8292A"
+			title: "Dislocator Pedestal"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"Put a bound Dislocator on it. Anyone who clicks the pedestal goes to the place the dislocator remembers. A front door to your far base."
+			]
+			dependencies: [
+				"46AD1BB460147824"
+			]
+			rewards: [
+				{
+					id: "5E02FD2ABD602CDA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "47C5B22C13601D07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:dislocator"
+					}
+				}
+				{
+					id: "12E1D44258EC4F5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "72AE360018BABDB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:dislocator_pedestal"
+					}
+				}
+			]
+		}
+		{
+			id: "0F1999BEDFA1853D"
+			title: "Nothing in Between"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"A full block or a slab between an injector and the core hides it. Glass and torches do not. If the core does not see all your items, look along each line."
+			]
+			dependencies: [
+				"00D146D68E66017D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:torch"
+			}
+			rewards: [
+				{
+					id: "495FD6E76D5F95BE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4B578645F693D11B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "437E689DE8BE4B5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "300C1979E558504B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6C73E625B4AAE797"
+			title: "Hands Off"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Breaking an injector or taking an item out stops the craft halfway. Wait for the core to finish, then take the result."
+				""
+				"{\"text\": \"Helper page: Draconic: Fusion Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/fusion.md\"}}"
+			]
+			dependencies: [
+				"68F52CBD7DDAD224"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:basic_crafting_injector"
+			}
+			rewards: [
+				{
+					id: "43865F06353CD39F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "25162EAF00CBF087"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 8
+				}
+				{
+					id: "1861B69AF7FCD30A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "440F071429A89B65"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7FE9D7121504EB50"
+			title: "A Power Buffer"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"Big recipes need a lot of power fast. Put an Energy Cube or a Powah cell between the generators and the cables so the ring never waits."
+				""
+				"{\"text\": \"Helper page: Mekanism: The Colored Sides\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/sides.md\"}}"
+			]
+			dependencies: [
+				"66E29A0D1918A1D8"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:basic_energy_cube"
+			}
+			rewards: [
+				{
+					id: "0E8A9B1019FE65DE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4EABA589930B140C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+				}
+				{
+					id: "644FA5F8C6D14D4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "039EBF18F407A2B8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:chaotic_crafting_injector"
-					}
-					count: 8L
-				}
-				{
-					id: "1F9885743A82F6C9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:chaotic_core"
-					}
-				}
-			]
-		}
-		{
-			id: "0E7F499CF957BD3F"
-			title: "Basically Unkillable"
-			x: 19.425d
-			y: 4.3d
-			description: [
-				"Wear Chaotic Armor and very little can hurt you. Very little is not nothing."
-			]
-			dependencies: [
-				"68E03452746DF423"
-			]
-			shape: "diamond"
-			size: 1.35d
-			rewards: [
-				{
-					id: "6907D8881C765384"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "14BF12FCFE50CC2E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:item_chaotic_shield_control"
-					}
-				}
-				{
-					id: "7C9698439691DB5A"
-					type: "choice"
-					table_id: 5555506279211601188L
-				}
-				{
-					id: "25C75E934A55111E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "0B2E334B79A0CD58"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "7C933E14D9825453"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:chaotic_chestpiece"
-					}
+					id: "1E96BB1317244A72"
+					type: "checkmark"
 				}
 			]
 		}
 	]
-	title: "Draconic and Chaos"
+	title: "Fusion Crafting"
 }

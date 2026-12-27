@@ -5,637 +5,187 @@
 	group: "773F0C28C140F185"
 	icon: {
 		Count: 1b
-		id: "laserio:laser_node"
+		id: "minecraft:hopper"
 	}
 	id: "40D6849456B6D81A"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 9.5d
+			width: 26.833d
+			height: 22.167d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/iota_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "406CFACCD4BC225B"
+			linked_quest: "54C5449C2481810B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "3A0804F8BB0031A6"
+			linked_quest: "13B27FC2D2FD8330"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "340F9AFF9D92C758"
+			linked_quest: "35C83FD02D15A864"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "78642FFC70781FDF"
-			title: "Easy Pipez-y"
-			x: 1.575d
-			y: 4.3d
+			id: "3D1C9B495287E252"
+			title: "Smelt by Hand"
+			x: 2.5d
+			y: 9.9d
 			description: [
-				"Simple pipes move your stuff. Use the Pipez wrench on a side to make it extract."
+				"Place a furnace. Raw iron goes in the top slot, coal in the bottom slot, and ingots come out on the right. This is level zero. On this page you do the same job four more times, each time with less work."
+				""
+				"{\"text\": \"Helper page: The Job: Smelting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/smelting.md\"}}"
 			]
 			rewards: [
 				{
-					id: "04473690CA245FDD"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "467891B89924DA4B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "pipez:basic_upgrade"
-					}
-					count: 2
-				}
-				{
-					id: "697C5050B03B6823"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "779A125173587151"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "pipez:item_pipe"
-					}
-					count: 8L
-				}
-				{
-					id: "34B7C0FA0ECEFE5C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "pipez:fluid_pipe"
-					}
-					count: 8L
-				}
-				{
-					id: "12B49E524C714994"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "pipez:energy_pipe"
-					}
-					count: 8L
-				}
-				{
-					id: "6C493FCC3C3EEAE5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "pipez:wrench"
-					}
-				}
-			]
-		}
-		{
-			id: "19107DDED5DA07D7"
-			title: "Pipe Dreams"
-			x: 4.125d
-			y: 4.3d
-			description: [
-				"Put an upgrade on the extracting side to add speed and filters."
-			]
-			dependencies: [
-				"78642FFC70781FDF"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "42634BD681475FEF"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "6E7423CBE1017552"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "pipez:filter_destination_tool"
-					}
-				}
-				{
-					id: "7ACC2B0E8F8C4BD2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "2E67D2C79F0AEF54"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "20ED5A5C5619904C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "pipez:advanced_upgrade"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "2EE95C686ADD2267"
-			title: "Laser Mail"
-			x: 6.675d
-			y: 4.3d
-			description: [
-				"Move items, fluids and power wirelessly between nodes."
-			]
-			rewards: [
-				{
-					id: "1AAD432956A6EF50"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "34B47230964F6CC1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "laserio:laser_wrench"
-					}
-				}
-				{
-					id: "0EDC4FA66D82A452"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "796E3A28BC947F40"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "laserio:laser_connector"
-					}
-				}
-			]
-		}
-		{
-			id: "48648709405EBF0A"
-			title: "Deal The Cards"
-			x: 9.225d
-			y: 4.3d
-			description: [
-				"A node needs cards, one to extract and one to insert. Link nodes with the Laser Wrench."
-			]
-			dependencies: [
-				"2EE95C686ADD2267"
-			]
-			rewards: [
-				{
-					id: "106F149936592432"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "577801E033D2D467"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "laserio:logic_chip"
-					}
-					count: 4
-				}
-				{
-					id: "4F148ED4E19C0171"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "062336379D12744D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "laserio:laser_node"
-					}
-					count: 4L
-				}
-				{
-					id: "469F4C7B4FA566D7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "laserio:card_item"
-					}
-					count: 2L
-				}
-				{
-					id: "041460E1E71A7103"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "laserio:card_energy"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "59617C99BA984B91"
-			title: "Hurry Up Lasers"
-			x: 11.775d
-			y: 4.3d
-			description: [
-				"Overclocker cards and nodes make transfers much faster."
-			]
-			dependencies: [
-				"48648709405EBF0A"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "7F0CA544E019DC3A"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "48DC4F6F0F6224C7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "laserio:filter_basic"
-					}
-					count: 2
-				}
-				{
-					id: "687C8486CFFF274A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "59996AD2CB316FD0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "18F8882ABF943BE8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "laserio:overclocker_card"
-					}
-					count: 2L
-				}
-				{
-					id: "2A57F7EA35157D7B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "laserio:overclocker_node"
-					}
-				}
-			]
-		}
-		{
-			id: "43DD3294023B71C5"
-			title: "Xtra Connected"
-			x: 14.325d
-			y: 4.3d
-			description: [
-				"Use one controller, cables, and a connector on each inventory. Set up channels in the controller and give it power."
-			]
-			rewards: [
-				{
-					id: "3A7AE6991242D3EF"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "390FF821DF2CA35F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "rftoolsbase:machine_frame"
-					}
-					count: 2
-				}
-				{
-					id: "7978FD04B481B956"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "03DB02961608A0F4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "xnet:controller"
-					}
-				}
-				{
-					id: "155391E567EFC8EC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "xnet:netcable_blue"
-					}
-					count: 16L
-				}
-				{
-					id: "123F7F2E7F68252A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "xnet:connector_blue"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "2645C28C00EBCA60"
-			title: "Sharing Is Caring"
-			x: 16.875d
-			y: 4.3d
-			description: [
-				"Routers publish a channel so that two controllers can share it."
-			]
-			dependencies: [
-				"43DD3294023B71C5"
-			]
-			rewards: [
-				{
-					id: "796D5D308BDF4423"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "5E28A30CEB8E0DC3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "xnet:advanced_connector_blue"
-					}
-					count: 2
-				}
-				{
-					id: "3606BCB15DA43F62"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "37EFEA39D14F6046"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "xnet:router"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "72DD97A796FE898D"
-			title: "Cut The Cord"
-			x: 19.425d
-			y: 4.3d
-			description: [
-				"A wireless router and an antenna carry channels without cable."
-			]
-			dependencies: [
-				"2645C28C00EBCA60"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "3B802222AEC03A26"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "7DC17849AA0B43DD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "xnet:antenna_dish"
-					}
-				}
-				{
-					id: "1166B7BBAB2B1A55"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "3C1B8DD28983BD0C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "42196AAD5A5A146F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "xnet:wireless_router"
-					}
-					count: 2L
-				}
-				{
-					id: "1E8663C0EA749A7D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "xnet:antenna"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "2141BF0A2EF59A30"
-			title: "Node Problem"
-			x: 1.894d
-			y: 7.55d
-			description: [
-				"Put nodes on inventories to join them to a named network, with no pipes at all."
-			]
-			rewards: [
-				{
-					id: "59EF8F539080A544"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "3E1EC9D35C1EDE77"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "logisticsnetworks:iron_upgrade"
-					}
-					count: 2
-				}
-				{
-					id: "7EC72DAC08EC200B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "3C8354F113D7639B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "logisticsnetworks:logistics_node"
-					}
-					count: 4L
-				}
-				{
-					id: "5D50836DB9E326AD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "logisticsnetworks:wrench"
-					}
-				}
-			]
-		}
-		{
-			id: "39BF2265B77934E9"
-			title: "Interdimensional Delivery"
-			x: 5.081d
-			y: 7.55d
-			description: [
-				"Both ends need a Dimensional Upgrade to move things between dimensions."
-			]
-			dependencies: [
-				"2141BF0A2EF59A30"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "504261DCD632398E"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "0A244DD7863B9D3B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "logisticsnetworks:netherite_upgrade"
-					}
-				}
-				{
-					id: "4EC8AF376996C18A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "3FFB96BDC82988DD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "3AC7DC5FFC01D4FE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "logisticsnetworks:dimensional_upgrade"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "3CC3EE832F999827"
-			title: "Frame Of Mind"
-			x: 8.078d
-			y: 7.55d
-			description: [
-				"The Machine Frame is the base of RFTools. The Smart Wrench rotates and picks up machines."
-			]
-			rewards: [
-				{
-					id: "5B5AC28351625DFF"
+					id: "639B01F71276E88E"
 					type: "xp_levels"
 					xp_levels: 1
 				}
 				{
-					id: "07AD483E04BBC292"
+					id: "338AAA83D312C0BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:raw_iron"
+					}
+					count: 16
+				}
+				{
+					id: "279D5D3BF77BF778"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1267216F37293BD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:furnace"
+					}
+				}
+				{
+					id: "2144582CF2CF1FED"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "minecraft:iron_ingot"
 					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5A7D227C4ED96EE7"
+			title: "Hopper on Top"
+			x: 4.5d
+			y: 12.05d
+			description: [
+				"A hopper drops items out of its thin end. Hold sneak and right-click the top of the furnace with it: it points down into the furnace. Sneak again and put a chest on the hopper. Fill the chest with raw iron. Forget to sneak and you just open the furnace."
+				""
+				"{\"text\": \"Helper page: Level 1: Hoppers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/hoppers.md\"}}"
+			]
+			dependencies: [
+				"3D1C9B495287E252"
+			]
+			rewards: [
+				{
+					id: "05BBC60EFADC70D5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "216A5D8EFF5EC3A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:raw_iron"
+					}
 					count: 16
 				}
 				{
-					id: "1BB63BFA295F3514"
+					id: "3B5377EEBD71FAD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3C5C7D4C2B42CD0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "2688E3026D8226E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+				}
+			]
+		}
+		{
+			id: "2E08D3F1BA4FF707"
+			title: "Fuel From the Side"
+			x: 6.5d
+			y: 9.9d
+			description: [
+				"Sneak and right-click a side of the furnace with a second hopper, so it points sideways into it. A hopper that comes in from the side fills the fuel slot. Put a chest of coal on top of it."
+				""
+				"{\"text\": \"Helper page: Level 1: Hoppers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/hoppers.md\"}}"
+			]
+			dependencies: [
+				"5A7D227C4ED96EE7"
+			]
+			rewards: [
+				{
+					id: "10E49F710A48058B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6E0E5FCB9390239D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "5B736EB148DC9FF9"
 					type: "item"
 					item: {
 						Count: 1b
@@ -646,52 +196,105 @@
 			]
 			tasks: [
 				{
-					id: "6A0FE7EBB5F0C5FB"
+					id: "78C45F94967ED451"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolsbase:machine_frame"
+						id: "minecraft:hopper"
 					}
 					count: 2L
 				}
 				{
-					id: "6C549727FB5F9D92"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "rftoolsbase:smartwrench"
-					}
-				}
-			]
-		}
-		{
-			id: "20CB9106742AF8E0"
-			title: "Starter Current"
-			x: 10.883d
-			y: 7.55d
-			description: [
-				"A coal generator and a power cell run your first machines."
-			]
-			dependencies: [
-				"3CC3EE832F999827"
-			]
-			rewards: [
-				{
-					id: "17FF7959695D707A"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "11123282B86B8C13"
+					id: "46E9DA758C39D371"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "minecraft:coal"
 					}
-					count: 32
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "66BE30F5794BCC53"
+			title: "Hopper Underneath"
+			x: 8.5d
+			y: 12.05d
+			description: [
+				"Dig two blocks under the furnace. Put a chest at the bottom, then sneak and right-click the top of the chest with a hopper. It pulls the ingots out of the furnace and drops them in the chest. Level one is done."
+				""
+				"{\"text\": \"Helper page: Level 1: Hoppers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/hoppers.md\"}}"
+			]
+			dependencies: [
+				"2E08D3F1BA4FF707"
+			]
+			rewards: [
+				{
+					id: "75489E2B1208C8EA"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 				{
-					id: "26587FE92DC57577"
+					id: "288B413E5A07A7CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "564EC77DC09B2EFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "15DDC23F1D790417"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "764B6C00E0CC8EC9"
+			title: "Level Two: Pipes"
+			x: 10.5d
+			y: 9.9d
+			description: [
+				"Pipes reach far. Run Pipez item pipe from the raw iron chest to the furnace top, and from the furnace bottom to an ingot chest. Sneak and right-click the chest end of the first line, and the furnace end of the second, with the wrench. Keep the two lines apart."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"66BE30F5794BCC53"
+			]
+			rewards: [
+				{
+					id: "2CC1A336BF79A1B6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "088789A889F89D1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "7EBD96C08648F4DB"
 					type: "item"
 					item: {
 						Count: 1b
@@ -702,51 +305,143 @@
 			]
 			tasks: [
 				{
-					id: "4439185D0B48F516"
+					id: "28F62341C97B283F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolspower:coalgenerator"
+						id: "pipez:item_pipe"
 					}
+					count: 12L
+				}
+			]
+		}
+		{
+			id: "2BF13F00CB55C324"
+			title: "Level Three: Exporting"
+			x: 12.5d
+			y: 12.05d
+			description: [
+				"Now the ME network does it. Lay ME cable right above the furnace and put an export bus on the bottom of that cable, facing the furnace. Put raw iron in its filter slot. It pushes raw iron from the network into the furnace."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
+			]
+			dependencies: [
+				"764B6C00E0CC8EC9"
+			]
+			rewards: [
+				{
+					id: "1E75D6C067A52584"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 				{
-					id: "62A4D4AAA90FD4C6"
+					id: "5C6463DB32DCCFD7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolspower:cell1"
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 8
+				}
+				{
+					id: "1CB82675BFE79268"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2D2A59315B13FCFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
 					}
 				}
 			]
 		}
 		{
-			id: "66DCBD928C27B62E"
-			title: "Shard Work"
-			x: 13.688d
-			y: 7.55d
+			id: "679A125DC0A2F538"
+			title: "Import Bus Below"
+			x: 14.5d
+			y: 9.9d
 			description: [
-				"Craft the shards, then infuse diamonds with them for the better machines."
+				"Lay a cable under the furnace and put an import bus on its top, facing up. It pulls the ingots into the network. Leave the coal hopper on the side: the furnace still needs fuel."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
 			]
 			dependencies: [
-				"20CB9106742AF8E0"
+				"2BF13F00CB55C324"
 			]
 			rewards: [
 				{
-					id: "1AF299939E3F2B2E"
+					id: "16E242C81BD848DF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "407ADAA7055C3D50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 8
+				}
+				{
+					id: "7799580BACBDD4AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3B74A002AC6F2CA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:import_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "785A03B6FF62BBD3"
+			title: "Keep 64 in Stock"
+			x: 16.5d
+			y: 12.05d
+			description: [
+				"Put a redstone card in the export bus and set it to work only with a signal. Put a level emitter on a cable so it points at the cable of the bus. Set it to iron ingot, 64, emit when below. Now the furnace only runs while you are short."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
+			]
+			dependencies: [
+				"679A125DC0A2F538"
+			]
+			rewards: [
+				{
+					id: "5706552B64549E00"
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
-					id: "6C97BE9D8F932852"
+					id: "6A37F94E8474DB9C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:diamond"
+						id: "ae2:speed_card"
 					}
-					count: 2
 				}
 				{
-					id: "6856618B3750D44A"
+					id: "6465497F2A6EB5C0"
 					type: "item"
 					item: {
 						Count: 1b
@@ -755,7 +450,7 @@
 					count: 5
 				}
 				{
-					id: "60018C00DEDA68B1"
+					id: "6F530AF4D856E02F"
 					type: "item"
 					item: {
 						Count: 1b
@@ -766,52 +461,51 @@
 			]
 			tasks: [
 				{
-					id: "18B463E6822BC722"
+					id: "7259EC9442738902"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolsbase:dimensionalshard"
+						id: "ae2:level_emitter"
 					}
-					count: 4L
 				}
 				{
-					id: "2108D706CA1F06D8"
+					id: "3872DFCA0DFB0D02"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolsbase:infused_diamond"
+						id: "ae2:redstone_card"
 					}
 				}
 			]
 		}
 		{
-			id: "543717678B626BEA"
-			title: "Where's My Stuff"
-			x: 16.492d
-			y: 7.55d
+			id: "47DBDA08C5FFA55F"
+			title: "Level Four: A Pattern"
+			x: 18.5d
+			y: 9.9d
 			description: [
-				"It searches all nearby inventories from one screen. No more opening every chest in shame."
+				"Crafting on demand. In a pattern encoding terminal pick Processing, put raw iron as the input and an iron ingot as the output, and encode a blank pattern. Processing means a machine does the work, not a crafting grid."
 			]
 			dependencies: [
-				"66DCBD928C27B62E"
+				"785A03B6FF62BBD3"
 			]
-			optional: true
 			rewards: [
 				{
-					id: "70C65A13BB0F37FD"
+					id: "496B3E3AA300731B"
 					type: "xp_levels"
 					xp_levels: 3
 				}
 				{
-					id: "3C1AC3337F76964E"
+					id: "731ECDF1887B1BB0"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolsstorage:storage_module0"
+						id: "ae2:blank_pattern"
 					}
+					count: 4
 				}
 				{
-					id: "5C2114CB462B3DB7"
+					id: "7EEACA1813A24F10"
 					type: "item"
 					item: {
 						Count: 1b
@@ -822,60 +516,106 @@
 			]
 			tasks: [
 				{
-					id: "585CC3219568AF81"
+					id: "5702ECC76A8CC13D"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolsstorage:storage_scanner"
-					}
-				}
-				{
-					id: "42B8CBDBF15F8277"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "rftoolsstorage:modular_storage"
+						id: "ae2:processing_pattern"
 					}
 				}
 			]
 		}
 		{
-			id: "76BD26CED8A82A0B"
-			title: "Instant Commute"
-			x: 19.297d
-			y: 7.55d
+			id: "19CC78D338361543"
+			title: "Pattern Provider"
+			x: 20.5d
+			y: 12.05d
 			description: [
-				"Teleport between two places with a transmitter, a receiver and a Dialing Device."
+				"Put the pattern in a pattern provider. Take the export bus away and place the provider on top of the furnace, touching no other box. Keep the import bus: it brings the ingots home, and only then is the job done."
+				""
+				"{\"text\": \"Helper page: Level 4: Make It When Asked\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-order.md\"}}"
 			]
 			dependencies: [
-				"543717678B626BEA"
+				"47DBDA08C5FFA55F"
 			]
-			optional: true
 			rewards: [
 				{
-					id: "45720C69A235269E"
+					id: "68535D3B006F3835"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 4
 				}
 				{
-					id: "6B6BBF72705BA0EE"
+					id: "7CE27887BA1C712C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolsutility:charged_porter"
+						id: "ae2:crafting_unit"
 					}
 				}
 				{
-					id: "569B69DDDD348F8E"
+					id: "7CED8E1106262DA1"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "12F9176B4A862D23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "44811FDCE176EB2B"
+			title: "Iron on Order"
+			x: 20.652d
+			y: 7.6d
+			description: [
+				"You need a crafting CPU (see the link). Open the terminal, click the iron ingot with the middle mouse button and ask for 32. Raw iron goes in, ingots come back, and you did nothing. Four levels, one furnace."
+			]
+			dependencies: [
+				"19CC78D338361543"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:iron_ingot"
+			}
+			rewards: [
+				{
+					id: "2435BC7313CA511E"
+					type: "xp_levels"
+					xp_levels: 8
 				}
 				{
-					id: "7E19F7C0A3642621"
+					id: "6A86ED893EB39530"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 2
+				}
+				{
+					id: "72A8D11301D6E136"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6493A8B55A17902F"
 					type: "item"
 					item: {
 						Count: 1b
@@ -886,31 +626,670 @@
 			]
 			tasks: [
 				{
-					id: "09667E3BE9272DA2"
+					id: "398F4A8E45E71506"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5534FD43755A58E3"
+			title: "Blast Furnace"
+			x: 7.986d
+			y: 16.25d
+			description: [
+				"It smelts ores and metal twice as fast as a furnace, but no food. Hoppers and pipes use the same sides as on a furnace, so you can swap it in."
+			]
+			dependencies: [
+				"66BE30F5794BCC53"
+			]
+			rewards: [
+				{
+					id: "4AC46B8BDE6F4B85"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "14E5713F0BCE8479"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolsutility:matter_transmitter"
+						id: "minecraft:raw_iron"
+					}
+					count: 16
+				}
+				{
+					id: "5B67329DB576260A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F2423A73E4C894A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blast_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "4A9EBE9F97973132"
+			title: "Energized Smelter"
+			x: 10.329d
+			y: 16.25d
+			description: [
+				"Mekanism's smelter runs on power, so the coal hopper can go. Open the side tab in its window to choose which side takes raw iron and which gives ingots. Mekanism meets Pipez: a pipe on the output side takes them away. Its casing and circuit: see Mu."
+				""
+				"{\"text\": \"Helper page: The Job: Smelting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/smelting.md\"}}"
+			]
+			dependencies: [
+				"5534FD43755A58E3"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "521F9FCBE8C42847"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5106FE4A645666D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 8
+				}
+				{
+					id: "130300F9CAA9679F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "075219833989658F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energized_smelter"
+					}
+				}
+			]
+		}
+		{
+			id: "1CA9542D99981755"
+			title: "Smelting Factory"
+			x: 12.671d
+			y: 16.25d
+			description: [
+				"A basic smelting factory works on three stacks side by side. Press R on it: it is made from an energized smelter."
+			]
+			dependencies: [
+				"5534FD43755A58E3"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "419DFB5D451CDA2B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6F290A0214955DED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_control_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "5CDD6F37B8147C0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3B08B3990F9F9AC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_smelting_factory"
+					}
+				}
+			]
+		}
+		{
+			id: "629914DEE3658CD0"
+			title: "GregTech Furnace"
+			x: 9.225d
+			y: 14.15d
+			description: [
+				"The basic electric furnace runs on LV power. Turn on auto output in its window and it pushes the ingots out of its output face by itself, into a chest or pipe there. No hopper under it. The hull is in Lambda."
+			]
+			dependencies: [
+				"5534FD43755A58E3"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "788E65E73E4B779D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "245F704034BF8860"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:raw_iron"
+					}
+					count: 16
+				}
+				{
+					id: "6BEBF669BB2A87AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "73E33C28C4F41BB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "26C82AC91E3AE259"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_electric_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "0DEA5A652AED81F6"
+			title: "Pause a Hopper"
+			x: 2.4d
+			y: 14.15d
+			description: [
+				"A hopper with a redstone signal stops. Put a lever on the floor right beside it, and you can pause a whole line without breaking anything."
+			]
+			dependencies: [
+				"5A7D227C4ED96EE7"
+			]
+			rewards: [
+				{
+					id: "1F50851FCC5D021A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4EF29191589E4DBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "685A7042D50C4942"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A5BF1C8CED0520A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lever"
+					}
+				}
+			]
+		}
+		{
+			id: "60637F06E91D346B"
+			title: "Better Fuel"
+			x: 4.675d
+			y: 14.15d
+			description: [
+				"A block of coal smelts more than nine coal and takes one slot. A lava bucket smelts even more, and the bucket stays in the furnace."
+			]
+			dependencies: [
+				"2E08D3F1BA4FF707"
+			]
+			rewards: [
+				{
+					id: "6711253ABA60DC23"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "771D17C94979682E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "54BDE309D87B0280"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "32FD3291A09DBD95"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7EAD19D9FA506788"
+			title: "How Full Is It"
+			x: 6.95d
+			y: 14.15d
+			description: [
+				"Place a comparator with its back against a chest or furnace. Its signal grows as the box fills. Use it to stop a line when the chest is full."
+			]
+			dependencies: [
+				"66BE30F5794BCC53"
+			]
+			rewards: [
+				{
+					id: "1DB82F7DAC9EE89E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "27BE71703BBAA135"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 4
+				}
+				{
+					id: "2657F6103BDBC760"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0184AF4C68C267BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:comparator"
+					}
+				}
+			]
+		}
+		{
+			id: "0E0484883ABACE7A"
+			title: "Iron Chest"
+			x: 5.643d
+			y: 16.25d
+			description: [
+				"In this pack an iron chest is made from a chest, one iron and two copper. It holds more than a chest, and hoppers and pipes use it the same way. Iron Chests meets plain copper."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
+			]
+			dependencies: [
+				"66BE30F5794BCC53"
+			]
+			rewards: [
+				{
+					id: "230D4293F2F040B5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "10D04FD1F1C5D221"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "4D2B660CA91EFBC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3931792446BA04D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironchest:iron_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "3346C81E94993A38"
+			title: "Item Collector"
+			x: 3.3d
+			y: 16.25d
+			description: [
+				"It picks up items that lie around it, like a hopper with long arms. Here Cyclic amber replaces the obsidian, so Cyclic meets Item Collectors. Put it next to a mob farm."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"5A7D227C4ED96EE7"
+			]
+			rewards: [
+				{
+					id: "29402C1BF7AEF1B4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "461AD50F57FCBB69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:gem_amber"
+					}
+					count: 2
+				}
+				{
+					id: "2ACF0915C7913A77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "39E7CF259C4F6914"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemcollectors:basic_collector"
+					}
+				}
+			]
+		}
+		{
+			id: "4DF139532D2FA221"
+			title: "Compactor Mark Two"
+			x: 11.5d
+			y: 14.15d
+			description: [
+				"Sith Companion's compactor squeezes items into blocks by itself. Mark two does three items at once. Its recipe joins a Sophisticated Backpacks compacting upgrade, Mekanism alloy and Botania manasteel. Alloy: see Mu. Manasteel: see Nu."
+			]
+			dependencies: [
+				"764B6C00E0CC8EC9"
+			]
+			rewards: [
+				{
+					id: "57F9E4DC7A834D37"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5802326BF9C63CEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "4064E3EAA1EE68B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "58CFB5DBCFE053DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2DF695CB6309FD5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:compactor_2"
+					}
+				}
+			]
+		}
+		{
+			id: "261E9A6EF417DEE7"
+			title: "A Chest on the Network"
+			x: 13.775d
+			y: 14.15d
+			description: [
+				"Put a storage bus on a cable, facing any chest. The network sees and uses what is in the chest as if it sat on a drive. Good for the ingot chest from level one."
+			]
+			dependencies: [
+				"679A125DC0A2F538"
+			]
+			rewards: [
+				{
+					id: "36DD8FB6D0E9104A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "191CA901F1887E4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "11A4A9C239C0936E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2FAB41E2F6061150"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:storage_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "29D4F52E414A5DBF"
+			title: "Faster Buses"
+			x: 16.05d
+			y: 14.15d
+			description: [
+				"An acceleration card makes an import or export bus move more each time. A capacity card gives a bus more filter slots. Fluix: see Sigma."
+			]
+			dependencies: [
+				"785A03B6FF62BBD3"
+			]
+			rewards: [
+				{
+					id: "47161AFD655607EA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6A1D32B179473799"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:basic_card"
+					}
+					count: 2
+				}
+				{
+					id: "2851FA87A05D21D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2803B710E710AFBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:speed_card"
 					}
 				}
 				{
-					id: "531220FA7BB3DEC3"
+					id: "4014CF77A61686C4"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolsutility:matter_receiver"
+						id: "ae2:capacity_card"
 					}
 				}
+			]
+		}
+		{
+			id: "17CA0540FB182B87"
+			title: "Magnet to the Network"
+			x: 18.325d
+			y: 14.15d
+			description: [
+				"In the MV assembler a backpack magnet upgrade and an AE2 wireless receiver make a remote magnet upgrade. Sophisticated Backpacks meets AE2: what it picks up goes to your network."
+			]
+			dependencies: [
+				"785A03B6FF62BBD3"
+			]
+			rewards: [
 				{
-					id: "7694BB94F105F2DE"
+					id: "4EA32F11C206E45B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "054D28A1ED09C0D5"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "rftoolsutility:dialing_device"
+						id: "ae2:fluix_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "739F4A30D29B594C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6C9BF600D835A11B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "104BC497A311C083"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticated_backpacks_digital_storages_expansion:remote_magnet_upgrade"
 					}
 				}
 			]
 		}
 	]
-	title: "Pipes, Lasers, Nodes"
+	title: "Let It Run by Itself"
 }

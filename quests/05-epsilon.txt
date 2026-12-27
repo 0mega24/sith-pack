@@ -1,34 +1,164 @@
 # Epsilon | Weapons and Armor | minecraft:shield | #c4574b
 
-== Swing, Block, Shoot | tacz:ammo_box | Get ready first. Then get loud
--~ Before a real fight
-bosses:gear | Suit Up | Hard difficulty punishes bare skin. Bring a diamond sword and chestplate or better before you pick a fight. | minecraft:diamond_sword ; minecraft:diamond_chestplate | minecraft:cooked_beef*32 | xp=3 shape=hexagon size=1.5
-bosses:ranged | Arm's Length | Some bosses fly or hit hard up close, so bring a bow and plenty of arrows. | minecraft:bow ; minecraft:arrow*64 | minecraft:spectral_arrow*32 | xp=2
-bosses:apples | Combat Snacks | Golden apples heal you and add extra hearts in the middle of a fight. Chew fast. | minecraft:golden_apple*4 | minecraft:golden_carrot*32 | xp=3
--- Guns: first shots
-guns:bench | Gunsmith Starter | Craft the Gun Smith Table from logs, iron and an iron block. All guns are built there from raw materials. | tacz:gun_smith_table|tacz:gun_smith_table{BlockId:"tacz:gun_smith_table"} | minecraft:iron_ingot*16 ; minecraft:oak_log*8 | xp=3 shape=hexagon size=1.5
-guns:firstgun | Pew Beginnings | Start with a pistol or the short double barrel; they cost little iron. Check Controls for reload and fire mode keys. | tacz:modern_kinetic_gun|tacz:modern_kinetic_gun{GunId:"tacz:glock_17"} | minecraft:copper_ingot*20 ; minecraft:gunpowder*8 | xp=5
-guns:ammobench | Bullet Bakery | The Ammo Workbench recipe needs an ammo box. Each ammo type fits only its own guns, however hard you push. | tacz:ammo_box ; tacz:workbench_a|tacz:workbench_a{BlockId:"tacz:ammo_workbench"} | minecraft:copper_ingot*30 ; minecraft:gunpowder*12 | xp=4
-guns:ammo | Stock Up | Make a stack of rounds for your gun; copper and gunpowder make most of them. An empty gun is just an awkward club. | tacz:ammo*50|tacz:ammo{AmmoId:"tacz:9mm"} | minecraft:copper_ingot*32 ; minecraft:gunpowder*16 | xp=4
-guns:target | Bullseye Practice | A target shows your damage. Gunfire attracts monsters, so practice behind walls. | tacz:target | minecraft:copper_ingot*16 | xp=2 optional
-guns:hunt | Zombie Cleanup | Clear a night's worth of zombies; headshots do extra damage. They were not using those heads. | kill:minecraft:zombie*20 | minecraft:gunpowder*16 | xp=4 optional
--- Guns: big trouble
-guns:attachbench | Bolt-On Shop | The Attachment Workbench builds sights, grips, magazines and silencers. | tacz:workbench_c|tacz:workbench_c{BlockId:"tacz:attachment_workbench"} | minecraft:redstone*16 ; minecraft:iron_ingot*8 | xp=4
-guns:attach | Custom Job | Fit an attachment in the gun's refit screen. A silencer makes you much harder to hear, and your neighbors approve. | tacz:attachment|tacz:attachment{AttachmentId:"tacz:grip_vertical_ranger"} | choice:guns:armory | xp=5 shape=hexagon size=1.5
-guns:storage | Ammo Pantry | Ammo Storage is a block that holds your spare rounds. Like a snack drawer, but louder. | tacz:ammo_storage | minecraft:copper_ingot*48 | xp=4 optional
-guns:pegboard | Trophy Wall | Hang your collection on a pegboard. Guests will have questions. | tacz:gun_pegboard | minecraft:item_frame*4 | xp=2 optional
-guns:bigbore | Big Bore | Take on a Ravager with a rifle or a shotgun. It will not wait politely. | kill:minecraft:ravager*1 | minecraft:gunpowder*32 | xp=8 optional
+== Swing, Block, Shoot | minecraft:shield | A sword, a shield, a bow and something to eat | shape=side scene=armory
+-- Ready for a fight
+swing | Wait for the Swing | After each hit, a small sword under the crosshair fills up again. Hit when it is full. Fast clicking does almost no damage: that is the mistake everybody makes. | check | minecraft:cooked_beef*8 | icon=minecraft:iron_sword
+crit | Jump and Hit | Jump, and hit while you fall down again. Little stars fly out: that is a critical hit, and it does more damage. | check | minecraft:bread*8 | icon=minecraft:stone_sword
+block | Not Today | Hold a shield in your second hand (F moves an item there) and hold right-click. Let a skeleton shoot at you: arrows bounce off. An axe can knock the shield down for a moment. | adv:minecraft:story/deflect_arrow | minecraft:arrow*16 | xp=2 icon=minecraft:shield
+ironset | Head to Toe | A full iron set: helmet, chestplate, leggings and boots. Right-click with a piece to put it on. Each piece takes a bit off every hit, so wear all four. | minecraft:iron_helmet ; minecraft:iron_chestplate ; minecraft:iron_leggings ; minecraft:iron_boots | minecraft:iron_ingot*4 | xp=3
+arrows | Arrows | Flint on top, a stick in the middle, a feather below: four arrows. Flint falls out of gravel now and then. | minecraft:arrow*16 | minecraft:feather*8
+aim | Take Aim | Hold right-click to pull the bow, let go to shoot. A full pull flies far and hits hard. For things far away, aim a little above them. | adv:minecraft:adventure/shoot_arrow | minecraft:arrow*16 | icon=minecraft:bow
+bosses:ranged | Arm's Length | Some fights are better from far away: creepers, witches, and every boss that flies. Bring a bow and a full stack of arrows. | minecraft:bow ; minecraft:arrow*64 | minecraft:spectral_arrow*32 | xp=2
+bosses:apples | Combat Snacks | Eight gold ingots around an apple make a golden apple. Eat one in a hard fight: it heals you and gives you extra yellow hearts for a while. | minecraft:golden_apple*4 | minecraft:golden_carrot*32 | xp=3
+bosses:gear | Suit Up | A diamond sword and a diamond chestplate. With these, the iron set, four golden apples and a bow, you are ready for your first real fight. Keep the iron pieces as spares. | minecraft:diamond_sword ; minecraft:diamond_chestplate | minecraft:cooked_beef*32 | xp=3 shape=gear size=1.5
+-* Pick a favorite
+pick | Pick a Favorite | A sword is quick, an axe is slow and strong, a crossbow reaches far. Try one or try all. There is no wrong answer, only wrong timing. | check | minecraft:stick*8 | icon=minecraft:iron_axe from=epsilon:swing
+axe | The Axe | An iron axe hits harder than a sword, but it needs longer to fill up again. Hit a mob that holds a shield with it, and the shield goes down. | minecraft:iron_axe | minecraft:iron_ingot*2 | from=epsilon:crit
+crossbow | The Crossbow | Hold right-click until it is loaded, then click to shoot. It stays loaded while you walk around. Press R on it for the recipe. | minecraft:crossbow | minecraft:arrow*16 | xp=2 from=epsilon:aim
+trident | The Trident | You can't craft it. Drowned, the zombies that live in water, sometimes hold one and drop it. Throw it with right-click. | minecraft:trident | minecraft:prismarine_shard*8 | xp=5 optional from=epsilon:pick
+twigbow | A Bow From a Twig | Botania meets More Bows and Arrows: one livingwood twig, two string and a blaze rod, a bone or an amethyst shard make a special bow. No plain bow needed. Any one of the three is enough. The twig is in Nu. | more_bows_and_arrows:blaze_bow ; more_bows_and_arrows:bone_bow ; more_bows_and_arrows:amethyst_bow | minecraft:string*4 | xp=3 one from=epsilon:arrows
+-~ Stay alive
+armorbar | The Armor Bar | Look above your hearts: little shirts show how much armor you wear. Full shirts, fewer lost hearts. Armor wears down, so mend it on an anvil. | check | minecraft:iron_ingot*2 | icon=minecraft:iron_chestplate from=epsilon:ironset
+milk | Milk Fixes It | A bucket of milk removes every effect: poison, wither, and sadly also the good ones. Keep one in your bag for bad days. | minecraft:milk_bucket | minecraft:bucket | from=bosses:apples
+spectral | Glowing Arrows | Powah meets plain archery: four arrows and glowstone dust in a powered Energizing Orb (see Kappa) make eight spectral arrows. A mob hit by one glows through walls. | minecraft:spectral_arrow*8 | minecraft:glowstone_dust*4 | xp=2 from=bosses:ranged
+eapple | The Shiny Apple | In this pack the enchanted golden apple can be crafted. It costs a lot of gold, so press R on it first. Save it for a boss. | minecraft:enchanted_golden_apple | minecraft:golden_carrot*8 | xp=8 optional from=bosses:apples
+affix | Gear With a Name | Some mobs drop gear with a colored name. That is Apotheosis: the color says how rare it is, and the lines below say what extra it does. Hover over it to read them. | check | minecraft:iron_ingot*4 | icon=apotheosis:common_material from=bosses:gear
+salvage | Scrap It | EvilCraft meets Apotheosis: a dark gem, two iron ingots and a string make two common materials. A Salvaging Table also breaks named gear you do not want into these. | apotheosis:common_material*2 | evilcraft:dark_gem | xp=2 from=epsilon:affix
+cosmetic | Wear What You Like | Cosmetic Armor Reworked gives you extra slots in the inventory for armor that only shows. It works with armor from every mod: wear Mekanism steel, look like leather. | check | minecraft:leather_helmet | icon=minecraft:leather_chestplate from=epsilon:ironset
+-~ Practice
+skeleton | Skeletons | Shield up, walk in close, lower the shield, hit, shield up again. They shoot faster than you think. | kill:minecraft:skeleton*5 | minecraft:arrow*16 | from=epsilon:block
+enderman | Enderman | Do not look at its face. If you do, stand under a roof two blocks high: it is too tall to follow you in. | kill:minecraft:enderman | minecraft:ender_pearl*2 | xp=2 from=epsilon:swing
+sniper | Long Shot | Hit a skeleton with an arrow from far away, at least fifty blocks. Use a hill and a full pull. | adv:minecraft:adventure/sniper_duel | minecraft:spectral_arrow*8 | xp=5 optional icon=minecraft:bow from=epsilon:aim
+@start:shield
+@alpha:bow
 
-== The Gun Factory | appliedtacz:gun_smith_table | Your network loads the magazines
+== Bows and Better Steel | more_bows_and_arrows:diamond_bow | Better bows, Mekanism metal, then netherite | shape=stage scene=table
+-- From bow to netherite
+mbows | More Bows | More Bows and Arrows adds bows of wood, metal and gems. Press R on a bow for its recipe, or U on a material to see which bow it makes. | more_bows_and_arrows:iron_bow | minecraft:string*4 | xp=2
+marrows | Arrows to Match | The mod has its own arrows too. Iron arrows are a good start: press R on them for the recipe. | more_bows_and_arrows:iron_arrow*8 | minecraft:feather*8
+osmium | Osmium Sword | Mekanism Tools makes swords, tools and armor from Mekanism metals. Mekanism's osmium ore is in stone: smelt it, then press R on the sword. | mekanismtools:osmium_sword | mekanism:ingot_osmium*4 | xp=2
+steelchest | Steel Chestplate | Steel comes from a blast with TNT (see Delta), from GregTech or from Mekanism: press R on a steel ingot. Then the chestplate, like any other chestplate. | mekanismtools:steel_chestplate | minecraft:iron_ingot*8 | xp=4
+smith | Smithing Table | Two iron ingots over four planks. Here you upgrade gear, and it keeps its enchantments. | minecraft:smithing_table | minecraft:iron_ingot*4
+template | The Template | Netherite upgrade templates lie in chests in bastions, the big black castles in the Nether. Without one, no netherite gear. | minecraft:netherite_upgrade_smithing_template | minecraft:gold_ingot*8 | xp=5
+copy | Copy It First | Seven diamonds, one netherrack and the template make two templates. Copy it before you use your only one. Everybody forgets this once. | minecraft:netherite_upgrade_smithing_template*2 | minecraft:diamond*2 | xp=5
+nsword | Netherite Sword | In the smithing table: the template, a diamond sword and a netherite ingot. The sword keeps its enchantments and its name. | minecraft:netherite_sword | minecraft:diamond*2 | xp=8
+nchest | Netherite Chestplate | The same with a diamond chestplate. Netherite items do not burn in lava, and they float back up if you drop them in. | minecraft:netherite_chestplate | minecraft:golden_apple*2 | xp=10
+nset | All Netherite | Helmet, chestplate, leggings and boots, all netherite. One template and one ingot for each piece. | adv:minecraft:nether/netherite_armor | minecraft:enchanted_golden_apple | xp=20 shape=gear size=1.5 icon=minecraft:netherite_chestplate
+-* Pick a better bow
+bowpick | Which Bow | Each bow here shoots a little differently. Pick one below, press R on it, and build the one you can pay for. | check | minecraft:string*8 | icon=more_bows_and_arrows:diamond_bow from=epsilon:mbows
+dbow | Diamond Bow | Strong and tough. Press R for the recipe. | more_bows_and_arrows:diamond_bow | minecraft:arrow*32 | xp=3 from=epsilon:bowpick
+ebow | Emerald Bow | For people with too many emeralds after a raid. Press R for the recipe. | more_bows_and_arrows:emerald_bow | minecraft:arrow*32 | xp=3 from=epsilon:marrows
+obow | Obsidian Bow | Heavy black stone, made into a bow. Press R for the recipe. | more_bows_and_arrows:obsidian_bow | minecraft:arrow*32 | xp=3 from=epsilon:mbows
+nbow | Netherite Bow | The top of the list. On a smithing table: a template, the diamond bow and a netherite ingot. | more_bows_and_arrows:netherite_bow | more_bows_and_arrows:netherite_arrow*8 | xp=8 from=epsilon:nsword
+-* Mekanism Tools
+mektools | One Set per Metal | Mekanism Tools has a full set for each metal: sword, tools, paxel, armor and a shield. Pick the one your metal pile allows. | check | mekanism:ingot_osmium*8 | icon=mekanismtools:osmium_paxel from=epsilon:osmium
+bronze | Bronze Armor | Bronze is copper and tin. Press R on a bronze ingot to see where it comes from, then make the chestplate. | mekanismtools:bronze_chestplate | minecraft:copper_ingot*8 | xp=3 from=epsilon:mektools
+lapis | Lapis Armor | Blue armor made of lapis. Cheap, if you have a lot of lapis and nothing to enchant. | mekanismtools:lapis_lazuli_chestplate | minecraft:lapis_lazuli*16 | xp=3 from=epsilon:osmium
+refobs | Refined Obsidian | The toughest set here. Mekanism's Osmium Compressor makes the ingot, so one mod's machine feeds the other mod's armor. See Mu. | mekanismtools:refined_obsidian_chestplate | minecraft:obsidian*8 | xp=10 from=epsilon:steelchest
+rglow | Refined Glowstone | Also made in the Osmium Compressor, from glowstone and osmium. See Mu. | mekanismtools:refined_glowstone_sword | minecraft:glowstone_dust*16 | xp=6 from=epsilon:refobs
+nethpaxel | Netherite Paxel | Mekanism Tools meets netherite: a paxel takes the same smithing upgrade as a vanilla tool. Template, diamond paxel, netherite ingot. Press R to check. | mekanismtools:netherite_paxel | minecraft:netherite_scrap | xp=10 optional from=epsilon:nsword
+steelshield | Steel Shield | A shield of steel works like the wooden one, but it breaks much later. | mekanismtools:steel_shield | minecraft:iron_ingot*6 | xp=4 from=epsilon:steelchest
+-~ Arrows and looks
+garrow | Gem Arrows by Power | Powah meets More Bows and Arrows: four arrows and one diamond, obsidian, amethyst shard or emerald in a powered Energizing Orb make sixteen gem arrows. | more_bows_and_arrows:diamond_arrow*16 ; more_bows_and_arrows:obsidian_arrow*16 ; more_bows_and_arrows:amethyst_arrow*16 ; more_bows_and_arrows:emerald_arrow*16 | minecraft:arrow*32 | xp=4 one from=epsilon:marrows
+tipped | Potion Arrows | Eight arrows around a lingering potion make eight arrows with that potion. A slowness arrow is a gift that keeps on giving. | minecraft:tipped_arrow*8 | minecraft:arrow*16 | xp=3 from=epsilon:marrows
+tnta | TNT Arrow | It explodes where it lands. Not near your house, not near the farm, not near your brother. | more_bows_and_arrows:tnt_arrow*4 | minecraft:gunpowder*8 | xp=3 from=epsilon:garrow
+bigarrow | A Really Big Arrow | It is exactly as silly as it sounds. Press R to see what it costs. | more_bows_and_arrows:really_big_arrow | minecraft:feather*16 | xp=2 shape=heart from=epsilon:tnta
+trim | Make It Pretty | Armor trim templates lie in chests all over the world. In the smithing table: template, armor piece, and an ingot or gem for the color. It only changes the look. | adv:minecraft:adventure/trim_with_any_armor_pattern | minecraft:copper_ingot*8 | xp=3 icon=minecraft:coast_armor_trim_smithing_template from=epsilon:smith
+@delta:netherup
+@power:paxel
+
+== Your First Gun | tacz:gun_smith_table | A table, a pistol, the right rounds, a target | shape=ring scene=range
+-- The first shots
+loud | Real Guns | Timeless and Classics Zero (TaCZ) adds real guns. First open Options, Controls, and find the TaCZ keys: reload, fire mode and refit. You will need them. | check | minecraft:oak_log*8 | icon=tacz:gun_smith_table
+guns:bench | Gun Smith Table | Press R on the Gun Smith Table for the recipe and place it in your workshop. Right-click it: every gun is listed by kind, with what it costs. | tacz:gun_smith_table|tacz:gun_smith_table{BlockId:"tacz:gun_smith_table"} | minecraft:iron_ingot*16 ; minecraft:oak_log*8 | xp=3
+guns:firstgun | The First Pistol | Start with a pistol, like the Glock 17: it costs the least. Left-click shoots, right-click aims down the sights. | tacz:modern_kinetic_gun|tacz:modern_kinetic_gun{GunId:"tacz:glock_17"} | minecraft:copper_ingot*20 ; minecraft:gunpowder*8 | xp=5
+guns:ammobench | Ammo Assembly Table | Rounds come from their own table, the Ammo Assembly Table. Make an Ammo Box too: it holds many rounds of one kind in one slot, and your gun reloads from it. | tacz:ammo_box ; tacz:workbench_a|tacz:workbench_a{BlockId:"tacz:ammo_workbench"} | minecraft:copper_ingot*30 ; minecraft:gunpowder*12 | xp=4
+guns:ammo | The Right Rounds | Hover over your gun: it says which round it takes. A Glock takes 9mm. Making the wrong round is the mistake everybody makes once. | tacz:ammo*50|tacz:ammo{AmmoId:"tacz:9mm"} | minecraft:copper_ingot*32 ; minecraft:gunpowder*16 | xp=4
+guns:target | Target Practice | Place the Humanoid Target at the end of a long room and shoot it. It shows how hard each shot hits. Better a target than the cow. | tacz:target | minecraft:copper_ingot*16 | xp=2
+headshot | Aim for the Head | A hit on the head does more damage than a hit on the body. Try it on the target, then on something that moves. | check | minecraft:gunpowder*8 | icon=minecraft:zombie_head
+guns:hunt | Zombie Cleanup | Twenty zombies, with the gun. Go out at night and stay near a light, so you see them coming. | kill:minecraft:zombie*20 | minecraft:gunpowder*16 | xp=4
+guns:attachbench | Attachment Table | This table makes sights, scopes, grips, stocks, bigger magazines and silencers. Right-click it to see which parts fit which guns. | tacz:workbench_c|tacz:workbench_c{BlockId:"tacz:attachment_workbench"} | minecraft:redstone*16 ; minecraft:iron_ingot*8 | xp=4
+guns:attach | Your Gun, Your Way | Hold the gun and press the refit key from Controls. Click a slot and pick a part. A scope helps far away, a grip keeps the gun steady, a silencer makes it quiet. | tacz:attachment|tacz:attachment{AttachmentId:"tacz:grip_vertical_ranger"} | choice:guns:armory | xp=5 shape=gear size=1.5
+-* A second gun
+second | A Second Gun | Each kind of gun does one job well. Pick one below and build it at the Gun Smith Table. Remember: each one wants its own kind of round. | check | minecraft:gunpowder*8 | icon=tacz:modern_kinetic_gun{GunId:"tacz:ak47"} from=guns:hunt
+shotgun | Shotgun | Many small pellets: very strong up close, weak far away. Good for caves and doors. | check | minecraft:gunpowder*8 | xp=3 icon=tacz:modern_kinetic_gun{GunId:"tacz:m870"} from=epsilon:second
+rifle | Rifle | Good at every distance. If you only keep one gun, keep this one. | check | minecraft:gunpowder*8 | xp=3 icon=tacz:modern_kinetic_gun{GunId:"tacz:ak47"} from=guns:firstgun
+smg | Submachine Gun | Fires very fast and empties just as fast. Carry spare rounds in an ammo box. | check | minecraft:gunpowder*8 | xp=3 icon=tacz:modern_kinetic_gun{GunId:"tacz:hk_mp5a5"} from=guns:attachbench
+sniper2 | Sniper Rifle | One slow and very hard shot. Put a scope on it and stay far away. | check | minecraft:gunpowder*8 | xp=3 icon=tacz:modern_kinetic_gun{GunId:"tacz:ai_awp"} from=guns:attach
+-~ Keep them tidy
+guns:storage | Ammo Storage | Iron Ammo Storage is a block that holds your spare rounds. Put it next to the Ammo Assembly Table, so they are close when you need them. | tacz:ammo_storage | minecraft:copper_ingot*48 | xp=4 optional from=guns:ammobench
+guns:pegboard | Pegboard | Hang it on a wall, then click it with a gun to hang the gun up. Guests will have questions. | tacz:gun_pegboard | minecraft:item_frame*4 | xp=2 optional from=guns:firstgun
+glowpeg | Glow Pegboard | The same pegboard, but it shines, so you find your guns in the dark. | tacz:glow_gun_pegboard | minecraft:glowstone_dust*4 | optional from=guns:pegboard
+display | Display Case | A glass case for your favorite gun. Purely for showing off. | tacz:gun_display_case | minecraft:glass*4 | optional shape=heart from=guns:attach
+curiobox | Ammo Box on Your Belt | Curios meets TaCZ: in this pack the Ammo Box fits in a Curios slot, so it does not take a pocket. Open your inventory and use the small Curios button. | check | minecraft:leather*4 | xp=2 icon=tacz:ammo_box from=guns:ammobench
+gtbench | A Table by Machine | GregTech meets TaCZ: once you make steel, the LV Assembler builds a Gun Smith Table from steel plates, iron and a redstone block. Make one more for a friend. | tacz:gun_smith_table*2 | minecraft:redstone_block | xp=4 optional from=guns:bench
+-~ Bigger crates
+goldcrate | Gold Ammo Storage | GregTech meets Mekanism here: the MV Assembler builds it from steel plates, infused alloy and gold. It holds more than the iron one. The alloy is in Mu. | tacz:ammo_storage_gold | minecraft:gold_ingot*4 | xp=6 optional from=guns:storage
+diamondcrate | Diamond Ammo Storage | The HV Assembler upgrades the gold crate with reinforced alloy and diamonds. The biggest crate there is. | tacz:ammo_storage_diamond | minecraft:diamond*2 | xp=10 optional from=epsilon:goldcrate
+targetcart | Moving Target | A target in a minecart. Put it on a rail loop and practice on something that does not stand still. | tacz:target_minecart | minecraft:rail*16 | xp=2 optional from=guns:target
+@alpha:creeper
+@delta:sulfur
+
+== The Gun Factory | appliedtacz:gun_smith_table | Your ME network makes guns, parts and rounds | shape=stage scene=gunnet
 -- Guns on the network
-guns:terminal | Gun Blueprints | Once you have an ME network, this terminal encodes gun, ammo and attachment recipes into patterns. | appliedtacz:tacz_pattern_encoding_terminal | ae2:blank_pattern*16 | xp=6
-guns:metable | Networked Gunsmith | The ME Gun Smith Table takes materials from your network. Chest rummaging is cancelled. | appliedtacz:gun_smith_table | ae2:fluix_crystal*8 | xp=6
-guns:wirelessammo | Cable-Free Ammo | The Wireless Ammo Box feeds your gun straight from the ME network. Start with a diamond ammo box. | applied_ammo_box:ammo_box | choice:guns:network | xp=20 shape=gear size=1.5
--- One of each
-guns:gunassembler | Gun Factory | Give the Gun Assembler patterns and a channel. Your network can now craft guns on request. | appliedtacz:tacz_assembler_gun | ae2:calculation_processor*4 | xp=8 shape=hexagon size=1.5
-guns:ammoassembler | Bullet Printer | The Ammo Assembler autocrafts ammo. Keep copper and gunpowder stocked in the network. | appliedtacz:tacz_assembler_ammo | minecraft:gunpowder*32 ; minecraft:copper_ingot*64 | xp=8
-guns:attachassembler | Accessory Factory | The Attachment Assembler autocrafts sights and grips. Same idea, smaller parts. | appliedtacz:tacz_assembler_attachment | ae2:calculation_processor*4 | xp=8
--- Many of each
-guns:fastgun | Bigger Gun Factory | Craft eight gun assemblers around a calculation processor. Subtlety has left the building. | appliedtacz:extended_tacz_assembler_gun | choice:guns:network | xp=15 shape=gear size=1.5 optional
-guns:fastammo | Bigger Bullet Printer | Craft eight ammo assemblers around a calculation processor. | appliedtacz:extended_tacz_assembler_ammo | minecraft:gunpowder*64 | xp=12 optional
-guns:fastattach | Bigger Accessory Factory | Craft eight attachment assemblers around a calculation processor. | appliedtacz:extended_tacz_assembler_attachment | minecraft:redstone_block*8 | xp=12 optional
+menet | First, a Network | Everything on this page plugs into an ME network from Applied Energistics 2, with power and free channels. If you have none yet, build that first: it is chapter Sigma. // [[Build the first network|storage:controller]] | check | ae2:fluix_crystal*4 | icon=ae2:controller
+guns:metable | ME Gun Smith Table | Applied TaCZ joins AE2 and TaCZ. This table works like the normal one, but it takes the materials straight from your network. Put it on a cable. | appliedtacz:gun_smith_table | ae2:fluix_crystal*8 | xp=6
+meammo | ME Ammo Workbench | The same trick for rounds: copper and gunpowder come out of the network, no chest digging. Put it on a cable. | appliedtacz:ammo_workbench | minecraft:gunpowder*16 | xp=5
+meattach | ME Attach. Workbench | And for parts: scopes, grips and silencers from network materials. Put it on a cable too. | appliedtacz:attachment_workbench | minecraft:redstone*16 | xp=5
+guns:terminal | TaCZ Pattern Terminal | This terminal writes gun, ammo and part recipes onto blank patterns. Put it on a cable like any other terminal and right-click it. | appliedtacz:tacz_pattern_encoding_terminal | ae2:blank_pattern*16 | xp=6
+encode | Write a Pattern | Put a blank pattern in the terminal, pick a round, and encode it. One pattern teaches the network one recipe. Start with the round your gun takes. | check | ae2:blank_pattern*4 | icon=ae2:blank_pattern
+cpu | A Crafting CPU | The network needs a place to think before it crafts. Put a 1k Crafting Storage block on a cable: that alone is the smallest crafting CPU. | ae2:1k_crafting_storage | ae2:calculation_processor*2 | xp=4
+guns:ammoassembler | Ammo Assembler | The Ammo Assembly Assembler crafts rounds from patterns. Put your ammo patterns inside and connect it to a cable. Keep copper and gunpowder in the network. | appliedtacz:tacz_assembler_ammo | minecraft:gunpowder*32 ; minecraft:copper_ingot*64 | xp=8
+order | Ask for Rounds | In the terminal, click a round that can be crafted, pick how many, and start. The assembler does the rest while you eat. | check | minecraft:gunpowder*16 | xp=2 icon=tacz:ammo{AmmoId:"tacz:9mm"}
+guns:gunassembler | Gun Assembler | The Gun Smith Assembler does the same for whole guns: gun patterns inside, a cable to it. Now the network builds guns when you ask. | appliedtacz:tacz_assembler_gun | ae2:calculation_processor*4 | xp=8
+guns:wirelessammo | Wireless Ammo Box | It fills your gun from the network while you walk around, near a Wireless Access Point. GregTech meets AE2 here: an MV Assembler makes it from a wireless receiver, an ammo box and a 4k cell part. | applied_ammo_box:ammo_box | choice:guns:network | xp=20 shape=gear size=1.5
+-~ One of each
+guns:attachassembler | Attachment Assembler | Patterns for scopes and grips go inside, a cable goes to it. Same idea, smaller parts. | appliedtacz:tacz_assembler_attachment | ae2:calculation_processor*4 | xp=8 from=guns:gunassembler
+universal | Universal Assembler | One AE2 machine for guns, parts and rounds. GregTech builds it: the HV Circuit Assembler, from engineering processors, a Gun Smith Table and a robot arm. | appliedtacz:tacz_assembler_universal | ae2:engineering_processor*2 | xp=12 optional from=guns:attachassembler
+wap | Access Point | The Wireless Ammo Box only works near one. Put the access point on a cable in the middle of your base, where it reaches the most. | ae2:wireless_access_point | ae2:fluix_crystal*4 | xp=4 from=epsilon:order
+requester | Always Stocked | ME Requester meets Applied TaCZ: tell the requester to keep, say, two hundred rounds. When you take some, it asks the assembler for more. | merequester:requester | minecraft:gunpowder*16 | xp=6 from=epsilon:order
+boxes | A Box for Everyone | Each person in the family wants their own Wireless Ammo Box. They all draw from the same network, so keep it stocked. | applied_ammo_box:ammo_box*2 | ae2:fluix_crystal*8 | xp=5 optional from=guns:wirelessammo
+-* Many of each
+guns:fastgun | Extended Gun Assembler | Eight gun assemblers around a calculation processor make one that works much faster. Build it when one gun at a time is too slow. | appliedtacz:extended_tacz_assembler_gun | choice:guns:network | xp=15 shape=gear size=1.5 optional from=guns:gunassembler
+guns:fastammo | Extended Ammo Assembler | Eight ammo assemblers around a calculation processor. For families who shoot a lot. | appliedtacz:extended_tacz_assembler_ammo | minecraft:gunpowder*64 | xp=12 optional from=guns:ammoassembler
+guns:fastattach | Extended Parts Assembler | Eight attachment assemblers around a calculation processor. | appliedtacz:extended_tacz_assembler_attachment | minecraft:redstone_block*8 | xp=12 optional from=epsilon:universal
+-~ Feed the factory
+creepers | Gunpowder by Hand | Creepers drop gunpowder. Hit, step back, hit. Fine for a start, tiring for a factory. | kill:minecraft:creeper*5 | minecraft:gunpowder*8 | xp=2 from=epsilon:meammo
+copper | Copper in Bulk | Rounds eat copper. Keep a few blocks of it in the network, and smelt every copper ore you find. | minecraft:copper_block*4 | minecraft:copper_ingot*16 | xp=2 from=epsilon:meammo
+learner | Deep Learner | Hostile Neural Networks: put a data model in the Deep Learner and carry it. Each creeper you kill teaches the model a little. | hostilenetworks:deep_learner | minecraft:redstone*8 | xp=4 from=epsilon:creepers
+simchamber | Simulation Chamber | Put the trained creeper model in the Simulation Chamber and give it power. It makes predictions while you do other things. | hostilenetworks:sim_chamber | minecraft:redstone*16 | xp=6 from=epsilon:learner
+fabricator | Loot Fabricator | Hostile Neural Networks meets TaCZ: the Loot Fabricator turns creeper predictions into gunpowder for your rounds. Not a single creeper needed. | hostilenetworks:loot_fabricator | minecraft:gunpowder*16 | xp=6 from=epsilon:simchamber
+@storage:controller
+@storage:assembler
+
+== Big Trouble | minecraft:totem_of_undying | Raids, ravagers, and a card nobody asked for | shape=side scene=raid
+-- Stop a raid
+outpost | The Dark Tower | A pillager outpost is a tower of dark wood, full of grey men with crossbows. Find one, look at it from far away, and leave again for now. | structure:minecraft:pillager_outpost | minecraft:arrow*32 | xp=3
+captain | The Banner Carrier | A pillager with a banner on its head is a captain. Kill one, and you get Bad Omen. Then, in a village, a raid starts. Doing this before you are ready is the mistake everybody makes. | adv:minecraft:adventure/voluntary_exile | minecraft:milk_bucket | xp=3
+golem | Iron Golem | Four iron blocks in a T, a carved pumpkin on top. It fights for the village and hits very hard. | adv:minecraft:adventure/summon_iron_golem | minecraft:iron_block | xp=3 icon=minecraft:carved_pumpkin
+ready | Ready the Village | Light up the village so nothing spawns inside. When the raid starts, ring the bell: villagers run indoors, and raiders near it glow through walls. | check | minecraft:torch*32 | xp=2 icon=minecraft:bell
+pillagers | Pillagers | They shoot crossbows from far away. Shield up, walk in, hit. | kill:minecraft:pillager*5 | minecraft:arrow*16 | xp=2
+vindicators | Vindicators | Grey men with axes. They hit very hard: keep the shield up and hit back between their swings. | kill:minecraft:vindicator*2 | minecraft:golden_apple | xp=4
+guns:bigbore | Ravager | A huge grey beast in the later waves. Stand on a wall it can't climb and use a rifle or a shotgun. It will not wait politely. | kill:minecraft:ravager*1 | minecraft:gunpowder*32 | xp=8
+evoker | Evoker | It calls small flying vexes and teeth out of the ground. Go for it first, before the vexes pile up. It drops a Totem of Undying. | kill:minecraft:evoker | minecraft:emerald*8 | xp=6
+totem | Totem of Undying | Hold it in your second hand. If you would die, it breaks instead, and you live. Then get away fast. | minecraft:totem_of_undying | minecraft:golden_apple*2 | xp=5
+hero | Hero of the Village | Win the raid: the bar at the top of the screen runs empty. The villagers throw gifts at you, and their prices drop for a while. | adv:minecraft:adventure/hero_of_the_village | minecraft:emerald*16 | xp=20 shape=gear size=1.5 icon=minecraft:white_banner
+-~ Test your armor
+raidwitch | Witches in a Raid | Witches come with the raid. They throw bad potions and drink good ones. Use the bow, and keep milk for the poison. | kill:minecraft:witch*2 | minecraft:glass_bottle*4 | xp=3 from=epsilon:pillagers
+vex | Vexes | Small flying ghosts with swords. They fly through walls. Swing at them when they come close. | kill:minecraft:vex*3 | minecraft:iron_ingot*4 | xp=2 from=epsilon:evoker
+blaze | Blazes | They throw fire in the Nether fortress. Fire Protection on your armor makes this a lot less exciting. | kill:minecraft:blaze*5 | minecraft:blaze_rod*2 | xp=4 from=epsilon:totem
+wskel | Wither Skeletons | Black skeletons in the Nether fortress. Their hits turn your hearts black. Bring milk. | kill:minecraft:wither_skeleton*3 | minecraft:milk_bucket | xp=5 from=epsilon:blaze
+phantom | Phantoms | If you skip sleep for a few nights, they come down from the sky. A bow helps, and so does a bed. | kill:minecraft:phantom*3 | minecraft:white_bed | xp=3 from=epsilon:ready
+mutant | Mutant Zombie | A huge zombie from Mutant Monsters. Test your best armor on it, from behind a wall if you can. When it falls, light it with flint and steel, or it gets up again. | kill:mutantmonsters:mutant_zombie | minecraft:golden_apple*2 | xp=10 optional from=epsilon:hero
+-* Make some noise
+tnt | TNT | Five gunpowder and four sand, every other slot. Light it and walk away, far away. | minecraft:tnt*2 | minecraft:sand*8 | xp=2 from=epsilon:captain
+bmtnt | TNT by Blood | Blood Magic meets plain TNT: in the Alchemy Table, gunpowder, redstone and basic cutting fluid make two TNT. Press U on the table to see it. The table needs a slate, see Omicron. | bloodmagic:alchemytable | minecraft:gunpowder*8 | xp=4 from=epsilon:tnt
+tnt64 | A Stack of TNT | Sith Companion meets TNT: four pressed gunpowder, four sand and one TNT make sixty-four TNT. The Compactor presses the gunpowder for you. Please stand back. | sithcompanion:gunpowder_1 | minecraft:sand*16 | xp=4 from=epsilon:outpost
+duplicator | Honest Duplicator | GregTech steel plates, Mekanism infused alloy, TNT, slime and a dispenser make the old TNT duplicator trick as one block. TNT goes on top, a button on the side. The alloy is in Mu. | sithcompanion:honest_duplicator | minecraft:slime_ball*4 | xp=8 shape=hexagon size=1.35 from=guns:bigbore
+spikes | Spikes | Sith Companion meets Mob Grinding Utils: one pressed cactus and four iron ingots make eight spikes. Mobs that walk on them get hurt. Lay them where raiders run in. | mob_grinding_utils:spikes*8 | minecraft:cactus*8 | xp=3 from=epsilon:ready
+tntcart | TNT Minecart | TNT in a minecart. It explodes when it rolls over an activator rail, or when it crashes hard. | minecraft:tnt_minecart | minecraft:rail*8 | xp=2 optional from=epsilon:golem
+-~ Keepsakes
+rangecard | Range Safety Card | Three paper on top; iron nugget, target, iron nugget in the middle; one gunpowder below. Signed by nobody, laminated by hand. Keep it: a silly quest later wants it. | kubejs:range_card | kubejs:silver_coin | xp=2 shape=hexagon size=1.35 from=epsilon:hero
+pillagernow | Their Own Medicine | Kill a pillager with a crossbow. It is only fair. | adv:minecraft:adventure/whos_the_pillager_now | minecraft:arrow*16 | xp=2 shape=heart icon=minecraft:crossbow from=epsilon:pillagers
+@silly:unnecessary_gun_permit
+@exploration:mansion

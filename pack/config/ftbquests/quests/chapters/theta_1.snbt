@@ -10,25 +10,35 @@
 	id: "432FAC4FA576CFE1"
 	images: [
 		{
-			x: 10.5d
-			y: 3.3d
-			width: 24.5d
-			height: 7.7d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/theta_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "12FAE71A6B53096A"
+			linked_quest: "304D196D28ED1DB7"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "0972278DB120468C"
 			title: "Frame Job"
-			x: 1.575d
-			y: 4.3d
+			x: 8.8d
+			y: 4.0d
 			description: [
-				"Pour water on lava source blocks to make obsidian; a portal needs at least 10. Try not to join the lava."
+				"Obsidian forms where water touches still lava. Mine it with a diamond pickaxe. A portal needs ten if you leave out the four corners. Never stand below the lava while you pour."
+				""
+				"{\"text\": \"Helper page: Nether Portal\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/nether-portal.md\"}}"
 			]
 			rewards: [
 				{
@@ -67,18 +77,113 @@
 			]
 		}
 		{
-			id: "00A0D98DFFDB73E6"
-			title: "Hot Vacation"
-			x: 4.125d
-			y: 4.3d
+			id: "3147BE7909EBF9EA"
+			title: "Build the Frame"
+			x: 8.2d
+			y: 5.98d
 			description: [
-				"Light the frame with flint and steel, and wear one gold item so piglins leave you alone. Sunscreen will not help."
+				"Stand the obsidian up like a door: two blocks on the floor, a pillar of three on each side, two on top. The hole inside stays empty, two wide and three high."
+				""
+				"{\"text\": \"Helper page: Nether Portal\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/nether-portal.md\"}}"
 			]
 			dependencies: [
 				"0972278DB120468C"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:obsidian"
+			}
+			rewards: [
+				{
+					id: "67432144F08A47A9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5FBEC8A15945AAB2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "12CE2FA1AC38E1B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0AA77C63BAD2314C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "09AFE95ED66AC018"
+			title: "One Piece of Gold"
+			x: 8.8d
+			y: 7.96d
+			description: [
+				"Wear one piece of gold armor, any piece. Piglins, the pig people of the Nether, then leave you alone. Without it they attack on sight. Boots are the cheapest."
+			]
+			dependencies: [
+				"3147BE7909EBF9EA"
+			]
+			rewards: [
+				{
+					id: "2E65093D90C4215E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "541D1D7C1E75AFA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 64
+				}
+				{
+					id: "10DE367094B5C711"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "59AD74D1CADC78E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_boots"
+					}
+				}
+			]
+		}
+		{
+			id: "00A0D98DFFDB73E6"
+			title: "The Other Side"
+			x: 8.8d
+			y: 11.92d
+			description: [
+				"Click the inside of the frame with flint and steel. Purple swirls appear: stand in them for a few seconds. Write down where your portal is before you go."
+			]
+			dependencies: [
+				"09AFE95ED66AC018"
+			]
 			rewards: [
 				{
 					id: "533CCCE3FCE63FDB"
@@ -118,15 +223,159 @@
 			]
 		}
 		{
-			id: "3C82F5E43090ABF7"
-			title: "Blaze Real Estate"
-			x: 6.675d
-			y: 4.3d
+			id: "4EDA657E5E068E2F"
+			title: "Nether Rules"
+			x: 8.2d
+			y: 13.9d
 			description: [
-				"Blazes only spawn in fortresses. Mark your way back to the portal."
+				"Water boils away, beds explode and the compass spins. Lava is everywhere, so walk slowly near edges. Keep a block in your hand: it closes a hole or a lava flow."
 			]
 			dependencies: [
 				"00A0D98DFFDB73E6"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:lava_bucket"
+			}
+			rewards: [
+				{
+					id: "34625549E38F75F1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "418D76A8130EF1F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 64
+				}
+				{
+					id: "0E1C5C5D53034DF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6507093851509A09"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "637FC1134D1419F2"
+			title: "White Specks"
+			x: 3.8d
+			y: 13.9d
+			description: [
+				"Nether quartz ore is the red rock with white specks. Any pickaxe mines it. Quartz goes into observers, comparators and bright white blocks."
+			]
+			dependencies: [
+				"4EDA657E5E068E2F"
+			]
+			rewards: [
+				{
+					id: "0E65558D67DFA20F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6F6A6DB461451E9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "0E5CDC8DBC4D885E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "43ADF24A2D7042A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "420C21DD9ED9260D"
+			title: "Gold in the Rock"
+			x: 3.8d
+			y: 9.94d
+			description: [
+				"Nether gold ore is red rock with yellow specks. It drops gold nuggets; nine make an ingot. Mining gold near piglins makes them angry, gold boots or not."
+			]
+			dependencies: [
+				"637FC1134D1419F2"
+			]
+			rewards: [
+				{
+					id: "7C92E441FE4208F0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "46D9C92618FD079F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "1D266004E3CC29AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "47778DBB41A5AD0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_nugget"
+					}
+					count: 18L
+				}
+			]
+		}
+		{
+			id: "3C82F5E43090ABF7"
+			title: "Dark Castle"
+			x: 4.4d
+			y: 7.96d
+			description: [
+				"A Nether fortress is a big building of dark red brick, often on long bridges. YUNG's Better Nether Fortresses makes them larger here. Mark your way back with torches."
+			]
+			dependencies: [
+				"420C21DD9ED9260D"
 			]
 			rewards: [
 				{
@@ -173,16 +422,16 @@
 		{
 			id: "3497016488543072"
 			title: "Hot Rods"
-			x: 9.225d
-			y: 4.3d
+			x: 4.4d
+			y: 4.0d
 			description: [
-				"Blazes shoot three fireballs in a row, and a shield blocks them. Wait your turn, then hit back."
+				"Blazes float in fortresses, near their cage. They throw three fireballs, then rest: hit them then. A shield stops the fireballs. Each one may drop a blaze rod."
 			]
 			dependencies: [
 				"3C82F5E43090ABF7"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "331C879FAE70DDA8"
@@ -241,30 +490,40 @@
 			]
 		}
 		{
-			id: "10FC9C81E3E83A52"
-			title: "Wart Farm"
-			x: 11.775d
-			y: 4.3d
+			id: "5875143F782E4AD6"
+			title: "Obsidian From Water"
+			x: 6.6d
+			y: 4.0d
 			description: [
-				"Take Nether Wart from the fortress stairwells and grow it on soul sand. Gross, but useful."
+				"EvilCraft meets plain water: throw cobblestone and a Dark Gem into water, and they come out as eight obsidian. No lava, no bucket. Dark Gems come from EvilCraft's dark ore."
+				""
+				"{\"text\": \"Helper page: EvilCraft\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/evilcraft.md\"}}"
 			]
+			dependencies: [
+				"0972278DB120468C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "evilcraft:dark_gem"
+			}
 			rewards: [
 				{
-					id: "6A82447E6379BF13"
+					id: "6C622B8AC590B0F7"
 					type: "xp_levels"
 					xp_levels: 3
 				}
 				{
-					id: "179405C8CD46C891"
+					id: "2D75AFE5870990DF"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:soul_sand"
+						id: "minecraft:cobblestone"
 					}
 					count: 16
 				}
 				{
-					id: "2F05882E79F57AFD"
+					id: "0F69673364B12737"
 					type: "item"
 					item: {
 						Count: 1b
@@ -275,44 +534,142 @@
 			]
 			tasks: [
 				{
-					id: "51CF4D6E87CE2EA8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:nether_wart"
-					}
-					count: 8L
+					id: "7C946D275B9A296E"
+					type: "checkmark"
 				}
 			]
 		}
 		{
-			id: "3A6764AEF981D386"
-			title: "Local Brewery"
-			x: 14.325d
-			y: 4.3d
+			id: "531A9D030D910693"
+			title: "No Flint Needed"
+			x: 6.0d
+			y: 5.98d
 			description: [
-				"Brew any potion; Nether Wart makes the base that most potions start from. Cheers."
+				"Blaze powder, coal and gunpowder make three fire charges. One lights a portal like flint and steel. Keep one in the bag in case a ghast puts your portal out."
 			]
 			dependencies: [
-				"10FC9C81E3E83A52"
+				"5875143F782E4AD6"
 			]
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
-					id: "4AEF548F90AF055C"
+					id: "2ABFA717FD6837D5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4B8E10263F6B6FC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 4
+				}
+				{
+					id: "02F7FD7F01FA1848"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7C87617E620335CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:fire_charge"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "10C93631974E458A"
+			title: "Big White Ghost"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"Ghasts float, cry, and spit fireballs. Hit a fireball with your sword and it flies back. A fireball can also put out your portal: light it again."
+			]
+			dependencies: [
+				"4EDA657E5E068E2F"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "2B88EE0E59A2A559"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "04138EE4CBBCA25E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "0EF0962AFDAFB7DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2BE4ACF2DE3C4417"
+					type: "kill"
+					entity: "minecraft:ghast"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:ghast"}
+					}
+				}
+			]
+		}
+		{
+			id: "526E99A900E1A788"
+			title: "A Boat With Legs"
+			x: 6.0d
+			y: 13.9d
+			description: [
+				"Striders are red creatures that walk on lava. Put a saddle on one and hold a warped fungus on a stick to steer it. Saddles are found in chests."
+			]
+			dependencies: [
+				"4EDA657E5E068E2F"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "67BD8A428BCEC4EF"
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
-					id: "0683DAB850E8C7C2"
+					id: "31E996F5CA746612"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:glass_bottle"
+						id: "minecraft:warped_fungus"
 					}
-					count: 12
+					count: 4
 				}
 				{
-					id: "04F1DA2F11B4F1AE"
+					id: "296F917F9A9A6F52"
 					type: "item"
 					item: {
 						Count: 1b
@@ -321,7 +678,7 @@
 					count: 5
 				}
 				{
-					id: "6FF572B415A9D973"
+					id: "2AF1E0788BBC2F61"
 					type: "item"
 					item: {
 						Count: 1b
@@ -332,140 +689,542 @@
 			]
 			tasks: [
 				{
-					id: "62BCC4DD3F43C006"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:brewing_stand"
-					}
-				}
-				{
-					id: "710BEBCA005BE407"
+					id: "40D8357BC74BA436"
 					type: "advancement"
-					advancement: "minecraft:nether/brew_potion"
+					advancement: "minecraft:nether/ride_strider"
 				}
 			]
 		}
 		{
-			id: "7DDA8C792DC42859"
-			title: "Trash to Treasure"
-			x: 16.875d
-			y: 4.3d
+			id: "474B35BDB3D36351"
+			title: "Short Cuts"
+			x: 10.4d
+			y: 13.9d
 			description: [
-				"Mine ancient debris around Y 15 in the Nether. Blow it open with TNT or beds, from a safe distance."
+				"One block in the Nether is eight blocks at home. A second portal, built far away, can link two far places with a short walk. F3 shows where you stand."
 			]
 			dependencies: [
-				"3A6764AEF981D386"
+				"4EDA657E5E068E2F"
 			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:map"
+			}
+			optional: true
 			rewards: [
 				{
-					id: "6BA3066DFBA0A5AE"
+					id: "1FF1B540307C371D"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 2
 				}
 				{
-					id: "14DD5D57A0B8630F"
+					id: "1D77E7B9D8817DBE"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:gold_ingot"
+						id: "minecraft:obsidian"
 					}
-					count: 16
+					count: 4
 				}
 				{
-					id: "273E481AE48C72E9"
+					id: "0C1EDF9088290FCD"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "5770D45792A982F3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "75488B1158B4E299"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:ancient_debris"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "60B109467167A853"
-			title: "Peak Metal"
-			x: 19.425d
-			y: 4.3d
-			description: [
-				"Smelt debris to scrap, then add gold. Upgrading gear also needs a smithing template from a bastion."
-			]
-			dependencies: [
-				"7DDA8C792DC42859"
-			]
-			shape: "hexagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "20B6CDB5455EA3F0"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "2D5D504E80C9ADC2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:diamond"
-					}
-					count: 8
-				}
-				{
-					id: "1E8F508369CB706D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "029791A983E6B899"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "475C8A11AAFE207F"
+					id: "1EF56AA32CDDA05C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "568D01DF3B7B4D2A"
+			title: "Hoglins"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"Big pig beasts in the red forests. They hit hard and throw you up into the air. They run from warped fungus, the blue mushroom. Cooked, they are pork."
+			]
+			dependencies: [
+				"00A0D98DFFDB73E6"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "453096EF0808F6A0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4A9B3DCA1014C741"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:netherite_ingot"
+						id: "minecraft:cooked_porkchop"
+					}
+					count: 8
+				}
+				{
+					id: "32FBC57344EFF1F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "280116BA3DA844E4"
+					type: "kill"
+					entity: "minecraft:hoglin"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:hoglin"}
+					}
+				}
+			]
+		}
+		{
+			id: "55CD3D7A79539F7E"
+			title: "Leave the Pink Ones"
+			x: 10.4d
+			y: 9.94d
+			description: [
+				"Zombified piglins walk everywhere. They leave you alone until you hit one. Then every one of them nearby comes for you."
+			]
+			dependencies: [
+				"00A0D98DFFDB73E6"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:gold_nugget"
+			}
+			rewards: [
+				{
+					id: "636A699ECDBB2819"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "749FF5013CE7C433"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "4E7974EDE5225001"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6CA96DFDBA333F58"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "17703410EB60E0A4"
+			title: "The Blue Forest"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"The warped forest is blue and full of endermen, and little else attacks there. Remember the way: it is the best place for ender pearls later."
+			]
+			dependencies: [
+				"00A0D98DFFDB73E6"
+			]
+			rewards: [
+				{
+					id: "68374218461AD59A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3B674CECEF8CDB5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "3364D1129F22CE76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "18AFF669A72705C4"
+					type: "biome"
+					biome: "minecraft:warped_forest"
+				}
+			]
+		}
+		{
+			id: "6C07F4957B982D09"
+			title: "Black Skeletons"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"Wither skeletons walk in fortresses. Their hit turns your hearts black for a while: drink milk. Now and then one drops its skull. Keep those in a chest."
+			]
+			dependencies: [
+				"3C82F5E43090ABF7"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "3146C5F2CE7A0AB7"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "02AD05522AE2831B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
 					}
 				}
 				{
-					id: "2587A1B924BC8B22"
+					id: "43A566328118A6C2"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:netherite_upgrade_smithing_template"
+						id: "kubejs:bronze_coin"
 					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "590EAA8D093BDA30"
+					type: "kill"
+					entity: "minecraft:wither_skeleton"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither_skeleton"}
+					}
+				}
+			]
+		}
+		{
+			id: "18D0C351E4BAD539"
+			title: "Quartz Block"
+			x: 4.4d
+			y: 11.92d
+			description: [
+				"Four quartz make a block of smooth white stone. Nice for floors and for anything that should look clean."
+			]
+			dependencies: [
+				"637FC1134D1419F2"
+			]
+			rewards: [
+				{
+					id: "7A8CD97D4D908E89"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7102C21329273E89"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 8
+				}
+				{
+					id: "55F6FE36DC7FBDDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "53A6A1C38427F8E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz_block"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "28BF7A9A60C2E8A9"
+			title: "A Block That Watches"
+			x: 1.6d
+			y: 13.9d
+			description: [
+				"An observer sends a redstone pulse when the block in front of its face changes. Farms use it to notice a grown plant. Press R on it for the recipe."
+			]
+			dependencies: [
+				"637FC1134D1419F2"
+			]
+			rewards: [
+				{
+					id: "6A2F3349896C2815"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1FE705DFC9EA13A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "3E2587F53064F76F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6A23805C2775CF67"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:observer"
+					}
+				}
+			]
+		}
+		{
+			id: "71E31AD72764C51D"
+			title: "Energizing Orb"
+			x: 2.2d
+			y: 4.0d
+			description: [
+				"Powah's Energizing Orb turns power into new items. It needs Dielectric parts, see Kappa. Place it on the floor with a few free blocks around it."
+				""
+				"{\"text\": \"Helper page: Powah: Energizing Orb\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-orb.md\"}}"
+			]
+			dependencies: [
+				"3497016488543072"
+			]
+			rewards: [
+				{
+					id: "620D487716E9AD61"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4242777DF88C3F80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "18F1CD3003742F68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "31613CE2B58E2049"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energizing_orb"
+					}
+				}
+			]
+		}
+		{
+			id: "7CBDB78CA3B06063"
+			title: "Rods Around It"
+			x: 1.6d
+			y: 5.98d
+			description: [
+				"Place Energizing Rods a few blocks from the orb, pointing at it, with nothing in between. Power goes into the rods, not into the orb."
+				""
+				"{\"text\": \"Helper page: Powah: Energizing Orb\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-orb.md\"}}"
+			]
+			dependencies: [
+				"71E31AD72764C51D"
+			]
+			rewards: [
+				{
+					id: "4082C47C2CD6A0DB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4258F43E77FB3D44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "293072AC77339A80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6629872351E93A52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energizing_rod_starter"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "426A4AE091BA3B60"
+			title: "Eight Charges"
+			x: 2.2d
+			y: 7.96d
+			description: [
+				"Powah meets blaze rods: right-click a blaze rod, gunpowder and coal into the powered orb. Eight fire charges come out, where the grid gives three."
+			]
+			dependencies: [
+				"7CBDB78CA3B06063"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:fire_charge"
+			}
+			rewards: [
+				{
+					id: "7FC5676B6671B247"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2348E9532C71F7B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "7AF5157EA774C2FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "45C70D01804D06F4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3C3D423BB7F993B6"
+			title: "It Was Already Angry"
+			x: 1.6d
+			y: 9.94d
+			description: [
+				"Drop netherrack, a blaze rod and a slime block on the floor next to TNT and light it. Walk well away. Two magma blocks come out of the bang."
+			]
+			dependencies: [
+				"426A4AE091BA3B60"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:magma_block"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "7CEF19180509F5AF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "78FC1F25A5197ECD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherrack"
+					}
+					count: 16
+				}
+				{
+					id: "6ACAC3ED6CAC756D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "118C86344F276614"
+					type: "checkmark"
 				}
 			]
 		}

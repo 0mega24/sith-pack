@@ -10,25 +10,40 @@
 	id: "224CB66F82D5B0F1"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/mu_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "415FD1B0098783F3"
+			linked_quest: "6F3E520B50D42F83"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "252ED124414A46D2"
+			linked_quest: "099B23E5E53BCE45"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "2E3B2C01AF360BDA"
-			title: "Osmium Or Bust"
-			x: 2.212d
-			y: 4.3d
+			title: "Osmium First"
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"Mine Osmium Ore, then build a Metallurgic Infuser. Mekanism runs on this stuff, so grab extra."
+				"Osmium is the pale blue ore of Mekanism. Mine it, smelt it and keep a stack: almost every Mekanism machine eats some. You also need power; a Heat Generator burning coal is fine for now."
 			]
 			rewards: [
 				{
@@ -69,11 +84,11 @@
 		}
 		{
 			id: "5686217DAA83679E"
-			title: "Infuse To Amuse"
-			x: 6.037d
-			y: 4.3d
+			title: "Metallurgic Infuser"
+			x: 4.578d
+			y: 11.3d
 			description: [
-				"Give it power and an infusion item, such as redstone or coal. It makes steel, alloys and circuits, like a very serious blender."
+				"Mekanism's first machine. Place it and run a cable to it from a generator. One slot takes the infusion item (redstone, coal, diamond), which fills a bar; another takes the metal. Press U on it to see all it makes."
 			]
 			dependencies: [
 				"2E3B2C01AF360BDA"
@@ -116,11 +131,11 @@
 		}
 		{
 			id: "0E4CBF5469563129"
-			title: "Circuit Training"
-			x: 9.862d
-			y: 4.3d
+			title: "Basic Circuits"
+			x: 6.556d
+			y: 9.15d
 			description: [
-				"Infuse osmium with redstone. Almost every machine wants these, and they never say please."
+				"Infuse an osmium ingot with redstone and out comes a Basic Control Circuit. Nearly every Mekanism machine wants one or two, so make a few now."
 			]
 			dependencies: [
 				"5686217DAA83679E"
@@ -164,11 +179,11 @@
 		}
 		{
 			id: "799E058C56F4E0F7"
-			title: "Steel Yourself"
-			x: 9.862d
-			y: 6.55d
+			title: "Steel"
+			x: 8.533d
+			y: 11.3d
 			description: [
-				"Infuse iron with carbon to Enriched Iron, infuse again to Steel Dust, then smelt it."
+				"Steel is iron plus carbon, twice. Infuse iron with coal to get Enriched Iron, infuse that with coal again to get Steel Dust, then smelt the dust. Charcoal gives carbon too."
 			]
 			dependencies: [
 				"0E4CBF5469563129"
@@ -212,17 +227,15 @@
 		}
 		{
 			id: "77035B0D3A38F3C5"
-			title: "Case Closed"
-			x: 6.037d
-			y: 6.55d
+			title: "Steel Casing"
+			x: 10.511d
+			y: 9.15d
 			description: [
-				"Craft steel, osmium and glass into the body of most Mekanism machines. Make several at once."
+				"The body of most Mekanism machines. Press R on it: steel, osmium and glass in a crafting table. Make four or five at once; each machine on this page eats one."
 			]
 			dependencies: [
 				"799E058C56F4E0F7"
 			]
-			shape: "hexagon"
-			size: 1.35d
 			rewards: [
 				{
 					id: "4AD44D8E65CE6303"
@@ -265,15 +278,297 @@
 			]
 		}
 		{
-			id: "17C2126159C3CAAB"
-			title: "Alloy-Oop"
-			x: 2.212d
-			y: 6.55d
+			id: "77D801B93352A8CE"
+			title: "The Crusher"
+			x: 12.489d
+			y: 11.3d
 			description: [
-				"Infuse iron with redstone. The next tier of machines and cables needs it."
+				"It grinds ingots and many blocks into dust. Put it next to the infuser: several alloys and ingots later start as a dust. Press U on it to see the list."
+				""
+				"{\"text\": \"Helper page: Mekanism: More Metal from One Ore\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/ores.md\"}}"
 			]
 			dependencies: [
 				"77035B0D3A38F3C5"
+			]
+			rewards: [
+				{
+					id: "4B7FE710E5626670"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3D12CCF8C62E291D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_steel"
+					}
+					count: 2
+				}
+				{
+					id: "7CE08859B33D8105"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "25E80B775910668B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:crusher"
+					}
+				}
+			]
+		}
+		{
+			id: "68751290802A4F70"
+			title: "Osmium Compressor"
+			x: 14.467d
+			y: 9.15d
+			description: [
+				"It presses a dust into an ingot and uses up osmium to do it. Give it osmium ingots to fill its osmium bar, then put in the dust."
+			]
+			dependencies: [
+				"77D801B93352A8CE"
+			]
+			rewards: [
+				{
+					id: "3ED2B0F42B11217D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "713E82EF2854CB13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_osmium"
+					}
+					count: 8
+				}
+				{
+					id: "5020D9CF6852F6AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "72602C74E37E96BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:osmium_compressor"
+					}
+				}
+			]
+		}
+		{
+			id: "6D2DBAC2B8D07B0B"
+			title: "Refined Glowstone"
+			x: 16.444d
+			y: 11.3d
+			description: [
+				"Put glowstone dust in the Osmium Compressor. Out comes a light, bright ingot that Mekanism Tools makes a whole tool set from."
+			]
+			dependencies: [
+				"68751290802A4F70"
+			]
+			rewards: [
+				{
+					id: "61AC43A234004554"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0D2ED44B81ABC4F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 16
+				}
+				{
+					id: "0BA3118AA53727D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "69FB475C54BF0F88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_refined_glowstone"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1728404EA513EB3A"
+			title: "Refined Obsidian"
+			x: 18.422d
+			y: 9.15d
+			description: [
+				"Crush obsidian to dust, infuse the dust with diamond to get Refined Obsidian Dust, and press that in the Osmium Compressor. The toughest Mekanism metal so far."
+			]
+			dependencies: [
+				"6D2DBAC2B8D07B0B"
+			]
+			rewards: [
+				{
+					id: "3C9D23F5A15709DB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "516081894D91FED0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 8
+				}
+				{
+					id: "353FC442D8A92217"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "509318343C227D5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_refined_obsidian"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2292803A4B7A5777"
+			title: "Five Ingots"
+			x: 20.4d
+			y: 11.3d
+			description: [
+				"One of each: osmium, steel, bronze, refined glowstone and refined obsidian. Bronze is copper with a little tin; press R on it to see the ways. Four machines, five ingots, one tidy chest."
+			]
+			dependencies: [
+				"1728404EA513EB3A"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "7A8249F0D4CBDD15"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "13C9C7F5068AB908"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:steel_casing"
+					}
+					count: 2
+				}
+				{
+					id: "72D755EBE987ABF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7D6F3A2B66BAF369"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "03EA17CE4A4CF7A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_osmium"
+					}
+				}
+				{
+					id: "5C9A7692ACEFBB12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_steel"
+					}
+				}
+				{
+					id: "61E673519887C7C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_bronze"
+					}
+				}
+				{
+					id: "1958BB2CC01E605D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_refined_glowstone"
+					}
+				}
+				{
+					id: "1B01498CD8E85A7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_refined_obsidian"
+					}
+				}
+			]
+		}
+		{
+			id: "17C2126159C3CAAB"
+			title: "Infused Alloy"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Infuse an iron ingot with redstone. Advanced circuits, better cables and the next machines all ask for it."
+			]
+			dependencies: [
+				"0E4CBF5469563129"
 			]
 			rewards: [
 				{
@@ -313,243 +608,15 @@
 			]
 		}
 		{
-			id: "0D57C7BD7E2E5470"
-			title: "Double Dipping"
-			x: 14.325d
-			y: 4.3d
-			description: [
-				"Ore in, 2 dust out. Smelt the dust in a furnace or an Energized Smelter."
-			]
-			rewards: [
-				{
-					id: "6C1764875FBC3000"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "7CE61C23FB945A40"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:upgrade_speed"
-					}
-				}
-				{
-					id: "03C5653727D06963"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "129ADAB79C6E5C21"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:enrichment_chamber"
-					}
-				}
-			]
-		}
-		{
-			id: "1E3578F8AD2F3842"
-			title: "Triple Threat"
-			x: 18.15d
-			y: 4.3d
-			description: [
-				"Feed the Purification Chamber oxygen from water split in an Electrolytic Separator. Send its clumps to a Crusher, then the Enrichment Chamber."
-			]
-			dependencies: [
-				"0D57C7BD7E2E5470"
-			]
-			rewards: [
-				{
-					id: "1AD62902C002B1D7"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "3CE1B73A5D790C3C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:basic_pressurized_tube"
-					}
-					count: 16
-				}
-				{
-					id: "0C9B9B0945634770"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "50A58F6664E87058"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "5A451A2C6F61445F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:purification_chamber"
-					}
-				}
-				{
-					id: "323A9428E31A68ED"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:crusher"
-					}
-				}
-			]
-		}
-		{
-			id: "5CB32A5E05233D23"
-			title: "Four For One"
-			x: 18.15d
-			y: 6.55d
-			description: [
-				"The Chemical Injection Chamber needs hydrogen chloride. Split brine for chlorine, then mix it with hydrogen in a Chemical Infuser."
-			]
-			dependencies: [
-				"1E3578F8AD2F3842"
-			]
-			shape: "hexagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "38B8C7FCF89ADB1C"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "6DA9C46086FF5CFD"
-					type: "choice"
-					table_id: 4016628042973399540L
-				}
-				{
-					id: "05C57BD861230329"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "1C560BEC75EC9553"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "5D6752C5CC82CCC3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:chemical_injection_chamber"
-					}
-				}
-			]
-		}
-		{
-			id: "2460E21D07A2C8FB"
-			title: "Five Alive"
-			x: 14.325d
-			y: 6.55d
-			description: [
-				"Dissolve ore in sulfuric acid, wash the slurry, then crystallize it. Run the crystals down the 4x line and enjoy your absurd pile of dust."
-			]
-			dependencies: [
-				"5CB32A5E05233D23"
-			]
-			shape: "gear"
-			size: 1.35d
-			rewards: [
-				{
-					id: "52525D2F187EB854"
-					type: "xp_levels"
-					xp_levels: 15
-				}
-				{
-					id: "5DDC85EB8AEAB8CC"
-					type: "choice"
-					table_id: 355527614086556277L
-				}
-				{
-					id: "718F3DD85D4A053B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "02CDF14A96D9E8F5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "5BD9E1D739B9B8B3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:chemical_dissolution_chamber"
-					}
-				}
-				{
-					id: "1C25AF23E24EA185"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:chemical_washer"
-					}
-				}
-				{
-					id: "733C0E0CB8335410"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:chemical_crystallizer"
-					}
-				}
-			]
-		}
-		{
 			id: "619EF3743433441D"
-			title: "Smarter Circuits"
-			x: 2.0d
-			y: 9.8d
+			title: "Advanced Circuit"
+			x: 2.4d
+			y: 13.45d
 			description: [
-				"Combine a basic circuit with infused alloy. Next up is oxygen for triple ore, so get the separator ready."
+				"Craft a basic circuit with infused alloy; press R for the shape. Also build an Electrolytic Separator, which splits water into two gases. The next page needs it."
+			]
+			dependencies: [
+				"17C2126159C3CAAB"
 			]
 			rewards: [
 				{
@@ -598,11 +665,11 @@
 		}
 		{
 			id: "5950C25C5517346F"
-			title: "Elite Company"
-			x: 5.4d
-			y: 9.8d
+			title: "Elite Circuit"
+			x: 3.3d
+			y: 15.8d
 			description: [
-				"Infuse infused alloy with diamond for reinforced alloy. These open the next ore step and the big structures."
+				"Infuse infused alloy with diamond to get Reinforced Alloy, then craft it with advanced circuits. Elite circuits open the bigger machines."
 			]
 			dependencies: [
 				"619EF3743433441D"
@@ -664,17 +731,15 @@
 		}
 		{
 			id: "25A3B06759806412"
-			title: "Ultimate Brainpower"
-			x: 8.8d
-			y: 9.8d
+			title: "Ultimate Circuit"
+			x: 5.643d
+			y: 15.8d
 			description: [
-				"Atomic alloy needs refined obsidian infusion. Make the refined obsidian ingots in an Osmium Compressor."
+				"Infuse reinforced alloy with refined obsidian to get Atomic Alloy, then craft it with elite circuits. The refined obsidian comes from the Osmium Compressor."
 			]
 			dependencies: [
 				"5950C25C5517346F"
 			]
-			shape: "diamond"
-			size: 1.35d
 			rewards: [
 				{
 					id: "65F82B10C970B6D6"
@@ -739,30 +804,205 @@
 			]
 		}
 		{
-			id: "2454313008F50C0B"
-			title: "Factory Settings"
-			x: 12.2d
-			y: 9.8d
+			id: "7C84C7D3E6D5BCE4"
+			title: "Circuits by GregTech"
+			x: 10.329d
+			y: 15.8d
 			description: [
-				"A Tier Installer turns a machine into a factory in place. It works on many items at once and never asks for a break."
+				"GregTech and Mekanism meet: an LV assembler makes four basic control circuits from two osmium, two redstone and one GregTech basic circuit. Good when the assembler is already running."
 			]
+			dependencies: [
+				"0E4CBF5469563129"
+			]
+			hide_dependency_lines: true
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "gtceu:basic_electronic_circuit"
+			}
 			rewards: [
 				{
-					id: "1D51261C34687548"
+					id: "0A28BB849650977F"
 					type: "xp_levels"
-					xp_levels: 4
+					xp_levels: 2
 				}
 				{
-					id: "455B5F37D1360F76"
+					id: "0CD6428B27D33635"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "mekanism:basic_control_circuit"
 					}
+					count: 2
+				}
+				{
+					id: "6C727B5B0617EFC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5E23092BC6A105C3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4D7C157514C77142"
+			title: "Alloy from Powah"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Powah and Mekanism meet: infuse Energized Steel with redstone and you get four infused alloy, not one. Energized Steel comes from the Powah Energizing Orb."
+			]
+			dependencies: [
+				"7C84C7D3E6D5BCE4"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6C94978D1C0A1A5C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "10058AC07D844271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
 					count: 4
 				}
 				{
-					id: "606AB9E4E18E2E57"
+					id: "19E3DC4714E9D993"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1A5A199FF0B6C91E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:steel_energized"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "71DF7DB5D00BBB54"
+			title: "Atomic by Mana"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Botania and Mekanism meet: a Mekanism Combiner joins reinforced alloy with a Botania mana diamond into two atomic alloy. No refined obsidian needed."
+			]
+			dependencies: [
+				"7C84C7D3E6D5BCE4"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "430D060911522331"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "05AE786D82299224"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_reinforced"
+					}
+					count: 2
+				}
+				{
+					id: "02EFADCA9212C4F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "035887AF2DE36131"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20FC19D6E0526B77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:combiner"
+					}
+				}
+				{
+					id: "65502B96162A7818"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_diamond"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "02F4DDA67D11C3EF"
+			title: "Obsidian in the Blast"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"GregTech and Mekanism meet: the Electric Blast Furnace melts osmium, obsidian and a diamond into two refined obsidian ingots. No compressor needed."
+			]
+			dependencies: [
+				"7C84C7D3E6D5BCE4"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "mekanism:ingot_refined_obsidian"
+			}
+			rewards: [
+				{
+					id: "7CAB56CD20BB70B1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7713D6ABA74B307C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_refined_obsidian"
+					}
+					count: 2
+				}
+				{
+					id: "088A1743177CB5E8"
 					type: "item"
 					item: {
 						Count: 1b
@@ -773,34 +1013,170 @@
 			]
 			tasks: [
 				{
-					id: "2E1944C84A1BCF4E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:basic_tier_installer"
-					}
+					id: "0C8562B353814809"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "19F3B132702E1211"
+			title: "A Press of Obsidian"
+			x: 17.357d
+			y: 15.8d
+			description: [
+				"Sith Companion and Mekanism meet: a Combiner joins a compressed obsidian block with enriched diamond into a full stack of refined obsidian dust."
+			]
+			dependencies: [
+				"7C84C7D3E6D5BCE4"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "129E40F96A84774D"
+					type: "xp_levels"
+					xp_levels: 4
 				}
 				{
-					id: "207004D7C1657E78"
+					id: "0AFB4F34E6CB6F56"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism:basic_enriching_factory"
+						id: "mekanism:enriched_diamond"
+					}
+					count: 2
+				}
+				{
+					id: "1AC264294E641832"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6EE54AF285AE9024"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:obsidian_1"
+					}
+				}
+			]
+		}
+		{
+			id: "6B23470E0FEA9308"
+			title: "Light, Compressed"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Powah and Mekanism meet: the Energizing Orb turns glowstone dust, compressed twice, and enriched diamond into a full stack of refined glowstone ingots. It costs a lot of power."
+			]
+			dependencies: [
+				"7C84C7D3E6D5BCE4"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "2C86A1547419C07F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3F081F497B60114C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:enriched_diamond"
+					}
+					count: 2
+				}
+				{
+					id: "0F3E994FDA3CD0B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "26E096874FAC9CA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:glowstone_dust_1"
+					}
+				}
+			]
+		}
+		{
+			id: "6C3EF0ADF3D3C27A"
+			title: "Energized Smelter"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"A furnace on power: dust in, ingot out, no coal. Put it right after the Crusher, and later after the Enrichment Chamber."
+				""
+				"{\"text\": \"Helper page: The Job: Smelting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/smelting.md\"}}"
+			]
+			dependencies: [
+				"77D801B93352A8CE"
+			]
+			rewards: [
+				{
+					id: "1EE1207DAD8AF2A9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "302FB4786F976508"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 8
+				}
+				{
+					id: "35C4C6F0371FBE48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2F19BE0B8028D9A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energized_smelter"
 					}
 				}
 			]
 		}
 		{
 			id: "7D0ED742DE8C1986"
-			title: "Need For Speed"
-			x: 15.6d
-			y: 9.8d
+			title: "Upgrades"
+			x: 11.5d
+			y: 13.45d
 			description: [
-				"Put upgrades in the side tab of a machine. Add energy upgrades with the speed ones, or the power bill explodes."
+				"Open a machine and find its upgrade tab. Speed upgrades make it faster and hungrier; add energy upgrades to pay the bill. Eight of each is the most a machine takes."
 			]
 			dependencies: [
-				"2454313008F50C0B"
+				"77035B0D3A38F3C5"
 			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -849,70 +1225,150 @@
 			]
 		}
 		{
-			id: "74096A1A0A6C1AEB"
-			title: "Ludicrous Speed"
-			x: 19.0d
-			y: 9.8d
+			id: "5D44C1F27F0C0995"
+			title: "Quiet, Please"
+			x: 13.775d
+			y: 13.45d
 			description: [
-				"Put Empowered Speed on top of 8 normal speed upgrades for much more speed. The Empowered Energy upgrade cuts the cost."
+				"A Muffling Upgrade makes a machine silent. Put one in each loud machine near the bedroom. The family will notice."
 			]
 			dependencies: [
 				"7D0ED742DE8C1986"
 			]
-			optional: true
+			shape: "heart"
 			rewards: [
 				{
-					id: "18F94B8C6F660F9D"
+					id: "5627CCE7830B7B45"
 					type: "xp_levels"
-					xp_levels: 7
+					xp_levels: 1
 				}
 				{
-					id: "09DE6BE005BF8653"
+					id: "5D6D8F627B9232A9"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_empowered:upgrade_auto_inserter"
+						id: "minecraft:white_wool"
 					}
-					count: 2
+					count: 8
 				}
 				{
-					id: "3F18ED4CE40E512A"
+					id: "0C869D73D30348C5"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 7
-				}
-				{
-					id: "600E0906C93A7903"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "6CCFBAFA2044E445"
+					id: "2DEEAE37A440EF5B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_empowered:upgrade_empowered_speed"
+						id: "mekanism:upgrade_muffling"
 					}
 				}
+			]
+		}
+		{
+			id: "413DA0ED6898781F"
+			title: "Precision Sawmill"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"It cuts logs into more planks than your hands do, with sawdust on the side. Press U on the sawdust to see what it is good for."
+			]
+			dependencies: [
+				"77035B0D3A38F3C5"
+			]
+			hide_dependency_lines: true
+			rewards: [
 				{
-					id: "1489316EF1A59908"
+					id: "4667AD645DC79479"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1DC3F12B4C16DB99"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mekanism_empowered:upgrade_empowered_energy"
+						id: "minecraft:oak_log"
+					}
+					count: 16
+				}
+				{
+					id: "28884266C7656050"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6A1D7EF77D361E27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:precision_sawmill"
+					}
+				}
+			]
+		}
+		{
+			id: "6410D9AE1B5BE437"
+			title: "Steel Paxel"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"GregTech and Mekanism Tools meet: an MV assembler makes a steel paxel, a pickaxe, axe and shovel in one, from steel ingots and a steel casing."
+				""
+				"{\"text\": \"Helper page: Mekanism tools, plastic and balloons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mekanism-tools.md\"}}"
+			]
+			dependencies: [
+				"799E058C56F4E0F7"
+			]
+			rewards: [
+				{
+					id: "224697071A5C0F99"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "65E0C28B0E009DAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ingot_steel"
+					}
+					count: 4
+				}
+				{
+					id: "39894D4F666923B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "21B8BBDAC8F722CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismtools:steel_paxel"
 					}
 				}
 			]
 		}
 	]
-	title: "Four Machines and Five Ingots"
+	title: "Four Machines, Five Ingots"
 }

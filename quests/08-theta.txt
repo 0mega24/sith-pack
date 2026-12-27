@@ -1,28 +1,162 @@
 # Theta | Nether and End | minecraft:ender_eye | #e0683c
 
-== Ready for Fire | minecraft:blaze_rod | One gold boot, a shield and a way back
--- Down there
-start:obsidian | Frame Job | Pour water on lava source blocks to make obsidian; a portal needs at least 10. Try not to join the lava. | minecraft:obsidian*10 | minecraft:flint_and_steel | xp=3
-start:nether | Hot Vacation | Light the frame with flint and steel, and wear one gold item so piglins leave you alone. Sunscreen will not help. | dim:minecraft:the_nether | choice:start:nether | xp=6 shape=hexagon size=1.5
-start:fortress | Blaze Real Estate | Blazes only spawn in fortresses. Mark your way back to the portal. | adv:minecraft:nether/find_fortress | minecraft:cooked_porkchop*16 | xp=5
-start:blaze | Hot Rods | Blazes shoot three fireballs in a row, and a shield blocks them. Wait your turn, then hit back. | kill:minecraft:blaze*6 ; minecraft:blaze_rod*6 | minecraft:blaze_powder*8 | xp=8 shape=hexagon size=1.5
--- What to bring home
-start:wart | Wart Farm | Take Nether Wart from the fortress stairwells and grow it on soul sand. Gross, but useful. | minecraft:nether_wart*8 | minecraft:soul_sand*16 | xp=3
-start:brew | Local Brewery | Brew any potion; Nether Wart makes the base that most potions start from. Cheers. | minecraft:brewing_stand ; adv:minecraft:nether/brew_potion | minecraft:glass_bottle*12 | xp=5
-start:debris | Trash to Treasure | Mine ancient debris around Y 15 in the Nether. Blow it open with TNT or beds, from a safe distance. | minecraft:ancient_debris*4 | minecraft:gold_ingot*16 | xp=8
-start:netherite | Peak Metal | Smelt debris to scrap, then add gold. Upgrading gear also needs a smithing template from a bastion. | minecraft:netherite_ingot ; minecraft:netherite_upgrade_smithing_template | minecraft:diamond*8 | xp=12 shape=hexagon size=1.5
+== Ready for Fire | minecraft:blaze_rod | A portal, a gold boot, quartz and the first blaze rods | shape=side scene=nether
+-- Through the portal
+start:obsidian | Frame Job | Obsidian forms where water touches still lava. Mine it with a diamond pickaxe. A portal needs ten if you leave out the four corners. Never stand below the lava while you pour. | minecraft:obsidian*10 | minecraft:flint_and_steel | xp=3
+frame | Build the Frame | Stand the obsidian up like a door: two blocks on the floor, a pillar of three on each side, two on top. The hole inside stays empty, two wide and three high. | check | minecraft:gold_ingot*4 | icon=minecraft:obsidian
+goldboot | One Piece of Gold | Wear one piece of gold armor, any piece. Piglins, the pig people of the Nether, then leave you alone. Without it they attack on sight. Boots are the cheapest. | minecraft:golden_boots | minecraft:cobblestone*64 | xp=2
+start:nether | The Other Side | Click the inside of the frame with flint and steel. Purple swirls appear: stand in them for a few seconds. Write down where your portal is before you go. | dim:minecraft:the_nether | choice:start:nether | xp=6
+rules | Nether Rules | Water boils away, beds explode and the compass spins. Lava is everywhere, so walk slowly near edges. Keep a block in your hand: it closes a hole or a lava flow. | check | minecraft:cobblestone*64 | icon=minecraft:lava_bucket
+quartz | White Specks | Nether quartz ore is the red rock with white specks. Any pickaxe mines it. Quartz goes into observers, comparators and bright white blocks. | minecraft:quartz*16 | minecraft:torch*32 | xp=2
+netgold | Gold in the Rock | Nether gold ore is red rock with yellow specks. It drops gold nuggets; nine make an ingot. Mining gold near piglins makes them angry, gold boots or not. | minecraft:gold_nugget*18 | minecraft:gold_ingot*2 | xp=2
+start:fortress | Dark Castle | A Nether fortress is a big building of dark red brick, often on long bridges. YUNG's Better Nether Fortresses makes them larger here. Mark your way back with torches. | adv:minecraft:nether/find_fortress | minecraft:cooked_porkchop*16 | xp=5
+start:blaze | Hot Rods | Blazes float in fortresses, near their cage. They throw three fireballs, then rest: hit them then. A shield stops the fireballs. Each one may drop a blaze rod. | kill:minecraft:blaze*6 ; minecraft:blaze_rod*6 | minecraft:blaze_powder*8 | xp=8 shape=gear size=1.5
+-* Light it another way
+soakobs | Obsidian From Water | EvilCraft meets plain water: throw cobblestone and a Dark Gem into water, and they come out as eight obsidian. No lava, no bucket. Dark Gems come from EvilCraft's dark ore. | check | minecraft:cobblestone*16 | icon=evilcraft:dark_gem xp=3 from=start:obsidian
+firecharge | No Flint Needed | Blaze powder, coal and gunpowder make three fire charges. One lights a portal like flint and steel. Keep one in the bag in case a ghast puts your portal out. | minecraft:fire_charge*3 | minecraft:gunpowder*4 | xp=2 from=start:blaze
+-~ Staying alive down there
+ghast | Big White Ghost | Ghasts float, cry, and spit fireballs. Hit a fireball with your sword and it flies back. A fireball can also put out your portal: light it again. | kill:minecraft:ghast | minecraft:arrow*32 | xp=3 from=theta:rules
+strider | A Boat With Legs | Striders are red creatures that walk on lava. Put a saddle on one and hold a warped fungus on a stick to steer it. Saddles are found in chests. | adv:minecraft:nether/ride_strider | minecraft:warped_fungus*4 | xp=5 optional from=theta:rules
+travel | Short Cuts | One block in the Nether is eight blocks at home. A second portal, built far away, can link two far places with a short walk. F3 shows where you stand. | check | minecraft:obsidian*4 | icon=minecraft:map xp=2 optional from=theta:rules
+hoglin | Hoglins | Big pig beasts in the red forests. They hit hard and throw you up into the air. They run from warped fungus, the blue mushroom. Cooked, they are pork. | kill:minecraft:hoglin | minecraft:cooked_porkchop*8 | xp=3 from=start:nether
+zombpig | Leave the Pink Ones | Zombified piglins walk everywhere. They leave you alone until you hit one. Then every one of them nearby comes for you. | check | minecraft:bread*8 | icon=minecraft:gold_nugget from=start:nether
+warped | The Blue Forest | The warped forest is blue and full of endermen, and little else attacks there. Remember the way: it is the best place for ender pearls later. | biome:minecraft:warped_forest | minecraft:ender_pearl*2 | xp=2 from=start:nether
+wither | Black Skeletons | Wither skeletons walk in fortresses. Their hit turns your hearts black for a while: drink milk. Now and then one drops its skull. Keep those in a chest. | kill:minecraft:wither_skeleton*3 | minecraft:milk_bucket | xp=4 from=start:fortress
+quartzblock | Quartz Block | Four quartz make a block of smooth white stone. Nice for floors and for anything that should look clean. | minecraft:quartz_block*4 | minecraft:quartz*8 | from=theta:quartz
+observer | A Block That Watches | An observer sends a redstone pulse when the block in front of its face changes. Farms use it to notice a grown plant. Press R on it for the recipe. | minecraft:observer | minecraft:redstone*8 | xp=2 from=theta:quartz
+-~ Fire from power
+orb | Energizing Orb | Powah's Energizing Orb turns power into new items. It needs Dielectric parts, see Kappa. Place it on the floor with a few free blocks around it. | powah:energizing_orb | minecraft:redstone*8 | xp=3 from=start:blaze
+rods | Rods Around It | Place Energizing Rods a few blocks from the orb, pointing at it, with nothing in between. Power goes into the rods, not into the orb. | powah:energizing_rod_starter*2 | minecraft:redstone*8 | xp=3 from=theta:orb
+powder | Eight Charges | Powah meets blaze rods: right-click a blaze rod, gunpowder and coal into the powered orb. Eight fire charges come out, where the grid gives three. | check | minecraft:gunpowder*8 | icon=minecraft:fire_charge xp=3 from=theta:rods
+magma | It Was Already Angry | Drop netherrack, a blaze rod and a slime block on the floor next to TNT and light it. Walk well away. Two magma blocks come out of the bang. | check | minecraft:netherrack*16 | icon=minecraft:magma_block xp=2 optional from=theta:powder
+@delta:blazef
 
-== The First Dragon | minecraft:dragon_egg | Twelve eyes, one portal, one very large lizard
--- The way in
-start:pearls | Pearl Diving | Hunt Endermen; warped forests are full of them. Stand under a 2-block roof so they cannot reach you. | kill:minecraft:enderman*8 ; minecraft:ender_pearl*12 | minecraft:ender_pearl*4 | xp=6
-start:eyes | Eye Spy | Craft ender pearls with blaze powder, then throw an eye and follow it. Some break, which is very rude. | minecraft:ender_eye*12 | choice:start:eyes | xp=10 shape=gear size=1.5
-start:stronghold | Where Eyes Sink | Dig down where the eyes sink, find the portal room and fill the empty frames. | adv:minecraft:story/follow_ender_eye | minecraft:golden_apple*4 | xp=8
-start:end | Point of No Return | There is no way back until the dragon dies. Bring blocks, a bow, food and a water bucket. | dim:minecraft:the_end | minecraft:cobblestone*64 ; choice:start:end | xp=12 shape=gear size=1.5
--- The dragon
-bosses:dragon | Here Be Dragon | Destroy the crystals on the pillars first, or the dragon heals. The End portal is in the Square One chapter. | kill:minecraft:ender_dragon*1 | minecraft:elytra ; minecraft:shulker_shell*4 ; draconicevolution:dragon_heart ; choice:bosses:dragon | xp=25 shape=gear size=1.5
-bosses:breath | Bottled Breath | Scoop the purple cloud with glass bottles for enchanting and potions. Do not sniff to check freshness. | minecraft:dragon_breath*3 | minecraft:glass_bottle*8 | xp=5 optional
-bosses:respawn | Round Two | Craft 4 End Crystals and place them on the exit portal to bring the dragon back. It was not finished with you. | adv:minecraft:end/respawn_dragon | minecraft:ghast_tear*4 | xp=10 optional
--- Beyond the gate
-start:endcity | Island Hopping | Kill the dragon, go through the small gateway portal and cross to the outer islands. The void does not do refunds. | adv:minecraft:end/find_end_city | minecraft:ender_pearl*8 | xp=10
-start:elytra | Free Bird | An End ship holds an elytra in a frame; boost with firework rockets. Gravity is now a suggestion. | minecraft:elytra | minecraft:firework_rocket*32 ; choice:start:wings | xp=15 shape=gear size=1.5
-start:shulker | Pack and Go | Two shulker shells and a chest make a box that keeps its items when broken. Moving day, solved. | minecraft:shulker_box | minecraft:shulker_shell*2 | xp=6
+== Friends of Gold | minecraft:piglin_head | Trade with piglins, raid a bastion, make netherite | shape=ring scene=bastion
+-- Gold for everything
+barter | Pay in Gold | Drop a gold ingot near a piglin, or right-click it with one. It looks at the gold for a while, then throws something back: pearls, string, obsidian, sometimes a potion. | adv:minecraft:nether/distract_piglin | minecraft:gold_ingot*8 | xp=2
+angry | Hands Off | The mistake everybody makes: opening a chest or mining gold near piglins. Gold armor does not cover that, and they all attack at once. Look around first. | check | minecraft:cooked_porkchop*8 | icon=minecraft:chest
+crying | Crying Obsidian | Obsidian with purple tears. Piglins trade it, and it lies around ruined portals. It cannot make a portal, but it makes a respawn anchor. | minecraft:crying_obsidian*6 | minecraft:glowstone*4 | xp=2
+anchor | A Bed for the Nether | A respawn anchor is your bed down there. Click it with glowstone blocks to charge it, then click it with an empty hand to set your spawn. In the Overworld it explodes. | minecraft:respawn_anchor | minecraft:glowstone*4 | xp=4
+bastion | Pig Castle | A bastion is a big castle of black stone with gold inside. Piglins live there, and piglin brutes, the ones with axes. Brutes attack even if you wear gold. | structure:minecraft:bastion_remnant | minecraft:arrow*32 | xp=5
+loot | The Treasure Room | Bastion chests hold gold, gear and the Netherite Upgrade template. Wall the piglins out with blocks first, then open the chests. | adv:minecraft:nether/loot_bastion | minecraft:gold_ingot*8 | xp=5
+start:debris | Ancient Debris | Dark brown ore around height 15 in the Nether. Only a diamond pickaxe mines it, and lava does not burn it. Dig long tunnels and look at every wall. TNT helps: see the side quest. | minecraft:ancient_debris*4 | minecraft:gold_ingot*16 | xp=8
+scrap | Netherite Scrap | Smelt ancient debris in a furnace or blast furnace. One debris gives one scrap. | minecraft:netherite_scrap*4 | minecraft:gold_ingot*4 | xp=3
+start:netherite | Peak Metal | Four scrap and four gold make one ingot. In the smithing table, the template, a diamond tool or armor piece and the ingot make netherite. Copy the template before you use it. | minecraft:netherite_ingot ; minecraft:netherite_upgrade_smithing_template | minecraft:diamond*8 | xp=12 shape=gear size=1.5
+-* Piglins at home
+pickup | A Piglin in Your Bag | Easy Piglins lets you pick a piglin up: crouch and right-click it. It becomes an item you can carry home. Wear your gold while you do it. | easy_piglins:piglin | minecraft:gold_ingot*4 | xp=3 from=theta:barter
+barterer | The Barterer | Easy Piglins' Barterer is a block that holds one piglin. Put the piglin in, give it gold, and it trades on its own at home. Press R for its recipe. | easy_piglins:barterer | minecraft:gold_ingot*8 | xp=5 shape=gear size=1.5 from=theta:pickup
+pigpen | Trade Through Glass | The other way: build a small glass room near piglins in the Nether and throw gold out through a hole. They trade, and nobody can reach you. | check | minecraft:glass*16 | icon=minecraft:glass xp=2 from=theta:angry
+-~ Gold, stone and bangs
+pearlbarter | Pearls From Piglins | Piglins now and then throw ender pearls back for gold. A quiet way to collect pearls for the End. | minecraft:ender_pearl*4 | minecraft:gold_ingot*4 | xp=2 from=theta:barter
+potionbarter | A Free Potion | Piglins sometimes give a potion of fire resistance. Save it for debris hunting: with it, a fall into lava does not hurt. | minecraft:potion | minecraft:gold_ingot*4 | xp=2 from=theta:barter
+brute | Brutes | Piglin brutes carry gold axes and never calm down. Fight them in a doorway, one at a time, with a shield ready. | kill:minecraft:piglin_brute | minecraft:golden_apple | xp=5 from=theta:bastion
+snout | Pig Face | The snout armor trim template lies in bastion chests. In a smithing table it draws a pig face on armor. It is only for looks. | minecraft:snout_armor_trim_smithing_template | minecraft:gold_ingot*2 | xp=2 optional shape=heart from=theta:bastion
+gildblast | Gilded by Bang | Drop blackstone and a gold ingot on the floor next to TNT and light it. One gilded blackstone comes out: bastion walls without the piglins. | check | minecraft:blackstone*16 | icon=minecraft:gilded_blackstone xp=2 optional from=theta:bastion
+gildenrich | Look Closer | Mekanism meets Sith Companion: one pressed blackstone from the Compactor, in an Enrichment Chamber, gives eight gilded blackstone. | check | minecraft:blackstone*16 | icon=mekanism:enrichment_chamber xp=4 optional from=theta:gildblast
+copy | Copy the Template | The template is used up in the smithing table. Seven diamonds, one netherrack and the template make two. Always copy one before you upgrade. | minecraft:netherite_upgrade_smithing_template*2 | minecraft:netherrack*8 | xp=5 from=theta:loot
+pigstep | A Very Good Song | The music disc Pigstep only lies in bastion chests. Put it in a jukebox and listen. | minecraft:music_disc_pigstep | minecraft:jukebox | xp=3 optional shape=heart from=theta:loot
+tntdup | More TNT | Drop one TNT and one gunpowder on the floor next to lit TNT. Four TNT come out. Blow long tunnels at height 15 and debris stays, because it does not break. | check | minecraft:gunpowder*4 | icon=minecraft:tnt xp=2 from=start:debris
+gtdebris | Hidden in the Rock | GregTech meets Sith Companion: eight pressed netherrack and sixteen magma blocks in an MV Assembler give four ancient debris. No tunnels needed. | check | minecraft:magma_block*8 | icon=minecraft:ancient_debris xp=5 optional from=theta:scrap
+energnether | Cheaper Netherite | Powah meets EvilCraft: three netherite scrap, two gold and a Dark Gem in a powered Energizing Orb make one ingot. That is one scrap less than the grid. | check | minecraft:gold_ingot*4 | icon=minecraft:netherite_ingot xp=5 optional from=start:netherite
+netchest | Floats on Lava | Netherite gear does not burn. Dropped in lava, it floats on top. Upgrade a diamond chestplate in the smithing table. | minecraft:netherite_chestplate | minecraft:diamond*2 | xp=6 from=start:netherite
+lodestone | Point Home | Press R on the lodestone: it costs a netherite ingot. Click it with a compass, and that compass points to it forever, also in the Nether. | minecraft:lodestone | minecraft:compass | xp=4 optional from=start:netherite
+@delta:netherup
+@exploration:bastion
+
+== A Potion for Everything | minecraft:brewing_stand | Wart, a stand, and a bottle for every problem | shape=stage scene=brew
+-- The first potion
+start:wart | Nether Wart | A red plant on soul sand, near the stairs of Nether fortresses. Bring some home and plant it on soul sand: it grows in the Overworld too. Every potion starts with it. | minecraft:nether_wart*8 | minecraft:soul_sand*16 | xp=3
+bottles | Glass Bottles | Three glass in a V shape make three bottles. Right-click water with a bottle to fill it. | minecraft:glass_bottle*6 | minecraft:glass*6
+stand | Where It Stands | Press R on the brewing stand: one blaze rod and cobblestone. Put it in a corner with water and a chest close by. You will come back often. | minecraft:brewing_stand | minecraft:cobblestone*8 | xp=2
+fuel | Feed It Powder | The stand runs on blaze powder: one in the top left slot lasts for twenty brews. No powder, no bubbles. | minecraft:blaze_powder*4 | minecraft:blaze_powder*2
+awkward | Awkward Potion | Three water bottles in the bottom slots, Nether Wart on top. Wait for the bubbles. It does nothing yet: it is the base of almost every potion. | minecraft:potion{Potion:"minecraft:awkward"} | minecraft:nether_wart*4 | xp=2
+start:brew | The Real Thing | Put awkward potions back in and add one thing on top: sugar for speed, a golden carrot for night vision. Press U on an item to see what it brews. | minecraft:brewing_stand ; adv:minecraft:nether/brew_potion | minecraft:glass_bottle*12 | xp=5
+longer | Longer or Stronger | Brew redstone dust into a finished potion and it lasts longer. Glowstone dust makes it stronger but shorter. You get one or the other, not both. | check | minecraft:glowstone_dust*8 | icon=minecraft:redstone xp=2
+splash | Throw It | Gunpowder turns a potion into a splash potion. Throw it, and everyone near it gets the effect, friends too. Good for healing two people at once. | minecraft:splash_potion | minecraft:gunpowder*4 | xp=2
+kit | A Potion Belt | Carry three: healing for bad moments, fire resistance for the Nether, night vision for caves. Melon, magma cream and golden carrot. | minecraft:potion{Potion:"minecraft:healing"} ; minecraft:potion{Potion:"minecraft:fire_resistance"} ; minecraft:potion{Potion:"minecraft:night_vision"} | minecraft:blaze_powder*4 | xp=8 shape=gear size=1.5
+-* Brewing by machine
+ifbrewer | Potion Brewer | Industrial Foregoing meets plain brewing: its Potion Brewer brews with power, from water and the ingredients you give it. Needs Plastic, see Upsilon. | industrialforegoing:potion_brewer | minecraft:nether_wart*8 | xp=5 from=start:brew
+potiongen | Power From Potions | Industrial Foregoing's Potion Mycelial Generator turns potions into power. A use for the ones you brewed by mistake. Needs Plastic too. | industrialforegoing:mycelial_potion | minecraft:glass_bottle*4 | xp=3 optional from=theta:ifbrewer
+potionjar | Potion Jar | Ars Nouveau meets plain brewing: a Potion Jar holds many doses of one potion. Click it with a potion to fill it, and with a glass bottle to take one out. | ars_nouveau:potion_jar | minecraft:glass_bottle*4 | xp=3 from=theta:kit
+melder | Two in One | Ars Nouveau's Potion Melder mixes two potions from jars into one with both effects. Read its page in the Worn Notebook to see where the jars go. | ars_nouveau:potion_melder | minecraft:glass_bottle*4 | xp=5 optional from=theta:potionjar
+-~ Odd ingredients
+healing | Glistering Melon | A melon slice ringed with eight gold nuggets. In an awkward potion it brews healing: hearts back at once. | minecraft:glistering_melon_slice*2 | minecraft:gold_nugget*9 | from=theta:awkward
+magmacream | Magma Cream | Slime ball and blaze powder make magma cream; magma cubes in the Nether drop it too. In an awkward potion it brews fire resistance. | minecraft:magma_cream*2 | minecraft:slime_ball*2 | from=theta:awkward
+mundane | Forgot the Wart | The mistake everybody makes: water and an ingredient without wart. That makes a mundane potion, and it does nothing at all. Wart first, always. | check | minecraft:nether_wart*4 | icon=minecraft:nether_wart from=theta:awkward
+strength | Strength | Blaze powder works twice: as fuel in the left slot, and on top of an awkward potion it brews strength. Your hits do more. | minecraft:potion{Potion:"minecraft:strength"} | minecraft:blaze_powder*2 | xp=2 from=theta:fuel
+cauldron | Water at Hand | Fill a cauldron with a water bucket, then click it with bottles: one bucket fills three. Handy next to the stand when there is no pond. | minecraft:cauldron | minecraft:glass_bottle*3 | from=theta:bottles
+tear | Ghast Tear | Ghasts sometimes drop a tear. In an awkward potion it brews regeneration. Ghasts often die over lava, so fight them above solid ground. | minecraft:ghast_tear | minecraft:gold_ingot*4 | xp=3 from=start:brew
+corrupt | Corrupted Tear | An EvilCraft trick: a ghast tear and 1,000 mB of blood in the Blood Infuser become a Corrupted Tear, a second road into EvilCraft machines. The Infuser is in Omicron. | check | minecraft:ghast_tear | icon=evilcraft:corrupted_tear xp=5 optional from=theta:tear
+spidereye | Fermented Eye | A spider eye, sugar and a brown mushroom make it. It turns potions bad: speed into slowness, healing into harming, night vision into invisibility. | minecraft:fermented_spider_eye | minecraft:spider_eye*2 | xp=2 from=start:brew
+weakness | Weakness | A fermented spider eye in a plain water bottle, no wart, makes weakness. Splash it on a zombie villager, then feed it a golden apple, and it is cured. | minecraft:splash_potion{Potion:"minecraft:weakness"} | minecraft:golden_apple | xp=4 optional from=theta:spidereye
+slowfall | Slow Falling | A phantom membrane in an awkward potion. You fall like a feather. Phantoms come to players who have not slept for a few nights. | minecraft:potion{Potion:"minecraft:slow_falling"} | minecraft:phantom_membrane | xp=3 optional from=theta:longer
+lingering | It Stays | Dragon's breath turns a splash potion into a lingering one: a cloud on the floor that stays for a while. The breath comes from the dragon page. | minecraft:lingering_potion | minecraft:glass_bottle*4 | xp=5 optional after=bosses:breath from=theta:splash
+tipped | Arrows With a Twist | Eight arrows around one lingering potion make eight tipped arrows. Each arrow gives the potion's effect to what it hits. | minecraft:tipped_arrow*8 | minecraft:arrow*16 | xp=3 optional from=theta:lingering
+@gamma:potwart
+@ars:wixie
+@delta:nightv
+
+== The First Dragon | minecraft:dragon_egg | Pearls, eyes, a portal room, one very large lizard | shape=ring scene=dragon
+-- To the dragon
+start:pearls | Ender Pearls | Endermen drop ender pearls. Warped forests are full of them. If one gets angry, stand under a roof two blocks high: it is three tall and cannot follow. | kill:minecraft:enderman*8 ; minecraft:ender_pearl*12 | minecraft:ender_pearl*4 | xp=6
+start:eyes | Eyes of Ender | One ender pearl and one blaze powder make an eye of ender. Make twelve: some break when you throw them, and the portal may need many. | minecraft:ender_eye*12 | choice:start:eyes | xp=10
+throw | Follow the Eye | Right-click with an eye: it flies off toward a stronghold, an old fort under the ground. Walk that way and throw again. Where it sinks into the ground, dig. | check | minecraft:cooked_beef*16 | icon=minecraft:ender_eye xp=2
+start:stronghold | Where Eyes Sink | Dig down where the eye sank and find the stone halls. YUNG's Better Strongholds makes them big, with traps. Look for a room with lava and a frame around it. | adv:minecraft:story/follow_ender_eye | minecraft:golden_apple*4 | xp=8
+portalroom | The Portal Room | Put an eye in every empty block of the frame around the lava. When the last one goes in, the portal opens. Break the monster cage on the stairs first. | check | minecraft:torch*16 | icon=minecraft:end_portal_frame xp=3
+pack | Pack for the End | Before you jump: a bow and arrows, blocks, food, a water bucket and your best armor. You cannot leave until the dragon dies. | minecraft:bow ; minecraft:arrow*64 ; minecraft:water_bucket | minecraft:arrow*64 | xp=3
+start:end | Point of No Return | Jump in. You land on a dark island of pale stone, full of endermen. Do not look at their faces. Look for the tall black pillars instead. | dim:minecraft:the_end | minecraft:cobblestone*64 ; choice:start:end | xp=12
+crystals | Break the Crystals | On top of each pillar sits an End Crystal that heals the dragon. Shoot them with arrows. Some sit in iron cages: build up and break the cage first. | check | minecraft:arrow*32 | icon=minecraft:end_crystal xp=5
+bosses:dragon | Here Be Dragon | When the dragon lands on the portal in the middle, hit it. When it breathes purple, step out of the cloud. Falling off a pillar kills more people here than the dragon. | kill:minecraft:ender_dragon*1 | minecraft:elytra ; minecraft:shulker_shell*4 ; draconicevolution:dragon_heart ; choice:bosses:dragon | xp=25 shape=gear size=1.5
+-* Pick your fight
+bowway | Bow and Patience | The safe way: stay near the portal, shoot the dragon when it flies close, hit it with the sword when it lands. Slow, but nobody falls. | check | minecraft:arrow*32 | icon=minecraft:bow xp=2 from=theta:crystals
+bedway | Beds Explode Here Too | The fast way: when the dragon sits on the portal, place a bed by its head and click it. The bang hurts the dragon a lot, and you too. Wear good armor. | check | minecraft:white_bed*2 | icon=minecraft:red_bed xp=2 optional from=theta:crystals
+-~ Around the island
+pumpkin | Pumpkin Head | Wear a carved pumpkin on your head and endermen stay calm when you look at them. You see less. Shears carve a pumpkin. | minecraft:carved_pumpkin | minecraft:pumpkin_pie*4 | xp=2 from=start:pearls
+endchestblast | Pearl in a Bang | Drop obsidian and an ender pearl next to lit TNT and stand back. An ender chest comes out. Every ender chest opens the same box. | check | minecraft:obsidian*4 | icon=minecraft:ender_chest xp=2 optional from=start:pearls
+ironender | Bigger Ender Chest | The Iron Ender Chests mod makes ender chests of iron, gold, diamond and more, each with more room. Press R for the recipe and read the tooltip. | iron_ender_chests:iron_ender_chest | minecraft:iron_ingot*8 | xp=3 optional from=theta:endchestblast
+solideye | An Eye That Stays | Cyclic serves the stronghold hunt: its Solid Ender Eye shows the way, and you keep it. Press R for its recipe. | cyclic:ender_eye_reuse | minecraft:ender_pearl*2 | xp=3 optional from=theta:throw
+silverfish | Silverfish | Small grey bugs hide in some stronghold bricks. Hit one and its friends wake up. Do not stand still in a swarm: walk back and fight in a corridor. | kill:minecraft:silverfish*3 | minecraft:torch*16 | from=start:stronghold
+potions | Pocket Healing | Take two healing potions to the End, or splash ones for a friend. Drink when it gets bad, not after. | minecraft:potion*2 | minecraft:glistering_melon_slice | xp=2 from=theta:pack
+void | Mind the Edge | Below the island there is nothing: fall off and you die. Do not fight with your back to the edge, and build walls on your bridges. | check | minecraft:cobblestone*64 | icon=minecraft:end_stone from=start:end
+endstone | End Stone | The island is made of end stone. Take some home: chorus fruit grows on it, and Draconic Evolution sifts it for draconium. | minecraft:end_stone*16 | minecraft:end_stone*16 | from=start:end
+homeagain | Home Again | After the fight the portal in the middle opens. Jump in to go home. You arrive at your bed, or at the world spawn. | check | minecraft:bread*8 | icon=minecraft:red_bed from=start:end
+waterbucket | Water Landing | Falling from a pillar? Place water below you just before you land, then pick it up again. Practise it at home, from low places. | check | minecraft:water_bucket | icon=minecraft:water_bucket xp=2 from=theta:crystals
+egg | The Egg | The egg sits on top of the portal. Click it and it jumps away. Push it with a piston instead: it drops as an item. | minecraft:dragon_egg | minecraft:piston | xp=8 shape=heart from=bosses:dragon
+bosses:breath | Bottled Breath | Purple clouds stay where the dragon breathed. Click into them with empty glass bottles: they fill with dragon's breath, for lingering potions. Do not stand in the cloud. | minecraft:dragon_breath*3 | minecraft:glass_bottle*8 | xp=5 optional from=bosses:dragon
+draconic | A Dragon Heart | Draconic Evolution meets the dragon: you got a Dragon Heart for the fight. Press U on it to see what Draconic Evolution builds with it. | check | minecraft:ender_pearl*4 | icon=draconicevolution:dragon_heart xp=3 from=bosses:dragon
+bosses:respawn | Round Two | Place four End Crystals on the exit portal, one on each side, and the dragon comes back. Press R on the crystal for its recipe. A new dragon gives no new egg. | adv:minecraft:end/respawn_dragon | minecraft:ghast_tear*4 | xp=10 optional from=theta:egg
+@alpha:enderman
+@beta:endchest
+
+== Wings and Shulkers | minecraft:elytra | Outer islands, end cities, wings and boxes that keep | shape=side scene=endcity
+-- To the outer islands
+gate | The Small Gate | After the dragon, a small portal floats near the edge of the island. Throw an ender pearl into it and you come out on the outer islands. | adv:minecraft:end/enter_end_gateway | minecraft:ender_pearl*4 | xp=5
+bridge | Build Across | The outer islands have gaps. Bridge with cheap blocks while you crouch: crouching stops you from walking off the edge. | check | minecraft:cobblestone*64 | icon=minecraft:cobblestone
+start:endcity | Island Hopping | End cities are tall purple towers. Bridge from island to island until you see one. Never jump a gap without a block in your hand. | adv:minecraft:end/find_end_city | minecraft:ender_pearl*8 | xp=10
+citychest | City Chests | The chests in end cities hold diamonds, iron, gold and enchanted gear. Climb the towers floor by floor and open each one. | check | minecraft:torch*16 | icon=minecraft:chest xp=3
+shulkermob | Shulkers | Shulkers hide in purple boxes on the walls and shoot bullets that make you float up. Kill them fast, and stay under a roof so you cannot float high. | kill:minecraft:shulker*4 | minecraft:milk_bucket | xp=5
+ship | The End Ship | Some cities have a ship floating beside them. Bridge over and go down to the back room: a pair of wings hangs in an item frame on the wall. | check | minecraft:cobblestone*32 | icon=minecraft:item_frame xp=3
+start:elytra | Free Bird | Hit the frame to drop the elytra, then wear it in the chest slot. Jump from up high and press space in the air to glide. A firework rocket in hand gives a push. | minecraft:elytra | minecraft:firework_rocket*32 ; choice:start:wings | xp=15 shape=gear size=1.5
+mend | Mend the Wings | An elytra wears out while you fly. At the end it stops working but does not vanish. Fix it on an anvil with phantom membranes. | check | minecraft:phantom_membrane*2 | icon=minecraft:phantom_membrane xp=2
+start:shulker | Pack and Go | A shulker shell above a chest and one below make a shulker box. Break it, and everything stays inside. A box will not go inside another box. | minecraft:shulker_box | minecraft:shulker_shell*2 | xp=6 shape=gear size=1.5
+-* Or craft the wings
+arcanecore | Arcane Core | Ars Nouveau's Enchanting Apparatus stands on an Arcane Core. Place the core on the floor, then the apparatus right on top of it. Both need Source Gems, see Xi. | ars_nouveau:arcane_core ; ars_nouveau:enchanting_apparatus | minecraft:gold_ingot*4 | xp=5 from=theta:ship
+pedestals | Pedestals Around It | Place Arcane Pedestals in a ring close around the apparatus, all on the same floor. Each pedestal holds one ingredient. | ars_nouveau:arcane_pedestal*6 | minecraft:gold_nugget*9 | xp=3 from=theta:arcanecore
+sourcejar | Source | The apparatus pays in source, the magic of Ars Nouveau. Place a Source Jar with source in it near the apparatus. | ars_nouveau:source_jar | ars_nouveau:source_gem*2 | xp=3 from=theta:pedestals
+craftelytra | Six Hundred Feathers | Ars Nouveau meets Sith Companion: a phantom membrane, four pressed feathers and two end rods make an elytra. Press R to see which item goes on the apparatus. | check | minecraft:phantom_membrane | icon=minecraft:elytra xp=8 from=theta:sourcejar
+-~ End mods and chorus
+chorus | Chorus Fruit | Purple plants grow on the outer islands. Eat a fruit and you jump to a random spot nearby: a way out of a tight corner. | minecraft:chorus_fruit*8 | minecraft:chorus_fruit*8 | xp=2 from=start:endcity
+popped | End Rods | Smelt chorus fruit into popped chorus fruit. One with a blaze rod makes four end rods: lights, and part of the crafted elytra. | minecraft:end_rod*4 | minecraft:popped_chorus_fruit*4 | xp=2 from=theta:chorus
+passport | Ender Passport | A keepsake of this pack: obsidian in the corners, an eye on top, a book in the middle, blaze powder and a ghast tear beside it, chorus fruit below. | kubejs:ender_passport | minecraft:ender_pearl*4 | xp=10 shape=hexagon size=1.35 from=theta:citychest
+spire | Spire Trim | End city chests hold the spire armor trim template. In a smithing table it draws a pattern on armor, only for looks. | minecraft:spire_armor_trim_smithing_template | minecraft:diamond | xp=3 optional shape=heart from=theta:citychest
+endshelf | Endshelf | Apotheosis meets the End: Endshelves are strong bookshelves for the enchanting table, made from End things and Infused Dragon's Breath. The Big Library page of Eta makes that. | apotheosis:endshelf | minecraft:end_stone*16 | xp=4 optional from=theta:citychest
+head | Dragon Head | The End ship carries a dragon head at its front. Wear it, or put it on a wall: with a redstone signal its mouth moves. | minecraft:dragon_head | minecraft:redstone*8 | xp=3 optional shape=heart from=theta:ship
+levitate | Up, Up and Away | Let shulker bullets lift you fifty blocks high. Have a water bucket or a slow falling potion ready for the way down. | adv:minecraft:end/levitate | minecraft:feather*8 | xp=5 optional from=theta:shulkermob
+shulkerchest | Two Chests, One Shell | EvilCraft meets the End: two eyes of ender, a Dark Gem and a shulker shell, in any order in the grid, make two ender chests. | check | minecraft:ender_eye*2 | icon=minecraft:ender_chest xp=3 optional from=start:shulker
+dyebox | A Color for Each | Put a shulker box and a dye in the grid to color it. Blue for ores, green for the farm: you find things faster. | minecraft:blue_shulker_box | minecraft:blue_dye*4 | xp=2 optional from=start:shulker
+fcore | Fusion Core | Draconic Evolution crafts on a Fusion Crafting Core. Place it in the middle of a free space, with room for blocks on every side. Needs a Draconium Core, see Chi. | draconicevolution:crafting_core | draconicevolution:draconium_ingot*2 | xp=5 from=theta:bridge
+finject | Injectors | Place Fusion Crafting Injectors a few blocks from the core, each facing it, on opposite sides. Each holds one ingredient. Send power into the injectors. | draconicevolution:basic_crafting_injector*4 | draconicevolution:draconium_ingot*2 | xp=5 from=theta:fcore
+fsift | Sift an Island | Draconic Evolution meets Sith Companion: pressed end stone in the core and four dragon's breath in the injectors give sixteen draconium dust. | check | minecraft:dragon_breath*2 | icon=draconicevolution:draconium_dust xp=5 optional from=theta:finject
+@gamma:potchorus
+@delta:draconium
+@gregtech:enddim

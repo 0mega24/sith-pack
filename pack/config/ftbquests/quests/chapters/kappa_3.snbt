@@ -10,25 +10,35 @@
 	id: "4CC992E2DD1E9E01"
 	images: [
 		{
-			x: 10.5d
-			y: 3.3d
-			width: 24.5d
-			height: 7.7d
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/kappa_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "70E60C5A0A7B3E00"
+			linked_quest: "54C5449C2481810B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "2D029B06C20E976B"
 			title: "Flux Around"
-			x: 1.894d
-			y: 4.3d
+			x: 2.6d
+			y: 9.95d
 			description: [
-				"Drop redstone on bedrock, put obsidian one air block above it, and left-click the obsidian. Yes, punching it is the recipe."
+				"Drop redstone on bedrock, put obsidian one air block above it, and left-click the obsidian. Yes, punching it is the recipe. Bedrock is at the very bottom of the world."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
 			]
 			rewards: [
 				{
@@ -68,15 +78,212 @@
 			]
 		}
 		{
-			id: "1493AEA7C38D87F3"
-			title: "Flux Control"
-			x: 5.081d
-			y: 4.3d
+			id: "44B4977A346835EB"
+			title: "Plug It In"
+			x: 5.143d
+			y: 9.95d
 			description: [
-				"Add a controller to a network for wireless charging of the gear you carry. Your pockets become outlets."
+				"A Flux Plug goes against a generator and takes its power into the network. Right-click the plug to open its screen."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
 			]
 			dependencies: [
 				"2D029B06C20E976B"
+			]
+			rewards: [
+				{
+					id: "1B68EC9235673D73"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4A4054B50AF7AC5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_dust"
+					}
+					count: 8
+				}
+				{
+					id: "40C118A26B9C8C25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5A1AB389FBD81038"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_plug"
+					}
+				}
+			]
+		}
+		{
+			id: "617D63E26FDBEA75"
+			title: "Name Your Network"
+			x: 7.686d
+			y: 9.95d
+			description: [
+				"In the plug's screen make a new network, give it a name and connect the plug. Every flux block starts disconnected. That is the mistake everybody makes."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"44B4977A346835EB"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "fluxnetworks:flux_plug"
+			}
+			rewards: [
+				{
+					id: "4C0A8B971F1F0FB8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7D81720F14B7D158"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_dust"
+					}
+					count: 8
+				}
+				{
+					id: "3BE0AFE9DED735FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6A93B997EEE8D7D6"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6BCF3CDB18927C28"
+			title: "Get The Point"
+			x: 10.229d
+			y: 9.95d
+			description: [
+				"A Flux Point goes against a machine. Connect it to the same network, and power jumps from plug to point at any distance, even into another world."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"617D63E26FDBEA75"
+			]
+			rewards: [
+				{
+					id: "2AB98E9B8722E5AE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7C51D3DED35EEBDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_configurator"
+					}
+				}
+				{
+					id: "378702E3A8EABE7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "79E4CE9E9A00AD91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_point"
+					}
+				}
+			]
+		}
+		{
+			id: "4E3AD9D21E773839"
+			title: "Rainy Day Fund"
+			x: 12.771d
+			y: 9.95d
+			description: [
+				"Connect the storage to the network. It fills when the generators make more than you use, and pays back when they stop."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"6BCF3CDB18927C28"
+			]
+			rewards: [
+				{
+					id: "611B41528BE291BE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "600B938E54A3D3C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_block"
+					}
+				}
+				{
+					id: "2131AA86053904C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2B5079B04009E95F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:basic_flux_storage"
+					}
+				}
+			]
+		}
+		{
+			id: "1493AEA7C38D87F3"
+			title: "Flux Control"
+			x: 15.314d
+			y: 9.95d
+			description: [
+				"Connect a Flux Controller to the network, then turn on wireless charging in the network screen. Tools and batteries in your bag now charge anywhere."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"4E3AD9D21E773839"
 			]
 			rewards: [
 				{
@@ -124,137 +331,57 @@
 			]
 		}
 		{
-			id: "44B4977A346835EB"
-			title: "Plug It In"
-			x: 8.269d
-			y: 4.3d
+			id: "4F5353AB3E4D2297"
+			title: "Herculean Storage"
+			x: 17.857d
+			y: 9.95d
 			description: [
-				"Plugs take power from generators into your network."
+				"The middle size of flux storage. Press R on it: the smaller storage is part of the recipe, so nothing is wasted."
 			]
 			dependencies: [
 				"1493AEA7C38D87F3"
 			]
 			rewards: [
 				{
-					id: "1B68EC9235673D73"
+					id: "566B0FD6710B226A"
 					type: "xp_levels"
-					xp_levels: 2
+					xp_levels: 6
 				}
 				{
-					id: "4A4054B50AF7AC5A"
+					id: "24FA2EF7433328BC"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "fluxnetworks:flux_dust"
-					}
-					count: 8
-				}
-				{
-					id: "40C118A26B9C8C25"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "5A1AB389FBD81038"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "fluxnetworks:flux_plug"
-					}
-				}
-			]
-		}
-		{
-			id: "6BCF3CDB18927C28"
-			title: "Get The Point"
-			x: 11.456d
-			y: 4.3d
-			description: [
-				"Points give power to machines anywhere on the same network. Your cables may now retire."
-			]
-			dependencies: [
-				"44B4977A346835EB"
-			]
-			rewards: [
-				{
-					id: "2AB98E9B8722E5AE"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "7C51D3DED35EEBDD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "fluxnetworks:flux_configurator"
-					}
-				}
-				{
-					id: "378702E3A8EABE7E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "79E4CE9E9A00AD91"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "fluxnetworks:flux_point"
-					}
-				}
-			]
-		}
-		{
-			id: "4E3AD9D21E773839"
-			title: "Rainy Day Fund"
-			x: 14.963d
-			y: 4.3d
-			description: [
-				"This battery sits on the network and fills from spare power."
-			]
-			rewards: [
-				{
-					id: "611B41528BE291BE"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "600B938E54A3D3C8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "fluxnetworks:flux_block"
-					}
-				}
-				{
-					id: "2131AA86053904C0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "fluxnetworks:flux_core"
 					}
 					count: 4
 				}
-			]
-			tasks: [
 				{
-					id: "2B5079B04009E95F"
+					id: "328AE024B0E6FA88"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "fluxnetworks:basic_flux_storage"
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "75D37834DBFCEB35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "242AFBBC0C9CCEF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:herculean_flux_storage"
 					}
 				}
 			]
@@ -262,16 +389,16 @@
 		{
 			id: "0E5D1CD8CE1EF32C"
 			title: "Gargantuan Appetite"
-			x: 18.788d
-			y: 4.3d
+			x: 20.4d
+			y: 9.95d
 			description: [
-				"Upgrade the storage twice. It keeps your base alive when the generators stop."
+				"The biggest flux storage. It keeps the whole base running through a night without wind or sun."
 			]
 			dependencies: [
-				"4E3AD9D21E773839"
+				"4F5353AB3E4D2297"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "2D0A16EC435CA8DD"
@@ -313,6 +440,807 @@
 					item: {
 						Count: 1b
 						id: "fluxnetworks:gargantuan_flux_storage"
+					}
+				}
+			]
+		}
+		{
+			id: "70FF0B7B4541F317"
+			title: "A Block of Flux"
+			x: 2.4d
+			y: 8.0d
+			description: [
+				"Nine flux dust in one block. It keeps the chest tidy and glows a little."
+			]
+			dependencies: [
+				"2D029B06C20E976B"
+			]
+			rewards: [
+				{
+					id: "1B8B3B8B8040ED05"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7A3C951D550D4641"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_dust"
+					}
+					count: 9
+				}
+				{
+					id: "7F153CEE42E521F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7FC147BA961B207E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_block"
+					}
+				}
+			]
+		}
+		{
+			id: "4B5512AE87810035"
+			title: "Cores from Tablets"
+			x: 2.4d
+			y: 12.1d
+			description: [
+				"Mekanism and Flux Networks meet: a GregTech MV assembler makes four Flux Cores from two Energy Tablets, flux dust and obsidian. Press R on a Flux Core to compare."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"2D029B06C20E976B"
+			]
+			rewards: [
+				{
+					id: "53CF20113D0C4CF6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4D144D59D4AE0C6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:energy_tablet"
+					}
+					count: 2
+				}
+				{
+					id: "10EE604A712C87E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "768797C8B4B43F2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_core"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "368087A47B671D30"
+			title: "One Plug Each"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Put a plug on every generator from the first page: Mekanism, Cyclic and Powah generators all fill the same network."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"44B4977A346835EB"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "fluxnetworks:flux_plug"
+			}
+			rewards: [
+				{
+					id: "16A1E3E55482F15C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "63FEA2B937268D81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_plug"
+					}
+				}
+				{
+					id: "263DBF8B91D18FEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2CDB2F041611AD24"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "53E12DFC81A2A39C"
+			title: "Who Eats First"
+			x: 11.5d
+			y: 12.1d
+			description: [
+				"Every plug and point has a priority in its screen. The higher number gets power first. Give it to the machine that must never stop."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"6BCF3CDB18927C28"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "fluxnetworks:flux_point"
+			}
+			rewards: [
+				{
+					id: "6C793C10DE81FCBD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "462F2A74DCB7D4E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_dust"
+					}
+					count: 8
+				}
+				{
+					id: "4F723AA98349B31D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "30F730EE508B4C68"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1D16D6CEB356D67C"
+			title: "Copy and Paste"
+			x: 9.225d
+			y: 12.1d
+			description: [
+				"Crouch and right-click a flux block with the Configurator to copy its settings, then right-click another to paste them."
+			]
+			dependencies: [
+				"6BCF3CDB18927C28"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "fluxnetworks:flux_configurator"
+			}
+			rewards: [
+				{
+					id: "54C0F600F5B369A0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4A45394D38193A1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_point"
+					}
+				}
+				{
+					id: "6F6D3591DE66771C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5E509FDA6D2FD817"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "36798D709B192EF1"
+			title: "Share the Network"
+			x: 4.675d
+			y: 12.1d
+			description: [
+				"In the network screen choose who may join: only you, people with a password, or anyone. Then the family can add their own plugs."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"617D63E26FDBEA75"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "fluxnetworks:flux_controller"
+			}
+			rewards: [
+				{
+					id: "4F0D4BF2079DBD18"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7A91A2F02D067F5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_plug"
+					}
+				}
+				{
+					id: "489D87F7F800C1BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_point"
+					}
+				}
+				{
+					id: "75DDE44263C1E0FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "54907000F701B627"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "586C66129F451EE4"
+			title: "Transmitter Upgrade"
+			x: 18.325d
+			y: 12.1d
+			description: [
+				"Powah and Flux Networks meet: in a GregTech assembler a Flux Core upgrades a Powah Player Transmitter to the next tier."
+			]
+			dependencies: [
+				"1493AEA7C38D87F3"
+			]
+			rewards: [
+				{
+					id: "43A73640BD338AA3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "79ABF3F59422378D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_core"
+					}
+					count: 2
+				}
+				{
+					id: "55BDC224276E845A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2E0BF84728BADBC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42FA3F188E7D7B66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:player_transmitter_hardened"
+					}
+				}
+			]
+		}
+		{
+			id: "6537569AF9085585"
+			title: "Charged Redstone"
+			x: 13.775d
+			y: 12.1d
+			description: [
+				"AppFlux lets an AE2 network store FE, the power of the other mods. Its parts start with Charged Redstone. Press R on it."
+			]
+			dependencies: [
+				"4E3AD9D21E773839"
+			]
+			rewards: [
+				{
+					id: "722A09566CBAE751"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "487E35449FF06F9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "7D0AC893FFB69E49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4A2B27594339FC27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:charged_redstone"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1F1DD88F24CD768D"
+			title: "Energy Press"
+			x: 16.05d
+			y: 12.1d
+			description: [
+				"The AE2 Inscriber needs this press to print energy circuits. Charge an iron block in the AE2 Charger to get one; the Inscriber copies it."
+			]
+			dependencies: [
+				"6537569AF9085585"
+			]
+			rewards: [
+				{
+					id: "0DE86B367D30671D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2768A845E128A3D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:silicon"
+					}
+					count: 8
+				}
+				{
+					id: "6742F1ECD67C41D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0CD882AB143977DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:energy_processor_press"
+					}
+				}
+			]
+		}
+		{
+			id: "0E41A14878474A19"
+			title: "Energy Processor"
+			x: 17.357d
+			y: 14.8d
+			description: [
+				"Print it in the Inscriber, the same way as the other AE2 processors."
+			]
+			dependencies: [
+				"1F1DD88F24CD768D"
+			]
+			rewards: [
+				{
+					id: "50C33EBDB35A6D3D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "53265EDC09E1B50F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:charged_redstone"
+					}
+					count: 4
+				}
+				{
+					id: "039ABBFB3D3077AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "71C6A53ACA96B0FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:energy_processor"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "28AA7D7CDC1D0F3C"
+			title: "FE Cell Housing"
+			x: 15.014d
+			y: 14.8d
+			description: [
+				"The empty case of an FE cell. A storage part goes inside."
+			]
+			dependencies: [
+				"0E41A14878474A19"
+			]
+			rewards: [
+				{
+					id: "6E1A605AFD94FE58"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0DF015CB7273B1B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:energy_processor"
+					}
+					count: 2
+				}
+				{
+					id: "69A8950A0358DEF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "62EE4DFA6791C58B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:fe_cell_housing"
+					}
+				}
+			]
+		}
+		{
+			id: "6014CED47EDEDA85"
+			title: "FE in a Cell"
+			x: 12.671d
+			y: 14.8d
+			description: [
+				"Put the 1k FE cell in an ME Drive. Your AE2 network now keeps power, not only items. Core and drive: see Sigma."
+				""
+				"{\"text\": \"Helper page: AE2: mana, gas, source, power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-guests.md\"}}"
+			]
+			dependencies: [
+				"28AA7D7CDC1D0F3C"
+			]
+			rewards: [
+				{
+					id: "368D2A0CF4F447EC"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7A5172A9BE3294E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:core_1k"
+					}
+					count: 2
+				}
+				{
+					id: "6D53A07B1AE1A63E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "680DA866A9014EF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:fe_1k_cell"
+					}
+				}
+				{
+					id: "6634AC5979468160"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:drive"
+					}
+				}
+			]
+		}
+		{
+			id: "0131073AF69739FE"
+			title: "A Bigger FE Cell"
+			x: 10.329d
+			y: 14.8d
+			description: [
+				"Four times the room. Press R on it: the same housing, a bigger part."
+			]
+			dependencies: [
+				"6014CED47EDEDA85"
+			]
+			rewards: [
+				{
+					id: "00C00FC94FC52374"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "75A0B0CC558E9481"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:core_4k"
+					}
+				}
+				{
+					id: "214E95BCB13FDD2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "579BBACC429E91E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:fe_4k_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "352B3FE4182BDF44"
+			title: "FE in Your Pocket"
+			x: 7.986d
+			y: 14.8d
+			description: [
+				"A portable FE cell holds power you can carry around."
+			]
+			dependencies: [
+				"0131073AF69739FE"
+			]
+			rewards: [
+				{
+					id: "7EF95566E2370151"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "41CBC98E3F0AA700"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:core_1k"
+					}
+				}
+				{
+					id: "4CE45AB1CBE02753"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "627EDDF11DD363B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:fe_1k_portable_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "0932615581765E91"
+			title: "Flux Accessor"
+			x: 6.95d
+			y: 12.1d
+			description: [
+				"AE2 and every FE mod meet here: put the Flux Accessor on your ME network next to a machine, and the machine takes FE from your FE cells."
+				""
+				"{\"text\": \"Helper page: AE2: mana, gas, source, power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-guests.md\"}}"
+			]
+			dependencies: [
+				"352B3FE4182BDF44"
+			]
+			rewards: [
+				{
+					id: "37E08C5F8E8D8362"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7073A972D0F293D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:fe_cell_housing"
+					}
+				}
+				{
+					id: "0A313763C07226FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4C381E48BB76989E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42991B08AEA560AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:flux_accessor"
+					}
+				}
+			]
+		}
+		{
+			id: "1D18A574F4887280"
+			title: "Induction Card"
+			x: 5.643d
+			y: 14.8d
+			description: [
+				"An upgrade card that sends FE from the network to machines next to an AE2 block. Press U on it to see where it fits."
+				""
+				"{\"text\": \"Helper page: AE2: mana, gas, source, power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-guests.md\"}}"
+			]
+			dependencies: [
+				"0932615581765E91"
+			]
+			rewards: [
+				{
+					id: "677DCBE4653DA399"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3EB525F3A9FB0DCF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:energy_processor"
+					}
+					count: 2
+				}
+				{
+					id: "481ECE10C0E7C193"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6135C53739C48ED1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:induction_card"
 					}
 				}
 			]

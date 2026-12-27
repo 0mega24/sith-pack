@@ -10,23 +10,38 @@
 	id: "3B7A4DF1F9CF9F62"
 	images: [
 		{
-			x: 10.5d
-			y: 8.3d
-			width: 24.5d
-			height: 19.367d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/alpha_5.png"
 			order: -1
 		}
 	]
 	order_index: 4
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "5537EE041013379E"
+			linked_quest: "1944D085342252A9"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "6BDA83C49F7A8298"
+			linked_quest: "016B4BF59A5F8F5B"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "70BFA0ABD4B03A51"
 			title: "Three Numbers"
-			x: 1.894d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
 				"The numbers under the small map are where you are. Write down home: a book, a sign, your arm."
 			]
@@ -69,10 +84,12 @@
 		{
 			id: "0D56DCD575ECDB5E"
 			title: "Drop a Pin"
-			x: 5.081d
-			y: 4.3d
+			x: 11.04d
+			y: 5.309d
 			description: [
-				"Open the map with J and double-click a place to save it. Give it a good name."
+				"[\"\", \"Open the map with \", {\"keybind\": \"key.journeymap.map_toggle_alt\", \"color\": \"yellow\"}, \" and double-click a place to save it. Give it a good name.\"]"
+				""
+				"{\"text\": \"Helper page: Dungeons, temples and towns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/structures.md\"}}"
 			]
 			dependencies: [
 				"70BFA0ABD4B03A51"
@@ -115,38 +132,177 @@
 			]
 		}
 		{
-			id: "7EF276E47B1CF50A"
-			title: "Home, Sweet Home"
-			x: 5.081d
-			y: 6.55d
+			id: "1C4D4377B7A3CFB3"
+			title: "Look First"
+			x: 14.7d
+			y: 5.77d
 			description: [
-				"Type /sethome in your house. From then on /home brings you there. You may have ten of them."
+				"Two copper and an amethyst shard. Look at the hill before you climb it."
+				""
+				"{\"text\": \"Helper page: Dungeons, temples and towns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/structures.md\"}}"
 			]
 			dependencies: [
 				"0D56DCD575ECDB5E"
 			]
-			shape: "gear"
-			size: 1.35d
-			icon: {
-				Count: 1b
-				id: "minecraft:red_bed"
-			}
 			rewards: [
 				{
-					id: "6452692F79A31EF4"
+					id: "1923A6C1C1782525"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5558C1175F5EBB2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carrot"
+					}
+					count: 8
+				}
+				{
+					id: "55AAA12CDBFEA050"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7213FEF203277CFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spyglass"
+					}
+				}
+			]
+		}
+		{
+			id: "21B6FE701ACE1059"
+			title: "A Boat"
+			x: 17.682d
+			y: 7.737d
+			description: [
+				"Five planks. The fastest thing you can build on day one."
+			]
+			dependencies: [
+				"1C4D4377B7A3CFB3"
+			]
+			rewards: [
+				{
+					id: "080C5EF8B9818474"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1D2B4729846C2B12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lily_pad"
+					}
+					count: 4
+				}
+				{
+					id: "22CA21019D2073F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19F1B823EDE957B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_boat"
+					}
+				}
+			]
+		}
+		{
+			id: "1FD9CEE7C2B081B0"
+			title: "A Sleeping Bag"
+			x: 17.097d
+			y: 11.037d
+			description: [
+				"Sleep anywhere and keep your bed at home as the place you wake up."
+			]
+			dependencies: [
+				"21B6FE701ACE1059"
+			]
+			rewards: [
+				{
+					id: "7325B95C6E5CE769"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "77C81461601FE28B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "73A6E6A42F5AB171"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "346F307900246734"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sleeping_bags:red_sleeping_bag"
+					}
+				}
+			]
+		}
+		{
+			id: "0F7A8A2D0FB721E1"
+			title: "Nature's Compass"
+			x: 13.811d
+			y: 12.563d
+			description: [
+				"Pick a biome from the list and follow the needle."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"1FD9CEE7C2B081B0"
+			]
+			rewards: [
+				{
+					id: "20BB7EF6C4D7B932"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "40E5C2D73B9ED0CF"
+					id: "19D6DAC57384688C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:red_bed"
+						id: "explorerscompass:explorerscompass"
 					}
 				}
 				{
-					id: "74C2DF42685C646C"
+					id: "7E9CD2529CA8C06D"
 					type: "item"
 					item: {
 						Count: 1b
@@ -157,21 +313,27 @@
 			]
 			tasks: [
 				{
-					id: "7F63A8070675BE88"
-					type: "checkmark"
+					id: "252EFDEC66353E80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturescompass:naturescompass"
+					}
 				}
 			]
 		}
 		{
 			id: "2496D7CC362A58D5"
 			title: "Waystone"
-			x: 1.894d
-			y: 6.55d
+			x: 10.128d
+			y: 12.718d
 			description: [
-				"Two of them, and you can step from one to the other. Villages often have one: click it once and it is on your list."
+				"Two of them, and you can step from one to the other. Villages often have one: click it once and it is on your list. To build one you need a Warp Stone, see Zeta."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
 			]
 			dependencies: [
-				"7EF276E47B1CF50A"
+				"0F7A8A2D0FB721E1"
 			]
 			rewards: [
 				{
@@ -211,10 +373,12 @@
 		{
 			id: "7F56A0D145D026DF"
 			title: "Return Scroll"
-			x: 1.894d
-			y: 8.8d
+			x: 6.634d
+			y: 11.583d
 			description: [
-				"A cheap way home, for when the bag is full and the night is close."
+				"It takes you to the nearest waystone you have clicked. Put one at home, for when the bag is full and the night is close."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
 			]
 			dependencies: [
 				"2496D7CC362A58D5"
@@ -256,33 +420,38 @@
 			]
 		}
 		{
-			id: "169B9A7CDAA01D45"
-			title: "Friend Compass"
-			x: 5.081d
-			y: 8.8d
+			id: "7EF276E47B1CF50A"
+			title: "Home, Sweet Home"
+			x: 4.949d
+			y: 8.593d
 			description: [
-				"It points at your friend, or at your bed when nobody is around."
+				"Type /sethome in your house. From then on /home brings you there. You may have ten of them."
 			]
 			dependencies: [
 				"7F56A0D145D026DF"
 			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:red_bed"
+			}
 			rewards: [
 				{
-					id: "59AB136A4EEEFC5B"
+					id: "6452692F79A31EF4"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "0492A73FF7E69E33"
+					id: "40E5C2D73B9ED0CF"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:cookie"
+						id: "minecraft:red_bed"
 					}
-					count: 8
 				}
 				{
-					id: "6C13D0F7B3BCDA67"
+					id: "74C2DF42685C646C"
 					type: "item"
 					item: {
 						Count: 1b
@@ -293,254 +462,23 @@
 			]
 			tasks: [
 				{
-					id: "075094F6611EB730"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sithcompanion:friend_compass"
-					}
-				}
-			]
-		}
-		{
-			id: "21B6FE701ACE1059"
-			title: "A Boat"
-			x: 7.95d
-			y: 4.3d
-			description: [
-				"Five planks. The fastest thing you can build on day one."
-			]
-			rewards: [
-				{
-					id: "080C5EF8B9818474"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "1D2B4729846C2B12"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:lily_pad"
-					}
-					count: 4
-				}
-				{
-					id: "22CA21019D2073F3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "19F1B823EDE957B3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:oak_boat"
-					}
-				}
-			]
-		}
-		{
-			id: "1C4D4377B7A3CFB3"
-			title: "Look First"
-			x: 10.5d
-			y: 4.3d
-			description: [
-				"Two copper and an amethyst shard. Look at the hill before you climb it."
-			]
-			dependencies: [
-				"21B6FE701ACE1059"
-			]
-			rewards: [
-				{
-					id: "1923A6C1C1782525"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "5558C1175F5EBB2C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:carrot"
-					}
-					count: 8
-				}
-				{
-					id: "55AAA12CDBFEA050"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "7213FEF203277CFC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:spyglass"
-					}
-				}
-			]
-		}
-		{
-			id: "14061450C20F8491"
-			title: "A Horse"
-			x: 10.5d
-			y: 6.55d
-			description: [
-				"Sit on it until it stops saying no. Then you need a saddle, from a chest or a fisher."
-			]
-			dependencies: [
-				"1C4D4377B7A3CFB3"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "3A9A9B7C608ABEFE"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "1A9DFE0B79F9C02D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:golden_carrot"
-					}
-					count: 4
-				}
-				{
-					id: "5060BFDE8AB4FD39"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "20B71A1B4FD544D6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:saddle"
-					}
-				}
-			]
-		}
-		{
-			id: "1FD9CEE7C2B081B0"
-			title: "A Sleeping Bag"
-			x: 7.95d
-			y: 6.55d
-			description: [
-				"Sleep anywhere and keep your bed at home as the place you wake up."
-			]
-			dependencies: [
-				"14061450C20F8491"
-			]
-			rewards: [
-				{
-					id: "7325B95C6E5CE769"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "77C81461601FE28B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:cooked_beef"
-					}
-					count: 8
-				}
-				{
-					id: "73A6E6A42F5AB171"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "346F307900246734"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sleeping_bags:red_sleeping_bag"
-					}
-				}
-			]
-		}
-		{
-			id: "0F7A8A2D0FB721E1"
-			title: "Nature's Compass"
-			x: 9.225d
-			y: 8.8d
-			description: [
-				"Pick a biome from the list and follow the needle."
-			]
-			dependencies: [
-				"1FD9CEE7C2B081B0"
-			]
-			rewards: [
-				{
-					id: "20BB7EF6C4D7B932"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "19D6DAC57384688C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "explorerscompass:explorerscompass"
-					}
-				}
-				{
-					id: "7E9CD2529CA8C06D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "252EFDEC66353E80"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "naturescompass:naturescompass"
-					}
+					id: "7F63A8070675BE88"
+					type: "checkmark"
 				}
 			]
 		}
 		{
 			id: "4D8BB087A4A1C9A0"
 			title: "Coins"
-			x: 14.325d
-			y: 4.3d
+			x: 7.643d
+			y: 14.0d
 			description: [
 				"Bronze, silver, gold, and three more after that. Nine of one make one of the next. Harder quests pay more."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
+			]
+			dependencies: [
+				"7F56A0D145D026DF"
 			]
 			rewards: [
 				{
@@ -581,12 +519,14 @@
 		{
 			id: "48991BACCFF6C31D"
 			title: "The Coin Shop"
-			x: 18.15d
-			y: 4.3d
+			x: 5.071d
+			y: 14.0d
 			description: [
 				"Steak, torches, pets, hats, diamonds, a second life. It is the last chapter in the list."
 				"{\"text\": \"Take me to the shop\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"53D6E7CDFCD37598\"}}"
 				"{\"text\": \"I need more coins\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2D73A7AB891E2A95\"}}"
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
 			dependencies: [
 				"4D8BB087A4A1C9A0"
@@ -630,16 +570,18 @@
 		{
 			id: "3C36737F7B8D455A"
 			title: "A Mailbox"
-			x: 18.15d
-			y: 6.55d
+			x: 2.5d
+			y: 14.0d
 			description: [
 				"Put items in and it gives them to every quest that wants them. Your rewards come by mail."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
 			]
 			dependencies: [
 				"48991BACCFF6C31D"
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "1CD74F6995BEC95E"
@@ -679,13 +621,13 @@
 		{
 			id: "644A0AB249EE8851"
 			title: "Better Together"
-			x: 14.325d
-			y: 6.55d
+			x: 2.3d
+			y: 6.5d
 			description: [
 				"Open the team screen from your inventory and invite a friend. Quests then count for both of you."
 			]
 			dependencies: [
-				"3C36737F7B8D455A"
+				"7EF276E47B1CF50A"
 			]
 			shape: "circle"
 			icon: {
@@ -724,12 +666,64 @@
 			]
 		}
 		{
+			id: "169B9A7CDAA01D45"
+			title: "Friend Compass"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"Hold it: an arrow shows the way to your nearest friend. Crouch while you hold it, and it shows your bed. It wants an antler, see Gamma, and warp dust, see Zeta."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"644A0AB249EE8851"
+			]
+			rewards: [
+				{
+					id: "59AB136A4EEEFC5B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0492A73FF7E69E33"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 8
+				}
+				{
+					id: "6C13D0F7B3BCDA67"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "075094F6611EB730"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:friend_compass"
+					}
+				}
+			]
+		}
+		{
 			id: "5FF64D9AA8EA5BC3"
 			title: "Say Hello to a Village"
-			x: 2.212d
-			y: 12.05d
+			x: 10.214d
+			y: 14.0d
 			description: [
 				"They trade, they hum, they sleep early. Do not hit the big iron one."
+			]
+			dependencies: [
+				"2496D7CC362A58D5"
 			]
 			rewards: [
 				{
@@ -771,10 +765,13 @@
 		{
 			id: "7E44AE46736004C7"
 			title: "The Beach"
-			x: 6.037d
-			y: 12.05d
+			x: 20.7d
+			y: 6.5d
 			description: [
 				"Sand between your toes. Dig where the shipwreck map says."
+			]
+			dependencies: [
+				"21B6FE701ACE1059"
 			]
 			rewards: [
 				{
@@ -815,10 +812,13 @@
 		{
 			id: "7959474FF6E9D4BC"
 			title: "A High Place"
-			x: 9.862d
-			y: 12.05d
+			x: 15.357d
+			y: 4.0d
 			description: [
 				"Climb something tall and look back at your house."
+			]
+			dependencies: [
+				"1C4D4377B7A3CFB3"
 			]
 			rewards: [
 				{
@@ -859,10 +859,13 @@
 		{
 			id: "58F8451F59E0C92C"
 			title: "The Jungle"
-			x: 2.212d
-			y: 14.3d
+			x: 12.786d
+			y: 14.0d
 			description: [
 				"Parrots, melons and a cat that takes its time to trust you."
+			]
+			dependencies: [
+				"0F7A8A2D0FB721E1"
 			]
 			rewards: [
 				{
@@ -902,12 +905,64 @@
 			]
 		}
 		{
+			id: "14061450C20F8491"
+			title: "A Horse"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Sit on it until it stops saying no. Then you need a saddle, made from three fur, two string and two iron nuggets. A bear gives the fur, see Gamma."
+			]
+			dependencies: [
+				"21B6FE701ACE1059"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "3A9A9B7C608ABEFE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1A9DFE0B79F9C02D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 4
+				}
+				{
+					id: "5060BFDE8AB4FD39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "20B71A1B4FD544D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:saddle"
+					}
+				}
+			]
+		}
+		{
 			id: "043C4E3A3A70585B"
 			title: "A Friend for Life"
-			x: 6.037d
-			y: 14.3d
+			x: 17.929d
+			y: 14.0d
 			description: [
-				"Bones for a wolf, fish for a cat. Pat it once, and it can never really die."
+				"Bones for a wolf, fish for a cat. Crouch and click it once with an empty hand. From then on it goes home to your bed and does not die."
+			]
+			dependencies: [
+				"1FD9CEE7C2B081B0"
 			]
 			rewards: [
 				{
@@ -949,10 +1004,13 @@
 		{
 			id: "14B5D7E38187773C"
 			title: "Gone Fishing"
-			x: 9.862d
-			y: 14.3d
+			x: 17.929d
+			y: 4.0d
 			description: [
 				"A line in the water and nothing on your mind. Sometimes it brings up a book."
+			]
+			dependencies: [
+				"21B6FE701ACE1059"
 			]
 			rewards: [
 				{
@@ -994,10 +1052,15 @@
 		{
 			id: "024F9105681048AC"
 			title: "Scrapbook"
-			x: 14.325d
-			y: 12.05d
+			x: 7.643d
+			y: 4.0d
 			description: [
 				"It writes down your first times by itself. Turn the pages now and then."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"70BFA0ABD4B03A51"
 			]
 			rewards: [
 				{
@@ -1038,10 +1101,15 @@
 		{
 			id: "48B733EBA538A974"
 			title: "House Critic"
-			x: 18.15d
-			y: 12.05d
+			x: 2.3d
+			y: 9.0d
 			description: [
 				"Hold the card in a room and it gives you a score. It is never happy."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"7EF276E47B1CF50A"
 			]
 			rewards: [
 				{
@@ -1082,13 +1150,16 @@
 		{
 			id: "6A14460CE7F8005E"
 			title: "A Place of Your Own"
-			x: 16.238d
-			y: 14.3d
+			x: 2.3d
+			y: 11.5d
 			description: [
 				"You know enough. Close the book and build something ugly. It gets better."
 			]
+			dependencies: [
+				"7EF276E47B1CF50A"
+			]
 			shape: "heart"
-			size: 1.35d
+			size: 1.5d
 			icon: {
 				Count: 1b
 				id: "minecraft:bricks"

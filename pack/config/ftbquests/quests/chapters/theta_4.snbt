@@ -1,0 +1,1371 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "theta_4"
+	group: "056526DD197EB852"
+	icon: {
+		Count: 1b
+		id: "minecraft:dragon_egg"
+	}
+	id: "57F178956B3B4AFB"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/theta_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "6CBE80CA2EC8D046"
+			linked_quest: "0ED7ABBB3476CE5F"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "225109FC67C24CAD"
+			linked_quest: "30B550C97C121C1D"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "0DEA944619858CAE"
+			title: "Ender Pearls"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Endermen drop ender pearls. Warped forests are full of them. If one gets angry, stand under a roof two blocks high: it is three tall and cannot follow."
+			]
+			rewards: [
+				{
+					id: "48FCE357DCE15BAF"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7C40010C03BA4529"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "35D24B372E9B81DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "421B4FF52762667E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "69748050AB105407"
+					type: "kill"
+					entity: "minecraft:enderman"
+					value: 8L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:enderman"}
+					}
+				}
+				{
+					id: "6DE757B06C4A6C58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 12L
+				}
+			]
+		}
+		{
+			id: "4AF490B26FFB38A4"
+			title: "Eyes of Ender"
+			x: 11.04d
+			y: 5.309d
+			description: [
+				"One ender pearl and one blaze powder make an eye of ender. Make twelve: some break when you throw them, and the portal may need many."
+			]
+			dependencies: [
+				"0DEA944619858CAE"
+			]
+			rewards: [
+				{
+					id: "7EAB64BAC74A6C0A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1619F8A038C4A667"
+					type: "choice"
+					table_id: 8631312161472293879L
+				}
+				{
+					id: "550F6CF8826B5133"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "00BAA389E97F5C12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "65ECA333961895DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_eye"
+					}
+					count: 12L
+				}
+			]
+		}
+		{
+			id: "72BDD46A412B97FC"
+			title: "Follow the Eye"
+			x: 14.7d
+			y: 5.77d
+			description: [
+				"Right-click with an eye: it flies off toward a stronghold, an old fort under the ground. Walk that way and throw again. Where it sinks into the ground, dig."
+			]
+			dependencies: [
+				"4AF490B26FFB38A4"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:ender_eye"
+			}
+			rewards: [
+				{
+					id: "62DD3C556911CA5E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5CE8BD51844877B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "5E870D44D25DBE5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "62407935C5C3CD83"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "158CAC67E0210EC7"
+			title: "Where Eyes Sink"
+			x: 17.682d
+			y: 7.737d
+			description: [
+				"Dig down where the eye sank and find the stone halls. YUNG's Better Strongholds makes them big, with traps. Look for a room with lava and a frame around it."
+			]
+			dependencies: [
+				"72BDD46A412B97FC"
+			]
+			rewards: [
+				{
+					id: "2ECA467CFC999ABE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6F1A006E9BC79FC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "04694C016EE5CE93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1290ED32D0EF32F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6C6F5D62F08EBC95"
+					type: "advancement"
+					advancement: "minecraft:story/follow_ender_eye"
+				}
+			]
+		}
+		{
+			id: "4610B33992359680"
+			title: "The Portal Room"
+			x: 17.097d
+			y: 11.037d
+			description: [
+				"Put an eye in every empty block of the frame around the lava. When the last one goes in, the portal opens. Break the monster cage on the stairs first."
+			]
+			dependencies: [
+				"158CAC67E0210EC7"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:end_portal_frame"
+			}
+			rewards: [
+				{
+					id: "35C88AC0F49C1F94"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3E610E906B9A04BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "34BBF6857791BC7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5270542BB2D033CA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "44208E9B1A04D9E6"
+			title: "Pack for the End"
+			x: 13.811d
+			y: 12.563d
+			description: [
+				"Before you jump: a bow and arrows, blocks, food, a water bucket and your best armor. You cannot leave until the dragon dies."
+			]
+			dependencies: [
+				"4610B33992359680"
+			]
+			rewards: [
+				{
+					id: "2F4FA90A370479C9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2A98551C266186F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 64
+				}
+				{
+					id: "0D0E323FF838B7CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "780D646153A10A06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bow"
+					}
+				}
+				{
+					id: "65C99BC9F44FB55B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 64L
+				}
+				{
+					id: "2DD65DB4A6807F99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "4731B49CBBCA15EE"
+			title: "Point of No Return"
+			x: 10.128d
+			y: 12.718d
+			description: [
+				"Jump in. You land on a dark island of pale stone, full of endermen. Do not look at their faces. Look for the tall black pillars instead."
+			]
+			dependencies: [
+				"44208E9B1A04D9E6"
+			]
+			rewards: [
+				{
+					id: "01D3C202D9CC5691"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "41FD57D62C2CE6E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 64
+				}
+				{
+					id: "344FEA2E562CC7F1"
+					type: "choice"
+					table_id: 2556410221603544188L
+				}
+				{
+					id: "2C783130E15FCD5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "1AC71144DD6232EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "36B51E35FD373C1E"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+			]
+		}
+		{
+			id: "1943B75043C9874D"
+			title: "Break the Crystals"
+			x: 6.634d
+			y: 11.583d
+			description: [
+				"On top of each pillar sits an End Crystal that heals the dragon. Shoot them with arrows. Some sit in iron cages: build up and break the cage first."
+			]
+			dependencies: [
+				"4731B49CBBCA15EE"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:end_crystal"
+			}
+			rewards: [
+				{
+					id: "750DD651CB0DD563"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "420136A3C1815BAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "1AD813FBF4C4DA38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "29858825D2F9870F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "31F399614F4CE101"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "044771BF2C31A2B3"
+			title: "Here Be Dragon"
+			x: 4.949d
+			y: 8.593d
+			description: [
+				"When the dragon lands on the portal in the middle, hit it. When it breathes purple, step out of the cloud. Falling off a pillar kills more people here than the dragon."
+			]
+			dependencies: [
+				"1943B75043C9874D"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "6D2E5A90AAD8BF1E"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "1670278B54677482"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:elytra"
+					}
+				}
+				{
+					id: "5D3FACC80B3F5459"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shulker_shell"
+					}
+					count: 4
+				}
+				{
+					id: "4C1D857A75A18545"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:dragon_heart"
+					}
+				}
+				{
+					id: "225EB057A49EC613"
+					type: "choice"
+					table_id: 7317622380186114523L
+				}
+				{
+					id: "2639DF241A1E897C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "37C92109262DD468"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0C0E43FA7A92C5B3"
+					type: "kill"
+					entity: "minecraft:ender_dragon"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:ender_dragon"}
+					}
+				}
+			]
+		}
+		{
+			id: "679C382AB41A7A91"
+			title: "Bow and Patience"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"The safe way: stay near the portal, shoot the dragon when it flies close, hit it with the sword when it lands. Slow, but nobody falls."
+			]
+			dependencies: [
+				"1943B75043C9874D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:bow"
+			}
+			rewards: [
+				{
+					id: "339225FC19C4E121"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "77366EBCAF7C05B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "622B97E16FEE01CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2D00F526190A4E13"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "62BFEB8ED6CA0147"
+			title: "Beds Explode Here Too"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"The fast way: when the dragon sits on the portal, place a bed by its head and click it. The bang hurts the dragon a lot, and you too. Wear good armor."
+			]
+			dependencies: [
+				"679C382AB41A7A91"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "minecraft:red_bed"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "0FCB3EE07913F676"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "20C3AFB33E9BC1D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_bed"
+					}
+					count: 2
+				}
+				{
+					id: "1FF7A5E4116F6770"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "598AA82AA1A9E460"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "22485DE36507E95C"
+			title: "Pumpkin Head"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Wear a carved pumpkin on your head and endermen stay calm when you look at them. You see less. Shears carve a pumpkin."
+			]
+			dependencies: [
+				"0DEA944619858CAE"
+			]
+			rewards: [
+				{
+					id: "39452C5D6DC66BA3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "15A2771AA277F38C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:pumpkin_pie"
+					}
+					count: 4
+				}
+				{
+					id: "0321A06A1B81751D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3D059BEB9F273B45"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carved_pumpkin"
+					}
+				}
+			]
+		}
+		{
+			id: "1045C66FD3B20E1F"
+			title: "Pearl in a Bang"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Drop obsidian and an ender pearl next to lit TNT and stand back. An ender chest comes out. Every ender chest opens the same box."
+			]
+			dependencies: [
+				"0DEA944619858CAE"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:ender_chest"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "48291BEE8ACD8861"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2BE4E76215F55522"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 4
+				}
+				{
+					id: "15B0F9BD1AA7DC20"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4D7E3008B2701C8C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0AEC1367EB8F2D53"
+			title: "Bigger Ender Chest"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"The Iron Ender Chests mod makes ender chests of iron, gold, diamond and more, each with more room. Press R for the recipe and read the tooltip."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
+			]
+			dependencies: [
+				"1045C66FD3B20E1F"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "27FD6A6C0AF1017C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "40513D00526A9F27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "188BEA1C32D6342A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "00E933C60F78895D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "iron_ender_chests:iron_ender_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "439175F1AE8608D7"
+			title: "An Eye That Stays"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Cyclic serves the stronghold hunt: its Solid Ender Eye shows the way, and you keep it. Press R for its recipe."
+			]
+			dependencies: [
+				"72BDD46A412B97FC"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "069950DDD5486B22"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "148B2BB7F025C040"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "482F71266D6BD348"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0F76AEB3A9761165"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:ender_eye_reuse"
+					}
+				}
+			]
+		}
+		{
+			id: "4CE4A60A81B67833"
+			title: "Silverfish"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Small grey bugs hide in some stronghold bricks. Hit one and its friends wake up. Do not stand still in a swarm: walk back and fight in a corridor."
+			]
+			dependencies: [
+				"158CAC67E0210EC7"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "6EE0B99244D2D6DD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "466A87A3E1E4E266"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "44B9BD75423AC0D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4BDF31211428AC92"
+					type: "kill"
+					entity: "minecraft:silverfish"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:silverfish"}
+					}
+				}
+			]
+		}
+		{
+			id: "106548781F92624B"
+			title: "Pocket Healing"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Take two healing potions to the End, or splash ones for a friend. Drink when it gets bad, not after."
+			]
+			dependencies: [
+				"44208E9B1A04D9E6"
+			]
+			rewards: [
+				{
+					id: "4057A69D50EB3A68"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "078421924B59E284"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glistering_melon_slice"
+					}
+				}
+				{
+					id: "020B2840220BDDD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "20B99BC987A9E09C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "4E61E2187C42C45D"
+			title: "Mind the Edge"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Below the island there is nothing: fall off and you die. Do not fight with your back to the edge, and build walls on your bridges."
+			]
+			dependencies: [
+				"4731B49CBBCA15EE"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:end_stone"
+			}
+			rewards: [
+				{
+					id: "2CF73B7B5AA68FB4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "40DEE1821B2198FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 64
+				}
+				{
+					id: "5848B37A2F6BB393"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05E48E9DD5870D57"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0BC87689AB02B2B7"
+			title: "End Stone"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"The island is made of end stone. Take some home: chorus fruit grows on it, and Draconic Evolution sifts it for draconium."
+			]
+			dependencies: [
+				"4731B49CBBCA15EE"
+			]
+			rewards: [
+				{
+					id: "0D4A20DFA6BF4A86"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4E4E335287C23F62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:end_stone"
+					}
+					count: 16
+				}
+				{
+					id: "641CCFB16CCFE95A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6F3FA97A83ACC380"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:end_stone"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "2107E67DF55AE659"
+			title: "Home Again"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"After the fight the portal in the middle opens. Jump in to go home. You arrive at your bed, or at the world spawn."
+			]
+			dependencies: [
+				"4731B49CBBCA15EE"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:red_bed"
+			}
+			rewards: [
+				{
+					id: "608F1B2685839CE7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4E45DFAFFEF98F32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "5753B1FDB0942B96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "31E3AA8945A2A285"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7FE02C246CE97A96"
+			title: "Water Landing"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Falling from a pillar? Place water below you just before you land, then pick it up again. Practise it at home, from low places."
+			]
+			dependencies: [
+				"1943B75043C9874D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:water_bucket"
+			}
+			rewards: [
+				{
+					id: "42037F714B7F89BD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "20CD129C4BD40A16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+				{
+					id: "1C2E4EBB555CB2C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3D33BCB0BAD919BC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "50DACCDE06322B48"
+			title: "The Egg"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"The egg sits on top of the portal. Click it and it jumps away. Push it with a piston instead: it drops as an item."
+			]
+			dependencies: [
+				"044771BF2C31A2B3"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "27FB6179F8C35EF2"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2A50A3F007C8A278"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:piston"
+					}
+				}
+				{
+					id: "11D26373F9E7C181"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "089C84EE0B476697"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "71F7C886B1CDD134"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dragon_egg"
+					}
+				}
+			]
+		}
+		{
+			id: "1B7385CB94E63474"
+			title: "Bottled Breath"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Purple clouds stay where the dragon breathed. Click into them with empty glass bottles: they fill with dragon's breath, for lingering potions. Do not stand in the cloud."
+			]
+			dependencies: [
+				"044771BF2C31A2B3"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "51CC192A0B9F7899"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4AB6D62D04253C34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "705FA84F77CD6EF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2514986BF13FBFFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1E9F582015FF4375"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dragon_breath"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "559AC2F620AB406B"
+			title: "A Dragon Heart"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Draconic Evolution meets the dragon: you got a Dragon Heart for the fight. Press U on it to see what Draconic Evolution builds with it."
+			]
+			dependencies: [
+				"044771BF2C31A2B3"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:dragon_heart"
+			}
+			rewards: [
+				{
+					id: "3F5ED3B0C62BB245"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "60A0136E4A001AB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "032297440494FC6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7A7CFD6121E58805"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4C3473B4215E4642"
+			title: "Round Two"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"Place four End Crystals on the exit portal, one on each side, and the dragon comes back. Press R on the crystal for its recipe. A new dragon gives no new egg."
+			]
+			dependencies: [
+				"50DACCDE06322B48"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "4319ABCF4C4D0A69"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "29ECF477BCD678E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ghast_tear"
+					}
+					count: 4
+				}
+				{
+					id: "0DA9CAD014F9FCCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "472472EA1F63404D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3389EA2A8254F5B8"
+					type: "advancement"
+					advancement: "minecraft:end/respawn_dragon"
+				}
+			]
+		}
+	]
+	title: "The First Dragon"
+}

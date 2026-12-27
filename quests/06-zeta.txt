@@ -1,33 +1,172 @@
 # Zeta | The Wide World | explorerscompass:explorerscompass | #5fae8b
 
-== Off the Map | explorerscompass:explorerscompass | Pack light, look inside, run when it hisses
--- Pack for the trip
-exploration:kit | Pack Light | Take a spyglass and a map on long trips. Place a waystone wherever you want to return. | minecraft:spyglass ; minecraft:map | minecraft:cooked_beef*32 | xp=2
--~ Places with loot
-exploration:tavern | Cozy Pit Stop | Taverns stand in many biomes; point the Explorer's Compass at one. Adventure starts better indoors. | adv:nova_structures:adventure/find_tavern | minecraft:emerald*12 | xp=3
-exploration:dungeon | Dungeon Crawl | Dungeons are bigger than in vanilla and have several spawners. Light or break each one. | structure:#betterdungeons:better_dungeons | minecraft:torch*64 | xp=5
-exploration:temple | Sandy Secrets | The Desert Temple gives Mining Fatigue until its curse is broken. Watch for traps. | structure:betterdeserttemples:desert_temple | minecraft:milk_bucket | xp=6
-exploration:pharaoh | Wake the Pharaoh | Kill the Pharaoh deep in the temple to lift the curse. Nobody likes being woken up. | adv:betterdeserttemples:temple_clear | choice:exploration:explorer | xp=10 shape=hexagon size=1.5
-exploration:mage | Wizard Towers | Terralith's Mage Towers hold enchanting loot. The stairs are the real boss. | structure:#terralith:mage_towers | minecraft:lapis_lazuli*32 | xp=4
-exploration:mansion | House Call | Woodland Mansions are rare and far away, and the Evokers inside drop totems. Wipe your feet. | structure:minecraft:mansion | minecraft:golden_apple*4 | xp=8 optional
-exploration:bastion | Piggy Bank | Piglins here attack if you open chests, even with gold on. Take the smithing template and leave quickly. | adv:minecraft:nether/find_bastion | minecraft:golden_boots | xp=5
--~ Places with a view
-exploration:moonlight | Moonlit Detour | Moonlight Grove is one of Terralith's strange biomes, and the Nature's Compass finds it. | biome:terralith:moonlight_grove | minecraft:oak_boat | xp=3 optional
-exploration:mushroom | Fungal Paradise | No monsters spawn on mushroom fields, so it is a safe place for a base. The neighbors are fun guys. | biome:minecraft:mushroom_fields | minecraft:mushroom_stew | xp=3 optional
+== Off the Map | explorerscompass:explorerscompass | Find the place, mark it, and come back for free | shape=side scene=ruins
+-- Go far, come back
+exploration:kit | Pack Light | Craft a spyglass and an empty map. Look at the hill with the spyglass before you climb it. Hold the map and right-click once: it draws the land as you walk. | minecraft:spyglass ; minecraft:map | minecraft:cooked_beef*32 | xp=2
+dust | Warp Dust | The purple powder behind every waystone, scroll and plate. Press R on it to see the recipe, and keep a few in your bag. | waystones:warp_dust*4 | minecraft:amethyst_shard*2 | xp=2
+natcomp | Nature's Compass | This pack has a short recipe: a compass, an antler and warp dust. Drop eight apples next to a deer and it gives two antlers. Right-click it, pick a biome (a kind of land) from the list, and follow the needle. | naturescompass:naturescompass | minecraft:bread*8 | xp=2
+expcomp | Explorer's Compass | The same, for buildings. Pick a structure from the list and it shows the way and the distance. Press R: one recipe uses the Ars Nouveau apparatus with amethyst, warp dust and a cobweb. | explorerscompass:explorerscompass | waystones:warp_dust*2 | xp=2
+exploration:tavern | Cozy Pit Stop | Ask the Explorer's Compass for a tavern. Taverns from Dungeons and Taverns stand in many biomes, with chests, beds and a roof. A good first trip. | adv:nova_structures:adventure/find_tavern | minecraft:emerald*12 | xp=3
+warpstone | Pocket Waystone | The Warp Stone is the same list in your hand. Hold right-click a moment to open it. It needs half a minute of rest between trips. It is also the heart of every waystone you build. | waystones:warp_stone | waystones:warp_scroll*2 | xp=5
+twoway | One Here, One There | Each waystone takes one Warp Stone. Place one at home and one at the tavern, and right-click each once. Now each sends you to the other, and in this pack the trip is free. Do not forget to click the far one. | waystones:waystone*2 | waystones:warp_dust*4 | xp=3 shape=gear size=1.5
+-* Tickets to anywhere
+warpscroll | Warp Scroll | One trip to any waystone you know, then the scroll is gone. Good for a friend without a Warp Stone. Press R on it to see the recipe. | waystones:warp_scroll | minecraft:paper*4 | xp=2 from=zeta:dust
+bound | Bound Scroll | Use it on a waystone to tie it there. Read it later and it takes you to that one waystone. One use each. Make a few for home and hand them out. | waystones:bound_scroll*2 | waystones:warp_dust*2 | xp=2 from=zeta:warpscroll
+share | Sharestones | All sharestones of one color are joined to each other, for everyone on the server. Craft two, dye them the same color, and you have a family door. | waystones:sharestone*2 | minecraft:blue_dye*2 | xp=3 from=zeta:twoway
+plate | Warp Plates | Step on one plate and come out at the other. Two plates are joined with an Attuned Shard: press U on the plate to see how. | waystones:warp_plate*2 | waystones:warp_dust*2 | xp=3 from=zeta:twoway
+portstone | Portstone | It opens the waystone list like a waystone, but nobody can travel to it. Put one next to the door of a second base. | waystones:portstone | minecraft:ender_pearl*2 | xp=2 from=zeta:button
+-~ Places worth the walk
+farther | Farther Than You Think | In this pack buildings in the world stand about twice as far apart as in normal Minecraft. Ask a compass before you walk, not after. | check | minecraft:bread*8 | icon=explorerscompass:explorerscompass from=zeta:expcomp
+exploration:mage | Wizard Towers | Terralith's mage towers hold books and enchanting loot. Ask the Explorer's Compass. Bring blocks: going down is harder than going up. | structure:#terralith:mage_towers | minecraft:lapis_lazuli*32 | xp=4 from=zeta:expcomp
+exploration:bastion | Piggy Bank | A bastion is a black stone castle in the Nether, full of Piglins. They attack if you open a chest, even when you wear gold. Take the smithing template and leave quickly. | adv:minecraft:nether/find_bastion | minecraft:golden_boots | xp=5 from=exploration:tavern
+exploration:moonlight | Moonlit Detour | Moonlight Grove is one of Terralith's strange biomes. Ask the Nature's Compass for it and see it at night. | biome:terralith:moonlight_grove | minecraft:oak_boat | xp=3 optional from=zeta:natcomp
+exploration:mushroom | Fungal Paradise | No monsters spawn on mushroom fields, so it is a safe place for a base. The neighbors are fun guys. | biome:minecraft:mushroom_fields | minecraft:mushroom_stew | xp=3 optional from=zeta:natcomp
+cherry | Pink Trees | Cherry groves grow on mountain sides. Ask the Nature's Compass, and take a few saplings home. | biome:minecraft:cherry_grove|minecraft:cherry_sapling | minecraft:bone_meal*16 | xp=2 optional from=zeta:natcomp
+trail | Dig Gently | Craft a brush. Suspicious sand and gravel look a little rough. Brush them and you may get an old pottery sherd. Break them and you get nothing. | adv:minecraft:adventure/salvage_sherd|minecraft:brush | minecraft:feather*4 | xp=3 from=exploration:tavern
+igloo | Igloo | Small igloos sit on snowy plains. Some hide a trapdoor under the carpet, and a basement under that. | structure:minecraft:igloo|minecraft:snow_block | minecraft:golden_apple | xp=3 optional from=zeta:expcomp
+-~ Handy on the road
+button | The Inventory Button | Open your inventory: the waystone button there sends you to any waystone you have clicked. After each trip it rests for two minutes. | check | minecraft:ender_pearl*2 | icon=waystones:waystone from=zeta:twoway
+manadust | Dust From a Pool | Drop quartz into a Botania mana pool and each one comes out as two warp dust. Botania meets Waystones: the cheap way to make many scrolls. See Nu for the pool. | waystones:warp_dust*8 | minecraft:quartz*8 | xp=3 from=zeta:dust
+budding | Amethyst at Home | Drop an amethyst block and an Ars Nouveau source gem block together, light TNT next to them and stand back. You get budding amethyst. Once placed, nothing picks it up again, so choose the spot well. | minecraft:budding_amethyst | minecraft:amethyst_shard*8 | xp=4 from=exploration:kit
+lodestone | Lodestone | Right-click a lodestone with a compass. That compass now points at it, as long as you stay in the same dimension. The lodestone costs a netherite ingot. | minecraft:lodestone | minecraft:compass | xp=3 from=exploration:kit
+chestboat | A Boat With a Box | A boat with a chest on it. Rivers become roads, and the loot comes home with you. | minecraft:oak_chest_boat | minecraft:oak_planks*16 | xp=1 from=exploration:kit
+@start:compass
+@start:waystone
 
-== Artifacts and Relics | artifacts:bunny_hoppers | Small things to wear that change how you move
--~ Artifacts
-exploration:mimic | That Chest Bit Me | Underground campsites often hide a Mimic instead of a chest. Kill it for an artifact. | kill:artifacts:mimic*1 | minecraft:iron_sword | xp=6 shape=diamond size=1.5
-exploration:boots | Hop to It | Bunny Hoppers go in a Curios slot, like other artifacts, and let you jump higher with no fall damage. Boing. | artifacts:bunny_hoppers | minecraft:rabbit_foot*2 | xp=5 optional
-exploration:claws | Hands On | Digging Claws are a found artifact that lets bare hands mine faster and break harder blocks. Manicure not included. | artifacts:digging_claws | minecraft:torch*32 | xp=5 optional
-exploration:shadow | Dark Dust | Craft redstone, ender pearls and a diamond into Shadow Dust, which most crafted artifacts need. Try not to sneeze. | moreartifacts:shadow_dust | minecraft:ender_pearl*4 | xp=5
-exploration:treads | Faster Feet | Craft Leather Treads, then upgrade them with Shadow Dust into Blazing Treads. | moreartifacts:leather_treads ; moreartifacts:blazing_treads | minecraft:blaze_rod*4 | xp=6
-exploration:glove | Iron Fist | The Mechanical Glove adds melee damage and is the base for stronger claws and gloves. High fives are now a hazard. | moreartifacts:mechanical_glove | moreartifacts:shadow_dust*2 | xp=5
-exploration:ankh | Immune System | The Ankh Charm blocks most debuffs. Combine the smaller charms step by step; EMI shows the tree. | moreartifacts:ankh_charm | choice:exploration:charm | xp=15 shape=gear size=1.5 optional
--~ Relics
-exploration:relicbelt | Belt and Braces | Relics come from structure chests and level up as you use them. The Leather Belt adds relic slots. | relics:leather_belt | minecraft:leather*8 | xp=5 optional
-exploration:mirror | Mirror, Mirror | Use it to return to your respawn point, if that is within its range; leveling it extends the range. It keeps its beauty opinions to itself. | relics:magic_mirror | waystones:warp_scroll*4 | xp=6 optional
+== Places With Walls | minecraft:mossy_stone_bricks | Dungeons, temples and a city that listens | shape=ring scene=temple
+-- Down and in
+exploration:dungeon | Dungeon Crawl | YUNG's dungeons are bigger than the old ones: catacombs, spider caves and skeleton halls, all with spawners. Ask the Explorer's Compass, and bring torches and food. | structure:#betterdungeons:better_dungeons | minecraft:torch*64 | xp=5
+cage | Stop the Cage | A spawner is a small black cage with a fire inside. It makes monsters while you are near. Put torches on it and around it, and it stops. | check | minecraft:torch*16 | icon=minecraft:spawner
+silk | Take the Cage Home | Apotheosis lets a Silk Touch pickaxe pick up a spawner. It costs the pickaxe 100 durability, so do not use your best one. Apotheosis meets YUNG's dungeons. | minecraft:spawner | minecraft:iron_ingot*8 | xp=5
+exploration:temple | Sandy Secrets | YUNG's desert temples are big and full of traps. Inside you get Mining Fatigue until the curse is broken. Milk takes it away for a while. | structure:betterdeserttemples:desert_temple | minecraft:milk_bucket | xp=6
+exploration:pharaoh | Wake the Pharaoh | Kill the Pharaoh deep in the temple to lift the curse. After that you may dig as you like. Nobody likes being woken up. | adv:betterdeserttemples:temple_clear | choice:exploration:explorer | xp=10
+jungle | Jungle Temple | YUNG's jungle temples hide under vines and have traps. Look at the floor before you step, and at the walls before you pull a lever. | structure:betterjungletemples:jungle_temple|minecraft:mossy_cobblestone | minecraft:arrow*32 | xp=4
+eyes | Eyes of Ender | An ender pearl and blaze powder make one. Throw it: it flies toward the nearest stronghold and falls. Pick it up again. Now and then one breaks. | minecraft:ender_eye*6 | minecraft:ender_pearl*4 | xp=3
+stronghold | The Stronghold | Dig down where the eyes sink. YUNG's strongholds are mazes with libraries, cells and a portal room. Put torches on one side only, so you know the way back. | structure:betterstrongholds:stronghold|minecraft:end_portal_frame | minecraft:golden_apple*2 | xp=8 shape=gear size=1.5
+-- The Deep Dark
+dark | The Deep Dark | Deep under big mountains the stone turns black and blue: sculk. Walk slowly here, sneak, and do not step on the sculk sensors. | biome:minecraft:deep_dark|minecraft:sculk | minecraft:white_wool*16 | xp=4 from=zeta:stronghold
+sneak | Quiet Feet | Sneak past a sculk sensor so it does not hear you. Shriekers call the Warden after a few noises. The one mistake: running. Walking on wool makes no sound. | adv:minecraft:adventure/avoid_vibration|minecraft:sculk_sensor | minecraft:white_wool*8 | xp=3 from=zeta:dark
+echo | Echo Shards | They are only in Ancient City chests. They make a recovery compass, and Just Dire Things wants them for its best goo. The Ancient City meets Just Dire Things. | minecraft:echo_shard*4 | minecraft:compass | xp=6 from=zeta:sneak
+recovery | Recovery Compass | Eight echo shards around a compass. It points to the place where you died last. Keep it in your bag: one day it saves a long search. | minecraft:recovery_compass | minecraft:echo_shard*4 | xp=4 from=zeta:echo
+catalyst | Catalyst in a Bang | Drop compressed cobbled deepslate (Sith Companion, press R) and an echo shard, light TNT next to them and stand back: four sculk catalysts. A mob that dies near one turns the floor to sculk. | minecraft:sculk_catalyst*4 | minecraft:tnt*2 | xp=4 from=zeta:stronghold
+nowhere | Map of Nowhere | Paper around an ender pearl, a compass, a map, a recovery compass and warp dust. It shows every place you have not been. Hang it on the wall at home. | kubejs:map_of_nowhere | kubejs:silver_coin | xp=5 shape=hexagon size=1.35 from=zeta:recovery
+-~ In the woods and under the sea
+sponge | Wet Sponge | Elder Guardians, the big grey fish in ocean monuments, drop one. Dry it in a furnace, and it soaks up water again. | minecraft:wet_sponge | minecraft:milk_bucket | xp=4 from=exploration:temple
+tide | Tide Trim | Elder Guardians sometimes drop this smithing template. On a smithing table it draws a wave pattern on armor. | minecraft:tide_armor_trim_smithing_template | minecraft:diamond | xp=6 optional from=zeta:sponge
+exploration:mansion | House Call | Woodland Mansions stand in dark forests and are very far apart. Evokers inside drop totems, and vindicators hit hard. Wipe your feet. | structure:minecraft:mansion | minecraft:golden_apple*4 | xp=8 optional from=exploration:pharaoh
+vex | Vex Trim | A smithing template from mansion chests. Rare enough to show off. | minecraft:vex_armor_trim_smithing_template | minecraft:emerald*8 | xp=5 optional from=exploration:mansion
+allay | A Little Helper | Allays sit in cages in mansions and pillager towers. Free one, give it an item, and it brings you more of the same from the ground. | adv:minecraft:husbandry/allay_deliver_item_to_player|minecraft:amethyst_shard | minecraft:amethyst_shard*4 | xp=3 from=zeta:outpost
+witch | Witch Hut | YUNG's witch huts stand in swamps. Witches throw potions at you. Bring milk: it clears the bad effects. | structure:betterwitchhuts:witch_hut|minecraft:cauldron | minecraft:glass_bottle*8 | xp=3 from=zeta:jungle
+mineshaft | Old Mines | YUNG's mineshafts have rails, carts with chests and cave spiders. Cut the cobwebs with a sword or shears, they slow you down. | structure:bettermineshafts:mineshaft|minecraft:rail | minecraft:rail*16 | xp=2 from=exploration:dungeon
+fortress | Nether Fortress | Dark red brick halls in the Nether. Blazes live there, and their rods make the blaze powder for eyes of ender. | adv:minecraft:nether/find_fortress | minecraft:golden_apple | xp=5 from=zeta:eyes
+-~ Towns
+villages | New Villages | This pack adds many new villages and towns. Each biome builds its own kind. The Explorer's Compass lists them all. | check | minecraft:emerald*4 | icon=minecraft:bell from=exploration:dungeon
+outpost | Watchtower | Pillagers stand on tall wooden towers. Kill the one with the banner and you get Bad Omen: the next village you walk into gets a raid. Drink milk first if you are not ready. | kill:minecraft:pillager*5 | minecraft:arrow*32 | xp=3 from=exploration:dungeon
+bell | Ring the Bell | Ring a village bell and the villagers run inside. Mine it with a pickaxe and take it home. | minecraft:bell | minecraft:emerald*2 | xp=1 from=zeta:villages
+@start:stronghold
+@bosses:city
+@bosses:monument
+
+== Artifacts and Relics | artifacts:bunny_hoppers | Lucky finds you wear, and how to make the one you want | shape=stage scene=museum
+-- Your first artifact
+slots | Room to Wear Things | Open your inventory and click the Curios button. Those slots are for rings, belts, charms and shoes. Artifacts and relics go there, not in your armor slots. | check | minecraft:leather*4 | icon=artifacts:lucky_scarf
+campsite | Camp in a Cave | Deep caves hide small camps: a tent, lanterns and a chest. The chest may hold an artifact, a small thing to wear that has a power. | check | minecraft:torch*32 | icon=minecraft:lantern
+exploration:mimic | That Chest Bit Me | Hit a camp chest once before you open it. A chest that bites back is a Mimic. Kill it, and it drops an artifact. | kill:artifacts:mimic*1 | minecraft:iron_sword | xp=6
+reltable | Read a Relic | Point at a relic in your bag and hold the key that its text shows. A page opens with its powers and its level. A relic learns while you use it, and here you spend what it learned. | check | minecraft:amethyst_shard*4 | xp=2 icon=relics:relic_experience_bottle
+exploration:relicbelt | Belt and Braces | Relics come from chests and grow stronger as you use them. The Leather Belt adds relic slots. No luck in chests? Leather in a tier 3 Blood Altar makes one. | relics:leather_belt | minecraft:leather*8 | xp=5
+xpbottle | Relic Experience | This bottle gives experience to your relics. An experience bottle in a tier 3 Blood Altar makes one. | relics:relic_experience_bottle | minecraft:experience_bottle*8 | xp=4
+altarrelic | Call a Relic | Put an arrow in a tier 3 Blood Altar with 10000 Life Essence: out comes the Arrow Quiver. Press U on the altar to see all twenty relics it can call. The altar is in Omicron. | relics:arrow_quiver | minecraft:arrow*32 | xp=6
+epic | Epic Leftovers | Break epic (purple) gear on the Apotheosis Salvaging Table and keep the epic material. The next quest needs it. It is explained in Eta. | apotheosis:epic_material | apotheosis:rare_material*2 | xp=5
+cloud | Bottled Cloud | Epic material, a feather, a Botania mana diamond and two Ars source gems on the Ars apparatus make a Cloud in a Bottle: one more jump in the air. Press R on it to see what goes where. The apparatus is in Xi. | artifacts:cloud_in_a_bottle | minecraft:feather*8 | xp=10 shape=gear size=1.5
+-~ Lucky finds
+exploration:boots | Hop to It | Bunny Hoppers go on your feet in a Curios slot. You jump higher and take no fall damage. A slime block on the apparatus makes them too. Boing. | artifacts:bunny_hoppers | minecraft:rabbit_foot*2 | xp=5 optional from=exploration:mimic
+exploration:claws | Hands On | Digging Claws let bare hands dig faster and break harder blocks. Find them in chests, or make them from an iron pickaxe on the apparatus. | artifacts:digging_claws | minecraft:torch*32 | xp=5 optional from=exploration:mimic
+beef | Everlasting Beef | Eat it and it is still there. It needs a short rest between bites. | artifacts:everlasting_beef | minecraft:bread*8 | xp=3 optional from=zeta:campsite
+umbrella | Umbrella | Hold it and you fall slowly. It also keeps the rain off, which matters to nobody but you. | artifacts:umbrella | minecraft:feather*4 | xp=2 optional from=zeta:campsite
+goggles | Night Goggles | Night Vision Goggles go on your head in a Curios slot. Caves look like noon. | artifacts:night_vision_goggles | minecraft:torch*16 | xp=3 optional from=zeta:slots
+luckyscarf | Lucky Scarf | Wear it around your neck, and your tools get one more level of Fortune. | artifacts:lucky_scarf | minecraft:emerald*4 | xp=4 optional from=zeta:slots
+whoopee | Whoopee Cushion | Wear it and sneak. That is the whole power. Everyone laughs anyway. | artifacts:whoopee_cushion | minecraft:cake | xp=2 shape=heart optional from=zeta:slots
+-* Make the one you want
+pickone | Choose, Do Not Hope | Chests are luck. The apparatus and the Blood Altar are choice. Press U on epic material for every artifact you can make, and on the altar for every relic. Pick one below. | check | minecraft:experience_bottle*4 | icon=artifacts:crystal_heart xp=2 from=zeta:epic
+attractor | Universal Attractor | A Simple Magnets basic magnet on the apparatus becomes this. Wear it and dropped items fly to you. Simple Magnets meets Artifacts. | artifacts:universal_attractor | minecraft:iron_ingot*8 | xp=6 from=zeta:cloud
+running | Running Shoes | A redstone block on the apparatus makes them. You run faster and step up whole blocks without a jump. | artifacts:running_shoes | minecraft:redstone*16 | xp=6 from=zeta:cloud
+crystal | Crystal Heart | A glistering melon slice on the apparatus makes it. More hearts, all the time. | artifacts:crystal_heart | minecraft:glistering_melon_slice*2 | xp=8 from=zeta:pickone
+magmawalk | Magma Walker | Magma cream in a tier 3 Blood Altar calls these boots. Point at it and hold the key that its text shows to read what it can do. | relics:magma_walker | minecraft:magma_cream*4 | xp=6 from=zeta:altarrelic
+aquawalk | Aqua Walker | A lily pad in a tier 3 Blood Altar calls these boots for walking on water. Point at it and hold the key that its text shows to read what it can do. | relics:aqua_walker | minecraft:lily_pad*4 | xp=6 from=zeta:altarrelic
+-~ Found in chests
+exploration:mirror | Mirror, Mirror | Use it to go back to your respawn point, if that is within its range. Leveling it makes the range bigger. It keeps its opinions to itself. | relics:magic_mirror | waystones:warp_scroll*4 | xp=6 optional from=zeta:reltable
+roller | Roller Skates | A relic from chests, for going fast. Point at it and hold the key that its text shows to read what it can do. | relics:roller_skates | minecraft:cookie*8 | xp=4 optional from=exploration:relicbelt
+robe | Midnight Robe | A relic from chests that hides you in the dark. Point at it and hold the key that its text shows to read what it can do. | relics:midnight_robe | minecraft:black_wool*4 | xp=5 optional from=zeta:reltable
+@blood:tier3
+@ars:apparatus
+@exploration:salvage
+
+== Wear Everything | moreartifacts:ankh_charm | Charms that join up, and powers you can carry | shape=side scene=shrine
+-- Toward the Ankh
+exploration:shadow | Dark Dust | Shadow Dust goes into almost every More Artifacts recipe. Press R on it to see what it takes, and make a few. Try not to sneeze. | moreartifacts:shadow_dust | minecraft:ender_pearl*4 | xp=5
+manadia | Mana Diamond | Drop a diamond into a Botania mana pool with enough mana. It comes out pale blue. Every base part on this page needs one. The pool is in Nu. | botania:mana_diamond*2 | minecraft:diamond*2 | xp=4
+bezoar | Bezoar | Put a mana diamond and a fermented spider eye in the Powah Energizing Orb, with rods around it for power. Out comes a Bezoar, against poison. The orb is in Kappa. | moreartifacts:bezoar | minecraft:fermented_spider_eye*2 | xp=5
+vitamins | Vitamins | The same orb, a mana diamond and a honey bottle. It takes a lot of power, so give it time. | moreartifacts:vitamins | minecraft:honey_bottle*2 | xp=4
+fastclock | Fast Clock | A mana diamond and a clock in the Energizing Orb. Another part for the big charm. | moreartifacts:fast_clock | minecraft:clock | xp=4
+shulker | Shulker Heart | A mana diamond and a shulker shell in the Energizing Orb. Press U on it to see which charm it goes into. | moreartifacts:shulker_heart | minecraft:shulker_shell | xp=6
+purify | Purification Charm | Small charms join on a smithing table, and each step keeps the powers of its parts. This one is Nectar plus a Desert Charm, with an Artifact Upgrade template. Press R on each. | moreartifacts:purification_charm | moreartifacts:shadow_dust*2 | xp=8
+exploration:ankh | Immune System | The Ankh Charm keeps most bad effects off you. Press R on it and follow the tree back down to the parts you already have. | moreartifacts:ankh_charm | choice:exploration:charm | xp=15 shape=gear size=1.5
+-* Pick your shoes
+exploration:treads | Faster Feet | Craft Leather Treads, then Blazing Treads. Press R on each to see the parts. The other shoes beside it are choices: read each tooltip. | moreartifacts:leather_treads ; moreartifacts:blazing_treads | minecraft:blaze_rod*4 | xp=6 from=exploration:shadow
+dune | Dune Treads | Shoes made for sand. You can't craft them: they lie in the chests of desert temples. Read the tooltip. | moreartifacts:dune_treads | minecraft:sand*16 | xp=5 from=exploration:treads
+enderian | Enderian Treads | Treads with ender pearls and dragon's breath in them. Read the tooltip before you choose. | moreartifacts:enderian_treads | minecraft:ender_pearl*4 | xp=6 from=zeta:shulker
+sculkt | Sculk Treads | Quiet shoes, with a part from the Deep Dark. Press R to see the recipe. | moreartifacts:sculk_treads | minecraft:sculk*8 | xp=6 from=zeta:fastclock
+jumpers | High Jumpers | For jumping higher. They go well with a Cloud in a Bottle. | moreartifacts:high_jumpers | minecraft:slime_ball*8 | xp=5 from=zeta:fastclock
+-* Pick your fist
+exploration:glove | Iron Fist | The Mechanical Glove adds damage to your hits, and it is the base for stronger gloves and claws. High fives are now a hazard. | moreartifacts:mechanical_glove | moreartifacts:shadow_dust*2 | xp=5 from=exploration:shadow
+mclaw | Mechanical Claw | A next step after the glove. Press R to see what it needs. | moreartifacts:mechanical_claw | minecraft:iron_ingot*8 | xp=6 from=exploration:glove
+echog | Echo Glove | A glove with a little of the Ancient City in it. Press R for the parts. | moreartifacts:echo_glove | minecraft:echo_shard*2 | xp=8 from=zeta:purify
+dragonclaw | Ender Dragon Claw | A mana diamond and dragon's breath in the Energizing Orb. Dragon's breath is the purple cloud the dragon leaves: catch it with an empty bottle. | moreartifacts:ender_dragon_claw | minecraft:glass_bottle*4 | xp=12 from=zeta:shulker
 -- Borrowed powers
-exploration:totem | Borrowed Powers | Ability Totems hide in dungeon, village and temple chests. Right-click one and move its ability to yourself. | everlastingabilities:ability_totem | minecraft:experience_bottle*16 | xp=5 shape=diamond size=1.5
-exploration:reroll | Three Into One | Craft 3 totems together for a new random one. Active abilities make you hungry faster. | check | minecraft:golden_carrot*16 | xp=3
-exploration:bottle | Powers to Go | An Ability Bottle also takes abilities back out of you, so you can store them or give them away. No receipt needed. | everlastingabilities:ability_bottle | minecraft:experience_bottle*16 | xp=5
+exploration:totem | Borrowed Powers | Ability Totems hide in dungeon, village and temple chests. Right-click one and move its ability into yourself. Each one adds a small power. | everlastingabilities:ability_totem | minecraft:experience_bottle*16 | xp=5 from=exploration:ankh
+exploration:reroll | Three Into One | Three totems in a crafting grid make one new random totem. Active abilities make you hungry faster, so carry food. | check | minecraft:golden_carrot*16 | xp=3 icon=everlastingabilities:ability_totem from=exploration:totem
+exploration:bottle | Powers to Go | An Ability Bottle takes abilities back out of you, so you can keep them or give them to a friend. No receipt needed. | everlastingabilities:ability_bottle | minecraft:experience_bottle*16 | xp=5 from=exploration:reroll
+-~ More to wear
+ruby | Ruby Ring | Imperium essence from Mystical Agriculture and a mana diamond in the Energizing Orb. Three mods in one ring. Imperium is in Pi. | moreartifacts:ruby_ring | mysticalagriculture:imperium_essence*4 | xp=6 from=zeta:manadia
+scarf | Enderian Scarf | An ender pearl and a mana diamond in the Energizing Orb. Read the tooltip for its power. | moreartifacts:enderian_scarf | minecraft:ender_pearl*4 | xp=5 from=zeta:bezoar
+mquiver | Magic Quiver | An arrow and a mana diamond in the Energizing Orb. For people who shoot a lot. | moreartifacts:magic_quiver | minecraft:arrow*32 | xp=5 from=zeta:bezoar
+balloon | Balloon | A balloon to wear. Press R for the parts and read the tooltip. | moreartifacts:balloon | minecraft:string*8 | xp=3 from=zeta:vitamins
+plushie | Melody Plushie | A soft toy. It does not need a reason. You can't craft it: a tamed cat may bring you one in the morning, when you sleep near it. | moreartifacts:melody_plushie | minecraft:white_wool*4 | xp=2 shape=heart from=zeta:vitamins
+@utility:orb
+@botania:pool
+@start:totem
+
+== Wild Animals | naturalist:butterfly | Pets that follow, hats with ears, and the deep sea | shape=ring scene=pond
+-- A pet that comes along
+lead | On a Lead | Four string and a slime ball make two leads. Click an animal with one, and it follows you. Click a fence, and it is tied there. | minecraft:lead*2 | minecraft:string*4 | xp=1
+nametag | A Good Name | Rename a name tag on an anvil, then click your pet with it. A named animal never disappears, and you know who is who. | minecraft:name_tag | minecraft:experience_bottle*4 | xp=2
+cat | A Cat | Hold raw cod or salmon near a stray cat and stand still. It comes closer; feed it until hearts show. Creepers stay away from cats. | check | minecraft:cod*8 | xp=2 icon=minecraft:cod
+parrot | A Parrot | Seeds tame a parrot in the jungle, and it rides on your shoulder. Never give it a cookie: cookies are poison to parrots. | check | minecraft:wheat_seeds*16 | xp=2 icon=minecraft:wheat_seeds
+sit | Sit and Stay | Right-click a tame dog or cat and it sits and waits. A sitting pet does not follow you into a fight, or into lava. | check | minecraft:bone*8 | icon=minecraft:bone
+heal | Feed It Meat | A hurt dog heals when you feed it meat. Its tail hangs low when it is hurt, so look at the tail. | check | minecraft:cooked_beef*8 | icon=minecraft:cooked_beef
+travel | Walk Them Home | Use a waystone with your tame pet close to you. It comes along by itself, even into the Nether. A pet that sits stays behind, and other animals need a lead. | check | minecraft:lead*2 | xp=5 shape=gear size=1.5 icon=waystones:waystone
+-~ Naturalist out there
+lookout | Leave the Bear Be | Naturalist adds bears, deer, lions, snakes and more. Most leave you alone until you hit them. A bear with cubs is less patient. | check | minecraft:sweet_berries*8 | icon=naturalist:bear_spawn_egg from=zeta:lead
+venison | Venison | Deer run as soon as they see you. Come from behind, or bring a bow. | naturalist:venison*2 | minecraft:arrow*16 | xp=2 from=zeta:lookout
+catfish | River Fish | Bass swim in rivers and swamps, catfish only in swamps. Click a catfish with a water bucket to take it home. | naturalist:catfish_bucket | minecraft:water_bucket | xp=2 from=zeta:lead
+gator | Alligator Egg | Alligators guard their nests, and they bite hard. Take one egg, and run. | naturalist:alligator_egg | minecraft:cooked_beef*8 | xp=4 optional from=zeta:parrot
+rarefur | Fur in a Bang | Drop a chest, a Naturalist fur and an EvilCraft dark gem together, light TNT next to them and stand back: two rare Apotheosis materials. Three mods in one bang. | apotheosis:rare_material*2 | naturalist:fur*2 | xp=5 from=zeta:sit
+horseflute | Horse Flute | A relic for your horse. Find it in chests, or put a saddle in a tier 3 Blood Altar. Blood Magic meets Relics. Point at it and hold the key that its text shows to read what it can do. | relics:horse_flute | minecraft:golden_carrot*8 | xp=6 from=zeta:travel
+-* Hats with ears
+cotton | Cotton | Animal hats are sewn from cotton and fabric. This pack also makes cotton from leather, sugar and pink dye. Press R on it. | animalhats:algodaon | minecraft:pink_dye*4 | xp=2 from=zeta:nametag
+fabric | Fabric | Fabric is the cloth for every hat, and there is one for every color. Press R on it to see how it is made. | animalhats:panobranco | minecraft:white_dye*4 | xp=2 from=zeta:cotton
+cowhat | Cow Hat | A cow on your head. It goes in the helmet slot. Moo, quietly. | animalhats:chapeudevaca_helmet | minecraft:milk_bucket | xp=2 shape=heart from=zeta:fabric
+foxhat | Fox Hat | Orange ears, and a look of mild suspicion. It goes in the helmet slot. | animalhats:chapeuderaposa_1_helmet | minecraft:sweet_berries*8 | xp=2 shape=heart from=zeta:nametag
+beehat | Happy Bee Hat | A smiling bee for your head. The angry one is also an option. | animalhats:chapeu_abelha_happy_helmet | minecraft:honey_bottle*2 | xp=2 shape=heart from=zeta:nametag
+cosmetic | Hat Over Helmet | Cosmetic Armor adds armor slots that only show. Open them with the small button in your inventory, put the hat there, and keep your real helmet on. Cosmetic Armor meets Animal Hats. | check | minecraft:leather*4 | icon=animalhats:chapeudevaca_helmet from=zeta:cowhat
+-~ The deep sea
+nautilus | Nautilus Shells | Drowned sometimes hold one, fishing brings some up, and wandering traders sell them. | minecraft:nautilus_shell*4 | minecraft:cod*8 | xp=3 from=zeta:cat
+heartcraft | Heart, Crafted | This pack lets you craft a Heart of the Sea from four nautilus shells and four prismarine crystals. Guardians drop the crystals. No treasure map needed. | minecraft:prismarine_crystals*4 | minecraft:prismarine_shard*8 | xp=3 from=zeta:nautilus
+heartsoak | Heart, Soaked | Or throw compressed kelp (Sith Companion) and a nautilus shell into water. The sea keeps the kelp and gives back a Heart of the Sea. | sithcompanion:kelp_1 | minecraft:kelp*16 | xp=3 from=zeta:cat
+conduit | Conduit | A heart and eight nautilus shells. Put it in water inside rings of prismarine blocks, at least sixteen. Near it you breathe and see under water. | minecraft:conduit | minecraft:prismarine*16 | xp=8 shape=gear size=1.5 one from=zeta:heartcraft after=zeta:heartsoak
+dolphin | Swim With Dolphins | Swim next to a dolphin and it pulls you along. Feed it raw cod and it leads you to a shipwreck or a ruin. | check | minecraft:cod*8 | xp=2 icon=minecraft:cod from=zeta:cat
+turtlehelm | Turtle Shell | A baby turtle drops a scute when it grows up. Five scutes make a helmet that gives you more time under water. | minecraft:turtle_helmet | minecraft:seagrass*16 | xp=4 from=zeta:heal
+sniffer | Sniffer Egg | Brush the suspicious sand in warm ocean ruins. Now and then you find the egg of an animal from long ago. | adv:minecraft:husbandry/obtain_sniffer_egg|minecraft:sniffer_egg | minecraft:torchflower_seeds*2 | xp=5 optional from=zeta:parrot
+@beta:dog
+@gamma:fur
+@gamma:turtle

@@ -10,28 +10,46 @@
 	id: "1F35DAB2A51DCB03"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/lambda_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "3DF0B2B684EFB925"
+			linked_quest: "76A2592C07AD11D1"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "22A9047902CDE029"
+			linked_quest: "76D493C88ED33912"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "5F0C062BD3E1EB52"
 			title: "Welcome to Greg"
-			x: 4.125d
-			y: 4.3d
+			x: 2.5d
+			y: 9.9d
 			description: [
-				"Follow the middle line from left to right, and use EMI to see every recipe and multiblock shape. Nothing else in the pack needs GregTech, but it pays well. Clear your weekend, then clear the next one."
+				"GregTech is a long road of machines, each tier faster than the one before. In EMI, R on an item shows how to make it and U shows what it is for. Every big machine shows its full shape there too."
 			]
-			shape: "diamond"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "gtceu:lv_machine_hull"
+			}
 			rewards: [
 				{
 					id: "7B600CE502CC21CD"
@@ -67,10 +85,10 @@
 		{
 			id: "6DA783C5F2B50999"
 			title: "Tools First"
-			x: 4.125d
-			y: 6.55d
+			x: 5.5d
+			y: 9.9d
 			description: [
-				"Craft these tools: many recipes use them in the grid and wear them down. Break machines with a wrench and cables with wire cutters, or you get nothing back."
+				"Make all seven. Many grid recipes use one of them and wear it down a little, so keep them in your bag. The soft mallet pauses a machine when you hit it, and starts it again on the next hit."
 			]
 			dependencies: [
 				"5F0C062BD3E1EB52"
@@ -161,11 +179,14 @@
 		}
 		{
 			id: "0F62ED47F964EC21"
-			title: "Bronze Medal"
-			x: 10.5d
-			y: 4.3d
+			title: "Bronze"
+			x: 8.5d
+			y: 9.9d
 			description: [
-				"Mix 3 copper dust with 1 tin dust, then smelt the bronze dust. Make plates with the hammer, because the whole steam age is bronze."
+				"Grind copper and tin ingots into dust with the mortar. Three copper dust and one tin dust make four bronze dust in the grid. Smelt it. The whole steam age is made of bronze."
+			]
+			dependencies: [
+				"6DA783C5F2B50999"
 			]
 			rewards: [
 				{
@@ -207,16 +228,16 @@
 		{
 			id: "52DE9C24D18440A0"
 			title: "Full Steam Ahead"
-			x: 14.325d
-			y: 4.3d
+			x: 10.252d
+			y: 7.6d
 			description: [
-				"Feed the boiler fuel and water, and never let it run dry. Water that enters a hot, empty boiler makes it explode."
+				"The small bronze boiler burns coal or charcoal and boils water into steam. Fill it with water first, then add fuel. Never let a hot boiler run dry: water that reaches a hot, empty boiler makes it explode."
 			]
 			dependencies: [
 				"0F62ED47F964EC21"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "5FDEEA41B03B0E07"
@@ -270,10 +291,10 @@
 		{
 			id: "62A66C4AA54CF873"
 			title: "Pipe Dreams"
-			x: 18.15d
-			y: 4.3d
+			x: 11.5d
+			y: 9.9d
 			description: [
-				"Pipes carry steam from the boiler to the machines. Each steam machine also needs an empty block at its exhaust vent, or it stops."
+				"Bronze fluid pipes carry steam from the boiler to the machines. The wrench joins or cuts a pipe side. Each steam machine also needs an empty block in front of its steam vent, or it stops."
 			]
 			dependencies: [
 				"52DE9C24D18440A0"
@@ -317,10 +338,10 @@
 		{
 			id: "06C35B6B1D0B1598"
 			title: "Crush Hour"
-			x: 18.15d
-			y: 6.55d
+			x: 14.5d
+			y: 9.9d
 			description: [
-				"The steam macerator grinds ores into more dust than a furnace gives ingots. Macerate every ore from now on."
+				"Place it on the steam pipe. Raw ore goes in, crushed ore comes out. Crush every ore from now on: the steps after crushing give more metal. Press U on a crushed ore to see them."
 			]
 			dependencies: [
 				"62A66C4AA54CF873"
@@ -364,10 +385,10 @@
 		{
 			id: "0F03FE176121CB5D"
 			title: "Alloy There"
-			x: 14.325d
-			y: 6.55d
+			x: 17.5d
+			y: 9.9d
 			description: [
-				"The steam alloy smelter makes alloys such as bronze and red alloy from less metal than hand mixing. You also need it for rubber."
+				"The steam alloy smelter melts two things into one: copper and tin into bronze, copper and redstone into red alloy. Rubber comes out of it too, later on this page."
 			]
 			dependencies: [
 				"06C35B6B1D0B1598"
@@ -409,16 +430,167 @@
 			]
 		}
 		{
-			id: "2FA06C9BEBDB904E"
-			title: "Steam Workshop"
-			x: 10.5d
-			y: 6.55d
+			id: "74C1207B2B57E7EC"
+			title: "Coke Oven"
+			x: 20.5d
+			y: 9.9d
 			description: [
-				"The compressor presses blocks and fireclay bricks, and the extractor gets raw rubber from rubber leaves, saplings or slime balls. Both prepare you for LV."
+				"Build a hollow cube, 3 by 3 by 3, of coke oven bricks. This controller takes the place of the brick in the middle of one side. It turns coal into coke and logs into charcoal, with no fuel."
+				""
+				"{\"text\": \"Helper page: Coke Oven\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper greg/coke-oven.md\"}}"
 			]
 			dependencies: [
 				"0F03FE176121CB5D"
 			]
+			rewards: [
+				{
+					id: "484543F635B3A125"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "58E9D2299B32B9CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:coke_oven_bricks"
+					}
+					count: 8
+				}
+				{
+					id: "1238700563597CF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4AD3BBE192F4A083"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:coke_oven"
+					}
+				}
+			]
+		}
+		{
+			id: "6B27283A2984E1AB"
+			title: "Primitive Blast Furnace"
+			x: 15.452d
+			y: 7.6d
+			description: [
+				"Build it from firebricks: 3 wide, 3 deep, 4 high, with a hollow middle that is open at the top. Press R on it to see the shape in EMI. Then load iron with coal, charcoal or coke."
+				""
+				"{\"text\": \"Helper page: Primitive Blast Furnace\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper greg/primitive-furnace.md\"}}"
+			]
+			dependencies: [
+				"74C1207B2B57E7EC"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "1AD32648AE9214BA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2CE15BF8A928A119"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:firebricks"
+					}
+					count: 8
+				}
+				{
+					id: "65D6BD743000CEBC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0342D590219A90C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:primitive_blast_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "21342C1801BB98A6"
+			title: "Steel Yourself"
+			x: 20.652d
+			y: 7.6d
+			description: [
+				"Keep the blast furnace busy: boilers, casings and the first circuits all want steel. Feed it coke from the coke oven and keep your coal for the boiler."
+			]
+			dependencies: [
+				"6B27283A2984E1AB"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "15C88B8F81DD1F55"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "20684D458DF2F6EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:coke_gem"
+					}
+					count: 16
+				}
+				{
+					id: "5145D2F70F6128D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "20327A24E368C753"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_ingot"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "2FA06C9BEBDB904E"
+			title: "Steam Workshop"
+			x: 15.014d
+			y: 14.1d
+			description: [
+				"The steam compressor presses things into blocks and plates. The steam extractor pulls raw rubber out of rubber saplings, leaves and slime balls. Both sit on the steam pipe like the others."
+			]
+			dependencies: [
+				"0F03FE176121CB5D"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -465,21 +637,24 @@
 			]
 		}
 		{
-			id: "7158F116659A3E79"
-			title: "Wrought and Ready"
-			x: 1.575d
-			y: 9.8d
+			id: "51AF7AE1A6E348DE"
+			title: "Steam Furnace"
+			x: 13.775d
+			y: 12.0d
 			description: [
-				"Cut iron ingots into nuggets, smelt the nuggets in a furnace, and craft 9 wrought iron nuggets into an ingot. The LV machine hull needs wrought iron plates. Yes, you take iron apart to get iron."
+				"A furnace that runs on steam instead of coal. It cooks like a normal furnace. Put it next to the macerator and smelt the crushed ore in it."
+			]
+			dependencies: [
+				"06C35B6B1D0B1598"
 			]
 			rewards: [
 				{
-					id: "25D766F2CAC69111"
+					id: "2EBC61DC34906E03"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "496F20BC466DDD17"
+					id: "22C610F0012AB036"
 					type: "item"
 					item: {
 						Count: 1b
@@ -488,7 +663,7 @@
 					count: 16
 				}
 				{
-					id: "07643F9E324847C0"
+					id: "522397F2CA60B879"
 					type: "item"
 					item: {
 						Count: 1b
@@ -499,44 +674,43 @@
 			]
 			tasks: [
 				{
-					id: "46D223A64F3E979C"
+					id: "2A85C0747B68EDB2"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:wrought_iron_ingot"
+						id: "gtceu:lp_steam_furnace"
 					}
-					count: 8L
 				}
 			]
 		}
 		{
-			id: "74C1207B2B57E7EC"
-			title: "Coke Oven"
-			x: 4.125d
-			y: 9.8d
+			id: "368E9C367ADD4F3D"
+			title: "Forge Hammer"
+			x: 6.95d
+			y: 12.0d
 			description: [
-				"Build a hollow 3x3x3 of coke oven bricks (clay and sand) with this controller in one side. It turns coal into coke and logs into charcoal without fuel, and fills with creosote."
+				"The steam forge hammer flattens ingots into plates, so your hand hammer can rest. Press R on a plate to see what it costs here."
 			]
 			dependencies: [
-				"7158F116659A3E79"
+				"0F62ED47F964EC21"
 			]
 			rewards: [
 				{
-					id: "484543F635B3A125"
+					id: "0DE6CA7ADA34D919"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "58E9D2299B32B9CB"
+					id: "5F415B5931B182CD"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:coke_oven_bricks"
+						id: "gtceu:bronze_ingot"
 					}
-					count: 8
+					count: 4
 				}
 				{
-					id: "1238700563597CF4"
+					id: "3D386F4D0D7AB20D"
 					type: "item"
 					item: {
 						Count: 1b
@@ -547,119 +721,22 @@
 			]
 			tasks: [
 				{
-					id: "4AD3BBE192F4A083"
+					id: "029412980263FA45"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:coke_oven"
+						id: "gtceu:lp_steam_forge_hammer"
 					}
-				}
-			]
-		}
-		{
-			id: "6B27283A2984E1AB"
-			title: "Primitive Blast Furnace"
-			x: 6.675d
-			y: 9.8d
-			description: [
-				"Build it 3x3x4 from firebricks with a hollow center that is open at the top, then load iron or wrought iron with coal, charcoal or coke. This is your first steel, so frame it."
-			]
-			dependencies: [
-				"74C1207B2B57E7EC"
-			]
-			shape: "hexagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "1AD32648AE9214BA"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "2CE15BF8A928A119"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:firebricks"
-					}
-					count: 8
-				}
-				{
-					id: "65D6BD743000CEBC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "0342D590219A90C6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:primitive_blast_furnace"
-					}
-				}
-			]
-		}
-		{
-			id: "21342C1801BB98A6"
-			title: "Steel Yourself"
-			x: 9.225d
-			y: 9.8d
-			description: [
-				"Keep the blast furnace busy: boilers, machine casings and your first circuits all need steel. Coke is the best fuel for it."
-			]
-			dependencies: [
-				"6B27283A2984E1AB"
-			]
-			rewards: [
-				{
-					id: "15C88B8F81DD1F55"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "20684D458DF2F6EA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:coke_gem"
-					}
-					count: 16
-				}
-				{
-					id: "5145D2F70F6128D3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "20327A24E368C753"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:steel_ingot"
-					}
-					count: 16L
 				}
 			]
 		}
 		{
 			id: "65407C415CB0250D"
 			title: "Under Pressure"
-			x: 11.775d
-			y: 9.8d
+			x: 20.6d
+			y: 12.0d
 			description: [
-				"The steel boiler makes much more steam. Run it to power your first electric generator."
+				"The steel boiler makes much more steam than the bronze one, so more machines run at once. The same rule holds: water first, then fire."
 			]
 			dependencies: [
 				"21342C1801BB98A6"
@@ -701,12 +778,424 @@
 			]
 		}
 		{
+			id: "508F463FC75B4F7C"
+			title: "Water From the Sky"
+			x: 9.225d
+			y: 12.0d
+			description: [
+				"The primitive pump fills with water by itself, a little faster in wet places. Press R to see its shape. Pipe its water into the boiler so the boiler never runs dry."
+			]
+			dependencies: [
+				"52DE9C24D18440A0"
+			]
+			rewards: [
+				{
+					id: "74B8302A85D5991D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "52D598452F5942BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:bronze_small_fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "1FC6266A4AFAA004"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1A01DB109A46354E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:primitive_pump"
+					}
+				}
+				{
+					id: "1D7DB811D71F30A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:pump_deck"
+					}
+				}
+			]
+		}
+		{
+			id: "20DFAC189C6AA5F9"
+			title: "Pipez for Steam"
+			x: 11.5d
+			y: 12.0d
+			description: [
+				"Pipez meets GregTech: a Pipez fluid pipe carries steam and water too, and it costs no bronze. Read the pipe's tooltip to see how to make one end pull from the boiler."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"508F463FC75B4F7C"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3447866F0441572E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3889F6E4E84094EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:wrench"
+					}
+				}
+				{
+					id: "7586FAF60A5EEC62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3E65B5FD655496B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:fluid_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3BD49E681379ADFF"
+			title: "Ore by Pipe"
+			x: 12.671d
+			y: 14.1d
+			description: [
+				"Pipez meets GregTech again: a Pipez item pipe pulls crushed ore out of the macerator and pushes it into the steam furnace. No more walking between them."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"508F463FC75B4F7C"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "569A3936E32EC80B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1F93ED48EBEDD10C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "61EE312077ABE864"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "786FD16620BF9EFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7158F116659A3E79"
+			title: "Wrought Iron"
+			x: 4.675d
+			y: 12.0d
+			description: [
+				"Cut an iron ingot into nuggets in the grid, smelt the nuggets, and nine wrought iron nuggets make an ingot. Press U on it to see the machines that want it. Yes, you take iron apart to get iron."
+			]
+			dependencies: [
+				"6DA783C5F2B50999"
+			]
+			rewards: [
+				{
+					id: "25D766F2CAC69111"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "496F20BC466DDD17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "07643F9E324847C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "46D223A64F3E979C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:wrought_iron_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "2BBBA2C80E8E04B0"
+			title: "Coke Oven Hatch"
+			x: 19.7d
+			y: 14.1d
+			description: [
+				"Put a coke oven hatch in a wall of the oven instead of a brick. Pipes and hoppers can then take the coke and the liquid out without you."
+				""
+				"{\"text\": \"Helper page: Coke Oven\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper greg/coke-oven.md\"}}"
+			]
+			dependencies: [
+				"74C1207B2B57E7EC"
+			]
+			rewards: [
+				{
+					id: "3D9A315DD44E72CF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1EB64ACF5AA8C3B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:coke_oven_bricks"
+					}
+					count: 4
+				}
+				{
+					id: "536505871AE14DF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "61FD9A79CBA15BE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:coke_oven_hatch"
+					}
+				}
+			]
+		}
+		{
+			id: "65DBC57538A9D003"
+			title: "Creosote"
+			x: 17.357d
+			y: 14.1d
+			description: [
+				"The brown liquid the coke oven makes is creosote. Take it out, or the oven fills up and stops. It burns in the steam liquid boiler."
+			]
+			dependencies: [
+				"74C1207B2B57E7EC"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "gtceu:lp_steam_liquid_boiler"
+			}
+			rewards: [
+				{
+					id: "7CD873B29183B07D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4E4F59138F9141ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "5DC0CCD4769AD6BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2CAF95ADC51F0A69"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7349D4019FB4C9EC"
+			title: "Invar From Power"
+			x: 16.05d
+			y: 12.0d
+			description: [
+				"Powah meets the pack's own metals: two iron ingots and one nickel ingot of the companion set become three invar in a powered Energizing Orb. Press R on the invar for the exact ingots."
+			]
+			dependencies: [
+				"0F03FE176121CB5D"
+			]
+			rewards: [
+				{
+					id: "60DF8BA48D33BA1D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0C43F0C737D15870"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:nickel_ingot_1"
+					}
+					count: 2
+				}
+				{
+					id: "158C18F15C649D23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "023EDB3547E261BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:invar_ingot_1"
+					}
+				}
+			]
+		}
+		{
+			id: "7790288ED578B0BB"
+			title: "First Joint Part"
+			x: 18.325d
+			y: 12.0d
+			description: [
+				"GregTech, Botania and Ars Nouveau meet in the grid: manasteel, a Rune of Mana, a Source Gem, two LV circuits and a steel plate make four Acolyte Circuits. Later machines want them. Manasteel: see Nu. Source Gems: see Xi."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"21342C1801BB98A6"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "46C1E2F187EC8F38"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2B8419024EC256BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "442AF1C2C1D142A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "65604E110C99E8E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "262D6A6D20D180F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:acolyte_circuit"
+					}
+				}
+			]
+		}
+		{
 			id: "692C8CB0587739FF"
 			title: "Sticky Business"
-			x: 14.325d
-			y: 9.8d
+			x: 2.4d
+			y: 12.0d
 			description: [
-				"Find a rubber tree and keep a sapling to farm. Sticky resin (also from smelted slime balls) makes your first circuit boards and resistors."
+				"Find a rubber tree and keep a sapling to plant at home. Sticky resin is the glue of your first circuit boards. Press R on sticky resin to see where it comes from."
+			]
+			dependencies: [
+				"5F0C062BD3E1EB52"
 			]
 			rewards: [
 				{
@@ -755,10 +1244,10 @@
 		{
 			id: "1E1CD6BE99612152"
 			title: "Rubber Meets Road"
-			x: 16.875d
-			y: 9.8d
+			x: 3.3d
+			y: 14.1d
 			description: [
-				"Put 3 raw rubber dust and 1 sulfur dust in the alloy smelter. Rubber insulates every cable you make in the low tiers."
+				"Raw rubber dust and sulfur dust melt into rubber in the alloy smelter. Press R on a rubber ingot for the amounts. Rubber wraps every cable of the low tiers."
 			]
 			dependencies: [
 				"692C8CB0587739FF"
@@ -803,10 +1292,12 @@
 		{
 			id: "0C0A7E1E0FF863E2"
 			title: "Wrap It Up"
-			x: 19.425d
-			y: 9.8d
+			x: 5.643d
+			y: 14.1d
 			description: [
-				"Wrap tin wire (power) and red alloy wire (circuits) in rubber plates. Insulated cables lose less power than bare wires and do not shock you."
+				"Wrap tin wire and red alloy wire in rubber to make cables. Tin cable carries power; red alloy cable goes into circuits. Bare wire loses more power and hurts when you touch it."
+				""
+				"{\"text\": \"Helper page: Power and Voltage\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper greg/power.md\"}}"
 			]
 			dependencies: [
 				"1E1CD6BE99612152"

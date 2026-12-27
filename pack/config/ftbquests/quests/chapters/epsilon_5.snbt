@@ -1,0 +1,1285 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "epsilon_5"
+	group: "6F128787035F7F80"
+	icon: {
+		Count: 1b
+		id: "minecraft:totem_of_undying"
+	}
+	id: "4698818DC5DF3960"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/epsilon_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "1C444E4D01DB8CF2"
+			linked_quest: "1B8D5F0E5CB9C17F"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "4FE74F4D8965E71D"
+			linked_quest: "5AFACFFF33862B00"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "4AE2C3C236477D90"
+			title: "The Dark Tower"
+			x: 8.8d
+			y: 4.0d
+			description: [
+				"A pillager outpost is a tower of dark wood, full of grey men with crossbows. Find one, look at it from far away, and leave again for now."
+			]
+			rewards: [
+				{
+					id: "7F834AEA469CA7E0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1CD9995DBBE37909"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "347DF469549AAA73"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "27225085FD570AA2"
+					type: "structure"
+					structure: "minecraft:pillager_outpost"
+				}
+			]
+		}
+		{
+			id: "4A1C927ACBFF57DF"
+			title: "The Banner Carrier"
+			x: 8.2d
+			y: 5.98d
+			description: [
+				"A pillager with a banner on its head is a captain. Kill one, and you get Bad Omen. Then, in a village, a raid starts. Doing this before you are ready is the mistake everybody makes."
+			]
+			dependencies: [
+				"4AE2C3C236477D90"
+			]
+			rewards: [
+				{
+					id: "5CC3CFB1215E87CC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2FD32370B5B3E2B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "35EDAA07BF1668F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0C02597B381724C9"
+					type: "advancement"
+					advancement: "minecraft:adventure/voluntary_exile"
+				}
+			]
+		}
+		{
+			id: "1A710CEB98E665AF"
+			title: "Iron Golem"
+			x: 8.8d
+			y: 7.96d
+			description: [
+				"Four iron blocks in a T, a carved pumpkin on top. It fights for the village and hits very hard."
+			]
+			dependencies: [
+				"4A1C927ACBFF57DF"
+			]
+			icon: {
+				Count: 1b
+				id: "minecraft:carved_pumpkin"
+			}
+			rewards: [
+				{
+					id: "72BE8CF482253748"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3C3885FE188D5158"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+				}
+				{
+					id: "5AA32B698A16E1F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "73BB314FF7B1A19A"
+					type: "advancement"
+					advancement: "minecraft:adventure/summon_iron_golem"
+				}
+			]
+		}
+		{
+			id: "7891297C1E02D216"
+			title: "Ready the Village"
+			x: 8.8d
+			y: 11.92d
+			description: [
+				"Light up the village so nothing spawns inside. When the raid starts, ring the bell: villagers run indoors, and raiders near it glow through walls."
+			]
+			dependencies: [
+				"1A710CEB98E665AF"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:bell"
+			}
+			rewards: [
+				{
+					id: "7610BCD4AF132143"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5251BDA4E41EE0D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "49C5D43195A371D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "655662CE4F9EADCF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "65B1BEBBCDC98712"
+			title: "Pillagers"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"They shoot crossbows from far away. Shield up, walk in, hit."
+			]
+			dependencies: [
+				"7891297C1E02D216"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "0AFFE4E0354FB140"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "57F0E73026991C33"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "015E7A542C3C903F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5A53893E0A0CBBAF"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:pillager"}
+					}
+				}
+			]
+		}
+		{
+			id: "611DF974503789F5"
+			title: "Vindicators"
+			x: 3.8d
+			y: 13.9d
+			description: [
+				"Grey men with axes. They hit very hard: keep the shield up and hit back between their swings."
+			]
+			dependencies: [
+				"65B1BEBBCDC98712"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "5E21DAE8AA17B4A0"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "00D761694C81609E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "40CCDD136D8E6430"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "073A619196D1BCB5"
+					type: "kill"
+					entity: "minecraft:vindicator"
+					value: 2L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:vindicator"}
+					}
+				}
+			]
+		}
+		{
+			id: "2385AF0B3D549736"
+			title: "Ravager"
+			x: 4.4d
+			y: 11.92d
+			description: [
+				"A huge grey beast in the later waves. Stand on a wall it can't climb and use a rifle or a shotgun. It will not wait politely."
+			]
+			dependencies: [
+				"611DF974503789F5"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "15A7D499A75C2CAA"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "347493A48703ADC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 32
+				}
+				{
+					id: "2A5D68A6853AC8A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3133E8033F8C1FA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05D1EDB417162C7F"
+					type: "kill"
+					entity: "minecraft:ravager"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:ravager"}
+					}
+				}
+			]
+		}
+		{
+			id: "4F10338852084922"
+			title: "Evoker"
+			x: 4.4d
+			y: 7.96d
+			description: [
+				"It calls small flying vexes and teeth out of the ground. Go for it first, before the vexes pile up. It drops a Totem of Undying."
+			]
+			dependencies: [
+				"2385AF0B3D549736"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "34FA72C017D2EF89"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "33F23124AA274AC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "2075DC65EDA5273D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5F215D03D871DB6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17379C936B5C3066"
+					type: "kill"
+					entity: "minecraft:evoker"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:evoker"}
+					}
+				}
+			]
+		}
+		{
+			id: "0D0A22E4DF2F6679"
+			title: "Totem of Undying"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"Hold it in your second hand. If you would die, it breaks instead, and you live. Then get away fast."
+			]
+			dependencies: [
+				"4F10338852084922"
+			]
+			rewards: [
+				{
+					id: "1AA5D6FEEFE4B206"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "77DEA9EFFCB2FC1B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "0D3668F516A23B1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "19B9B647456AEE8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "53E36B00B3F273C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+				}
+			]
+		}
+		{
+			id: "33718B8B57CEBB61"
+			title: "Hero of the Village"
+			x: 4.4d
+			y: 4.0d
+			description: [
+				"Win the raid: the bar at the top of the screen runs empty. The villagers throw gifts at you, and their prices drop for a while."
+			]
+			dependencies: [
+				"0D0A22E4DF2F6679"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:white_banner"
+			}
+			rewards: [
+				{
+					id: "12D8F766562E8422"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "4E31F68D1C22FD9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 16
+				}
+				{
+					id: "6F8CB779F30A3954"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "41DEC39FA5FD715A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7BF4A8997424D641"
+					type: "advancement"
+					advancement: "minecraft:adventure/hero_of_the_village"
+				}
+			]
+		}
+		{
+			id: "55DA1D6537160AD1"
+			title: "Witches in a Raid"
+			x: 10.4d
+			y: 13.9d
+			description: [
+				"Witches come with the raid. They throw bad potions and drink good ones. Use the bow, and keep milk for the poison."
+			]
+			dependencies: [
+				"65B1BEBBCDC98712"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "4D3C5DC7D00FAB41"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1BB96D5B4914643C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "6E183FB674A45364"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "40CF2D10C4B002D0"
+					type: "kill"
+					entity: "minecraft:witch"
+					value: 2L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:witch"}
+					}
+				}
+			]
+		}
+		{
+			id: "28D466FE37E5137F"
+			title: "Vexes"
+			x: 3.8d
+			y: 9.94d
+			description: [
+				"Small flying ghosts with swords. They fly through walls. Swing at them when they come close."
+			]
+			dependencies: [
+				"4F10338852084922"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "3ED08F096F4D033E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "75F0AA4157D83288"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "38174568D722F31A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5C5129611D9FFF26"
+					type: "kill"
+					entity: "minecraft:vex"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:vex"}
+					}
+				}
+			]
+		}
+		{
+			id: "48E20566F5D68A92"
+			title: "Blazes"
+			x: 1.6d
+			y: 5.98d
+			description: [
+				"They throw fire in the Nether fortress. Fire Protection on your armor makes this a lot less exciting."
+			]
+			dependencies: [
+				"0D0A22E4DF2F6679"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "66A9F88DB9CD618F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "74B4E32E2B5AAF99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 2
+				}
+				{
+					id: "4667FAC40A4112E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "72BA219D22A75D47"
+					type: "kill"
+					entity: "minecraft:blaze"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:blaze"}
+					}
+				}
+			]
+		}
+		{
+			id: "0A90C662B618A093"
+			title: "Wither Skeletons"
+			x: 2.2d
+			y: 7.96d
+			description: [
+				"Black skeletons in the Nether fortress. Their hits turn your hearts black. Bring milk."
+			]
+			dependencies: [
+				"48E20566F5D68A92"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "474E2C95928957E2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "24192603AA550834"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "5317E0D9A4DE0464"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5BE7C872182ADDC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6E6FAC0A6E5FE413"
+					type: "kill"
+					entity: "minecraft:wither_skeleton"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither_skeleton"}
+					}
+				}
+			]
+		}
+		{
+			id: "271A053D7576C010"
+			title: "Phantoms"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"If you skip sleep for a few nights, they come down from the sky. A bow helps, and so does a bed."
+			]
+			dependencies: [
+				"7891297C1E02D216"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "2F751AF1E0F1C9AA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4BC0635843AB2560"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_bed"
+					}
+				}
+				{
+					id: "271EF847D4953EF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6021BDD4EC200521"
+					type: "kill"
+					entity: "minecraft:phantom"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:phantom"}
+					}
+				}
+			]
+		}
+		{
+			id: "4FC6743D4A8434A4"
+			title: "Mutant Zombie"
+			x: 2.2d
+			y: 4.0d
+			description: [
+				"A huge zombie from Mutant Monsters. Test your best armor on it, from behind a wall if you can. When it falls, light it with flint and steel, or it gets up again."
+			]
+			dependencies: [
+				"33718B8B57CEBB61"
+			]
+			shape: "pentagon"
+			optional: true
+			rewards: [
+				{
+					id: "3CA74A9C9B638199"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "731BAA914D0D1E99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "35764CF680F88E8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "75635085F5BE6214"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6CB54B8D06805D4C"
+					type: "kill"
+					entity: "mutantmonsters:mutant_zombie"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"mutantmonsters:mutant_zombie"}
+					}
+				}
+			]
+		}
+		{
+			id: "1CF318C53CAE677B"
+			title: "TNT"
+			x: 6.6d
+			y: 7.96d
+			description: [
+				"Five gunpowder and four sand, every other slot. Light it and walk away, far away."
+			]
+			dependencies: [
+				"4A1C927ACBFF57DF"
+			]
+			rewards: [
+				{
+					id: "2E127517C920B6F4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6C11118BD13FC456"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sand"
+					}
+					count: 8
+				}
+				{
+					id: "012411FB9636F023"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6CEA7CA2B65C5C35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "254C79A8492ADEFC"
+			title: "TNT by Blood"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"Blood Magic meets plain TNT: in the Alchemy Table, gunpowder, redstone and basic cutting fluid make two TNT. Press U on the table to see it. The table needs a slate, see Omicron."
+			]
+			dependencies: [
+				"1CF318C53CAE677B"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "5849C848339993AA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6584C992D4F72747"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8
+				}
+				{
+					id: "749A769B04518E07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "56BF33AA837F6EAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:alchemytable"
+					}
+				}
+			]
+		}
+		{
+			id: "037B9F9CAC5D9298"
+			title: "A Stack of TNT"
+			x: 6.0d
+			y: 5.98d
+			description: [
+				"Sith Companion meets TNT: four pressed gunpowder, four sand and one TNT make sixty-four TNT. The Compactor presses the gunpowder for you. Please stand back."
+			]
+			dependencies: [
+				"1CF318C53CAE677B"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "1A51F5C6033F7535"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6E905436275F8E8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sand"
+					}
+					count: 16
+				}
+				{
+					id: "1AE589C6C65A2777"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3FE88850812E069B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:gunpowder_1"
+					}
+				}
+			]
+		}
+		{
+			id: "037E66D4BD9652EF"
+			title: "Honest Duplicator"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"GregTech steel plates, Mekanism infused alloy, TNT, slime and a dispenser make the old TNT duplicator trick as one block. TNT goes on top, a button on the side. The alloy is in Mu."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"1CF318C53CAE677B"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "0FC0A3733C0344F8"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6C76E90D47657ABC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:slime_ball"
+					}
+					count: 4
+				}
+				{
+					id: "207811E59720AD96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "193335B3CF6CAFB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7ABAE56FF26AE083"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:honest_duplicator"
+					}
+				}
+			]
+		}
+		{
+			id: "540A5D8F037643A3"
+			title: "Spikes"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"Sith Companion meets Mob Grinding Utils: one pressed cactus and four iron ingots make eight spikes. Mobs that walk on them get hurt. Lay them where raiders run in."
+				""
+				"{\"text\": \"Helper page: Mob Grinding Utils\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mob-farms.md\"}}"
+			]
+			dependencies: [
+				"1CF318C53CAE677B"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6D5EE326A8BFD53C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5C1FC135A152C535"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cactus"
+					}
+					count: 8
+				}
+				{
+					id: "741673C3273E2F1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1B853064F7D1F565"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:spikes"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0D03BD0CD44EA9F7"
+			title: "TNT Minecart"
+			x: 11.0d
+			y: 7.96d
+			description: [
+				"TNT in a minecart. It explodes when it rolls over an activator rail, or when it crashes hard."
+			]
+			dependencies: [
+				"1CF318C53CAE677B"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "3D13B21E99E9E784"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1C005D721EA98C77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rail"
+					}
+					count: 8
+				}
+				{
+					id: "213547FD00643597"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "111CBD859E6A8EE7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt_minecart"
+					}
+				}
+			]
+		}
+		{
+			id: "6A6CD71675831824"
+			title: "Range Safety Card"
+			x: 6.6d
+			y: 4.0d
+			description: [
+				"Three paper on top; iron nugget, target, iron nugget in the middle; one gunpowder below. Signed by nobody, laminated by hand. Keep it: a silly quest later wants it."
+			]
+			dependencies: [
+				"33718B8B57CEBB61"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "088B351A547234CE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6CD5342039C2F307"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "6FA195245AC0131C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "742A77431129F366"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:range_card"
+					}
+				}
+			]
+		}
+		{
+			id: "343884242F812A39"
+			title: "Their Own Medicine"
+			x: 6.0d
+			y: 13.9d
+			description: [
+				"Kill a pillager with a crossbow. It is only fair."
+			]
+			dependencies: [
+				"65B1BEBBCDC98712"
+			]
+			shape: "heart"
+			icon: {
+				Count: 1b
+				id: "minecraft:crossbow"
+			}
+			rewards: [
+				{
+					id: "75EE4A37494BB298"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "68DA0E20B42E0734"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "49346CB39862FA05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2EF710954F68D318"
+					type: "advancement"
+					advancement: "minecraft:adventure/whos_the_pillager_now"
+				}
+			]
+		}
+	]
+	title: "Big Trouble"
+}
