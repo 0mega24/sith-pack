@@ -86,7 +86,9 @@ public final class Quiet implements IMixinConfigPlugin {
     }
 
     @Override
-    public void acceptTargets(Set<String> mine, Set<String> others) {}
+    public void acceptTargets(Set<String> mine, Set<String> others) {
+        Preload.start(); // all mixins are known now
+    }
 
     @Override
     public List<String> getMixins() {

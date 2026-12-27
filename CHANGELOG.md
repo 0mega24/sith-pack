@@ -2,6 +2,18 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.7.1
+
+- The game starts faster. Side by side with 0.7.0 on the same computer, both with 3 GB on 8 processor threads, from
+  Launch: title screen 53 s -> 35 s, in the world on a server 61 s -> 41 s, recipe viewer ready 82 s -> 61 s.
+  A slower computer takes longer.
+- The game reads about 50,000 pieces of Java code (classes) at the start, most of it on one processor core while the
+  others wait. Sith Companion now lets the free cores read them ahead. This needs at least 4 processor threads; with
+  fewer it does nothing.
+- Gun models now load in the background. Before, the game stopped for them at the start and again at each join.
+- The recipe viewer builds its recipes and its search with less repeated work.
+- Nothing else changes: same mods, same look, same memory setting. You do not need to change anything by hand.
+
 ## 0.7.0
 
 - The game now runs with 4 GB of memory when you play on a server, down from 7 GB. The frame rate is the same.
