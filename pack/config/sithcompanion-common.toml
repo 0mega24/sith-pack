@@ -1,0 +1,131 @@
+#From this level on, every level costs the same. Vanilla makes level 300 cost 11 times level 100. -1: vanilla
+#Range: -1 ~ 10000
+flatExperienceFrom = 30
+#Highest level of an enchantment, where its effect stops growing: "id=level".
+#One that has a single level in its own mod keeps that, unless it is listed here.
+enchantmentCaps = ["minecraft:depth_strider=3", "minecraft:quick_charge=5", "minecraft:swift_sneak=5", "minecraft:lure=10", "minecraft:protection=9", "minecraft:fire_protection=10", "minecraft:blast_protection=10", "minecraft:projectile_protection=10", "minecraft:feather_falling=7", "minecraft:frost_walker=14"]
+#Items that tune a gun at a smithing table, in order. Each one multiplies its damage by gunTierPower
+gunTiers = ["mekanism:alloy_infused", "botania:manasteel_block", "bloodmagic:infusedslate", "mekanism:alloy_atomic", "botania:terrasteel_block", "gtceu:nano_processor_mainframe", "draconicevolution:wyvern_core", "gtceu:neutronium_ingot", "draconicevolution:awakened_core", "avaritia:infinity_ingot"]
+#Range: 1.0 ~ 10.0
+gunTierPower = 1.7
+#Experience points a second from an Experience Fountain
+#Range: 1 ~ 1000000
+fountainPointsPerSecond = 2000
+#Crouch at a friend with an empty hand for a high five
+highFives = true
+#A pet that somebody patted goes to the bed of its owner when it would die
+petsGoHome = true
+#Animals dance and crops grow faster near a jukebox that plays
+jukeboxParties = true
+#How long the Oops Button can take back a block, in seconds
+#Range: 1 ~ 3600
+oopsButtonSeconds = 30
+#Crouches in four seconds that make a dance recipe work
+#Range: 1 ~ 20
+danceCrouches = 5
+#Damage of a kyber weapon. A diamond sword does 7, a netherite sword 8. The greatsword does a bit more, a dagger less
+#Range: 1.0 ~ 1000.0
+kyberDamage = 8.0
+#Part of its damage that a second dagger in the off hand adds
+#Range: 0.0 ~ 1.0
+kyberOffHandShare = 0.35
+#Items that focus the blade at a smithing table, in order. Each one adds kyberTierDamage
+kyberTiers = ["minecraft:netherite_ingot", "mekanism:alloy_atomic", "botania:terrasteel_ingot", "gtceu:nano_processor_mainframe", "draconicevolution:wyvern_core", "gtceu:neutronium_ingot"]
+#Range: 0.0 ~ 1000.0
+kyberTierDamage = 0.75
+#How many blocks the Aspect of the End jumps
+#Range: 2 ~ 64
+aspectOfTheEndBlocks = 8
+#Range: 2 ~ 64
+aspectOfTheVoidBlocks = 12
+#How far a crouching owner of the Aspect of the Void can pick a block
+#Range: 2 ~ 160
+aspectOfTheVoidFarBlocks = 60
+#Energy for a jump. The far one costs four times as much
+#Range: 0 ~ 1000000
+aspectEnergy = 1000
+
+[force]
+	#Force that a player has to spend for level 1. Level n needs n x n times as much
+	#Range: 1 ~ 1000000
+	spentForLevelOne = 60
+	#Range: 1 ~ 100
+	maxLevel = 20
+	#Size of the meter at level 0, and what each level adds
+	#Range: 1 ~ 100000
+	meter = 100
+	#Range: 0 ~ 1000
+	meterPerLevel = 5
+	#How much comes back each second
+	#Range: 0.0 ~ 1000.0
+	regenPerSecond = 5.0
+	#Each level makes every power stronger by this part
+	#Range: 0.0 ~ 10.0
+	strengthPerLevel = 0.05
+
+	#Throws everything in front of you away
+	[force.push]
+		#Range: 0 ~ 100000
+		cost = 20
+		#Range: 0.0 ~ 3600.0
+		cooldownSeconds = 1.5
+		#Range: 0.0 ~ 1000.0
+		strength = 1.3
+		#Range: 0.0 ~ 48.0
+		range = 10.0
+
+	#Pulls creatures and dropped items to you
+	[force.pull]
+		#Range: 0 ~ 100000
+		cost = 20
+		#Range: 0.0 ~ 3600.0
+		cooldownSeconds = 1.5
+		#Range: 0.0 ~ 1000.0
+		strength = 1.0
+		#Range: 0.0 ~ 48.0
+		range = 18.0
+
+	#A long jump. The landing does not hurt
+	[force.leap]
+		#Range: 0 ~ 100000
+		cost = 15
+		#Range: 0.0 ~ 3600.0
+		cooldownSeconds = 1.0
+		#Range: 0.0 ~ 1000.0
+		strength = 1.25
+		#Range: 0.0 ~ 48.0
+		range = 0.0
+
+	#Shows creatures, ores and chests through walls. strength: seconds
+	[force.sense]
+		#Range: 0 ~ 100000
+		cost = 25
+		#Range: 0.0 ~ 3600.0
+		cooldownSeconds = 6.0
+		#Range: 0.0 ~ 1000.0
+		strength = 10.0
+		#Range: 0.0 ~ 48.0
+		range = 24.0
+
+	#Heals you, your team and your pets. strength: health points
+	[force.heal]
+		#Range: 0 ~ 100000
+		cost = 40
+		#Range: 0.0 ~ 3600.0
+		cooldownSeconds = 12.0
+		#Range: 0.0 ~ 1000.0
+		strength = 8.0
+		#Range: 0.0 ~ 48.0
+		range = 6.0
+
+	#Strikes what you look at and monsters near it. strength: damage
+	[force.lightning]
+		#Range: 0 ~ 100000
+		cost = 35
+		#Range: 0.0 ~ 3600.0
+		cooldownSeconds = 2.5
+		#Range: 0.0 ~ 1000.0
+		strength = 8.0
+		#Range: 0.0 ~ 48.0
+		range = 18.0
+

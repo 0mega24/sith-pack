@@ -1,0 +1,24 @@
+
+#AE MonitorNet settings
+[throughput_monitor]
+	#Sampling interval in ticks (20 ticks = 1 second).
+	#Smaller = smoother chart but more server load. Range 1..1200.
+	#Range: 1 ~ 1200
+	samplingIntervalTicks = 10
+	#Maximum number of samples kept per monitor.
+	#Longest history = capacity x samplingIntervalTicks.
+	#e.g. 3600 samples @ 20 ticks = 1 hour. Range 60..7200.
+	#Range: 60 ~ 7200
+	historyCapacity = 3600
+	#How often the terminal's floating chart windows ask the server for a fresh curve,
+	#as a multiple of the sampling interval.
+	#1.0 = same speed as the server sampling interval (samplingIntervalTicks, default);
+	#Above 1.0 the same curve is re-sent more often than new samples arrive, so it only
+	#makes the redraw smoother, not the data fresher;
+	#0.5 = refresh every two sampling periods;
+	#0.1 = refresh every ten sampling periods (lightest on the network).
+	#The terminal chart redraw interval = max(1, round(samplingIntervalTicks / this value)) ticks.
+	#Range 0.1..4.0.
+	#Range: 0.1 ~ 4.0
+	chartRefreshMultiplier = 1.0
+
