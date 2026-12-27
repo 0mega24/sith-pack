@@ -120,6 +120,15 @@ def ours(tags):
             continue
         ins, outs = rc.parse(dict(type=j["type"], json=j), tags)
         yield f"{rule} {name}", None, rule, "", ins, outs, None
+    # the big machines. Their file is a script, so their recipes are in no dump
+    text = (ROOT / "pack/kubejs/server_scripts/machines.js").read_text()
+    stack = lambda t: (lambda n, i: (i, int(n or 1)))(*re.fullmatch(r"(?:(\d+)x )?(\S+)", t).groups())
+    for m, name, _, _, _, _, items, fluids, out, _, tanks, _ in json.loads(re.search(r"const WORK = (\[.*?\n\])", text, re.S)[1]):
+        blood = sum(int(f.split()[0]) for f in fluids if "life_essence" in f)
+        ins = [([i], n) for i, n in map(stack, items)] + [([p], n) for p, n in (("power:altarSyphon", blood), ("power:mana", tanks.get("mana", 0)), ("power:source", tanks.get("source", 0))) if n]
+        outs = [stack(o) for o in out]
+        if outs and items:
+            yield f"machine {m} {name}: {' '.join(f'{i[0]}*{n}' for i, n in ins)} -> {outs[0][0]}*{outs[0][1]}", None, "machine", "", ins, outs, None
 
 
 def loops(own, orig, value):
