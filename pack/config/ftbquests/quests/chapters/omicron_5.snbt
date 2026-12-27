@@ -1,0 +1,1402 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "omicron_5"
+	group: "17D4DB4495E608DE"
+	icon: {
+		Count: 1b
+		id: "bloodmagic:masterritualstone"
+	}
+	id: "5A2369AC4A5CE178"
+	images: [
+		{
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/omicron_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "7FA2FCBE567FC064"
+			linked_quest: "58498AB77A80FBB8"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "0BBAEC5C7228F740"
+			linked_quest: "78642FFC70781FDF"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "57EA389FDD07D8DF"
+			title: "Circle Time"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"A ritual is a pattern of stones around a Master Ritual Stone. Carry ritual stones, pick a ritual in the Diviner and click the master stone: it places them. Then use a bound Activation Crystal, a Lava Crystal from a tier 3 altar."
+				""
+				"{\"text\": \"Helper page: Blood Magic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/blood-magic.md\"}}"
+			]
+			rewards: [
+				{
+					id: "6F1ABC0E686B2306"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "5BA020875E9CFA70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:ritualdiviner"
+					}
+				}
+				{
+					id: "2B84BD6B94FCA7C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "02C1BDF45006A6C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0B9121E413EF5D7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:masterritualstone"
+					}
+				}
+				{
+					id: "32BAB86D590EF6F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:ritualstone"
+					}
+					count: 8L
+				}
+				{
+					id: "68CA2634A910E048"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:activationcrystalweak"
+					}
+				}
+			]
+		}
+		{
+			id: "3B25DD13BCB4D5A7"
+			title: "Ore Blender"
+			x: 4.825d
+			y: 11.3d
+			description: [
+				"The Alchemical Reaction Chamber, ARC for short, does a job picked by the tool in its tool slot. With Cutting Fluid there, ore gives more metal than in a furnace."
+			]
+			dependencies: [
+				"57EA389FDD07D8DF"
+			]
+			rewards: [
+				{
+					id: "337DFEA9D3FCC392"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "596472573E31FE07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:sanguinereverter"
+					}
+				}
+				{
+					id: "352AFB6B82A4EFF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "61095AB911B68AC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "03B486B7AC679429"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:alchemicalreactionchamber"
+					}
+				}
+			]
+		}
+		{
+			id: "7FB0098F79D9B0A0"
+			title: "Demon Vacation"
+			x: 7.05d
+			y: 9.15d
+			description: [
+				"Do the Edge of the Hidden Realm ritual, for 80,000 LP, and click the pillar it makes. You land in the Demon Realm, a dungeon of rooms and monsters. Bring food and armor; the locals are not friendly."
+			]
+			dependencies: [
+				"3B25DD13BCB4D5A7"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "6D18B27485958B38"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "084C5FE6586D7EBF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 8
+				}
+				{
+					id: "4A0E820E0CDF9941"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "486DD592438A6A42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "26A7204F97208922"
+					type: "dimension"
+					dimension: "bloodmagic:dungeon"
+				}
+			]
+		}
+		{
+			id: "6984831B428806B3"
+			title: "Shard Work"
+			x: 9.275d
+			y: 11.3d
+			description: [
+				"Bring Tau Fruit from the realm. The ARC, with a Primitive Hydration Cell and 1,600 LP, makes it Saturated Tau. Put that back with the Sanguine Reverter: one in five gives a Weak Blood Shard. So bring plenty."
+			]
+			dependencies: [
+				"7FB0098F79D9B0A0"
+			]
+			rewards: [
+				{
+					id: "07CECDDC4162E436"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "3162B4D674DFE350"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:demonslate"
+					}
+					count: 2
+				}
+				{
+					id: "02EA7114FF5DD5B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "43F8348C75F0A5FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "770DBB027799B588"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:weakbloodshard"
+					}
+				}
+			]
+		}
+		{
+			id: "1974501C148EA403"
+			title: "Bloodstone"
+			x: 11.5d
+			y: 9.15d
+			description: [
+				"Large Bloodstone Bricks go on top of the pillars of a tier 4 altar. Stone and one Weak Blood Shard make eight."
+			]
+			dependencies: [
+				"6984831B428806B3"
+			]
+			rewards: [
+				{
+					id: "27E435D88C068539"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "465D8A49F395A952"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone_bricks"
+					}
+					count: 16
+				}
+				{
+					id: "4F49B4A59D83B29A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6E0A64CCDF5383E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:largebloodstonebrick"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7D1F28C22F2859E6"
+			title: "The Third Ring"
+			x: 13.725d
+			y: 11.3d
+			description: [
+				"Tier 4 adds 28 runes, one layer below the second ring and two blocks farther out: seven on each side, corners empty. That is three below the altar and five blocks out."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"1974501C148EA403"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:blankrune"
+			}
+			rewards: [
+				{
+					id: "1FA183E1AE2C49E0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2AE44BC8991832A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stone"
+					}
+					count: 32
+				}
+				{
+					id: "066860DA61A656A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6880C37259E2A0ED"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4220814A2D85754E"
+			title: "Altar Tier 4"
+			x: 15.95d
+			y: 9.15d
+			description: [
+				"On the four corners of the third ring, stand four blocks of any stone and a Large Bloodstone Brick on top: it ends two blocks higher than the altar. The Divination Sigil on the altar should now say tier 4."
+			]
+			dependencies: [
+				"7D1F28C22F2859E6"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "bloodmagic:largebloodstonebrick"
+			}
+			rewards: [
+				{
+					id: "31DD90AAE05AE01F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6AEA091EB9FB5333"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:blankrune"
+					}
+					count: 8
+				}
+				{
+					id: "3823B2CAB0095CFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7DACB53AAEBB3E50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "56E7F56D63733399"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "54D6D96B89092B33"
+			title: "Well of Suffering"
+			x: 18.175d
+			y: 11.3d
+			description: [
+				"It hurts mobs within ten blocks, not players, and fills the altar. It needs Dusk stones: put a coal block in the tier 4 altar for the Dusk tool, then make the Dusk diviner. Build it within five blocks of the altar. It costs 40,000 LP to start."
+				""
+				"{\"text\": \"Helper page: Blood Magic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/blood-magic.md\"}}"
+			]
+			dependencies: [
+				"4220814A2D85754E"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:masterritualstone"
+			}
+			rewards: [
+				{
+					id: "72C0FFF37E4BAE10"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "07E31D23D29B4535"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:ritualstone"
+					}
+					count: 4
+				}
+				{
+					id: "0E03FD7E64AA4138"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "210E04DF21E429B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5D6772DCF359D146"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6FC8D9587EB62933"
+			title: "Master Orb"
+			x: 20.4d
+			y: 9.15d
+			description: [
+				"Put a Weak Blood Shard in the tier 4 altar for the Master Blood Orb. It takes a lot of LP, so add Capacity Runes and fill the altar to the top first."
+			]
+			dependencies: [
+				"54D6D96B89092B33"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "598A93A9945C8B80"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "2A4E9EF2CB595219"
+					type: "choice"
+					table_id: 5810119079173807177L
+				}
+				{
+					id: "5E826CD868025FE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6F3EB63A132909D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4C3C5F1EE863F9FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:masterbloodorb"
+					}
+				}
+			]
+		}
+		{
+			id: "03BC1B393784BB75"
+			title: "Spawner and Well"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Mob Grinding Utils meets Blood Magic: put an Entity Spawner inside the area of the Well of Suffering. The mobs it makes die there, and the altar fills while nobody cuts."
+				""
+				"{\"text\": \"Helper page: Mob Grinding Utils\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mob-farms.md\"}}"
+			]
+			dependencies: [
+				"54D6D96B89092B33"
+			]
+			rewards: [
+				{
+					id: "1BEF5DC07E8582FB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5E34B3B20D2E0402"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:solid_xp_baby"
+					}
+					count: 8
+				}
+				{
+					id: "74A1F832B91DDFF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "28F92B4F5D5A890D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "357B9C13E798BCA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:entity_spawner"
+					}
+				}
+			]
+		}
+		{
+			id: "72F74A3AA1CA9340"
+			title: "Virtual Bloodbath"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Sanguine Networks meets Hostile Neural Networks: the Virtual Sacrificer turns a trained data model and power into LP. Sneak right-click the altar with the Wrench, then the Sacrificer, to link them."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"03BC1B393784BB75"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "02F835BFCDCF42FD"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "32BF595544D967DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+				}
+				{
+					id: "01719A33A5B63F23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "76E838F5835C6742"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0F3A2E78891EFFCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sanguine_networks:virtual_sacrificer"
+					}
+				}
+				{
+					id: "6D3A8E1631CF2BAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sanguine_networks:wrench"
+					}
+				}
+			]
+		}
+		{
+			id: "49A35558E4B5E55C"
+			title: "More Sacrificers"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"Each Virtual Sacrificer runs one model. Build a second one with another model and link it to the same altar with the Wrench."
+				""
+				"{\"text\": \"Helper page: Hostile and Sanguine Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/neural-networks.md\"}}"
+			]
+			dependencies: [
+				"03BC1B393784BB75"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "3964945F6703080B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "300D5F7A8630C221"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:blank_data_model"
+					}
+				}
+				{
+					id: "32A8CD43413C8A2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2E8180D0B4162D48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "53963231E0E78E86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sanguine_networks:virtual_sacrificer"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "4ECBC30815C0F383"
+			title: "Runes for the Well"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Runes of Sacrifice in the altar also raise the LP that the Well of Suffering brings in. Swap a few Speed Runes for them if the altar fills too slowly."
+			]
+			dependencies: [
+				"03BC1B393784BB75"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "bloodmagic:sacrificerune"
+			}
+			rewards: [
+				{
+					id: "1C083921AA33AB4A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2E8BB9FB9296D83E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:sacrificerune"
+					}
+				}
+				{
+					id: "0D2EDF9FE7ADE249"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4A2D67467EED217A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "03270885BF22A354"
+			title: "Feathered Knife"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"The Ritual of the Feathered Knife cuts players near it a little at a time and sends the blood to the altar. It stops at 30 percent health. It needs the Dusk diviner, like the Well, and 25,000 LP."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"03BC1B393784BB75"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "bloodmagic:sacrificialdagger"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "6AEE1C09971602F3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "02816308AA711898"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "404BDB9DD056B7CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "20E854978B54D210"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "49301F6F51BBB683"
+			title: "Altar on a Pipe"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"Pipez meets Blood Magic: a Pipez item pipe puts stone into the altar. A second pipe pulls the slates out: give it an Advanced Upgrade, as the filter does not open with less, and filter for Blank Slates."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"03BC1B393784BB75"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "1089A2194E356547"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7899D43E3FD8026E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:basic_upgrade"
+					}
+				}
+				{
+					id: "095D9F31DA594E1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "201DB1AF1B8268C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3BD5D2F9A2F8FC56"
+			title: "Paint by Hand"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Ritual stones have elements: water, fire, earth, air and dusk. The diviner paints them for you. An Inscription Tool paints one stone by hand, and it never wears out."
+			]
+			dependencies: [
+				"57EA389FDD07D8DF"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2083BB896A6AEE9D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5703396478C1D68C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:ritualstone"
+					}
+					count: 4
+				}
+				{
+					id: "6AE530CA1F22EE68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "589A5EB5B1B25F37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:waterscribetool"
+					}
+				}
+			]
+		}
+		{
+			id: "153B32B7D430199F"
+			title: "Green Grove Ritual"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"Pick the Ritual of the Green Grove in the diviner and build it in your field. Crops around the master stone grow faster, paid with LP from your network: 5,000 to start."
+			]
+			dependencies: [
+				"3BD5D2F9A2F8FC56"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:growthsigil"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "7BDC21297D9328CA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6B929092E8DDA4C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "373B1B571E9AFDB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3C3EEE530CA02B5A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "13801CD35942F76D"
+			title: "Cutting Fluid"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Cutting Fluid goes in the tool slot of the ARC. Press R on it for the recipe. It wears out with use, so keep a spare."
+			]
+			dependencies: [
+				"3B25DD13BCB4D5A7"
+			]
+			rewards: [
+				{
+					id: "7CDFD86AD7593F78"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "365234883AD77C2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sugar"
+					}
+					count: 8
+				}
+				{
+					id: "430C3D19E6885D4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2A4E8FB1F15B1F54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:basiccuttingfluid"
+					}
+				}
+			]
+		}
+		{
+			id: "362E3CCBE217C0C7"
+			title: "More From Ore"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Put ore in the ARC with Explosive Powder in the tool slot to get Fragments. Press U on a Fragment to see how it becomes more metal than the ore alone."
+			]
+			dependencies: [
+				"3B25DD13BCB4D5A7"
+			]
+			rewards: [
+				{
+					id: "6A6434389FA7545F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "77779C2CD043B2EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:raw_iron"
+					}
+					count: 8
+				}
+				{
+					id: "5EE8380DC85840C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "14BAF643D2237495"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:ironfragment"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5C15F90403821242"
+			title: "Tau"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"The Tau Fruit is a plant of the Demon Realm. Bring some home: the ARC turns it into Saturated Tau for blood shards."
+			]
+			dependencies: [
+				"7FB0098F79D9B0A0"
+			]
+			rewards: [
+				{
+					id: "50653363F626E121"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1693502B19B69459"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "69FD854CA00D3B88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1E8847BD3BFF53F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:weak_tau"
+					}
+				}
+			]
+		}
+		{
+			id: "1E690A165754C13E"
+			title: "Demonite"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"Raw Demonite is an ore of the deeper dungeon, the Mines of the Endless Realm, which has a ritual of its own. Mine some there and bring it home."
+			]
+			dependencies: [
+				"7FB0098F79D9B0A0"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "535A95146A0BE5CE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "52C06ADF163BEF6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "1A18D6F9A59ECD76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "45C04711183789BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:rawdemonite"
+					}
+				}
+			]
+		}
+		{
+			id: "7B265E9BCADC9597"
+			title: "Hellforged Ingot"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"Hellforged Ingots are made from Raw Demonite. Better Blood Magic tools want them. Press R on the ingot to see the steps."
+			]
+			dependencies: [
+				"1E690A165754C13E"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "152B120B2AF77675"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "72F5C32642E061DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:basiccuttingfluid"
+					}
+				}
+				{
+					id: "19553E2F357FDA5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0AC887846B087671"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "52640BF2C81C72EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:ingot_hellforged"
+					}
+				}
+			]
+		}
+		{
+			id: "59F79EA342B31C72"
+			title: "Elf Steel Slates"
+			x: 20.6d
+			y: 4.0d
+			description: [
+				"Mythic Botany meets Blood Magic: an alfsteel ingot in a tier 4 altar gives two Demonic Slates at once."
+			]
+			dependencies: [
+				"4220814A2D85754E"
+			]
+			rewards: [
+				{
+					id: "2AD7525FCEE3901C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "115786F2B5690900"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:infusedslate"
+					}
+					count: 2
+				}
+				{
+					id: "32E6A535F30DAE41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "01C9FED5FA9C99EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "39A08C5B2486FBD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:demonslate"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "615BC0ECA41F86B9"
+			title: "Demonic Slate"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"Put an Imbued Slate in the tier 4 altar for a Demonic Slate. The strongest runes and rituals ask for it."
+			]
+			dependencies: [
+				"4220814A2D85754E"
+			]
+			rewards: [
+				{
+					id: "296B5B71840D2199"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "749186A60CD107E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:infusedslate"
+					}
+					count: 2
+				}
+				{
+					id: "05AA489B1FED31E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "13A600A6B30A49B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "45376F11CDB5232D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:demonslate"
+					}
+				}
+			]
+		}
+		{
+			id: "42E0994CF8176BF4"
+			title: "Archmage's Orb"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"The fifth orb needs a tier 5 altar. The guide page has the build. A Hellforged Block and 80,000 LP go in."
+			]
+			dependencies: [
+				"6FC8D9587EB62933"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "24902459C2F6A6FB"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					id: "4053C67EE0AE5890"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:demonslate"
+					}
+					count: 2
+				}
+				{
+					id: "26D14540125CC887"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "13227B81E43909BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5EF18119A7FE4764"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:archmagebloodorb"
+					}
+				}
+			]
+		}
+	]
+	title: "A Clean Way to Bleed"
+}

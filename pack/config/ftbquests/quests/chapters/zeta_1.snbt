@@ -10,25 +10,42 @@
 	id: "0318BEFE5D1DFFC2"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/zeta_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "01AC5D5DC25B01CB"
+			linked_quest: "0F7A8A2D0FB721E1"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "7F82A58FCF45C6EA"
+			linked_quest: "2496D7CC362A58D5"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "44E84FE2A2B9B356"
 			title: "Pack Light"
-			x: 10.5d
-			y: 4.3d
+			x: 8.8d
+			y: 4.0d
 			description: [
-				"Take a spyglass and a map on long trips. Place a waystone wherever you want to return."
+				"Craft a spyglass and an empty map. Look at the hill with the spyglass before you climb it. Hold the map and right-click once: it draws the land as you walk."
+				""
+				"{\"text\": \"Helper page: Dungeons, temples and towns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/structures.md\"}}"
 			]
 			rewards: [
 				{
@@ -75,12 +92,163 @@
 			]
 		}
 		{
+			id: "60D37EEF5D8D8994"
+			title: "Warp Dust"
+			x: 8.8d
+			y: 7.96d
+			description: [
+				"The purple powder behind every waystone, scroll and plate. Press R on it to see the recipe, and keep a few in your bag."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"44E84FE2A2B9B356"
+			]
+			rewards: [
+				{
+					id: "2C40E59C9AB5EB5F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "24A31C8E0402A261"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:amethyst_shard"
+					}
+					count: 2
+				}
+				{
+					id: "250C8D4756CA938C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "40AB57C88199F3AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_dust"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "391D42C9D0B03AB8"
+			title: "Nature's Compass"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"This pack has a short recipe: a compass, an antler and warp dust. Drop eight apples next to a deer and it gives two antlers. Right-click it, pick a biome (a kind of land) from the list, and follow the needle."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"60D37EEF5D8D8994"
+			]
+			rewards: [
+				{
+					id: "15AFB37472A1063A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "422ED479BABA1485"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "3706560075D5B536"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "00DBC185A9DCDDBB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturescompass:naturescompass"
+					}
+				}
+			]
+		}
+		{
+			id: "2C892BB53B85F32C"
+			title: "Explorer's Compass"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"The same, for buildings. Pick a structure from the list and it shows the way and the distance. Press R: one recipe uses the Ars Nouveau apparatus with amethyst, warp dust and a cobweb."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"391D42C9D0B03AB8"
+			]
+			rewards: [
+				{
+					id: "63A3AE17CCA4F4CD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "74868BF2B612F621"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_dust"
+					}
+					count: 2
+				}
+				{
+					id: "1116C191F1C0592D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4206FD29E441F2ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "explorerscompass:explorerscompass"
+					}
+				}
+			]
+		}
+		{
 			id: "5905BC8005059F21"
 			title: "Cozy Pit Stop"
-			x: 1.894d
-			y: 7.55d
+			x: 3.8d
+			y: 13.9d
 			description: [
-				"Taverns stand in many biomes; point the Explorer's Compass at one. Adventure starts better indoors."
+				"Ask the Explorer's Compass for a tavern. Taverns from Dungeons and Taverns stand in many biomes, with chests, beds and a roof. A good first trip."
+			]
+			dependencies: [
+				"2C892BB53B85F32C"
 			]
 			rewards: [
 				{
@@ -116,30 +284,35 @@
 			]
 		}
 		{
-			id: "154DDD5C13E1177D"
-			title: "Dungeon Crawl"
-			x: 5.081d
-			y: 7.55d
+			id: "47C2CECF7EA4EFE2"
+			title: "Pocket Waystone"
+			x: 4.4d
+			y: 7.96d
 			description: [
-				"Dungeons are bigger than in vanilla and have several spawners. Light or break each one."
+				"The Warp Stone is the same list in your hand. Hold right-click a moment to open it. It needs half a minute of rest between trips. It is also the heart of every waystone you build."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"5905BC8005059F21"
 			]
 			rewards: [
 				{
-					id: "3F73AA13C0D193C7"
+					id: "10ADCE5BA28369CE"
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
-					id: "476E106C8456381F"
+					id: "2DB27AFF06B1DB8C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:torch"
+						id: "waystones:warp_scroll"
 					}
-					count: 64
+					count: 2
 				}
 				{
-					id: "3E49A29A514B3413"
+					id: "6BBAFFE718EED538"
 					type: "item"
 					item: {
 						Count: 1b
@@ -148,7 +321,7 @@
 					count: 5
 				}
 				{
-					id: "20B93EB63E58864A"
+					id: "342B0E5DAA4EEF10"
 					type: "item"
 					item: {
 						Count: 1b
@@ -159,116 +332,377 @@
 			]
 			tasks: [
 				{
-					id: "75D6501589382DBA"
-					type: "structure"
-					structure: "#betterdungeons:better_dungeons"
+					id: "4AEC9EA724A4CF2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_stone"
+					}
 				}
 			]
 		}
 		{
-			id: "496B6831FACCAE9F"
-			title: "Sandy Secrets"
-			x: 8.269d
-			y: 7.55d
+			id: "059A957A02FED1FD"
+			title: "One Here, One There"
+			x: 4.4d
+			y: 4.0d
 			description: [
-				"The Desert Temple gives Mining Fatigue until its curse is broken. Watch for traps."
+				"Each waystone takes one Warp Stone. Place one at home and one at the tavern, and right-click each once. Now each sends you to the other, and in this pack the trip is free. Do not forget to click the far one."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
 			]
+			dependencies: [
+				"47C2CECF7EA4EFE2"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
-					id: "2147B2331ABE0775"
+					id: "73D8EB30F578B101"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 3
 				}
 				{
-					id: "375538B59618A186"
+					id: "72B7F1A1287FB207"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:milk_bucket"
+						id: "waystones:warp_dust"
 					}
+					count: 4
 				}
 				{
-					id: "70F2370F6CACB78E"
+					id: "2DFA88B11B1CCB32"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
-				}
-				{
-					id: "7DF1A44140E0A4E3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 3
 				}
 			]
 			tasks: [
 				{
-					id: "6C6989E6FFB32425"
-					type: "structure"
-					structure: "betterdeserttemples:desert_temple"
+					id: "4D84DB8E7DEE81C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:waystone"
+					}
+					count: 2L
 				}
 			]
 		}
 		{
-			id: "6EC66E65F99601A4"
-			title: "Wake the Pharaoh"
-			x: 11.456d
-			y: 7.55d
+			id: "5FF58D958A229A6E"
+			title: "Warp Scroll"
+			x: 6.6d
+			y: 7.96d
 			description: [
-				"Kill the Pharaoh deep in the temple to lift the curse. Nobody likes being woken up."
+				"One trip to any waystone you know, then the scroll is gone. Good for a friend without a Warp Stone. Press R on it to see the recipe."
 			]
-			shape: "hexagon"
-			size: 1.35d
+			dependencies: [
+				"60D37EEF5D8D8994"
+			]
 			rewards: [
 				{
-					id: "16BE790AD419D308"
+					id: "6F6048B3FEC964A9"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 2
 				}
 				{
-					id: "1B61DC27FCC46B1D"
-					type: "choice"
-					table_id: 8824982882214294290L
-				}
-				{
-					id: "515B7E491B233C38"
+					id: "0FD2ACF41C4C4415"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "minecraft:paper"
+					}
+					count: 4
+				}
+				{
+					id: "68BB04ADF57AE6C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1E67D5398D17B017"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_scroll"
+					}
+				}
+			]
+		}
+		{
+			id: "6E3031744721D9EB"
+			title: "Bound Scroll"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"Use it on a waystone to tie it there. Read it later and it takes you to that one waystone. One use each. Make a few for home and hand them out."
+			]
+			dependencies: [
+				"5FF58D958A229A6E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "496AD66CADD7C451"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "10E60D8FAAD51903"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_dust"
 					}
 					count: 2
 				}
 				{
-					id: "6B37175FE9FFF6DE"
+					id: "44410E838F923059"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "722C7E7D902733AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:bound_scroll"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "016888666013A41D"
+			title: "Sharestones"
+			x: 8.2d
+			y: 5.98d
+			description: [
+				"All sharestones of one color are joined to each other, for everyone on the server. Craft two, dye them the same color, and you have a family door."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"5FF58D958A229A6E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6B59D7444E06AB63"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "55C8B9BF72708E42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blue_dye"
+					}
+					count: 2
+				}
+				{
+					id: "1497BC729E6EDE2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0DC28EDD4C6CF64B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:sharestone"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2F0A458EA188F5B0"
+			title: "Warp Plates"
+			x: 6.0d
+			y: 5.98d
+			description: [
+				"Step on one plate and come out at the other. Two plates are joined with an Attuned Shard: press U on the plate to see how."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"5FF58D958A229A6E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6FC1413897B82857"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3900F780808B60F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_dust"
+					}
+					count: 2
+				}
+				{
+					id: "76695C89C5FDB2F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "210942A8835FBF01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_plate"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3DDE275D55BCCFF5"
+			title: "Portstone"
+			x: 2.2d
+			y: 7.96d
+			description: [
+				"It opens the waystone list like a waystone, but nobody can travel to it. Put one next to the door of a second base."
+			]
+			dependencies: [
+				"5FF58D958A229A6E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "2090D68B0147A6E4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3F1EC783CFF1F0C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "6812AE92BE13D92A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1A4ABB7E8F251CF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:portstone"
+					}
+				}
+			]
+		}
+		{
+			id: "069CA792B8401D17"
+			title: "Farther Than You Think"
+			x: 10.4d
+			y: 13.9d
+			description: [
+				"In this pack buildings in the world stand about twice as far apart as in normal Minecraft. Ask a compass before you walk, not after."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"2C892BB53B85F32C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "explorerscompass:explorerscompass"
+			}
+			rewards: [
+				{
+					id: "6828C59410392331"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5562F2D24BF4E1AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "2274C6029278D972"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "6D360CA2516B79FA"
-					type: "advancement"
-					advancement: "betterdeserttemples:temple_clear"
+					id: "5C130F687B02962C"
+					type: "checkmark"
 				}
 			]
 		}
 		{
 			id: "0A6107D1CBA5160B"
 			title: "Wizard Towers"
-			x: 3.487d
-			y: 9.8d
+			x: 6.0d
+			y: 13.9d
 			description: [
-				"Terralith's Mage Towers hold enchanting loot. The stairs are the real boss."
+				"Terralith's mage towers hold books and enchanting loot. Ask the Explorer's Compass. Bring blocks: going down is harder than going up."
+			]
+			dependencies: [
+				"2C892BB53B85F32C"
 			]
 			rewards: [
 				{
@@ -304,63 +738,15 @@
 			]
 		}
 		{
-			id: "5AFACFFF33862B00"
-			title: "House Call"
-			x: 6.675d
-			y: 9.8d
-			description: [
-				"Woodland Mansions are rare and far away, and the Evokers inside drop totems. Wipe your feet."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "0146DA456F631D09"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "4515F816667C75A1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:golden_apple"
-					}
-					count: 4
-				}
-				{
-					id: "0C2D72553726D5B6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "478168CC01153B1E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0328E9EA441A1185"
-					type: "structure"
-					structure: "minecraft:mansion"
-				}
-			]
-		}
-		{
 			id: "614F893BFF81F419"
 			title: "Piggy Bank"
-			x: 9.863d
-			y: 9.8d
+			x: 4.4d
+			y: 11.92d
 			description: [
-				"Piglins here attack if you open chests, even with gold on. Take the smithing template and leave quickly."
+				"A bastion is a black stone castle in the Nether, full of Piglins. They attack if you open a chest, even when you wear gold. Take the smithing template and leave quickly."
+			]
+			dependencies: [
+				"5905BC8005059F21"
 			]
 			rewards: [
 				{
@@ -406,11 +792,15 @@
 		{
 			id: "28914F883E3D4361"
 			title: "Moonlit Detour"
-			x: 16.875d
-			y: 7.55d
+			x: 8.8d
+			y: 11.92d
 			description: [
-				"Moonlight Grove is one of Terralith's strange biomes, and the Nature's Compass finds it."
+				"Moonlight Grove is one of Terralith's strange biomes. Ask the Nature's Compass for it and see it at night."
 			]
+			dependencies: [
+				"391D42C9D0B03AB8"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -447,11 +837,15 @@
 		{
 			id: "7A58ACC276CEACB0"
 			title: "Fungal Paradise"
-			x: 16.875d
-			y: 9.8d
+			x: 10.4d
+			y: 9.94d
 			description: [
 				"No monsters spawn on mushroom fields, so it is a safe place for a base. The neighbors are fun guys."
 			]
+			dependencies: [
+				"391D42C9D0B03AB8"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -482,6 +876,393 @@
 					id: "0FD82ED6285B3DB5"
 					type: "biome"
 					biome: "minecraft:mushroom_fields"
+				}
+			]
+		}
+		{
+			id: "732789F6D3989A0A"
+			title: "Pink Trees"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"Cherry groves grow on mountain sides. Ask the Nature's Compass, and take a few saplings home."
+			]
+			dependencies: [
+				"391D42C9D0B03AB8"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "63098CED698C668A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "15025FE3433C2046"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "3B9C240623EFCE31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4862A6CC820B92D6"
+					type: "biome"
+					biome: "minecraft:cherry_grove"
+					icon: {
+						Count: 1b
+						id: "minecraft:cherry_sapling"
+					}
+				}
+			]
+		}
+		{
+			id: "500F423DDFC1FFE7"
+			title: "Dig Gently"
+			x: 1.6d
+			y: 13.9d
+			description: [
+				"Craft a brush. Suspicious sand and gravel look a little rough. Brush them and you may get an old pottery sherd. Break them and you get nothing."
+			]
+			dependencies: [
+				"5905BC8005059F21"
+			]
+			rewards: [
+				{
+					id: "045A52F8984F79CA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "063785CC8C6B839E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 4
+				}
+				{
+					id: "673A48233B682BAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "772F9BA69D048CB0"
+					type: "advancement"
+					advancement: "minecraft:adventure/salvage_sherd"
+					icon: {
+						Count: 1b
+						id: "minecraft:brush"
+					}
+				}
+			]
+		}
+		{
+			id: "39BBEA78FE740556"
+			title: "Igloo"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"Small igloos sit on snowy plains. Some hide a trapdoor under the carpet, and a basement under that."
+			]
+			dependencies: [
+				"2C892BB53B85F32C"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "160CD8627775602F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "58DE04FDD9408F4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "0176CA2DEEBD4986"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "266503E6F11EDE70"
+					type: "structure"
+					structure: "minecraft:igloo"
+					icon: {
+						Count: 1b
+						id: "minecraft:snow_block"
+					}
+				}
+			]
+		}
+		{
+			id: "159A54015FE5A2A9"
+			title: "The Inventory Button"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"Open your inventory: the waystone button there sends you to any waystone you have clicked. After each trip it rests for two minutes."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"059A957A02FED1FD"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "waystones:waystone"
+			}
+			rewards: [
+				{
+					id: "62115C7A26BDEF64"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "324E574DE8B6CE76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "2CF9C22F99CB4D5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E95B53815828D3D"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "12775093C8513A0D"
+			title: "Dust From a Pool"
+			x: 11.0d
+			y: 7.96d
+			description: [
+				"Drop quartz into a Botania mana pool and each one comes out as two warp dust. Botania meets Waystones: the cheap way to make many scrolls. See Nu for the pool."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"60D37EEF5D8D8994"
+			]
+			rewards: [
+				{
+					id: "443D6EAB6E84630D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3777A601C539CA6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 8
+				}
+				{
+					id: "76D30EE367CC0743"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4EFCB67054E31813"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_dust"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3BB61A23E1DCC228"
+			title: "Amethyst at Home"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"Drop an amethyst block and an Ars Nouveau source gem block together, light TNT next to them and stand back. You get budding amethyst. Once placed, nothing picks it up again, so choose the spot well."
+			]
+			dependencies: [
+				"44E84FE2A2B9B356"
+			]
+			rewards: [
+				{
+					id: "1E7B5F82947888E8"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "339B8D6FC532F492"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:amethyst_shard"
+					}
+					count: 8
+				}
+				{
+					id: "0A496AC76204665C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "00D118B8ECCF6749"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:budding_amethyst"
+					}
+				}
+			]
+		}
+		{
+			id: "60D9638B3EEA1388"
+			title: "Lodestone"
+			x: 10.4d
+			y: 5.98d
+			description: [
+				"Right-click a lodestone with a compass. That compass now points at it, as long as you stay in the same dimension. The lodestone costs a netherite ingot."
+			]
+			dependencies: [
+				"44E84FE2A2B9B356"
+			]
+			rewards: [
+				{
+					id: "5F3212176B862D44"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "47F80C56694ECB57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:compass"
+					}
+				}
+				{
+					id: "37F2EBE266CA4ED4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5323ACD174F4AC2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lodestone"
+					}
+				}
+			]
+		}
+		{
+			id: "7FEC6FE18B37C907"
+			title: "A Boat With a Box"
+			x: 6.6d
+			y: 4.0d
+			description: [
+				"A boat with a chest on it. Rivers become roads, and the loot comes home with you."
+			]
+			dependencies: [
+				"44E84FE2A2B9B356"
+			]
+			rewards: [
+				{
+					id: "6CE346285695B078"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "30C69E328F6D8F18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_planks"
+					}
+					count: 16
+				}
+				{
+					id: "5A34B59868A54AA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "760A9F11D8135CE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_chest_boat"
+					}
 				}
 			]
 		}

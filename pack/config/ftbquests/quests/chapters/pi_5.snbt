@@ -1,0 +1,1427 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "pi_5"
+	group: "1254D4FEA1EE87CC"
+	icon: {
+		Count: 1b
+		id: "mysticalagradditions:insanium_essence"
+	}
+	id: "3C6391E9D5BA2C0D"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/pi_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "66B2BAB4BBA14AE5"
+			linked_quest: "6258E51AEB0BED3F"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "3E8DD003AD03ED82"
+			linked_quest: "6057747A9519B2E7"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "7FDBC41513CC265E"
+			title: "Insanium Essence"
+			x: 8.8d
+			y: 4.0d
+			description: [
+				"Mystical Agradditions adds a tier above Supremium: Insanium. Press R on Insanium Essence to see how to make it."
+				""
+				"{\"text\": \"Helper page: Souls, awakening and Insanium\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-beyond.md\"}}"
+			]
+			rewards: [
+				{
+					id: "0B3E9736F67444EA"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "016E27B6A49B0D37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_farmland"
+					}
+					count: 4
+				}
+				{
+					id: "55879A95C6FD32D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "232754096CD3C702"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "25B0384DDBF4EA04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "71D993BE4948600A"
+			title: "Insanium Farmland"
+			x: 8.2d
+			y: 5.98d
+			description: [
+				"Right-click farmland with Insanium Essence, as with the other tiers. Inferium Seeds give the most on it, and tier six seeds need it in a Botany Pot."
+			]
+			dependencies: [
+				"7FDBC41513CC265E"
+			]
+			rewards: [
+				{
+					id: "3253B9F31D23CA77"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3873DE79B37795DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "509F2340FFA2883E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2FDA6E0391FF5BA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_farmland"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "39AE3BE0160687A7"
+			title: "Insanium Ingot"
+			x: 8.8d
+			y: 7.96d
+			description: [
+				"Press R on the Insanium Ingot. It makes the Agradditions tools and machine parts."
+			]
+			dependencies: [
+				"71D993BE4948600A"
+			]
+			rewards: [
+				{
+					id: "75FD043FDB923428"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "40C9215210C5A3A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "2F8F7AB04787B883"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7D7766FCC76BAD83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3B208944DAAA571C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_ingot"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3620258CAC81FCB9"
+			title: "The Crux Goes Below"
+			x: 8.8d
+			y: 11.92d
+			description: [
+				"Tier six crops grow only with their crux block right under the farmland: crux, then farmland, then the seed on top. The mistake: crux beside the field does nothing."
+			]
+			dependencies: [
+				"39AE3BE0160687A7"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mysticalagradditions:nether_star_crux"
+			}
+			rewards: [
+				{
+					id: "32674758F04411DE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6FF7489DBDCDBB01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "25C6336561B73F32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "273CE7DC94DFFBD7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "12C53A001E99EE23"
+			title: "Nether Star Crop"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"Make the Nether Star Crux and Nether Star Seeds. The crux wants two Withering Souls from the Wither. Plant as the last quest said. You are now farming boss loot."
+			]
+			dependencies: [
+				"3620258CAC81FCB9"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5488C0CF6AD4DA5B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "1E6CDFD585E57669"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 8
+				}
+				{
+					id: "3A7730CD4A54DB5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4587CD6BEBEA54E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "064DF7EE418AE820"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:nether_star_crux"
+					}
+				}
+				{
+					id: "1D166FCB00F1C47F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:nether_star_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "01AF24B73986F76C"
+			title: "A Star From a Field"
+			x: 3.8d
+			y: 13.9d
+			description: [
+				"Harvest the crop and craft the essence into a Nether Star. Nine essence make one shard, and three shards make the star."
+			]
+			dependencies: [
+				"12C53A001E99EE23"
+			]
+			rewards: [
+				{
+					id: "1C931787244E296D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0ABD1CC614F7CD3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+				}
+				{
+					id: "39CEAA2A03BB8AB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3F8C24F4EF043AED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5A18A25C78D806ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:nether_star_essence"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "152D9C65F1018AB6"
+			title: "Gaia Crop"
+			x: 3.8d
+			y: 9.94d
+			description: [
+				"Botania meets Mystical Agriculture: the Gaia Spirit Crux and Gaia Spirit Seeds grow the spirits of the Gaia boss. No more fights with the goddess."
+			]
+			dependencies: [
+				"01AF24B73986F76C"
+			]
+			rewards: [
+				{
+					id: "7C9463D7D63515AA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "022540921A92EBC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 2
+				}
+				{
+					id: "14CF697606D9AC54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "376CE455BB0173C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6F8C616E2B818881"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:gaia_spirit_crux"
+					}
+				}
+				{
+					id: "28CD5B81E598E507"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:gaia_spirit_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "0A1DD2ED5F83E44C"
+			title: "Dragon Egg Crop"
+			x: 4.4d
+			y: 7.96d
+			description: [
+				"The Dragon Egg Crux and Dragon Egg Seeds. One egg per dragon was never enough."
+			]
+			dependencies: [
+				"152D9C65F1018AB6"
+			]
+			rewards: [
+				{
+					id: "334EE1CC6058A1C7"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "7CB123E75EB58456"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dragon_breath"
+					}
+					count: 4
+				}
+				{
+					id: "75C478668E9A2AAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "176E386D7C307343"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "25A8356A2C6C1B18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:dragon_egg_crux"
+					}
+				}
+				{
+					id: "78CE7C7DD08459D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:dragon_egg_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "042DDB3C8E790680"
+			title: "Awakened Draconium"
+			x: 4.4d
+			y: 4.0d
+			description: [
+				"Draconic Evolution meets Mystical Agriculture: with the Awakened Draconium Crux, the metal of Draconic gear grows on farmland. The crux wants a Dragon Heart and three awakened blocks."
+			]
+			dependencies: [
+				"0A1DD2ED5F83E44C"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "7A9C62F3BA9675CF"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					id: "4A356FD5619ACAD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "35C45E3B1C71E42E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "64BADF42097E8865"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3E5648271183BCDA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:awakened_draconium_crux"
+					}
+				}
+				{
+					id: "60F8ECC4FCDE2F2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_draconium_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "7CC0BD84AA3897C0"
+			title: "Supremium Armor"
+			x: 10.4d
+			y: 5.98d
+			description: [
+				"Start with a diamond chestplate. Inferium ingots and gemstones turn it into Inferium armor, then go up tier by tier. Each piece has one slot for an augment. Press R on the chestplate."
+			]
+			dependencies: [
+				"39AE3BE0160687A7"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "1D3B1F5991581859"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "036FDF6B03BDEBA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:unattuned_augment"
+					}
+				}
+				{
+					id: "2B6D659DA10C3EA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4C8B52ABEC706DFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5EC4135602D97785"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "5D7ABF9EE5F98EA2"
+			title: "Your First Augment"
+			x: 11.0d
+			y: 7.96d
+			description: [
+				"Make the Speed I Augment from an Unattuned Augment on the altar. Augments add a power to armor or tools. This one goes in the leggings, at the Tinkering Table."
+			]
+			dependencies: [
+				"7CC0BD84AA3897C0"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "6BB55D4CDFEB1434"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "42F93825C2DAB32C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "7802962FE124C868"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0D8643550C678E78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "32F2CF6CC4263789"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:speed_i_augment"
+					}
+				}
+			]
+		}
+		{
+			id: "4B27566777352EAA"
+			title: "Night Vision"
+			x: 10.4d
+			y: 9.94d
+			description: [
+				"The Night Vision Augment goes in the helmet. Caves are now bright."
+			]
+			dependencies: [
+				"5D7ABF9EE5F98EA2"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0AACFEFC04AAA057"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "485E63B9C4416ED3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+				{
+					id: "309B55B85F71A19F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4C4581A0E554DA6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "736B0EA9FA65F4A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:night_vision_augment"
+					}
+				}
+			]
+		}
+		{
+			id: "6DFAD63262E15E45"
+			title: "Flight"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"Put the Flight Augment into a Supremium chestplate at the Tinkering Table, and you can fly. It costs Nether Stars. The mistake: taking the chestplate off in mid-air."
+			]
+			dependencies: [
+				"4B27566777352EAA"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "78155749B76719B6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "468403EE46AB54E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 8
+				}
+				{
+					id: "57D62FAC7AD0F747"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4C6815D5124EF019"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "334A58AC5E540AC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:tinkering_table"
+					}
+				}
+				{
+					id: "6E09EA84C5E71E9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:flight_augment"
+					}
+				}
+			]
+		}
+		{
+			id: "2A11B286B6FDA2F7"
+			title: "Awakened Armor"
+			x: 13.1d
+			y: 13.9d
+			description: [
+				"Awakened Supremium armor holds two augments a piece. Press R on the chestplate: it comes from the Awakening Altar."
+			]
+			dependencies: [
+				"6DFAD63262E15E45"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7850F08070FCA89F"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "1BAA21460D1CEDCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "7569F58156210F2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "59158F55958F4A4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2AE9C23E5F5D0870"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "76BEB450BC59D546"
+			title: "Awakened Sword"
+			x: 15.6d
+			y: 13.9d
+			description: [
+				"The best Mystical sword, with room for augments of its own."
+			]
+			dependencies: [
+				"2A11B286B6FDA2F7"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "44B81059151F92D7"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "1D5619B47B2E4F08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "25A62BF371320904"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0B6A53ACE4A02F6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "275409C616A3CA15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "01D8598DDDD16762"
+			title: "Insanium From Bosses"
+			x: 6.6d
+			y: 4.0d
+			description: [
+				"Botania and Draconic Evolution meet here: on the altar, Supremium with Gaia ingots, draconium ingots and Nether Stars makes four Insanium. Press R on Insanium Essence."
+			]
+			dependencies: [
+				"7FDBC41513CC265E"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5F8F7C1F95060CC3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "04598E700CDE59D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "0AD68C25B77D3785"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4BCEE68D3C5634D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "54C50A62AAE22481"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:gaia_ingot"
+					}
+					count: 2L
+				}
+				{
+					id: "6E2A9596D072FF9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 2L
+				}
+				{
+					id: "16BC5910B9B0BBEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "5B746F4D8F5D9B96"
+			title: "Insanium Coal"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"Agradditions coal burns long in any furnace, and in fuel generators such as the Furnator of Powah."
+			]
+			dependencies: [
+				"7FDBC41513CC265E"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "77E2BB9BD8ACCD97"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7108A1367807D377"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:supremium_coal"
+					}
+					count: 4
+				}
+				{
+					id: "45D85EBC27776BE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4618C827660C6276"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_coal"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "763C8AA62BE4D9FF"
+			title: "Insanium Apple"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"Each essence apple gives good effects when you eat it. The Insanium one gives the best."
+			]
+			dependencies: [
+				"39AE3BE0160687A7"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5D501C6DEEF7BBDC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "17DF689FF1145228"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "071A3F7CAA760ACF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5F9FE5F9CFB24FA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:insanium_apple"
+					}
+				}
+			]
+		}
+		{
+			id: "751C88687A0D465C"
+			title: "The Paxel"
+			x: 6.6d
+			y: 7.96d
+			description: [
+				"A pickaxe, an axe and a shovel in one tool. Press R on the Supremium Paxel."
+			]
+			dependencies: [
+				"39AE3BE0160687A7"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "060E191A81541724"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2AF3A22067939C98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "65F723DC44D20819"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "366A9829C3C1F85A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4343501BAD2CAA49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:supremium_paxel"
+					}
+				}
+			]
+		}
+		{
+			id: "4F169EFAC25787C0"
+			title: "The Best Watering Can"
+			x: 6.0d
+			y: 5.98d
+			description: [
+				"The Awakened Supremium Watering Can waters the biggest area of all."
+			]
+			dependencies: [
+				"71D993BE4948600A"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "109533FC96E09F2F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0A239ABA80980715"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 4
+				}
+				{
+					id: "13DC953754A975F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "34B4EB8574801674"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "247EA1595ED35901"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_watering_can"
+					}
+				}
+			]
+		}
+		{
+			id: "021E12A06966FEE7"
+			title: "Awakened Upgrade"
+			x: 10.4d
+			y: 13.9d
+			description: [
+				"The best upgrade for the Mystical machines."
+			]
+			dependencies: [
+				"3620258CAC81FCB9"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "094866E0B742D159"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6F90F200AE84D0DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_essence"
+					}
+					count: 2
+				}
+				{
+					id: "79296C72A486E5F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6FB1311238F91693"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5A7EFC8DA07FC0AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:awakened_supremium_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "26AB49D2AC9F02AB"
+			title: "Withering Soul"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"About one Wither in three drops a Withering Soul. Keep it: the Nether Star Crux needs two."
+			]
+			dependencies: [
+				"3620258CAC81FCB9"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7AC8B5DBEFC005D4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "19D599A253D25441"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+				}
+				{
+					id: "63F6248BAF40B091"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1B6B4E2C0304EE85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:withering_soul"
+					}
+				}
+			]
+		}
+		{
+			id: "78E7B1CF91C42C4B"
+			title: "A Field of Stars"
+			x: 4.4d
+			y: 11.92d
+			description: [
+				"Nine Nether Star crops at once, all on their crux. Not needed. Very pretty."
+			]
+			dependencies: [
+				"01AF24B73986F76C"
+			]
+			shape: "heart"
+			optional: true
+			rewards: [
+				{
+					id: "17F3AB4735CB4252"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "32E2913087A639E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:beacon"
+					}
+				}
+				{
+					id: "38A36D1EEE4834BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1E1D20ECB6C700FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7B40986608E9FA2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:nether_star_essence"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "41AA4A854D497C4A"
+			title: "Dragon Scale"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"The Ender Dragon drops eight scales. The Dragon Egg Crux takes four, the seeds take four more. The dragon does not miss them."
+			]
+			dependencies: [
+				"152D9C65F1018AB6"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "6FD00A07F010FED8"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7056DCFAECCE32EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dragon_breath"
+					}
+					count: 2
+				}
+				{
+					id: "79147EAE6CE02F3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "756E047CD22338A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:dragon_scale"
+					}
+				}
+			]
+		}
+	]
+	title: "Beyond Supremium"
+}

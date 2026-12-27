@@ -10,28 +10,43 @@
 	id: "78A5074F4DEA262F"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/lambda_5.png"
 			order: -1
 		}
 	]
 	order_index: 4
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4D8894BFFE30952D"
+			linked_quest: "22AE98232DA9BC65"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "6E18BFD7A23E5F19"
+			linked_quest: "753376FCB6FB7983"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "3E30C5B95898FDD5"
 			title: "Insane Voltage"
-			x: 1.734d
-			y: 4.3d
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"Hulls at this tier also need PTFE, and the goal is the assembly line. Insane voltage is 8192 EU/t."
+				"IV is 8192 EU a tick. The hulls now need tungstensteel and platinum cable. The goal of this page is the assembly line, and after it LuV."
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "6DCBDF835D627C23"
@@ -83,79 +98,15 @@
 			]
 		}
 		{
-			id: "27ED18D973C7C2F6"
-			title: "Big Engine Energy"
-			x: 4.603d
-			y: 4.3d
+			id: "5EA53235898AF6D7"
+			title: "IV Circuits"
+			x: 4.825d
+			y: 11.3d
 			description: [
-				"The large combustion engine burns refined fuel and has a large output. Add an EV transformer to feed EV lines."
+				"The microprocessor mainframe is an IV circuit, built from EV circuits. Press R to see if it needs the cleanroom. The assembly line and LuV parts want IV circuits."
 			]
 			dependencies: [
 				"3E30C5B95898FDD5"
-			]
-			rewards: [
-				{
-					id: "068C4B93BB1F2979"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "030E1DB0B4AC212E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:titanium_ingot"
-					}
-					count: 16
-				}
-				{
-					id: "2469FDC9D3400112"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "3B491ADB8FED1E2A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "60C91E8A9CBDA701"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:large_combustion_engine"
-					}
-				}
-				{
-					id: "59823B3FC8746BAB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:ev_transformer_1a"
-					}
-				}
-			]
-		}
-		{
-			id: "5EA53235898AF6D7"
-			title: "IV Circuits"
-			x: 7.472d
-			y: 4.3d
-			description: [
-				"The mainframe is built in the cleanroom from two EV computers. The assembly line and LuV parts need IV circuits."
-			]
-			dependencies: [
-				"27ED18D973C7C2F6"
 			]
 			rewards: [
 				{
@@ -204,68 +155,15 @@
 			]
 		}
 		{
-			id: "685A2701E4AA4558"
-			title: "Hotter Coils"
-			x: 10.341d
-			y: 4.3d
+			id: "290D8A6592E5EACC"
+			title: "Line Parts"
+			x: 7.05d
+			y: 9.15d
 			description: [
-				"RTM coils give 4500 K for HSS-G, rhodium plated palladium and niobium titanium. Swap all 16 coils."
+				"The assembly line is long: casings, units and gratings repeat in each slice. EMI shows the shortest line and what each slice needs."
 			]
 			dependencies: [
 				"5EA53235898AF6D7"
-			]
-			rewards: [
-				{
-					id: "7D429FA10108643F"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "4C6B2EBED9E51B7B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:ev_energy_input_hatch"
-					}
-				}
-				{
-					id: "10AA8CE9CF120942"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "6235A1A3003AE47C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "4BBA737C79EC747A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:rtm_alloy_coil_block"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "290D8A6592E5EACC"
-			title: "Line Parts"
-			x: 13.263d
-			y: 4.3d
-			description: [
-				"Make the casings, units and gratings. The EMI multiblock preview shows how many each length needs."
 			]
 			rewards: [
 				{
@@ -334,16 +232,16 @@
 		{
 			id: "08D401292CA71282"
 			title: "Assembly Line"
-			x: 16.238d
-			y: 4.3d
+			x: 9.275d
+			y: 11.3d
 			description: [
-				"Put each ingredient in its own input bus or hatch, in recipe order, or nothing happens. Most recipes also need research data. It is a very picky eater."
+				"Put each ingredient in its own input bus or hatch, in the order the recipe lists them, or nothing happens. Most recipes also need research data. It is a very picky eater."
 			]
 			dependencies: [
 				"290D8A6592E5EACC"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "5948283F9FEA665B"
@@ -397,10 +295,10 @@
 		{
 			id: "021D847ED38EFC39"
 			title: "Homework Time"
-			x: 19.213d
-			y: 4.3d
+			x: 11.5d
+			y: 9.15d
 			description: [
-				"Scan one finished part onto a data stick in the EV scanner, then put the stick in the data access hatch of the assembly line. Start with the IV motor."
+				"Put one finished part and a data stick in the scanner: the research goes onto the stick. Then put the stick in the data access hatch of the assembly line. Start with the IV motor."
 			]
 			dependencies: [
 				"08D401292CA71282"
@@ -467,78 +365,24 @@
 			]
 		}
 		{
-			id: "35A7598C908A7B1C"
-			title: "Super Steel"
-			x: 1.575d
-			y: 7.55d
+			id: "685A2701E4AA4558"
+			title: "Hotter Coils"
+			x: 13.725d
+			y: 11.3d
 			description: [
-				"Blast HSS-G with RTM coils and freeze it. It becomes the next coil."
-			]
-			rewards: [
-				{
-					id: "506EC8DC950D98AA"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "4679B58BBDB3FA57"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:hssg_dust"
-					}
-					count: 8
-				}
-				{
-					id: "60404CEA19BA9931"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "2CCABF7F2EFFEA70"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "7A21562FD73C895B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:hssg_ingot"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "3443CECE95779F75"
-			title: "HSS-G Coils"
-			x: 4.125d
-			y: 7.55d
-			description: [
-				"HSS-G coils give 5400 K, enough for naquadah. You can wait until LuV to swap them in."
+				"RTM coils reach 4500 K, enough for HSS-G, niobium titanium and the LuV metals. Swap all 16 coils. Your EBF has worn a lot of hats."
 			]
 			dependencies: [
-				"35A7598C908A7B1C"
+				"021D847ED38EFC39"
 			]
 			rewards: [
 				{
-					id: "4878FC92DB534B2D"
+					id: "7D429FA10108643F"
 					type: "xp_levels"
 					xp_levels: 9
 				}
 				{
-					id: "74E42881E8448AC2"
+					id: "4C6B2EBED9E51B7B"
 					type: "item"
 					item: {
 						Count: 1b
@@ -546,7 +390,7 @@
 					}
 				}
 				{
-					id: "3D20F164B896EA3F"
+					id: "10AA8CE9CF120942"
 					type: "item"
 					item: {
 						Count: 1b
@@ -555,7 +399,7 @@
 					count: 9
 				}
 				{
-					id: "1DD4FF104CD24542"
+					id: "6235A1A3003AE47C"
 					type: "item"
 					item: {
 						Count: 1b
@@ -566,11 +410,11 @@
 			]
 			tasks: [
 				{
-					id: "5A7A48C6CB1432A9"
+					id: "4BBA737C79EC747A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:hssg_coil_block"
+						id: "gtceu:rtm_alloy_coil_block"
 					}
 					count: 16L
 				}
@@ -579,13 +423,13 @@
 		{
 			id: "71D441AC69C276BD"
 			title: "Fancy Palladium"
-			x: 6.675d
-			y: 7.55d
+			x: 15.95d
+			y: 9.15d
 			description: [
-				"Rhodium plated palladium is the LuV hull material, made from platinum group processing. The blast recipe is IV class, so use 2 EV energy hatches on RTM coils."
+				"Rhodium plated palladium is the LuV hull metal. It comes out of the platinum chain. Press R on it to follow the chain."
 			]
 			dependencies: [
-				"3443CECE95779F75"
+				"685A2701E4AA4558"
 			]
 			rewards: [
 				{
@@ -635,10 +479,10 @@
 		{
 			id: "70C0F645B8B69E5C"
 			title: "Niobium Titanium"
-			x: 9.225d
-			y: 7.55d
+			x: 18.175d
+			y: 11.3d
 			description: [
-				"LuV cables are niobium titanium. Blast it with RTM coils, draw wire, then insulate it."
+				"LuV cables are niobium titanium. Blast it with RTM coils, draw it into wire, then wrap the wire."
 			]
 			dependencies: [
 				"71D441AC69C276BD"
@@ -701,13 +545,16 @@
 		{
 			id: "5FB65F75CC9B54B5"
 			title: "Ludicrous Voltage"
-			x: 11.775d
-			y: 7.55d
+			x: 20.4d
+			y: 9.15d
 			description: [
-				"From here the parts come from the assembly line, and the target is fusion. Ludicrous voltage is 32768 EU/t."
+				"LuV is 32768 EU a tick. From here most parts come off the assembly line, and the target is fusion."
+			]
+			dependencies: [
+				"70C0F645B8B69E5C"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "320CE39EEFCAF026"
@@ -759,16 +606,141 @@
 			]
 		}
 		{
-			id: "62B1E9DF91E4CEC7"
-			title: "Extreme Combustion"
-			x: 14.325d
-			y: 7.55d
+			id: "27ED18D973C7C2F6"
+			title: "Big Engine Energy"
+			x: 5.643d
+			y: 15.8d
 			description: [
-				"This engine runs on high grade fuel and oxidizer. You need serious power before the fusion reactor can charge."
+				"Choice 1: the large combustion engine burns refined fuel. Add an EV transformer to feed your EV machines."
 			]
 			dependencies: [
-				"5FB65F75CC9B54B5"
+				"3E30C5B95898FDD5"
 			]
+			rewards: [
+				{
+					id: "068C4B93BB1F2979"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "030E1DB0B4AC212E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:titanium_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "2469FDC9D3400112"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "3B491ADB8FED1E2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "60C91E8A9CBDA701"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:large_combustion_engine"
+					}
+				}
+				{
+					id: "59823B3FC8746BAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_transformer_1a"
+					}
+				}
+			]
+		}
+		{
+			id: "7AF5BEB73465CED9"
+			title: "Big Converter"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"Choice 2: keep your FE power plants. Feed FE into an IV energy converter and hit it once with a soft mallet; now it gives IV power. Powah and Mekanism serve GregTech."
+			]
+			dependencies: [
+				"27ED18D973C7C2F6"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3253EFF0E40F4BBA"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7D4931699AF1BCF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:platinum_single_cable"
+					}
+					count: 4
+				}
+				{
+					id: "27D5ED39A0180A7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6751EBCCC495166E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6D522E2387CC3E5F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_1a_energy_converter"
+					}
+				}
+			]
+		}
+		{
+			id: "62B1E9DF91E4CEC7"
+			title: "Extreme Combustion"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"Later: the extreme combustion engine burns high grade fuel. Fusion needs a lot of stored power before it starts, so build this early."
+			]
+			dependencies: [
+				"27ED18D973C7C2F6"
+			]
+			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "1F5415C7A9339A6D"
@@ -823,15 +795,128 @@
 			]
 		}
 		{
-			id: "50F7C8786A61BFA0"
-			title: "LuV Motor"
-			x: 16.875d
-			y: 7.55d
+			id: "35A7598C908A7B1C"
+			title: "Super Steel"
+			x: 13.775d
+			y: 13.45d
 			description: [
-				"Research the IV motor, then build the LuV motor in the assembly line. Every later part follows this chain."
+				"HSS-G is a very hard steel. Blast it with RTM coils and freeze it. It becomes the next coil."
 			]
 			dependencies: [
-				"62B1E9DF91E4CEC7"
+				"685A2701E4AA4558"
+			]
+			rewards: [
+				{
+					id: "506EC8DC950D98AA"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "4679B58BBDB3FA57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hssg_dust"
+					}
+					count: 8
+				}
+				{
+					id: "60404CEA19BA9931"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "2CCABF7F2EFFEA70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7A21562FD73C895B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hssg_ingot"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3443CECE95779F75"
+			title: "HSS-G Coils"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"HSS-G coils reach 5400 K, enough for naquadah. You can wait until LuV to swap them in."
+			]
+			dependencies: [
+				"35A7598C908A7B1C"
+			]
+			rewards: [
+				{
+					id: "4878FC92DB534B2D"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "74E42881E8448AC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_energy_input_hatch"
+					}
+				}
+				{
+					id: "3D20F164B896EA3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "1DD4FF104CD24542"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5A7A48C6CB1432A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hssg_coil_block"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "50F7C8786A61BFA0"
+			title: "LuV Motor"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"Research the IV motor in the scanner, then build the LuV motor in the assembly line. Every later part works the same way."
+			]
+			dependencies: [
+				"021D847ED38EFC39"
 			]
 			rewards: [
 				{
@@ -881,13 +966,13 @@
 		{
 			id: "6DB22A5D36B315C2"
 			title: "LuV Circuits"
-			x: 19.425d
-			y: 7.55d
+			x: 20.6d
+			y: 6.0d
 			description: [
-				"Build the nanoprocessor mainframe in the cleanroom circuit assembler. The ZPM tier builds on it."
+				"The nanoprocessor mainframe is a LuV circuit. Press R to see its parts. ZPM circuits build on it."
 			]
 			dependencies: [
-				"50F7C8786A61BFA0"
+				"5FB65F75CC9B54B5"
 			]
 			rewards: [
 				{
@@ -930,6 +1015,513 @@
 					item: {
 						Count: 1b
 						id: "gtceu:nano_processor_mainframe"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "571F6F4CB580C91A"
+			title: "Spirited Motors"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"Powah meets GregTech: two spirited capacitors, tungstensteel plates and copper make two IV motors in the IV assembler."
+			]
+			dependencies: [
+				"5EA53235898AF6D7"
+			]
+			rewards: [
+				{
+					id: "4719F52C0340DCCC"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "2362C31F5D41A35C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_spirited"
+					}
+				}
+				{
+					id: "368164D20ED3EA37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "5070CCFDF79E6603"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1C52A345DB8022D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_electric_motor"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "333C37433040CF9F"
+			title: "A Room of Motors"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"Mekanism meets GregTech: a tungstensteel block, two atomic alloys and one Lord Circuit make eight IV motors at once."
+			]
+			dependencies: [
+				"571F6F4CB580C91A"
+			]
+			rewards: [
+				{
+					id: "32A794919D490878"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "08EE6C55BFA5E8A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 2
+				}
+				{
+					id: "0F0F02E3DB958F97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "58BD979221B0F983"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1339329396B91151"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_electric_motor"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "7D37A8CFC14A6226"
+			title: "Lord Arms"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"The Lord Circuit meets GregTech: two IV motors, an IV piston and one Lord Circuit make an IV robot arm. No cables and no rods."
+			]
+			dependencies: [
+				"5EA53235898AF6D7"
+			]
+			rewards: [
+				{
+					id: "5154E70C2542E6B4"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "2C9D22EB4344A32F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:lord_circuit"
+					}
+				}
+				{
+					id: "7D6F71CB10F872D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "6EF1B4F44A985BCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "57D24EDCA857F6F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_robot_arm"
+					}
+				}
+			]
+		}
+		{
+			id: "0C3BBC6509B3CAC4"
+			title: "Draconic Field"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Draconic Evolution meets GregTech: two Draconium Cores, tungstensteel plates and two Lord Circuits make an IV field generator."
+			]
+			dependencies: [
+				"08D401292CA71282"
+			]
+			rewards: [
+				{
+					id: "7A678682EB50E8E7"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "532AA4B206689B60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_core"
+					}
+				}
+				{
+					id: "53DABD0B1C94A2D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4B4DD17BE28DD7B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7CE6D0F2E905E1EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_field_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "5ED261CB4635008C"
+			title: "Induction Hulls"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Mekanism meets GregTech: one induction casing, tungstensteel plates and rubber plates make two IV hulls."
+			]
+			dependencies: [
+				"3E30C5B95898FDD5"
+			]
+			rewards: [
+				{
+					id: "2F6E13774250638B"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "3B000DD5D6B0F844"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_casing"
+					}
+				}
+				{
+					id: "088C5994B0F5F75F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "5D7AEB4143BAAF55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3559F03CF1D728EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_machine_hull"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7940A9E4D49CC8C0"
+			title: "IV Pipez Pumps"
+			x: 2.4d
+			y: 4.0d
+			description: [
+				"Pipez meets GregTech: two IV motors, four Pipez fluid pipes and rubber plates make two IV pumps."
+			]
+			dependencies: [
+				"290D8A6592E5EACC"
+			]
+			rewards: [
+				{
+					id: "0733C9159ADA28F5"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2CD07C9ED1822E44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "3D09B77A95BC7FC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "54E8C26C40CB9680"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "379017A17BC7020E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_electric_pump"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "561C292E9D75B884"
+			title: "IV Conveyors"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Pipez meets GregTech: two IV motors, four Pipez item pipes and rubber plates make two IV conveyors."
+			]
+			dependencies: [
+				"290D8A6592E5EACC"
+			]
+			rewards: [
+				{
+					id: "4ABE8921549C23C7"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3E219920E6CF61D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "3F652AF3BE1289E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1971F82031183AEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "41144AE18671ED0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_conveyor_module"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3C1AEB73D0F9E814"
+			title: "Certus Sensors"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"AE2 meets GregTech: charged certus quartz, tungstensteel plates and a Lord Circuit make two IV sensors. Charged certus feels what is near."
+			]
+			dependencies: [
+				"5EA53235898AF6D7"
+			]
+			rewards: [
+				{
+					id: "410F463F08BFE949"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0CC0EC16FB2D1C9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:charged_certus_quartz_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "2A579B54BDF4BD2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "0D34CF6C4000C253"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "324E25A2DE38AFD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_sensor"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "40C233FD9172A8E3"
+			title: "IV Emitters"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Ars Nouveau meets GregTech: Source Gems, tungstensteel plates and a Lord Circuit make two IV emitters. No rare gem needed."
+			]
+			dependencies: [
+				"3C1AEB73D0F9E814"
+			]
+			rewards: [
+				{
+					id: "588AB4056D610A5B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0F02C5DB3D303A0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "788016875AF2E48E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "56C874E6AAD6E53F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "52C5303F6FC36297"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iv_emitter"
 					}
 					count: 2L
 				}

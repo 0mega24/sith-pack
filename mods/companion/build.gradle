@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev.legacyforge'
 }
 
-version = '0.3.0'
+version = '0.4.0'
 group = 'dev.omega'
 base { archivesName = 'sithcompanion-1.20.1' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -35,6 +35,7 @@ legacyForge {
 mixin {
     add sourceSets.main, 'sithcompanion.refmap.json'
     config 'sithcompanion.mixins.json'
+    config 'sithcompanion.screens.mixins.json' // only looks: an update of another mod must not stop the game
 }
 
 configurations.testImplementation.extendsFrom configurations.implementation
@@ -49,11 +50,10 @@ dependencies {
     modImplementation 'curse.maven:ftb-teams-404468:7499810'
     modImplementation 'curse.maven:ftb-library-404465:8226927'
     modImplementation 'curse.maven:architectury-419699:5137938'
-    modCompileOnly 'curse.maven:quark-243121:6427817'
-    modCompileOnly 'curse.maven:zeta-968868:7335229'
     modImplementation 'curse.maven:curios-309927:6418456'
     modRuntimeOnly 'curse.maven:apothic-attributes-898963:5634071'
     modRuntimeOnly 'curse.maven:apothic-infinite-1494222:8569361'
+    modCompileOnly 'curse.maven:guideme-1173950:8204776'
     modCompileOnly 'maven.modrinth:fRiHVvU7:Axuu9I9R'
     modImplementation 'maven.modrinth:SzzJttH8:4yAbMXbz'
 }
@@ -69,4 +69,4 @@ processResources {
         }
     }
 }
-jar.manifest.attributes('MixinConfigs': 'sithcompanion.mixins.json')
+jar.manifest.attributes('MixinConfigs': 'sithcompanion.mixins.json,sithcompanion.screens.mixins.json')

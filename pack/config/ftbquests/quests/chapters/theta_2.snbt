@@ -5,364 +5,250 @@
 	group: "056526DD197EB852"
 	icon: {
 		Count: 1b
-		id: "minecraft:dragon_egg"
+		id: "minecraft:piglin_head"
 	}
 	id: "608E8440240285AA"
 	images: [
 		{
-			x: 10.5d
-			y: 4.425d
-			width: 24.5d
-			height: 10.325d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/theta_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "2521A7A5F8225CE3"
+			linked_quest: "2EA6CF9E6C872B39"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "660B8E41436E6091"
+			linked_quest: "614F893BFF81F419"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "0DEA944619858CAE"
-			title: "Pearl Diving"
-			x: 2.213d
-			y: 4.3d
+			id: "0F40BEE6FBD2C58F"
+			title: "Pay in Gold"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Hunt Endermen; warped forests are full of them. Stand under a 2-block roof so they cannot reach you."
+				"Drop a gold ingot near a piglin, or right-click it with one. It looks at the gold for a while, then throws something back: pearls, string, obsidian, sometimes a potion."
 			]
 			rewards: [
 				{
-					id: "48FCE357DCE15BAF"
+					id: "2242D023F7989D9E"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 2
 				}
 				{
-					id: "7C40010C03BA4529"
+					id: "5ED4BDB265303B5E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:ender_pearl"
-					}
-					count: 4
-				}
-				{
-					id: "35D24B372E9B81DF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "421B4FF52762667E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "69748050AB105407"
-					type: "kill"
-					entity: "minecraft:enderman"
-					value: 8L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:enderman"}
-					}
-				}
-				{
-					id: "6DE757B06C4A6C58"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:ender_pearl"
-					}
-					count: 12L
-				}
-			]
-		}
-		{
-			id: "4AF490B26FFB38A4"
-			title: "Eye Spy"
-			x: 6.037d
-			y: 4.3d
-			description: [
-				"Craft ender pearls with blaze powder, then throw an eye and follow it. Some break, which is very rude."
-			]
-			dependencies: [
-				"0DEA944619858CAE"
-			]
-			shape: "gear"
-			size: 1.35d
-			rewards: [
-				{
-					id: "7EAB64BAC74A6C0A"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "1619F8A038C4A667"
-					type: "choice"
-					table_id: 8631312161472293879L
-				}
-				{
-					id: "550F6CF8826B5133"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "00BAA389E97F5C12"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "65ECA333961895DF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:ender_eye"
-					}
-					count: 12L
-				}
-			]
-		}
-		{
-			id: "158CAC67E0210EC7"
-			title: "Where Eyes Sink"
-			x: 6.037d
-			y: 6.55d
-			description: [
-				"Dig down where the eyes sink, find the portal room and fill the empty frames."
-			]
-			dependencies: [
-				"4AF490B26FFB38A4"
-			]
-			rewards: [
-				{
-					id: "2ECA467CFC999ABE"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "6F1A006E9BC79FC0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:golden_apple"
-					}
-					count: 4
-				}
-				{
-					id: "04694C016EE5CE93"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "minecraft:gold_ingot"
 					}
 					count: 8
 				}
 				{
-					id: "1290ED32D0EF32F6"
+					id: "0C1C16726AB49B0C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "6C6F5D62F08EBC95"
-					type: "advancement"
-					advancement: "minecraft:story/follow_ender_eye"
-				}
-			]
-		}
-		{
-			id: "4731B49CBBCA15EE"
-			title: "Point of No Return"
-			x: 2.213d
-			y: 6.55d
-			description: [
-				"There is no way back until the dragon dies. Bring blocks, a bow, food and a water bucket."
-			]
-			dependencies: [
-				"158CAC67E0210EC7"
-			]
-			shape: "gear"
-			size: 1.35d
-			rewards: [
-				{
-					id: "01D3C202D9CC5691"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "41FD57D62C2CE6E5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:cobblestone"
-					}
-					count: 64
-				}
-				{
-					id: "344FEA2E562CC7F1"
-					type: "choice"
-					table_id: 2556410221603544188L
-				}
-				{
-					id: "2C783130E15FCD5A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "1AC71144DD6232EF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "36B51E35FD373C1E"
-					type: "dimension"
-					dimension: "minecraft:the_end"
+					id: "1332C9BCBFA29AF2"
+					type: "advancement"
+					advancement: "minecraft:nether/distract_piglin"
 				}
 			]
 		}
 		{
-			id: "044771BF2C31A2B3"
-			title: "Here Be Dragon"
-			x: 9.544d
-			y: 4.3d
+			id: "5A50BE38E221C467"
+			title: "Hands Off"
+			x: 11.04d
+			y: 5.309d
 			description: [
-				"Destroy the crystals on the pillars first, or the dragon heals. The End portal is in the Square One chapter."
+				"The mistake everybody makes: opening a chest or mining gold near piglins. Gold armor does not cover that, and they all attack at once. Look around first."
 			]
-			shape: "gear"
-			size: 1.35d
+			dependencies: [
+				"0F40BEE6FBD2C58F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:chest"
+			}
 			rewards: [
 				{
-					id: "6D2E5A90AAD8BF1E"
+					id: "1EB3A2E2C067EFEA"
 					type: "xp_levels"
-					xp_levels: 25
+					xp_levels: 1
 				}
 				{
-					id: "1670278B54677482"
+					id: "04A499E0F2A9234B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:elytra"
+						id: "minecraft:cooked_porkchop"
 					}
+					count: 8
 				}
 				{
-					id: "5D3FACC80B3F5459"
+					id: "5B180E0E7C226675"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:shulker_shell"
-					}
-					count: 4
-				}
-				{
-					id: "4C1D857A75A18545"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:dragon_heart"
-					}
-				}
-				{
-					id: "225EB057A49EC613"
-					type: "choice"
-					table_id: 7317622380186114523L
-				}
-				{
-					id: "2639DF241A1E897C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "37C92109262DD468"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "0C0E43FA7A92C5B3"
-					type: "kill"
-					entity: "minecraft:ender_dragon"
-					value: 1L
-					icon: {
+					id: "3B7E069C1ACB34A0"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6B92021E32627209"
+			title: "Crying Obsidian"
+			x: 14.7d
+			y: 5.77d
+			description: [
+				"Obsidian with purple tears. Piglins trade it, and it lies around ruined portals. It cannot make a portal, but it makes a respawn anchor."
+			]
+			dependencies: [
+				"5A50BE38E221C467"
+			]
+			rewards: [
+				{
+					id: "11C8F1396AE547AB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "62876569618A3E19"
+					type: "item"
+					item: {
 						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:ender_dragon"}
+						id: "minecraft:glowstone"
+					}
+					count: 4
+				}
+				{
+					id: "1C80BF695D189D2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "396ED49312C67263"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:crying_obsidian"
+					}
+					count: 6L
+				}
+			]
+		}
+		{
+			id: "68E9D3D87AB21994"
+			title: "A Bed for the Nether"
+			x: 17.682d
+			y: 7.737d
+			description: [
+				"A respawn anchor is your bed down there. Click it with glowstone blocks to charge it, then click it with an empty hand to set your spawn. In the Overworld it explodes."
+			]
+			dependencies: [
+				"6B92021E32627209"
+			]
+			rewards: [
+				{
+					id: "2349C092D786D33F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7CE4D9251A52E442"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone"
+					}
+					count: 4
+				}
+				{
+					id: "1C6492ADF6752E8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5C95DD1D0498163E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:respawn_anchor"
 					}
 				}
 			]
 		}
 		{
-			id: "1B7385CB94E63474"
-			title: "Bottled Breath"
-			x: 12.731d
-			y: 4.3d
+			id: "2262CF87B38E603D"
+			title: "Pig Castle"
+			x: 17.097d
+			y: 11.037d
 			description: [
-				"Scoop the purple cloud with glass bottles for enchanting and potions. Do not sniff to check freshness."
+				"A bastion is a big castle of black stone with gold inside. Piglins live there, and piglin brutes, the ones with axes. Brutes attack even if you wear gold."
 			]
 			dependencies: [
-				"044771BF2C31A2B3"
+				"68E9D3D87AB21994"
 			]
-			optional: true
 			rewards: [
 				{
-					id: "51CC192A0B9F7899"
+					id: "428FBBFDB9D7184B"
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
-					id: "4AB6D62D04253C34"
+					id: "5B0B3F0BCA1DD6B9"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:glass_bottle"
+						id: "minecraft:arrow"
 					}
-					count: 8
+					count: 32
 				}
 				{
-					id: "705FA84F77CD6EF1"
+					id: "41C2D6BC95B63D28"
 					type: "item"
 					item: {
 						Count: 1b
@@ -371,7 +257,7 @@
 					count: 5
 				}
 				{
-					id: "2514986BF13FBFFD"
+					id: "5C79D9EF1E6136EB"
 					type: "item"
 					item: {
 						Count: 1b
@@ -382,155 +268,200 @@
 			]
 			tasks: [
 				{
-					id: "1E9F582015FF4375"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:dragon_breath"
-					}
-					count: 3L
+					id: "359E4073CC6E12F3"
+					type: "structure"
+					structure: "minecraft:bastion_remnant"
 				}
 			]
 		}
 		{
-			id: "4C3473B4215E4642"
-			title: "Round Two"
-			x: 11.137d
-			y: 6.55d
+			id: "61DBB72FABBB1FC7"
+			title: "The Treasure Room"
+			x: 13.811d
+			y: 12.563d
 			description: [
-				"Craft 4 End Crystals and place them on the exit portal to bring the dragon back. It was not finished with you."
+				"Bastion chests hold gold, gear and the Netherite Upgrade template. Wall the piglins out with blocks first, then open the chests."
 			]
 			dependencies: [
-				"1B7385CB94E63474"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "4319ABCF4C4D0A69"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "29ECF477BCD678E1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:ghast_tear"
-					}
-					count: 4
-				}
-				{
-					id: "0DA9CAD014F9FCCE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "472472EA1F63404D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3389EA2A8254F5B8"
-					type: "advancement"
-					advancement: "minecraft:end/respawn_dragon"
-				}
-			]
-		}
-		{
-			id: "7B06B06DB038137F"
-			title: "Island Hopping"
-			x: 15.919d
-			y: 4.3d
-			description: [
-				"Kill the dragon, go through the small gateway portal and cross to the outer islands. The void does not do refunds."
+				"2262CF87B38E603D"
 			]
 			rewards: [
 				{
-					id: "08D163012E6D8459"
+					id: "1AD53D87DC4F711A"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 5
 				}
 				{
-					id: "43D572E9C8A3D892"
+					id: "7D6B21557F304F70"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:ender_pearl"
+						id: "minecraft:gold_ingot"
 					}
 					count: 8
 				}
 				{
-					id: "639C2FCD196723EE"
+					id: "7E9F9C0B6CE6C541"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3BABF7AD3A0676CE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "0725A1E356D3E680"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "22A35906C1E0778D"
+					id: "333993275F3515FF"
 					type: "advancement"
-					advancement: "minecraft:end/find_end_city"
+					advancement: "minecraft:nether/loot_bastion"
 				}
 			]
 		}
 		{
-			id: "00E6632B2BB60B9F"
-			title: "Free Bird"
-			x: 19.106d
-			y: 4.3d
+			id: "7DDA8C792DC42859"
+			title: "Ancient Debris"
+			x: 10.128d
+			y: 12.718d
 			description: [
-				"An End ship holds an elytra in a frame; boost with firework rockets. Gravity is now a suggestion."
+				"Dark brown ore around height 15 in the Nether. Only a diamond pickaxe mines it, and lava does not burn it. Dig long tunnels and look at every wall. TNT helps: see the side quest."
 			]
 			dependencies: [
-				"7B06B06DB038137F"
+				"61DBB72FABBB1FC7"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
-					id: "7B434FF96FFF93F5"
+					id: "6BA3066DFBA0A5AE"
 					type: "xp_levels"
-					xp_levels: 15
+					xp_levels: 8
 				}
 				{
-					id: "49D26AD89EE9FE35"
+					id: "14DD5D57A0B8630F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:firework_rocket"
+						id: "minecraft:gold_ingot"
 					}
-					count: 32
+					count: 16
 				}
 				{
-					id: "54800A7111D6C7A1"
-					type: "choice"
-					table_id: 5564585958593554116L
+					id: "273E481AE48C72E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
 				}
 				{
-					id: "7438E1F4F7997946"
+					id: "5770D45792A982F3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "75488B1158B4E299"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ancient_debris"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1CD8149ECE150F95"
+			title: "Netherite Scrap"
+			x: 6.634d
+			y: 11.583d
+			description: [
+				"Smelt ancient debris in a furnace or blast furnace. One debris gives one scrap."
+			]
+			dependencies: [
+				"7DDA8C792DC42859"
+			]
+			rewards: [
+				{
+					id: "1F8704ADD591E7B3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1A71BEA80F9D3213"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "0D571D5C692201D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6A3AB3725CC92308"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "60B109467167A853"
+			title: "Peak Metal"
+			x: 4.949d
+			y: 8.593d
+			description: [
+				"Four scrap and four gold make one ingot. In the smithing table, the template, a diamond tool or armor piece and the ingot make netherite. Copy the template before you use it."
+			]
+			dependencies: [
+				"1CD8149ECE150F95"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "20B6CDB5455EA3F0"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "2D5D504E80C9ADC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 8
+				}
+				{
+					id: "1E8F508369CB706D"
 					type: "item"
 					item: {
 						Count: 1b
@@ -539,7 +470,7 @@
 					count: 3
 				}
 				{
-					id: "69E62D92B59D9C54"
+					id: "029791A983E6B899"
 					type: "item"
 					item: {
 						Count: 1b
@@ -550,52 +481,113 @@
 			]
 			tasks: [
 				{
-					id: "53E91B43D18A7E2F"
+					id: "475C8A11AAFE207F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:elytra"
+						id: "minecraft:netherite_ingot"
+					}
+				}
+				{
+					id: "2587A1B924BC8B22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_upgrade_smithing_template"
 					}
 				}
 			]
 		}
 		{
-			id: "67394ED0B4A8B034"
-			title: "Pack and Go"
-			x: 17.512d
-			y: 6.55d
+			id: "4981526AD6F5876E"
+			title: "A Piglin in Your Bag"
+			x: 10.214d
+			y: 4.0d
 			description: [
-				"Two shulker shells and a chest make a box that keeps its items when broken. Moving day, solved."
+				"Easy Piglins lets you pick a piglin up: crouch and right-click it. It becomes an item you can carry home. Wear your gold while you do it."
+				""
+				"{\"text\": \"Helper page: Easy Villagers and Easy Piglins\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/villagers.md\"}}"
 			]
 			dependencies: [
-				"00E6632B2BB60B9F"
+				"0F40BEE6FBD2C58F"
 			]
 			rewards: [
 				{
-					id: "7F1BDC6BFDE3BC24"
+					id: "0817E455A0C5816C"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 3
 				}
 				{
-					id: "7BB4AB668D2103A4"
+					id: "692F40AB543F258D"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:shulker_shell"
+						id: "minecraft:gold_ingot"
 					}
-					count: 2
+					count: 4
 				}
 				{
-					id: "705D8EC19B6C3453"
+					id: "12EEA69BBF24D4AE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7CDDFE54E978AE2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_piglins:piglin"
+					}
+				}
+			]
+		}
+		{
+			id: "126BF8C094F8E184"
+			title: "The Barterer"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Easy Piglins' Barterer is a block that holds one piglin. Put the piglin in, give it gold, and it trades on its own at home. Press R for its recipe."
+				""
+				"{\"text\": \"Helper page: Easy Villagers and Easy Piglins\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/villagers.md\"}}"
+			]
+			dependencies: [
+				"4981526AD6F5876E"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "5BC3A5977A0292B7"
+					type: "xp_levels"
+					xp_levels: 5
 				}
 				{
-					id: "4D102DD2F5A0F526"
+					id: "064FAF3010E48B01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "5AE4C2B3687C250A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3C919FD860B293B3"
 					type: "item"
 					item: {
 						Count: 1b
@@ -606,15 +598,740 @@
 			]
 			tasks: [
 				{
-					id: "4012CFEDD7EFEF71"
+					id: "27CEF734022D0318"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:shulker_box"
+						id: "easy_piglins:barterer"
+					}
+				}
+			]
+		}
+		{
+			id: "5DE3586A071A5F4E"
+			title: "Trade Through Glass"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"The other way: build a small glass room near piglins in the Nether and throw gold out through a hole. They trade, and nobody can reach you."
+			]
+			dependencies: [
+				"4981526AD6F5876E"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "minecraft:glass"
+			}
+			rewards: [
+				{
+					id: "64D1D59D63C59C2C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "72B7368092E6309D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 16
+				}
+				{
+					id: "158716EC17D434F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "002A3408D0C1430B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6EF43DDDC2CA1354"
+			title: "Pearls From Piglins"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Piglins now and then throw ender pearls back for gold. A quiet way to collect pearls for the End."
+			]
+			dependencies: [
+				"0F40BEE6FBD2C58F"
+			]
+			rewards: [
+				{
+					id: "2AF3FC5E3B974FC5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1F74A8B3986B05F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "6B9DBF751DEE7056"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5F41D682FE90FDA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2051AB101C2BC97B"
+			title: "A Free Potion"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Piglins sometimes give a potion of fire resistance. Save it for debris hunting: with it, a fall into lava does not hurt."
+			]
+			dependencies: [
+				"0F40BEE6FBD2C58F"
+			]
+			rewards: [
+				{
+					id: "542846B7067A9A03"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7FA341E22ABD98A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "25E79855A62CD838"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "22EB4638490D199A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+					}
+				}
+			]
+		}
+		{
+			id: "3EB801BA8BE9A5D2"
+			title: "Brutes"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Piglin brutes carry gold axes and never calm down. Fight them in a doorway, one at a time, with a shield ready."
+			]
+			dependencies: [
+				"2262CF87B38E603D"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "0B6C60F137F9FB96"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "646BA4CC916C3A10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "75907B90F4A31C85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "11DEA8C628CFB1F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F2B910F352040CB"
+					type: "kill"
+					entity: "minecraft:piglin_brute"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:piglin_brute"}
+					}
+				}
+			]
+		}
+		{
+			id: "4C4E63C61B6C8F91"
+			title: "Pig Face"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"The snout armor trim template lies in bastion chests. In a smithing table it draws a pig face on armor. It is only for looks."
+			]
+			dependencies: [
+				"2262CF87B38E603D"
+			]
+			shape: "heart"
+			optional: true
+			rewards: [
+				{
+					id: "45AB46AF2B259490"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "20DB6E95FB5CFC4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "67E71B0B635C6F25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0D189591EF8FC3B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:snout_armor_trim_smithing_template"
+					}
+				}
+			]
+		}
+		{
+			id: "704BA41FEB221DC0"
+			title: "Gilded by Bang"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"Drop blackstone and a gold ingot on the floor next to TNT and light it. One gilded blackstone comes out: bastion walls without the piglins."
+			]
+			dependencies: [
+				"2262CF87B38E603D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:gilded_blackstone"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "253DBC74CB17C4FD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "38B7B250E79D453A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blackstone"
+					}
+					count: 16
+				}
+				{
+					id: "450AC8C24E28E813"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6056AFFD4A5A5AA4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3ACC86F21841D1C2"
+			title: "Look Closer"
+			x: 20.5d
+			y: 14.0d
+			description: [
+				"Mekanism meets Sith Companion: one pressed blackstone from the Compactor, in an Enrichment Chamber, gives eight gilded blackstone."
+				""
+				"{\"text\": \"Helper page: Mekanism: More Metal from One Ore\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/ores.md\"}}"
+			]
+			dependencies: [
+				"704BA41FEB221DC0"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mekanism:enrichment_chamber"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "7B5FBB07867EF9FD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "07AC79652BF180D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blackstone"
+					}
+					count: 16
+				}
+				{
+					id: "0A31FEEE17728401"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "58D9258472BEFEFC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4C0240F616CEEFB3"
+			title: "Copy the Template"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"The template is used up in the smithing table. Seven diamonds, one netherrack and the template make two. Always copy one before you upgrade."
+			]
+			dependencies: [
+				"61DBB72FABBB1FC7"
+			]
+			rewards: [
+				{
+					id: "708E4AC26D0C3784"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7A2232BEAFB6E7EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherrack"
+					}
+					count: 8
+				}
+				{
+					id: "1D31B494DDACFA51"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "76080CDAB0363165"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5DED73A09E768AF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "101F1F8CCCACBA3A"
+			title: "A Very Good Song"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"The music disc Pigstep only lies in bastion chests. Put it in a jukebox and listen."
+			]
+			dependencies: [
+				"61DBB72FABBB1FC7"
+			]
+			shape: "heart"
+			optional: true
+			rewards: [
+				{
+					id: "0083BC1674F661FD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2C93C0D660181D80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:jukebox"
+					}
+				}
+				{
+					id: "7598478DFC80C4AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "581E3FD2417E169F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:music_disc_pigstep"
+					}
+				}
+			]
+		}
+		{
+			id: "334D72B5A273FA54"
+			title: "More TNT"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Drop one TNT and one gunpowder on the floor next to lit TNT. Four TNT come out. Blow long tunnels at height 15 and debris stays, because it does not break."
+			]
+			dependencies: [
+				"7DDA8C792DC42859"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:tnt"
+			}
+			rewards: [
+				{
+					id: "5D6F6CD1270DEBF4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1742218DC4D74527"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 4
+				}
+				{
+					id: "61503FBD2B694812"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5A4E776C8EB07D6A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "71F0FD7AB5FB066E"
+			title: "Hidden in the Rock"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"GregTech meets Sith Companion: eight pressed netherrack and sixteen magma blocks in an MV Assembler give four ancient debris. No tunnels needed."
+			]
+			dependencies: [
+				"1CD8149ECE150F95"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:ancient_debris"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "41CD8A4DE2EACA7F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0504E1BC75C185D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:magma_block"
+					}
+					count: 8
+				}
+				{
+					id: "24E6E3EF9DB055E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5AE71A0F8E7EDF7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "78B71F23A56B40FE"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "341A705894167D39"
+			title: "Cheaper Netherite"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Powah meets EvilCraft: three netherite scrap, two gold and a Dark Gem in a powered Energizing Orb make one ingot. That is one scrap less than the grid."
+			]
+			dependencies: [
+				"60B109467167A853"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:netherite_ingot"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "4B3B1441F7AFF063"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "07226B313BF1CA29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "547CB35BF17C0A7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5918F4E81AAB25AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2ADDD6171B545183"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3540EA6BD03B1805"
+			title: "Floats on Lava"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Netherite gear does not burn. Dropped in lava, it floats on top. Upgrade a diamond chestplate in the smithing table."
+			]
+			dependencies: [
+				"60B109467167A853"
+			]
+			rewards: [
+				{
+					id: "080E97B05BD43C69"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2D197261F22E53D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "05E3F35AA1B9BA05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7D59143BA363E7B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "686F9AB8E3FCC5C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "3D8F8CEA4DCAA9D9"
+			title: "Point Home"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Press R on the lodestone: it costs a netherite ingot. Click it with a compass, and that compass points to it forever, also in the Nether."
+			]
+			dependencies: [
+				"60B109467167A853"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "46277DE885D00BAB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "207E8DA17815679F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:compass"
+					}
+				}
+				{
+					id: "4A254B1C438E0D89"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "177CA1FC47357770"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lodestone"
 					}
 				}
 			]
 		}
 	]
-	title: "The First Dragon"
+	title: "Friends of Gold"
 }

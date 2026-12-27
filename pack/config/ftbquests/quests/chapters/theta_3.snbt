@@ -1,0 +1,1335 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "theta_3"
+	group: "056526DD197EB852"
+	icon: {
+		Count: 1b
+		id: "minecraft:brewing_stand"
+	}
+	id: "2F2305535B35EA2D"
+	images: [
+		{
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/theta_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "167335E5B63AB561"
+			linked_quest: "10CB50AC039AC980"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "2E07242B9CAFB73A"
+			linked_quest: "4352B8CADE2F0746"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "07C90D7EFAE54C78"
+			linked_quest: "50E43ABA7B68ABD3"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "10FC9C81E3E83A52"
+			title: "Nether Wart"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"A red plant on soul sand, near the stairs of Nether fortresses. Bring some home and plant it on soul sand: it grows in the Overworld too. Every potion starts with it."
+			]
+			rewards: [
+				{
+					id: "6A82447E6379BF13"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "179405C8CD46C891"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 16
+				}
+				{
+					id: "2F05882E79F57AFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "51CF4D6E87CE2EA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "440FFCD554267AF0"
+			title: "Glass Bottles"
+			x: 4.825d
+			y: 11.3d
+			description: [
+				"Three glass in a V shape make three bottles. Right-click water with a bottle to fill it."
+			]
+			dependencies: [
+				"10FC9C81E3E83A52"
+			]
+			rewards: [
+				{
+					id: "0748552D0F697827"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6B4D599B4CAE3CD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 6
+				}
+				{
+					id: "69B8BAE56A47CFD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17414D6EF1C9691C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 6L
+				}
+			]
+		}
+		{
+			id: "3BF973E90D1A0C92"
+			title: "Where It Stands"
+			x: 7.05d
+			y: 9.15d
+			description: [
+				"Press R on the brewing stand: one blaze rod and cobblestone. Put it in a corner with water and a chest close by. You will come back often."
+				""
+				"{\"text\": \"Helper page: The Job: Potions\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/potions.md\"}}"
+			]
+			dependencies: [
+				"440FFCD554267AF0"
+			]
+			rewards: [
+				{
+					id: "7540105C40436C4C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "71CDFADD456D7202"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 8
+				}
+				{
+					id: "2DDF4E6BEBF12479"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1A3BA364827F085D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:brewing_stand"
+					}
+				}
+			]
+		}
+		{
+			id: "0B60BF5B65DE75A4"
+			title: "Feed It Powder"
+			x: 9.275d
+			y: 11.3d
+			description: [
+				"The stand runs on blaze powder: one in the top left slot lasts for twenty brews. No powder, no bubbles."
+			]
+			dependencies: [
+				"3BF973E90D1A0C92"
+			]
+			rewards: [
+				{
+					id: "2F9C0FF67ADFF3A7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2A98004C12523950"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 2
+				}
+				{
+					id: "235AE2F5D6CB5B4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "540865212649024E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "3546E206835FB32C"
+			title: "Awkward Potion"
+			x: 11.5d
+			y: 9.15d
+			description: [
+				"Three water bottles in the bottom slots, Nether Wart on top. Wait for the bubbles. It does nothing yet: it is the base of almost every potion."
+			]
+			dependencies: [
+				"0B60BF5B65DE75A4"
+			]
+			rewards: [
+				{
+					id: "70DB5E2749E1C1CC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "67014DA4FB0639C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 4
+				}
+				{
+					id: "5541CF554A0384A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0343A06FB62219A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:awkward"}
+					}
+				}
+			]
+		}
+		{
+			id: "3A6764AEF981D386"
+			title: "The Real Thing"
+			x: 13.725d
+			y: 11.3d
+			description: [
+				"Put awkward potions back in and add one thing on top: sugar for speed, a golden carrot for night vision. Press U on an item to see what it brews."
+				""
+				"{\"text\": \"Helper page: The Job: Potions\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/potions.md\"}}"
+			]
+			dependencies: [
+				"3546E206835FB32C"
+			]
+			rewards: [
+				{
+					id: "4AEF548F90AF055C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0683DAB850E8C7C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 12
+				}
+				{
+					id: "04F1DA2F11B4F1AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6FF572B415A9D973"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62BCC4DD3F43C006"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:brewing_stand"
+					}
+				}
+				{
+					id: "710BEBCA005BE407"
+					type: "advancement"
+					advancement: "minecraft:nether/brew_potion"
+				}
+			]
+		}
+		{
+			id: "5D6002C29529EED1"
+			title: "Longer or Stronger"
+			x: 15.95d
+			y: 9.15d
+			description: [
+				"Brew redstone dust into a finished potion and it lasts longer. Glowstone dust makes it stronger but shorter. You get one or the other, not both."
+			]
+			dependencies: [
+				"3A6764AEF981D386"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:redstone"
+			}
+			rewards: [
+				{
+					id: "5FF9021E00C47609"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "595623A0F0D034E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 8
+				}
+				{
+					id: "1A772EB1042D07E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3E3980F56865709C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "406306D808B582FB"
+			title: "Throw It"
+			x: 18.175d
+			y: 11.3d
+			description: [
+				"Gunpowder turns a potion into a splash potion. Throw it, and everyone near it gets the effect, friends too. Good for healing two people at once."
+			]
+			dependencies: [
+				"5D6002C29529EED1"
+			]
+			rewards: [
+				{
+					id: "3E3640BA28E45623"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3FA490E8FEFD1D40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 4
+				}
+				{
+					id: "63E919AE16FD4E5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5F68D8B7DC479CFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+					}
+				}
+			]
+		}
+		{
+			id: "0E9181457D159186"
+			title: "A Potion Belt"
+			x: 20.4d
+			y: 9.15d
+			description: [
+				"Carry three: healing for bad moments, fire resistance for the Nether, night vision for caves. Melon, magma cream and golden carrot."
+			]
+			dependencies: [
+				"406306D808B582FB"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "10CA47D094172427"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5A9321E9108E4849"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 4
+				}
+				{
+					id: "103B347717796B0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "508ECCA81B1FC87F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3EF4DC74ED12BC6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:healing"}
+					}
+				}
+				{
+					id: "17BF1D1EACA28CDA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:fire_resistance"}
+					}
+				}
+				{
+					id: "4DFB7353E6C21FE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:night_vision"}
+					}
+				}
+			]
+		}
+		{
+			id: "02222668D3D38C92"
+			title: "Potion Brewer"
+			x: 17.357d
+			y: 15.8d
+			description: [
+				"Industrial Foregoing meets plain brewing: its Potion Brewer brews with power, from water and the ingredients you give it. Needs Plastic, see Upsilon."
+			]
+			dependencies: [
+				"3A6764AEF981D386"
+			]
+			rewards: [
+				{
+					id: "658434A4172A3D62"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "75BD7129C42EB063"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 8
+				}
+				{
+					id: "61C4CEC3C1E86307"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "692C16F6C86311B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1A76F776D852C5F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:potion_brewer"
+					}
+				}
+			]
+		}
+		{
+			id: "7BF05E50AA27E5F7"
+			title: "Power From Potions"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"Industrial Foregoing's Potion Mycelial Generator turns potions into power. A use for the ones you brewed by mistake. Needs Plastic too."
+			]
+			dependencies: [
+				"02222668D3D38C92"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "21B3B0934F089E3F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "74A86021E0E4EB4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "718F916B10A18DCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "61D2AB612F47D059"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mycelial_potion"
+					}
+				}
+			]
+		}
+		{
+			id: "3024FDC83E75F08F"
+			title: "Potion Jar"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"Ars Nouveau meets plain brewing: a Potion Jar holds many doses of one potion. Click it with a potion to fill it, and with a glass bottle to take one out."
+			]
+			dependencies: [
+				"02222668D3D38C92"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "47A5475EB7A17E51"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7F42941A6A4AF5A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "56C2131DC4F6DB4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "27E829A66A59E157"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:potion_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "755DEA110C5DA956"
+			title: "Two in One"
+			x: 19.7d
+			y: 15.8d
+			description: [
+				"Ars Nouveau's Potion Melder mixes two potions from jars into one with both effects. Read its page in the Worn Notebook to see where the jars go."
+			]
+			dependencies: [
+				"02222668D3D38C92"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "428A58D4C13D9F24"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "380329602ACA61EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "69FFC4EC7CFC3F83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "76FDB8F58F5E2596"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0CF63A453FB95058"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:potion_melder"
+					}
+				}
+			]
+		}
+		{
+			id: "5F364E3574BB118A"
+			title: "Glistering Melon"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"A melon slice ringed with eight gold nuggets. In an awkward potion it brews healing: hearts back at once."
+			]
+			dependencies: [
+				"3546E206835FB32C"
+			]
+			rewards: [
+				{
+					id: "235F48FCD0250574"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7A24C40B355003CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_nugget"
+					}
+					count: 9
+				}
+				{
+					id: "5909F0D3BA3B423F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3B3CC918166471B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glistering_melon_slice"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "067F1945E32BBB3F"
+			title: "Magma Cream"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Slime ball and blaze powder make magma cream; magma cubes in the Nether drop it too. In an awkward potion it brews fire resistance."
+			]
+			dependencies: [
+				"3546E206835FB32C"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "65B2EE6B30C4C4F4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3EC66471EF023D6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:slime_ball"
+					}
+					count: 2
+				}
+				{
+					id: "685FCFAA74BD4D9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3FCC36540250E0E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:magma_cream"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "5ED2AE90C5E55E0D"
+			title: "Forgot the Wart"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"The mistake everybody makes: water and an ingredient without wart. That makes a mundane potion, and it does nothing at all. Wart first, always."
+			]
+			dependencies: [
+				"3546E206835FB32C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:nether_wart"
+			}
+			rewards: [
+				{
+					id: "20D6C20569B2ED8E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1F93655F7DE7437E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 4
+				}
+				{
+					id: "79082E90CE43DA13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "36BBC5C959C3BEE0"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2CBF67D486D30DF7"
+			title: "Strength"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Blaze powder works twice: as fuel in the left slot, and on top of an awkward potion it brews strength. Your hits do more."
+			]
+			dependencies: [
+				"0B60BF5B65DE75A4"
+			]
+			rewards: [
+				{
+					id: "3C280DC970EA6B5A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1702B89A02F3E856"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 2
+				}
+				{
+					id: "3B087E25A3C9542D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1B5A1E5588697C2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:strength"}
+					}
+				}
+			]
+		}
+		{
+			id: "5BB932D3C9C105B5"
+			title: "Water at Hand"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Fill a cauldron with a water bucket, then click it with bottles: one bucket fills three. Handy next to the stand when there is no pond."
+			]
+			dependencies: [
+				"440FFCD554267AF0"
+			]
+			rewards: [
+				{
+					id: "605B4618DEED2A81"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3B49E71A23870136"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 3
+				}
+				{
+					id: "00C77B92BC188B42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "18A0E46546ED3AE3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cauldron"
+					}
+				}
+			]
+		}
+		{
+			id: "693BD3C0D1D38934"
+			title: "Ghast Tear"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"Ghasts sometimes drop a tear. In an awkward potion it brews regeneration. Ghasts often die over lava, so fight them above solid ground."
+			]
+			dependencies: [
+				"3A6764AEF981D386"
+			]
+			rewards: [
+				{
+					id: "4BEEFC815BCF856F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4BAB65975EBE073C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "69CFB3B66899CFA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "048C52F62DED78A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ghast_tear"
+					}
+				}
+			]
+		}
+		{
+			id: "78574C97BE66DF38"
+			title: "Corrupted Tear"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"An EvilCraft trick: a ghast tear and 1,000 mB of blood in the Blood Infuser become a Corrupted Tear, a second road into EvilCraft machines. The Infuser is in Omicron."
+			]
+			dependencies: [
+				"693BD3C0D1D38934"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "evilcraft:corrupted_tear"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "03AA3149EE96F702"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3E09CDE961AE294E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ghast_tear"
+					}
+				}
+				{
+					id: "72D60E29E2849921"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "535E97FF17398790"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E35186AFEA19017"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6C64A0D3F73D8037"
+			title: "Fermented Eye"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"A spider eye, sugar and a brown mushroom make it. It turns potions bad: speed into slowness, healing into harming, night vision into invisibility."
+			]
+			dependencies: [
+				"3A6764AEF981D386"
+			]
+			rewards: [
+				{
+					id: "282B9615F5251273"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1C1CD26AFA2D26F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spider_eye"
+					}
+					count: 2
+				}
+				{
+					id: "72233EBB2CBB4BD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7F268A794B0CAE8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:fermented_spider_eye"
+					}
+				}
+			]
+		}
+		{
+			id: "15922CA800511884"
+			title: "Weakness"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"A fermented spider eye in a plain water bottle, no wart, makes weakness. Splash it on a zombie villager, then feed it a golden apple, and it is cured."
+			]
+			dependencies: [
+				"6C64A0D3F73D8037"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7B5DEAB060A99E7B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2808C62A0655D9BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "60D67C6945572548"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0DF15A3B6237D200"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {Potion:"minecraft:weakness"}
+					}
+				}
+			]
+		}
+		{
+			id: "050F113643828B34"
+			title: "Slow Falling"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"A phantom membrane in an awkward potion. You fall like a feather. Phantoms come to players who have not slept for a few nights."
+			]
+			dependencies: [
+				"5D6002C29529EED1"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0FAEE01C06B80DDE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "72363636333CF3A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:phantom_membrane"
+					}
+				}
+				{
+					id: "5D6477D7B6BE14ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "41C2E4DE2ABF280A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:slow_falling"}
+					}
+				}
+			]
+		}
+		{
+			id: "4EB6A6FC34BC5382"
+			title: "It Stays"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Dragon's breath turns a splash potion into a lingering one: a cloud on the floor that stays for a while. The breath comes from the dragon page."
+			]
+			dependencies: [
+				"406306D808B582FB"
+				"1B7385CB94E63474"
+				"1B7385CB94E63474"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7119801FEA766782"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3F9BC92A002F0516"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "60703048020B93C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "48E196BD307E0EDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "092CD936BFCBA5DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lingering_potion"
+					}
+				}
+			]
+		}
+		{
+			id: "2186C6A5F826BE8E"
+			title: "Arrows With a Twist"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Eight arrows around one lingering potion make eight tipped arrows. Each arrow gives the potion's effect to what it hits."
+			]
+			dependencies: [
+				"4EB6A6FC34BC5382"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5DC6159E6D273146"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6811B423B24984E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "38A6CB4799C08968"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "12F578CA96785B18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tipped_arrow"
+					}
+					count: 8L
+				}
+			]
+		}
+	]
+	title: "A Potion for Everything"
+}

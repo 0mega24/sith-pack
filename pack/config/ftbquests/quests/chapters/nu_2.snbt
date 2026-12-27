@@ -10,28 +10,45 @@
 	id: "665DA8E1B8C2F5A8"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/nu_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "08087AB4B8A566CA"
+			linked_quest: "1BD2E8E27C01043A"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "2CAED9034B8119D5"
+			linked_quest: "76D493C88ED33912"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "439417907378BA2B"
 			title: "Altar Ego"
-			x: 2.85d
-			y: 4.3d
+			x: 14.2d
+			y: 4.0d
 			description: [
-				"Throw the ingredients on the Runic Altar and aim a spreader at it. Then add livingrock and tap it with the wand."
+				"The Runic Altar makes runes. Place it near your pool and put a spreader next to it, aimed at the altar the same way as at a pool. It needs mana for every rune."
+				""
+				"{\"text\": \"Helper page: Botania: Runic Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/runic-altar.md\"}}"
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "44295EE15AF4CAEC"
@@ -78,15 +95,65 @@
 			]
 		}
 		{
-			id: "7DE1ED349C8889DD"
-			title: "Elementary Runes"
-			x: 6.675d
-			y: 4.3d
+			id: "746A8C2D278648BF"
+			title: "How the Altar Works"
+			x: 14.2d
+			y: 7.96d
 			description: [
-				"Make the runes of water, fire, earth and air. The altar returns any runes used as ingredients, a rare example of honest magic."
+				"Throw the items of a rune on the altar with Q. When the mana bar is full, throw one livingrock on it, then right-click the altar with the wand. Forget the livingrock and nothing happens."
+				""
+				"{\"text\": \"Helper page: Botania: First Mana\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/mana.md\"}}"
 			]
 			dependencies: [
 				"439417907378BA2B"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "botania:twig_wand"
+			}
+			rewards: [
+				{
+					id: "4AC617C61617E071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4E1CDF7141419EA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingrock"
+					}
+					count: 16
+				}
+				{
+					id: "1C0179D4EF0E3EC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "60892AC559CBB452"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7DE1ED349C8889DD"
+			title: "Elementary Runes"
+			x: 14.8d
+			y: 9.94d
+			description: [
+				"Make the runes of water, fire, earth and air. Press R on each rune for its items. Runes used inside other runes come back to you, so they are not lost."
+			]
+			dependencies: [
+				"746A8C2D278648BF"
 			]
 			rewards: [
 				{
@@ -160,10 +227,12 @@
 		{
 			id: "54EF033146C09D6D"
 			title: "Rune of Mana"
-			x: 10.5d
-			y: 4.3d
+			x: 14.8d
+			y: 13.9d
 			description: [
-				"Put five manasteel ingots and a mana pearl on the altar. It sits outside the usual rune family, like a favourite cousin."
+				"Put manasteel ingots and a mana pearl on the altar. The Rune of Mana goes into the plate, the rings and much more."
+				""
+				"{\"text\": \"Helper page: Botania: Runic Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/runic-altar.md\"}}"
 			]
 			dependencies: [
 				"7DE1ED349C8889DD"
@@ -205,15 +274,448 @@
 			]
 		}
 		{
-			id: "2C5800ABA6EC0C89"
-			title: "Season Tickets"
-			x: 14.325d
-			y: 4.3d
+			id: "51B9EA65D98E2800"
+			title: "A Checkered Floor"
+			x: 19.2d
+			y: 13.9d
 			description: [
-				"Make the four season runes, the tier 2 set. Each one needs two element runes."
+				"The plate stands on a 3 by 3 floor. Livingrock goes in the middle and the four corners; Lapis Lazuli blocks go in the four spots between them."
 			]
 			dependencies: [
 				"54EF033146C09D6D"
+			]
+			rewards: [
+				{
+					id: "67A95EC2A60E1B9F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3CCDF324014E6FF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 9
+				}
+				{
+					id: "6F1A34A800FBAA6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "57C9C7EB17556F65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_block"
+					}
+					count: 4L
+				}
+				{
+					id: "5A18233F5FBFC990"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:livingrock"
+					}
+					count: 5L
+				}
+			]
+		}
+		{
+			id: "4410B1F5A69F82C8"
+			title: "Checkmate Plate"
+			x: 19.2d
+			y: 9.94d
+			description: [
+				"Craft the Terrestrial Agglomeration Plate and put it on top of the middle livingrock. If one block of the floor is wrong, the plate will not work."
+				""
+				"{\"text\": \"Helper page: Botania: Terrestrial Plate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/terra-plate.md\"}}"
+			]
+			dependencies: [
+				"51B9EA65D98E2800"
+			]
+			rewards: [
+				{
+					id: "4B090F716D912D61"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7EDC836D2F2174D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_diamond"
+					}
+					count: 2
+				}
+				{
+					id: "4F833C49028D4A0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4AF2395181D20547"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4AFFC7D4CFA50491"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terra_plate"
+					}
+				}
+			]
+		}
+		{
+			id: "465ACEF3DEAEEE07"
+			title: "Feed the Plate"
+			x: 18.6d
+			y: 7.96d
+			description: [
+				"The plate takes mana from a spark. Put a spark on the plate and one on a pool near it. You can also aim spreaders at it. One terrasteel ingot takes 500,000 mana, so let the pool fill first."
+			]
+			dependencies: [
+				"4410B1F5A69F82C8"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "botania:spark"
+			}
+			rewards: [
+				{
+					id: "4E330D1AEDE0F535"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5CDF7FEB76DE302E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:spark"
+					}
+					count: 2
+				}
+				{
+					id: "66E02F8C736F68DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6DF8FF277964291B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "15DED650A920D586"
+			title: "Terra Firma"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"Drop one manasteel ingot, one mana pearl and one mana diamond on the plate. It glows while it drinks mana. Do not pick the items up halfway, or the mana is lost."
+				""
+				"{\"text\": \"Helper page: Botania: Terrestrial Plate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/terra-plate.md\"}}"
+			]
+			dependencies: [
+				"465ACEF3DEAEEE07"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "48DE75F4DB2800A8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6ED1F03FAB1DB989"
+					type: "choice"
+					table_id: 5773082203641435034L
+				}
+				{
+					id: "5710267AA4026328"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6C710C2D0CB22262"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A117D0EC17BCE0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terrasteel_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "3B96034149F9F100"
+			title: "Air From Ars"
+			x: 17.0d
+			y: 5.98d
+			description: [
+				"Ars Nouveau meets Botania: string, an Ars air essence and a source gem on the altar make three Air Runes at once. Easier than the normal way."
+			]
+			dependencies: [
+				"439417907378BA2B"
+			]
+			rewards: [
+				{
+					id: "48013E6A0164CEC1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0DCBF60245AD0036"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:air_essence"
+					}
+					count: 2
+				}
+				{
+					id: "3FDB4B47DC070B16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "63E0B82FC71CF68C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_air"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "02C315D6B320083A"
+			title: "Fire From Steel"
+			x: 14.8d
+			y: 5.98d
+			description: [
+				"GregTech and Ars Nouveau meet on the altar: a steel plate, blaze powder and an Ars fire essence give three Fire Runes."
+			]
+			dependencies: [
+				"3B96034149F9F100"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "2BC3EA9A5FD12D1E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "715EF5AEB9FFEF0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 4
+				}
+				{
+					id: "42565073A84A5FE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5545C7D15764CDFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_fire"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "519CBC7BADCA24B2"
+			title: "Three at a Time"
+			x: 16.4d
+			y: 4.0d
+			description: [
+				"Six more runes have an Ars Nouveau recipe: one item, an Ars essence or source gem, and manasteel. Press R on the Rune of Earth or Spring and look for the version that gives three."
+			]
+			dependencies: [
+				"3B96034149F9F100"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "0D96AD4752E0C87D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4318442CAC4E85C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "41B6F7ED0D9973AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "71352D2FD5E97BF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_earth"
+					}
+					count: 3L
+				}
+				{
+					id: "1AF90827B849D3FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_spring"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "6B14046A34B92112"
+			title: "Sins With a Dark Gem"
+			x: 18.6d
+			y: 11.92d
+			description: [
+				"EvilCraft meets Botania: each sin rune also has a recipe with one plain item, a mana diamond and an EvilCraft Dark Gem. Cake for gluttony, gold for greed."
+			]
+			dependencies: [
+				"3B96034149F9F100"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "06805E8E26E0FE42"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2297473F190179C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 2
+				}
+				{
+					id: "0F923218BD0C9399"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3985F6B5FBB889F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_gluttony"
+					}
+				}
+				{
+					id: "0FEF3845EF6A4DD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_sloth"
+					}
+				}
+			]
+		}
+		{
+			id: "2C5800ABA6EC0C89"
+			title: "Season Tickets"
+			x: 14.2d
+			y: 11.92d
+			description: [
+				"The four season runes are the second step. Each one is made from two element runes and a few seasonal things. Press R on each to see which."
+			]
+			dependencies: [
+				"7DE1ED349C8889DD"
 			]
 			rewards: [
 				{
@@ -287,10 +789,10 @@
 		{
 			id: "1B3D7E2167EB7530"
 			title: "Sinfully Useful"
-			x: 18.15d
-			y: 4.3d
+			x: 12.0d
+			y: 11.92d
 			description: [
-				"Craft Greed and Pride, two of the tier 3 runes. They feed the Orechid and the machines, so virtue can wait."
+				"Greed and Pride are two of the seven sin runes, the third step. The Orechid wants both. Press R on them, or use the Dark Gem way."
 			]
 			dependencies: [
 				"2C5800ABA6EC0C89"
@@ -349,30 +851,33 @@
 			]
 		}
 		{
-			id: "4410B1F5A69F82C8"
-			title: "Checkmate Plate"
-			x: 2.212d
-			y: 7.55d
+			id: "0257AFF3B3B192AD"
+			title: "Mine Your Garden"
+			x: 12.6d
+			y: 9.94d
 			description: [
-				"Put the Terrestrial Agglomeration Plate on a 3x3 checkerboard of livingrock and lapis blocks. Chess skills not required."
+				"The Orechid turns stone near it into ore, and eats a lot of mana for it. Put a few blocks of stone around it and a spark or spreader to feed it."
+			]
+			dependencies: [
+				"1B3D7E2167EB7530"
 			]
 			rewards: [
 				{
-					id: "4B090F716D912D61"
+					id: "09986432DA35781B"
 					type: "xp_levels"
 					xp_levels: 6
 				}
 				{
-					id: "7EDC836D2F2174D9"
+					id: "59AAA0BC9F0CDE14"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:mana_diamond"
+						id: "minecraft:stone"
 					}
-					count: 2
+					count: 64
 				}
 				{
-					id: "4F833C49028D4A0D"
+					id: "3313C324C6271118"
 					type: "item"
 					item: {
 						Count: 1b
@@ -381,7 +886,7 @@
 					count: 6
 				}
 				{
-					id: "4AF2395181D20547"
+					id: "6E84B7889AB35367"
 					type: "item"
 					item: {
 						Count: 1b
@@ -392,80 +897,429 @@
 			]
 			tasks: [
 				{
-					id: "4AFFC7D4CFA50491"
+					id: "7A41DE9FDBCD826B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:terra_plate"
+						id: "botania:orechid"
 					}
 				}
 			]
 		}
 		{
-			id: "15DED650A920D586"
-			title: "Terra Firma"
-			x: 6.037d
-			y: 7.55d
+			id: "43EE393876A8FF28"
+			title: "Spark Augments"
+			x: 16.4d
+			y: 11.92d
 			description: [
-				"Drop manasteel, a mana pearl and a mana diamond on the plate, then feed it lots of mana with sparks. Do not pick the items back up, or the mana is lost."
+				"An augment changes what a spark does: one pushes mana out, one pulls it in, one feeds players. Right-click a spark with it. Press U on one to read which is which."
 			]
 			dependencies: [
-				"4410B1F5A69F82C8"
+				"7DE1ED349C8889DD"
 			]
-			shape: "diamond"
-			size: 1.35d
+			size: 0.85d
+			optional: true
 			rewards: [
 				{
-					id: "48DE75F4DB2800A8"
+					id: "61DDC558A890EF14"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 2
 				}
 				{
-					id: "6ED1F03FAB1DB989"
-					type: "choice"
-					table_id: 5773082203641435034L
-				}
-				{
-					id: "5710267AA4026328"
+					id: "05D5939A5683A453"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "botania:spark"
 					}
 					count: 2
 				}
 				{
-					id: "6C710C2D0CB22262"
+					id: "6009BA6E1DE659C1"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "77929C3F58F98D39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:spark_upgrade_dispersive"
+					}
+				}
+			]
+		}
+		{
+			id: "0D1E6665ABBF8E0C"
+			title: "Faster Crops"
+			x: 12.0d
+			y: 7.96d
+			description: [
+				"The Agricarnation makes crops near it grow faster, using mana. Plant it in the middle of a field and keep a spreader or pool near it."
+			]
+			dependencies: [
+				"7DE1ED349C8889DD"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "4CBAA08A8DD1A89C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1E082140A63182B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "2CB2C62E001FD85E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0BADC75BB8CD38EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:agricarnation"
+					}
+				}
+			]
+		}
+		{
+			id: "77BD0233BF17BE11"
+			title: "Sand Into Clay"
+			x: 12.6d
+			y: 5.98d
+			description: [
+				"The Clayconia turns sand near it into clay balls. Put it on a patch of sand with a Hopperhock next to it to pick the clay up."
+			]
+			dependencies: [
+				"0D1E6665ABBF8E0C"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "58760E5EE8621B8C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6066E63B06911145"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sand"
+					}
+					count: 32
+				}
+				{
+					id: "5D342DE2B3E00A5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7BAD421594723F17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:clayconia"
+					}
+				}
+			]
+		}
+		{
+			id: "69C2A53F25CE9D1D"
+			title: "Hot Furnaces"
+			x: 16.4d
+			y: 7.96d
+			description: [
+				"The Exoflame makes furnaces near it smelt faster with mana and no coal. Plant it between a few furnaces."
+			]
+			dependencies: [
+				"02C315D6B320083A"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "63044A1FAD943DDC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6170B58703C0D602"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:furnace"
+					}
+					count: 2
+				}
+				{
+					id: "58B2C7CC8EF78F2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "03EEC104183CB59C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:exoflame"
+					}
+				}
+			]
+		}
+		{
+			id: "51728D98FB45BFF1"
+			title: "Mana Potions"
+			x: 17.0d
+			y: 13.9d
+			description: [
+				"The Botanical Brewery makes potions with mana instead of a brewing stand. Put a Managlass Vial in it, then throw in the items. Press U on it for the brews."
+			]
+			dependencies: [
+				"54EF033146C09D6D"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "77F909DE56DB785C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5F7E1407E080F96E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:vial"
+					}
+					count: 4
+				}
+				{
+					id: "2A532BB745F205C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7EF88C5EBE3C40A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:brewery"
+					}
+				}
+			]
+		}
+		{
+			id: "6DBC48BAC204E1D0"
+			title: "Alchemy Catalyst"
+			x: 12.6d
+			y: 13.9d
+			description: [
+				"Place this block right under a pool. Things thrown in that pool then change into other things, like one seed into another. Press U on it for the list."
+			]
+			dependencies: [
+				"54EF033146C09D6D"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "40C5BE0233B5E08B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "55C30ACBB9CD78AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 8
+				}
+				{
+					id: "35A369960F6332B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "71BE20F6E4FAD8BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:alchemy_catalyst"
+					}
+				}
+			]
+		}
+		{
+			id: "45FE82898763B156"
+			title: "Pulse Spreader"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"The Pulse Mana Spreader only shoots when it gets a redstone signal. Use it to send mana somewhere only when you want."
+			]
+			dependencies: [
+				"746A8C2D278648BF"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7E4E9C16AC49DC06"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "48C2BBC88C22653B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "448D7CEECD0BF001"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6C52D8E355208FB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:redstone_spreader"
+					}
+				}
+			]
+		}
+		{
+			id: "276079F37C6A4285"
+			title: "Terrasteel by Power"
+			x: 20.8d
+			y: 7.96d
+			description: [
+				"Powah meets Botania: the Energizing Orb turns manasteel, a mana pearl and a mana diamond into terrasteel with power, not mana. No plate needed."
+				""
+				"{\"text\": \"Helper page: Botania: Terrestrial Plate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/terra-plate.md\"}}"
+			]
+			dependencies: [
+				"465ACEF3DEAEEE07"
+			]
+			rewards: [
+				{
+					id: "78D4256C28BD3412"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7982DC3B9A31443E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energizing_rod_starter"
+					}
+					count: 2
+				}
+				{
+					id: "5D8E7E907B9A44BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3444EB49E7674B91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "0A117D0EC17BCE0D"
+					id: "29811FBEA241278A"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "botania:terrasteel_ingot"
 					}
+					count: 2L
 				}
 			]
 		}
 		{
 			id: "3F9D6012CB0A552F"
 			title: "Shatter Expectations"
-			x: 9.862d
-			y: 7.55d
+			x: 19.2d
+			y: 5.98d
 			description: [
-				"The Terra Shatterer breaks a bigger area the more mana you give it. Mind what is standing next to your target."
+				"The Terra Shatterer breaks a bigger area the more mana it holds. Right-click to make it smaller again. Mind what is standing next to your target."
 			]
 			dependencies: [
 				"15DED650A920D586"
 			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -512,40 +1366,43 @@
 			]
 		}
 		{
-			id: "0BF8C59FF7E1EBAF"
-			title: "Ask and Receive"
-			x: 16.238d
-			y: 7.55d
+			id: "09F1A2FC4E762D06"
+			title: "Terra Blade"
+			x: 20.8d
+			y: 4.0d
 			description: [
-				"Corporea is a mana item network, so type a request in chat next to a Corporea Index. Say please if you like."
+				"A sword of terrasteel. Swing it at full charge and it shoots a green beam. In this pack the beam hits as hard as the sword."
 			]
+			dependencies: [
+				"15DED650A920D586"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
-					id: "2EE64772723BEB9B"
+					id: "3B7436B1E0CAAC13"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 5
 				}
 				{
-					id: "365829561354A675"
+					id: "4E21F766D3FF7391"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:corporea_spark"
+						id: "botania:terrasteel_ingot"
 					}
-					count: 4
 				}
 				{
-					id: "668EC00828F9D407"
+					id: "0DB35B6086F45B68"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
+					count: 5
 				}
 				{
-					id: "55380ECEDD839135"
+					id: "78C615C487814EE3"
 					type: "item"
 					item: {
 						Count: 1b
@@ -556,20 +1413,11 @@
 			]
 			tasks: [
 				{
-					id: "358078130285036A"
+					id: "64188ACE8D0ED521"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:corporea_spark"
-					}
-					count: 4L
-				}
-				{
-					id: "434148117E42FA1F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:corporea_index"
+						id: "botania:terra_sword"
 					}
 				}
 			]

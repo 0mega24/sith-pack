@@ -1,99 +1,175 @@
 # Upsilon | Machines That Help | justdirethings:ferricore_ingot | #3fb5a3
 
-== Goo and Four Alloys | justdirethings:gooblock_tier1 | Feed the goo. It pays in metal
+== Goo and Four Alloys | justdirethings:gooblock_tier1 | Feed the goo. It pays in metal | shape=ring scene=goo
 -- Goo by goo
-jdt:book | Dire Reading | Craft a Tier 1 Goo Block, then craft it with a book for the guide. Yes, the guide is made of goo. Do not lick it. | justdirethings:gooblock_tier1 | choice:jdt:goo_snacks | xp=2 shape=gear size=1.5
-jdt:ferricore | Iron, But Hungrier | Put an Iron Block next to a Tier 1 Goo and wait. The goo turns it into Ferricore ore. Mine it, smelt it, feel smug. | justdirethings:ferricore_ingot*8 | minecraft:iron_block*2 | xp=4
-jdt:goo2 | Goo, Now Spicier | Wrap a Tier 1 Goo in blaze powder, redstone and nether wart. It is now Tier 2 and slightly warm. | justdirethings:gooblock_tier2 | minecraft:blaze_rod*4 | xp=5
-jdt:blazegold | Gold With a Temper | Tier 2 Goo turns Gold Blocks into Blazegold ore. Handle it with oven mitts. | justdirethings:blazegold_ingot*8 | minecraft:gold_block*2 | xp=6
-jdt:goo3 | Goo From the End | Ender pearls, end stone and dragon's breath around a Tier 2 Goo. Yes, you must bottle the dragon's breath. Yes, the dragon must be home. | justdirethings:gooblock_tier3 | minecraft:dragon_breath*4 | xp=8
-jdt:celestigem | Diamonds Were a Phase | Tier 3 Goo turns Diamond Blocks into Celestigem ore. It takes a while. Bring a snack. | justdirethings:celestigem*8 | minecraft:diamond_block | xp=10
-jdt:goo4 | Goo That Listens | Sculk, a shrieker and echo shards around a Tier 3 Goo. Visit an Ancient City. Quietly. | justdirethings:gooblock_tier4 | minecraft:echo_shard*4 | xp=12
-jdt:eclipse | Eclipse Alloy | Tier 4 Goo eats a Netherite Block and gives back Eclipse Alloy. The most expensive snack in the game. | justdirethings:eclipsealloy_ingot*4 | choice:jdt:eclipse | xp=20 shape=gear size=1.5
--~ Show it
-jdt:dire_blocks | Show Off | One storage block of each dire metal. Place them where your friends must walk past. | justdirethings:ferricore_block ; justdirethings:blazegold_block ; justdirethings:celestigem_block ; justdirethings:eclipsealloy_block | choice:jdt:dire_metal | xp=15 shape=octagon optional
--- Better coal
-jdt:coal1 | Coal, Improved | Tier 1 Goo turns a Coal Block into ore for Tier 1 coal. It burns longer. That is the whole joke. | justdirethings:coal_t1*16 | minecraft:coal_block*4 | xp=3
-jdt:coal2 | Coal, Improved Again | Feed a Tier 1 coal block to Tier 2 Goo. | justdirethings:coal_t2*16 | justdirethings:coalblock_t1*2 | xp=5
-jdt:coal3 | Coal, Now With Ambition | Feed a Tier 2 coal block to Tier 3 Goo. | justdirethings:coal_t3*16 | justdirethings:coalblock_t2*2 | xp=8
-jdt:coal4 | The Final Coal | Feed a Tier 3 coal block to Tier 4 Goo. One piece smelts more than your whole base did last week. | justdirethings:coal_t4*16 | justdirethings:coalblock_t3*2 | xp=12
+jdt:book | First Goo | Craft a Primogel Goo (press R) and place it in your base. Goo is a living block that slowly changes the blocks touching it. New goo is asleep: click it with sugar or rotten flesh to wake it. | justdirethings:gooblock_tier1 | choice:jdt:goo_snacks | xp=2
+jdt:ferricore | Iron Into Ferricore | Put an Iron Block on any side of the awake goo and wait a few minutes. It turns into Ferricore ore. Mine it and smelt what drops. Ferricore is the first dire metal: iron that takes upgrades. | justdirethings:ferricore_ingot*8 | minecraft:iron_block*2 | xp=4
+jdt:goo2 | Blazebloom Goo | The second goo is made with Nether things: press R on it. Wake it with nether wart or blaze powder. Each goo eats its own food, so keep some of each near it. | justdirethings:gooblock_tier2 | minecraft:blaze_rod*4 | xp=5
+jdt:blazegold | Gold Into Blazegold | Put a Gold Block next to an awake Blazebloom Goo and wait. Mine the ore and smelt it. A Primogel Goo cannot do this one, so check which goo you used. | justdirethings:blazegold_ingot*8 | minecraft:gold_block*2 | xp=6
+jdt:goo3 | VoidShimmer Goo | The third goo wants End things: press R. For dragon's breath, hold an empty bottle in the purple cloud the dragon breathes. Wake this goo with chorus fruit or an ender pearl. | justdirethings:gooblock_tier3 | minecraft:dragon_breath*4 | xp=8
+jdt:celestigem | Diamond Into Celestigem | VoidShimmer Goo turns a Diamond Block into Celestigem ore. One goo works on every side at once, so put more than one block around it. It takes a while. Bring a snack. | justdirethings:celestigem*8 | minecraft:diamond_block | xp=10
+jdt:goo4 | Shadowpulse Goo | The last goo wants sculk and echo shards from an Ancient City: press R. Wake it with sculk or a sculk catalyst. In the City, crouch: the Warden hears footsteps. | justdirethings:gooblock_tier4 | minecraft:echo_shard*4 | xp=12
+jdt:eclipse | Eclipse Alloy | Shadowpulse Goo turns a Netherite Block into Eclipse Alloy ore. It is the best and dearest metal here. Check that the goo is awake before you leave the block on it. | justdirethings:eclipsealloy_ingot*4 | choice:jdt:eclipse | xp=20 shape=gear size=1.5
+-- Coal that lasts
+jdt:coal1 | Coal, Improved | Put a Coal Block or a charcoal block next to Primogel Goo. It turns into Primal Coal ore. Primal Coal burns longer in any furnace, and in a Powah Furnator too: two mods, one fire. | justdirethings:coal_t1*16 | minecraft:coal_block*4 | xp=3 from=jdt:ferricore
+jdt:coal2 | Blaze Ember | Craft nine Primal Coal into a block and put it next to Blazebloom Goo. You get Blaze Ember, which burns longer still. | justdirethings:coal_t2*16 | justdirethings:coalblock_t1*2 | xp=5 from=jdt:blazegold
+jdt:coal3 | Voidflame Coal | A Blaze Ember block next to VoidShimmer Goo turns into Voidflame Coal ore. | justdirethings:coal_t3*16 | justdirethings:coalblock_t2*2 | xp=8 from=jdt:celestigem
+jdt:coal4 | The Final Coal | A Voidflame Coal block next to Shadowpulse Goo gives Eclipse Ember, the best coal here. One piece smelts more than your whole base did last week. | justdirethings:coal_t4*16 | justdirethings:coalblock_t3*2 | xp=12 from=jdt:eclipse
 -~ Burn it
-jdt:pocketgen | Battery Not Included | A furnace in your pocket that charges your gear. Your pants are now a power plant. | justdirethings:pocket_generator | justdirethings:coal_t1*16 | xp=4
-jdt:generator | Burn It | The Tier 1 Generator burns anything that burns. Dire coal burns best. | justdirethings:generatort1 | justdirethings:coal_t1*32 | xp=4 shape=hexagon
-jdt:fluidgen | Burn It, But Wet | The fluid generator burns refined dire fuel. Each fuel tier burns longer than the last. | justdirethings:generatorfluidt1 | minecraft:bucket*4 | xp=6 shape=hexagon
-jdt:transmitter | Wireless, Somehow | The Energy Transmitter sends power to machines and to other transmitters nearby. No cables. No questions. | justdirethings:energytransmitter*2 | minecraft:redstone_block*8 | xp=8
--- Better fuel
-jdt:polymorphic | Shapeshifting Water | Throw a Polymorphic Catalyst into a water source. The water is now something else. Science has no comment. | justdirethings:polymorphic_fluid_bucket | justdirethings:polymorphic_catalyst*4 | xp=5
-jdt:fuel2 | Refined Taste | Throw Tier 2 coal into polymorphic fluid, then let Tier 2 Goo refine it. Generator fuel, freshly squeezed. | justdirethings:refined_t2_fluid_bucket | minecraft:bucket*2 | xp=6
-jdt:fuel3 | More Refined | Tier 3 coal into refined Tier 2 fuel, then Tier 3 Goo to finish it. | justdirethings:refined_t3_fluid_bucket | justdirethings:coal_t3*8 | xp=8
-jdt:fuel4 | Most Refined | Tier 4 coal, refined Tier 3 fuel, Tier 4 Goo. Your generator will write you a thank-you note. | justdirethings:refined_t4_fluid_bucket | justdirethings:coal_t4*8 | xp=12 shape=diamond
+jdt:generator | Coal Into Power | The Simple Coal Generator burns anything a furnace burns and makes FE, the power most mods use. Dire coal lasts longest. Move the power with cables or a Transmitter. | justdirethings:generatort1 | justdirethings:coal_t1*32 | xp=4 from=jdt:coal1
+jdt:pocketgen | Battery in Your Pocket | Keep the Pocket Generator in your bag, or in a Curios slot, and give it fuel. It charges the tools and armor you carry. | justdirethings:pocket_generator | justdirethings:coal_t1*16 | xp=4 from=jdt:ferricore
+jdt:transmitter | Power Without Cables | An Energy Transmitter sends FE to machines near it and to other Transmitters. It feeds any mod that takes FE, like Mekanism. Put one by the generator and one by the machines. | justdirethings:energytransmitter*2 | minecraft:redstone_block*8 | xp=8 from=jdt:generator
+jdt:fluidgen | Burn It, But Wet | The Simple Fuel Generator burns the refined dire fuels. Each better fuel gives more FE from one bucket. | justdirethings:generatorfluidt1 | minecraft:bucket*4 | xp=6 from=jdt:fuel2
+-- Fuel from goo
+jdt:polymorphic | Shapeshifting Water | Throw a Polymorphic Catalyst into a water source block. The water turns into Polymorphic Fluid. Pick it up with a bucket. | justdirethings:polymorphic_fluid_bucket | justdirethings:polymorphic_catalyst*4 | xp=5 from=jdt:goo2
+jdt:fuel2 | Blaze Ember Fuel | Throw Blaze Ember into a pool of Polymorphic Fluid, then put Blazebloom Goo next to the fluid to refine it. Take the fuel with a bucket. | justdirethings:refined_t2_fluid_bucket | minecraft:bucket*2 | xp=6 from=jdt:polymorphic
+jdt:fuel3 | Voidflame Fuel | Throw Voidflame Coal into Blaze Ember Fuel, then let VoidShimmer Goo finish it. | justdirethings:refined_t3_fluid_bucket | justdirethings:coal_t3*8 | xp=8 from=jdt:goo3
+jdt:fuel4 | Eclipse Ember Fuel | Throw Eclipse Ember into Voidflame Fuel, then let Shadowpulse Goo finish it. It is the best fuel for the Fuel Generator. | justdirethings:refined_t4_fluid_bucket | justdirethings:coal_t4*8 | xp=12 from=jdt:goo4
+-~ Shortcuts and show-offs
+sleep | When Goo Sleeps | Now and then a goo falls asleep after a job. It stops, and its food floats above it. Nothing is broken: feed it again. Tier 1 eats sugar, 2 nether wart, 3 chorus fruit, 4 sculk. | check | minecraft:sugar*16 | xp=1 icon=justdirethings:gooblock_tier1 from=jdt:book
+orb | Blazegold by Power | No Blazebloom Goo yet? Powah meets Just Dire Things: 2 Ferricore Ingots, a blaze rod and a gold ingot on a Powah Energizing Orb give 2 Blazegold Ingots. It wants a lot of power. | justdirethings:blazegold_ingot*2 | minecraft:blaze_rod*2 | xp=5 from=jdt:goo2
+quarry | A Quarry, Three Mods | The RFTools Builder digs out a whole area for you. Here a GregTech Assembler (HV) makes it from a Celestigem, an Acolyte Circuit and an RFTools Machine Frame. | rftoolsbuilder:builder | rftoolsbuilder:shape_card_quarry | xp=8 from=jdt:celestigem
+jdt:dire_blocks | Show Off | One storage block of each dire metal. Place them where your friends must walk past. | justdirethings:ferricore_block ; justdirethings:blazegold_block ; justdirethings:celestigem_block ; justdirethings:eclipsealloy_block | choice:jdt:dire_metal | xp=15 shape=octagon optional from=jdt:eclipse
+@bosses:dragon
+@bosses:city
+@utility:orb
 
-== Tools With Tricks | justdirethings:celestigem_paxel | Tools that remember what you taught them
--- Tools
-jdt:f_tools | Ferricore Tools | Pick and shovel. They auto-repair from power, and upgrades slot into them later. | justdirethings:ferricore_pickaxe ; justdirethings:ferricore_shovel | minecraft:torch*64 | xp=4
-jdt:b_tools | Blazegold Tools | They smelt, they fell trees, they hammer. Ask a Blazegold pick to do less. It will not. | justdirethings:blazegold_pickaxe ; justdirethings:blazegold_axe | minecraft:experience_bottle*8 | xp=6
-jdt:c_paxel | The Paxel | A pickaxe, an axe and a shovel had a baby. It is beautiful and it is made of Celestigem. | justdirethings:celestigem_paxel | minecraft:experience_bottle*16 | xp=10 shape=diamond
-jdt:e_paxel | The Final Paxel | Eclipse Alloy paxel. Instabreak, X-ray, teleport drops. Mining is now a formality. | justdirethings:eclipsealloy_paxel | minecraft:netherite_ingot | xp=18 shape=diamond
--- Armor
-jdt:f_armor | Ferricore Armor | Full set. You now clank when you walk. That is a feature. | justdirethings:ferricore_helmet ; justdirethings:ferricore_chestplate ; justdirethings:ferricore_leggings ; justdirethings:ferricore_boots | minecraft:cooked_beef*32 | xp=5
-jdt:b_armor | Blazegold Armor | Full set. It puts you out when you are on fire. Good, because you will be. | justdirethings:blazegold_helmet ; justdirethings:blazegold_chestplate ; justdirethings:blazegold_leggings ; justdirethings:blazegold_boots | minecraft:golden_apple*2 | xp=8
-jdt:c_armor | Celestigem Armor | Full set. It can grow wings later. Not real wings. Well. Sort of real. | justdirethings:celestigem_helmet ; justdirethings:celestigem_chestplate ; justdirethings:celestigem_leggings ; justdirethings:celestigem_boots | minecraft:enchanted_golden_apple | xp=12
-jdt:e_armor | Eclipse Armor | Full set. Flight, lava immunity, death protection. Gravity sends its regards. | justdirethings:eclipsealloy_helmet ; justdirethings:eclipsealloy_chestplate ; justdirethings:eclipsealloy_leggings ; justdirethings:eclipsealloy_boots | minecraft:nether_star | xp=25 shape=gear size=1.5
--* Upgrades
-jdt:blank | Blank Slate | An Upgrade Blank. Every ability starts as one of these. | justdirethings:upgrade_blank*4 | justdirethings:ferricore_ingot*8 | xp=3 shape=pentagon
-jdt:up_ore | Vein Miner | Ore Miner upgrade: break one ore, get the whole vein. The cave will be fine. | justdirethings:upgrade_oreminer | minecraft:iron_pickaxe | xp=4 shape=pentagon
-jdt:up_tree | Timber! | Tree Feller upgrade: chop one log, the tree falls. Shout the title as you do it. | justdirethings:upgrade_treefeller | minecraft:oak_sapling*16 | xp=4 shape=pentagon
-jdt:up_smelt | Pre-Cooked | Smelter upgrade: tools smelt what they mine. Your furnaces feel left out. | justdirethings:upgrade_smelter | minecraft:coal_block*8 | xp=5 shape=pentagon
-jdt:up_hammer | Big Holes | Hammer upgrade: dig 3x3 or more. Tunnels were never this wide. | justdirethings:upgrade_hammer | minecraft:torch*64 | xp=5 shape=pentagon
-jdt:up_elytra | Wings Included | Elytra upgrade for a Celestigem chestplate. No more swapping armor before a jump. | justdirethings:upgrade_elytra | minecraft:firework_rocket*64 | xp=10 shape=pentagon
-jdt:up_flight | Creative-ish Flight | Flight upgrade for an Eclipse chestplate. It eats power, so feed it. | justdirethings:upgrade_flight | minecraft:phantom_membrane*8 | xp=15 shape=pentagon size=1.5
-jdt:templates | Template Copier | Craft a Ferricore template. Templates move a tool up a tier and keep its upgrades. | justdirethings:template_ferricore | justdirethings:upgrade_blank*2 | xp=4 optional
+== Tools With Tricks | justdirethings:celestigem_paxel | Tools that remember what you taught them | shape=side scene=tools
+-- Tier by tier
+jdt:f_tools | Ferricore Tools | Craft a Ferricore pickaxe and shovel. They beat iron and can learn abilities later. Sneak and right-click with one to open its settings. | justdirethings:ferricore_pickaxe ; justdirethings:ferricore_shovel | minecraft:torch*64 | xp=4
+jdt:f_armor | Ferricore Armor | A full set. It beats iron, and like the tools it can learn abilities later. You now clank when you walk. | justdirethings:ferricore_helmet ; justdirethings:ferricore_chestplate ; justdirethings:ferricore_leggings ; justdirethings:ferricore_boots | minecraft:cooked_beef*32 | xp=5
+jdt:blank | Blank Upgrade | Every ability starts as an Upgrade Blank. Craft the blank into an upgrade (press U on it). Then put the tool and the upgrade in a Smithing Table to fit it. | justdirethings:upgrade_blank*4 | justdirethings:ferricore_ingot*8 | xp=3
+jdt:templates | Template Copier | Craft a Ferricore Template from a blank and ferricore. Craft it with 2 Ferricore Ingots to get 2 templates back. The Blazegold Template is made the same way, with blazegold. | justdirethings:template_ferricore | justdirethings:upgrade_blank*2 | xp=4
+jdt:b_tools | Blazegold Tools | In a Smithing Table put a Blazegold Template, a Ferricore tool and a Blazegold Ingot. The tool moves up a tier and keeps its upgrades. | justdirethings:blazegold_pickaxe ; justdirethings:blazegold_axe | minecraft:experience_bottle*8 | xp=6
+jdt:b_armor | Blazegold Armor | A full set, made the same way at the Smithing Table. Blazegold armor can learn to put you out when you burn. Good, because you will. | justdirethings:blazegold_helmet ; justdirethings:blazegold_chestplate ; justdirethings:blazegold_leggings ; justdirethings:blazegold_boots | minecraft:golden_apple*2 | xp=8
+jdt:c_paxel | The Paxel | A paxel is a pickaxe, an axe and a shovel in one. Put the Celestigem pickaxe, axe and shovel in a Smithing Table, pickaxe first. The upgrades of all three come along. | justdirethings:celestigem_paxel | minecraft:experience_bottle*16 | xp=10
+jdt:c_armor | Celestigem Armor | A full set. The chestplate can learn Elytra, so you glide without swapping armor. | justdirethings:celestigem_helmet ; justdirethings:celestigem_chestplate ; justdirethings:celestigem_leggings ; justdirethings:celestigem_boots | minecraft:enchanted_golden_apple | xp=12
+jdt:e_paxel | The Final Paxel | An Eclipse Alloy paxel. It can learn Instant Break and Ore X-Ray. Many abilities use power: if a tool shows a power bar, keep it charged. | justdirethings:eclipsealloy_paxel | minecraft:netherite_ingot | xp=18
+jdt:e_armor | Eclipse Armor | The best armor here. It can learn flight, lava immunity and death protection. Press <justdirethings.key.toggle_tool> to switch the abilities of what you hold on and off. | justdirethings:eclipsealloy_helmet ; justdirethings:eclipsealloy_chestplate ; justdirethings:eclipsealloy_leggings ; justdirethings:eclipsealloy_boots | minecraft:nether_star | xp=25 shape=gear size=1.5
+-* Teach the tools
+jdt:up_ore | Vein Miner | Ore Miner breaks a whole cluster of ore with one swing. GregTech ores count too, so it is great in a big GregTech vein. | justdirethings:upgrade_oreminer | minecraft:iron_pickaxe | xp=4 from=jdt:blank
+jdt:up_tree | Timber | Tree Feller drops the whole tree when you chop one log. GregTech rubber trees fall the same way, which makes sticky resin quick. | justdirethings:upgrade_treefeller | minecraft:oak_sapling*16 | xp=4 from=jdt:blank
+jdt:up_hammer | Big Holes | Hammer digs 3x3, 5x5 or 7x7 at once. Pick the size in the tool settings: sneak and right-click. | justdirethings:upgrade_hammer | minecraft:torch*64 | xp=5 from=jdt:blank
+jdt:up_smelt | Pre-Cooked | Smelter makes the tool drop smelted ingots instead of raw ore. Press U on the upgrade to see which tools take it. | justdirethings:upgrade_smelter | minecraft:coal_block*8 | xp=5 from=jdt:b_tools
+jdt:up_elytra | Wings Included | Fit it to a Celestigem chestplate at the Smithing Table. You glide like with an elytra and keep your armor on. | justdirethings:upgrade_elytra | minecraft:firework_rocket*64 | xp=10 from=jdt:c_armor
+jdt:up_flight | Real Flight | Fit it to an Eclipse Alloy chestplate. You fly like in creative mode while it has power, so charge it before a long trip. End Crystal: see Phi. | justdirethings:upgrade_flight | minecraft:phantom_membrane*8 | xp=15 from=jdt:e_armor
+orexray | See the Ore | Ore X-Ray shows the ore through the stone around you. Press U on the upgrade to see which tools take it. | justdirethings:upgrade_orexray | minecraft:torch*32 | xp=8 from=jdt:e_paxel
+stepup | Step Assist | Step Assist lets you walk up one block without jumping. Press U on it to see which armor takes it. | justdirethings:upgrade_stepheight | minecraft:cooked_beef*8 | xp=4 from=jdt:f_armor
+nofall | No Fall Damage | Negate Fall Damage does what it says. Press U on it to see which armor takes it, then jump off something small to test it. | justdirethings:upgrade_negatefalldamage | minecraft:feather*8 | xp=6 from=jdt:b_armor
+dropsend | Drops Teleport | Drops Teleport sends what you mine straight into a chest you choose. Fit it, then read the tool settings to pick the chest. | justdirethings:upgrade_dropteleport | minecraft:chest*2 | xp=8 from=jdt:c_paxel
 -~ Also handy
-jdt:wrench | Turn It Around | The Ferricore Wrench rotates dire machines. Everyone needs a wrench. | justdirethings:ferricore_wrench | justdirethings:machinesettingscopier | xp=2
-jdt:bows | Arrows, But Smart | Any dire bow. Later bows home in on targets and pass through walls. Fair play is optional. | justdirethings:bow_ferricore | minecraft:arrow*64 | xp=4 optional
+jdt:wrench | Turn It Around | The Ferricore Wrench turns Just Dire Things machines to face another side. Click the machine with it. | justdirethings:ferricore_wrench | justdirethings:machinesettingscopier | xp=2 from=jdt:f_tools
+jdt:bows | Smarter Arrows | Any dire bow. Higher bows can learn homing arrows and potion arrows. Sneak and right-click the bow for its settings. | justdirethings:bow_ferricore | minecraft:arrow*64 | xp=4 optional from=jdt:b_tools
+potcan | Potion Canister | With the Potion Arrow ability, a bow puts the potion from this canister on every arrow. Press U on the canister to see how to fill it. | justdirethings:potion_canister | minecraft:glass_bottle*4 | xp=3 from=jdt:bows
+charge | Keep It Charged | Powah meets Just Dire Things: a Powah Player Transmitter charges the tools and armor in your bag from afar. Read its tooltip to link it to you. | powah:player_transmitter_starter | powah:dielectric_paste*8 | xp=6 from=jdt:e_paxel
+sword | Ferricore Sword | A sword that learns abilities too. Sneak and right-click it to see what it can do. | justdirethings:ferricore_sword | minecraft:cooked_beef*8 | xp=2 from=jdt:f_armor
+button | The Red Button | It does nothing. Craft it from ferricore, red concrete, a button and redstone (press R), and put it where everyone walks by. Everyone presses it. | kubejs:red_button | minecraft:cake | xp=2 shape=heart from=jdt:templates
+@power:disassembler
+@gregtech:rubbertree
 
-== Click, Break, Place | justdirethings:clickert1 | Machines that press the button for you
--~ Small helpers
-jdt:breaker | Break Stuff | The Block Breaker breaks the block in front of it. Point it away from your house. | justdirethings:blockbreakert1 | minecraft:observer*4 | xp=4
-jdt:placer | Place Stuff | The Block Placer puts blocks down. Pair it with a breaker and you have a cobble farm, a tree farm, a lifestyle. | justdirethings:blockplacert1 | minecraft:hopper*4 | xp=4
-jdt:clicker | Click Stuff | The Clicker right-clicks for you. Levers, cows, villagers. It does not get bored. | justdirethings:clickert1 | minecraft:lever*8 | xp=4
-jdt:sensor | Watch Stuff | The Sensor sends a redstone signal when it sees a block or a mob it knows. | justdirethings:sensort1 | minecraft:redstone*32 | xp=4
-jdt:collector | Pick Up After Yourself | The Item Collector pulls dropped items in. Your mob farm floor will thank you. | justdirethings:itemcollector | minecraft:chest*4 | xp=4
-jdt:fluidmachines | Fluid Logistics | A Fluid Collector and a Fluid Placer. Drain the ocean, one bucket at a time. Very fast buckets. | justdirethings:fluidcollectort1 ; justdirethings:fluidplacert1 | minecraft:bucket*4 | xp=5
-jdt:tier2 | Smarter Machines | Tier 2 breaker, placer and clicker. They use power, act faster and reach farther. They also read filters. | justdirethings:blockbreakert2 ; justdirethings:blockplacert2 ; justdirethings:clickert2 | justdirethings:machinesettingscopier | xp=12 shape=hexagon size=1.5
-jdt:accessor | Remote Inventory | The Player Accessor lets pipes reach into a player's inventory. Ask before you use it on a friend. | justdirethings:playeraccessor | minecraft:ender_pearl*8 | xp=6 optional
-jdt:xpholder | XP Piggy Bank | The Experience Holder stores your levels and gives them back. Enchanting without the grind. | justdirethings:experienceholder | minecraft:experience_bottle*16 | xp=6
+== Click, Break, Place | justdirethings:clickert1 | Machines that press the button for you | shape=stage scene=clicker
+-- A small farm that runs itself
+jdt:breaker | Break Stuff | The Simple Block Breaker breaks the block in front of it. Put a pickaxe or another tool inside, or it does nothing. Press Render Area to see which block it hits. Point it away from your house. | justdirethings:blockbreakert1 | minecraft:observer*4 | xp=4
+signal | When It Works | Every Just Dire Things machine has a redstone button in its screen. It decides how the machine listens to redstone. If a machine sits still, look at that button first. | check | minecraft:lever*4 | xp=1 icon=minecraft:redstone_torch
+jdt:placer | Place Stuff | The Simple Block Placer puts the blocks inside it down in front of it. A placer and a breaker aimed at the same spot make a small farm. | justdirethings:blockplacert1 | minecraft:hopper*4 | xp=4
+jdt:clicker | Click Stuff | The Simple Clicker right-clicks with the item inside it: levers, doors, animals. You can set how long it holds the click. It does not get bored. | justdirethings:clickert1 | minecraft:lever*8 | xp=4
+cows | A Cow Machine | Put two cows in a small pen. Place a Clicker facing them with wheat inside. It feeds the cows and they get calves. Keep the pen small, or the clicker misses. | check | minecraft:wheat*32 | xp=3 icon=minecraft:wheat
+jdt:sensor | Watch Stuff | The Simple Sensor gives a redstone signal when it sees a block or a mob that you set in its filter. Put it next to the machine it should start. | justdirethings:sensort1 | minecraft:redstone*32 | xp=4
+jdt:collector | Pick Up After Yourself | Click the side of a chest to place the Item Collector on it. It pulls dropped items around it into that chest. Your farm floor will thank you. | justdirethings:itemcollector | minecraft:chest*4 | xp=4
+jdt:tier2 | Smarter Machines | The Advanced Breaker, Placer and Clicker run on FE, work faster and read filters. A GregTech Assembler (MV) also makes each one from a Simple one, a Celestigem and an MV Robot Arm. | justdirethings:blockbreakert2 ; justdirethings:blockplacert2 ; justdirethings:clickert2 | justdirethings:machinesettingscopier | xp=12 shape=gear size=1.5
+-~ More helpers
+jdt:fluidmachines | Fluid Logistics | The Fluid Collector picks up fluid in front of it, the Fluid Placer puts it down. Drain a lake or fill a moat, one very fast bucket at a time. | justdirethings:fluidcollectort1 ; justdirethings:fluidplacert1 | minecraft:bucket*4 | xp=5 from=jdt:placer
+copier | Settings Copier | The Machine Settings Copier copies the area, filters and redstone of one machine to the next. Set up one machine well, then copy it. | justdirethings:machinesettingscopier | minecraft:redstone*8 | xp=2 from=jdt:placer
+dropper | Drop Stuff | The Simple Dropper throws the items inside it out into the world, at the speed you set in its screen. | justdirethings:droppert1 | minecraft:hopper | xp=3 from=jdt:clicker
+cyuser | Cyclic Clicks Too | Cyclic has its own clicker, the Item User. Here a GregTech Assembler (MV) makes it from amber, an electric motor and a dispenser. Two mods, one finger. | cyclic:user | cyclic:gem_amber*2 | xp=4 from=jdt:clicker
+jdt:xpholder | XP Piggy Bank | The Experience Holder keeps your levels in a block. Put them in before a risky trip, take them out to enchant. | justdirethings:experienceholder | minecraft:experience_bottle*16 | xp=6 from=jdt:collector
+jdt:accessor | Remote Inventory | The Player Accessor lets pipes of any mod, like Mekanism, reach into one player's inventory. Ask before you use it on a friend. | justdirethings:playeraccessor | minecraft:ender_pearl*8 | xp=6 optional from=jdt:collector
+turtle | Turtle Brains | Advanced Peripherals cores make ComputerCraft turtles smarter. Here a GregTech Assembler (HV) makes the End Automata Core with a Celestigem: three mods in one part. | advancedperipherals:end_automata_core | minecraft:ender_pearl*4 | xp=8 from=jdt:tier2
 -~ Sticks that move you
-jdt:catcher | Pokemob | The Creature Catcher holds one mob. Throw it again to let the mob out. Do not put a creeper in your pocket. | justdirethings:creaturecatcher | minecraft:lead*4 | xp=5
-jdt:recall | Return to Sender | The Totem of Death Recall takes you back to where you died. Your stuff is still there. Probably. | justdirethings:totem_of_death_recall | minecraft:totem_of_undying | xp=5
-jdt:blazejet | Rocket Stick | The Blazejet Wand throws you forward. Aim first. Then aim again. | justdirethings:blazejet_wand | minecraft:feather*16 | xp=6 shape=diamond
-jdt:voidshift | Walk Through Walls | The Voidshift Wand moves you through solid blocks. Walls are now a suggestion. | justdirethings:voidshift_wand | minecraft:ender_pearl*16 | xp=10 shape=diamond
-jdt:eclipsegate | Make Your Own Door | The Eclipse Gate Wand opens a hole in a wall for a short time. Anyone can walk through it. Anyone. | justdirethings:eclipsegate_wand | minecraft:shulker_shell*4 | xp=15 shape=diamond
-jdt:polywand | Recolor Everything | The Polymorphic Wand changes the color of wool, glass and more. Interior design, now with magic. | justdirethings:polymorphic_wand | minecraft:white_dye*16 | xp=5 optional
+jdt:catcher | Mob in a Ball | Throw the Creature Catcher at a mob to catch it. Throw it again to let the mob out. Do not carry a creeper home. | justdirethings:creaturecatcher | minecraft:lead*4 | xp=5 from=upsilon:cows
+jdt:recall | Return to Sender | After you die, use the Totem of Death Recall and it takes you back to the spot. Get your things quickly. | justdirethings:totem_of_death_recall | minecraft:totem_of_undying | xp=5 from=upsilon:signal
+jdt:blazejet | Rocket Stick | The Blazejet Wand throws you forward where you look. Aim first. Then aim again. | justdirethings:blazejet_wand | minecraft:feather*16 | xp=6 from=jdt:breaker
+jdt:voidshift | Walk Through Walls | The Voidshift Wand moves you through solid blocks. Look at what is behind the wall before you go, and never use it near lava. | justdirethings:voidshift_wand | minecraft:ender_pearl*16 | xp=10 from=jdt:blazejet
+jdt:eclipsegate | Make Your Own Door | The Eclipsegate Wand opens a hole in a wall for a short time. Anyone can walk through it, so not in your own front wall. | justdirethings:eclipsegate_wand | minecraft:shulker_shell*4 | xp=15 from=jdt:voidshift
+jdt:polywand | Change Its Kind | The Polymorphic Wand changes a mob into another mob of its kind: animals into animals, monsters into monsters. You do not get to choose. Neither does the cow. | justdirethings:polymorphic_wand | minecraft:white_dye*16 | xp=5 optional from=jdt:placer
 -- Portals
-jdt:portalgun | Now You're Thinking | Blazegold and an eye of ender make a Portal Gun. Shoot two portals and walk between them. | justdirethings:portalgun | minecraft:ender_eye*4 | xp=8 shape=hexagon
-jdt:portalfluid | Thinking With Fluids | A Portal Fluid Catalyst in polymorphic fluid makes unstable portal fluid. Tier 3 Goo makes it stable. | justdirethings:portal_fluid_bucket | justdirethings:portal_fluid_catalyst*2 | xp=10
-jdt:portalgun2 | Portal Gun Mk II | Fill its canister with portal fluid. Portals now reach far, far away. | justdirethings:portalgun_v2 | minecraft:ender_pearl*16 | xp=15 shape=hexagon size=1.5
+jdt:portalgun | Two Doors | Blazegold and an eye of ender make the Portal Gun. Shoot one portal, then the other, and walk between them. | justdirethings:portalgun | minecraft:ender_eye*4 | xp=8 from=jdt:tier2
+jdt:portalfluid | Portal Fluid | Throw a Portal Fluid Catalyst into Polymorphic Fluid. The result is unstable: put VoidShimmer Goo next to it to make it stable. | justdirethings:portal_fluid_bucket | justdirethings:portal_fluid_catalyst*2 | xp=10 from=jdt:portalgun
+jdt:portalgun2 | Portal Gun Mk II | Fill its canister with Portal Fluid. Now the portals reach far, far away. | justdirethings:portalgun_v2 | minecraft:ender_pearl*16 | xp=15 from=jdt:portalfluid
 -- Time
-jdt:timecrystal | Time Is a Crystal | Tier 4 Goo turns Budding Amethyst into a Budding Time Crystal. Wait for it to grow. Patience is the irony here. | justdirethings:time_crystal*8 | minecraft:amethyst_shard*32 | xp=12 shape=octagon
-jdt:timewand | Speed It Up | The Time Wand makes crops, furnaces and machines go faster. Your farm is now on espresso. | justdirethings:time_wand | minecraft:bone_meal*64 | xp=12 shape=diamond
-jdt:timefluid | Liquid Time | Throw a Time Crystal into polymorphic fluid. Do not drink it. You will be late. | justdirethings:time_fluid_bucket | justdirethings:time_crystal*4 | xp=12
-jdt:paradox | The Paradox Machine | Eclipse Alloy, time crystals and liquid time. It undoes things. Use it with care. Or with no care, then use it again. | justdirethings:paradoxmachine | minecraft:nether_star | xp=25 shape=gear size=1.5
+jdt:timecrystal | Time Is a Crystal | Shadowpulse Goo turns Budding Amethyst into a Budding Time Crystal. Budding Amethyst cannot be moved, so carry the goo to a geode. Mine the crystals when they are grown. | justdirethings:time_crystal*8 | minecraft:amethyst_shard*32 | xp=12 from=jdt:tier2
+jdt:timefluid | Liquid Time | Throw a Time Crystal into Polymorphic Fluid to make Time Fluid. Do not drink it. You will be late. | justdirethings:time_fluid_bucket | justdirethings:time_crystal*4 | xp=12 from=jdt:timecrystal
+jdt:timewand | Speed It Up | Charge the Time Wand with power and fill it with Time Fluid. Then click a crop, a furnace or a machine and it works faster for a while. Your farm is now on espresso. | justdirethings:time_wand | minecraft:bone_meal*64 | xp=12 from=jdt:timefluid
+jdt:paradox | The Paradox Machine | It takes a snapshot of an area and brings back the raw ores and mobs that were there. Nothing else, so not your house. Each time costs a lot of power and Time Fluid. | justdirethings:paradoxmachine | minecraft:nether_star | xp=25 shape=gear size=1.5 from=jdt:timewand
+@utility:cy_user
+@utility:cy_farm
 
-== Industrial Foregoing | industrialforegoing:plastic | Milk a tree, make plastic, own a factory
--- Plastic
-utility:latex | Tree Tapper | Put a log in front of the Fluid Extractor to tap latex. The Latex Processing Unit needs water too. | industrialforegoing:machine_frame_pity ; industrialforegoing:fluid_extractor ; industrialforegoing:latex_processing_unit | minecraft:oak_log*32 | xp=3
-utility:plastic | Fantastic Plastic | Smelt dry rubber. Nearly every Foregoing machine wants plastic. | industrialforegoing:plastic*16 | industrialforegoing:iron_gear*4 | xp=3
-utility:dissolve | Dissolve And Evolve | It combines items with fluid. Use it with latex to make the Simple Machine Frame. | industrialforegoing:dissolution_chamber ; industrialforegoing:machine_frame_simple | industrialforegoing:gold_gear*4 | xp=5
-utility:advframe | Frame And Fortune | Combine a Simple Frame with netherite scrap and pink slime fluid. It opens mob and laser machines. | industrialforegoing:machine_frame_advanced | choice:utility:frame | xp=8 shape=hexagon size=1.5
--- Large things
-utility:lasers | Laser Focus | Point powered Laser Drills at an ore or fluid base. A lens picks what comes out more often. | industrialforegoing:laser_drill*2 ; industrialforegoing:laser_lens0 | industrialforegoing:laser_lens4 | xp=7
-utility:blackhole | Bottomless Box | It holds a huge stack of one item. Just one, it is picky. | industrialforegoing:common_black_hole_unit | minecraft:chest*8 | xp=3 optional
-utility:infinity | Infinity And Beyond | The Infinity Drill grows with power, so charge it in the Infinity Charger. | industrialforegoing:machine_frame_supreme ; industrialforegoing:infinity_charger ; industrialforegoing:infinity_drill | choice:utility:infinity | xp=18 shape=gear size=1.5
--~ Time and buffs
-unkillable:bottle | Bottled Time | Time in a Bottle speeds up machines and crops. It works from a Curios slot. | tiab:time_in_a_bottle | minecraft:clock | xp=4 optional
+== Industrial Foregoing | industrialforegoing:plastic | Milk a tree, make plastic, own a factory | shape=stage scene=foregoing
+-- From latex to laser
+utility:latex | Tree Tapper | Craft a Pity Machine Frame, then a Fluid Extractor. Place it facing a log: it taps latex, even without power. The Latex Processing Unit turns latex and water into tiny dry rubber. It wants power: see the next step. | industrialforegoing:machine_frame_pity ; industrialforegoing:fluid_extractor ; industrialforegoing:latex_processing_unit | minecraft:oak_log*32 | xp=3
+pitiful | First Power | The Pitiful Generator burns furnace fuel and makes a little FE. It is built on the same Pity Machine Frame. Cable it to your Industrial Foregoing machines. | industrialforegoing:pitiful_generator | minecraft:coal*16 | xp=2
+utility:plastic | Fantastic Plastic | Smelt Dry Rubber into Plastic. Nearly every Industrial Foregoing machine wants plastic, so keep the tree tapper running. | industrialforegoing:plastic*16 | industrialforegoing:iron_gear*4 | xp=3
+utility:dissolve | Dissolve And Evolve | The Dissolution Chamber mixes items with a fluid. Put in the items and latex that R shows, and you get a Simple Machine Frame for better machines. | industrialforegoing:dissolution_chamber ; industrialforegoing:machine_frame_simple | industrialforegoing:gold_gear*4 | xp=5
+sower | Plant Sower | It plants the seeds inside it in the area in front of it. Click the area button in its screen to see that area. Put it at the edge of a field. | industrialforegoing:plant_sower | minecraft:wheat_seeds*16 | xp=3
+gatherer | Plant Gatherer | It breaks grown crops and trees in the area in front of it. Aim it at the same field as the Sower, and the field farms itself. Pipe the harvest to a chest. | industrialforegoing:plant_gatherer | minecraft:chest*2 | xp=3
+utility:advframe | Frame And Fortune | The Advanced Machine Frame also comes from the Dissolution Chamber: press R. It needs liquid pink slime, which the Mob Slaughter Factory makes from mobs. It opens the mob and laser machines. | industrialforegoing:machine_frame_advanced | choice:utility:frame | xp=8
+orebase | Ore Laser Base | The Ore Laser Base is where the ore comes out. Place it with room around it, because the drills come next. | industrialforegoing:ore_laser_base | minecraft:redstone_block*2 | xp=5
+utility:lasers | Laser Focus | Place Laser Drills close to the base, each one pointing at it, and give the drills FE. The base then makes ore. A lens in the base makes one kind come up more often. | industrialforegoing:laser_drill*2 ; industrialforegoing:laser_lens0 | industrialforegoing:laser_lens4 | xp=7
+utility:infinity | Infinity And Beyond | Make a Supreme Machine Frame, an Infinity Charger and the Infinity Drill. The drill digs bigger holes the more FE it holds, so leave it in the charger between jobs. | industrialforegoing:machine_frame_supreme ; industrialforegoing:infinity_charger ; industrialforegoing:infinity_drill | choice:utility:infinity | xp=18 shape=gear size=1.5
+-* Plastic and frames, two ways
+hdpe | Mekanism Plastic | Mekanism plastic counts too: its Enrichment Chamber turns one HDPE Sheet into two Industrial Foregoing Plastic. Good when the tree tapper is slow. | mekanism:hdpe_sheet*2 | industrialforegoing:plastic*4 | xp=4 from=utility:plastic
+rubberframe | Rubber Frames | Short on latex? The Dissolution Chamber makes 2 Pity Frames from 4 GregTech Rubber Plates, 2 iron ingots and some latex. GregTech rubber, Foregoing frame. | industrialforegoing:machine_frame_pity*2 | gtceu:rubber_plate*4 | xp=4 from=utility:latex
+pinkslime | Pink Slime | In this pack the Dissolution Chamber makes 64 Pink Slime from one compressed slime ball, 4 pink dye and lava (press R). The Advanced Frame wants the liquid kind, not these. | industrialforegoing:pink_slime*16 | minecraft:pink_dye*8 | xp=5 from=utility:dissolve
+-~ Addons
+speed1 | Faster Machines | Addons go into the addon slots of a machine. Speed makes it work faster, Efficiency makes it use less FE, Processing does more at once. | industrialforegoing:speed_addon_1 | industrialforegoing:efficiency_addon_1 | xp=3 from=utility:dissolve
+range | Bigger Area | A Range Addon makes the work area of a machine larger. Put one in your Sower and one in your Gatherer. | industrialforegoing:range_addon0 | minecraft:wheat_seeds*16 | xp=3 from=upsilon:gatherer
+speed3 | Speed Tier 3 | Mekanism meets Industrial Foregoing: a GregTech Assembler (HV) makes Speed Tier 3 from a Speed Tier 2 addon and Reinforced Alloy. Tier 4 wants Atomic Alloy (EV). | mifa:speed_addon_3 | mekanism:alloy_reinforced*2 | xp=8 from=upsilon:speed1
+eff3 | Tier 3 Addons | A GregTech Assembler (HV) makes them from a Tier 2 addon and Reinforced Alloy. Efficiency adds a Powah Niotic Crystal, Processing adds 4 AE2 Engineering Processors. | mifa:efficiency_addon_3 ; mifa:processing_addon_3 | powah:crystal_niotic | xp=8 one from=upsilon:speed3
+-~ More machines
+utility:blackhole | Bottomless Box | A Black Hole Unit holds a huge stack of one item. Just one kind, it is picky. Good for cobblestone and seeds. | industrialforegoing:common_black_hole_unit | minecraft:chest*8 | xp=3 optional from=utility:plastic
+tank | Bottomless Tank | The Black Hole Tank does the same for one fluid. Good for latex, or for the liquid pink slime of the Advanced Frame. | industrialforegoing:common_black_hole_tank | minecraft:bucket*2 | xp=3 from=utility:blackhole
+crusher | Mob Crusher | It kills the mobs in the area in front of it and turns their XP into Essence, a liquid. Put it at the bottom of a mob farm. | industrialforegoing:mob_crusher | industrialforegoing:range_addon0 | xp=6 from=utility:advframe
+biogen | Power From Plants | The Bioreactor turns crops and saplings into Biofuel, and the Biofuel Generator burns it for FE. Your Plant Gatherer can feed it. | industrialforegoing:bioreactor ; industrialforegoing:biofuel_generator | minecraft:bone_meal*16 | xp=5 from=upsilon:pitiful
+fluidlaser | Fluid Laser | The Fluid Laser Base works like the ore one, but brings up fluids. The same Laser Drills feed it. | industrialforegoing:fluid_laser_base | minecraft:bucket*4 | xp=6 from=upsilon:orebase
+stonework | Stone Factory | The Material StoneWork Factory makes cobblestone from water and lava, then turns it into the stone you pick. | industrialforegoing:material_stonework_factory | minecraft:water_bucket | xp=5 from=utility:advframe
+conveyor | Conveyor Belts | Conveyor Belts move items and mobs along a line. Press U on a belt to see its upgrades, like one that pulls from a chest. | industrialforegoing:conveyor*8 | minecraft:hopper | xp=2 from=upsilon:sower
+enchant | Take It Off | The Enchantment Extractor moves the enchantments from an item onto a book. Good for gear you no longer wear. | industrialforegoing:enchantment_extractor | minecraft:book*4 | xp=6 from=utility:advframe
+@utility:souls
+@gregtech:rubber
+
+== Little Machines | torchmaster:megatorch | Small blocks that save you a lot of walking | shape=side scene=little
+-- Make the base easy
+megatorch | Mega Torch | Place a Torchmaster Mega Torch in the middle of your base. Monsters stop spawning in a big area around it. Monsters from outside can still walk in. | torchmaster:megatorch | minecraft:torch*32 | xp=4
+trash | Trash Can | An Item Trash Can deletes everything you put or pipe into it. Set its filter, or one day it eats your diamonds. | trashcans:item_trash_can | minecraft:hopper*2 | xp=2
+basiccol | Item Collector | The Basic Item Collector picks up dropped items around it. Open it to set the area. Only the Advanced one has a filter. | itemcollectors:basic_collector | minecraft:chest*2 | xp=3
+binder | Entangled Binder | The Entangled Binder links an Entangled Block to a chest or machine far away. First click the chest or machine with it. Its tooltip shows which click does what. | entangled:item | minecraft:ender_pearl*2 | xp=3
+entangle | Entangled Block | Now click the Entangled Block with the Binder. Pipes and hoppers on it reach the far block, even a Mekanism machine or an AE2 interface. | entangled:block | minecraft:hopper | xp=5
+chunk | Keep It Running | A Single Chunk Loader keeps its chunk working while you are far away. Press F3 and G together to see chunk borders, and put it in the chunk with your machines. | chunkloaders:single_chunk_loader | minecraft:ender_pearl*2 | xp=5
 unkillable:filter | Save That Buff | Right-click a Potion Filter while a potion effect is active. It needs 1 hour of that effect in total, so brew in bulk. | pylons:potion_filter | minecraft:emerald_block | xp=2
-unkillable:pylon | Forever Buffs | Put the filled filter in an Infusion Pylon. You get that potion effect forever. | pylons:infusion_pylon | minecraft:nether_wart*8 ; minecraft:blaze_powder*8 | xp=4
--- Unstable
-utility:unstable | Handle With Care | Craft it from a diamond, iron and a stick, and use it fast: after 10 seconds in your inventory it starts to hurt you. Never drop it, because that kills you. | miniutilities:unstable_ingot*4 | miniutilities:destruction_pickaxe | xp=4
-utility:angelring | Earn Your Wings | Kill the Wither for the star, then craft creative flight in a ring. Pack your best gear for the fight. | kill:minecraft:wither ; miniutilities:angel_ring | choice:utility:ring | xp=20 shape=heart size=1.5
+unkillable:pylon | Forever Buffs | Put the filled filter in an Infusion Pylon to keep that effect. Here it is made with Waystones Warp Dust and Botania Livingrock. Keep its chunk loaded. | pylons:infusion_pylon | minecraft:nether_wart*8 ; minecraft:blaze_powder*8 | xp=4
+utility:angelring | Earn Your Wings | Kill the Wither for a Nether Star, then craft the Angel Ring (press R). With it you fly like in creative mode. Pack your best gear for the fight. | kill:minecraft:wither ; miniutilities:angel_ring | choice:utility:ring | xp=20 shape=gear size=1.5
+-~ Light and dark
+dreadlamp | Dread Lamp | The Dread Lamp stops animals from spawning around it. Use it where a cow would be in the way. | torchmaster:dreadlamp | minecraft:torch*16 | xp=3 from=upsilon:megatorch
+feral | Feral Flare Lantern | Place it in a dark cave or a big room. It fills the dark around it with lights you cannot see. | torchmaster:feral_flare_lantern | minecraft:glowstone_dust*8 | xp=4 from=upsilon:megatorch
+frozen | Frozen Pearl | Use the Frozen Pearl to take the hidden lights of the lantern away again. | torchmaster:frozen_pearl | minecraft:snowball*8 | xp=2 from=upsilon:feral
+spikes | Spikes | Mini Utilities Iron Spikes hurt the mobs that walk on them. Put them at the bottom of a mob farm, and not on your garden path. | miniutilities:iron_spikes*4 | minecraft:iron_ingot*4 | xp=3 from=upsilon:megatorch
+-* Bigger and better
+advcol | Advanced Collector | A bigger area than the basic one. In this pack a GregTech Assembler (LV) makes it with Infused Alloy and a Fluix Crystal: Mekanism and AE2 in one block. | itemcollectors:advanced_collector | ae2:fluix_crystal*4 | xp=5 from=upsilon:basiccol
+liquidtrash | Fluid Trash Can | It deletes the fluid you pipe in. Good for spare water or lava from a machine. | trashcans:liquid_trash_can | minecraft:bucket | xp=2 from=upsilon:trash
+energytrash | Energy Trash Can | It eats FE. Use it to test a new generator. | trashcans:energy_trash_can | minecraft:redstone*16 | xp=2 from=upsilon:liquidtrash
+chunk2 | Bigger Chunk Loader | The Basic, Advanced and Ultimate Chunk Loaders keep a bigger square of chunks around them working. One is enough for most bases. | chunkloaders:basic_chunk_loader | minecraft:ender_pearl*4 | xp=5 from=upsilon:chunk
+-~ Cyclic
+goldhopper | Golden Hopper | The Cyclic Golden Hopper moves items like a hopper, only more of them. | cyclic:hopper_gold | minecraft:gold_ingot*4 | xp=3 from=upsilon:basiccol
+wireless | Wireless Redstone | The Cyclic Wireless Transmitter sends a redstone signal to its Receiver without wires. Use a GPS Marker on the Receiver, then put the marker in the Transmitter. | cyclic:wireless_transmitter ; cyclic:wireless_receiver | minecraft:redstone*16 | xp=4 from=upsilon:entangle
+xppylon | Experience Pylon | The Cyclic Experience Pylon pulls in the XP orbs around it and stores them. Click it with an empty hand to take XP back; stand on it and crouch to put XP in. | cyclic:experience_pylon | minecraft:experience_bottle*8 | xp=4 from=unkillable:filter
+anvil | Powered Anvil | The Powered Diamond Anvil repairs the tools inside it with FE. Your pickaxe goes in worn and comes out new. | cyclic:anvil | minecraft:diamond*2 | xp=5 from=upsilon:chunk
+crafter | Crafting Machine | The Cyclic Crafting Machine crafts one recipe again and again, with FE. Set the recipe in its screen once. | cyclic:crafter | minecraft:crafting_table*2 | xp=5 from=upsilon:binder
+-~ Mini Utilities and more
+unkillable:bottle | Bottled Time | Keep Time in a Bottle in your bag and it stores time. Click a furnace, crop or machine with it to speed it up. Here a GregTech Assembler (LV) makes it with Botania mana powder. | tiab:time_in_a_bottle | minecraft:clock | xp=4 optional from=upsilon:chunk
+utility:unstable | Handle With Care | The Semi-Stable Ingot makes the Mini Utilities Unstable tools and armor. It explodes ten seconds after you make it, so have the rest of the recipe ready first. | miniutilities:unstable_ingot*4 | miniutilities:destruction_pickaxe | xp=4 from=utility:angelring
+angelblock | Angel Block | Place an Angel Block in the air, with nothing under it. Start a bridge or a sky base from there. | miniutilities:angel_block | minecraft:scaffolding*8 | xp=3 from=utility:angelring
+lasso | Golden Lasso | Click a farm animal with the Golden Lasso to carry it along. Click the ground to let it out. | miniutilities:golden_lasso | minecraft:lead*2 | xp=3 from=unkillable:pylon
+interdict | No Monsters Here | The Interdiction Pylon stops the mobs in its Mob Filter from spawning near it. Here it is made with a Mekanism Steel Casing instead of a netherite block. | pylons:interdiction_pylon | pylons:mob_filter | xp=6 from=unkillable:pylon
+drum | Iron Drum | A Mini Utilities drum holds a lot of one fluid. Pipe it in and out like a tank. | miniutilities:iron_drum | minecraft:bucket*2 | xp=3 from=upsilon:trash
+@bosses:wither
+@utility:cy_farm

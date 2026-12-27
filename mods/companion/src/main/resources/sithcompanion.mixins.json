@@ -1,12 +1,13 @@
 {
   "required": true,
+  "minVersion": "0.8",
   "package": "dev.omega.sithcompanion.mixin",
   "compatibilityLevel": "JAVA_17",
   "refmap": "sithcompanion.refmap.json",
   "mixins": [
-    "CapsMixin", "EnchHooksMixin", "EnchantTableMixin", "EntityMixin", "FallingBlockMixin", "JukeboxMixin", "LibraryMixin",
-    "LibraryShiftMixin", "PlayerMixin", "WorldDestroyerMixin"
+    "BlockMixin", "CapsMixin", "EnchHooksMixin", "EnchantTableMixin", "EntityMixin", "FallingBlockMixin", "JukeboxMixin", "LibraryMixin",
+    "LibraryShiftMixin", "PayloadMixin", "PlayerMixin", "WorldDestroyerMixin"
   ],
-  "client": ["HumanoidModelMixin", "LibraryScreenMixin", "QuestButtonMixin", "QuestScreenMixin"],
+  "client": ["ClickCommandMixin", "HumanoidModelMixin", "SheetsMixin"],
   "injectors": {"defaultRequire": 1}
 }

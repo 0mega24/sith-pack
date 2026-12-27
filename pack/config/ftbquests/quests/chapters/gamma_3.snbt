@@ -10,25 +10,35 @@
 	id: "76DBEE8C69B88215"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/gamma_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "6426A71819DA56CE"
+			linked_quest: "37DCA8E26BC2F584"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "0F5E88B8B5629130"
 			title: "A Cook Book"
-			x: 1.575d
-			y: 4.3d
+			x: 8.8d
+			y: 4.0d
 			description: [
 				"It shows only the food that you can make right now, with what you carry."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
 			]
 			rewards: [
 				{
@@ -69,10 +79,12 @@
 		{
 			id: "14B6409B74347BDE"
 			title: "Now It Cooks"
-			x: 4.125d
-			y: 4.3d
+			x: 8.8d
+			y: 7.96d
 			description: [
 				"The second edition also makes the food. Click it."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
 			]
 			dependencies: [
 				"0F5E88B8B5629130"
@@ -114,61 +126,65 @@
 			]
 		}
 		{
-			id: "3755B648FB5986F5"
-			title: "The Cooking Table"
-			x: 2.85d
-			y: 6.55d
+			id: "75428A07B6B5AAF2"
+			title: "A Counter"
+			x: 8.2d
+			y: 9.94d
 			description: [
-				"The book, as furniture. Every kitchen block that touches it joins in."
+				"A chest that looks like a kitchen."
 			]
 			dependencies: [
 				"14B6409B74347BDE"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
-					id: "1C5213ADC4CFEFA1"
+					id: "20594D1F153A0AB7"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 1
 				}
 				{
-					id: "17140AEDEFDB2255"
+					id: "67B787B4D272DF11"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "cookingforblockheads:counter"
+						id: "cookingforblockheads:white_kitchen_floor"
 					}
-					count: 2
+					count: 8
 				}
 				{
-					id: "4D09DDD16EEFF6F0"
+					id: "5FD47119084D91BB"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 3
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "4701C228A8A35A12"
+					id: "405259AA8EEFFB47"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "cookingforblockheads:cooking_table"
+						id: "cookingforblockheads:counter"
 					}
+					count: 2L
 				}
 			]
 		}
 		{
 			id: "30DCAF4B6BC2D23B"
 			title: "A Fridge"
-			x: 6.675d
-			y: 4.3d
+			x: 8.2d
+			y: 13.9d
 			description: [
 				"The table takes food out of it. Put a second one on top, and it is one tall fridge."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
+			]
+			dependencies: [
+				"75428A07B6B5AAF2"
 			]
 			rewards: [
 				{
@@ -208,10 +224,15 @@
 		{
 			id: "38CA70260705CC9D"
 			title: "An Oven"
-			x: 9.225d
-			y: 4.3d
+			x: 3.8d
+			y: 13.9d
 			description: [
 				"The table puts food in, and the oven cooks it. It wants coal."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
+			]
+			dependencies: [
+				"30DCAF4B6BC2D23B"
 			]
 			rewards: [
 				{
@@ -252,10 +273,15 @@
 		{
 			id: "27DCD0A1C44B577F"
 			title: "A Sink"
-			x: 11.775d
-			y: 4.3d
+			x: 4.4d
+			y: 7.96d
 			description: [
 				"Water that never ends, for every recipe that needs a bucket."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
+			]
+			dependencies: [
+				"38CA70260705CC9D"
 			]
 			rewards: [
 				{
@@ -293,57 +319,66 @@
 			]
 		}
 		{
-			id: "75428A07B6B5AAF2"
-			title: "A Counter"
-			x: 14.325d
-			y: 4.3d
+			id: "3755B648FB5986F5"
+			title: "The Cooking Table"
+			x: 4.4d
+			y: 4.0d
 			description: [
-				"A chest that looks like a kitchen."
+				"The book, as furniture. Every kitchen block that touches it joins in."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
 			]
+			dependencies: [
+				"27DCD0A1C44B577F"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
-					id: "20594D1F153A0AB7"
+					id: "1C5213ADC4CFEFA1"
 					type: "xp_levels"
-					xp_levels: 1
+					xp_levels: 3
 				}
 				{
-					id: "67B787B4D272DF11"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "cookingforblockheads:white_kitchen_floor"
-					}
-					count: 8
-				}
-				{
-					id: "5FD47119084D91BB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "405259AA8EEFFB47"
+					id: "17140AEDEFDB2255"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "cookingforblockheads:counter"
 					}
-					count: 2L
+					count: 2
+				}
+				{
+					id: "4D09DDD16EEFF6F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4701C228A8A35A12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cookingforblockheads:cooking_table"
+					}
 				}
 			]
 		}
 		{
 			id: "7290985095D798EE"
 			title: "A Cabinet"
-			x: 16.875d
-			y: 4.3d
+			x: 6.6d
+			y: 7.96d
 			description: [
 				"The same, but on the wall."
+			]
+			dependencies: [
+				"75428A07B6B5AAF2"
 			]
 			rewards: [
 				{
@@ -385,10 +420,13 @@
 		{
 			id: "60E2C168EF4436AC"
 			title: "The Corner"
-			x: 19.425d
-			y: 4.3d
+			x: 6.0d
+			y: 5.98d
 			description: [
 				"So the counter goes around."
+			]
+			dependencies: [
+				"7290985095D798EE"
 			]
 			rewards: [
 				{
@@ -428,10 +466,13 @@
 		{
 			id: "7FD3076F26132488"
 			title: "A Tool Rack"
-			x: 7.95d
-			y: 6.55d
+			x: 6.0d
+			y: 9.94d
 			description: [
 				"Two hooks for two things."
+			]
+			dependencies: [
+				"75428A07B6B5AAF2"
 			]
 			rewards: [
 				{
@@ -471,10 +512,13 @@
 		{
 			id: "297D6CCD481E7C11"
 			title: "A Spice Rack"
-			x: 10.5d
-			y: 6.55d
+			x: 3.8d
+			y: 5.98d
 			description: [
 				"For the small things on the wall."
+			]
+			dependencies: [
+				"3755B648FB5986F5"
 			]
 			rewards: [
 				{
@@ -515,10 +559,13 @@
 		{
 			id: "319E172EDD0244E9"
 			title: "A Fruit Basket"
-			x: 13.05d
-			y: 6.55d
+			x: 8.8d
+			y: 11.92d
 			description: [
 				"It shows the fruit that is in it."
+			]
+			dependencies: [
+				"30DCAF4B6BC2D23B"
 			]
 			rewards: [
 				{
@@ -559,10 +606,13 @@
 		{
 			id: "670C07E7D5B89051"
 			title: "A Milk Jar"
-			x: 15.6d
-			y: 6.55d
+			x: 11.0d
+			y: 11.92d
 			description: [
 				"It holds milk for the table."
+			]
+			dependencies: [
+				"30DCAF4B6BC2D23B"
 			]
 			rewards: [
 				{
@@ -602,10 +652,13 @@
 		{
 			id: "412ACD4CF402CC15"
 			title: "A Checkered Floor"
-			x: 18.15d
-			y: 6.55d
+			x: 2.2d
+			y: 4.0d
 			description: [
 				"Kitchen blocks that stand apart still work together when this floor joins them."
+			]
+			dependencies: [
+				"3755B648FB5986F5"
 			]
 			rewards: [
 				{
@@ -656,10 +709,15 @@
 		{
 			id: "1CE28F675B39D18F"
 			title: "A Toaster"
-			x: 2.0d
-			y: 9.8d
+			x: 4.4d
+			y: 11.92d
 			description: [
 				"Bread in, toast out. It is not self-aware. Not this one."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
+			]
+			dependencies: [
+				"38CA70260705CC9D"
 			]
 			rewards: [
 				{
@@ -700,8 +758,8 @@
 		{
 			id: "0B1BB1568C6EC755"
 			title: "No More Coal"
-			x: 5.4d
-			y: 9.8d
+			x: 6.0d
+			y: 13.9d
 			description: [
 				"A heating unit makes the oven run on power."
 			]
@@ -747,8 +805,8 @@
 		{
 			id: "2E0EDFCF78305C68"
 			title: "Ice Cubes"
-			x: 8.8d
-			y: 9.8d
+			x: 10.4d
+			y: 13.9d
 			description: [
 				"An ice unit in the fridge makes snow and ice for recipes."
 			]
@@ -794,8 +852,8 @@
 		{
 			id: "03E72C0F51C6AEE3"
 			title: "The Last Ingredient"
-			x: 7.1d
-			y: 12.05d
+			x: 13.1d
+			y: 13.9d
 			description: [
 				"With this in the fridge, the table never takes the last one of a thing."
 			]
@@ -841,10 +899,12 @@
 		{
 			id: "49F8280E044245CD"
 			title: "A Cow in a Jar"
-			x: 3.7d
-			y: 12.05d
+			x: 15.6d
+			y: 13.9d
 			description: [
 				"Drop an anvil on a cow that stands on a milk jar. We are so sorry. She is fine, and the milk never ends."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
 			]
 			dependencies: [
 				"03E72C0F51C6AEE3"
@@ -889,10 +949,13 @@
 		{
 			id: "1CBBBC37DF5F05F1"
 			title: "Four on the Fire"
-			x: 12.2d
-			y: 9.8d
+			x: 10.4d
+			y: 5.98d
 			description: [
 				"A campfire needs no fuel."
+			]
+			dependencies: [
+				"0F5E88B8B5629130"
 			]
 			rewards: [
 				{
@@ -933,10 +996,13 @@
 		{
 			id: "68B402C1BE480B8A"
 			title: "A Smoker"
-			x: 15.6d
-			y: 9.8d
+			x: 1.6d
+			y: 13.9d
 			description: [
 				"It cooks food twice as fast as a furnace, and nothing else."
+			]
+			dependencies: [
+				"38CA70260705CC9D"
 			]
 			rewards: [
 				{
@@ -977,10 +1043,13 @@
 		{
 			id: "7C4C0B87B20B65B6"
 			title: "Fast Food"
-			x: 19.0d
-			y: 9.8d
+			x: 11.0d
+			y: 7.96d
 			description: [
 				"A potato, a stick and TNT. Eight baked potatoes, some of them near you."
+			]
+			dependencies: [
+				"1CBBBC37DF5F05F1"
 			]
 			rewards: [
 				{
@@ -1021,10 +1090,13 @@
 		{
 			id: "1AB4C58924AA3700"
 			title: "Never Hungry"
-			x: 13.9d
-			y: 12.05d
+			x: 8.2d
+			y: 5.98d
 			description: [
 				"A feeding upgrade in your backpack eats from what you cook here."
+			]
+			dependencies: [
+				"14B6409B74347BDE"
 			]
 			rewards: [
 				{
@@ -1065,11 +1137,15 @@
 		{
 			id: "2D83C540CBD2C035"
 			title: "Breakfast Program"
-			x: 17.3d
-			y: 12.05d
+			x: 6.6d
+			y: 11.92d
 			description: [
 				"10 PRINT TOAST. A keepsake for much later. The Iota chapter explains the computer."
 			]
+			dependencies: [
+				"1CE28F675B39D18F"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{

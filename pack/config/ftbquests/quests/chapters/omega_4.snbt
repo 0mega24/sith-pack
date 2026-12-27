@@ -5,126 +5,1440 @@
 	group: "5354B9603C2E7036"
 	icon: {
 		Count: 1b
-		id: "kubejs:trophy_of_wasted_time"
+		id: "kubejs:overkill_ingot"
 	}
 	id: "40C3C3FD0D9E024B"
 	images: [
 		{
-			x: 10.5d
-			y: 3.3d
-			width: 24.5d
-			height: 7.7d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omega_4.png"
 			order: -1
 		}
 	]
 	order_index: 3
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "1CBF1E80DE7DF2F8"
+			linked_quest: "68E03452746DF423"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "2FBA7AEE167B9CBB"
-			title: "Trophy of Wasted Time"
-			x: 8.588d
-			y: 4.3d
+			id: "5D6940EC3E09EFC3"
+			title: "Very Powerful Battery (Do Not Lick)"
+			x: 14.2d
+			y: 4.0d
 			description: [
-				"Put it where visitors can see it. Tell them it was on sale."
+				"Powah meets Flux Networks on the Elite Table (7x7): Nitro cells, capacitors, reactors, solar panels and Gargantuan Flux Storage. Press R for the count. You licked it, did you not."
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
-					id: "4EBA9829FDD34FDE"
+					id: "3B4C01B4665AF47E"
 					type: "xp_levels"
-					xp_levels: 100
+					xp_levels: 25
 				}
 				{
-					id: "3555A674FF2A0F81"
+					id: "0823CD698CB57577"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:gold_coin"
 					}
-					count: 24
-				}
-				{
-					id: "543DEC84F9B8B229"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
 					count: 3
 				}
 				{
-					id: "0EC935F647BC3E82"
+					id: "001DE5B49D40430C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:infinity_coin"
+						id: "kubejs:platinum_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "526FEB1122876DE2"
+					id: "6AEB8C5E46EF798F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:trophy_of_wasted_time"
+						id: "kubejs:do_not_lick_battery"
 					}
 				}
 			]
 		}
 		{
-			id: "613D370E37F202BF"
-			title: "Go Outside"
-			x: 12.412d
-			y: 4.3d
+			id: "31749A203CF539AD"
+			title: "Chaos Snack"
+			x: 14.8d
+			y: 5.98d
 			description: [
-				"There is a sky there too. The draw distance is excellent."
+				"Draconic Evolution on the Elite Table (7x7): chaos holders, chaotic cores, energy controllers, shield modules and harnesses. Press R for the count. Part of a balanced breakfast."
 			]
 			dependencies: [
-				"2FBA7AEE167B9CBB"
+				"5D6940EC3E09EFC3"
 			]
-			shape: "heart"
-			size: 1.35d
-			icon: {
-				Count: 1b
-				id: "minecraft:sunflower"
-			}
 			rewards: [
 				{
-					id: "0AEC47177B2B6A24"
+					id: "773A1A43B65D15E1"
 					type: "xp_levels"
-					xp_levels: 1
+					xp_levels: 25
 				}
 				{
-					id: "270E8066831317D7"
+					id: "79596C7BB58D8399"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:sunflower"
+						id: "kubejs:gold_coin"
 					}
+					count: 3
 				}
 				{
-					id: "3B39342DC1998341"
+					id: "178BEA36D4136809"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "kubejs:platinum_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "42AC1E32327A6E8F"
-					type: "checkmark"
+					id: "55CDDB4A05E83937"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:chaos_snack"
+					}
+				}
+			]
+		}
+		{
+			id: "72C7D8A73B1B615E"
+			title: "GregTech Tax Return (Audited)"
+			x: 14.2d
+			y: 7.96d
+			description: [
+				"GregTech on the Elite Table (7x7): computation arrays, energy clusters, mainframes, research stations and lapotronic capacitors. Press R for the list. Deduction: your sanity."
+			]
+			dependencies: [
+				"31749A203CF539AD"
+			]
+			rewards: [
+				{
+					id: "4B77DC20B8862941"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "1196665127A805CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "729FDF82B4CD33BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1DA38C920AC97D78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gregtech_tax_return"
+					}
+				}
+			]
+		}
+		{
+			id: "5FB21877A337C270"
+			title: "Black Hole in a Jar"
+			x: 14.8d
+			y: 9.94d
+			description: [
+				"Mekanism on the Ultimate Table (9x9): SPS casings and ports, reactor glass, induction cells, fusion controllers and two QIO drives. Press R for the count. Do not shake."
+			]
+			dependencies: [
+				"72C7D8A73B1B615E"
+			]
+			rewards: [
+				{
+					id: "26A4C66BCC69DB09"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5EA7DF630BCB1366"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "18928C85EF5C0016"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "61A822EB0DA81A43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:black_hole_in_a_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "24DD028AB77B50D3"
+			title: "Quantum Paperweight"
+			x: 14.2d
+			y: 11.92d
+			description: [
+				"AE2 and its add-ons on the Ultimate Table (9x9): data entanglers, quantum rings, 256M storage parts and a quantum core. Press R for the list. It holds down one piece of paper."
+			]
+			dependencies: [
+				"5FB21877A337C270"
+			]
+			rewards: [
+				{
+					id: "75615E1F64AD4DB6"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5FA9726055ACBED9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "02E79E5B23D900EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3384B23D1CA9519D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:quantum_paperweight"
+					}
+				}
+			]
+		}
+		{
+			id: "57005A3FD5FC3947"
+			title: "Void Singularity"
+			x: 14.8d
+			y: 13.9d
+			description: [
+				"Empty glass bottles in the Quantum Compressor. Press R to see how many. The Bucket of Nothing wants one in the middle."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
+			]
+			dependencies: [
+				"24DD028AB77B50D3"
+			]
+			rewards: [
+				{
+					id: "1081C926EBA7DC27"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "444F02920CACFC6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "38116B54B8824851"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B0C580CE28CE9E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:singularity"
+						tag: {Id:"extendedcrafting:void"}
+					}
+				}
+			]
+		}
+		{
+			id: "3220B7273CF721B9"
+			title: "Certified Bucket of Nothing"
+			x: 19.2d
+			y: 13.9d
+			description: [
+				"The Ultimate Table (9x9): infinity cells, spatial cells, singularities, four Quantum Paperweights and three creative Mekanism blocks. Press R for the shape. Contains nothing."
+			]
+			dependencies: [
+				"57005A3FD5FC3947"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "2A663A550C9EA299"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "7ECA1B185A18ED2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "2BE5DD07CAD8E112"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0E72B201B40E1382"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bucket_of_nothing"
+					}
+				}
+			]
+		}
+		{
+			id: "50D0F4D0DF3B9F91"
+			title: "Neutron Casserole"
+			x: 18.6d
+			y: 11.92d
+			description: [
+				"Avaritia on the 9x9 table: meatballs, stew, neutronium, Endless Cakes and a catalyst. Press R for it all. Place it, then right-click it to eat. You walk slowly for a while after."
+			]
+			dependencies: [
+				"3220B7273CF721B9"
+			]
+			rewards: [
+				{
+					id: "6D290EEA540B14B7"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "35782C8A803F516C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "791EA04D32C50F2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A64145CA109CFC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:neutron_casserole"
+					}
+				}
+			]
+		}
+		{
+			id: "50D77FB095FF61C3"
+			title: "Infinity Singularity"
+			x: 18.6d
+			y: 7.96d
+			description: [
+				"Infinity Ingots in the Quantum Compressor. Press R to see how many, then sit down. Peak waste."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
+			]
+			dependencies: [
+				"50D0F4D0DF3B9F91"
+			]
+			rewards: [
+				{
+					id: "127A4298F73DF589"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "70A54158ED61BDAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "6B7ED646A9AF0632"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7828433DBBA32691"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:singularity"
+						tag: {Id:"extendedcrafting:infinity"}
+					}
+				}
+			]
+		}
+		{
+			id: "0F6BEC4F0CE19AD5"
+			title: "Creative Power Source"
+			x: 19.2d
+			y: 5.98d
+			description: [
+				"Draconic's creative energy block: power without end. Press R on it to see where it is made. The Overkill Ingot wants one in the middle."
+			]
+			dependencies: [
+				"50D77FB095FF61C3"
+			]
+			rewards: [
+				{
+					id: "7BF586181B1A1DA8"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "1E376DF8100D3E20"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "24CD25F06411C3A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42E447AEA4F62158"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:creative_op_capacitor"
+					}
+				}
+			]
+		}
+		{
+			id: "1BE8FE173F205939"
+			title: "Ingot of Pure Overkill"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"The 9x9 table: Infinity and Neutronium ingots around every goal of this page and an Infinity Singularity. Press R for the shape. There was no reason to make this."
+			]
+			dependencies: [
+				"0F6BEC4F0CE19AD5"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "08DA5613AEAB8343"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "0F7D7E571C571A09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "699609BF06F46AC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6C0C0BA921AB8E40"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:overkill_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "1388B1D07B0313F0"
+			title: "Creative Fluid Tank"
+			x: 21.4d
+			y: 13.9d
+			description: [
+				"A Mekanism tank that never empties. Fill it once and it gives that fluid without end. Press R on it to see where it is made."
+			]
+			dependencies: [
+				"3220B7273CF721B9"
+			]
+			rewards: [
+				{
+					id: "3D57B1F4A2E86BA4"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "3B1153A9E9A6BB59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "4FC587D130F4B4EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2D5B74D7B71E615B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:creative_fluid_tank"
+					}
+				}
+			]
+		}
+		{
+			id: "0FAF3A46D11AE53D"
+			title: "Creative Chemical Tank"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"The same, for gases and other chemicals. Press R on it to see where it is made. The Bucket of Nothing wants one."
+			]
+			dependencies: [
+				"3220B7273CF721B9"
+			]
+			rewards: [
+				{
+					id: "7D04EA3BCA00E977"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "3EF976B16F96AE70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "68AE6E6D04A31D29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F6E33D39F445C35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:creative_chemical_tank"
+					}
+				}
+			]
+		}
+		{
+			id: "13EB2A4F9E772557"
+			title: "Creative Bin"
+			x: 17.0d
+			y: 13.9d
+			description: [
+				"A Mekanism bin with no bottom: put one item in and take it out forever. Press R on it to see where it is made."
+			]
+			dependencies: [
+				"3220B7273CF721B9"
+			]
+			rewards: [
+				{
+					id: "3BF55B40369FAE7E"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "351FDF29ABFFC161"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "71596FDA855963A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "14C28BCB28EE7E28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:creative_bin"
+					}
+				}
+			]
+		}
+		{
+			id: "7FAB7A502EBEF507"
+			title: "Creative Capacitor"
+			x: 17.0d
+			y: 5.98d
+			description: [
+				"A Draconic capacitor that never runs out. Your armor and tools stay charged. Press R on it to see where it is made."
+			]
+			dependencies: [
+				"31749A203CF539AD"
+			]
+			rewards: [
+				{
+					id: "34FAAEA1F52885D4"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "4B9BB1D6C1250F81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "5F4EBD65D034A7A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "076F9D9D515E7430"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:creative_capacitor"
+					}
+				}
+			]
+		}
+		{
+			id: "4F9B6672182A3581"
+			title: "Creative Energy Cell"
+			x: 12.6d
+			y: 13.9d
+			description: [
+				"An AE2 cell that powers a whole network by itself. Press R on it to see where it is made. The Trophy wants one."
+			]
+			dependencies: [
+				"24DD028AB77B50D3"
+			]
+			rewards: [
+				{
+					id: "70CF6746E0140B32"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "6FDE48D4EEDABEAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "773DC52C3CD5B095"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4080E4602DFD9151"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:creative_energy_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "773473573ED8157D"
+			title: "Creative Energy Cube"
+			x: 16.4d
+			y: 11.92d
+			description: [
+				"A Mekanism energy cube that never runs out. Press R on it to see where it is made. The Trophy wants one."
+			]
+			dependencies: [
+				"5FB21877A337C270"
+			]
+			rewards: [
+				{
+					id: "6CF192F2CF21ED4D"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "34A94AB07123846D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6B350AA73C66E7CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2401D19B3A5F7BC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:creative_energy_cube"
+					}
+				}
+			]
+		}
+		{
+			id: "1324DB5934B6939E"
+			title: "Creative Alloy"
+			x: 12.0d
+			y: 7.96d
+			description: [
+				"Draconic fusion meets Evolved Mekanism: exoversal and spectrum alloys, the Holocron, an Infinity Ingot and GregTech Neutronium. It makes four. The whole creative tier starts here."
+			]
+			dependencies: [
+				"5FB21877A337C270"
+			]
+			rewards: [
+				{
+					id: "2130E7C42636A246"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "752E063A269A7725"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7A10D1E49CAFFC7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "3CD9066C32109EA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4EE483047FC0D9E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:alloy_creative"
+					}
+				}
+			]
+		}
+		{
+			id: "7551C337AFA7484B"
+			title: "Creative Upgrade"
+			x: 9.9d
+			y: 4.0d
+			description: [
+				"Mekanism Extras never shipped a recipe, so this pack made one: a speed upgrade, the Holocron, an infinite circuit, creative alloy and a chaotic core, in Draconic fusion."
+			]
+			dependencies: [
+				"1324DB5934B6939E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "72414AFFD1E31637"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "63657D0A1BDC8F9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3234E2939666377F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "12AE4E99E77FE8AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7AE5E880B553F889"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism_extras:upgrade_creative"
+					}
+				}
+			]
+		}
+		{
+			id: "0248F62923A49579"
+			title: "Creative Cells"
+			x: 12.0d
+			y: 11.92d
+			description: [
+				"One creative cell for each kind of network: items, fluids, power, mana, chemicals or source. Draconic fusion, with a big cell of that kind and the Holocron. Any one counts."
+			]
+			dependencies: [
+				"1324DB5934B6939E"
+			]
+			dependency_requirement: "one_completed"
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "08067559E7BEA7AD"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "12EBB82DF3899215"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "62CEE01521F528A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "5C1C1AE080CD4987"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "51B4CD68314C41A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:creative_item_cell"
+					}
+				}
+				{
+					id: "76D6CED7FD25FF16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:creative_fluid_cell"
+					}
+				}
+				{
+					id: "6F0C84FE8AD7A290"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appflux:fe_creative_cell"
+					}
+				}
+				{
+					id: "4F2601E23AB3C681"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appbot:creative_mana_cell"
+					}
+				}
+				{
+					id: "48B3888B96D1B6C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appmek:creative_chemical_cell"
+					}
+				}
+				{
+					id: "431854CABF63C863"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "arseng:creative_source_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "4A0D9D14884A25CD"
+			title: "Two Big Computers"
+			x: 12.6d
+			y: 9.94d
+			description: [
+				"InsaneAE and Advanced Quantum Engineering build each other's largest crafting computer in Draconic fusion. Two AE2 add-ons, trading parts. Any one counts."
+			]
+			dependencies: [
+				"1324DB5934B6939E"
+			]
+			dependency_requirement: "one_completed"
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7455ADF8B167C1E8"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "19DF0CD1A20D7017"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "09C8B47A5575C38D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "396D4C662DD9913D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0B37EC902F34100B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:big_integer_cpu"
+					}
+				}
+				{
+					id: "212384B2864C086B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advanced_quantum_engineering:big_integer_quantum_core"
+					}
+				}
+			]
+		}
+		{
+			id: "5C329345DB051F62"
+			title: "GregTech Creative"
+			x: 12.6d
+			y: 5.98d
+			description: [
+				"GregTech's own creative blocks, assembled in a UV Assembler. Each takes one UV hull, the Holocron, two wetware mainframes and one great part of another mod. Press R on each. Any one counts."
+			]
+			dependencies: [
+				"1324DB5934B6939E"
+			]
+			dependency_requirement: "one_completed"
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "5C0ECACEE2B4F141"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "1E29AF9FAD806519"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "5C8622DBF99AD697"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "77260301CDA0C472"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5DF522A186FC831E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:creative_energy"
+					}
+				}
+				{
+					id: "3C26B859A33AE527"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:creative_tank"
+					}
+				}
+				{
+					id: "4913A4A505AE361C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:creative_chest"
+					}
+				}
+				{
+					id: "1D2CA534657C76D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:creative_computation_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "6B8D1126FCC18E25"
+			title: "Endless Power"
+			x: 12.0d
+			y: 4.0d
+			description: [
+				"Draconic fusion turns the top battery of four mods into a creative one: Powah, Cyclic, Mining Gadgets and RFTools Power. Any one counts."
+			]
+			dependencies: [
+				"1324DB5934B6939E"
+			]
+			dependency_requirement: "one_completed"
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "64BD037D558569E8"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "7527EA014350DBCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "61FA3E0C4BC31DC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "51FF4789E4505D01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "341913C88FF1734E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_cell_creative"
+					}
+				}
+				{
+					id: "1C1F8884D9AB0D3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:battery_infinite"
+					}
+				}
+				{
+					id: "495A74C996EB4952"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mininggadgets:upgrade_battery_creative"
+					}
+				}
+				{
+					id: "1B92C667B7DDED6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:dimensionalcell_creative"
+					}
+				}
+			]
+		}
+		{
+			id: "109A1ECF96DDA9D3"
+			title: "Infinite Transport"
+			x: 9.9d
+			y: 13.9d
+			description: [
+				"The same fusion makes endless upgrades for Pipez, Storage Drawers, backpacks, Sophisticated Storage, RFTools screens and Cyclic pipes. Any one counts."
+			]
+			dependencies: [
+				"1324DB5934B6939E"
+			]
+			dependency_requirement: "one_completed"
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "112AEB89528C4393"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "3880A0C625B68592"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3CD8605956C23DE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "338EE9581070D2BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3D0B7A991C4C1D12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:infinity_upgrade"
+					}
+				}
+				{
+					id: "2F6750E488F00BD6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:creative_vending_upgrade"
+					}
+				}
+				{
+					id: "4E14B665C9E747BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedbackpacks:survival_infinity_upgrade"
+					}
+				}
+				{
+					id: "7A3A4676093E4C5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sophisticatedstorage:survival_infinity_upgrade"
+					}
+				}
+				{
+					id: "0D83EA2AB6095E39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsutility:creative_screen"
+					}
+				}
+				{
+					id: "61F2168781D2ADEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:item_infinite"
+					}
+				}
+			]
+		}
+		{
+			id: "794B7C894BE88681"
+			title: "Endless Evaporation"
+			x: 16.4d
+			y: 7.96d
+			description: [
+				"Evolved Mekanism meets More Thermal Evaporation: creative alloy turns each part of the ultimate tower into a creative one. Start with the controller."
+			]
+			dependencies: [
+				"1324DB5934B6939E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "0BB3E0873BD73F5D"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "377094AA90A37FE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4C6C64012436B2CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "59C65D747DFA8356"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "756E6A7AE7BEC602"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "morethermalevaporation:creative_thermal_evaporation_controller"
+					}
 				}
 			]
 		}
 	]
-	title: "The Last Quest"
+	title: "More Silly Goals"
 }

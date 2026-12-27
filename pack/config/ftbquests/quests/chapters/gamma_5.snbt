@@ -10,25 +10,33 @@
 	id: "264E45BD9155D1C8"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/gamma_5.png"
 			order: -1
 		}
 	]
 	order_index: 4
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "27B6B55E0F7B904D"
+			linked_quest: "3A6764AEF981D386"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "6A9101A13B438FDA"
 			title: "Baked Potato"
-			x: 2.213d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"One potato, some fire."
+				"One potato, some fire, a short wait."
 			]
 			rewards: [
 				{
@@ -70,8 +78,8 @@
 		{
 			id: "110F991F222978E2"
 			title: "Fish"
-			x: 6.037d
-			y: 4.3d
+			x: 12.075d
+			y: 5.314d
 			description: [
 				"A cooked salmon fills more than bread does."
 			]
@@ -118,8 +126,8 @@
 		{
 			id: "5143DF292CB8442E"
 			title: "Beetroot Soup"
-			x: 6.037d
-			y: 6.55d
+			x: 16.556d
+			y: 6.64d
 			description: [
 				"Six beetroots and a bowl. It is very red."
 			]
@@ -165,8 +173,8 @@
 		{
 			id: "31C4E975819218F5"
 			title: "Rabbit Stew"
-			x: 2.213d
-			y: 6.55d
+			x: 17.457d
+			y: 10.664d
 			description: [
 				"Rabbit, carrot, potato, mushroom, bowl. The best thing in a bowl."
 			]
@@ -210,59 +218,15 @@
 			]
 		}
 		{
-			id: "5D8CE8E7076F440E"
-			title: "Suspicious Stew"
-			x: 4.125d
-			y: 8.8d
+			id: "34A3667BD72CE7D4"
+			title: "Cookies"
+			x: 13.264d
+			y: 12.664d
 			description: [
-				"A mushroom stew with one flower. The flower decides what happens to you."
+				"Two wheat, one cocoa. Eight at once."
 			]
 			dependencies: [
 				"31C4E975819218F5"
-			]
-			rewards: [
-				{
-					id: "7B3C8E244CDA719F"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "09BE27BD2614EB5E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:poppy"
-					}
-					count: 4
-				}
-				{
-					id: "252961213F837C15"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "24430182D4F20B22"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:suspicious_stew"
-					}
-				}
-			]
-		}
-		{
-			id: "34A3667BD72CE7D4"
-			title: "Cookies"
-			x: 9.544d
-			y: 4.3d
-			description: [
-				"Two wheat, one cocoa. Eight at once."
 			]
 			rewards: [
 				{
@@ -304,8 +268,8 @@
 		{
 			id: "7BB50516BF08CC45"
 			title: "Pumpkin Pie"
-			x: 12.731d
-			y: 4.3d
+			x: 8.555d
+			y: 12.406d
 			description: [
 				"Pumpkin, sugar, egg. No oven needed. Nobody asks."
 			]
@@ -352,8 +316,8 @@
 		{
 			id: "2CE5F19CA0670A61"
 			title: "Cake"
-			x: 12.731d
-			y: 6.55d
+			x: 4.981d
+			y: 9.637d
 			description: [
 				"Three milk, two sugar, one egg, three wheat. You get the buckets back."
 			]
@@ -361,7 +325,7 @@
 				"7BB50516BF08CC45"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "308DBA63194F3C2C"
@@ -401,8 +365,8 @@
 		{
 			id: "13627729EC13A8BF"
 			title: "Surprise Cake"
-			x: 9.544d
-			y: 6.55d
+			x: 2.3d
+			y: 11.5d
 			description: [
 				"Wheat, sugar and an egg on the ground, and TNT. A cake appears. Do this outside."
 			]
@@ -449,13 +413,13 @@
 		{
 			id: "4D2062217A9A9D47"
 			title: "Inventory Cake"
-			x: 11.137d
-			y: 8.8d
+			x: 2.3d
+			y: 9.0d
 			description: [
-				"A cake that you carry in your bag, with many more slices."
+				"Eat it, and your bag gets a second page of slots. It wants a cake, a pie, a cookie, an ender chest and a few odd things: press R."
 			]
 			dependencies: [
-				"13627729EC13A8BF"
+				"2CE5F19CA0670A61"
 			]
 			rewards: [
 				{
@@ -496,10 +460,13 @@
 		{
 			id: "78AEF71881E9B377"
 			title: "Golden Apple"
-			x: 15.919d
-			y: 4.3d
+			x: 20.7d
+			y: 6.5d
 			description: [
 				"Eight gold around an apple. Extra hearts for a moment."
+			]
+			dependencies: [
+				"31C4E975819218F5"
 			]
 			rewards: [
 				{
@@ -541,10 +508,13 @@
 		{
 			id: "6EB20B4650C56E3C"
 			title: "Golden Carrot"
-			x: 19.106d
-			y: 4.3d
+			x: 20.7d
+			y: 11.5d
 			description: [
 				"The best food for a long day, and it is not even hard to make."
+			]
+			dependencies: [
+				"31C4E975819218F5"
 			]
 			rewards: [
 				{
@@ -586,10 +556,15 @@
 		{
 			id: "523D599B1229D350"
 			title: "Golden Steak"
-			x: 15.919d
-			y: 6.55d
+			x: 7.643d
+			y: 4.0d
 			description: [
 				"From Midas' kitchen. A steak that costs more than the cow."
+				""
+				"{\"text\": \"Helper page: The kitchen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cooking.md\"}}"
+			]
+			dependencies: [
+				"6A9101A13B438FDA"
 			]
 			rewards: [
 				{
@@ -630,10 +605,13 @@
 		{
 			id: "23FE70A099F51ED9"
 			title: "Golden Pie"
-			x: 19.106d
-			y: 6.55d
+			x: 7.643d
+			y: 14.0d
 			description: [
 				"Dessert for a king with bad teeth."
+			]
+			dependencies: [
+				"7BB50516BF08CC45"
 			]
 			rewards: [
 				{
@@ -674,10 +652,13 @@
 		{
 			id: "5BAED83BC5722F66"
 			title: "Shiny Carrot"
-			x: 15.919d
-			y: 8.8d
+			x: 20.7d
+			y: 9.0d
 			description: [
-				"A honey treat and a golden carrot. It glows."
+				"A honey treat and a golden carrot. It glows. The treat is in Rho."
+			]
+			dependencies: [
+				"6EB20B4650C56E3C"
 			]
 			rewards: [
 				{
@@ -718,10 +699,13 @@
 		{
 			id: "00635695979A7617"
 			title: "The Legendary Apple"
-			x: 19.106d
-			y: 8.8d
+			x: 20.5d
+			y: 4.0d
 			description: [
 				"In this pack you can craft it from gold blocks and an apple. Keep it for a bad day."
+			]
+			dependencies: [
+				"78AEF71881E9B377"
 			]
 			shape: "hexagon"
 			rewards: [
@@ -770,74 +754,33 @@
 			]
 		}
 		{
-			id: "5877BA80D9EC5DB0"
-			title: "Iron Apple"
-			x: 1.575d
-			y: 12.05d
+			id: "5D8CE8E7076F440E"
+			title: "Suspicious Stew"
+			x: 15.357d
+			y: 4.0d
 			description: [
-				"Eat it and see. Every one of these does something else."
+				"A mushroom stew with one flower. The flower decides what happens to you."
+			]
+			dependencies: [
+				"5143DF292CB8442E"
 			]
 			rewards: [
 				{
-					id: "2A11CFF1CD42DA58"
+					id: "7B3C8E244CDA719F"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "4301DB8F3062A738"
+					id: "09BE27BD2614EB5E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:iron_ingot"
-					}
-					count: 8
-				}
-				{
-					id: "70496CBD8551DC7F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "669FB0C071E65C3D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "cyclic:apple_iron"
-					}
-				}
-			]
-		}
-		{
-			id: "6C99258664A53567"
-			title: "Chocolate Apple"
-			x: 4.125d
-			y: 12.05d
-			description: [
-				"It takes away poison and other bad things. Finally, a reason."
-			]
-			rewards: [
-				{
-					id: "3A8EEED91E5CC483"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "1C77CF099D45C79C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:cocoa_beans"
+						id: "minecraft:poppy"
 					}
 					count: 4
 				}
 				{
-					id: "0127B9308CA8BF66"
+					id: "252961213F837C15"
 					type: "item"
 					item: {
 						Count: 1b
@@ -848,55 +791,11 @@
 			]
 			tasks: [
 				{
-					id: "6A064176AB631F7C"
+					id: "24430182D4F20B22"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "cyclic:apple_chocolate"
-					}
-				}
-			]
-		}
-		{
-			id: "6240DF9F43A21E9F"
-			title: "Ender Apple"
-			x: 6.675d
-			y: 12.05d
-			description: [
-				"Eat it, and you feel where old buildings are."
-			]
-			rewards: [
-				{
-					id: "75D0F88460863C27"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "2EF66DE73A55989C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:ender_pearl"
-					}
-					count: 2
-				}
-				{
-					id: "15F7F475966BD18D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "570D9CECDE486829"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "cyclic:apple_ender"
+						id: "minecraft:suspicious_stew"
 					}
 				}
 			]
@@ -904,10 +803,13 @@
 		{
 			id: "1438E1BE04DE2B6B"
 			title: "Honey Apple"
-			x: 9.225d
-			y: 12.05d
+			x: 12.786d
+			y: 14.0d
 			description: [
-				"Sweet, and it fills you up."
+				"Sweet, and it fills you up. The other three apples start with this one."
+			]
+			dependencies: [
+				"34A3667BD72CE7D4"
 			]
 			rewards: [
 				{
@@ -946,13 +848,158 @@
 			]
 		}
 		{
+			id: "6C99258664A53567"
+			title: "Chocolate Apple"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"It takes away poison and other bad things. Finally, a reason."
+			]
+			dependencies: [
+				"1438E1BE04DE2B6B"
+			]
+			rewards: [
+				{
+					id: "3A8EEED91E5CC483"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1C77CF099D45C79C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cocoa_beans"
+					}
+					count: 4
+				}
+				{
+					id: "0127B9308CA8BF66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6A064176AB631F7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:apple_chocolate"
+					}
+				}
+			]
+		}
+		{
+			id: "5877BA80D9EC5DB0"
+			title: "Iron Apple"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Eat it and see. Every one of these does something else."
+			]
+			dependencies: [
+				"6C99258664A53567"
+			]
+			rewards: [
+				{
+					id: "2A11CFF1CD42DA58"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4301DB8F3062A738"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "70496CBD8551DC7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "669FB0C071E65C3D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:apple_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "6240DF9F43A21E9F"
+			title: "Ender Apple"
+			x: 20.5d
+			y: 14.0d
+			description: [
+				"Eat it, and you feel where old buildings are."
+			]
+			dependencies: [
+				"5877BA80D9EC5DB0"
+			]
+			rewards: [
+				{
+					id: "75D0F88460863C27"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2EF66DE73A55989C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "15F7F475966BD18D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "570D9CECDE486829"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:apple_ender"
+					}
+				}
+			]
+		}
+		{
 			id: "3F20309AE749B05C"
 			title: "A Balanced Diet"
-			x: 11.775d
-			y: 12.05d
+			x: 5.071d
+			y: 4.0d
 			description: [
 				"One bite of everything there is. The list is long, and one of them is a spider eye."
 			]
+			dependencies: [
+				"6A9101A13B438FDA"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -996,13 +1043,65 @@
 			]
 		}
 		{
+			id: "3CFC3750B7003798"
+			title: "For the Whole Village"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"A hundred steaks. Someone is having a party."
+			]
+			dependencies: [
+				"2CE5F19CA0670A61"
+			]
+			rewards: [
+				{
+					id: "25A1E6F6A137D937"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "57ACFA950FAB1734"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+					count: 3
+				}
+				{
+					id: "6BF75C636B67F105"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "63A685AD77496AC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 100L
+				}
+			]
+		}
+		{
 			id: "5459E538A096918B"
 			title: "Eternal Steak"
-			x: 14.325d
-			y: 12.05d
+			x: 2.5d
+			y: 4.0d
 			description: [
 				"It is in old chests, or in the back room of the shop. It is never empty."
 			]
+			dependencies: [
+				"3CFC3750B7003798"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -1050,57 +1149,15 @@
 			]
 		}
 		{
-			id: "3CFC3750B7003798"
-			title: "For the Whole Village"
-			x: 16.875d
-			y: 12.05d
-			description: [
-				"A hundred steaks. Someone is having a party."
-			]
-			rewards: [
-				{
-					id: "25A1E6F6A137D937"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "57ACFA950FAB1734"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:cake"
-					}
-					count: 3
-				}
-				{
-					id: "6BF75C636B67F105"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "63A685AD77496AC7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:cooked_beef"
-					}
-					count: 100L
-				}
-			]
-		}
-		{
 			id: "18996A8278AF2834"
 			title: "Thanks for Dinner"
-			x: 19.425d
-			y: 12.05d
+			x: 10.214d
+			y: 14.0d
 			description: [
 				"Give something you cooked to somebody else."
+			]
+			dependencies: [
+				"7BB50516BF08CC45"
 			]
 			shape: "heart"
 			size: 1.35d

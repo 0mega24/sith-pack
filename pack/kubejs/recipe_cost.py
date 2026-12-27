@@ -259,23 +259,8 @@ def write_plan(target, path, recipes, best, c, loop_only, makers):
     print(f'{path}: {len(steps)} craft steps, {len(base)} base materials, cost {c(target):,.0f}')
 
 
-def main():
-    sys.setrecursionlimit(100000)
-    args = sys.argv[1:]
-    extra, json_out = [], None
-    while '--extra' in args:
-        i = args.index('--extra')
-        extra.append(args[i + 1])
-        del args[i:i + 2]
-    if '--json' in args:
-        i = args.index('--json')
-        json_out = args[i + 1]
-        del args[i:i + 2]
-    dump = json.load(open(args[0]))
-    for f in extra:
-        more = json.load(open(f))
-        dump['recipes'] += more['recipes']
-        dump['tags'].update(more.get('tags', {}))
+def solve(dump, config_dir):
+    """Cheapest recipe of every item: (recipes, makers, cost function, best recipe, gathered items, costs)."""
     tags = dump['tags']
     recipes = []
     makers = defaultdict(list)
@@ -287,7 +272,6 @@ def main():
         if not outs or (not ins and r['type'] != 'botanypots:crop'):  # growing costs one step
             continue
         recipes.append((r['id'], r['type'], ins, outs))
-    config_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'config')
     recipes.extend(singularity_recipes(tags, config_dir))
     for idx, (_, _, _, outs) in enumerate(recipes):
         for item, n in outs:
@@ -353,6 +337,28 @@ def main():
             cost[i] = RAW_COST.get(i, 1.0)
             loop_only.add(i)
         relax()
+    return recipes, makers, c, best, loop_only, cost
+
+
+def main():
+    sys.setrecursionlimit(100000)
+    args = sys.argv[1:]
+    extra, json_out = [], None
+    while '--extra' in args:
+        i = args.index('--extra')
+        extra.append(args[i + 1])
+        del args[i:i + 2]
+    if '--json' in args:
+        i = args.index('--json')
+        json_out = args[i + 1]
+        del args[i:i + 2]
+    dump = json.load(open(args[0]))
+    for f in extra:
+        more = json.load(open(f))
+        dump['recipes'] += more['recipes']
+        dump['tags'].update(more.get('tags', {}))
+    config_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'config')
+    recipes, makers, c, best, loop_only, cost = solve(dump, config_dir)
 
     def tree(item, depth, seen, lines, n=1.0):
         pad = '  ' * depth

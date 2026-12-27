@@ -10,25 +10,33 @@
 	id: "2B5069FB85D7D572"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/alpha_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "6C0ADB4F7A5DBA42"
+			linked_quest: "0917C26EFE377344"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "7144CD5E9E45CF87"
 			title: "One Foot in Front"
-			x: 1.894d
-			y: 4.3d
+			x: 8.8d
+			y: 4.0d
 			description: [
-				"W walks forward. A, S and D go left, back and right. Move the mouse to look. Now go for a walk of 100 blocks."
+				"[\"\", {\"keybind\": \"key.forward\", \"color\": \"yellow\"}, \" walks forward. \", {\"keybind\": \"key.left\", \"color\": \"yellow\"}, \", \", {\"keybind\": \"key.back\", \"color\": \"yellow\"}, \" and \", {\"keybind\": \"key.right\", \"color\": \"yellow\"}, \" go left, back and right. Move the mouse to look. Now go for a walk of 100 blocks.\"]"
 			]
 			rewards: [
 				{
@@ -71,10 +79,10 @@
 		{
 			id: "3D920E48EC6CC858"
 			title: "Up You Go"
-			x: 5.081d
-			y: 4.3d
+			x: 8.2d
+			y: 5.98d
 			description: [
-				"Space jumps. You can jump one block high, and that is enough for every hill."
+				"[\"\", {\"keybind\": \"key.jump\", \"color\": \"yellow\"}, \" jumps. You can jump one block high, and that is enough for every hill.\"]"
 			]
 			dependencies: [
 				"7144CD5E9E45CF87"
@@ -118,160 +126,15 @@
 			]
 		}
 		{
-			id: "2B4112B47F87FAF2"
-			title: "In a Hurry"
-			x: 5.081d
-			y: 6.55d
+			id: "09EE5F0AF1A8A478"
+			title: "Break Something"
+			x: 8.8d
+			y: 7.96d
 			description: [
-				"Hold Left Ctrl while you walk. Running makes you hungry sooner, so don't run everywhere."
+				"Hold the left button on a block until it breaks. Dirt is a good first victim."
 			]
 			dependencies: [
 				"3D920E48EC6CC858"
-			]
-			rewards: [
-				{
-					id: "1EBA94E4CC157A51"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "40871369E2C68036"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bread"
-					}
-					count: 4
-				}
-				{
-					id: "75E93D5CD1D8F673"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "5C28267BCFB13629"
-					type: "stat"
-					stat: "minecraft:sprint_one_cm"
-					value: 10000
-					icon: {
-						Count: 1b
-						id: "minecraft:sugar"
-					}
-				}
-			]
-		}
-		{
-			id: "3179952573649C01"
-			title: "On Tiptoe"
-			x: 1.894d
-			y: 6.55d
-			description: [
-				"Hold Left Shift. While you do, you can't fall off an edge. Try it on a roof."
-			]
-			dependencies: [
-				"2B4112B47F87FAF2"
-			]
-			rewards: [
-				{
-					id: "52B8550B53BDE72E"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "0F159A98ACD7F86D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:feather"
-					}
-					count: 4
-				}
-				{
-					id: "61267B822864CDC5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "642909493DCF20E9"
-					type: "stat"
-					stat: "minecraft:crouch_one_cm"
-					value: 1000
-					icon: {
-						Count: 1b
-						id: "minecraft:feather"
-					}
-				}
-			]
-		}
-		{
-			id: "7A6982E2CB8B9806"
-			title: "Splash"
-			x: 3.487d
-			y: 8.8d
-			description: [
-				"Hold Space to stay up. Run in deep water to swim fast. Watch the bubbles: when they are gone, you lose hearts."
-			]
-			dependencies: [
-				"3179952573649C01"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "2DCAA124515016E9"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "7312C7F442B44362"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:cooked_cod"
-					}
-					count: 4
-				}
-				{
-					id: "70718A54750D5FB4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "4D5A34BADF61A807"
-					type: "stat"
-					stat: "minecraft:swim_one_cm"
-					value: 1500
-					icon: {
-						Count: 1b
-						id: "minecraft:tropical_fish"
-					}
-				}
-			]
-		}
-		{
-			id: "09EE5F0AF1A8A478"
-			title: "Break Something"
-			x: 8.269d
-			y: 4.3d
-			description: [
-				"Hold the left button on a block until it breaks. Dirt is a good first victim."
 			]
 			rewards: [
 				{
@@ -313,8 +176,8 @@
 		{
 			id: "7CE1E9F8774C9896"
 			title: "Put It Back"
-			x: 11.456d
-			y: 4.3d
+			x: 8.2d
+			y: 9.94d
 			description: [
 				"Right-click to place the block in your hand. This is how every house in this game was built."
 			]
@@ -361,8 +224,8 @@
 		{
 			id: "593E9CABB944CDD4"
 			title: "Nine Pockets"
-			x: 11.456d
-			y: 6.55d
+			x: 8.8d
+			y: 11.92d
 			description: [
 				"The bar at the bottom holds nine things. Pick one with 1 to 9, or with the mouse wheel."
 			]
@@ -407,157 +270,15 @@
 			]
 		}
 		{
-			id: "272FCDC450204D23"
-			title: "Drop It"
-			x: 8.269d
-			y: 6.55d
+			id: "0D71054218A5EFC6"
+			title: "Your Bag"
+			x: 8.2d
+			y: 13.9d
 			description: [
-				"Q drops one of what you hold. Walk over it to take it back."
+				"[\"\", {\"keybind\": \"key.inventory\", \"color\": \"yellow\"}, \" opens your inventory. Shift+click sends a stack where it belongs.\"]"
 			]
 			dependencies: [
 				"593E9CABB944CDD4"
-			]
-			rewards: [
-				{
-					id: "13594B2E46B3BD28"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "3C997D1E6C69F0BD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:cookie"
-					}
-					count: 4
-				}
-				{
-					id: "323502C5F4B531D1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "169625979DAA1186"
-					type: "stat"
-					stat: "minecraft:drop"
-					value: 3
-					icon: {
-						Count: 1b
-						id: "minecraft:dropper"
-					}
-				}
-			]
-		}
-		{
-			id: "4B0B217403E74999"
-			title: "The Other Hand"
-			x: 8.269d
-			y: 8.8d
-			description: [
-				"F puts an item in your left hand. A torch or a shield lives there very well."
-			]
-			dependencies: [
-				"272FCDC450204D23"
-			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "minecraft:torch"
-			}
-			rewards: [
-				{
-					id: "6E71FB5DAAFF5593"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "050574B3FE65AFC8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:torch"
-					}
-					count: 8
-				}
-				{
-					id: "790F6554DC48FF17"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3819F16F4F9E4E89"
-					type: "checkmark"
-				}
-			]
-		}
-		{
-			id: "10395E204E7AE677"
-			title: "Eat Something"
-			x: 11.456d
-			y: 8.8d
-			description: [
-				"Hold right-click with food in your hand. The drumsticks above the bar show how full you are."
-			]
-			dependencies: [
-				"4B0B217403E74999"
-			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "minecraft:cooked_chicken"
-			}
-			rewards: [
-				{
-					id: "13B81BF4E30A0724"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "3F8489575BB7B6B9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:cooked_chicken"
-					}
-					count: 4
-				}
-				{
-					id: "51C83F492E190A75"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "4CAE8AD42879D6E5"
-					type: "checkmark"
-				}
-			]
-		}
-		{
-			id: "0D71054218A5EFC6"
-			title: "Your Bag"
-			x: 14.963d
-			y: 4.3d
-			description: [
-				"E opens your inventory. Shift+click sends a stack where it belongs."
 			]
 			shape: "circle"
 			icon: {
@@ -599,8 +320,8 @@
 		{
 			id: "75FB08D3EEF9AD62"
 			title: "What Is This?"
-			x: 18.788d
-			y: 4.3d
+			x: 3.8d
+			y: 13.9d
 			description: [
 				"Point at an item: R shows how to make it, U shows what it is good for. Type a name in the box at the bottom to find anything."
 			]
@@ -647,10 +368,10 @@
 		{
 			id: "32988D8713A093C4"
 			title: "Who Wants This?"
-			x: 18.788d
-			y: 6.55d
+			x: 4.4d
+			y: 11.92d
 			description: [
-				"Hold H on an item. It tells you which quest is looking for it."
+				"[\"\", \"Hold \", {\"keybind\": \"key.sithcompanion.explain\", \"color\": \"yellow\"}, \" on an item. It tells you which quest is looking for it.\"]"
 			]
 			dependencies: [
 				"75FB08D3EEF9AD62"
@@ -693,12 +414,12 @@
 			]
 		}
 		{
-			id: "2BAFBEA671921665"
-			title: "Where Am I?"
-			x: 14.963d
-			y: 6.55d
+			id: "17267DC9AA1BA591"
+			title: "Every Mod, Explained"
+			x: 4.4d
+			y: 7.96d
 			description: [
-				"J opens the map. It fills in as you walk."
+				"[\"\", \"Press \", {\"keybind\": \"key.sithcompanion.helper\", \"color\": \"yellow\"}, \". The Helper has a page for almost every mod: the first steps, the big machines in 3D, and the recipes that only this pack has. Click through the tree at the left. This little book opens it too.\"]"
 			]
 			dependencies: [
 				"32988D8713A093C4"
@@ -706,24 +427,26 @@
 			shape: "circle"
 			icon: {
 				Count: 1b
-				id: "minecraft:filled_map"
+				id: "guideme:guide"
+				tag: {guideId:"sithcraft:guide"}
 			}
 			rewards: [
 				{
-					id: "292FADD9BEBC44AE"
+					id: "2E1C0501FA370127"
 					type: "xp_levels"
 					xp_levels: 1
 				}
 				{
-					id: "16FDC39634260824"
+					id: "26DDDB615C40828F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:map"
+						id: "guideme:guide"
+						tag: {guideId:"sithcraft:guide"}
 					}
 				}
 				{
-					id: "57D9853E92409DE3"
+					id: "4DC952CF87CD82AF"
 					type: "item"
 					item: {
 						Count: 1b
@@ -734,7 +457,7 @@
 			]
 			tasks: [
 				{
-					id: "4C17C70121A5F5B8"
+					id: "3735A8F671C6F318"
 					type: "checkmark"
 				}
 			]
@@ -742,14 +465,16 @@
 		{
 			id: "4622093FBCB85005"
 			title: "Presents"
-			x: 14.963d
-			y: 8.8d
+			x: 3.8d
+			y: 5.98d
 			description: [
 				"A finished quest shimmers. Click it, then click each reward to take it. Coins are money: the shop is at the end of the list."
 				"{\"text\": \"Take me to the shop\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"53D6E7CDFCD37598\"}}"
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
 			dependencies: [
-				"2BAFBEA671921665"
+				"17267DC9AA1BA591"
 			]
 			shape: "circle"
 			icon: {
@@ -791,19 +516,20 @@
 		{
 			id: "297F33BA807847FC"
 			title: "This Book"
-			x: 18.788d
-			y: 8.8d
+			x: 4.4d
+			y: 4.0d
 			description: [
-				"Letters go from Alpha to Omega, easy to absurd. Look at the title of a frame:"
-				"Arrows: follow the line."
-				"A gem: do the first one, then pick what you like."
-				"A square: any order."
+				"Letters go from Alpha to Omega, easy to absurd. The road with the big gears is the way: follow it."
+				"What hangs beside it is extra: do it or leave it."
+				"Small icons at the top right lead to other chapters."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
 			]
 			dependencies: [
 				"4622093FBCB85005"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			icon: {
 				Count: 1b
 				id: "akashictome:tome"
@@ -840,12 +566,360 @@
 			]
 		}
 		{
+			id: "2B4112B47F87FAF2"
+			title: "In a Hurry"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"[\"\", \"Hold \", {\"keybind\": \"key.sprint\", \"color\": \"yellow\"}, \" while you walk. Running makes you hungry sooner, so don't run everywhere.\"]"
+			]
+			dependencies: [
+				"7144CD5E9E45CF87"
+			]
+			rewards: [
+				{
+					id: "1EBA94E4CC157A51"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "40871369E2C68036"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 4
+				}
+				{
+					id: "75E93D5CD1D8F673"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5C28267BCFB13629"
+					type: "stat"
+					stat: "minecraft:sprint_one_cm"
+					value: 10000
+					icon: {
+						Count: 1b
+						id: "minecraft:sugar"
+					}
+				}
+			]
+		}
+		{
+			id: "3179952573649C01"
+			title: "On Tiptoe"
+			x: 6.0d
+			y: 5.98d
+			description: [
+				"[\"\", \"Hold \", {\"keybind\": \"key.sneak\", \"color\": \"yellow\"}, \". While you do, you can't fall off an edge. Try it on a roof.\"]"
+			]
+			dependencies: [
+				"3D920E48EC6CC858"
+			]
+			rewards: [
+				{
+					id: "52B8550B53BDE72E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0F159A98ACD7F86D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 4
+				}
+				{
+					id: "61267B822864CDC5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "642909493DCF20E9"
+					type: "stat"
+					stat: "minecraft:crouch_one_cm"
+					value: 1000
+					icon: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+				}
+			]
+		}
+		{
+			id: "7A6982E2CB8B9806"
+			title: "Splash"
+			x: 6.6d
+			y: 4.0d
+			description: [
+				"[\"\", \"Hold \", {\"keybind\": \"key.jump\", \"color\": \"yellow\"}, \" to stay up. Run in deep water to swim fast. Watch the bubbles: when they are gone, you lose hearts.\"]"
+			]
+			dependencies: [
+				"7144CD5E9E45CF87"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2DCAA124515016E9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7312C7F442B44362"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_cod"
+					}
+					count: 4
+				}
+				{
+					id: "70718A54750D5FB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4D5A34BADF61A807"
+					type: "stat"
+					stat: "minecraft:swim_one_cm"
+					value: 1500
+					icon: {
+						Count: 1b
+						id: "minecraft:tropical_fish"
+					}
+				}
+			]
+		}
+		{
+			id: "2BAFBEA671921665"
+			title: "Where Am I?"
+			x: 10.4d
+			y: 5.98d
+			description: [
+				"[\"\", {\"keybind\": \"key.journeymap.map_toggle_alt\", \"color\": \"yellow\"}, \" opens the map. It fills in as you walk.\"]"
+				""
+				"{\"text\": \"Helper page: Dungeons, temples and towns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/structures.md\"}}"
+			]
+			dependencies: [
+				"7144CD5E9E45CF87"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:filled_map"
+			}
+			rewards: [
+				{
+					id: "292FADD9BEBC44AE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "16FDC39634260824"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:map"
+					}
+				}
+				{
+					id: "57D9853E92409DE3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4C17C70121A5F5B8"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "272FCDC450204D23"
+			title: "Drop It"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"[\"\", {\"keybind\": \"key.drop\", \"color\": \"yellow\"}, \" drops one of what you hold. Walk over it to take it back.\"]"
+			]
+			dependencies: [
+				"593E9CABB944CDD4"
+			]
+			rewards: [
+				{
+					id: "13594B2E46B3BD28"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3C997D1E6C69F0BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cookie"
+					}
+					count: 4
+				}
+				{
+					id: "323502C5F4B531D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "169625979DAA1186"
+					type: "stat"
+					stat: "minecraft:drop"
+					value: 3
+					icon: {
+						Count: 1b
+						id: "minecraft:dropper"
+					}
+				}
+			]
+		}
+		{
+			id: "4B0B217403E74999"
+			title: "The Other Hand"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"[\"\", {\"keybind\": \"key.swapOffhand\", \"color\": \"yellow\"}, \" puts an item in your left hand. A torch or a shield lives there very well.\"]"
+			]
+			dependencies: [
+				"593E9CABB944CDD4"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:torch"
+			}
+			rewards: [
+				{
+					id: "6E71FB5DAAFF5593"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "050574B3FE65AFC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 8
+				}
+				{
+					id: "790F6554DC48FF17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3819F16F4F9E4E89"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "10395E204E7AE677"
+			title: "Eat Something"
+			x: 10.4d
+			y: 13.9d
+			description: [
+				"Hold right-click with food in your hand. The drumsticks above the bar show how full you are."
+			]
+			dependencies: [
+				"0D71054218A5EFC6"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:cooked_chicken"
+			}
+			rewards: [
+				{
+					id: "13B81BF4E30A0724"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3F8489575BB7B6B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_chicken"
+					}
+					count: 4
+				}
+				{
+					id: "51C83F492E190A75"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4CAE8AD42879D6E5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
 			id: "4F27F1BFC1CD2EFD"
 			title: "Look Closer"
-			x: 1.757d
-			y: 12.05d
+			x: 11.0d
+			y: 7.96d
 			description: [
-				"Hold C to zoom in."
+				"[\"\", \"Hold \", {\"keybind\": \"key.ok_zoomer.zoom\", \"color\": \"yellow\"}, \" to zoom in. Let go to see normally again.\"]"
+				""
+				"{\"text\": \"Helper page: Dungeons, temples and towns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/structures.md\"}}"
+			]
+			dependencies: [
+				"09EE5F0AF1A8A478"
 			]
 			shape: "circle"
 			icon: {
@@ -887,10 +961,13 @@
 		{
 			id: "6FCD96A3C79F67CB"
 			title: "Say Cheese"
-			x: 4.671d
-			y: 12.05d
+			x: 10.4d
+			y: 9.94d
 			description: [
-				"F2 takes a picture. F1 hides everything but the world. F5 shows your own face."
+				"[\"\", {\"keybind\": \"key.screenshot\", \"color\": \"yellow\"}, \" takes a picture. F1 hides everything but the world. \", {\"keybind\": \"key.togglePerspective\", \"color\": \"yellow\"}, \" shows your own face.\"]"
+			]
+			dependencies: [
+				"7CE1E9F8774C9896"
 			]
 			shape: "circle"
 			icon: {
@@ -931,10 +1008,13 @@
 		{
 			id: "6EA380D3383E7080"
 			title: "Say Hello"
-			x: 7.586d
-			y: 12.05d
+			x: 1.6d
+			y: 5.98d
 			description: [
-				"T opens the chat. Everyone on the server can read it, also the person who is lost."
+				"[\"\", {\"keybind\": \"key.chat\", \"color\": \"yellow\"}, \" opens the chat. Everyone on the server can read it, also the person who is lost.\"]"
+			]
+			dependencies: [
+				"4622093FBCB85005"
 			]
 			shape: "circle"
 			icon: {
@@ -976,10 +1056,13 @@
 		{
 			id: "00B9F6716C8F5366"
 			title: "A Short Break"
-			x: 10.5d
-			y: 12.05d
+			x: 6.0d
+			y: 13.9d
 			description: [
 				"Esc opens the menu, but the world on a server does not wait. Stand somewhere safe first."
+			]
+			dependencies: [
+				"0D71054218A5EFC6"
 			]
 			shape: "circle"
 			icon: {
@@ -1020,10 +1103,13 @@
 		{
 			id: "4D21F0C360477BCF"
 			title: "Not Like That"
-			x: 13.414d
-			y: 12.05d
+			x: 1.6d
+			y: 13.9d
 			description: [
 				"Every key can change: Esc, Options, Controls, Key Binds. Use the search box there, the list is very long."
+			]
+			dependencies: [
+				"75FB08D3EEF9AD62"
 			]
 			shape: "circle"
 			icon: {
@@ -1064,10 +1150,13 @@
 		{
 			id: "37F072FA5B54CCBB"
 			title: "High Five"
-			x: 16.329d
-			y: 12.05d
+			x: 6.6d
+			y: 7.96d
 			description: [
-				"Look at a friend and crouch. When they hold up a hand, click them with an empty hand."
+				"Look at a friend with an empty hand and crouch: that is your offer. The friend clicks you with an empty hand, or crouches too, within five seconds."
+			]
+			dependencies: [
+				"3D920E48EC6CC858"
 			]
 			shape: "circle"
 			icon: {
@@ -1108,10 +1197,13 @@
 		{
 			id: "218348F6AAE96F0A"
 			title: "Truly Stuck"
-			x: 19.243d
-			y: 12.05d
+			x: 2.2d
+			y: 4.0d
 			description: [
 				"Type /spawn and you are back at the start. Nobody has to know."
+			]
+			dependencies: [
+				"297F33BA807847FC"
 			]
 			shape: "circle"
 			icon: {

@@ -6,6 +6,7 @@ import dev.ftb.mods.ftbquests.client.gui.quests.QuestPanel;
 import dev.ftb.mods.ftbquests.client.gui.quests.QuestScreen;
 import dev.ftb.mods.ftbquests.quest.Chapter;
 import dev.ftb.mods.ftbquests.quest.ChapterImage;
+import dev.omega.sithcompanion.Config;
 import net.minecraft.client.Minecraft;
 import net.minecraft.util.Mth;
 import org.spongepowered.asm.mixin.Final;
@@ -33,7 +34,7 @@ public abstract class QuestScreenMixin {
     @Inject(method = "tick", at = @At("TAIL"))
     private void sithcompanion$fit(CallbackInfo ci) {
         QuestScreen screen = (QuestScreen) (Object) this;
-        if (selectedChapter == null || screen.isViewingQuest() || selectedChapter == sithcompanion$fitted && screen.width == sithcompanion$width) return;
+        if (!Config.FIT_PAGE.get() || selectedChapter == null || screen.isViewingQuest() || selectedChapter == sithcompanion$fitted && screen.width == sithcompanion$width) return;
         sithcompanion$fitted = selectedChapter;
         sithcompanion$width = screen.width;
         if (selectedChapter.getImages().size() != 1 || ClientQuestFile.INSTANCE.canEdit()) return;

@@ -10,28 +10,110 @@
 	id: "12C9F9406B15FABC"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omega_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "7113B270FEC535CA"
+			linked_quest: "48391ED9534F4E21"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "6A45F989CF832EED"
+			linked_quest: "2E547D22A8631136"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "6F418503A828C45D"
-			title: "Diamond Weave"
-			x: 1.575d
-			y: 4.3d
+			id: "15FF8694A61C8E1D"
+			title: "A Table for 81"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Put diamonds around netherite scrap. This starts Re-Avaritia."
+				"Use the Ultimate Table from Extended Crafting: you may have it from Psi. Avaritia's Extreme Crafting Table counts too, but it is made on a big table itself and wants Crystal Matrix from two steps further on. Both read nearly all the same 9x9 recipes."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
-			shape: "gear"
-			size: 1.35d
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "717AB8F9AD9242A2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "079C8AA7CCCA538F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:diamond_lattice"
+					}
+					count: 2
+				}
+				{
+					id: "580508913B0E8D7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7B099BE4DF57077F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6CCC5C1EB68BAA3C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:extreme_crafting_table"
+					}
+				}
+				{
+					id: "70B29F13B6B4B871"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:ultimate_table"
+					}
+				}
+			]
+		}
+		{
+			id: "6F418503A828C45D"
+			title: "Diamond Lattice"
+			x: 10.696d
+			y: 5.328d
+			description: [
+				"Diamonds around netherite scrap make the Diamond Lattice, the first step of Avaritia. Press R on it for the shape. Do not spend your last diamonds: the next steps want plenty."
+				""
+				"{\"text\": \"Helper page: Re-Avaritia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/avaritia.md\"}}"
+			]
+			dependencies: [
+				"15FF8694A61C8E1D"
+			]
 			rewards: [
 				{
 					id: "430887C2C089642B"
@@ -80,11 +162,13 @@
 		}
 		{
 			id: "1B2F46887DC54384"
-			title: "Matrix Math"
-			x: 4.125d
-			y: 4.3d
+			title: "Crystal Matrix"
+			x: 13.972d
+			y: 5.573d
 			description: [
-				"Combine lattices and Nether Stars. Almost every Avaritia machine needs Crystal Matrix ingots."
+				"Lattices and Nether Stars make Crystal Matrix ingots. Press R on one to see where. Almost every Avaritia machine is built from them, so make a few more than this asks."
+				""
+				"{\"text\": \"Helper page: Re-Avaritia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/avaritia.md\"}}"
 			]
 			dependencies: [
 				"6F418503A828C45D"
@@ -137,11 +221,13 @@
 		}
 		{
 			id: "4058001806D7D7C8"
-			title: "Neutron Net"
-			x: 6.675d
-			y: 4.3d
+			title: "Neutron Collector"
+			x: 16.939d
+			y: 6.926d
 			description: [
-				"The Neutron Collector slowly collects Piles of Neutrons. Build several, because one gets lonely."
+				"Place it anywhere and leave it alone. Slowly it fills with Piles of Neutrons. Take them out now and then, or put a hopper and a chest under it. One is slow, so build a few."
+				""
+				"{\"text\": \"Helper page: Re-Avaritia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/avaritia.md\"}}"
 			]
 			dependencies: [
 				"1B2F46887DC54384"
@@ -202,11 +288,11 @@
 		}
 		{
 			id: "0411EED8BCDA63E3"
-			title: "Heavy Metal"
-			x: 9.225d
-			y: 4.3d
+			title: "Neutronium"
+			x: 17.944d
+			y: 9.862d
 			description: [
-				"9 piles make a nugget and 9 nuggets make an ingot. That is 81 piles each, in case you wondered."
+				"Piles make nuggets and nuggets make ingots, in a plain crafting grid. That is 81 piles for one ingot, and a collector needs three minutes for each pile. Start early."
 			]
 			dependencies: [
 				"4058001806D7D7C8"
@@ -259,11 +345,13 @@
 		}
 		{
 			id: "2424F88A39F80F32"
-			title: "Rock Bottom"
-			x: 11.775d
-			y: 4.3d
+			title: "Squeeze Harder"
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"The Neutron Compressor crushes huge amounts. 10,000 deepslate become the bedrock that the catalyst needs."
+				"The Neutronium Compressor packs a huge pile of one thing into one dense item. The catalyst wants bedrock, and that takes 10,000 deepslate. Pipe it in. Clicking takes days."
+				""
+				"{\"text\": \"Helper page: Re-Avaritia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/avaritia.md\"}}"
 			]
 			dependencies: [
 				"0411EED8BCDA63E3"
@@ -324,10 +412,13 @@
 		{
 			id: "6A93E6F2109EBC17"
 			title: "Cosmic Dinner"
-			x: 14.325d
-			y: 4.3d
+			x: 12.304d
+			y: 12.772d
 			description: [
-				"Meatballs take every meat and fish, and the stew takes every fruit and vegetable. Check EMI before you go grocery shopping."
+				"Cosmic Meatballs take every meat and fish. Ultimate Stew takes every fruit and vegetable. Press R on both and write a shopping list before you go out."
+			]
+			dependencies: [
+				"2424F88A39F80F32"
 			]
 			rewards: [
 				{
@@ -384,11 +475,11 @@
 		}
 		{
 			id: "5534D1B2B32FACEE"
-			title: "The Endest"
-			x: 16.875d
-			y: 4.3d
+			title: "The Endest Pearl"
+			x: 9.028d
+			y: 12.527d
 			description: [
-				"You need the Endest Pearl and also a Record Fragment, made from a music disc and neutron piles. Yes, Endest is a word now."
+				"The catalyst also wants the Endest Pearl and a Record Fragment. Press R on each to see what they take. Yes, Endest is a word now."
 			]
 			dependencies: [
 				"6A93E6F2109EBC17"
@@ -456,17 +547,19 @@
 		}
 		{
 			id: "0743A9FB5932FE3B"
-			title: "Infinity Shopping List"
-			x: 19.425d
-			y: 4.3d
+			title: "Infinity Catalyst"
+			x: 6.061d
+			y: 11.174d
 			description: [
-				"Combine bedrock, matrix, neutronium, both dishes, the pearl and the record fragment. Check your pockets twice."
+				"Bedrock, matrix, neutronium, both dinners, the pearl and the fragment, one of each and in any order. Use the Ultimate Table: Avaritia's own table also asks for singularities that this pack turned off."
+				""
+				"{\"text\": \"Helper page: Re-Avaritia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/avaritia.md\"}}"
 			]
 			dependencies: [
 				"5534D1B2B32FACEE"
 			]
 			shape: "octagon"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "785BB20CD4F88A2D"
@@ -514,14 +607,19 @@
 		}
 		{
 			id: "7D22DB6D2436C92B"
-			title: "Infinity Forge"
-			x: 2.0d
-			y: 7.55d
+			title: "Infinity Ingot"
+			x: 5.056d
+			y: 8.238d
 			description: [
-				"The final metal is made on a 9x9 table from catalysts, neutronium and Crystal Matrix."
+				"The last metal, made on the 9x9 table from 11 catalysts, 24 neutron ingots and 10 Crystal Matrix. Yes, eleven catalysts. Press R for the shape. Keep it safe: one ingot is many hours of collectors."
+				""
+				"{\"text\": \"Helper page: Re-Avaritia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/avaritia.md\"}}"
 			]
-			shape: "diamond"
-			size: 1.35d
+			dependencies: [
+				"0743A9FB5932FE3B"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "7B78DE66F7112124"
@@ -573,18 +671,367 @@
 			]
 		}
 		{
-			id: "2BCAAEBE343A914A"
-			title: "Cosmic Overkill"
-			x: 5.4d
-			y: 7.55d
+			id: "6081B2B5CD41EB44"
+			title: "Lattice in Bulk"
+			x: 17.929d
+			y: 4.0d
 			description: [
-				"The Sword of the Cosmos kills almost anything in one hit. Maybe warn your friends."
+				"The Matter Press from Psi meets Avaritia. Four pressed diamonds in the corners and one lattice in the middle of a plain grid give 32 lattices."
+			]
+			dependencies: [
+				"6F418503A828C45D"
+			]
+			rewards: [
+				{
+					id: "387FDB0583D38B51"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "19B6239CD60E92CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:diamond_lattice"
+					}
+					count: 4
+				}
+				{
+					id: "77AB5E65A32C0DB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "07404923F1761669"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6ABA60123C682792"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:diamond_1"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2EB55D9269981C35"
+			title: "A Loud Shortcut"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"AE2 meets Avaritia. Drop a Diamond Lattice and a Nether Star on the ground together and blow them up with TNT. Eight Piles of Neutrons land nearby. Stand well back."
+			]
+			dependencies: [
+				"6081B2B5CD41EB44"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "avaritia:neutron_pile"
+			}
+			rewards: [
+				{
+					id: "6F3D4AC20BD16380"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "10D1093CF4F1A3BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 4
+				}
+				{
+					id: "3056860D8C63E9C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "353A5F721AF60287"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4C5AFF0C20456218"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "10FB4DBB41F5E781"
+			title: "Denser Collectors"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"GregTech meets Avaritia: a GregTech machine adds field generators to a Neutron Collector and makes a Dense one, which gives a nugget where the old one gives a pile. Press R on it to see which machine."
+			]
+			dependencies: [
+				"6081B2B5CD41EB44"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "1CAC99F4DF2403F5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "724D3523218BBBCC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_pile"
+					}
+					count: 16
+				}
+				{
+					id: "3588A3B05A8110D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "338C52AB5AD704F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62D14E392FAF3CD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:dense_neutron_collector"
+					}
+				}
+			]
+		}
+		{
+			id: "25348BD15C42D282"
+			title: "Two Neutroniums"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"GregTech has its own Neutronium. In Draconic fusion, a GregTech ingot, a neutron nugget and a Lord Circuit become an Avaritia ingot. Three mods, one shiny lump."
+			]
+			dependencies: [
+				"6081B2B5CD41EB44"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "5A0044BE2CA51055"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4338B258511C5801"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_nugget"
+					}
+					count: 2
+				}
+				{
+					id: "06A914F0BB349178"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2D47A4AD2971B882"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1D961614D5F4E579"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:neutronium_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "09367F00229EAE68"
+			title: "Into the Void"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Drop 16 Piles of Neutrons into the void, the empty space below the End islands. Three Neutronium Nuggets come back. Do not jump after them."
+			]
+			dependencies: [
+				"6081B2B5CD41EB44"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "avaritia:neutron_nugget"
+			}
+			rewards: [
+				{
+					id: "5D877A41D59BF92B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "14203CB221A34B2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:neutron_pile"
+					}
+					count: 16
+				}
+				{
+					id: "33DDF7B47A1A926C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7B80A7B85AB5F28F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "67F0D67F83DBA275"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "012B6B3E2023AB46"
+			title: "Matrix by Machine"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"GregTech meets Avaritia again: a LuV machine makes Crystal Matrix from lattices, Nether Stars and a Lord Circuit, with no crafting by hand. Press R on the ingot to find it."
+			]
+			dependencies: [
+				"6081B2B5CD41EB44"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "gtceu:luv_machine_hull"
+			}
+			rewards: [
+				{
+					id: "4F1F1CEBC2C6013B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "3FACB7E44DEAD945"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:crystal_matrix_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "5C4465C8DAB38582"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "48264A150E62A0E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6FEFAEDC921D07FA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2BCAAEBE343A914A"
+			title: "Sword of the Cosmos"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"It kills almost anything in one hit. Press R for the recipe. Keep it in a hotbar slot you do not use to wave at friends."
+				""
+				"{\"text\": \"Helper page: Re-Avaritia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/avaritia.md\"}}"
 			]
 			dependencies: [
 				"7D22DB6D2436C92B"
 			]
 			shape: "heart"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "279973BA65802707"
@@ -632,17 +1079,17 @@
 		}
 		{
 			id: "78CAC0ABFB6CB49D"
-			title: "Infinite Wardrobe"
-			x: 8.8d
-			y: 7.55d
+			title: "Infinity Chestplate"
+			x: 2.3d
+			y: 9.0d
 			description: [
-				"Start with the chestplate. It takes many ingots, so keep those collectors busy."
+				"Start the armor with the chestplate. It takes many ingots, so keep those collectors busy. Press R for the shape."
 			]
 			dependencies: [
-				"2BCAAEBE343A914A"
+				"7D22DB6D2436C92B"
 			]
 			shape: "heart"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "1A48D36C43ED19EE"
@@ -689,12 +1136,199 @@
 			]
 		}
 		{
-			id: "365D5F0539EF1852"
-			title: "Atomic Infusion"
-			x: 12.2d
-			y: 7.55d
+			id: "1753A5960733284E"
+			title: "World Breaker"
+			x: 2.3d
+			y: 6.5d
 			description: [
-				"Infuse reinforced alloy with refined obsidian dust."
+				"The Infinity pickaxe. It mines very fast and breaks almost everything. Look twice before you dig near the base."
+			]
+			dependencies: [
+				"7D22DB6D2436C92B"
+			]
+			rewards: [
+				{
+					id: "0A2FC46365D00119"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "76AB577C29A08DAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7125CB7DADDCC326"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "47286E8CE054A394"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4274438DFBE404EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_pickaxe"
+					}
+				}
+			]
+		}
+		{
+			id: "02CA189D59702144"
+			title: "The Rest of the Set"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Helmet, pants and boots. Press R on each. The chestplate lets you fly and the helmet feeds you, but only the full set keeps you from harm."
+			]
+			dependencies: [
+				"78CAC0ABFB6CB49D"
+			]
+			rewards: [
+				{
+					id: "59AB2C0847D6CA97"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "7F24CACABF426A1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:cosmic_meatballs"
+					}
+					count: 2
+				}
+				{
+					id: "29A0062CF81C84FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0A6C7D830D28A0DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "183904E751690FAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_helmet"
+					}
+				}
+				{
+					id: "5CBD0554D2BFD8DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_pants"
+					}
+				}
+				{
+					id: "4AD9F030B0FDEAFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:infinity_boots"
+					}
+				}
+			]
+		}
+		{
+			id: "15FCC88C6083ABE3"
+			title: "Endless Cake"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Avaritia's cake that does not run out. The Neutron Casserole wants two of them, so this is practice. It is not baked in a grid: Avaritia's Extreme Smithing Table makes it. Press R."
+			]
+			dependencies: [
+				"6A93E6F2109EBC17"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "0E27DB112D9C2E97"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1E4B8D326D81F2AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "0E05A58814CE7805"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "13DE0BC1B08D1B99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2FC7C6C4450C93BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:endless_cake"
+					}
+				}
+			]
+		}
+		{
+			id: "365D5F0539EF1852"
+			title: "Atomic Alloy"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Mekanism: put Reinforced Alloy and refined obsidian dust in the Metallurgic Infuser. The top Mekanism circuits and several silly goals want it."
+			]
+			dependencies: [
+				"2424F88A39F80F32"
 			]
 			rewards: [
 				{
@@ -735,11 +1369,14 @@
 		}
 		{
 			id: "49CD7B3C01E7929C"
-			title: "Peak Circuitry"
-			x: 15.6d
-			y: 7.55d
+			title: "Ultimate Circuit"
+			x: 17.929d
+			y: 14.0d
 			description: [
-				"Combine elite circuits with atomic alloy."
+				"Elite circuits and atomic alloy make the Ultimate Control Circuit. Press R for how many of each."
+			]
+			dependencies: [
+				"365D5F0539EF1852"
 			]
 			rewards: [
 				{
@@ -789,14 +1426,19 @@
 		}
 		{
 			id: "03A41BAF52D46883"
-			title: "Giant Battery"
-			x: 19.0d
-			y: 7.55d
+			title: "Draconic Energy Core"
+			x: 5.071d
+			y: 14.0d
 			description: [
-				"The Energy Core is Draconic's giant multiblock battery. Add 4 stabilizers around it and pylons for power in and out."
+				"Draconic's giant battery. Place the core and open it for the build guide. The four stabilizers go on its four sides in a straight line, the same distance, 15 blocks at most. Pylons take power in and out."
+				""
+				"{\"text\": \"Helper page: Draconic: Energy Core\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/energy-core.md\"}}"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			dependencies: [
+				"0743A9FB5932FE3B"
+			]
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "69B869F45B44D770"
@@ -857,6 +1499,63 @@
 						id: "draconicevolution:energy_pylon"
 					}
 					count: 2L
+				}
+			]
+		}
+		{
+			id: "21F923A7E3FC59F6"
+			title: "59,049 Pearls"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"Four mods in one item: GregTech assembles a Lord Circuit, Neutronium, Supremium essence and Nether Stars into a Mini Utilities Experience Pearl. Do not use it near friends."
+			]
+			dependencies: [
+				"0411EED8BCDA63E3"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "0C544B5674B25A6B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "5A51FEA73208D5B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "3BB38E3466DA112B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5F463C7A6C19FE93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "755BB322C24DE46E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:experience_pearl_5x"
+					}
 				}
 			]
 		}

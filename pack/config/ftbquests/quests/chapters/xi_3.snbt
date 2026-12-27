@@ -10,25 +10,40 @@
 	id: "132813A486861A78"
 	images: [
 		{
-			x: 10.5d
-			y: 4.425d
-			width: 24.5d
-			height: 10.325d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/xi_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "0E4CD55180794157"
+			linked_quest: "0DF4388B8745132B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "1D09FD4E15F22D25"
+			linked_quest: "6CC02B71B5BCD163"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "089C57B5C029F6A8"
 			title: "Light the Brazier"
-			x: 2.212d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Use a ritual tablet on the Ritual Brazier, then right-click it with an empty hand to start. Many rituals need Source nearby."
+				"Place the Ritual Brazier with a full Source Jar within six blocks. Right-click it with a ritual tablet, then right-click it with an empty hand to start. Many rituals stop when the Source runs out."
 			]
 			rewards: [
 				{
@@ -75,58 +90,48 @@
 			]
 		}
 		{
-			id: "7980ABBF5F6F020E"
-			title: "Leap of Faith"
-			x: 2.212d
-			y: 6.55d
+			id: "2D69289B75944D08"
+			title: "Good Morning"
+			x: 11.04d
+			y: 5.309d
 			description: [
-				"Players near the lit brazier get a short creative flight when they jump, as long as it has Source. Do not wander off mid-air."
+				"The Ritual of Sunrise makes it day at once. Put the tablet on the brazier and start it. Good before a long night, or after a bad one."
 			]
 			dependencies: [
 				"089C57B5C029F6A8"
 			]
-			optional: true
 			rewards: [
 				{
-					id: "32EE4D5FAE67F098"
+					id: "0F2A56B733EA5212"
 					type: "xp_levels"
-					xp_levels: 7
+					xp_levels: 2
 				}
 				{
-					id: "07061EBDA84A9841"
+					id: "38E3E16849351F4F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_nouveau:source_gem_block"
+						id: "ars_nouveau:source_gem"
 					}
 					count: 4
 				}
 				{
-					id: "17B070EA2CD016DD"
+					id: "0E586C82B7281CC9"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 7
-				}
-				{
-					id: "16906BF821F40434"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "3F38D1E47340F5BE"
+					id: "3DE3AF07F762BAD1"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_nouveau:ritual_flight"
+						id: "ars_nouveau:ritual_sunrise"
 					}
 				}
 			]
@@ -134,11 +139,15 @@
 		{
 			id: "705E06241A08117A"
 			title: "Wilden Safari"
-			x: 5.719d
-			y: 4.3d
+			x: 14.7d
+			y: 5.77d
 			description: [
-				"Wilden roam at night near their dens in forests, and their drops make foci and essences. They also bite."
+				"Wilden are wild magic animals. They roam at night near their dens in forests. Hunters drop horns and Stalkers drop wings. They also bite, so bring armor."
 			]
+			dependencies: [
+				"2D69289B75944D08"
+			]
+			shape: "pentagon"
 			rewards: [
 				{
 					id: "7A5E5E6928AFE20E"
@@ -199,18 +208,189 @@
 			]
 		}
 		{
-			id: "377DA071B189444F"
-			title: "Chimera Time"
-			x: 8.906d
-			y: 4.3d
+			id: "3F0B9F25EAC61754"
+			title: "Spiky Guardian"
+			x: 17.682d
+			y: 7.737d
 			description: [
-				"Toss a Wilden Spike, Horn and Wing on the Summon Wilden ritual before you start it. The Chimera resists cold, so bring tier 2 spells and mobility."
+				"Wilden Defenders are the big armored kind. They live in cold places and drop Wilden Spikes. Fight them with spells from a few steps away."
 			]
 			dependencies: [
 				"705E06241A08117A"
 			]
-			shape: "octagon"
-			size: 1.35d
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "10848D25B1C48B0F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "75B964C5743DC317"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "689867F0D92B70A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "19D358B26A223ACF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7D3DF21B5EE2DAAB"
+					type: "kill"
+					entity: "ars_nouveau:wilden_guardian"
+					value: 2L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"ars_nouveau:wilden_guardian"}
+					}
+				}
+			]
+		}
+		{
+			id: "1AAC045439344E0B"
+			title: "Horn, Wing, Spike"
+			x: 17.097d
+			y: 11.037d
+			description: [
+				"Keep one Wilden Horn, one Wing and one Spike. Together they call the Chimera, the boss of Ars."
+			]
+			dependencies: [
+				"3F0B9F25EAC61754"
+			]
+			rewards: [
+				{
+					id: "4B041E736F61CB55"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6E12073EAD034FB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "141767D18BFF1089"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1612CEC6E66F778A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_horn"
+					}
+				}
+				{
+					id: "388D015757EEFF31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_wing"
+					}
+				}
+				{
+					id: "581F197B5BD94943"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_spike"
+					}
+				}
+			]
+		}
+		{
+			id: "7E7289797E52681A"
+			title: "Pick a Battlefield"
+			x: 13.811d
+			y: 12.563d
+			description: [
+				"Put a brazier and full jars in a wide open field, far from your house. The Chimera jumps and charges, so give it room and nothing you love to break."
+			]
+			dependencies: [
+				"1AAC045439344E0B"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "ars_nouveau:ritual_wilden_summon"
+			}
+			rewards: [
+				{
+					id: "22818F0626AF693E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3912EF9936CF6728"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "78D5E04769174522"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0E7BFAB4B4AC2D68"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "377DA071B189444F"
+			title: "Chimera Time"
+			x: 10.128d
+			y: 12.718d
+			description: [
+				"Put the Summon Wilden tablet on the brazier and drop the horn, wing and spike on it before you start it. The Chimera resists cold, so bring Mage spells, armor and a way to move fast."
+			]
+			dependencies: [
+				"7E7289797E52681A"
+			]
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "344FB9F13AB856AF"
@@ -256,18 +436,65 @@
 			]
 		}
 		{
-			id: "345B29547F14E600"
-			title: "Top Shelf Magic"
-			x: 7.312d
-			y: 6.55d
+			id: "6AF3703BA4EF3C34"
+			title: "Wilden Tribute"
+			x: 6.634d
+			y: 11.583d
 			description: [
-				"The Archmage Spell Book unlocks tier 3 glyphs. It needs a Wilden Tribute, a Nether Star and a Totem of Undying."
+				"The Chimera drops a Wilden Tribute. Keep it safe: the Archmage book wants it, and so does the Mark of Mastery."
 			]
 			dependencies: [
 				"377DA071B189444F"
 			]
-			shape: "diamond"
-			size: 1.35d
+			rewards: [
+				{
+					id: "3A0FE098468A230B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "24765A203AF1A760"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem_block"
+					}
+					count: 2
+				}
+				{
+					id: "5B83A81F66DBF27C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3719E931369B7E2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_tribute"
+					}
+				}
+			]
+		}
+		{
+			id: "345B29547F14E600"
+			title: "Top Shelf Magic"
+			x: 4.949d
+			y: 8.593d
+			description: [
+				"The Archmage Spell Book can learn tier 3 glyphs, the strongest. It needs the Wilden Tribute, a Nether Star and a Totem of Undying. Press R on it for the rest."
+			]
+			dependencies: [
+				"6AF3703BA4EF3C34"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "236A61B83384F590"
@@ -310,12 +537,269 @@
 			]
 		}
 		{
+			id: "7980ABBF5F6F020E"
+			title: "Leap of Faith"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Players near the lit brazier can fly for a short while when they jump, as long as it has Source. Do not wander off mid-air."
+			]
+			dependencies: [
+				"089C57B5C029F6A8"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "32EE4D5FAE67F098"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "07061EBDA84A9841"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem_block"
+					}
+					count: 4
+				}
+				{
+					id: "17B070EA2CD016DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "16906BF821F40434"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F38D1E47340F5BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_flight"
+					}
+				}
+			]
+		}
+		{
+			id: "6ACD0CACBAA2E560"
+			title: "Spring Fever"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"The Ritual of Fertility makes the animals near the brazier breed. No wheat to hand out. Keep them in a pen around it."
+			]
+			dependencies: [
+				"089C57B5C029F6A8"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "66103C87B20D26A4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5DA1FE23F20D9F0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat"
+					}
+					count: 16
+				}
+				{
+					id: "78E85118660768A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "298C6B08728C1564"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_fertility"
+					}
+				}
+			]
+		}
+		{
+			id: "726996EA1DCBDEAB"
+			title: "Overgrowth"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"The Ritual of Overgrowth makes the plants and trees around the brazier grow. Put it in the middle of your farm or tree yard."
+			]
+			dependencies: [
+				"6ACD0CACBAA2E560"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "48838893D0C1C004"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1814DC8711FED572"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "05D8CF535F74EC8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6240699BA9F596CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_overgrowth"
+					}
+				}
+			]
+		}
+		{
+			id: "620A904FFB25D423"
+			title: "Good Night"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"The Ritual of Moonfall makes it night at once. Wilden come out at night, so this saves you a long wait."
+			]
+			dependencies: [
+				"2D69289B75944D08"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "7C4A083F252889FA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "717A53FE3ED80E0C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "5C9E1D9B03F4B0A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5E80254694621D0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_moonfall"
+					}
+				}
+			]
+		}
+		{
+			id: "72A1A8242F72179C"
+			title: "Cloudshaping"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"The Ritual of Cloudshaping changes the weather. Handy when rain ruins a picnic, or when a farm wants it."
+			]
+			dependencies: [
+				"2D69289B75944D08"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "694C2FEC3410828B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7F3AA11A807B6BF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "0776003DA38AE496"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "335EB2E175C465FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_cloudshaping"
+					}
+				}
+			]
+		}
+		{
 			id: "550451D30FBE3728"
 			title: "Spell Sentry"
-			x: 12.412d
-			y: 4.3d
+			x: 2.3d
+			y: 6.5d
 			description: [
-				"The Spell Turret casts an inscribed spell on a redstone signal, which automates farms and mining. Mind where it points."
+				"The Basic Spell Turret casts the spell of a parchment when it gets a redstone signal. It shoots out of its front face, so mind where it points."
+			]
+			dependencies: [
+				"089C57B5C029F6A8"
 			]
 			rewards: [
 				{
@@ -354,16 +838,113 @@
 			]
 		}
 		{
-			id: "66BFB0623229CA4A"
-			title: "Bank Shot"
-			x: 12.412d
-			y: 6.55d
+			id: "1A492E1439BE1C8C"
+			title: "Spell on Paper"
+			x: 2.3d
+			y: 9.0d
 			description: [
-				"The Spell Prism redirects a spell projectile, and Ars Elemental adds lenses for the Advanced Prism."
+				"Turrets cast a spell written on a Spell Parchment. Put a Blank Parchment on the Scribe's Table, then sneak and right-click it with your book. Then right-click the turret with it."
 			]
 			dependencies: [
 				"550451D30FBE3728"
 			]
+			rewards: [
+				{
+					id: "7BB196E99027E472"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3311CF11CD977AE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:blank_parchment"
+					}
+					count: 2
+				}
+				{
+					id: "6AE182FAD75AFD77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "50CA1DF301E1D0A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:spell_parchment"
+					}
+				}
+			]
+		}
+		{
+			id: "2E126C5055C8AEF6"
+			title: "Clockwork Caster"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"The Timer Spell Turret casts its spell again and again by itself, no redstone needed. Mystical Agriculture meets Ars here: a Harvest spell on it keeps a field of essence crops picked."
+			]
+			dependencies: [
+				"1A492E1439BE1C8C"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "3F9A824CE0E19A69"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1D8F0AF8859FF7A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "63AB7188888132C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "14AF1F8D44A2FD14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:timer_spell_turret"
+					}
+				}
+			]
+		}
+		{
+			id: "66BFB0623229CA4A"
+			title: "Bank Shot"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"The Spell Prism turns a flying spell in a new direction. Put it where the turret's shot hits it. Ars Elemental has an advanced one with lenses."
+			]
+			dependencies: [
+				"2E126C5055C8AEF6"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -402,175 +983,490 @@
 			]
 		}
 		{
-			id: "556915A1E14636BC"
-			title: "Pick a Side"
-			x: 15.919d
-			y: 4.3d
+			id: "0C2EA4066DAD3D8E"
+			title: "Aim Anywhere"
+			x: 5.071d
+			y: 14.0d
 			description: [
-				"The Lesser Focus from Ars Elemental boosts one element and weakens the others. Fire is shown, but any school works."
+				"The Adjustable Spell Turret can point in any direction, not only straight out of a side. Click it with the Dominion Wand, then the block it should aim at."
 			]
+			dependencies: [
+				"66BFB0623229CA4A"
+			]
+			size: 0.85d
+			optional: true
 			rewards: [
 				{
-					id: "02E097C05D039776"
+					id: "1B2CBA5B37B70A25"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 3
 				}
 				{
-					id: "336D5DD612527175"
+					id: "5FD8807189BE331C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_nouveau:fire_essence"
+						id: "ars_nouveau:source_gem"
 					}
-					count: 3
+					count: 4
 				}
 				{
-					id: "787D18947A11A34E"
+					id: "427DA2A2BCE9B846"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
-				}
-				{
-					id: "268AA613433CF9F3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 3
 				}
 			]
 			tasks: [
 				{
-					id: "53DDD7E7DF152ED6"
+					id: "450C86616D4319FB"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_elemental:lesser_fire_focus"
+						id: "ars_nouveau:rotating_spell_turret"
 					}
 				}
 			]
 		}
 		{
-			id: "4F609494FB757C0F"
-			title: "Master Class"
-			x: 19.106d
-			y: 4.3d
+			id: "560C780172C32DB4"
+			title: "Way Home"
+			x: 15.357d
+			y: 14.0d
 			description: [
-				"The Mark of Mastery needs a Wilden Tribute and all essences, Anima included."
+				"A Warp Scroll remembers a place and takes you back once. Sneak and use it to save where you stand; use it again to go there. It works in one dimension only. Save your home before the fight."
 			]
 			dependencies: [
-				"556915A1E14636BC"
+				"7E7289797E52681A"
 			]
 			rewards: [
 				{
-					id: "3F2B14F07D2755DD"
+					id: "51EA3EB6AA2F54B1"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 3
 				}
 				{
-					id: "60834D24E0FD906E"
+					id: "592808E1420DCB6A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_elemental:anima_essence"
-					}
-				}
-				{
-					id: "7620094CCC73ADE9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "minecraft:ender_pearl"
 					}
 					count: 2
 				}
 				{
-					id: "2D5D7CA55948BD2E"
+					id: "513017DCEC48AFCB"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
 					}
-					count: 1
+					count: 3
 				}
 			]
 			tasks: [
 				{
-					id: "5DA87DAADCF6F8B9"
+					id: "5B5E96D7F3E14214"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_elemental:anima_essence"
-					}
-				}
-				{
-					id: "3F9E2C9DB2E48349"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_elemental:mark_of_mastery"
+						id: "ars_nouveau:warp_scroll"
 					}
 				}
 			]
 		}
 		{
-			id: "47A44723B303CAD2"
-			title: "Playing With Fire"
-			x: 17.512d
-			y: 6.55d
+			id: "0E9694B5C988990A"
+			title: "Spring in Your Step"
+			x: 20.7d
+			y: 11.5d
 			description: [
-				"The major Focus of Fire has no drawback, adds new fire effects and gives Spell Damage II while you burn. Standing in lava is still a choice."
+				"The Ring of Jumping lets you jump again in the air, for some mana. It needs three Wilden Wings. Wear it in a ring slot of the Curios tab. Good for getting out of the Chimera's way."
 			]
 			dependencies: [
-				"4F609494FB757C0F"
+				"560C780172C32DB4"
 			]
 			shape: "diamond"
-			size: 1.35d
+			size: 1.1d
 			rewards: [
 				{
-					id: "6CFF25A7E29A38BC"
+					id: "7268D76BB42E9583"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 3
 				}
 				{
-					id: "0C6C7490AD5708ED"
+					id: "32C0D8B05C521776"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_nouveau:source_gem_block"
+						id: "minecraft:feather"
 					}
 					count: 8
 				}
 				{
-					id: "120BD3B48A625562"
+					id: "50D81801E1B84092"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "34BA6EFAE97FD1DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:jump_ring"
+					}
+				}
+			]
+		}
+		{
+			id: "0FEC43A38A4E978D"
+			title: "Enchanter's Sword"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Write a spell without a form, just the effects, on this sword at the Scribe's Table. Each hit casts it for you. Press R on it to see the recipe."
+			]
+			dependencies: [
+				"560C780172C32DB4"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6603ADC3A030FCAE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "66702969E764C453"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "2087C53A69CCB65C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3FA443E2393F3030"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:enchanters_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "3D984B1020215554"
+			title: "Mix Two Potions"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"The Potion Jar holds many drinks of one potion. The Potion Melder takes two jars and mixes a potion with both effects."
+			]
+			dependencies: [
+				"560C780172C32DB4"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "681EF0720019B03F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "702FD80FB0576F5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "22305CA51E26A701"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4F3C8E4379E6794C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:potion_jar"
+					}
+				}
+				{
+					id: "5C4EB94476B02014"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:potion_melder"
+					}
+				}
+			]
+		}
+		{
+			id: "032BC84B16717AD0"
+			title: "Potion Flask"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"A Potion Flask holds several drinks of one potion in one slot. Fill it from a Potion Jar. Bring one to every boss."
+			]
+			dependencies: [
+				"560C780172C32DB4"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "466A6E7305D88D2F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5EDCD10D71F20F42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 8
+				}
+				{
+					id: "5F84EC45C0B5433E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3E760D8AB0C736A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:potion_flask"
+					}
+				}
+			]
+		}
+		{
+			id: "4E51181876E4DB85"
+			title: "Ender Source Jar"
+			x: 20.5d
+			y: 14.0d
+			description: [
+				"Waystones and Applied Energistics 2 meet Ars Additions: a Source Jar, two Warp Dust and a Fluix Pearl on the apparatus. All of them share one Source: fill one at home, use one by a far brazier."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau add-ons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-addons.md\"}}"
+			]
+			dependencies: [
+				"560C780172C32DB4"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "308E0700A5708CAA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "29C6CD95C39257B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "waystones:warp_dust"
 					}
 					count: 2
 				}
 				{
-					id: "6692D5CF56DD9002"
+					id: "12E53B801A2F005C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4AB177E249C6A63B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "3885724C37F3836B"
+					id: "5EB932D14F854C85"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_elemental:fire_focus"
+						id: "ars_additions:ender_source_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "7EA0D5E00AA75C09"
+			title: "Lucky Charms"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Botania meets Ars Additions: a glass bottle, Mana Powder and one plain item on the apparatus make a charm. Magma cream for fire, a feather for falls. It has a number of charges; the Imbuement Chamber fills them again."
+			]
+			dependencies: [
+				"560C780172C32DB4"
+			]
+			dependency_requirement: "one_completed"
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "46E9C045C3853051"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3D40FFBC4F2038F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 4
+				}
+				{
+					id: "6A4F237C826C999F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0BFCC7243B043256"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_additions:fire_resistance_charm"
+					}
+				}
+				{
+					id: "16E9148A203300C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_additions:fall_prevention_charm"
+					}
+				}
+				{
+					id: "65578B3B9BC2CBB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_additions:night_vision_charm"
+					}
+				}
+			]
+		}
+		{
+			id: "2B2EC918B3031031"
+			title: "Second Wind"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Botania meets Ars Additions: a glass bottle, Mana Powder and a Totem of Undying on the apparatus make the Charm of Second Wind. It saves you from death, then needs a new charge in the Imbuement Chamber."
+			]
+			dependencies: [
+				"560C780172C32DB4"
+			]
+			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "413DAC42FB5CD9A3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2C1F6E758D16FE52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 2
+				}
+				{
+					id: "74D68EB55008E33C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "62AB006D9EFACC57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1596391F5F04B736"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_additions:undying_charm"
 					}
 				}
 			]

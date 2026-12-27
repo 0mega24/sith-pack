@@ -1,0 +1,1317 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "rho_2"
+	group: "0504FFC1968DDE0B"
+	icon: {
+		Count: 1b
+		id: "productivebees:advanced_oak_beehive"
+	}
+	id: "6A6462E05C8582F2"
+	images: [
+		{
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/rho_2.png"
+			order: -1
+		}
+	]
+	order_index: 1
+	quest_links: [
+		{
+			id: "4DFD4FCB76689CC9"
+			linked_quest: "78642FFC70781FDF"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "0E52DF4F0D2998CF"
+			title: "The Advanced Hive"
+			x: 6.78d
+			y: 9.25d
+			description: [
+				"The Advanced Beehive keeps the combs in its window, so no shears. Press R on it. Then put an Expansion Box right on top of it: five bees fit in place of three, and only then the hive takes upgrades."
+			]
+			rewards: [
+				{
+					id: "42440AAD1ABB3BEA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "06F0B0479F1A44AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 8
+				}
+				{
+					id: "5C5F6C616BAFAF0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "615F558BFD28575E"
+					type: "advancement"
+					advancement: "productivebees:husbandry/advanced_beehive"
+				}
+				{
+					id: "160E98ABC0B1DB6F"
+					type: "advancement"
+					advancement: "productivebees:husbandry/advanced_beehive/expansion_box"
+				}
+			]
+		}
+		{
+			id: "50FF602CBDFD132B"
+			title: "Where the Hive Goes"
+			x: 9.14d
+			y: 4.57d
+			description: [
+				"Bees leave by the front of the hive, the side with the opening. Keep that block free and the flower close. A blocked front is why most hives do nothing."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/bees.md\"}}"
+			]
+			dependencies: [
+				"0E52DF4F0D2998CF"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "productivebees:advanced_oak_beehive"
+			}
+			rewards: [
+				{
+					id: "2061FFDDDB6287C6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2140B6E5A26736C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 8
+				}
+				{
+					id: "236A6752040D08E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "71A427E4C40FE040"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "57DDBEEECD00B4BF"
+			title: "Spin Cycle"
+			x: 11.5d
+			y: 4.57d
+			description: [
+				"The Centrifuge spins combs into what is inside them, plus wax and honey. The honey goes into its own tank, and when that tank is full the whole machine stops."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/bees.md\"}}"
+			]
+			dependencies: [
+				"50FF602CBDFD132B"
+			]
+			rewards: [
+				{
+					id: "0860578619DD5051"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "06B3208A970EB357"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "113855C916DF71C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "557BE34B1AE87C6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:centrifuge"
+					}
+				}
+			]
+		}
+		{
+			id: "617924636089F29E"
+			title: "Combs by Pipe"
+			x: 13.86d
+			y: 4.57d
+			description: [
+				"Pipez meets Productive Bees: run an item pipe from the hive to the centrifuge. Sneak and right-click the hive end with the wrench so it pulls. Now combs walk by themselves."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"57DDBEEECD00B4BF"
+			]
+			rewards: [
+				{
+					id: "77168B78FD4D5C94"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "510C29B49A3A2E44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:fluid_pipe"
+					}
+					count: 8
+				}
+				{
+					id: "4A675575E9D25B1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "53F9418B80B28054"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "55DED451B4F71DFE"
+			title: "Honey by Pipe"
+			x: 17.4d
+			y: 6.91d
+			description: [
+				"A fluid pipe from the centrifuge takes the honey away. Wrench the centrifuge end. This is the mistake everybody makes: no honey pipe, full tank, stopped spinner."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"617924636089F29E"
+			]
+			rewards: [
+				{
+					id: "788C8D6444B20CBA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "13A15F220ADFDE25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "0C8101C0CBA053E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "47229AAFDDF41B41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:fluid_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "549A0D4297AFD97F"
+			title: "A Honey Tank"
+			x: 16.22d
+			y: 9.25d
+			description: [
+				"Mekanism meets Productive Bees: put a Basic Fluid Tank at the end of the honey pipe, or right against the centrifuge. It holds a lot of honey and shows how full it is."
+			]
+			dependencies: [
+				"55DED451B4F71DFE"
+			]
+			rewards: [
+				{
+					id: "14E444906A76291B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "04E87AF96C6F3AF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "6C432562D20D6092"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6F75AC96736F9C6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_fluid_tank"
+					}
+				}
+			]
+		}
+		{
+			id: "7EAF97ADBEB5704D"
+			title: "The Bottler"
+			x: 17.4d
+			y: 11.59d
+			description: [
+				"The Bottler fills glass bottles with honey. Pipe honey in, put bottles in, take honey bottles out. Press U on it to see what else it does."
+			]
+			dependencies: [
+				"549A0D4297AFD97F"
+			]
+			rewards: [
+				{
+					id: "0C2EF79F69839E5F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0D05E06CE025C8CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "6A3F6E1461EC3701"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "28B5951C0ED0C3BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bottler"
+					}
+				}
+			]
+		}
+		{
+			id: "02D458FB41F7EAF8"
+			title: "Busier Bees"
+			x: 13.86d
+			y: 13.93d
+			description: [
+				"Every hive upgrade starts as an Upgrade Base. The Speed upgrade makes the bees work faster. The hive takes them only with an Expansion Box on it: put them in its window, or crouch and right-click the hive."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/productive-bees.md\"}}"
+			]
+			dependencies: [
+				"7EAF97ADBEB5704D"
+			]
+			rewards: [
+				{
+					id: "566F1B063FFFBD6F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1970F1380EB8B911"
+					type: "choice"
+					table_id: 1490489862947335401L
+				}
+				{
+					id: "2E121FBCE9DB3C77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7A4FACB46BB82492"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17753FF00B8EF273"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_base"
+					}
+				}
+				{
+					id: "022967441E3AC9F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_time"
+					}
+				}
+			]
+		}
+		{
+			id: "22419A928E59E8B1"
+			title: "More Per Trip"
+			x: 11.5d
+			y: 13.93d
+			description: [
+				"Productivity Alpha gives more from every trip. GregTech meets Productive Bees: the MV assembler makes two from an upgrade base, a good circuit and two honeycomb blocks."
+			]
+			dependencies: [
+				"02D458FB41F7EAF8"
+			]
+			rewards: [
+				{
+					id: "74BB98255F0A7D2B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3A1A1926939CF8F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_base"
+					}
+				}
+				{
+					id: "4E2BBFB239655FB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6969EA267F78E476"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_productivity"
+					}
+				}
+			]
+		}
+		{
+			id: "3698ACB7232E5090"
+			title: "The Honey Line"
+			x: 9.14d
+			y: 13.93d
+			description: [
+				"Hive, pipe, centrifuge, pipe, chest, and the honey pipe to the tank. Put bees and upgrades in, then walk away. Come back to a full chest."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/bees.md\"}}"
+			]
+			dependencies: [
+				"22419A928E59E8B1"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "productivebees:centrifuge"
+			}
+			rewards: [
+				{
+					id: "3CF3AE520DC061D3"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "38E8E5F23C7F960B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_time"
+					}
+				}
+				{
+					id: "23E2D46965A44237"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2A374B516667337F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "27821130E4C37299"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6A1F61DB3925D665"
+			title: "Power Spin"
+			x: 18.58d
+			y: 4.57d
+			description: [
+				"The Powered Centrifuge runs on FE power and is faster than the plain one. Press R on it to see the recipe. A Pipez energy pipe brings power from any generator."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/productive-bees.md\"}}"
+			]
+			dependencies: [
+				"57DDBEEECD00B4BF"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "55D388DB7DEBA6B6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6BD77B02B68CBF22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_base"
+					}
+				}
+				{
+					id: "2F953443A0A291F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "32EF4C8FA40E4C00"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:powered_centrifuge"
+					}
+				}
+			]
+		}
+		{
+			id: "5958498416BAA0AE"
+			title: "Heated Centrifuge"
+			x: 19.76d
+			y: 6.91d
+			description: [
+				"The next spinner. It needs power, is three times as fast as the powered one, and takes whole comb blocks. It burns the wax away."
+			]
+			dependencies: [
+				"6A1F61DB3925D665"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "30DC715C304F055A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "52F3F857EC94F196"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "31BE69D7AC3CFC49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0C20C25B89FA218D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4FFD7C17A0FA4928"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:heated_centrifuge"
+					}
+				}
+			]
+		}
+		{
+			id: "137A9BC3FA6C226D"
+			title: "Honey Generator"
+			x: 18.58d
+			y: 9.25d
+			description: [
+				"Burns honey into FE power. Pipe honey into it, and the powered centrifuge can pay for itself. Bees make the power that spins their own combs."
+			]
+			dependencies: [
+				"6A1F61DB3925D665"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "4867DCD6F72F73FD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "098AB2C8E5A5C93E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:energy_pipe"
+					}
+					count: 8
+				}
+				{
+					id: "72B1BED08D55C297"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0CA61EF9B83E345F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "1AC15BD46C848572"
+			title: "Filter"
+			x: 18.58d
+			y: 13.93d
+			description: [
+				"Upgrade: Filter decides which bees may live in the hive. Use it when wild bees keep taking the beds of your good ones. Press U on it for details."
+			]
+			dependencies: [
+				"02D458FB41F7EAF8"
+			]
+			rewards: [
+				{
+					id: "7E7B45BB73E7601D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0FF977FD5CE105ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "425F957AEAE7EE5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6436DF392D143471"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_filter"
+					}
+				}
+			]
+		}
+		{
+			id: "75711E57338479D1"
+			title: "Range"
+			x: 16.22d
+			y: 13.93d
+			description: [
+				"Upgrade: Range is for bees with a job: Farmer and Collector Bees work one block further with each one. It also makes a Catcher reach further."
+			]
+			dependencies: [
+				"02D458FB41F7EAF8"
+			]
+			rewards: [
+				{
+					id: "064C03DF638B6BFF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "435221ABE22EE429"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 4
+				}
+				{
+					id: "78FDE4FA9F0D309F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0EB5484941A381C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_range"
+					}
+				}
+			]
+		}
+		{
+			id: "21D1132DAEC5E6CB"
+			title: "BaBee"
+			x: 6.78d
+			y: 13.93d
+			description: [
+				"Upgrade: BaBee lets the bees inside a hive have babies by themselves. Good for filling new hives with the same kind of bee."
+			]
+			dependencies: [
+				"02D458FB41F7EAF8"
+			]
+			rewards: [
+				{
+					id: "149E0BFC764C806C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "13DB719AEA0A57ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "15FE42C47949EE68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7BD25783E669064C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_breeding"
+					}
+				}
+			]
+		}
+		{
+			id: "206B2974B105659E"
+			title: "Not BaBee"
+			x: 3.24d
+			y: 11.59d
+			description: [
+				"Upgrade: not BaBee belongs in a Catcher: then it takes only grown bees. Craft it from the BaBee upgrade. The modular hive needs one too, so keep it."
+			]
+			dependencies: [
+				"21D1132DAEC5E6CB"
+			]
+			rewards: [
+				{
+					id: "2B7EA89195D5D392"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "57503607A794EFE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_base"
+					}
+				}
+				{
+					id: "154E423B8D97F308"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3ADFFC725D57BC62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_not_babee"
+					}
+				}
+			]
+		}
+		{
+			id: "10DA57D9662E87F9"
+			title: "Comb Blocks"
+			x: 5.6d
+			y: 11.59d
+			description: [
+				"Upgrade: Block makes the hive give comb blocks in place of single combs. Fewer items in the pipes. It is made from Productivity Beta and Draconic Chunks, so it comes late."
+			]
+			dependencies: [
+				"22419A928E59E8B1"
+			]
+			rewards: [
+				{
+					id: "1E893F0F7C79B967"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7F56D002BCBE7A99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honeycomb_block"
+					}
+					count: 2
+				}
+				{
+					id: "1C99D4DFB8F552A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "31C20825CB3ED903"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_comb_block"
+					}
+				}
+			]
+		}
+		{
+			id: "4220FB9283F25035"
+			title: "Simulator"
+			x: 4.42d
+			y: 13.93d
+			description: [
+				"Upgrade: Simulator keeps the bees inside the hive while they work. No flying around, so far less lag. Put the flower right in front of the hive. It is made from Anti Teleport."
+			]
+			dependencies: [
+				"22419A928E59E8B1"
+			]
+			rewards: [
+				{
+					id: "7F0B5F39F9CC51D0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "61684E4719B79369"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_base"
+					}
+				}
+				{
+					id: "4845FCE8FE377A1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6D1A87D2E3648894"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_simulator"
+					}
+				}
+			]
+		}
+		{
+			id: "0817FEBC45B2E082"
+			title: "Anti Teleport"
+			x: 4.42d
+			y: 9.25d
+			description: [
+				"Some bees teleport like endermen and never come back. Upgrade: Anti Teleportation keeps them at home."
+			]
+			dependencies: [
+				"22419A928E59E8B1"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "6B585CE55FCC9AB6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "307A894B027D55B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "6D08FA92FFCDA95E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "052E7B84BB0420CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_anti_teleport"
+					}
+				}
+			]
+		}
+		{
+			id: "39BBC120B29E65D6"
+			title: "Pick a Wood"
+			x: 3.24d
+			y: 6.91d
+			description: [
+				"Every kind of wood has its own advanced hive and expansion box. They all work the same, so pick the one that fits your house."
+			]
+			dependencies: [
+				"0E52DF4F0D2998CF"
+			]
+			rewards: [
+				{
+					id: "1A49D6603F3CED16"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6E3619E1E484A36F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spruce_planks"
+					}
+					count: 16
+				}
+				{
+					id: "512D55A9184874BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "07DD3DAE39AEF123"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:advanced_spruce_beehive"
+					}
+				}
+				{
+					id: "5AC95F9A5E136A10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:expansion_box_spruce"
+					}
+				}
+			]
+		}
+		{
+			id: "6F20B9964D015B38"
+			title: "Feeding Slab"
+			x: 6.78d
+			y: 4.57d
+			description: [
+				"A Feeding Slab holds up to three flowers or blocks and counts as each of them. One slab near the hives feeds three kinds of bees."
+			]
+			dependencies: [
+				"50FF602CBDFD132B"
+			]
+			rewards: [
+				{
+					id: "5DD762A0F59810BF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "52A6AEE376376A92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:poppy"
+					}
+					count: 4
+				}
+				{
+					id: "38FA5CBD76F1980B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "36F803F1E6D76D72"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:feeder"
+					}
+				}
+			]
+		}
+		{
+			id: "4D3E7213CB3DE17F"
+			title: "The Catcher"
+			x: 4.42d
+			y: 4.57d
+			description: [
+				"The Catcher puts bees that fly over it into empty cages. Fill it with cages and plant a flower on top, so they come."
+			]
+			dependencies: [
+				"50FF602CBDFD132B"
+			]
+			rewards: [
+				{
+					id: "2BE974F103215089"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "49940ABCE55214D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 4
+				}
+				{
+					id: "182E0ED567E630EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "47D7BFC776A1CDFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:catcher"
+					}
+				}
+			]
+		}
+		{
+			id: "3EC4EC4B6B69B989"
+			title: "Night and Rain"
+			x: 5.6d
+			y: 6.91d
+			description: [
+				"Most bees stay home at night and in the rain. That is not a broken hive, just a bee with good sense. Genes change it later."
+			]
+			dependencies: [
+				"50FF602CBDFD132B"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:clock"
+			}
+			rewards: [
+				{
+					id: "529AE7F9653A7E78"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2B80C8FA9D136BE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "2404C5D6381DE713"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "525EB85B725DD2BC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7C043D9CAAB94CB4"
+			title: "Wax"
+			x: 16.22d
+			y: 4.57d
+			description: [
+				"Almost every comb gives wax in the centrifuge. Wax Blocks are for building. Press U on wax for its other uses; the modular hive wants it."
+			]
+			dependencies: [
+				"617924636089F29E"
+			]
+			rewards: [
+				{
+					id: "63F65F1839B095C3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1B11864A8F2B55C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honeycomb"
+					}
+					count: 8
+				}
+				{
+					id: "52744FFD29DC0A0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "083968552E93E5BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:wax"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "29D439CBB6DC171D"
+			title: "Honey in a Bucket"
+			x: 19.76d
+			y: 11.59d
+			description: [
+				"Fill an empty bucket from the honey tank. Poured out, honey is a slow and sticky liquid. Carry it to a generator, or keep it for later."
+			]
+			dependencies: [
+				"549A0D4297AFD97F"
+			]
+			rewards: [
+				{
+					id: "143CD7CE40DDD241"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "17C7F79074F7CB8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+				}
+				{
+					id: "35F16A12C749EF0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6E132DDA8B72A0A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_bucket"
+					}
+				}
+			]
+		}
+	]
+	title: "Better Boxes"
+}

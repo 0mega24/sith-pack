@@ -10,25 +10,33 @@
 	id: "0A40E943FA4977C2"
 	images: [
 		{
-			x: 10.5d
-			y: 3.3d
-			width: 24.5d
-			height: 7.7d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/eta_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "1001CD4F9E3F4E95"
+			linked_quest: "0DF4388B8745132B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "3B3B1A8330C711A0"
 			title: "Fancy Loot"
-			x: 1.575d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Gear from chests and bosses can carry Apothic affixes, so find one. Plain swords are so last dungeon."
+				"Some gear from chests, bosses and strong mobs has a colored name and extra lines in its tooltip. Those lines are affixes: free bonuses. Pick one up to finish this."
 			]
 			rewards: [
 				{
@@ -73,15 +81,476 @@
 			]
 		}
 		{
-			id: "474FB0119D567C78"
-			title: "Reduce and Reuse"
-			x: 4.125d
-			y: 4.3d
+			id: "504029DE1427496F"
+			title: "What the Color Means"
+			x: 10.696d
+			y: 5.328d
 			description: [
-				"The Salvaging Table breaks unwanted affix gear into rarity materials. Nothing goes to waste."
+				"The color of the name is the rarity: Common, Uncommon, Rare, Epic, Mythic, and Ancient at the very top. A higher rarity has more and stronger affixes."
 			]
 			dependencies: [
 				"3B3B1A8330C711A0"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "apotheosis:rare_material"
+			}
+			rewards: [
+				{
+					id: "64FD3A51C3DB6C0C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6D433C687B9864A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:common_material"
+					}
+					count: 2
+				}
+				{
+					id: "6E993EF89204F8BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "29F3C5D3D56B6426"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "58FFB1190C15D838"
+			title: "A Gem"
+			x: 13.972d
+			y: 5.573d
+			description: [
+				"Gems drop from bosses, chests and sometimes from mobs you kill yourself. Each kind gives a different bonus, and its tooltip says which bonus on which gear."
+			]
+			dependencies: [
+				"504029DE1427496F"
+			]
+			rewards: [
+				{
+					id: "5EB190B54F8DCF07"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "23C79AD3E7BEB4B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:anvil"
+					}
+				}
+				{
+					id: "59CBFC8229B40DD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3B238B93DF6859C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5C6BE6AB81369EF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem"
+					}
+				}
+			]
+		}
+		{
+			id: "21B7C4E326EC9CF1"
+			title: "Find a Socket"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"Gear with room for a gem shows an empty socket in its tooltip. Affix loot often has one. Plain crafted gear has none, until the Sigil at the end of this road."
+			]
+			dependencies: [
+				"58FFB1190C15D838"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:smithing_table"
+			}
+			rewards: [
+				{
+					id: "1948F70C76295D3F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "429BDC536DFDE37F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "039965BE7F45322E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "03046C0D7C3DDFF2"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "14B877F98EAE3192"
+			title: "Set the Stone"
+			x: 17.944d
+			y: 9.862d
+			description: [
+				"Put the item and the gem in a smithing table. Press U on the gem to see the exact slots. Choose with care: the gem stays in until a Sigil of Withdrawal takes it out."
+			]
+			dependencies: [
+				"21B7C4E326EC9CF1"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "apotheosis:gem"
+			}
+			rewards: [
+				{
+					id: "307C66B7B05EBDB6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "570E67D983462BD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 2
+				}
+				{
+					id: "62E384F4FE418155"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "08AAE458EC96C753"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "31C9306040F2F9F4"
+			title: "Anvil Crunch"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"Put a spare gem on the floor. Build two blocks up next to it and place an anvil against the top block, over the gem. It falls and crushes the gem into Gem Dust."
+				""
+				"{\"text\": \"Helper page: Apotheosis: gems and spawners\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/apotheosis-gems.md\"}}"
+			]
+			dependencies: [
+				"14B877F98EAE3192"
+			]
+			rewards: [
+				{
+					id: "74271BBC4E00A417"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "13EAE85AE84B0421"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "53756E78E8F03E25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6F9E62597D0570B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5EF01E91636C65F3"
+			title: "Gem Surgery"
+			x: 12.304d
+			y: 12.772d
+			description: [
+				"The Gem Cutting Table raises a gem's rarity. It takes the gem, a second gem of the same kind and rarity, Gem Dust and rarity materials. The second gem is used up."
+				""
+				"{\"text\": \"Helper page: Apotheosis: gems and spawners\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/apotheosis-gems.md\"}}"
+			]
+			dependencies: [
+				"31C9306040F2F9F4"
+			]
+			rewards: [
+				{
+					id: "6ACFF1EAA4A23A8C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "10AB2A13035573CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 4
+				}
+				{
+					id: "10872FB36C7B561B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "3C40B61BE747E484"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "109EEC1C31D05021"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_cutting_table"
+					}
+				}
+			]
+		}
+		{
+			id: "5D0FD7FE37579EBF"
+			title: "Gem-Fused Slate"
+			x: 9.028d
+			y: 12.527d
+			description: [
+				"Gem Dust pressed into stone. It is the base of the Sigils on this page. Press R on it for the recipe."
+			]
+			dependencies: [
+				"5EF01E91636C65F3"
+			]
+			rewards: [
+				{
+					id: "3C49F3F1B22DB9C8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5989315B7B5D6B04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 2
+				}
+				{
+					id: "67177D5E38238FA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6FF54180EF285618"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_fused_slate"
+					}
+				}
+			]
+		}
+		{
+			id: "7994DE78F362E42C"
+			title: "Change Your Mind"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"A Sigil of Withdrawal takes the gems back out of an item in the smithing table, so they can go into better gear. It is made with Gem-Fused Slate."
+			]
+			dependencies: [
+				"5D0FD7FE37579EBF"
+			]
+			rewards: [
+				{
+					id: "42FC23D13EAC935C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "593DA8AC21125DC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 2
+				}
+				{
+					id: "3689C83895BA3142"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "78FD491C78A31E03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:sigil_of_withdrawal"
+					}
+				}
+			]
+		}
+		{
+			id: "77FF166AD18AA2E5"
+			title: "Make Room"
+			x: 5.056d
+			y: 8.238d
+			description: [
+				"A Sigil of Socketing adds one socket to an item in the smithing table, even to crafted gear. Press R on it for the recipe, and save it for your best sword."
+			]
+			dependencies: [
+				"7994DE78F362E42C"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "5BD91AA1A641DA65"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "04C9CC255D37676B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_fused_slate"
+					}
+					count: 8
+				}
+				{
+					id: "3CD377FB7757921A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "0AB1C1354A2D4D02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62B8FCCDB668E756"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:sigil_of_socketing"
+					}
+				}
+			]
+		}
+		{
+			id: "474FB0119D567C78"
+			title: "Reduce and Reuse"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"Put unwanted affix gear in the Salvaging Table and it breaks into rarity materials, one kind for each rarity. Common gear gives Mysterious Scrap Metal."
+				""
+				"{\"text\": \"Helper page: Apotheosis: gems and spawners\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/apotheosis-gems.md\"}}"
+			]
+			dependencies: [
+				"31C9306040F2F9F4"
 			]
 			rewards: [
 				{
@@ -138,254 +607,81 @@
 			]
 		}
 		{
-			id: "45A58AE6FFEDE86F"
-			title: "Reroll the Dice"
-			x: 6.675d
-			y: 4.3d
+			id: "164F59A6427ADCEC"
+			title: "Timeworn Fabric"
+			x: 20.5d
+			y: 14.0d
 			description: [
-				"The Simple Reforging Table rolls new affixes, up to Rare. It costs levels, rarity materials and Sigils of Rebirth."
+				"Salvage Uncommon gear for this. The reforging and gem tables both eat it."
 			]
 			dependencies: [
 				"474FB0119D567C78"
 			]
-			shape: "hexagon"
-			size: 1.35d
 			rewards: [
 				{
-					id: "541F099FADB4F351"
+					id: "375F3C0A8949DEA3"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 3
 				}
 				{
-					id: "0A915309EEADE4EB"
+					id: "45843431DE948948"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "apotheosis:sigil_of_rebirth"
-					}
-					count: 8
-				}
-				{
-					id: "79BD919E2FC136CB"
-					type: "choice"
-					table_id: 1723578602767655970L
-				}
-				{
-					id: "562464D56DA9BBE2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "0892D252EA834843"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "09197539F84E60EA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "apotheosis:simple_reforging_table"
-					}
-				}
-			]
-		}
-		{
-			id: "579403F246135BB8"
-			title: "Epic Upgrade"
-			x: 9.225d
-			y: 4.3d
-			description: [
-				"Epic and higher rarities need the full Reforging Table. Its recipe takes netherite and Arcane Sands."
-			]
-			dependencies: [
-				"45A58AE6FFEDE86F"
-			]
-			shape: "gear"
-			size: 1.35d
-			rewards: [
-				{
-					id: "52C5458182296122"
-					type: "xp_levels"
-					xp_levels: 15
-				}
-				{
-					id: "5E8EBE2D277C831E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "apotheosis:epic_material"
-					}
-					count: 8
-				}
-				{
-					id: "775FD1AE132114BC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "0E1D27676A58A116"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "490D5E858716C98F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "apotheosis:reforging_table"
-					}
-				}
-			]
-		}
-		{
-			id: "58FFB1190C15D838"
-			title: "Rock Collection"
-			x: 11.775d
-			y: 4.3d
-			description: [
-				"Gems come from chests, bosses and sometimes mobs you kill yourself. Combine one with an item in a smithing table, and choose wisely, because removing it is costly."
-			]
-			rewards: [
-				{
-					id: "5EB190B54F8DCF07"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "23C79AD3E7BEB4B8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:anvil"
-					}
-				}
-				{
-					id: "59CBFC8229B40DD0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "3B238B93DF6859C5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "5C6BE6AB81369EF8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "apotheosis:gem"
-					}
-				}
-			]
-		}
-		{
-			id: "31C9306040F2F9F4"
-			title: "Anvil Crunch"
-			x: 14.325d
-			y: 4.3d
-			description: [
-				"Drop a spare gem on the ground and let a falling anvil crush it. Very scientific."
-			]
-			dependencies: [
-				"58FFB1190C15D838"
-			]
-			rewards: [
-				{
-					id: "74271BBC4E00A417"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "13EAE85AE84B0421"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:copper_ingot"
-					}
-					count: 16
-				}
-				{
-					id: "53756E78E8F03E25"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "apotheosis:common_material"
 					}
 					count: 4
 				}
-			]
-			tasks: [
 				{
-					id: "6F9E62597D0570B0"
+					id: "32AA802A3470FDFF"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "apotheosis:gem_dust"
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0156234A0A642BE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:uncommon_material"
 					}
 					count: 4L
 				}
 			]
 		}
 		{
-			id: "5EF01E91636C65F3"
-			title: "Gem Surgery"
-			x: 16.875d
-			y: 4.3d
+			id: "56D516BF1969CEF7"
+			title: "Luminous Shard"
+			x: 17.929d
+			y: 14.0d
 			description: [
-				"Raise a gem's rarity with Gem Dust, rarity materials and a second gem. The spare does not make it."
+				"Rare gear salvages into Luminous Crystal Shards. Keep them for the gem table."
 			]
 			dependencies: [
-				"31C9306040F2F9F4"
+				"164F59A6427ADCEC"
 			]
 			rewards: [
 				{
-					id: "6ACFF1EAA4A23A8C"
+					id: "36D9D5C8B0E712CC"
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
-					id: "10AB2A13035573CF"
+					id: "42A7D834DA4791DE"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "apotheosis:gem_dust"
+						id: "apotheosis:uncommon_material"
 					}
 					count: 4
 				}
 				{
-					id: "10872FB36C7B561B"
+					id: "2DB73B2038ABDB8E"
 					type: "item"
 					item: {
 						Count: 1b
@@ -394,7 +690,7 @@
 					count: 5
 				}
 				{
-					id: "3C40B61BE747E484"
+					id: "37B9496EC2097907"
 					type: "item"
 					item: {
 						Count: 1b
@@ -405,43 +701,44 @@
 			]
 			tasks: [
 				{
-					id: "109EEC1C31D05021"
+					id: "5A580174D04C6CB7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "apotheosis:gem_cutting_table"
+						id: "apotheosis:rare_material"
 					}
+					count: 2L
 				}
 			]
 		}
 		{
-			id: "77FF166AD18AA2E5"
-			title: "Make Room"
-			x: 19.425d
-			y: 4.3d
+			id: "1816D184A6E8B2EF"
+			title: "Arcane Sands"
+			x: 15.357d
+			y: 14.0d
 			description: [
-				"A Sigil of Socketing adds a gem slot to an item. Crafting it needs dragon breath, so somebody has to go bottle it."
+				"Epic gear salvages into Arcane Sands. Keep a few: the big Reforging Table and some artifact recipes want them."
 			]
 			dependencies: [
-				"5EF01E91636C65F3"
+				"56D516BF1969CEF7"
 			]
 			rewards: [
 				{
-					id: "5BD91AA1A641DA65"
+					id: "464057C1B57078B5"
 					type: "xp_levels"
 					xp_levels: 8
 				}
 				{
-					id: "04C9CC255D37676B"
+					id: "0484C9320C7B63AD"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "apotheosis:gem_fused_slate"
+						id: "apotheosis:rare_material"
 					}
-					count: 8
+					count: 2
 				}
 				{
-					id: "3CD377FB7757921A"
+					id: "0E57F03F29F3DB56"
 					type: "item"
 					item: {
 						Count: 1b
@@ -450,7 +747,7 @@
 					count: 8
 				}
 				{
-					id: "0AB1C1354A2D4D02"
+					id: "72760D7A63B0FE5C"
 					type: "item"
 					item: {
 						Count: 1b
@@ -461,12 +758,513 @@
 			]
 			tasks: [
 				{
-					id: "62B8FCCDB668E756"
+					id: "1FF9609F615B0910"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "apotheosis:sigil_of_socketing"
+						id: "apotheosis:epic_material"
 					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "50C3789D74DD593B"
+			title: "Dark Gems"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"EvilCraft's Dark Gems come from dark ore deep underground. They start two shortcuts on this page."
+				""
+				"{\"text\": \"Helper page: EvilCraft\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/evilcraft.md\"}}"
+			]
+			dependencies: [
+				"3B3B1A8330C711A0"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "4E2F868F14692CAA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1B103FCD13085EA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "4ACB9197ED314EDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "50DE1B6F734A711A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5E45200F0E751486"
+			title: "Scrap Without Salvage"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"EvilCraft meets Apotheosis: a Dark Gem, two iron ingots and a string, in any order in the grid, give two Mysterious Scrap Metal."
+			]
+			dependencies: [
+				"50C3789D74DD593B"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "apotheosis:common_material"
+			}
+			rewards: [
+				{
+					id: "0EE1E6B071CA7106"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6535675CBFF35868"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 4
+				}
+				{
+					id: "16C12F3F169F1D4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3B46D2D0EA072916"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2C074B32624AE5FE"
+			title: "Open With Care"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"A chest, a Naturalist fur and a Dark Gem on the floor next to lit TNT come out as two Luminous Crystal Shards. Light the TNT and walk well away."
+			]
+			dependencies: [
+				"50C3789D74DD593B"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "minecraft:tnt"
+			}
+			rewards: [
+				{
+					id: "1E4578EFD20C89D7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "143D4179135C5A31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2
+				}
+				{
+					id: "15281E047167F4D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "222A8C764104E351"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5AF0A02C99E856AC"
+			title: "Sands for an Artifact"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Ars Nouveau and Botania meet Apotheosis: Arcane Sands, a mana diamond, two source gems and one matching item on the Enchanting Apparatus make an artifact. Press R on an artifact to see its item."
+			]
+			dependencies: [
+				"50C3789D74DD593B"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "apotheosis:epic_material"
+			}
+			rewards: [
+				{
+					id: "242D9C8110C6CF40"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3D3A7C700076BB60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 2
+				}
+				{
+					id: "15E5CE4114966E01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "39875830720A0CC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "478433E04DE4BC64"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1A506F351EE34986"
+			title: "A Charm for Potions"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Three potions of one kind and blaze powder make a Potion Charm. Right-click it to switch it on: it keeps that effect on you from its own Curios slot, and wears out slowly."
+			]
+			dependencies: [
+				"50C3789D74DD593B"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "7E018D53072DAD47"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1AEAB8C657CA8301"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 3
+				}
+				{
+					id: "327505EDCDA6BA11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3BE763630ABAE4F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:potion_charm"
+					}
+				}
+			]
+		}
+		{
+			id: "2F7C36A00851FDEB"
+			title: "Iron Mining Arrow"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Made at a Fletching Table. It breaks the block it hits. Shoot ore from far away, then go and pick it up."
+			]
+			dependencies: [
+				"3B3B1A8330C711A0"
+			]
+			rewards: [
+				{
+					id: "3C9FA19E59FD7A5E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4D9921504DB677DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "10116A8A60F56F56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "046517CB4CB3D36C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:iron_mining_arrow"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5D54E7DBB00A28B3"
+			title: "Diamond Mining Arrow"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"The same as the iron one, for harder blocks."
+			]
+			dependencies: [
+				"2F7C36A00851FDEB"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "42E09A8165BFC65A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "63F6840B40075624"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "35D3F8B163CDC18F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "328A975C1B91983A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:diamond_mining_arrow"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "40D9EF0326FFA4CD"
+			title: "Explosive Arrow"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Made at a Fletching Table with fire charges. It explodes where it lands. Never shoot it at your own house."
+			]
+			dependencies: [
+				"21B7C4E326EC9CF1"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "1CD66A22572A2FA8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "14894653951543D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "766A009718B673CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "45E2CB64DEE2FCF9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:explosive_arrow"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7D08C04433B201F4"
+			title: "Broadhead Arrow"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"A wide tip that makes the target bleed for a while after the hit."
+			]
+			dependencies: [
+				"21B7C4E326EC9CF1"
+			]
+			rewards: [
+				{
+					id: "229D94D3C6143E6F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3A04C1FA86D8A715"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+				{
+					id: "23DC6C05AA42F7DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2581C751A4AD7324"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:broadhead_arrow"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "66AAEDC187CCDF50"
+			title: "Which Gem Where"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"A gem does something different on a sword, a bow, armor or a tool. Hover it and read every line before you set it in."
+			]
+			dependencies: [
+				"58FFB1190C15D838"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "apotheosis:gem"
+			}
+			rewards: [
+				{
+					id: "547AF10910B0603F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0F5920AAB2D8F20A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:gem_dust"
+					}
+					count: 2
+				}
+				{
+					id: "45F897D22D8301AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4FE8D611FC42F03E"
+					type: "checkmark"
 				}
 			]
 		}

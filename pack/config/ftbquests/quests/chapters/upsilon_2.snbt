@@ -10,25 +10,40 @@
 	id: "370F529BEDB5CDA9"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/upsilon_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "7699E83331B17D1A"
+			linked_quest: "2F4F43FF83D3ED0B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "17A6CBD9DE12E626"
+			linked_quest: "692C8CB0587739FF"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "40C0DC514AE7DB39"
 			title: "Ferricore Tools"
-			x: 1.575d
-			y: 4.3d
+			x: 14.2d
+			y: 4.0d
 			description: [
-				"Pick and shovel. They auto-repair from power, and upgrades slot into them later."
+				"Craft a Ferricore pickaxe and shovel. They beat iron and can learn abilities later. Sneak and right-click with one to open its settings."
 			]
 			rewards: [
 				{
@@ -75,189 +90,15 @@
 			]
 		}
 		{
-			id: "1C11DD4CADD2794C"
-			title: "Blazegold Tools"
-			x: 4.125d
-			y: 4.3d
+			id: "64A28F97687F9114"
+			title: "Ferricore Armor"
+			x: 14.8d
+			y: 5.98d
 			description: [
-				"They smelt, they fell trees, they hammer. Ask a Blazegold pick to do less. It will not."
+				"A full set. It beats iron, and like the tools it can learn abilities later. You now clank when you walk."
 			]
 			dependencies: [
 				"40C0DC514AE7DB39"
-			]
-			rewards: [
-				{
-					id: "31A1234445A141DD"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "7F461DA59865E6CE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:experience_bottle"
-					}
-					count: 8
-				}
-				{
-					id: "7A18E36E89C66C83"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "4B1299189F703CED"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "623F074330639635"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:blazegold_pickaxe"
-					}
-				}
-				{
-					id: "60B1FB7F831891DD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:blazegold_axe"
-					}
-				}
-			]
-		}
-		{
-			id: "4FBEDD6B43C2740A"
-			title: "The Paxel"
-			x: 6.675d
-			y: 4.3d
-			description: [
-				"A pickaxe, an axe and a shovel had a baby. It is beautiful and it is made of Celestigem."
-			]
-			dependencies: [
-				"1C11DD4CADD2794C"
-			]
-			shape: "diamond"
-			rewards: [
-				{
-					id: "62DAAD269FC16E60"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "04AA6B42C8B64C0D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:experience_bottle"
-					}
-					count: 16
-				}
-				{
-					id: "19E72ED42802321B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "14AEBF57F68A1358"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "75C0103ABFD0F9DF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:celestigem_paxel"
-					}
-				}
-			]
-		}
-		{
-			id: "53441B9FC987DCD6"
-			title: "The Final Paxel"
-			x: 9.225d
-			y: 4.3d
-			description: [
-				"Eclipse Alloy paxel. Instabreak, X-ray, teleport drops. Mining is now a formality."
-			]
-			dependencies: [
-				"4FBEDD6B43C2740A"
-			]
-			shape: "diamond"
-			rewards: [
-				{
-					id: "0612980D7B40EB90"
-					type: "xp_levels"
-					xp_levels: 18
-				}
-				{
-					id: "06A585F2C7B44923"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:netherite_ingot"
-					}
-				}
-				{
-					id: "78CBAAB75A3AF41F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 4
-				}
-				{
-					id: "10C644F9530CFC2D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "7DBBF049538DB160"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:eclipsealloy_paxel"
-					}
-				}
-			]
-		}
-		{
-			id: "64A28F97687F9114"
-			title: "Ferricore Armor"
-			x: 11.775d
-			y: 4.3d
-			description: [
-				"Full set. You now clank when you walk. That is a feature."
 			]
 			rewards: [
 				{
@@ -329,15 +170,174 @@
 			]
 		}
 		{
-			id: "392EB43D2D1AF58A"
-			title: "Blazegold Armor"
-			x: 14.325d
-			y: 4.3d
+			id: "6101B58E6DDFAE12"
+			title: "Blank Upgrade"
+			x: 14.2d
+			y: 7.96d
 			description: [
-				"Full set. It puts you out when you are on fire. Good, because you will be."
+				"Every ability starts as an Upgrade Blank. Craft the blank into an upgrade (press U on it). Then put the tool and the upgrade in a Smithing Table to fit it."
 			]
 			dependencies: [
 				"64A28F97687F9114"
+			]
+			rewards: [
+				{
+					id: "69C208C3CE5D60D3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "17B05B3612AD2E58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:ferricore_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "5B27ADCE188DC336"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6DA2E9E6DED8BA9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:upgrade_blank"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "26C53F94D59AB196"
+			title: "Template Copier"
+			x: 14.2d
+			y: 11.92d
+			description: [
+				"Craft a Ferricore Template from a blank and ferricore. Craft it with 2 Ferricore Ingots to get 2 templates back. The Blazegold Template is made the same way, with blazegold."
+			]
+			dependencies: [
+				"6101B58E6DDFAE12"
+			]
+			rewards: [
+				{
+					id: "6E7F112CE8094EEE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2A4521AF2E29C974"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:upgrade_blank"
+					}
+					count: 2
+				}
+				{
+					id: "7DB5C2A118446FA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3450E4254E98686E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:template_ferricore"
+					}
+				}
+			]
+		}
+		{
+			id: "1C11DD4CADD2794C"
+			title: "Blazegold Tools"
+			x: 14.8d
+			y: 13.9d
+			description: [
+				"In a Smithing Table put a Blazegold Template, a Ferricore tool and a Blazegold Ingot. The tool moves up a tier and keeps its upgrades."
+			]
+			dependencies: [
+				"26C53F94D59AB196"
+			]
+			rewards: [
+				{
+					id: "31A1234445A141DD"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7F461DA59865E6CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "7A18E36E89C66C83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4B1299189F703CED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "623F074330639635"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blazegold_pickaxe"
+					}
+				}
+				{
+					id: "60B1FB7F831891DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blazegold_axe"
+					}
+				}
+			]
+		}
+		{
+			id: "392EB43D2D1AF58A"
+			title: "Blazegold Armor"
+			x: 19.2d
+			y: 13.9d
+			description: [
+				"A full set, made the same way at the Smithing Table. Blazegold armor can learn to put you out when you burn. Good, because you will."
+			]
+			dependencies: [
+				"1C11DD4CADD2794C"
 			]
 			rewards: [
 				{
@@ -409,15 +409,71 @@
 			]
 		}
 		{
-			id: "5D52F317E893F56E"
-			title: "Celestigem Armor"
-			x: 16.875d
-			y: 4.3d
+			id: "4FBEDD6B43C2740A"
+			title: "The Paxel"
+			x: 18.6d
+			y: 11.92d
 			description: [
-				"Full set. It can grow wings later. Not real wings. Well. Sort of real."
+				"A paxel is a pickaxe, an axe and a shovel in one. Put the Celestigem pickaxe, axe and shovel in a Smithing Table, pickaxe first. The upgrades of all three come along."
 			]
 			dependencies: [
 				"392EB43D2D1AF58A"
+			]
+			rewards: [
+				{
+					id: "62DAAD269FC16E60"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "04AA6B42C8B64C0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "19E72ED42802321B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "14AEBF57F68A1358"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "75C0103ABFD0F9DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:celestigem_paxel"
+					}
+				}
+			]
+		}
+		{
+			id: "5D52F317E893F56E"
+			title: "Celestigem Armor"
+			x: 18.6d
+			y: 7.96d
+			description: [
+				"A full set. The chestplate can learn Elytra, so you glide without swapping armor."
+			]
+			dependencies: [
+				"4FBEDD6B43C2740A"
 			]
 			rewards: [
 				{
@@ -488,18 +544,73 @@
 			]
 		}
 		{
-			id: "38C869F0F052EFC1"
-			title: "Eclipse Armor"
-			x: 19.425d
-			y: 4.3d
+			id: "53441B9FC987DCD6"
+			title: "The Final Paxel"
+			x: 19.2d
+			y: 5.98d
 			description: [
-				"Full set. Flight, lava immunity, death protection. Gravity sends its regards."
+				"An Eclipse Alloy paxel. It can learn Instant Break and Ore X-Ray. Many abilities use power: if a tool shows a power bar, keep it charged."
 			]
 			dependencies: [
 				"5D52F317E893F56E"
 			]
+			rewards: [
+				{
+					id: "0612980D7B40EB90"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "06A585F2C7B44923"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_ingot"
+					}
+				}
+				{
+					id: "78CBAAB75A3AF41F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "10C644F9530CFC2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7DBBF049538DB160"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:eclipsealloy_paxel"
+					}
+				}
+			]
+		}
+		{
+			id: "38C869F0F052EFC1"
+			title: "Eclipse Armor"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"[\"\", \"The best armor here. It can learn flight, lava immunity and death protection. Press \", {\"keybind\": \"justdirethings.key.toggle_tool\", \"color\": \"yellow\"}, \" to switch the abilities of what you hold on and off.\"]"
+			]
+			dependencies: [
+				"53441B9FC987DCD6"
+			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "57B66885362A3EA0"
@@ -569,65 +680,16 @@
 			]
 		}
 		{
-			id: "6101B58E6DDFAE12"
-			title: "Blank Slate"
-			x: 2.053d
-			y: 7.55d
-			description: [
-				"An Upgrade Blank. Every ability starts as one of these."
-			]
-			hide_dependency_lines: true
-			shape: "pentagon"
-			rewards: [
-				{
-					id: "69C208C3CE5D60D3"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "17B05B3612AD2E58"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:ferricore_ingot"
-					}
-					count: 8
-				}
-				{
-					id: "5B27ADCE188DC336"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "6DA2E9E6DED8BA9D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:upgrade_blank"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
 			id: "5169D0C42B25A432"
 			title: "Vein Miner"
-			x: 5.559d
-			y: 7.55d
+			x: 16.4d
+			y: 7.96d
 			description: [
-				"Ore Miner upgrade: break one ore, get the whole vein. The cave will be fine."
+				"Ore Miner breaks a whole cluster of ore with one swing. GregTech ores count too, so it is great in a big GregTech vein."
 			]
 			dependencies: [
 				"6101B58E6DDFAE12"
 			]
-			hide_dependency_lines: true
-			shape: "pentagon"
 			rewards: [
 				{
 					id: "776E1190273D0220"
@@ -665,17 +727,17 @@
 		}
 		{
 			id: "15FBBC83713E8035"
-			title: "Timber!"
-			x: 9.066d
-			y: 7.55d
+			title: "Timber"
+			x: 12.0d
+			y: 7.96d
 			description: [
-				"Tree Feller upgrade: chop one log, the tree falls. Shout the title as you do it."
+				"Tree Feller drops the whole tree when you chop one log. GregTech rubber trees fall the same way, which makes sticky resin quick."
 			]
 			dependencies: [
-				"6101B58E6DDFAE12"
+				"5169D0C42B25A432"
 			]
-			hide_dependency_lines: true
-			shape: "pentagon"
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "71BD42C09FECC3DA"
@@ -713,76 +775,18 @@
 			]
 		}
 		{
-			id: "17CCF4DDF7FA4243"
-			title: "Pre-Cooked"
-			x: 12.572d
-			y: 7.55d
-			description: [
-				"Smelter upgrade: tools smelt what they mine. Your furnaces feel left out."
-			]
-			dependencies: [
-				"6101B58E6DDFAE12"
-			]
-			hide_dependency_lines: true
-			shape: "pentagon"
-			rewards: [
-				{
-					id: "73B7930A618E53CC"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "7BF20340766060D6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:coal_block"
-					}
-					count: 8
-				}
-				{
-					id: "2CE090FA18BCDD97"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "621DE54330147CD9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "2F968AF8EB2D683D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:upgrade_smelter"
-					}
-				}
-			]
-		}
-		{
 			id: "37684D0474FDBBA6"
 			title: "Big Holes"
-			x: 2.053d
-			y: 9.8d
+			x: 14.8d
+			y: 9.94d
 			description: [
-				"Hammer upgrade: dig 3x3 or more. Tunnels were never this wide."
+				"Hammer digs 3x3, 5x5 or 7x7 at once. Pick the size in the tool settings: sneak and right-click."
 			]
 			dependencies: [
-				"6101B58E6DDFAE12"
+				"5169D0C42B25A432"
 			]
-			hide_dependency_lines: true
-			shape: "pentagon"
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "584650079A56C6D4"
@@ -829,18 +833,77 @@
 			]
 		}
 		{
-			id: "22DCF8D615B2EE83"
-			title: "Wings Included"
-			x: 5.559d
-			y: 9.8d
+			id: "17CCF4DDF7FA4243"
+			title: "Pre-Cooked"
+			x: 16.4d
+			y: 11.92d
 			description: [
-				"Elytra upgrade for a Celestigem chestplate. No more swapping armor before a jump."
+				"Smelter makes the tool drop smelted ingots instead of raw ore. Press U on the upgrade to see which tools take it."
 			]
 			dependencies: [
-				"6101B58E6DDFAE12"
+				"5169D0C42B25A432"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "73B7930A618E53CC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7BF20340766060D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 8
+				}
+				{
+					id: "2CE090FA18BCDD97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "621DE54330147CD9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2F968AF8EB2D683D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:upgrade_smelter"
+					}
+				}
+			]
+		}
+		{
+			id: "22DCF8D615B2EE83"
+			title: "Wings Included"
+			x: 19.2d
+			y: 9.94d
+			description: [
+				"Fit it to a Celestigem chestplate at the Smithing Table. You glide like with an elytra and keep your armor on."
+			]
+			dependencies: [
+				"5169D0C42B25A432"
 			]
 			hide_dependency_lines: true
-			shape: "pentagon"
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "5603E0D2815B2BB3"
@@ -888,18 +951,17 @@
 		}
 		{
 			id: "4BE164D7639248CF"
-			title: "Creative-ish Flight"
-			x: 9.066d
-			y: 9.8d
+			title: "Real Flight"
+			x: 17.0d
+			y: 5.98d
 			description: [
-				"Flight upgrade for an Eclipse chestplate. It eats power, so feed it."
+				"Fit it to an Eclipse Alloy chestplate. You fly like in creative mode while it has power, so charge it before a long trip. End Crystal: see Phi."
 			]
 			dependencies: [
-				"6101B58E6DDFAE12"
+				"5169D0C42B25A432"
 			]
-			hide_dependency_lines: true
-			shape: "pentagon"
-			size: 1.35d
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
 					id: "302ABDCE3B807265"
@@ -946,35 +1008,93 @@
 			]
 		}
 		{
-			id: "26C53F94D59AB196"
-			title: "Template Copier"
-			x: 12.572d
-			y: 9.8d
+			id: "2E758A8CE70B5787"
+			title: "See the Ore"
+			x: 20.8d
+			y: 7.96d
 			description: [
-				"Craft a Ferricore template. Templates move a tool up a tier and keep its upgrades."
+				"Ore X-Ray shows the ore through the stone around you. Press U on the upgrade to see which tools take it."
 			]
 			dependencies: [
-				"6101B58E6DDFAE12"
+				"5169D0C42B25A432"
 			]
-			hide_dependency_lines: true
-			optional: true
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
-					id: "6E7F112CE8094EEE"
+					id: "30B184AC4402B707"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0B0D2FA859FE1150"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "4AD73FDB71B08E0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "175EE736E472F507"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "468AF216A8454FFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:upgrade_orexray"
+					}
+				}
+			]
+		}
+		{
+			id: "02A7A4F4E7042F15"
+			title: "Step Assist"
+			x: 16.4d
+			y: 4.0d
+			description: [
+				"Step Assist lets you walk up one block without jumping. Press U on it to see which armor takes it."
+			]
+			dependencies: [
+				"5169D0C42B25A432"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "332EEAD291E74913"
 					type: "xp_levels"
 					xp_levels: 4
 				}
 				{
-					id: "2A4521AF2E29C974"
+					id: "55EABF1A72703227"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "justdirethings:upgrade_blank"
+						id: "minecraft:cooked_beef"
 					}
-					count: 2
+					count: 8
 				}
 				{
-					id: "7DB5C2A118446FA4"
+					id: "4679E4BE302BC45A"
 					type: "item"
 					item: {
 						Count: 1b
@@ -985,11 +1105,127 @@
 			]
 			tasks: [
 				{
-					id: "3450E4254E98686E"
+					id: "3BC3ADC09EACB977"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "justdirethings:template_ferricore"
+						id: "justdirethings:upgrade_stepheight"
+					}
+				}
+			]
+		}
+		{
+			id: "6940B1690B94EDFC"
+			title: "No Fall Damage"
+			x: 17.0d
+			y: 13.9d
+			description: [
+				"Negate Fall Damage does what it says. Press U on it to see which armor takes it, then jump off something small to test it."
+			]
+			dependencies: [
+				"5169D0C42B25A432"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7FBBA4F51350524C"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7326D72D3BB0FDE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 8
+				}
+				{
+					id: "1BBE122216E95184"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "517AD9D5BB7C07E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20CF3DB89574C8F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:upgrade_negatefalldamage"
+					}
+				}
+			]
+		}
+		{
+			id: "14F37459462FA418"
+			title: "Drops Teleport"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"Drops Teleport sends what you mine straight into a chest you choose. Fit it, then read the tool settings to pick the chest."
+			]
+			dependencies: [
+				"5169D0C42B25A432"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "52EEA72044CB6B70"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5C2B698C5FD10272"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "0BF0A454A781B9C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "0ADF7EEA7310C997"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "53FC1424A5A7EC39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:upgrade_dropteleport"
 					}
 				}
 			]
@@ -997,10 +1233,13 @@
 		{
 			id: "7B143D680B0003D9"
 			title: "Turn It Around"
-			x: 17.512d
-			y: 7.55d
+			x: 12.0d
+			y: 4.0d
 			description: [
-				"The Ferricore Wrench rotates dire machines. Everyone needs a wrench."
+				"The Ferricore Wrench turns Just Dire Things machines to face another side. Click the machine with it."
+			]
+			dependencies: [
+				"40C0DC514AE7DB39"
 			]
 			rewards: [
 				{
@@ -1039,12 +1278,16 @@
 		}
 		{
 			id: "714D346A24A41A67"
-			title: "Arrows, But Smart"
-			x: 17.512d
-			y: 9.8d
+			title: "Smarter Arrows"
+			x: 9.9d
+			y: 13.9d
 			description: [
-				"Any dire bow. Later bows home in on targets and pass through walls. Fair play is optional."
+				"Any dire bow. Higher bows can learn homing arrows and potion arrows. Sneak and right-click the bow for its settings."
 			]
+			dependencies: [
+				"1C11DD4CADD2794C"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -1078,6 +1321,203 @@
 					item: {
 						Count: 1b
 						id: "justdirethings:bow_ferricore"
+					}
+				}
+			]
+		}
+		{
+			id: "4338A78E2F99F698"
+			title: "Potion Canister"
+			x: 7.4d
+			y: 13.9d
+			description: [
+				"With the Potion Arrow ability, a bow puts the potion from this canister on every arrow. Press U on the canister to see how to fill it."
+			]
+			dependencies: [
+				"714D346A24A41A67"
+			]
+			rewards: [
+				{
+					id: "6DBE13571135C357"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "123910BCCCA75C5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "203D09814CD4F74A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1E319B5100960FA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:potion_canister"
+					}
+				}
+			]
+		}
+		{
+			id: "59F4097F1C0111B7"
+			title: "Keep It Charged"
+			x: 21.4d
+			y: 5.98d
+			description: [
+				"Powah meets Just Dire Things: a Powah Player Transmitter charges the tools and armor in your bag from afar. Read its tooltip to link it to you."
+			]
+			dependencies: [
+				"53441B9FC987DCD6"
+			]
+			rewards: [
+				{
+					id: "72B1A4DBB6445677"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0411841800AFBD78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+				{
+					id: "4820EDB0DD0C7BF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "31CFAE4EE9A7A468"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4E1A514EE2142AF6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:player_transmitter_starter"
+					}
+				}
+			]
+		}
+		{
+			id: "4C34E91BB2049696"
+			title: "Ferricore Sword"
+			x: 12.6d
+			y: 5.98d
+			description: [
+				"A sword that learns abilities too. Sneak and right-click it to see what it can do."
+			]
+			dependencies: [
+				"64A28F97687F9114"
+			]
+			rewards: [
+				{
+					id: "70EA346CE8758BE1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2C3977E33F5BFE9E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "7877F528D61B0CE3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6442A79FBC065BA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:ferricore_sword"
+					}
+				}
+			]
+		}
+		{
+			id: "20FE66EA44AB41CE"
+			title: "The Red Button"
+			x: 12.0d
+			y: 11.92d
+			description: [
+				"It does nothing. Craft it from ferricore, red concrete, a button and redstone (press R), and put it where everyone walks by. Everyone presses it."
+			]
+			dependencies: [
+				"26C53F94D59AB196"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "37D728CB841E5A5E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5F9B68B88D095DB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "48C97CC75B0AF3C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "311A7B32AACFFAAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:red_button"
 					}
 				}
 			]

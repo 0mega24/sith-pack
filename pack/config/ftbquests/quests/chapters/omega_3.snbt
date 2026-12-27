@@ -10,70 +10,42 @@
 	id: "6E9B86FA80E7B9F3"
 	images: [
 		{
-			x: 10.5d
-			y: 8.3d
-			width: 24.5d
-			height: 19.367d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omega_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
-	quests: [
+	quest_links: [
 		{
-			id: "57005A3FD5FC3947"
-			title: "Void Singularity"
-			x: 1.575d
-			y: 4.3d
-			description: [
-				"10,000 empty glass bottles in the Quantum Compressor."
-			]
-			rewards: [
-				{
-					id: "1081C926EBA7DC27"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "444F02920CACFC6C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "38116B54B8824851"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "1B0C580CE28CE9E1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "extendedcrafting:singularity"
-						tag: {Id:"extendedcrafting:void"}
-					}
-				}
-			]
+			id: "3487C84DF3C30836"
+			linked_quest: "74E128FEADBE3C1F"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
 		}
+		{
+			id: "508A64F1BE80BBE8"
+			linked_quest: "01F5EC5D3F4699C4"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
 		{
 			id: "3F93C831421F1F7C"
 			title: "Dirt Singularity"
-			x: 4.125d
-			y: 4.3d
+			x: 8.8d
+			y: 4.0d
 			description: [
-				"50,000 dirt. Yes, really."
+				"Dirt in the Quantum Compressor from Extended Crafting, with power. Press R to see how much dirt. Feed it with a pipe, or you will be clicking until spring."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
 			rewards: [
 				{
@@ -115,10 +87,15 @@
 		{
 			id: "0C7B55C5B1B6D8B8"
 			title: "Cobblestone Singularity"
-			x: 6.675d
-			y: 4.3d
+			x: 8.2d
+			y: 5.98d
 			description: [
-				"50,000 cobblestone. Your cobble generator finally has a purpose."
+				"The same compressor, now with cobblestone. Your cobblestone generator finally has a purpose. The Monument wants many of both, so leave it running."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
+			]
+			dependencies: [
+				"3F93C831421F1F7C"
 			]
 			rewards: [
 				{
@@ -158,637 +135,15 @@
 			]
 		}
 		{
-			id: "0DB4262FDD42FAAC"
-			title: "Rotten Flesh Singularity"
-			x: 2.85d
-			y: 6.55d
-			description: [
-				"20,000 rotten flesh. Mob farms, go."
-			]
-			rewards: [
-				{
-					id: "13843D4495026C08"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "31598E0904EC3470"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "7E25710B9A46FC4A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "1F075E6AFC23D8E2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "extendedcrafting:singularity"
-						tag: {Id:"extendedcrafting:rotten_flesh"}
-					}
-				}
-			]
-		}
-		{
-			id: "50D77FB095FF61C3"
-			title: "Infinity Singularity"
-			x: 5.4d
-			y: 6.55d
-			description: [
-				"64 Infinity Ingots, compressed. Peak wastefulness."
-			]
-			rewards: [
-				{
-					id: "127A4298F73DF589"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "70A54158ED61BDAC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "6B7ED646A9AF0632"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "7828433DBBA32691"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "extendedcrafting:singularity"
-						tag: {Id:"extendedcrafting:infinity"}
-					}
-				}
-			]
-		}
-		{
-			id: "1388B1D07B0313F0"
-			title: "Creative Fluid Tank"
-			x: 9.225d
-			y: 4.3d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "3D57B1F4A2E86BA4"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "3B1153A9E9A6BB59"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "4FC587D130F4B4EE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "2D5B74D7B71E615B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:creative_fluid_tank"
-					}
-				}
-			]
-		}
-		{
-			id: "0FAF3A46D11AE53D"
-			title: "Creative Chemical Tank"
-			x: 11.775d
-			y: 4.3d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "7D04EA3BCA00E977"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "3EF976B16F96AE70"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "68AE6E6D04A31D29"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3F6E33D39F445C35"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:creative_chemical_tank"
-					}
-				}
-			]
-		}
-		{
-			id: "13EB2A4F9E772557"
-			title: "Creative Bin"
-			x: 14.325d
-			y: 4.3d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "3BF55B40369FAE7E"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "351FDF29ABFFC161"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "71596FDA855963A0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "14C28BCB28EE7E28"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:creative_bin"
-					}
-				}
-			]
-		}
-		{
-			id: "1C07A5122A828D65"
-			title: "The Everlasting Guilty Pool"
-			x: 16.875d
-			y: 4.3d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "44BAF62F0BB2954E"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "438605455D6640D5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "6FA279AA029CEA6A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "00681BF83C94AEE6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:creative_pool"
-					}
-				}
-			]
-		}
-		{
-			id: "3A9CF7F40A762211"
-			title: "Creative Mana Tablet"
-			x: 19.425d
-			y: 4.3d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "27337E5B318316F5"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "07EB8CFA1B80466A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "36A52E03932DF3B5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "15759609D9634EBA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:mana_tablet"
-						tag: {creative:1b}
-					}
-				}
-			]
-		}
-		{
-			id: "7FAB7A502EBEF507"
-			title: "Creative Capacitor"
-			x: 9.225d
-			y: 6.55d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "34FAAEA1F52885D4"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "4B9BB1D6C1250F81"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "5F4EBD65D034A7A4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "076F9D9D515E7430"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:creative_capacitor"
-					}
-				}
-			]
-		}
-		{
-			id: "0F6BEC4F0CE19AD5"
-			title: "Creative Power Source"
-			x: 11.775d
-			y: 6.55d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "7BF586181B1A1DA8"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "1E376DF8100D3E20"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "24CD25F06411C3A0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "42E447AEA4F62158"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "draconicevolution:creative_op_capacitor"
-					}
-				}
-			]
-		}
-		{
-			id: "4F9B6672182A3581"
-			title: "Creative Energy Cell"
-			x: 14.325d
-			y: 6.55d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "70CF6746E0140B32"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "6FDE48D4EEDABEAA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "773DC52C3CD5B095"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "4080E4602DFD9151"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2:creative_energy_cell"
-					}
-				}
-			]
-		}
-		{
-			id: "773473573ED8157D"
-			title: "Creative Energy Cube"
-			x: 16.875d
-			y: 6.55d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "6CF192F2CF21ED4D"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "34A94AB07123846D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "6B350AA73C66E7CC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "2401D19B3A5F7BC6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:creative_energy_cube"
-					}
-				}
-			]
-		}
-		{
-			id: "5241D6BCF9F052A6"
-			title: "Creative Storage Upgrade"
-			x: 19.425d
-			y: 6.55d
-			description: [
-				"Made in: Avaritia Extreme Crafting Table or Extended Crafting table (Avaritia recipe)."
-			]
-			rewards: [
-				{
-					id: "0288907B89EBDFAD"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					id: "39D4F515BC552E3F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 3
-				}
-				{
-					id: "700BB09186AFC68F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:kyber_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3026D71B9944B436"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "storagedrawers:creative_storage_upgrade"
-					}
-				}
-			]
-		}
-		{
-			id: "5B52E77A798AC118"
-			title: "Self-Aware Toaster"
-			x: 1.757d
-			y: 9.8d
-			description: [
-				"It knows what you did to the Wither. Many, many times."
-				"Made in: Advanced Table (5x5)"
-				"Needs: 6x Advanced Computer, 5x Advanced Monitor, 2x Loot Fabricator, 1x Self Aware Wither Data Model, 1x Self Aware Ender Dragon Data Model, 1x Self Aware Warden Data Model, 1x Simulation Chamber, 1x Self Aware Elder Guardian Data Model, 1x ME Bridge"
-			]
-			rewards: [
-				{
-					id: "5B99390818D784A7"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "059EA25474A10BFD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "2433B4532B0AE4AC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "09F02CC74268D289"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:self_aware_toaster"
-					}
-				}
-			]
-		}
-		{
-			id: "09C5F5D2964B8009"
-			title: "Encyclopedia of Too Much"
-			x: 4.671d
-			y: 9.8d
-			description: [
-				"Every enchantment, at levels nobody asked for."
-				"Made in: Advanced Table (5x5)"
-				"Needs: 8x Echoing Sculkshelf, 5x Soul-Touched Sculkshelf, 4x Ender Book, 4x Enchanted Book (any enchant at level 64+), 3x Shelf of End-Fused Rectification, 1x Library of Alexandria"
-			]
-			rewards: [
-				{
-					id: "2C05A98D7FE6A7C4"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "2F6DB547A3A9BAF3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "656A85AA7AA74AFF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "1D6F998E1FAA5489"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:encyclopedia_of_too_much"
-					}
-				}
-			]
-		}
-		{
 			id: "152D4AFDC92C0087"
 			title: "Overdue Arcane Homework"
-			x: 7.586d
-			y: 9.8d
+			x: 8.8d
+			y: 7.96d
 			description: [
-				"The wixies ate the first draft."
-				"Made in: Enchanting Apparatus, 10,000 source"
-				"Needs: 2x 256k ME Source Storage Cell, 2x Source Gem Block, 1x Archmage Spell Book, 1x Gliding, 1x Undying, 1x Enchanter's Shield, 1x Wilden Tribute"
+				"Ars Nouveau meets AE2: 256k source storage cells, source gem blocks and an Archmage spell book on the Enchanting Apparatus. Press R for the rest. The wixies ate the first draft."
+			]
+			dependencies: [
+				"0C7B55C5B1B6D8B8"
 			]
 			rewards: [
 				{
@@ -829,12 +184,13 @@
 		{
 			id: "1E50B8A045784CCD"
 			title: "Contract Signed in Blood (Yours)"
-			x: 10.5d
-			y: 9.8d
+			x: 8.8d
+			y: 11.92d
 			description: [
-				"The fine print says you owe the altar forever."
-				"Made in: Advanced Table (5x5)"
-				"Needs: 5x Reinforced Rune of Augmented Capacity, 5x Reinforced Acceleration Rune, 4x Ritual Diviner [Dusk], 3x Reinforced Rune of Capacity, 1x Greater Tartaric Gem, 1x Archmage's Blood Orb"
+				"Blood Magic on the Advanced Table (5x5): reinforced runes, ritual diviners, a Greater Tartaric Gem and an Archmage's Blood Orb. Press R for the count. You owe the altar forever."
+			]
+			dependencies: [
+				"152D4AFDC92C0087"
 			]
 			rewards: [
 				{
@@ -873,23 +229,24 @@
 			]
 		}
 		{
-			id: "1B8D5F0E5CB9C17F"
-			title: "Unnecessary Gun Permit"
-			x: 13.414d
-			y: 9.8d
+			id: "68E0B175C2949EC6"
+			title: "Bouquet of Excessive Flower Power"
+			x: 8.2d
+			y: 13.9d
 			description: [
-				"Valid for one (1) minigun and all of your bad decisions."
-				"Made in: Advanced Table (5x5)"
-				"Needs: 6x Ammo Box, 4x Diamond Ammo Storage, 4x Gun Smith Table, 1x MINIGUN (TACZ), 1x M107 (TACZ), 1x HM50B (TACZ), 1x M95 (TACZ), 1x AI_AWP (TACZ), 1x MRAD (TACZ)"
+				"Botania and its add-ons on the Ultimate Table (9x9): gaiasteel, terrasteel and alfsteel, sparks and floating flowers. Press R for the list. About a hundred mana pools of feelings."
+			]
+			dependencies: [
+				"1E50B8A045784CCD"
 			]
 			rewards: [
 				{
-					id: "518DAB745BEFC2C8"
+					id: "7537B1473D2169AA"
 					type: "xp_levels"
 					xp_levels: 25
 				}
 				{
-					id: "7DDA0367D84AC259"
+					id: "11C1AF753A7E566C"
 					type: "item"
 					item: {
 						Count: 1b
@@ -898,7 +255,7 @@
 					count: 3
 				}
 				{
-					id: "3923D3A5C1385FFF"
+					id: "2BC0CB9C020C82FD"
 					type: "item"
 					item: {
 						Count: 1b
@@ -909,11 +266,11 @@
 			]
 			tasks: [
 				{
-					id: "49246BCC0597E913"
+					id: "65A426560D2A5A92"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gun_permit"
+						id: "kubejs:flower_power_bouquet"
 					}
 				}
 			]
@@ -921,12 +278,13 @@
 		{
 			id: "762256446194D570"
 			title: "Seed of Regret"
-			x: 16.329d
-			y: 9.8d
+			x: 3.8d
+			y: 13.9d
 			description: [
-				"Grows nothing. Cost everything."
-				"Made in: Elite Table (7x7)"
-				"Needs: 6x Insanium Gemstone Block, 5x Insanium Ingot Block, 5x Nether Star Crux, 1x Awakened Supremium Watering Can, 1x Awakened Machine Supremium Upgrade, 1x Neutronium Crux"
+				"Mystical Agriculture on the Elite Table (7x7): insanium blocks, cruxes, an awakened watering can and an awakened upgrade. Press R for the count. Grows nothing. Cost everything."
+			]
+			dependencies: [
+				"68E0B175C2949EC6"
 			]
 			rewards: [
 				{
@@ -965,14 +323,350 @@
 			]
 		}
 		{
+			id: "09C5F5D2964B8009"
+			title: "Encyclopedia of Too Much"
+			x: 4.4d
+			y: 11.92d
+			description: [
+				"Apotheosis on the Advanced Table (5x5): sculkshelves, ender books, a Library of Alexandria and books at level 64 or more. Press R for the list. Levels nobody asked for."
+			]
+			dependencies: [
+				"762256446194D570"
+			]
+			rewards: [
+				{
+					id: "2C05A98D7FE6A7C4"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "2F6DB547A3A9BAF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "656A85AA7AA74AFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1D6F998E1FAA5489"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:encyclopedia_of_too_much"
+					}
+				}
+			]
+		}
+		{
+			id: "1C07A5122A828D65"
+			title: "The Everlasting Guilty Pool"
+			x: 4.4d
+			y: 7.96d
+			description: [
+				"Botania's creative mana pool. It never runs dry. Press R on it to see where it is made. Put it next to your spreaders and let the flowers rest."
+			]
+			dependencies: [
+				"09C5F5D2964B8009"
+			]
+			rewards: [
+				{
+					id: "44BAF62F0BB2954E"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "438605455D6640D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6FA279AA029CEA6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "00681BF83C94AEE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:creative_pool"
+					}
+				}
+			]
+		}
+		{
+			id: "3A9CF7F40A762211"
+			title: "Creative Mana Tablet"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"A mana tablet that never empties. Keep it in your bag and every mana tool works without end. Press R on it to see where it is made."
+			]
+			dependencies: [
+				"1C07A5122A828D65"
+			]
+			rewards: [
+				{
+					id: "27337E5B318316F5"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "07EB8CFA1B80466A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "36A52E03932DF3B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "15759609D9634EBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_tablet"
+						tag: {creative:1b}
+					}
+				}
+			]
+		}
+		{
+			id: "30535E07AC088E63"
+			title: "Monument to Dirt"
+			x: 4.4d
+			y: 4.0d
+			description: [
+				"The Ultimate Table (9x9): dirt and cobblestone singularities at the bottom, every magic goal of this page stacked on top. Press R for the shape. Place it in the garden."
+			]
+			dependencies: [
+				"3A9CF7F40A762211"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "25E81C40501F0BF0"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "1363A811BA288F48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7C42C61A33085211"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:kyber_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0B7D89DC00B9DE4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:monument_to_dirt"
+					}
+				}
+			]
+		}
+		{
+			id: "0DB4262FDD42FAAC"
+			title: "Rotten Flesh Singularity"
+			x: 10.4d
+			y: 5.98d
+			description: [
+				"Rotten flesh in the Quantum Compressor. A mob farm from Tau fills it while you sleep. The Trophy wants a whole ring of these."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
+			]
+			dependencies: [
+				"0C7B55C5B1B6D8B8"
+			]
+			rewards: [
+				{
+					id: "13843D4495026C08"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "31598E0904EC3470"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7E25710B9A46FC4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F075E6AFC23D8E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:singularity"
+						tag: {Id:"extendedcrafting:rotten_flesh"}
+					}
+				}
+			]
+		}
+		{
+			id: "14322C2FCA00FA06"
+			title: "The Golden Potato of Mild Inconvenience"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"One million potatoes in Avaritia's Neutronium Compressor. Pipe them in from a farm of Botany Pots, not by hand. Was it worth it?"
+			]
+			dependencies: [
+				"3F93C831421F1F7C"
+			]
+			rewards: [
+				{
+					id: "36447522DDD1EFDA"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "5544A446F94DF8C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "65EC88CD89D6AC25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0F4FDB80085EFDB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:golden_potato"
+					}
+				}
+			]
+		}
+		{
+			id: "1B8D5F0E5CB9C17F"
+			title: "Unnecessary Gun Permit"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"TACZ on the Advanced Table (5x5): a minigun, five sniper rifles, ammo boxes, ammo storage and gun smith tables. Press R for the list. Valid for one (1) minigun."
+			]
+			dependencies: [
+				"1E50B8A045784CCD"
+			]
+			rewards: [
+				{
+					id: "518DAB745BEFC2C8"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "7DDA0367D84AC259"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "3923D3A5C1385FFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "49246BCC0597E913"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gun_permit"
+					}
+				}
+			]
+		}
+		{
 			id: "0AAF482BBA03772A"
 			title: "Bee Union Membership Card"
-			x: 19.243d
-			y: 9.8d
+			x: 1.6d
+			y: 13.9d
 			description: [
-				"Grants the right to negotiate with bees. They still say no."
-				"Made in: Elite Table (7x7)"
-				"Needs: 4x Upgrade: Productivity Omega, 4x Beehive Stacker, 3x Centrifuge Heater, 2x Beehive Overclocker, 1x Modular Centrifuge, 1x Modular Beehive, 1x Beehive Upgrade Rack, 1x Upgrade: Speed II"
+				"Bees on the Elite Table (7x7): productivity upgrades, hive stackers, centrifuge parts and a modular beehive. Press R for the list. You may now talk to bees. They still say no."
+			]
+			dependencies: [
+				"762256446194D570"
 			]
 			rewards: [
 				{
@@ -1013,12 +707,13 @@
 		{
 			id: "178363D840FC6FEB"
 			title: "Licence to Hoard"
-			x: 1.757d
-			y: 12.05d
+			x: 3.8d
+			y: 9.94d
 			description: [
-				"Legally entitles you to keep all of it. Forever."
-				"Made in: Elite Table (7x7)"
-				"Needs: 10x Rainbow Furnace, 9x Supreme Black Hole Unit, 7x Netherite Furnace, 5x Stack Upgrade Omega Tier, 5x Drawer Controller, 2x Rainbow Core, 1x The Final Opinium Core, 1x Stack Upgrade Omega Tier"
+				"Storage on the Elite Table (7x7): Rainbow furnaces, Black Hole Units, Omega stack upgrades, drawer controllers and the Final Opinium Core. Press R for the list. Keep all of it."
+			]
+			dependencies: [
+				"09C5F5D2964B8009"
 			]
 			rewards: [
 				{
@@ -1057,23 +752,24 @@
 			]
 		}
 		{
-			id: "5D6940EC3E09EFC3"
-			title: "Very Powerful Battery (Do Not Lick)"
-			x: 4.671d
-			y: 12.05d
+			id: "5B52E77A798AC118"
+			title: "Self-Aware Toaster"
+			x: 11.0d
+			y: 7.96d
 			description: [
-				"You licked it, did you not."
-				"Made in: Elite Table (7x7)"
-				"Needs: 10x Energy Cell (Nitro), 8x Nitro Capacitor, 4x Gargantuan Flux Storage, 4x Reactor (Nitro), 3x Energizing Rod (Nitro), 2x Ultimate Flux Storage, 2x Solar Panel (Nitro)"
+				"Hostile Neural Networks meets computers on the Advanced Table (5x5): four Self Aware boss models, a Simulation Chamber and an ME Bridge. Press R for the list."
+			]
+			dependencies: [
+				"152D4AFDC92C0087"
 			]
 			rewards: [
 				{
-					id: "3B4C01B4665AF47E"
+					id: "5B99390818D784A7"
 					type: "xp_levels"
 					xp_levels: 25
 				}
 				{
-					id: "0823CD698CB57577"
+					id: "059EA25474A10BFD"
 					type: "item"
 					item: {
 						Count: 1b
@@ -1082,7 +778,7 @@
 					count: 3
 				}
 				{
-					id: "001DE5B49D40430C"
+					id: "2433B4532B0AE4AC"
 					type: "item"
 					item: {
 						Count: 1b
@@ -1093,357 +789,34 @@
 			]
 			tasks: [
 				{
-					id: "6AEB8C5E46EF798F"
+					id: "09F02CC74268D289"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:do_not_lick_battery"
+						id: "kubejs:self_aware_toaster"
 					}
 				}
 			]
 		}
 		{
-			id: "31749A203CF539AD"
-			title: "Chaos Snack"
-			x: 7.586d
-			y: 12.05d
+			id: "5241D6BCF9F052A6"
+			title: "Creative Storage Upgrade"
+			x: 2.2d
+			y: 4.0d
 			description: [
-				"Part of a balanced breakfast of pure entropy."
-				"Made in: Elite Table (7x7)"
-				"Needs: 8x Stable Chaos Holder, 6x Chaotic Core, 6x Chaotic Energy Controller, 4x Unstable Chaos Holder, 4x Chaotic Shield Capacity Module, 4x Chaotic Harness, 1x Chaotic Large Shield Capacity Module"
+				"Put it in a drawer and that drawer never fills. Press R on it to see where it is made. The Trophy wants one, so make two if you want to use it."
+			]
+			dependencies: [
+				"30535E07AC088E63"
 			]
 			rewards: [
 				{
-					id: "773A1A43B65D15E1"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "79596C7BB58D8399"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "178BEA36D4136809"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "55CDDB4A05E83937"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:chaos_snack"
-					}
-				}
-			]
-		}
-		{
-			id: "72C7D8A73B1B615E"
-			title: "GregTech Tax Return (Audited)"
-			x: 10.5d
-			y: 12.05d
-			description: [
-				"Itemized deduction: your sanity."
-				"Made in: Elite Table (7x7)"
-				"Needs: 10x High Performance Computation Array (HPCA), 10x Energy Cluster, 5x Crystal Processor Mainframe, 4x Wetware Processor Mainframe, 3x Research Station, 2x Ultimate Battery, 2x UV Lapotronic Capacitor, 1x Network Switch, 1x Certificate of Not Being a Noob Anymore"
-			]
-			rewards: [
-				{
-					id: "4B77DC20B8862941"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "1196665127A805CE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "729FDF82B4CD33BF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "1DA38C920AC97D78"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gregtech_tax_return"
-					}
-				}
-			]
-		}
-		{
-			id: "50D0F4D0DF3B9F91"
-			title: "Neutron Casserole"
-			x: 13.414d
-			y: 12.05d
-			description: [
-				"Serves one. Weighs as much as a small moon. Place it, then right-click to eat."
-				"Made in: Avaritia Extreme Crafting Table or Ultimate Table (9x9)"
-				"Needs: 10x Cosmic Meatballs, 9x Crystal Matrix Ingot, 9x Neutronium Gear, 8x Ultimate Stew, 7x Neutronium Block, 6x Neutronium Ingot, 2x Endless Cake, 2x Endest Pearl, 1x Densest Neutronium Compressor, 1x Infinity Catalyst, 1x Infinity Ingot"
-			]
-			rewards: [
-				{
-					id: "6D290EEA540B14B7"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "35782C8A803F516C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "791EA04D32C50F2B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0A64145CA109CFC3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:neutron_casserole"
-					}
-				}
-			]
-		}
-		{
-			id: "68E0B175C2949EC6"
-			title: "Bouquet of Excessive Flower Power"
-			x: 16.329d
-			y: 12.05d
-			description: [
-				"Contains roughly a hundred mana pools worth of feelings."
-				"Made in: Ultimate Table (9x9)"
-				"Needs: 8x Gaiasteel Block, 6x Block of Terrasteel, 4x Aureate Spark, 4x Floating Orechid, 4x Floating Shulk Me Not, 3x Livingwood Log, 1x Mazarine Spark, 1x Infinity Mana Catalyst, 1x Floating Loonium, 1x Block of Alfsteel"
-			]
-			rewards: [
-				{
-					id: "7537B1473D2169AA"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "11C1AF753A7E566C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "2BC0CB9C020C82FD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "65A426560D2A5A92"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:flower_power_bouquet"
-					}
-				}
-			]
-		}
-		{
-			id: "5FB21877A337C270"
-			title: "Black Hole in a Jar"
-			x: 19.243d
-			y: 12.05d
-			description: [
-				"Do not open. Do not shake. Do not look."
-				"Made in: Ultimate Table (9x9)"
-				"Needs: 10x SPS Casing, 10x Reactor Glass, 8x Infinite Induction Cell, 5x SPS Port, 5x Fusion Reactor Controller, 1x Black-Hole QIO Drive, 1x Singularity QIO Drive"
-			]
-			rewards: [
-				{
-					id: "26A4C66BCC69DB09"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "5EA7DF630BCB1366"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "18928C85EF5C0016"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "61A822EB0DA81A43"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:black_hole_in_a_jar"
-					}
-				}
-			]
-		}
-		{
-			id: "24DD028AB77B50D3"
-			title: "Quantum Paperweight"
-			x: 4.671d
-			y: 14.3d
-			description: [
-				"Holds down exactly one piece of paper. In every timeline."
-				"Made in: Ultimate Table (9x9)"
-				"Needs: 12x Quantum Data Entangler, 11x Vibrant Quartz Glass, 9x ME Quantum Ring, 5x 256M MEGA Storage Component, 5x 256M Quantum Computer Storage, 4x C-H716 Doll, 4x 256M ME Energy Storage Component, 4x ECO Computation Subsystem High-Energy Network Switch Module, 1x Long Quantum Core, 1x ECO - LE9 Storage Matrix (Quantum Omni)"
-			]
-			rewards: [
-				{
-					id: "75615E1F64AD4DB6"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "5FA9726055ACBED9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "02E79E5B23D900EE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3384B23D1CA9519D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:quantum_paperweight"
-					}
-				}
-			]
-		}
-		{
-			id: "14322C2FCA00FA06"
-			title: "The Golden Potato of Mild Inconvenience"
-			x: 7.586d
-			y: 14.3d
-			description: [
-				"1,000,000 potatoes went into this. Was it worth it?"
-				"Made in: Avaritia Neutron Compressor"
-				"Needs: 1,000,000x Potato"
-			]
-			rewards: [
-				{
-					id: "36447522DDD1EFDA"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "5544A446F94DF8C6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "65EC88CD89D6AC25"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0F4FDB80085EFDB9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:golden_potato"
-					}
-				}
-			]
-		}
-		{
-			id: "3220B7273CF721B9"
-			title: "Certified Bucket of Nothing"
-			x: 10.5d
-			y: 14.3d
-			description: [
-				"Contains 0 mB of absolutely nothing. The empty slots are the point."
-				"Made in: Ultimate Table (9x9)"
-				"Needs: 10x ME Infinity Cell, 9x 12800b3 Spatial Storage Cell, 7x Singularity, 4x Quantum Paperweight, 3x Spatial Anchor, 1x Creative Fluid Tank, 1x Creative Chemical Tank, 1x Void Singularity, 1x Creative Bin"
-			]
-			shape: "hexagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "2A663A550C9EA299"
+					id: "0288907B89EBDFAD"
 					type: "xp_levels"
 					xp_levels: 50
 				}
 				{
-					id: "7ECA1B185A18ED2F"
+					id: "39D4F515BC552E3F"
 					type: "item"
 					item: {
 						Count: 1b
@@ -1452,7 +825,7 @@
 					count: 3
 				}
 				{
-					id: "2BE5DD07CAD8E112"
+					id: "700BB09186AFC68F"
 					type: "item"
 					item: {
 						Count: 1b
@@ -1463,107 +836,474 @@
 			]
 			tasks: [
 				{
-					id: "0E72B201B40E1382"
+					id: "3026D71B9944B436"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:bucket_of_nothing"
+						id: "storagedrawers:creative_storage_upgrade"
 					}
 				}
 			]
 		}
 		{
-			id: "30535E07AC088E63"
-			title: "Monument to Dirt"
-			x: 13.414d
-			y: 14.3d
+			id: "20D4E8257A2E1F37"
+			title: "Endless Source"
+			x: 6.6d
+			y: 7.96d
 			description: [
-				"Every magic mod, stacked on a mountain of dirt. Truly a work of art."
-				"Made in: Ultimate Table (9x9)"
-				"Needs: 11x Dirt Singularity, 10x Cobblestone Singularity, 4x Block of Terrasteel, 1x Arcane Homework, 1x Blood Contract, 1x Flower Power Bouquet, 1x Seed Of Regret, 1x Encyclopedia Of Too Much, 1x The Everlasting Guilty Pool, 1x Gaia Spirit Ingot, 1x Creative Mana Tablet, 1x Alfsteel Ingot"
+				"Ars Nouveau meets Botania: a Source Jar, the Holocron, a creative mana pool, alfsteel and Marks of Mastery on the Enchanting Apparatus. Each creative item eats a Holocron."
 			]
-			shape: "hexagon"
-			size: 1.35d
+			dependencies: [
+				"152D4AFDC92C0087"
+			]
 			rewards: [
 				{
-					id: "25E81C40501F0BF0"
+					id: "57196D9E6CC2CB3D"
 					type: "xp_levels"
-					xp_levels: 50
+					xp_levels: 40
 				}
 				{
-					id: "1363A811BA288F48"
+					id: "281691EE1B773837"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:platinum_coin"
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "41D895625FADD774"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
 					}
 					count: 3
 				}
 				{
-					id: "7C42C61A33085211"
+					id: "53251866AA16E751"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:kyber_coin"
+						id: "kubejs:platinum_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "0B7D89DC00B9DE4A"
+					id: "39F4A6E004596B28"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:monument_to_dirt"
+						id: "ars_nouveau:creative_source_jar"
 					}
 				}
 			]
 		}
 		{
-			id: "1BE8FE173F205939"
-			title: "Ingot of Pure Overkill"
-			x: 16.329d
-			y: 14.3d
+			id: "5ED3B2591540B0AF"
+			title: "No Mana Needed"
+			x: 6.6d
+			y: 4.0d
 			description: [
-				"There was no reason to make this."
-				"Made in: Avaritia Extreme Crafting Table or Ultimate Table (9x9)"
-				"Needs: 12x Infinity Ingot, 11x Neutronium Ingot, 5x Neutronium Gear, 4x Infinity Block, 2x Ultimate Singularity, 1x Black Hole In A Jar, 1x Gregtech Tax Return, 1x Chaos Snack, 1x Infinity Singularity, 1x Do Not Lick Battery, 1x Bucket Of Nothing, 1x Neutron Casserole, 1x Creative Power Source"
+				"The same Apparatus, with an Archmage Spell Book and an Infinity Ingot in place of the jar and pool, gives the Creative Spell Book. Press R for the rest."
 			]
-			shape: "hexagon"
-			size: 1.35d
+			dependencies: [
+				"20D4E8257A2E1F37"
+			]
+			shape: "diamond"
+			size: 1.1d
 			rewards: [
 				{
-					id: "08DA5613AEAB8343"
+					id: "105BE756D834514B"
 					type: "xp_levels"
-					xp_levels: 50
+					xp_levels: 40
 				}
 				{
-					id: "0F7D7E571C571A09"
+					id: "6EFD3470E11E5034"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:platinum_coin"
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "71E9D016ED8C80CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
 					}
 					count: 3
 				}
 				{
-					id: "699609BF06F46AC4"
+					id: "4633C7DEF7DE24B2"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:kyber_coin"
+						id: "kubejs:platinum_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "6C0C0BA921AB8E40"
+					id: "3290D64853E9F94B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:overkill_ingot"
+						id: "ars_nouveau:creative_spell_book"
+					}
+				}
+			]
+		}
+		{
+			id: "3264D867BB3D206A"
+			title: "A Lot of Blood"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"Blood Magic meets EvilCraft: a Dark Power Gem block on a tier 6 Blood Altar, with 400,000 blood, becomes the Creative Blood Drop."
+			]
+			dependencies: [
+				"20D4E8257A2E1F37"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7F0007692F9CF12C"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "62E396F6B11CB8F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "042F8B636E8B09CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "61A946C27296F605"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6D7A88889090E9C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:creative_blood_drop"
+					}
+				}
+			]
+		}
+		{
+			id: "6AF6F0D030F5CFD7"
+			title: "Creative Crystal"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"The same altar turns an Awakened Activation Crystal into a Creative one. Press U on it to read what rituals think of it."
+			]
+			dependencies: [
+				"20D4E8257A2E1F37"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "50EB91C883A446AF"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "5DAA90A0515AB776"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3F7E351C8E284F89"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "13DA16C574BA1650"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "25C9E128988CB53F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:activationcrystalcreative"
+					}
+				}
+			]
+		}
+		{
+			id: "2E3232C9479D8440"
+			title: "Creative Spark"
+			x: 2.2d
+			y: 7.96d
+			description: [
+				"Botania meets AE2: a Corporea Spark Master, the Holocron, an AE2 Creative Energy Cell and gaiasteel on the Runic Altar."
+			]
+			dependencies: [
+				"20D4E8257A2E1F37"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "0ED2D37247156EEF"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "15E8C9E135D0B3CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2B4B328D1CFD1302"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0ED3877E3019CE4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "533402C94EE496B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:corporea_spark_creative"
+					}
+				}
+			]
+		}
+		{
+			id: "2148589DDA9944F8"
+			title: "Mana Battery"
+			x: 6.0d
+			y: 5.98d
+			description: [
+				"Botanical Machinery's Mana Battery, the Holocron, a creative mana pool and gaiasteel on the Runic Altar. Your mana machines never run dry."
+			]
+			dependencies: [
+				"20D4E8257A2E1F37"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "29939E8329233F86"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "0DC2D20893C27845"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "17B87F03228BBB90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "71E32B273F5762C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1F72353266655B2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicalmachinery:mana_battery_creative"
+					}
+				}
+			]
+		}
+		{
+			id: "0CAA460560981E28"
+			title: "Creative Essence"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"Mystical Agradditions meets Avaritia: insanium essence, the Holocron, a Neutronium crux and an Infinity Catalyst in Draconic fusion."
+			]
+			dependencies: [
+				"20D4E8257A2E1F37"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "4C33368B2CF658D0"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "1AAEEDB0FF39E9CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "307CD7ADAE03871D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6BF7452898439D65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "30E2200FEBA498B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:creative_essence"
+					}
+				}
+			]
+		}
+		{
+			id: "11E9F6B071F32010"
+			title: "Endless Ammunition"
+			x: 10.4d
+			y: 9.94d
+			description: [
+				"Applied Ammo Box meets AE2: an ammo box, the Holocron, a diamond ammo storage and an AE2 Creative Item Cell in Draconic fusion. Ammo that never runs out."
+			]
+			dependencies: [
+				"20D4E8257A2E1F37"
+			]
+			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3F382004E40B9867"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "7B3E5A720F7E418F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3C8AF7E845BA0AC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "61170A01EB1E82D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "44D7C9AA769C22E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "applied_ammo_box:creative_ammo_box"
 					}
 				}
 			]

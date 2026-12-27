@@ -10,25 +10,162 @@
 	id: "107FB24FBEFBCEB6"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/sigma_4.png"
 			order: -1
 		}
 	]
 	order_index: 3
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "2309D89A4BB065F7"
+			linked_quest: "76D493C88ED33912"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "646510EC20A922D5"
+			linked_quest: "16AFBB59CD57E992"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
+		{
+			id: "651EE0B666DD2BD7"
+			title: "Size Matters"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"Each bigger component takes three of the one below. Make a 64k cell, and a spare 64k component for the Condenser."
+				""
+				"{\"text\": \"Helper page: Your First Network\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper ae2/first-network.md\"}}"
+			]
+			rewards: [
+				{
+					id: "51BDA8ACA8C6DF59"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6365875E42232926"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:condenser"
+					}
+				}
+				{
+					id: "08F740D5171E5C8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5E4B07C24E53C663"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:item_storage_cell_64k"
+					}
+				}
+				{
+					id: "3440A48C379DB0FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:cell_component_64k"
+					}
+				}
+			]
+		}
+		{
+			id: "5119D40D7DC55A5C"
+			title: "Matter Muncher"
+			x: 4.578d
+			y: 11.3d
+			description: [
+				"Set the Matter Condenser to singularity mode and put a 64k component in it. Then feed it junk, a lot of it. Cobblestone works."
+			]
+			dependencies: [
+				"651EE0B666DD2BD7"
+			]
+			rewards: [
+				{
+					id: "25BC8B70319D4138"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6811A9B371A37E34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+					count: 4
+				}
+				{
+					id: "4760FC4DD66B5564"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6B30CDC9B37C2639"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47BEB2EC391FC1FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:condenser"
+					}
+				}
+				{
+					id: "4C057037D3B4B581"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+				}
+			]
+		}
 		{
 			id: "274C550F37789E2F"
 			title: "Lava Forging"
-			x: 1.575d
-			y: 4.3d
+			x: 6.556d
+			y: 9.15d
 			description: [
-				"Throw charged certus, an iron ingot and a sky stone block into lava. MEGA cell housings need the Sky Steel, and yes, lava really is the recipe."
+				"Throw charged certus, an iron ingot and a sky stone block into lava. Out comes Sky Steel for MEGA housings. Yes, lava is the recipe."
+				""
+				"{\"text\": \"Helper page: AE2: bigger and bigger cells\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-bigger-cells.md\"}}"
+			]
+			dependencies: [
+				"5119D40D7DC55A5C"
 			]
 			rewards: [
 				{
@@ -79,10 +216,12 @@
 		{
 			id: "1F6DF2C9E553E115"
 			title: "Mega Press"
-			x: 4.125d
-			y: 4.3d
+			x: 8.533d
+			y: 11.3d
 			description: [
-				"Press a singularity between the calculation and engineering presses to get the MEGA press."
+				"Press a singularity in the Inscriber to get the MEGA press, then make Accumulation Processors with it. Press R on the press to see the slots."
+				""
+				"{\"text\": \"Helper page: AE2: bigger and bigger cells\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-bigger-cells.md\"}}"
 			]
 			dependencies: [
 				"274C550F37789E2F"
@@ -144,16 +283,18 @@
 		{
 			id: "2AC35AAA190A49FD"
 			title: "Go MEGA"
-			x: 6.675d
-			y: 4.3d
+			x: 10.511d
+			y: 9.15d
 			description: [
-				"The 1M cell holds about a thousand times what a 1k cell does. You will fill it anyway."
+				"The MEGA 1M cell holds about a thousand times a 1k cell. It goes in the same drive. You will fill it anyway."
+				""
+				"{\"text\": \"Helper page: AE2: bigger and bigger cells\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-bigger-cells.md\"}}"
 			]
 			dependencies: [
 				"1F6DF2C9E553E115"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "06F1572CDC135F9C"
@@ -204,331 +345,18 @@
 			]
 		}
 		{
-			id: "0F6C5627A7FD104E"
-			title: "Mega Brain"
-			x: 9.225d
-			y: 4.3d
+			id: "546165D5EBA2DB0E"
+			title: "Reaction Chamber"
+			x: 12.489d
+			y: 11.3d
 			description: [
-				"MEGA crafting storage holds jobs of millions of items. Build it as its own CPU box."
+				"The Reaction Chamber takes items, a fluid and a lot of power. Give the network a Dense Energy Cell, or it blinks off."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
 			]
 			dependencies: [
 				"2AC35AAA190A49FD"
 			]
-			rewards: [
-				{
-					id: "5E32CDCFAFF58D50"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "0C744DA0AEEABC70"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "megacells:mega_crafting_unit"
-					}
-				}
-				{
-					id: "318A2209BD65E05E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "0AEF49A0738436C1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "76B0F44931278211"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "megacells:1m_crafting_storage"
-					}
-				}
-				{
-					id: "3D32D6EE2BF8543D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "megacells:mega_crafting_accelerator"
-					}
-				}
-			]
-		}
-		{
-			id: "617E2BA8AA52636A"
-			title: "Heavy Duty"
-			x: 11.775d
-			y: 4.3d
-			description: [
-				"The MEGA Pattern Provider takes processing patterns only. The Superdense Energy Cell keeps big setups fed."
-			]
-			dependencies: [
-				"0F6C5627A7FD104E"
-			]
-			rewards: [
-				{
-					id: "62C2C5FB12F02D00"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "746C706532F47A0D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "megacells:greater_energy_card"
-					}
-				}
-				{
-					id: "1D3966C13A11575E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "55F68E1B89188281"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0182DDE4B221FFB4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "megacells:mega_pattern_provider"
-					}
-				}
-				{
-					id: "7C426618AECCA9F9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "megacells:mega_energy_cell"
-					}
-				}
-			]
-		}
-		{
-			id: "1D79D2854E1E7251"
-			title: "Bulk Buying"
-			x: 14.325d
-			y: 4.3d
-			description: [
-				"The Bulk Cell stores a huge amount of one item. The Compression Card also shows its ingots and blocks."
-			]
-			dependencies: [
-				"617E2BA8AA52636A"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "2896AADD6B30426C"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "0CFA2996A6272985"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:netherite_scrap"
-					}
-					count: 4
-				}
-				{
-					id: "58B3206B2E05B2C9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "6A8C1DC6F7B509AD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "62A864264A633D26"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "megacells:bulk_item_cell"
-					}
-				}
-				{
-					id: "7D29AD710B863008"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "megacells:compression_card"
-					}
-				}
-			]
-		}
-		{
-			id: "5E909518BABB5DBB"
-			title: "Omni-vore"
-			x: 16.875d
-			y: 4.3d
-			description: [
-				"Inscribe certus dust, iron and ender pearl dust into Ender Ingots. Omni cells mix items, fluids and more, up to 63 types."
-			]
-			rewards: [
-				{
-					id: "2F88DA2BE377262E"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "1D2A255AD7612E30"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2omnicells:omni_cell_housing"
-					}
-				}
-				{
-					id: "4F168ED26980CA34"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "54A877229A8C52D4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "6FB67B6052A4D97F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2omnicells:ender_ingot"
-					}
-					count: 8L
-				}
-				{
-					id: "6E57529AF04A6BD0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2omnicells:omni_cell_64k"
-					}
-				}
-			]
-		}
-		{
-			id: "7057BDDC7135DCE7"
-			title: "Type Casting"
-			x: 19.425d
-			y: 4.3d
-			description: [
-				"Complex Omni cells hold more types as they grow. Quantum Omni cells have no type limit at all."
-			]
-			dependencies: [
-				"5E909518BABB5DBB"
-			]
-			rewards: [
-				{
-					id: "13836C4CC29133FF"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "76603C38E365DAE9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2omnicells:charged_ender_ingot"
-					}
-					count: 4
-				}
-				{
-					id: "3080400511E55EA5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "097B4E95B99E5444"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "5BD38FF4A6B59FB5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2omnicells:complex_omni_cell_64k"
-					}
-				}
-				{
-					id: "143F4B468A631789"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2omnicells:quantum_omni_cell_64k"
-					}
-				}
-			]
-		}
-		{
-			id: "546165D5EBA2DB0E"
-			title: "Chain Reaction"
-			x: 1.575d
-			y: 7.55d
-			description: [
-				"The Reaction Chamber takes items plus a fluid and a lot of power. Give the network a Dense Energy Cell or it flickers like a haunted house."
-			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
 					id: "1FD975E966D2F471"
@@ -585,10 +413,12 @@
 		{
 			id: "05742B7A594DD702"
 			title: "Shatter Matter"
-			x: 4.125d
-			y: 7.55d
+			x: 14.467d
+			y: 9.15d
 			description: [
-				"Make Shattered Singularities in the chamber, press them into Quantum Infused Dust, and react that with water. Alloy forms in that fluid."
+				"Make Shattered Singularities in the chamber, turn them into Quantum Infused Dust, and react that with water. Quantum Alloy comes out of that fluid."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
 			]
 			dependencies: [
 				"546165D5EBA2DB0E"
@@ -650,10 +480,10 @@
 		{
 			id: "1A1294EC6D4F511D"
 			title: "Quantum Press"
-			x: 6.675d
-			y: 7.55d
+			x: 16.444d
+			y: 11.3d
 			description: [
-				"Press a shattered singularity between the logic and engineering presses for the Quantum press."
+				"Press a shattered singularity in the Inscriber to get the Quantum press. Then make Quantum Processors. Press R on the press to see the slots."
 			]
 			dependencies: [
 				"05742B7A594DD702"
@@ -714,17 +544,19 @@
 		}
 		{
 			id: "724EACE8AEB158C4"
-			title: "Quantum Leap"
-			x: 9.225d
-			y: 7.55d
+			title: "Quantum Core"
+			x: 18.422d
+			y: 9.15d
 			description: [
-				"The Quantum Core is a whole CPU in one block: power it from top or bottom. It runs any number of jobs while its storage lasts."
+				"The Quantum Core is the heart of the Quantum Computer, a very big crafting CPU. Make one; next you build the box around it."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
 			]
 			dependencies: [
 				"1A1294EC6D4F511D"
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "63819DE36E7AA489"
@@ -776,15 +608,19 @@
 		}
 		{
 			id: "70BF1DBDD2AC0E7C"
-			title: "Quantum Sprawl"
-			x: 11.775d
-			y: 7.55d
+			title: "Quantum Computer"
+			x: 20.4d
+			y: 11.3d
 			description: [
-				"Build a Quantum Structure shell with one core and no holes, up to 7x7x7; 5x3x3 holds the core, an accelerator and a storage. One Data Entangler and one Multi-Threader each multiply by 4."
+				"Build a box 5 long, 3 wide, 3 high: 42 Structural Glass outside. The 3 blocks inside, in a row: the core, one accelerator, one storage. No holes. Touch it with a cable."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
 			]
 			dependencies: [
 				"724EACE8AEB158C4"
 			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "108861BDCDB6A9B3"
@@ -847,73 +683,766 @@
 			]
 		}
 		{
-			id: "121B1419F8D934DF"
-			title: "Autopilot"
-			x: 14.325d
-			y: 7.55d
+			id: "3F2421ABBC7329F8"
+			title: "Endless Water"
+			x: 2.4d
+			y: 6.0d
 			description: [
-				"The Quantum Crafter runs chosen crafting patterns for as long as the ingredients and your stock limits allow."
+				"ExtendedAE Infinity Cells give water or cobblestone without end. Great for autocrafting."
 			]
 			dependencies: [
-				"70BF1DBDD2AC0E7C"
+				"651EE0B666DD2BD7"
 			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
-					id: "050130DA17F7CBFE"
+					id: "3CBD3A5AEBA90972"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 4
 				}
 				{
-					id: "19F3370FDB5C56AD"
+					id: "3C4A669531DE0A8A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ae2:blank_pattern"
+						id: "ae2:cell_component_16k"
 					}
-					count: 16
 				}
 				{
-					id: "36FCAB3BAC5AC6EC"
+					id: "1AE0A50AEDAD0E2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6F93F7260D1E4CD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "expatternprovider:infinity_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "0F6C5627A7FD104E"
+			title: "Mega Brain"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"MEGA crafting storage holds jobs of millions of items. Build it as its own CPU box."
+			]
+			dependencies: [
+				"2AC35AAA190A49FD"
+			]
+			rewards: [
+				{
+					id: "5E32CDCFAFF58D50"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0C744DA0AEEABC70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:mega_crafting_unit"
+					}
+				}
+				{
+					id: "318A2209BD65E05E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "0AEF49A0738436C1"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "4B0087F85C6F13BF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "4053FF881C6A97E9"
+					id: "76B0F44931278211"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "advanced_ae:quantum_crafter"
+						id: "megacells:1m_crafting_storage"
 					}
+				}
+				{
+					id: "3D32D6EE2BF8543D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:mega_crafting_accelerator"
+					}
+				}
+			]
+		}
+		{
+			id: "617E2BA8AA52636A"
+			title: "Heavy Duty"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"The MEGA Pattern Provider takes processing patterns only. The Superdense Energy Cell keeps big setups fed."
+			]
+			dependencies: [
+				"2AC35AAA190A49FD"
+			]
+			rewards: [
+				{
+					id: "62C2C5FB12F02D00"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "746C706532F47A0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:greater_energy_card"
+					}
+				}
+				{
+					id: "1D3966C13A11575E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "55F68E1B89188281"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0182DDE4B221FFB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:mega_pattern_provider"
+					}
+				}
+				{
+					id: "7C426618AECCA9F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:mega_energy_cell"
+					}
+				}
+			]
+		}
+		{
+			id: "1D79D2854E1E7251"
+			title: "Bulk Buying"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"The Bulk Cell stores a huge amount of one single item. A Compression Card also shows its nuggets and blocks."
+				""
+				"{\"text\": \"Helper page: AE2: bigger and bigger cells\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-bigger-cells.md\"}}"
+			]
+			dependencies: [
+				"2AC35AAA190A49FD"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2896AADD6B30426C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0CFA2996A6272985"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 4
+				}
+				{
+					id: "58B3206B2E05B2C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6A8C1DC6F7B509AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62A864264A633D26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:bulk_item_cell"
+					}
+				}
+				{
+					id: "7D29AD710B863008"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:compression_card"
+					}
+				}
+			]
+		}
+		{
+			id: "21D5FB4BC4B8685B"
+			title: "Singularity by TNT"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"The cheap way: set the Condenser to matter balls, which needs far fewer items. Drop a matter ball and a Fluix block on the ground and set off TNT next to them. A singularity comes out."
+			]
+			dependencies: [
+				"5119D40D7DC55A5C"
+			]
+			rewards: [
+				{
+					id: "0915D25E1D93AEC9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "26B4EF82C9044588"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 4
+				}
+				{
+					id: "0673533EEC87B699"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "099E2D3476875974"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3BA7056555FCD3AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "73374133AE361AFA"
+			title: "Assembler Shortcuts"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"GregTech meets MEGA: the assembler makes more Sky Steel from steel, sky stone and charged certus. No lava needed."
+			]
+			dependencies: [
+				"274C550F37789E2F"
+			]
+			rewards: [
+				{
+					id: "374259FDFF4B082B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "091956602EFCDE5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "2A809D7CB5528253"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "177AD41747431874"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_assembler"
+					}
+				}
+			]
+		}
+		{
+			id: "204C493D39959794"
+			title: "Two, Not Three"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"In a GregTech assembler, two components, Accumulation Processors and an Adept Circuit make the next MEGA component. One less than the crafting table."
+			]
+			dependencies: [
+				"73374133AE361AFA"
+			]
+			rewards: [
+				{
+					id: "041670DF1691C66C"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4311F619AD6C15A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:accumulation_processor"
+					}
+					count: 2
+				}
+				{
+					id: "2496E5F76A1DD22B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "6C3A0A5324BF4E43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4C1475FF90927E84"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:cell_component_4m"
+					}
+				}
+			]
+		}
+		{
+			id: "5E909518BABB5DBB"
+			title: "Omni-vore"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Press certus dust, iron and ender dust into Ender Steel. Omni cells mix items, fluids and more, up to 63 kinds."
+			]
+			dependencies: [
+				"651EE0B666DD2BD7"
+			]
+			rewards: [
+				{
+					id: "2F88DA2BE377262E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1D2A255AD7612E30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:omni_cell_housing"
+					}
+				}
+				{
+					id: "4F168ED26980CA34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "54A877229A8C52D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6FB67B6052A4D97F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:ender_ingot"
+					}
+					count: 8L
+				}
+				{
+					id: "6E57529AF04A6BD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:omni_cell_64k"
+					}
+				}
+			]
+		}
+		{
+			id: "7057BDDC7135DCE7"
+			title: "Type Casting"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"Complex Omni cells hold more kinds as they grow. Quantum Omni cells have no limit on kinds at all."
+				""
+				"{\"text\": \"Helper page: AE2: bigger and bigger cells\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-bigger-cells.md\"}}"
+			]
+			dependencies: [
+				"5E909518BABB5DBB"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "13836C4CC29133FF"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "76603C38E365DAE9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:charged_ender_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "3080400511E55EA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "097B4E95B99E5444"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5BD38FF4A6B59FB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:complex_omni_cell_64k"
+					}
+				}
+				{
+					id: "143F4B468A631789"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:quantum_omni_cell_64k"
+					}
+				}
+			]
+		}
+		{
+			id: "34F4966B99320C07"
+			title: "Snowball Power"
+			x: 3.3d
+			y: 15.8d
+			description: [
+				"Powah meets Omni Cells: an Ender Steel ingot and a Powah charged snowball give two charged ingots. Press R on the charged ingot to see where."
+			]
+			dependencies: [
+				"5E909518BABB5DBB"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "1CCF634754A44100"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "521E198D36188B5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:ender_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "580B885F1786388D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2FA3E9B410FFD4B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:charged_ender_ingot"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "48DCC2770868B376"
+			title: "Make It Omni"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"A GregTech assembler turns any normal storage component into an Omni one, with one Omni Link Processor. Keep the old components."
+			]
+			dependencies: [
+				"5E909518BABB5DBB"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "08C9112A19E6AC99"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "72838F3785FD48D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:omni_link_processor"
+					}
+					count: 2
+				}
+				{
+					id: "6860D500855CC44D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "52F29197C8C4FBDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2omnicells:omni_cell_component_16k"
+					}
+				}
+			]
+		}
+		{
+			id: "0F8327F7EDBA7AC0"
+			title: "Quantum Plates"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"GregTech and Mekanism meet Advanced AE: titanium and atomic alloy stretch quantum alloy into plates, in an EV assembler."
+			]
+			dependencies: [
+				"546165D5EBA2DB0E"
+			]
+			rewards: [
+				{
+					id: "65294859292FDADA"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "70C085AD4DEE84EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:titanium_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "1F82FA0892D7E25F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "53A841148B67BB6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1AD06542B4F71F58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advanced_ae:quantum_alloy_plate"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "527CF8E3A1559303"
+			title: "Orb Dust"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"Powah meets Advanced AE: the Energizing Orb makes Quantum Infused Dust from Fluix dust, a niotic crystal and a singularity."
+			]
+			dependencies: [
+				"05742B7A594DD702"
+			]
+			rewards: [
+				{
+					id: "1066821E4B607841"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "36567BFC47DB6430"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_dust"
+					}
+					count: 8
+				}
+				{
+					id: "382EAA8A0A5640C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "23A31FEFA1DFD201"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1AF81B8506CF44D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advanced_ae:quantum_infused_dust"
+					}
+					count: 8L
 				}
 			]
 		}
 		{
 			id: "0C569867C8AE0C51"
 			title: "Wear Your Network"
-			x: 16.875d
-			y: 7.55d
+			x: 16.05d
+			y: 13.45d
 			description: [
-				"Quantum armor is a powered suit that takes upgrade cards, such as flight. Link each piece in a Wireless Access Point."
+				"Quantum armor is a powered suit that takes cards, like flight. Link each piece in a Wireless Access Point, like a terminal."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
 			]
 			dependencies: [
-				"121B1419F8D934DF"
+				"1A1294EC6D4F511D"
 			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -968,16 +1497,132 @@
 			]
 		}
 		{
-			id: "20893C01510E278B"
-			title: "Beyond Quantum"
-			x: 19.425d
-			y: 7.55d
+			id: "121B1419F8D934DF"
+			title: "Autopilot"
+			x: 20.6d
+			y: 6.0d
 			description: [
-				"Advanced Quantum Engineering cores replace the Quantum Core with a far stronger one. Only one core per computer."
+				"The Quantum Crafter runs chosen crafting patterns by itself, as long as there are ingredients and your stock limits allow."
 			]
 			dependencies: [
-				"0C569867C8AE0C51"
+				"724EACE8AEB158C4"
 			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "050130DA17F7CBFE"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "19F3370FDB5C56AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 16
+				}
+				{
+					id: "36FCAB3BAC5AC6EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4B0087F85C6F13BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4053FF881C6A97E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advanced_ae:quantum_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "04E848946AB0A344"
+			title: "More Threads"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"Make the box one block longer and put a Multi-Threader in the new inside spot. It lets the computer run more jobs at once. Only one per computer counts."
+			]
+			dependencies: [
+				"70BF1DBDD2AC0E7C"
+			]
+			rewards: [
+				{
+					id: "75C0D2EB743DC22C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "3303B5B2EBBEE3CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advanced_ae:quantum_storage_128"
+					}
+				}
+				{
+					id: "07CA457D5D5D4085"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "291E40CEBBE27E31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1CFA7EB6B881B0F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "advanced_ae:quantum_multi_threader"
+					}
+				}
+			]
+		}
+		{
+			id: "20893C01510E278B"
+			title: "Beyond Quantum"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Advanced Quantum Engineering parts replace the quantum ones with stronger ones. An assembler makes them from Advanced AE parts and ECO and MEGA processors."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
+			]
+			dependencies: [
+				"70BF1DBDD2AC0E7C"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{

@@ -1,0 +1,1360 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "phi_4"
+	group: "03A93FF69178A378"
+	icon: {
+		Count: 1b
+		id: "minecraft:echo_shard"
+	}
+	id: "3A44868E29703F4F"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/phi_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "4A8604C3F58FABC9"
+			linked_quest: "4C3473B4215E4642"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "3C60E583D571F527"
+			linked_quest: "6258E51AEB0BED3F"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "164BABDC60C8DFD4"
+			linked_quest: "377DA071B189444F"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "0B0C545496FC15B6"
+			title: "The Deep Dark"
+			x: 14.2d
+			y: 4.0d
+			description: [
+				"Deep under tall mountains the stone turns black, and blue sculk grows on it. That is the Deep Dark. Your view goes dark now and then; that is normal there."
+			]
+			rewards: [
+				{
+					id: "79FBEA1629B36FEB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "727424BBA51A7E10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 16
+				}
+				{
+					id: "278BF3668AA612C3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "49D95C4005E58BB5"
+					type: "biome"
+					biome: "minecraft:deep_dark"
+				}
+			]
+		}
+		{
+			id: "290C8767906C6517"
+			title: "Hush Now"
+			x: 14.8d
+			y: 5.98d
+			description: [
+				"[\"\", \"In the Deep Dark lie Ancient Cities: grey ruins full of chests. Sneak all the time (hold \", {\"keybind\": \"key.sneak\", \"color\": \"yellow\"}, \"). Walking on wool makes no sound. Loot quietly, like in a library, but deadlier.\"]"
+			]
+			dependencies: [
+				"0B0C545496FC15B6"
+			]
+			rewards: [
+				{
+					id: "0BEAEF3FEACDBE5A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "2D1D03B535D5E254"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 64
+				}
+				{
+					id: "4FD6AC9DA23405FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4A4BE553DCD4F0F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "35426EA58DAD2E60"
+					type: "structure"
+					structure: "minecraft:ancient_city"
+				}
+			]
+		}
+		{
+			id: "2265CE63732D021A"
+			title: "Sensors and Shriekers"
+			x: 14.2d
+			y: 7.96d
+			description: [
+				"Sculk sensors hear your steps. Shriekers scream when a sensor nearby hears you, and after a few screams the Warden digs out of the ground. Break shriekers from far, or step around them."
+			]
+			dependencies: [
+				"290C8767906C6517"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:sculk_shrieker"
+			}
+			rewards: [
+				{
+					id: "374CF472809DA453"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0F0EC802E97F0232"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 16
+				}
+				{
+					id: "7F16DEC34C8EB16A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "317CD7EB333115D5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "706FD312DAE9855F"
+			title: "Do Not Disturb"
+			x: 14.2d
+			y: 11.92d
+			description: [
+				"The Warden is blind and follows sound. Its sonic boom goes through armor and shields. Fight from far and high up, with a bow. Leaving is always allowed; coming back for it later is too."
+			]
+			dependencies: [
+				"2265CE63732D021A"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "2809EF26C77B9C93"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "16054B13723706A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:echo_shard"
+					}
+					count: 8
+				}
+				{
+					id: "5C544C3446F306BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:warden_tendril"
+					}
+					count: 2
+				}
+				{
+					id: "27994D02A1F5D5D5"
+					type: "choice"
+					table_id: 3196203910695641919L
+				}
+				{
+					id: "46BBA8811F66A780"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "2359C3137F6D5C53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0D15A8F8CB8FC55F"
+					type: "kill"
+					entity: "minecraft:warden"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:warden"}
+					}
+				}
+			]
+		}
+		{
+			id: "38F9AC3A5A3E4229"
+			title: "The Dragon, Again"
+			x: 14.8d
+			y: 13.9d
+			description: [
+				"Place four End Crystals on the exit portal, one on each side, and the dragon comes back. Fight it again: destroy the crystals on the pillars first. A second dragon lays no egg."
+			]
+			dependencies: [
+				"706FD312DAE9855F"
+				"4C3473B4215E4642"
+			]
+			hide_dependency_lines: true
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "7B01E295F6FD4363"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "746BB5D46085920F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "7184D31821C2CC98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "4BECA7186F4AF5C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7FADDDEABB62E462"
+					type: "kill"
+					entity: "minecraft:ender_dragon"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:ender_dragon"}
+					}
+				}
+			]
+		}
+		{
+			id: "6C8E4AAE17AB9FA5"
+			title: "The End Ship"
+			x: 19.2d
+			y: 13.9d
+			description: [
+				"Fly out to the islands and find an End City. Some have a ship next to them, with an elytra inside and a dragon head on its front. Shulkers guard it: their bullets make you float."
+			]
+			dependencies: [
+				"38F9AC3A5A3E4229"
+			]
+			rewards: [
+				{
+					id: "035BA53FC41C075F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "366606350A645BAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "47C2BDB7881C69D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "321CC5297BD91AA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "496D6CBCA830435C"
+					type: "structure"
+					structure: "minecraft:end_city"
+				}
+			]
+		}
+		{
+			id: "350D453B65310E50"
+			title: "Gaia, the Hard Way"
+			x: 19.2d
+			y: 9.94d
+			description: [
+				"Sneak and click the Gaia beacon with a Gaia Spirit Ingot instead of terrasteel. The second Gaia is faster and meaner, and its loot is better. Bring the best gear you have."
+			]
+			dependencies: [
+				"6C8E4AAE17AB9FA5"
+				"6258E51AEB0BED3F"
+			]
+			hide_dependency_lines: true
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "5ECC0240BFDF2A12"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "7EF73D349B5F7AC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 4
+				}
+				{
+					id: "345F776C62395A34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "389B2F77C8271A4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "119C48447689CDAE"
+					type: "kill"
+					entity: "botania:doppleganger"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"botania:doppleganger"}
+					}
+				}
+			]
+		}
+		{
+			id: "6F7E8FE244194E05"
+			title: "The Chimera"
+			x: 18.6d
+			y: 7.96d
+			description: [
+				"Beat the Ars Nouveau Chimera. It drops a Wilden Tribute. Press U on the tribute to see what it is for."
+			]
+			dependencies: [
+				"350D453B65310E50"
+				"377DA071B189444F"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "5273EC699AE6357E"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "09F5643DCA8F7287"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8
+				}
+				{
+					id: "045E7DE3BBD6D329"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0BA560FD1BB5B9DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "03F5C717C7720AA9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_tribute"
+					}
+				}
+			]
+		}
+		{
+			id: "74B691CA54484DA8"
+			title: "Four Trophies"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"One thing from each fight: a dragon head from the ship, a Warden Tendril, Gaia Spirits and a Wilden Tribute. Put them on a shelf. You beat the hardest things in the normal world."
+			]
+			dependencies: [
+				"6F7E8FE244194E05"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "3CA0F5B043048EB1"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "25126C4B0DCD3043"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_golden_apple"
+					}
+				}
+				{
+					id: "5BB0D90474C8B283"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "6996B223E5727F90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2DC8FF931672FAFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dragon_head"
+					}
+				}
+				{
+					id: "21521651C5E76783"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:warden_tendril"
+					}
+				}
+				{
+					id: "7EBE7719031C32DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 4L
+				}
+				{
+					id: "676ECA1B6B795117"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_tribute"
+					}
+				}
+			]
+		}
+		{
+			id: "074B224E4B108DB8"
+			title: "Echo Shards"
+			x: 12.6d
+			y: 5.98d
+			description: [
+				"The chests of an Ancient City hold Echo Shards. Take every one you see."
+			]
+			dependencies: [
+				"290C8767906C6517"
+			]
+			rewards: [
+				{
+					id: "19FB64155918EEA4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "44E8CF6ED1B53CDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:compass"
+					}
+				}
+				{
+					id: "63F96707362E10AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4DFB532D10F94D05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:echo_shard"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1DA07B3825A20B6D"
+			title: "Recovery Compass"
+			x: 12.0d
+			y: 4.0d
+			description: [
+				"Eight echo shards around a compass. It points to the place where you died last. Very handy after a bad day."
+			]
+			dependencies: [
+				"074B224E4B108DB8"
+			]
+			rewards: [
+				{
+					id: "2311A1B2B4901ACE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "663519C6108DC42D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:echo_shard"
+					}
+					count: 2
+				}
+				{
+					id: "1DB406FD38473C97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "08F113AF42076F09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:recovery_compass"
+					}
+				}
+			]
+		}
+		{
+			id: "10A4660217AAAA15"
+			title: "Swift Sneak"
+			x: 17.0d
+			y: 5.98d
+			description: [
+				"Swift Sneak books are only found in Ancient City chests. On leggings, you walk almost normally while you sneak."
+			]
+			dependencies: [
+				"290C8767906C6517"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:enchanted_book"
+			}
+			rewards: [
+				{
+					id: "3B8C888B1E3D9E37"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7489FE082A29CA14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 16
+				}
+				{
+					id: "43096B8A30F3C501"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "796E54156446AA44"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "46BB43ADE912AD07"
+			title: "Soft Steps"
+			x: 12.6d
+			y: 9.94d
+			description: [
+				"Walking on wool makes no sound, and wool blocks sound behind it. Lay a carpet of it on your path through the city."
+			]
+			dependencies: [
+				"2265CE63732D021A"
+			]
+			rewards: [
+				{
+					id: "1C1F736237372149"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "07AEFC3C6D460622"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shears"
+					}
+				}
+				{
+					id: "7FB4053089F28C51"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "624C2B6288706F47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "46D1F22F6D33B579"
+			title: "Rune of Wrath"
+			x: 12.0d
+			y: 7.96d
+			description: [
+				"Botania meets the Ancient City. On the Runic Altar an echo shard, two Gaia Spirits and a gold block make a Rune of Wrath with 12000 mana. A sin rune without the usual chain."
+			]
+			dependencies: [
+				"2265CE63732D021A"
+			]
+			rewards: [
+				{
+					id: "658D3A495D4A3CFE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1831A527E71F4823"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "2685CA9D8F2DCC5C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "02E552AF7F301E2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "028886FC5ABF8D33"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_wrath"
+					}
+				}
+			]
+		}
+		{
+			id: "1E309C461FC1F1F3"
+			title: "Echoing Sculkshelf"
+			x: 12.0d
+			y: 11.92d
+			description: [
+				"Apotheosis meets the Deep Dark. Echo shards, a Warden Tendril and an Echoing Deepshelf make shelves for a stronger enchanting table. Press R on the Echoing Sculkshelf."
+			]
+			dependencies: [
+				"706FD312DAE9855F"
+			]
+			rewards: [
+				{
+					id: "509B9E9C31EFE8D5"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "19486DD2490A8838"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:echo_shard"
+					}
+					count: 2
+				}
+				{
+					id: "7EF98D3332CDEBAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1F97BEA517BBCD48"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0503D23EB7B6724A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:echoing_sculkshelf"
+					}
+				}
+			]
+		}
+		{
+			id: "4AE1FC9F90BC1513"
+			title: "Warden Tendril"
+			x: 14.8d
+			y: 9.94d
+			description: [
+				"Apotheosis lets the Warden drop tendrils. They go into strong Apotheosis recipes. Press U on one before you use it."
+			]
+			dependencies: [
+				"706FD312DAE9855F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "apotheosis:warden_tendril"
+			}
+			rewards: [
+				{
+					id: "44DEED6756F2ADB6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "17565D638BA95096"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "41B86A960CD76879"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5D9341DE8FF087E9"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1D9678D921F91BB2"
+			title: "End Crystals"
+			x: 16.4d
+			y: 11.92d
+			description: [
+				"Glass around an eye of ender with a ghast tear below makes an End Crystal. Make four for the next round. Placed anywhere else, they explode when hit."
+			]
+			dependencies: [
+				"38F9AC3A5A3E4229"
+			]
+			rewards: [
+				{
+					id: "745F719FADB2161B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "69B56A3D67D6FFB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ghast_tear"
+					}
+					count: 2
+				}
+				{
+					id: "4B38FD22646D77E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "03F73807F66EAB47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:end_crystal"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7F427CBCC7C9D6D1"
+			title: "Dragon Scale"
+			x: 16.4d
+			y: 7.96d
+			description: [
+				"Quark adds Dragon Scales. A dragon you brought back drops one when it dies. Keep it for the second elytra."
+			]
+			dependencies: [
+				"1D9678D921F91BB2"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "15AA1D0509F040A9"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6F6FD3373C1EFD2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:phantom_membrane"
+					}
+					count: 4
+				}
+				{
+					id: "757F6C21DAC04A6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "681E765010C39759"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6AFE0BD8A775325A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "quark:dragon_scale"
+					}
+				}
+			]
+		}
+		{
+			id: "3C46A4E3BC5D073C"
+			title: "A Second Elytra"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"Quark meets Botania. On the Runic Altar a dragon scale, four phantom membranes and two Gaia Spirits make an elytra with 20000 mana. No second ship needed."
+			]
+			dependencies: [
+				"1D9678D921F91BB2"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "minecraft:elytra"
+			}
+			rewards: [
+				{
+					id: "48EF9401B063CC50"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2D08701EDFAF204F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 2
+				}
+				{
+					id: "6C7C18EFA8772460"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3DBF8CF51A138DFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2AC877790B725D94"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3DA4575C3D49B442"
+			title: "Dragon Muffler"
+			x: 17.0d
+			y: 13.9d
+			description: [
+				"The dragon's death sound reaches everyone. The Ender Dragon Muffler from Mob Grinding Utils keeps it quiet, if it stands within 32 blocks of the fight. Place it on the central island."
+			]
+			dependencies: [
+				"1D9678D921F91BB2"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "14E52873ACBAF5DE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4D3BD77B197F6083"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 8
+				}
+				{
+					id: "00AB25F85ADDA069"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "55B161DAC5CF99B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:dragon_muffler"
+					}
+				}
+			]
+		}
+		{
+			id: "6BC2F44F93AF4E02"
+			title: "Shulker Shells"
+			x: 18.6d
+			y: 11.92d
+			description: [
+				"Shulkers live on End City walls. Two shells and a chest make a Shulker Box: a chest that keeps its items when you break it."
+			]
+			dependencies: [
+				"1D9678D921F91BB2"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "4F6B5C21A861157B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2CB8F79C8CF8397F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+				}
+				{
+					id: "7D27F3DA274151C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "441044A7925A15C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shulker_shell"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "6C6EEDE931448E7E"
+			title: "Dice of Fate"
+			x: 21.4d
+			y: 9.94d
+			description: [
+				"The hard Gaia can drop the Dice of Fate. Right-click it to get a Botania relic. It may take a few fights."
+			]
+			dependencies: [
+				"350D453B65310E50"
+			]
+			rewards: [
+				{
+					id: "5222E0F3753B9EAE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "05ADED9E4CC15006"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:life_essence"
+					}
+					count: 2
+				}
+				{
+					id: "535F3C7981C5FCC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1C48533F305FF662"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "691232C3A5EC4BCB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:dice"
+					}
+				}
+			]
+		}
+		{
+			id: "38BECAD3C5B83F9D"
+			title: "Chimera Parts"
+			x: 19.2d
+			y: 5.98d
+			description: [
+				"Each Chimera needs a Wilden Horn, Wing and Spike: Hunters drop horns, Stalkers wings, Defenders spikes. Get a set before the ritual."
+			]
+			dependencies: [
+				"6F7E8FE244194E05"
+			]
+			rewards: [
+				{
+					id: "3F5458C85F1AE247"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "79F12D8ABCE7AC88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "016438599C0EDE90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "00DFDC74348F716D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_horn"
+					}
+				}
+				{
+					id: "666E2AE5849DAC5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_wing"
+					}
+				}
+				{
+					id: "79DBABE8FFC7D4B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_spike"
+					}
+				}
+			]
+		}
+		{
+			id: "67AC2BAB76D32D46"
+			title: "Summon the Beast"
+			x: 21.4d
+			y: 5.98d
+			description: [
+				"Put the Summon Wilden ritual in a Ritual Brazier, drop the horn, wing and spike next to it, and click the brazier. Stand back: the Chimera comes out fighting."
+			]
+			dependencies: [
+				"38BECAD3C5B83F9D"
+			]
+			rewards: [
+				{
+					id: "503635E2349C3FE7"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2F985DC65545782C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "23BFAA24838D8C94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0AC0FAC2057EDC82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:ritual_wilden_summon"
+					}
+				}
+			]
+		}
+	]
+	title: "Warden and Dragon"
+}

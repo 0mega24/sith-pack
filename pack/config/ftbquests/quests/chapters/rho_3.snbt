@@ -1,0 +1,1359 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "rho_3"
+	group: "0504FFC1968DDE0B"
+	icon: {
+		Count: 1b
+		id: "productivebees:spawn_egg_ashy_mining_bee"
+	}
+	id: "2B8699DE672661DB"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/rho_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "6B163DBB384E9E05"
+			linked_quest: "210EE297B20AFAA5"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "35E4E97AD99EEC60"
+			title: "Nest Locator"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Crouch and right-click a block to tell it which nest you want: sand for a Sand Nest, slime for a Slimy Nest. Then right-click and it looks for one within 100 blocks."
+			]
+			rewards: [
+				{
+					id: "171296D36CB0ECA1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "18C7244A24A65A79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "3D39B2B29CCF7327"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "494C52BC72BD7188"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:nest_locator"
+					}
+				}
+			]
+		}
+		{
+			id: "2F937197FE284049"
+			title: "Ashy Mining Bee"
+			x: 10.696d
+			y: 5.328d
+			description: [
+				"The Ashy Mining Bee lives alone in nests of sand, gravel or coarse dirt: look in deserts and on beaches and river banks. Wait next to the nest and cage the bee when it comes out."
+			]
+			dependencies: [
+				"35E4E97AD99EEC60"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "productivebees:spawn_egg_ashy_mining_bee"
+			}
+			rewards: [
+				{
+					id: "67C63CCDC0BD2BD6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2247EDE1EB079579"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "4C7AFF0209022D70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2509F579E24E7D1C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7EFC0EB445AE19E0"
+			title: "Nether Bees"
+			x: 13.972d
+			y: 5.573d
+			description: [
+				"Quartz Nests sit between the rocks of the Nether and look like quartz ore. Crystalline Bees live in them. Cage one and bring it home through your portal. Take spare cages."
+			]
+			dependencies: [
+				"2F937197FE284049"
+			]
+			rewards: [
+				{
+					id: "14596BF8FE552EDB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "722EECC9ED4B7946"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "606768350F876250"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6C6E8CCA8965BF87"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+				{
+					id: "38A29D86A7A82589"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee"
+				}
+			]
+		}
+		{
+			id: "3CCA3DD105C824D7"
+			title: "What They Eat"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"Most bees want any flower before they pair, some want something else. EMI shows it on its bee breeding page: look up the two parents before you start."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/bees.md\"}}"
+			]
+			dependencies: [
+				"7EFC0EB445AE19E0"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "productivebees:honey_treat"
+			}
+			rewards: [
+				{
+					id: "13999F6230843470"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0E1BECA2FE46E0EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 4
+				}
+				{
+					id: "40876BFE3EB0C372"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "54AFEB3A68F76637"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3D71C4308A2F7541"
+			title: "Iron Bee"
+			x: 17.944d
+			y: 9.862d
+			description: [
+				"Let the Crystalline Bee and the Ashy Mining Bee out near each other. Feed each one the item from the bee breeding page. The baby is an Iron Bee."
+			]
+			dependencies: [
+				"3CCA3DD105C824D7"
+			]
+			rewards: [
+				{
+					id: "3C3BC6557D605120"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "070F88D8694871AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:advanced_oak_beehive"
+					}
+				}
+				{
+					id: "3608E0DA98428987"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "40E9CB688D163F54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5EB04979B22E6355"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee/breed_iron_bee"
+				}
+			]
+		}
+		{
+			id: "0ABFFF5352393943"
+			title: "The Iron Flower"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"A metal bee often wants a block of its metal as its flower. Put an iron block near its hive. An anvil or a hopper works too. Press U on the bee in EMI if you are not sure."
+			]
+			dependencies: [
+				"3D71C4308A2F7541"
+			]
+			rewards: [
+				{
+					id: "1504B7C8D7BBEF04"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "08528F755C96264D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "1FB37AAA49113CE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5ED14FDE186F70A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+				}
+			]
+		}
+		{
+			id: "59C2B7768B34E4C0"
+			title: "An Iron Hive"
+			x: 12.304d
+			y: 12.772d
+			description: [
+				"Put the Iron Bee in an Advanced Beehive near the iron block. Wait a day. Iron combs show up in the window."
+			]
+			dependencies: [
+				"0ABFFF5352393943"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "productivebees:configurable_honeycomb"
+			}
+			rewards: [
+				{
+					id: "2C3237EA821EB99C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1FB783D74F78C2E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:expansion_box_oak"
+					}
+				}
+				{
+					id: "2B58D3E405534C77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "56D070C5A464CF2A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "29C41E32B59876F1"
+			title: "Iron from Combs"
+			x: 9.028d
+			y: 12.527d
+			description: [
+				"Spin the iron combs in the centrifuge. Out comes iron, with wax and honey. Press U on a comb to see what it gives."
+			]
+			dependencies: [
+				"59C2B7768B34E4C0"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:raw_iron"
+			}
+			rewards: [
+				{
+					id: "6517D8F23A58203E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5CFC733359F7ACBF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+				}
+				{
+					id: "559B393B700B14C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3908D6F24A39B06C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0F967138AFD8A3D1"
+			title: "Bee Nursery"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"The Breeding Chamber breeds bees for you. Give it power, both parents in cages, their breeding items and an empty cage for the baby. No chasing."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/productive-bees.md\"}}"
+			]
+			dependencies: [
+				"29C41E32B59876F1"
+			]
+			rewards: [
+				{
+					id: "3C24F7E096819525"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "174D5994551EAEB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 4
+				}
+				{
+					id: "51C81794EC735334"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "311A73A7AF105D78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1537259109EDF799"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:breeding_chamber"
+					}
+				}
+			]
+		}
+		{
+			id: "2C871DAB379484F4"
+			title: "A Gem Bee"
+			x: 5.056d
+			y: 8.238d
+			description: [
+				"Diamonds and emeralds have bees too. A Diamond Bee comes from an Ender Bee and a Lapis Bee. Search the bee in EMI and press R: it shows the parents, and theirs too. Breed it in the chamber."
+			]
+			dependencies: [
+				"0F967138AFD8A3D1"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:diamond"
+			}
+			rewards: [
+				{
+					id: "09424373A73845F9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "3C1898D6A64F83F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 4
+				}
+				{
+					id: "24753D68D69D2AC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "120DDB7478092BC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "582285929A0206BB"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "39C7F57FFF1C8DC7"
+			title: "Sand Nest"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"Some bees live in sand. Look at a Sand Nest in a desert."
+			]
+			dependencies: [
+				"35E4E97AD99EEC60"
+			]
+			rewards: [
+				{
+					id: "02FFCE87BEE8A86E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6AD2B27F8FD94373"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+				}
+				{
+					id: "08CEF3280874E66D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "391FC232DA9370A0"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "productivebees:sand_nest"
+				}
+			]
+		}
+		{
+			id: "5639B35F958BB70A"
+			title: "Stone Nest"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Stone Nests hide in mountains. Look at one, then wait for its bee."
+			]
+			dependencies: [
+				"35E4E97AD99EEC60"
+			]
+			rewards: [
+				{
+					id: "359067D66C0DF752"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "573430E824F911BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+				}
+				{
+					id: "1A200EE826986B4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "210A22B4E6C09868"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "productivebees:stone_nest"
+				}
+			]
+		}
+		{
+			id: "3EC3EE7AC0927FF9"
+			title: "Slimy Nest"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"A nest made of slime in the swamp, home of the Slimy Bee. Set the locator to it and follow the needle."
+			]
+			dependencies: [
+				"35E4E97AD99EEC60"
+			]
+			rewards: [
+				{
+					id: "1C9962C75BEC21DC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "14A3A763B1B93B7A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+				}
+				{
+					id: "4F44298FE6BAF49E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "21BE15C2A7451059"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "productivebees:slimy_nest"
+				}
+			]
+		}
+		{
+			id: "43ABFEF908F6D272"
+			title: "Glowstone Nest"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"In the Nether, under the glowstone on the ceiling. Look at one."
+			]
+			dependencies: [
+				"7EFC0EB445AE19E0"
+			]
+			rewards: [
+				{
+					id: "4573347A3DF69B16"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6D3F4212C37C2C88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+				}
+				{
+					id: "30147EEF7CAE9AC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "710808F1EB6AA56F"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "productivebees:glowstone_nest"
+				}
+			]
+		}
+		{
+			id: "39C037E5113ED879"
+			title: "Nether Gold Nest"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"A nest in the nether gold ore. Look at one, and mind the piglins."
+			]
+			dependencies: [
+				"43ABFEF908F6D272"
+			]
+			rewards: [
+				{
+					id: "03A06EEFE6BE7F8D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7D38C01380A0FD85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+				}
+				{
+					id: "6AA803A04C15201C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "53718555D75151FB"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "productivebees:nether_gold_nest"
+				}
+			]
+		}
+		{
+			id: "1BEFB5C97ABB97BA"
+			title: "Find the Biome"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Nature's Compass meets bees: every nest needs its own place. Pick a desert, swamp or mountain in the compass and follow it."
+				""
+				"{\"text\": \"Helper page: Waystones, compasses and maps\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/travel.md\"}}"
+			]
+			dependencies: [
+				"2F937197FE284049"
+			]
+			rewards: [
+				{
+					id: "0AFED827D6CE3CE6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3ECB4C56831491D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "5D87EB3C9731AAD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4210783B2BBD350D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "naturescompass:naturescompass"
+					}
+				}
+			]
+		}
+		{
+			id: "208DE4410187446C"
+			title: "Dragon Bees"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Draconic Bees live in the obsidian pillars of the End. A dragon egg and a beehive make the Dragon Egg Hive: put them in it for draconic combs. In the End they need no flower."
+			]
+			dependencies: [
+				"2C871DAB379484F4"
+			]
+			rewards: [
+				{
+					id: "2E1D3328ED54959D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "686810D62F5BB33C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 4
+				}
+				{
+					id: "646CE3CB8B54CA21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2E591A3C16A6E3A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "66EAA150DADD0DCE"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+				{
+					id: "32C9658C682BA336"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:dragon_egg_hive"
+					}
+				}
+			]
+		}
+		{
+			id: "26246D47249CAD8B"
+			title: "End Stone Nest"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"End Stone Nests sit on the islands of the End. Look at one before you go home."
+			]
+			dependencies: [
+				"208DE4410187446C"
+			]
+			rewards: [
+				{
+					id: "7FC5FDF568369F06"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "74AA6A889ECF8333"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+				}
+				{
+					id: "7DCC2B42456E713B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "78F28E662D42C9F4"
+					type: "observation"
+					observe_type: 0
+					timer: 0L
+					to_observe: "productivebees:end_stone_nest"
+				}
+			]
+		}
+		{
+			id: "71F8756C24327036"
+			title: "Iron Without Bees"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Mystical Agriculture meets bees: Iron Seeds grow iron essence on farmland. No flower, no hive. Press R on them. Try both and keep the one you like."
+			]
+			dependencies: [
+				"29C41E32B59876F1"
+			]
+			rewards: [
+				{
+					id: "427B87548BA30715"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "72B84454F0DA3F5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "71A9352CBBB6F5D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "36DD9E0C777AC1B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:iron_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "0F090D1C0EC392D4"
+			title: "Bees or Seeds"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Bees need a flower, a hive and a spinner, but they go on alone. Seeds need farmland and harvesting. Many families do both: bees for metals, seeds for the rest."
+			]
+			dependencies: [
+				"71F8756C24327036"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:iron_seeds"
+			}
+			rewards: [
+				{
+					id: "21EEB6DF07D00A97"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "418CF8394A7E14F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "54A3E4B2F8FDB94D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "487FE8FE09CE5398"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "01DED03736D9362E"
+			title: "Bee Steel"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"GregTech meets bees: iron from your bees is the start of GregTech steel. Make a few steel ingots from bee iron."
+			]
+			dependencies: [
+				"71F8756C24327036"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3AD42EB1ABB9E4A0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "30EB82B9F5187EE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "76DF0492AD121805"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3F909CC1E7D2592F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "6FDDAAA1B2D6D8C9"
+			title: "Sturdy Cage"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"The Sturdy Bee Cage comes back empty when you let the bee out, the plain one is gone. It has no recipe: look in the chests of villages, mineshafts and Nether fortresses."
+			]
+			dependencies: [
+				"0F967138AFD8A3D1"
+			]
+			rewards: [
+				{
+					id: "64DC6F788EE98394"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6B608E833525B89B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "3BDB064FF9C5BDB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1D7F1DF694AC4AA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:sturdy_bee_cage"
+					}
+				}
+			]
+		}
+		{
+			id: "30E0EA0860D4B4AF"
+			title: "Power for the Nursery"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Pipez meets Productive Bees: the Breeding Chamber needs FE power. Run energy pipes to it from any generator. No power, no babies."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"0F967138AFD8A3D1"
+			]
+			rewards: [
+				{
+					id: "4DC655B7EE2E818F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "31DC1E4440A7101F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "7655583AB8B5439E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2C5D6DED65E4604D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:energy_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "083DDA47AA50AE36"
+			title: "Bee Bomb"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"Put caged bees, up to ten, and a Bee Bomb in the crafting grid. Throw it, and they all come out where it lands. A moving van for bees."
+			]
+			dependencies: [
+				"0F967138AFD8A3D1"
+			]
+			rewards: [
+				{
+					id: "6C1B6C55A7B652EA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "320969F4A0977D2A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "326BFBD6FAF1602C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "01DAE202C9A7E68D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_bomb"
+					}
+				}
+			]
+		}
+		{
+			id: "3BE53EDFEDC4D1F1"
+			title: "Bee Conversion"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Some bees change when you use an item on them. EMI has a page for bee conversion. Often cheaper than breeding."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/bees.md\"}}"
+			]
+			dependencies: [
+				"3D71C4308A2F7541"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "productivebees:bee_cage"
+			}
+			rewards: [
+				{
+					id: "527060878793FA79"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0DE491B3E9902E4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 4
+				}
+				{
+					id: "5F1F0FFDF1235DC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0CF38ED0804E700C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7CCF0953DE80AD8D"
+			title: "Treat on a Stick"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"For the Bumble Bee, a big bee of the plains. Put a saddle on it, sit down and hold the stick: it flies where you look. Right-click for more speed."
+			]
+			dependencies: [
+				"2F937197FE284049"
+			]
+			rewards: [
+				{
+					id: "4A4ED5430EE7B51D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "17E49F92790BFB74"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stick"
+					}
+					count: 4
+				}
+				{
+					id: "0BE0303C1A109F6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7C9A83F943C6B289"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:treat_on_a_stick"
+					}
+				}
+			]
+		}
+		{
+			id: "7C34AFD9742CDFD0"
+			title: "More Metals"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Gold, copper, tin: once you have iron, other metal bees are a breeding or two away. The same two parents also give a Copper Bee. Search a bee in EMI and press R."
+			]
+			dependencies: [
+				"2C871DAB379484F4"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:gold_ingot"
+			}
+			rewards: [
+				{
+					id: "715CC9AAECEC1264"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3C7D2A58DA91EFB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 4
+				}
+				{
+					id: "27D879DDB0FA9A7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "353131BC6E9C2D85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1A4DB3CF26A73BEE"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "Bees That Dig"
+}

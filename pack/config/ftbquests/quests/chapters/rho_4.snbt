@@ -1,0 +1,1208 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "rho_4"
+	group: "0504FFC1968DDE0B"
+	icon: {
+		Count: 1b
+		id: "productivebees:gene"
+	}
+	id: "222D5437330BD50F"
+	images: [
+		{
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/rho_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "1752E1E341552C68"
+			linked_quest: "2F6E97CFE688A53E"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "6CD41358D05890DA"
+			linked_quest: "5BAED83BC5722F66"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "75BE832FB95C2C25"
+			title: "Squashed Bee"
+			x: 6.78d
+			y: 9.25d
+			description: [
+				"Put glass bottles in a Bottler. Leave one free block above it, then a piston that looks down. Get a grown bee into the gap and switch the piston on. The bottle holds its genes. It is not kind to that bee."
+			]
+			rewards: [
+				{
+					id: "137ED5AEBF3C90CB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6D792DFE997869CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "13C9A389C2A359BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "730DAEBC074FC8E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:gene_bottle"
+					}
+				}
+			]
+		}
+		{
+			id: "034225E59FB88861"
+			title: "A Gene Sample"
+			x: 9.14d
+			y: 4.57d
+			description: [
+				"Spin the squashed material in a centrifuge. Out come Gene Samples. Each one holds one trait, like temper or weather, and how strong it is."
+			]
+			dependencies: [
+				"75BE832FB95C2C25"
+			]
+			rewards: [
+				{
+					id: "6E4F00BE73ACD04A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1B54C53B6DDB7BF6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 2
+				}
+				{
+					id: "5752A943C0788441"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "31645CB9C7952066"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:gene"
+					}
+				}
+			]
+		}
+		{
+			id: "0EB6E9A3F5858585"
+			title: "Gene Indexer"
+			x: 11.5d
+			y: 4.57d
+			description: [
+				"A cupboard for genes. Give it a redstone signal and it joins small samples of the same gene into purer ones. A pure gene works at the first try."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/productive-bees.md\"}}"
+			]
+			dependencies: [
+				"034225E59FB88861"
+			]
+			rewards: [
+				{
+					id: "6326B42702DE69EB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0AC99900F3C05A31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:gene_bottle"
+					}
+					count: 2
+				}
+				{
+					id: "64908CCECCB6DB02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "041FA724F1AC2FA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:gene_indexer"
+					}
+				}
+			]
+		}
+		{
+			id: "025E41C127C4248E"
+			title: "Honey Treat"
+			x: 13.86d
+			y: 4.57d
+			description: [
+				"A Honey Treat is a bee snack. Press R on it to make it. Feed it to a bee and the bee is happy. Feed it with a gene and the bee learns."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/bees.md\"}}"
+			]
+			dependencies: [
+				"0EB6E9A3F5858585"
+			]
+			rewards: [
+				{
+					id: "2838F28639798460"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4144C0F473E4ACCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "6F79FF904A6C8FD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "570B4F8127B1A614"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "698039C8CAB95C77"
+			title: "A Treat With a Gene"
+			x: 17.4d
+			y: 6.91d
+			description: [
+				"Put a gene sample and a honey treat in the crafting grid. Then right-click a bee with it. A weak gene may need a second treat."
+			]
+			dependencies: [
+				"025E41C127C4248E"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "productivebees:gene"
+			}
+			rewards: [
+				{
+					id: "6D15C758F0D70275"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "72831B80CE3C81FD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 4
+				}
+				{
+					id: "38C63F8893ACE25A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "50950BA6A4CD7BEA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "55604E9FDA509D32"
+			title: "Rain or Shine"
+			x: 16.22d
+			y: 9.25d
+			description: [
+				"Find a weather gene and feed it to a good bee. Now it works in the rain. The hive of a family with a weather bee never sits still."
+			]
+			dependencies: [
+				"698039C8CAB95C77"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:water_bucket"
+			}
+			rewards: [
+				{
+					id: "729B2D212873F519"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5FB64B6F0569033F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:gene_bottle"
+					}
+					count: 2
+				}
+				{
+					id: "7A84C0DEC0DD4B06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "42B28FB7E069C2F9"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "71279F02C4AE5410"
+			title: "BaBee Incubator"
+			x: 13.86d
+			y: 13.93d
+			description: [
+				"The Incubator helps baby bees grow up. It wants power, a baby bee in a cage and twenty honey treats. Baby bees do no work, so do not leave them waiting."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/productive-bees.md\"}}"
+			]
+			dependencies: [
+				"55604E9FDA509D32"
+			]
+			rewards: [
+				{
+					id: "26A0848D46F7468C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0357BCF1B334A880"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 8
+				}
+				{
+					id: "212905BA5C1823A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "759FD8399FA13601"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:incubator"
+					}
+				}
+			]
+		}
+		{
+			id: "6D3D54B46818785D"
+			title: "Pokey Sampler"
+			x: 11.5d
+			y: 13.93d
+			description: [
+				"Upgrade: Pokey pokey gene sampler goes in a hive and takes gene samples from the bees inside. No more squashing."
+			]
+			dependencies: [
+				"71279F02C4AE5410"
+			]
+			rewards: [
+				{
+					id: "659C502B32FC4B3F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "24AFE8ECB336E5C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_base"
+					}
+				}
+				{
+					id: "1D5DBB04D6AD6766"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "005914ED6FAC0580"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_bee_sampler"
+					}
+				}
+			]
+		}
+		{
+			id: "1E2768782A2BC2DD"
+			title: "The Best Bee in a Jar"
+			x: 9.14d
+			y: 13.93d
+			description: [
+				"A Bee Jar shows your best bee. Your hand cannot fill it: place the jar, put a hopper on top, and drop the caged bee in the hopper. Then go to bed."
+			]
+			dependencies: [
+				"6D3D54B46818785D"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "0909DBBECD013141"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6B860F9067B2AC6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "04A1CED6F98DDBDE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "07616ADD0DB98B44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "221153AD8A99D828"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:jar_oak"
+					}
+				}
+			]
+		}
+		{
+			id: "5CC384D2AB99EE80"
+			title: "The Bees Teach You"
+			x: 16.22d
+			y: 4.57d
+			description: [
+				"GregTech meets Productive Bees: in the MV assembler, four honey treats and sixteen glass bottles become sixteen bottles o' enchanting."
+			]
+			dependencies: [
+				"025E41C127C4248E"
+			]
+			rewards: [
+				{
+					id: "30D983BA869BC29A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4B1424F22354D526"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "4A2FAD2C9850DD13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4EBD385F15951E93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "607FE9572AB8A0CC"
+			title: "Royal Treat"
+			x: 19.76d
+			y: 6.91d
+			description: [
+				"Botania meets bees: one honey treat, two Botania mana powder and one honeycomb make two Royal Treats, anywhere in the grid. The modular hive likes them."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"025E41C127C4248E"
+			]
+			rewards: [
+				{
+					id: "2BF5867F99FC84D1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3BC4D6F1D70BE4C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 2
+				}
+				{
+					id: "56D1CB85AA7DBE6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7535CA186672EE68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:royal_treat"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "6A381BEDFA319FAE"
+			title: "Ender Treat"
+			x: 19.76d
+			y: 11.59d
+			description: [
+				"A treat for odd bees. Press R on it to make it and U to see where it goes."
+			]
+			dependencies: [
+				"607FE9572AB8A0CC"
+			]
+			rewards: [
+				{
+					id: "253E5D6BAB0F427F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "78D685480AB24A57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "7689DE95665CB531"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5D1EBF2BBBE82F82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:ender_treat"
+					}
+				}
+			]
+		}
+		{
+			id: "3F08E0C8AEAB3779"
+			title: "Soul Treat"
+			x: 18.58d
+			y: 13.93d
+			description: [
+				"The treat of the Nether. Press R on it, and U to see where it goes."
+			]
+			dependencies: [
+				"6A381BEDFA319FAE"
+			]
+			rewards: [
+				{
+					id: "3EED9BCBAD96DBDD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1C5B2284CD7B383B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "6F7CBE63255777F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3A150FEBBA378311"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:soul_treat"
+					}
+				}
+			]
+		}
+		{
+			id: "648F2727429C8E34"
+			title: "A Drawer of Treats"
+			x: 18.58d
+			y: 4.57d
+			description: [
+				"Storage Drawers meets bees: keep honey treats in one drawer next to the incubator. Right-click puts them in, left-click takes them out."
+				""
+				"{\"text\": \"Helper page: Drawers, barrels and chests\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/storage.md\"}}"
+			]
+			dependencies: [
+				"025E41C127C4248E"
+			]
+			rewards: [
+				{
+					id: "077B98B3EC242568"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "317634535A666190"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 4
+				}
+				{
+					id: "22A5207643ABFF16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4F853165C8A878F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "storagedrawers:oak_full_drawers_1"
+					}
+				}
+			]
+		}
+		{
+			id: "720C1D8B9DBF0EBA"
+			title: "Treats With a Bang"
+			x: 18.58d
+			y: 9.25d
+			description: [
+				"A trick of this pack: drop one honeycomb block and one gunpowder next to TNT and light it. Six honey treats land nearby. Stand well back."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/bees.md\"}}"
+			]
+			dependencies: [
+				"698039C8CAB95C77"
+			]
+			rewards: [
+				{
+					id: "4A711BC063490194"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3B76F1D4792CA10A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honeycomb_block"
+					}
+					count: 2
+				}
+				{
+					id: "69133422C082C937"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "684B198580015B88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 6L
+				}
+			]
+		}
+		{
+			id: "1D26BA13F47815F2"
+			title: "Calm Bees"
+			x: 3.24d
+			y: 6.91d
+			description: [
+				"The temper gene makes a bee calm. A calm bee does not sting when you work at its hive. Good for hives next to the front door."
+			]
+			dependencies: [
+				"034225E59FB88861"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "productivebees:gene"
+			}
+			rewards: [
+				{
+					id: "1F52BE384CE69CE0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2FF4995687B9CA34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+					count: 2
+				}
+				{
+					id: "019694608783B230"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1EC84710F8C35450"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7960453DA3009ED7"
+			title: "Busy Bees"
+			x: 5.6d
+			y: 6.91d
+			description: [
+				"The productivity gene gives more from every trip. It works with the productivity upgrade, not in place of it."
+			]
+			dependencies: [
+				"034225E59FB88861"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "productivebees:upgrade_productivity"
+			}
+			rewards: [
+				{
+					id: "5BD4F9F151D3DE19"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "371BD94EDC7615D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 4
+				}
+				{
+					id: "389DAC31F51565AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6177AC4B8187ABB5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "188E5FBBB7822E10"
+			title: "Night Shift"
+			x: 17.4d
+			y: 11.59d
+			description: [
+				"The behavior gene sets when a bee works: by day, by night, or both. Feed both to your best bee and the hive never sleeps."
+			]
+			dependencies: [
+				"55604E9FDA509D32"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:clock"
+			}
+			rewards: [
+				{
+					id: "5FB73E2424B84364"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "71485E145639A564"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "6E1150F168458950"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "610C3827F8AA6990"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3525F1010B03259C"
+			title: "Tough Bees"
+			x: 4.42d
+			y: 9.25d
+			description: [
+				"The endurance gene gives a bee more health. Bees that fly far from home need it."
+			]
+			dependencies: [
+				"0EB6E9A3F5858585"
+			]
+			hide_dependency_lines: true
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:golden_apple"
+			}
+			rewards: [
+				{
+					id: "2A7A1727DB5BBE51"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "369BC414C6A4DA26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 4
+				}
+				{
+					id: "1DA0480A354850F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4E626D13C9E9FAA7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1FD98DE522BA9C9F"
+			title: "Share a Gene"
+			x: 6.78d
+			y: 4.57d
+			description: [
+				"A gene sample is an item. Put the spares in a chest for the family, so their bees learn too."
+			]
+			dependencies: [
+				"0EB6E9A3F5858585"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:chest"
+			}
+			rewards: [
+				{
+					id: "11EFAF0A4C5DF77E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7344A0940FAEE6FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:gene_bottle"
+					}
+				}
+				{
+					id: "216CD5AB632BB6B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "52D4D77CDEE6C862"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5FF3085A0C3890B4"
+			title: "Grow Up Faster"
+			x: 16.22d
+			y: 13.93d
+			description: [
+				"Feed a baby bee a flower and it grows up sooner. Faster than waiting, slower than the incubator."
+			]
+			dependencies: [
+				"71279F02C4AE5410"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:dandelion"
+			}
+			rewards: [
+				{
+					id: "3DB9DBBABC3B0EED"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "53B759DAE74EFDD6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dandelion"
+					}
+					count: 8
+				}
+				{
+					id: "1E839D26304CEA89"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "34BD2351CD90C3C3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "592B87AB1A53BA60"
+			title: "Treats by Pipe"
+			x: 6.78d
+			y: 13.93d
+			description: [
+				"Pipez meets Productive Bees: a pipe from the treat drawer to the incubator keeps it full. Wrench the drawer end."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"71279F02C4AE5410"
+			]
+			rewards: [
+				{
+					id: "1DBE5AC2981E7217"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "394A8C6323704256"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 4
+				}
+				{
+					id: "315394188102FB14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "711231E93885A5CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "577FB8A0D08297EB"
+			title: "Honey Turned Stone"
+			x: 3.24d
+			y: 11.59d
+			description: [
+				"Petrified Honey is a building block in many colors. An Amber Bee makes it from Honey Blocks. It is sweet only to look at."
+			]
+			dependencies: [
+				"1E2768782A2BC2DD"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "6203B8EC186DAEB4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0D99EAB345A81384"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honey_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "511E74F95ACF45C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "469A3D3DAB88FDDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:petrified_honey"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0C93B40F44017101"
+			title: "A Shelf of Jars"
+			x: 5.6d
+			y: 11.59d
+			description: [
+				"One jar for every kind of bee you have. A small zoo, and nobody needs to feed it."
+			]
+			dependencies: [
+				"1E2768782A2BC2DD"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "7FD06D6D63080889"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2DEEEADFACF83816"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+				{
+					id: "5C1433A5130BF931"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "144902E9BC0DE76C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:jar_oak"
+					}
+					count: 3L
+				}
+			]
+		}
+	]
+	title: "Genes and Jars"
+}

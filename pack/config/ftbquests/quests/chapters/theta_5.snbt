@@ -1,0 +1,1378 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "theta_5"
+	group: "056526DD197EB852"
+	icon: {
+		Count: 1b
+		id: "minecraft:elytra"
+	}
+	id: "36DDCFE0A9BF8E86"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/theta_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "1AEC6A24DD6448D3"
+			linked_quest: "7DD270DCB989C861"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "44BC4A70AA017CF8"
+			linked_quest: "7F5047E2B9A4A2B3"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "2BF49BD76A41301D"
+			linked_quest: "7E87B9D43EB9BFB2"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "4EBF85A245502041"
+			title: "The Small Gate"
+			x: 8.8d
+			y: 4.0d
+			description: [
+				"After the dragon, a small portal floats near the edge of the island. Throw an ender pearl into it and you come out on the outer islands."
+			]
+			rewards: [
+				{
+					id: "31CA1AF0A92E8B55"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "31AC55E8B7D0DE98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "3712A39381C3F7B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "25A4E7EEE6BB997A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "122B97E69985F6FC"
+					type: "advancement"
+					advancement: "minecraft:end/enter_end_gateway"
+				}
+			]
+		}
+		{
+			id: "23BEAD5384228376"
+			title: "Build Across"
+			x: 8.2d
+			y: 5.98d
+			description: [
+				"The outer islands have gaps. Bridge with cheap blocks while you crouch: crouching stops you from walking off the edge."
+			]
+			dependencies: [
+				"4EBF85A245502041"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:cobblestone"
+			}
+			rewards: [
+				{
+					id: "34F2F30205095F94"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3BA6013F712DD1FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 64
+				}
+				{
+					id: "4452ADDA33F6A9DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "28557C903F989DA1"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7B06B06DB038137F"
+			title: "Island Hopping"
+			x: 8.8d
+			y: 7.96d
+			description: [
+				"End cities are tall purple towers. Bridge from island to island until you see one. Never jump a gap without a block in your hand."
+			]
+			dependencies: [
+				"23BEAD5384228376"
+			]
+			rewards: [
+				{
+					id: "08D163012E6D8459"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "43D572E9C8A3D892"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "639C2FCD196723EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0725A1E356D3E680"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "22A35906C1E0778D"
+					type: "advancement"
+					advancement: "minecraft:end/find_end_city"
+				}
+			]
+		}
+		{
+			id: "1AC961280E797E32"
+			title: "City Chests"
+			x: 8.8d
+			y: 11.92d
+			description: [
+				"The chests in end cities hold diamonds, iron, gold and enchanted gear. Climb the towers floor by floor and open each one."
+			]
+			dependencies: [
+				"7B06B06DB038137F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:chest"
+			}
+			rewards: [
+				{
+					id: "42DD99740B4A762B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5233AF3F7ECE633D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "222596FD6059E797"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "11F67A5F50101A3A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7F8807723BC8D485"
+			title: "Shulkers"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"Shulkers hide in purple boxes on the walls and shoot bullets that make you float up. Kill them fast, and stay under a roof so you cannot float high."
+			]
+			dependencies: [
+				"1AC961280E797E32"
+			]
+			shape: "pentagon"
+			rewards: [
+				{
+					id: "364F3B64A6CA4E87"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "24EDFC2B4EA545E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "062AFFFC0B4CC3C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "67A309C916BD4780"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2FCC997439C17523"
+					type: "kill"
+					entity: "minecraft:shulker"
+					value: 4L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:shulker"}
+					}
+				}
+			]
+		}
+		{
+			id: "2834238E2E7ABD39"
+			title: "The End Ship"
+			x: 3.8d
+			y: 13.9d
+			description: [
+				"Some cities have a ship floating beside them. Bridge over and go down to the back room: a pair of wings hangs in an item frame on the wall."
+			]
+			dependencies: [
+				"7F8807723BC8D485"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:item_frame"
+			}
+			rewards: [
+				{
+					id: "21C9E8BEFE37F3B6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "469AC0799B818B6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 32
+				}
+				{
+					id: "6D23316D4D630D85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2AD3647D40511343"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "00E6632B2BB60B9F"
+			title: "Free Bird"
+			x: 3.8d
+			y: 9.94d
+			description: [
+				"Hit the frame to drop the elytra, then wear it in the chest slot. Jump from up high and press space in the air to glide. A firework rocket in hand gives a push."
+			]
+			dependencies: [
+				"2834238E2E7ABD39"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7B434FF96FFF93F5"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "49D26AD89EE9FE35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:firework_rocket"
+					}
+					count: 32
+				}
+				{
+					id: "54800A7111D6C7A1"
+					type: "choice"
+					table_id: 5564585958593554116L
+				}
+				{
+					id: "7438E1F4F7997946"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "69E62D92B59D9C54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "53E91B43D18A7E2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:elytra"
+					}
+				}
+			]
+		}
+		{
+			id: "2A28DEB1EF6DD705"
+			title: "Mend the Wings"
+			x: 4.4d
+			y: 7.96d
+			description: [
+				"An elytra wears out while you fly. At the end it stops working but does not vanish. Fix it on an anvil with phantom membranes."
+			]
+			dependencies: [
+				"00E6632B2BB60B9F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:phantom_membrane"
+			}
+			rewards: [
+				{
+					id: "4058F1DA996773C5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "43D97CC41298E3E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:phantom_membrane"
+					}
+					count: 2
+				}
+				{
+					id: "6EE77A35D138DEBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "760D95122DBEFF58"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "67394ED0B4A8B034"
+			title: "Pack and Go"
+			x: 4.4d
+			y: 4.0d
+			description: [
+				"A shulker shell above a chest and one below make a shulker box. Break it, and everything stays inside. A box will not go inside another box."
+			]
+			dependencies: [
+				"2A28DEB1EF6DD705"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "7F1BDC6BFDE3BC24"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7BB4AB668D2103A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shulker_shell"
+					}
+					count: 2
+				}
+				{
+					id: "705D8EC19B6C3453"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "4D102DD2F5A0F526"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4012CFEDD7EFEF71"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shulker_box"
+					}
+				}
+			]
+		}
+		{
+			id: "6CF132CF53480D05"
+			title: "Arcane Core"
+			x: 4.4d
+			y: 11.92d
+			description: [
+				"Ars Nouveau's Enchanting Apparatus stands on an Arcane Core. Place the core on the floor, then the apparatus right on top of it. Both need Source Gems, see Xi."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau: Enchanting Apparatus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/ars-apparatus.md\"}}"
+			]
+			dependencies: [
+				"2834238E2E7ABD39"
+			]
+			rewards: [
+				{
+					id: "7E16BD8799598AC9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4D6BCACE82849E23"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "1F1456C2BA71188B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0569EB1944F9B582"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17C9F4365E307B2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:arcane_core"
+					}
+				}
+				{
+					id: "64C4F4D567C5A7D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:enchanting_apparatus"
+					}
+				}
+			]
+		}
+		{
+			id: "5BEF004D4EA0A283"
+			title: "Pedestals Around It"
+			x: 6.6d
+			y: 7.96d
+			description: [
+				"Place Arcane Pedestals in a ring close around the apparatus, all on the same floor. Each pedestal holds one ingredient."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau: Enchanting Apparatus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/ars-apparatus.md\"}}"
+			]
+			dependencies: [
+				"6CF132CF53480D05"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "5DF361E9852AF277"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "64FA01FD0F5B4D4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_nugget"
+					}
+					count: 9
+				}
+				{
+					id: "62E6183553C92DA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "30A52B8BABD147AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:arcane_pedestal"
+					}
+					count: 6L
+				}
+			]
+		}
+		{
+			id: "091317B02534E42C"
+			title: "Source"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"The apparatus pays in source, the magic of Ars Nouveau. Place a Source Jar with source in it near the apparatus."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau: Enchanting Apparatus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/ars-apparatus.md\"}}"
+			]
+			dependencies: [
+				"6CF132CF53480D05"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7D11C7A42192FBB8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "28E3DABA60B6A2ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 2
+				}
+				{
+					id: "5BB278AB72FBEE68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1470AB8605A5BEFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "5480E29DD9BFEEC6"
+			title: "Six Hundred Feathers"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"Ars Nouveau meets Sith Companion: a phantom membrane, four pressed feathers and two end rods make an elytra. Press R to see which item goes on the apparatus."
+			]
+			dependencies: [
+				"6CF132CF53480D05"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "minecraft:elytra"
+			}
+			rewards: [
+				{
+					id: "6CB03F7FDE4FE8FE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1CF0DCAC6638F433"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:phantom_membrane"
+					}
+				}
+				{
+					id: "7FE8CC6A4FD0988C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "57040E98444C4A85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5572F31C85AC7BC4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7F7FE78B5924AA90"
+			title: "Chorus Fruit"
+			x: 6.0d
+			y: 5.98d
+			description: [
+				"Purple plants grow on the outer islands. Eat a fruit and you jump to a random spot nearby: a way out of a tight corner."
+			]
+			dependencies: [
+				"7B06B06DB038137F"
+			]
+			rewards: [
+				{
+					id: "2F720E6EE05C2480"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6389B4AC4C90E754"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chorus_fruit"
+					}
+					count: 8
+				}
+				{
+					id: "5442F77BBA7545B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0CE9CBB240F449F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chorus_fruit"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "49AE369B20EA20C0"
+			title: "End Rods"
+			x: 6.6d
+			y: 4.0d
+			description: [
+				"Smelt chorus fruit into popped chorus fruit. One with a blaze rod makes four end rods: lights, and part of the crafted elytra."
+			]
+			dependencies: [
+				"7F7FE78B5924AA90"
+			]
+			rewards: [
+				{
+					id: "5F09051C4383FBCE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4B16A61A401CA44B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:popped_chorus_fruit"
+					}
+					count: 4
+				}
+				{
+					id: "07D0ECA90CA86795"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "46436FAC82C50836"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:end_rod"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "04CA0E277EB65D33"
+			title: "Ender Passport"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"A keepsake of this pack: obsidian in the corners, an eye on top, a book in the middle, blaze powder and a ghast tear beside it, chorus fruit below."
+			]
+			dependencies: [
+				"1AC961280E797E32"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "0383D5D141BC4E5B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "485044E0B1DEC06A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "62C9BFB54F3B8894"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4641F7285EDFCA04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5EB6AF61689452D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:ender_passport"
+					}
+				}
+			]
+		}
+		{
+			id: "4361AC5B579F24A6"
+			title: "Spire Trim"
+			x: 10.4d
+			y: 9.94d
+			description: [
+				"End city chests hold the spire armor trim template. In a smithing table it draws a pattern on armor, only for looks."
+			]
+			dependencies: [
+				"1AC961280E797E32"
+			]
+			shape: "heart"
+			optional: true
+			rewards: [
+				{
+					id: "41BFEF9D8DF91B1D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "47A69F6A536484B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+				}
+				{
+					id: "2CBB266EDE2B6088"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7AE606CA2F874CC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spire_armor_trim_smithing_template"
+					}
+				}
+			]
+		}
+		{
+			id: "26528D1C773DC4DA"
+			title: "Endshelf"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"Apotheosis meets the End: Endshelves are strong bookshelves for the enchanting table, made from End things and Infused Dragon's Breath. The Big Library page of Eta makes that."
+			]
+			dependencies: [
+				"1AC961280E797E32"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "087EC6951116FD2F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "413CD6305D34977B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:end_stone"
+					}
+					count: 16
+				}
+				{
+					id: "6620BE03558FAC55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6CAC42E92270497A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:endshelf"
+					}
+				}
+			]
+		}
+		{
+			id: "13231A6A4C3A7302"
+			title: "Dragon Head"
+			x: 1.6d
+			y: 13.9d
+			description: [
+				"The End ship carries a dragon head at its front. Wear it, or put it on a wall: with a redstone signal its mouth moves."
+			]
+			dependencies: [
+				"2834238E2E7ABD39"
+			]
+			shape: "heart"
+			optional: true
+			rewards: [
+				{
+					id: "5B15495719857E03"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0DC65C532257A92E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "418FF9C27CB9DB94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "089F34F6FE9E2BA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dragon_head"
+					}
+				}
+			]
+		}
+		{
+			id: "2F3EC3037599FA64"
+			title: "Up, Up and Away"
+			x: 10.4d
+			y: 13.9d
+			description: [
+				"Let shulker bullets lift you fifty blocks high. Have a water bucket or a slow falling potion ready for the way down."
+			]
+			dependencies: [
+				"7F8807723BC8D485"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "025D1629D4652A49"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6FAE6F40207FBB86"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 8
+				}
+				{
+					id: "5A0D4FD1F9C20050"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "64731D20801AC288"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42C5372641E90863"
+					type: "advancement"
+					advancement: "minecraft:end/levitate"
+				}
+			]
+		}
+		{
+			id: "00C48FA1E10972DA"
+			title: "Two Chests, One Shell"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"EvilCraft meets the End: two eyes of ender, a Dark Gem and a shulker shell, in any order in the grid, make two ender chests."
+			]
+			dependencies: [
+				"67394ED0B4A8B034"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:ender_chest"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "2648F6B46A5FF7C9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3D6F41541D344228"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_eye"
+					}
+					count: 2
+				}
+				{
+					id: "0CB64537639B545D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2532F7A43CFB2F85"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7006A3DB1A269E07"
+			title: "A Color for Each"
+			x: 2.2d
+			y: 4.0d
+			description: [
+				"Put a shulker box and a dye in the grid to color it. Blue for ores, green for the farm: you find things faster."
+			]
+			dependencies: [
+				"67394ED0B4A8B034"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "33BBE3BF4DC68288"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "55AF72AA318ED6A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blue_dye"
+					}
+					count: 4
+				}
+				{
+					id: "5A3543489541A2F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2769850F0B9234EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blue_shulker_box"
+					}
+				}
+			]
+		}
+		{
+			id: "460AFD0D46851A3D"
+			title: "Fusion Core"
+			x: 10.4d
+			y: 5.98d
+			description: [
+				"Draconic Evolution crafts on a Fusion Crafting Core. Place it in the middle of a free space, with room for blocks on every side. Needs a Draconium Core, see Chi."
+				""
+				"{\"text\": \"Helper page: Draconic: Fusion Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/fusion.md\"}}"
+			]
+			dependencies: [
+				"23BEAD5384228376"
+			]
+			rewards: [
+				{
+					id: "70DBB3E25066452C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "525A9790D4E3BD55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "2080A555D4B3BB05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "041A093FEE6037C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "68B60CBC27A347FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:crafting_core"
+					}
+				}
+			]
+		}
+		{
+			id: "001A7A2C9F3FE8C3"
+			title: "Injectors"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"Place Fusion Crafting Injectors a few blocks from the core, each facing it, on opposite sides. Each holds one ingredient. Send power into the injectors."
+				""
+				"{\"text\": \"Helper page: Draconic: Fusion Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/fusion.md\"}}"
+			]
+			dependencies: [
+				"460AFD0D46851A3D"
+			]
+			rewards: [
+				{
+					id: "282F2F0162BD895F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "599DA4207F75BE49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "16A9117A001471C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2B5A2D808CE24899"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "579ACB95368E5701"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:basic_crafting_injector"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "668149EDCE70693D"
+			title: "Sift an Island"
+			x: 13.1d
+			y: 4.0d
+			description: [
+				"Draconic Evolution meets Sith Companion: pressed end stone in the core and four dragon's breath in the injectors give sixteen draconium dust."
+			]
+			dependencies: [
+				"001A7A2C9F3FE8C3"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:draconium_dust"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "0C08279F1737C349"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1621EB3EDA8AAB44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dragon_breath"
+					}
+					count: 2
+				}
+				{
+					id: "0AFC92D69B9471E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "15B509209E2F4BB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2FDF16C0C1EA9B9C"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "Wings and Shulkers"
+}

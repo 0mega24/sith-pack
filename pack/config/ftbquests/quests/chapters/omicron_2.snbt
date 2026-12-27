@@ -5,104 +5,158 @@
 	group: "17D4DB4495E608DE"
 	icon: {
 		Count: 1b
-		id: "bloodmagic:soulforge"
+		id: "bloodmagic:speedrune"
 	}
 	id: "406E73B74CFDE202"
 	images: [
 		{
-			x: 10.5d
-			y: 4.425d
-			width: 24.5d
-			height: 10.325d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omicron_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "176042D385247BD4"
+			linked_quest: "65DBB86A973CEF1F"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "41A5DFBC3EFA6BA0"
+			linked_quest: "5E754B12349A0F41"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "1877ACF5DEA4CB63"
-			title: "It's a Snare"
-			x: 2.0d
-			y: 4.3d
+			id: "3D75525CFFFCB4BC"
+			title: "Need for Speed"
+			x: 14.2d
+			y: 4.0d
 			description: [
-				"Throw a Soul Snare at a hostile mob, then kill it for Demon Will. Rude, but effective."
+				"Speed Runes make the altar craft faster. Take a few Blank Runes out of the ring and put Speed Runes in their place. Before tier 3, the corners of the first ring give no bonus, so use the sides."
 			]
 			rewards: [
 				{
-					id: "2DA48493D9D43599"
+					id: "08C61EBBBDA16679"
 					type: "xp_levels"
-					xp_levels: 2
+					xp_levels: 3
 				}
 				{
-					id: "04A397AFA14EB378"
+					id: "0B0B7C443A955812"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:soulsnare"
-					}
-					count: 8
-				}
-				{
-					id: "1066687632A02775"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
+						id: "bloodmagic:blankrune"
 					}
 					count: 2
 				}
+				{
+					id: "007018BBD29BCE2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
 			]
 			tasks: [
 				{
-					id: "22B3A0CB6CDC0E8D"
+					id: "2FB59BD3F0ECF867"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:soulsnare"
+						id: "bloodmagic:speedrune"
 					}
-					count: 4L
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "40B5F1488BF9D2A5"
+			title: "Rune of Sacrifice"
+			x: 14.2d
+			y: 7.96d
+			description: [
+				"Each Rune of Sacrifice gives more LP when a mob dies for the altar, by the Dagger of Sacrifice or a ritual. Press R on it for the recipe."
+			]
+			dependencies: [
+				"3D75525CFFFCB4BC"
+			]
+			rewards: [
+				{
+					id: "2D69861773BF91FE"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 				{
-					id: "37C11F863F23D3F0"
+					id: "2B65ED29E0469432"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:basemonstersoul"
+						id: "bloodmagic:blankrune"
+					}
+					count: 2
+				}
+				{
+					id: "4D93A9768EDD5ED0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "04AFF4EB690D897F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:sacrificerune"
 					}
 				}
 			]
 		}
 		{
-			id: "5DE6AF90AD7EA390"
-			title: "Demon Workshop"
-			x: 5.4d
-			y: 4.3d
+			id: "193DBC940C4510A1"
+			title: "Self Sacrifice"
+			x: 14.8d
+			y: 9.94d
 			description: [
-				"The Hellfire Forge crafts with Demon Will, including gems, sentient tools and the crystal machines."
+				"The Rune of Self Sacrifice gives more LP for each cut of your own knife. Use these if you are the one who bleeds, and Sacrifice Runes if mobs do."
 			]
 			dependencies: [
-				"1877ACF5DEA4CB63"
+				"40B5F1488BF9D2A5"
 			]
 			rewards: [
 				{
-					id: "0ABB4ED1A8CDE261"
+					id: "105B42CB5AE02559"
 					type: "xp_levels"
 					xp_levels: 3
 				}
 				{
-					id: "667410A773702115"
+					id: "423CFCAAA1EFE691"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:lapis_lazuli"
+						id: "minecraft:cooked_beef"
 					}
 					count: 8
 				}
 				{
-					id: "52997E946CE6307B"
+					id: "69739F70BD48F106"
 					type: "item"
 					item: {
 						Count: 1b
@@ -113,42 +167,100 @@
 			]
 			tasks: [
 				{
-					id: "5525DE39C7A0D08B"
+					id: "144AF7EAF086ABEF"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:soulforge"
+						id: "bloodmagic:selfsacrificerune"
 					}
 				}
 			]
 		}
 		{
-			id: "43B266CE5C796F44"
-			title: "Will Power"
-			x: 8.8d
-			y: 4.3d
+			id: "296406B6716CFB69"
+			title: "Soak the Slate"
+			x: 14.8d
+			y: 13.9d
 			description: [
-				"The Tartaric Gem stores Demon Will. Dropped Will near you goes into it."
+				"Put a Reinforced Slate in the tier 3 altar for an Imbued Slate. The Alchemical Reaction Chamber and stronger runes need it. Fill the altar before you start; it takes a lot of LP."
 			]
 			dependencies: [
-				"5DE6AF90AD7EA390"
+				"193DBC940C4510A1"
 			]
 			rewards: [
 				{
-					id: "7287ECBDDE74261B"
+					id: "38E54809A08CEE0C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1582078F8A8AED64"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_block"
+					}
+					count: 2
+				}
+				{
+					id: "75B83AAA036F2A37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "18761B0F9E4B25A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17C48DCF54A0E2A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:infusedslate"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "4D9C1474F0AF8435"
+			title: "Rune of Capacity"
+			x: 19.2d
+			y: 13.9d
+			description: [
+				"The Rune of Capacity makes the altar hold 20 percent more LP. It is made with an Imbued Slate. Big recipes later need more than a bare altar holds, so put a few in early."
+			]
+			dependencies: [
+				"296406B6716CFB69"
+			]
+			rewards: [
+				{
+					id: "5206DA453B7ABC5A"
 					type: "xp_levels"
 					xp_levels: 3
 				}
 				{
-					id: "0650A40A21C538B3"
+					id: "1BF26D82BF4BE25F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:iron_sword"
+						id: "bloodmagic:blankrune"
 					}
+					count: 2
 				}
 				{
-					id: "481DAE1ECE4EBF22"
+					id: "6EA2FC2DBF091FBF"
 					type: "item"
 					item: {
 						Count: 1b
@@ -159,42 +271,103 @@
 			]
 			tasks: [
 				{
-					id: "507355419A080FD3"
+					id: "2C01630CE8DF2C92"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:soulgempetty"
+						id: "bloodmagic:altarcapacityrune"
 					}
 				}
 			]
 		}
 		{
-			id: "784E6E7A67AE216E"
-			title: "Sword with Feelings"
-			x: 8.8d
-			y: 6.55d
+			id: "3DA4044469E921D7"
+			title: "A Full Ring"
+			x: 18.6d
+			y: 7.96d
 			description: [
-				"The Sentient Sword collects Will from hostile mobs it kills and grows stronger with the Will you carry. It is very motivated."
+				"Swap every Blank Rune of your tier 3 altar for an upgrade rune. A good mix: Speed Runes to craft, Sacrifice or Self Sacrifice Runes to fill, and a few Capacity Runes."
 			]
 			dependencies: [
-				"43B266CE5C796F44"
+				"4D9C1474F0AF8435"
 			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "bloodmagic:speedrune"
+			}
 			rewards: [
 				{
-					id: "4C8A55F04B58B213"
+					id: "58E71DAECD1A0D0E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "26D7526A83018117"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:reinforcedslate"
+					}
+					count: 4
+				}
+				{
+					id: "1BB2C6BF8A51967F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "552F7D0511F6AC60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3B024DD9F4038D81"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "23A5B96D73AAC678"
+			title: "Rune of the Orb"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"The Rune of the Orb makes your Blood Orbs hold more LP. Your Soul Network grows with each one in the ring. It takes a Master Blood Orb, from the last page of this chapter."
+			]
+			dependencies: [
+				"3DA4044469E921D7"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "4D33C5FCD00CC496"
 					type: "xp_levels"
 					xp_levels: 4
 				}
 				{
-					id: "4BBDAD8F1B445576"
+					id: "3C976F4930B45B69"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:soulgemlesser"
+						id: "bloodmagic:blankslate"
 					}
+					count: 4
 				}
 				{
-					id: "2F6B3EB698E13916"
+					id: "5AAC3D9178033698"
 					type: "item"
 					item: {
 						Count: 1b
@@ -205,108 +378,449 @@
 			]
 			tasks: [
 				{
-					id: "66F1E757CA21F52D"
+					id: "2636793353A5C139"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:soulsword"
+						id: "bloodmagic:orbcapacityrune"
 					}
 				}
 			]
 		}
 		{
-			id: "3BE5B5D8167BF496"
-			title: "Crystal Clear"
-			x: 5.4d
-			y: 6.55d
+			id: "67C10EED86AB5A76"
+			title: "Blood Test"
+			x: 12.0d
+			y: 4.0d
 			description: [
-				"The Demon Crucible burns Will into the chunk, and the Crystallizer grows crystals from it."
+				"Right-click the ground with Arcane Ashes to draw an array. Right-click it with redstone, then with a Blank Slate. The Divination Sigil shows the LP and tier of an altar, or your own LP when used in the air."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
 			]
 			dependencies: [
-				"784E6E7A67AE216E"
+				"3D75525CFFFCB4BC"
+				"5724F4BA53D124B8"
+				"5724F4BA53D124B8"
 			]
 			rewards: [
 				{
-					id: "104FD48EDF9BAC5B"
+					id: "5D745F5F092F517F"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 3
 				}
 				{
-					id: "6760C530F3AADDC4"
+					id: "6361B8BF349BA8D6"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:amethyst_shard"
+						id: "bloodmagic:blankslate"
 					}
-					count: 8
+					count: 4
 				}
 				{
-					id: "5C38A82612EB1DD6"
+					id: "53DFAC80613421E4"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
-				}
-				{
-					id: "68B8AACD234A3974"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 3
 				}
 			]
 			tasks: [
 				{
-					id: "180EAB1FB4F82EA7"
+					id: "7F57303124CD1643"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:demoncrucible"
-					}
-				}
-				{
-					id: "2110337B276E8896"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:demoncrystallizer"
+						id: "bloodmagic:divinationsigil"
 					}
 				}
 			]
 		}
 		{
-			id: "40F5814442FF1226"
-			title: "Air Mail"
-			x: 2.0d
-			y: 6.55d
+			id: "0CA8CC101FEFB82A"
+			title: "Seer's Sigil"
+			x: 12.6d
+			y: 5.98d
 			description: [
-				"Link input and output nodes to a Master Routing Node to move items through the air. Postage is free."
+				"The Seer's Sigil shows more than the Divination Sigil: how far a craft has come and how fast the altar works. Press R on it for the recipe."
 			]
 			dependencies: [
-				"3BE5B5D8167BF496"
+				"67C10EED86AB5A76"
 			]
+			rewards: [
+				{
+					id: "5520E0D4FD434671"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "17BD8848849683D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:blankslate"
+					}
+					count: 2
+				}
+				{
+					id: "131AB5AAD3DDD10C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5D25815792B38244"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:seersigil"
+					}
+				}
+			]
+		}
+		{
+			id: "5B19BAD316FDED62"
+			title: "Tap Water"
+			x: 12.0d
+			y: 7.96d
+			description: [
+				"The Water Sigil places water and the Lava Sigil places lava, paid with LP. Most sigils start with a reagent from the Hellfire Forge, on the next page. Point the lava one away from your house and your feet."
+			]
+			dependencies: [
+				"0CA8CC101FEFB82A"
+				"5DE6AF90AD7EA390"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
-					id: "5EA88351B5CDFD42"
+					id: "2B218C603B7FCDC3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2FF7CBB02DF9E9A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:reinforcedslate"
+					}
+					count: 2
+				}
+				{
+					id: "3A6A00C3F834FB4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2C7D9A14D9777F16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:watersigil"
+					}
+				}
+				{
+					id: "3D402ED336158558"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:lavasigil"
+					}
+				}
+			]
+		}
+		{
+			id: "1D4BA21FE0A6B4F3"
+			title: "Void Sigil"
+			x: 12.6d
+			y: 9.94d
+			description: [
+				"The Void Sigil removes liquid: right-click water or lava, and the block is gone. Handy after a Lava Sigil accident."
+			]
+			dependencies: [
+				"5B19BAD316FDED62"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "35DA05CF5655118D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4DE00856255A1ED6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "7E6A0592AD7E1B60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2B5BF1FD64CE0599"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:voidsigil"
+					}
+				}
+			]
+		}
+		{
+			id: "13F3200A8C19A954"
+			title: "Frequent Flyer"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"The Air Sigil throws you forward where you look, and each use costs LP. It does not soften the landing, so aim at the sky, not at the ground."
+			]
+			dependencies: [
+				"1D4BA21FE0A6B4F3"
+				"5DE6AF90AD7EA390"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0B3C324AC45016A5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3E6D5C710971A03B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ghast_tear"
+					}
+				}
+				{
+					id: "5521147C5AC23EFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2734BC24D49348A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:airsigil"
+					}
+				}
+			]
+		}
+		{
+			id: "3324EB2F6C1DBECB"
+			title: "Green Grove"
+			x: 16.4d
+			y: 11.92d
+			description: [
+				"The Sigil of the Green Grove makes crops and saplings near you grow faster while it is on. Right-click to switch it on. It uses LP as long as it runs."
+			]
+			dependencies: [
+				"13F3200A8C19A954"
+				"5DE6AF90AD7EA390"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "052AD0D22DD59FB2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3BC3B5E1D145D18E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "16CC3C2CAC44D4DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7A64A2F886A96729"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:growthsigil"
+					}
+				}
+			]
+		}
+		{
+			id: "119DAA6989BB5788"
+			title: "Fast Miner"
+			x: 14.2d
+			y: 11.92d
+			description: [
+				"The Sigil of the Fast Miner makes you dig faster while it is on. Switch it off when you stop digging, or it keeps eating LP."
+			]
+			dependencies: [
+				"3324EB2F6C1DBECB"
+			]
+			hide_dependency_lines: true
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "602C6215C3C36EE7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "68A69B561F6DF407"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "075ED2377B90F7AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "380FAF20D0172CB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:miningsigil"
+					}
+				}
+			]
+		}
+		{
+			id: "30FCBDD1E00BDEA0"
+			title: "Magnetism"
+			x: 12.0d
+			y: 11.92d
+			description: [
+				"The Sigil of Magnetism pulls items on the ground to you while it is on. Good friends with the Fast Miner."
+			]
+			dependencies: [
+				"119DAA6989BB5788"
+				"5DE6AF90AD7EA390"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0ADFC208C8F37B6A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "618DDAF53094BA6F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "25568C716C7FFD10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4FA946AABFB4026D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:sigilofmagnetism"
+					}
+				}
+			]
+		}
+		{
+			id: "19F3AAE80FA2F4D1"
+			title: "Sigil of Holding"
+			x: 9.9d
+			y: 13.9d
+			description: [
+				"The Sigil of Holding carries several other sigils in one slot. Sneak and scroll to switch between them. Press R on it for the recipe."
+			]
+			dependencies: [
+				"30FCBDD1E00BDEA0"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "3589139B8220C220"
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
-					id: "62D36D85436B65DE"
+					id: "0E76DEC24EBA186B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:outputroutingnode"
+						id: "bloodmagic:reinforcedslate"
 					}
 					count: 2
 				}
 				{
-					id: "011088B5A5F09366"
+					id: "45788D9912AC898A"
 					type: "item"
 					item: {
 						Count: 1b
@@ -315,7 +829,7 @@
 					count: 5
 				}
 				{
-					id: "61119DA4098260C5"
+					id: "72A23F3C41132261"
 					type: "item"
 					item: {
 						Count: 1b
@@ -326,312 +840,474 @@
 			]
 			tasks: [
 				{
-					id: "5E0D6A4172CF1233"
+					id: "7773E5ED124C1F5A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:masterroutingnode"
-					}
-				}
-				{
-					id: "2B7115D6806E985E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:inputroutingnode"
+						id: "bloodmagic:sigilofholding"
 					}
 				}
 			]
 		}
 		{
-			id: "57EA389FDD07D8DF"
-			title: "Circle Time"
-			x: 12.2d
-			y: 4.3d
+			id: "41415B9C4776EEC2"
+			title: "Blood Lamp"
+			x: 7.4d
+			y: 13.9d
 			description: [
-				"Place a Master Ritual Stone with ritual stones around it, then activate it with a bound Activation Crystal. The Diviner shows the shape."
-			]
-			rewards: [
-				{
-					id: "6F1ABC0E686B2306"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "5BA020875E9CFA70"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:ritualdiviner"
-					}
-				}
-				{
-					id: "2B84BD6B94FCA7C2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "02C1BDF45006A6C0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0B9121E413EF5D7C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:masterritualstone"
-					}
-				}
-				{
-					id: "32BAB86D590EF6F4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:ritualstone"
-					}
-					count: 8L
-				}
-				{
-					id: "68CA2634A910E048"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:activationcrystalweak"
-					}
-				}
-			]
-		}
-		{
-			id: "3B25DD13BCB4D5A7"
-			title: "Ore Blender"
-			x: 15.6d
-			y: 4.3d
-			description: [
-				"The Alchemical Reaction Chamber triples ore blocks with cutting fluid, with less from raw ore. With a Sanguine Reverter it also makes blood shards."
+				"The Sigil of the Blood Lamp shoots a small light that stays where it lands. Torches you never run out of, as long as you have LP."
 			]
 			dependencies: [
-				"57EA389FDD07D8DF"
+				"19F3AAE80FA2F4D1"
 			]
+			size: 0.85d
+			optional: true
 			rewards: [
 				{
-					id: "337DFEA9D3FCC392"
+					id: "77C41D3074D9BD15"
 					type: "xp_levels"
-					xp_levels: 7
+					xp_levels: 3
 				}
 				{
-					id: "596472573E31FE07"
+					id: "021462906ADADB94"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:sanguinereverter"
-					}
-				}
-				{
-					id: "352AFB6B82A4EFF7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 7
-				}
-				{
-					id: "61095AB911B68AC4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "03B486B7AC679429"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "bloodmagic:alchemicalreactionchamber"
-					}
-				}
-			]
-		}
-		{
-			id: "7FB0098F79D9B0A0"
-			title: "Demon Vacation"
-			x: 19.0d
-			y: 4.3d
-			description: [
-				"Perform the Edge of the Hidden Realm ritual and use the pillar. Come prepared, because the locals are not friendly."
-			]
-			dependencies: [
-				"3B25DD13BCB4D5A7"
-			]
-			shape: "octagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "6D18B27485958B38"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "084C5FE6586D7EBF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:golden_apple"
+						id: "minecraft:glowstone_dust"
 					}
 					count: 8
 				}
 				{
-					id: "4A0E820E0CDF9941"
+					id: "4DA0800824F8AFC6"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:bronze_coin"
 					}
 					count: 3
-				}
-				{
-					id: "486DD592438A6A42"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "26A7204F97208922"
-					type: "dimension"
-					dimension: "bloodmagic:dungeon"
+					id: "0E8774E6E7FB94FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:bloodlightsigil"
+					}
 				}
 			]
 		}
 		{
-			id: "6984831B428806B3"
-			title: "Shard Work"
-			x: 17.3d
-			y: 6.55d
+			id: "11C2057900B2344F"
+			title: "Machined Speed"
+			x: 17.0d
+			y: 5.98d
 			description: [
-				"Hydrate Tau from the realm with Life Essence in the chamber to get Saturated Tau. Run that with the Sanguine Reverter for a chance at a shard."
+				"GregTech meets Blood Magic: in an MV Assembler, a Blank Rune, a good electronic circuit and a Reinforced Slate make two Speed Runes. No orb needed."
 			]
 			dependencies: [
-				"7FB0098F79D9B0A0"
+				"3D75525CFFFCB4BC"
 			]
 			rewards: [
 				{
-					id: "07CECDDC4162E436"
+					id: "0E7DC6A4E054A7AE"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 3
 				}
 				{
-					id: "3162B4D674DFE350"
+					id: "1789BA932818042A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:demonslate"
+						id: "gtceu:good_electronic_circuit"
+					}
+				}
+				{
+					id: "4327D9E8EDC22D4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "73AFA1396E00FCBA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:speedrune"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7DA697B02D3D68DA"
+			title: "Matrix Sacrifice"
+			x: 14.8d
+			y: 5.98d
+			description: [
+				"Three mods meet: a Blank Rune, a Prediction Matrix from Hostile Neural Networks and a Reinforced Slate in the MV Assembler make two Runes of Sacrifice."
+			]
+			dependencies: [
+				"11C2057900B2344F"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "45A6250929C2A8EE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5CAB630F39E44E41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 4
+				}
+				{
+					id: "3A99736E78029D7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4D8FA7B6F4F4A02B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:sacrificerune"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "1FCE867EE0FC4F83"
+			title: "Dagger in a Box"
+			x: 16.4d
+			y: 7.96d
+			description: [
+				"GregTech meets Blood Magic: a Blank Rune, a Sacrificial Knife and a Reinforced Slate in the MV Assembler give two Runes of Self Sacrifice."
+			]
+			dependencies: [
+				"11C2057900B2344F"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "18F71237FAC7DB62"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1C7A70BD3191F8F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:reinforcedslate"
 					}
 					count: 2
 				}
 				{
-					id: "02EA7114FF5DD5B9"
+					id: "3DDA450FE886DBCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7A03F662034FF890"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:selfsacrificerune"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0F656F4AA0CDAA79"
+			title: "Powah Charging"
+			x: 19.2d
+			y: 9.94d
+			description: [
+				"Powah meets Blood Magic: a Blank Rune, a basic Powah capacitor and a Reinforced Slate in the MV Assembler make two Charging Runes. They store LP ahead, so crafts start at once."
+			]
+			dependencies: [
+				"11C2057900B2344F"
+			]
+			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "0E17B5D6A6D6485E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "690A90ABE76D9BC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_basic"
+					}
+				}
+				{
+					id: "776D787D608AC365"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1999E64FBD492BEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:chargingrune"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0137C6931B3A9EB2"
+			title: "Bucket Runes"
+			x: 18.6d
+			y: 11.92d
+			description: [
+				"The same MV Assembler recipe with a bucket in it makes two Runes of Capacity. One slate, two runes."
+			]
+			dependencies: [
+				"11C2057900B2344F"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7535ACA01DB99130"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1C6D00338D58A7BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "7D0FAC9A316E255C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3B6FB3F29C806AC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:altarcapacityrune"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0BD204D1BD15DD87"
+			title: "Dark Gem Slates"
+			x: 12.6d
+			y: 13.9d
+			description: [
+				"EvilCraft meets Blood Magic: a Dark Power Gem in a tier 3 altar gives two Imbued Slates at once."
+			]
+			dependencies: [
+				"296406B6716CFB69"
+			]
+			rewards: [
+				{
+					id: "57A15D2846B3F06F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1AF29C84E7BDAA35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_power_gem"
+					}
+				}
+				{
+					id: "170799E9257F2718"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4A27204D5B514500"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:infusedslate"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "1A182D631CF8642B"
+			title: "Augmented Capacity"
+			x: 19.2d
+			y: 5.98d
+			description: [
+				"The Rune of Augmented Capacity makes the altar hold much more LP, and more for each one you add. It needs Demonic Slates, so a tier 4 altar."
+			]
+			dependencies: [
+				"3DA4044469E921D7"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0E4130AC98730880"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1D14BD6BE8C0807F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:altarcapacityrune"
+					}
+					count: 2
+				}
+				{
+					id: "2E193D677EEBBD46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "474597E6095795AA"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "43F8348C75F0A5FE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "770DBB027799B588"
+					id: "345ED909A1D62F68"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:weakbloodshard"
+						id: "bloodmagic:bettercapacityrune"
 					}
 				}
 			]
 		}
 		{
-			id: "6FC8D9587EB62933"
-			title: "Master Orb"
-			x: 13.9d
-			y: 6.55d
+			id: "48759D3BA09230A2"
+			title: "Reinforced Runes"
+			x: 21.4d
+			y: 5.98d
 			description: [
-				"Put a Weak Blood Shard in a tier 4 altar, which adds 28 more runes and tall pillars capped with Large Bloodstone Brick. Your architect would like a raise."
+				"Every upgrade rune has a Reinforced version that counts for more. They need a tier 5 altar and parts from the Demon Realm."
 			]
 			dependencies: [
-				"6984831B428806B3"
+				"1A182D631CF8642B"
 			]
-			shape: "diamond"
-			size: 1.35d
+			size: 0.85d
+			optional: true
 			rewards: [
 				{
-					id: "598A93A9945C8B80"
+					id: "543BF17E41237916"
 					type: "xp_levels"
-					xp_levels: 20
+					xp_levels: 5
 				}
 				{
-					id: "2A4E9EF2CB595219"
-					type: "choice"
-					table_id: 5810119079173807177L
+					id: "225092EFF6B85971"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:speedrune"
+					}
+					count: 2
 				}
 				{
-					id: "5E826CD868025FE2"
+					id: "1C490DCA22FA038F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "17FE687F701A0FEA"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
 					}
-					count: 5
-				}
-				{
-					id: "6F3EB63A132909D0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "4C3C5F1EE863F9FC"
+					id: "664B7005D5AB38E3"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:masterbloodorb"
+						id: "bloodmagic:speedrune2"
 					}
 				}
 			]
 		}
 	]
-	title: "Demon Will"
+	title: "Slates and Runes"
 }

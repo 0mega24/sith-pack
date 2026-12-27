@@ -5,33 +5,48 @@
 	group: "1254D4FEA1EE87CC"
 	icon: {
 		Count: 1b
-		id: "mysticalagriculture:inferium_essence"
+		id: "mysticalagriculture:inferium_seeds"
 	}
 	id: "2A503A9D9D394B87"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/pi_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4ABCA0647CCBD177"
+			linked_quest: "6C411AC6105D600A"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "62428604325CEEF2"
+			linked_quest: "66D28878F48704B2"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "0B87643241BBB7A1"
-			title: "Magic Dirt Juice"
-			x: 1.894d
-			y: 4.3d
+			title: "Inferium Essence"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Mine Inferium Ore or kill mobs for Inferium Essence. It is the base of everything here, so hoard it."
+				"Green dust from Inferium Ore, which hides in normal stone. Mobs drop it too. Everything in this chapter starts with it, so keep every bit."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-agriculture.md\"}}"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
 					id: "6702DACB848B92EA"
@@ -71,11 +86,11 @@
 		}
 		{
 			id: "4FA1709E3EE20416"
-			title: "Seed Money"
-			x: 5.081d
-			y: 4.3d
+			title: "Inferium Seeds"
+			x: 10.696d
+			y: 5.328d
 			description: [
-				"Craft Inferium Seeds from essence and wheat seeds. They grow more essence, which is a very good interest rate."
+				"Press R on Inferium Seeds to see the recipe: essence and plain wheat seeds. The crop grows more essence, and the essence makes more seeds."
 			]
 			dependencies: [
 				"0B87643241BBB7A1"
@@ -117,15 +132,62 @@
 			]
 		}
 		{
-			id: "0283C46265DFB407"
-			title: "Digging for Prosperity"
-			x: 8.269d
-			y: 4.3d
+			id: "5A360C7FD1246F7C"
+			title: "Plant and Wait"
+			x: 13.972d
+			y: 5.573d
 			description: [
-				"Mine Prosperity Ore deep underground. Shards make seed bases and crystals."
+				"Hoe some dirt next to water and plant the seed, like wheat. When it is grown, break it. The mistake: bone meal does nothing on these crops, so do not waste it."
 			]
 			dependencies: [
 				"4FA1709E3EE20416"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:inferium_seeds"
+			}
+			rewards: [
+				{
+					id: "4565256D1CD20143"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "53C6B4900C376C38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_hoe"
+					}
+				}
+				{
+					id: "3AC722D97EA0FB7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3ACD0A7F521DDFB6"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0283C46265DFB407"
+			title: "Prosperity Shards"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"Mine Prosperity Ore for shards. It hides low, from Y 24 down to Y -60. Press R on the ore in EMI to see it. Shards make seed bases and, later, ingots."
+			]
+			dependencies: [
+				"5A360C7FD1246F7C"
 			]
 			rewards: [
 				{
@@ -166,11 +228,13 @@
 		}
 		{
 			id: "6BA1A685AD7FE695"
-			title: "Blank Seeds"
-			x: 11.456d
-			y: 4.3d
+			title: "The Seed Base"
+			x: 17.944d
+			y: 9.862d
 			description: [
-				"Put 4 shards around wheat seeds. Every resource seed starts from this base, a humble seed with big dreams."
+				"Press R on the Prosperity Seed Base to see the recipe. It is a blank seed: the altar turns it into a dirt seed, an iron seed, a diamond seed."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-agriculture.md\"}}"
 			]
 			dependencies: [
 				"0283C46265DFB407"
@@ -213,65 +277,167 @@
 			]
 		}
 		{
-			id: "3AA34AA68ED917A4"
-			title: "Crystal Combiner"
-			x: 11.456d
-			y: 6.55d
+			id: "00248C6CE0702CB6"
+			title: "The Wand"
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"Use it to combine essence into the next tier. It wears out after 1000 uses."
+				"Craft the Wand. You click the altar with it to start a craft. A redstone signal on the altar does the same job."
 			]
 			dependencies: [
 				"6BA1A685AD7FE695"
 			]
 			rewards: [
 				{
-					id: "0CD271B196468DE4"
+					id: "22A7189A7B0042CA"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 1
 				}
 				{
-					id: "188005F908266ACD"
+					id: "184D852B9C868248"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mysticalagriculture:inferium_essence"
+						id: "minecraft:redstone"
 					}
-					count: 16
+					count: 8
 				}
 				{
-					id: "565CFEF33F1A2312"
+					id: "587937F822DF1824"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 3
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "4E1EBA89F9D03BE2"
+					id: "1C9930013B7CE2E6"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mysticalagriculture:infusion_crystal"
+						id: "mysticalagriculture:wand"
 					}
 				}
 			]
 		}
 		{
-			id: "50F27132C1F1DC9F"
-			title: "Raise the Altar"
-			x: 8.269d
-			y: 6.55d
+			id: "2ADEC73CA5895582"
+			title: "Room for an Altar"
+			x: 12.304d
+			y: 12.772d
 			description: [
-				"Put the altar in the middle and 8 pedestals around it. Start a craft with a Wand or redstone."
+				"Craft the Infusion Altar and place it in the middle of a flat, empty square, seven blocks by seven. The pedestals go around it, so keep that space clear."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture: Infusion Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/infusion-altar.md\"}}"
 			]
 			dependencies: [
-				"3AA34AA68ED917A4"
+				"00248C6CE0702CB6"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:infusion_altar"
+			}
+			rewards: [
+				{
+					id: "3B6E64DC778F5F5F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "10CC92A9FA346E8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 8
+				}
+				{
+					id: "6BACA23CEFE0BF79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "77E2B4FDB5E194B4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "02F30B725B0CA18D"
+			title: "Eight Pedestals"
+			x: 9.028d
+			y: 12.527d
+			description: [
+				"From the altar, count three blocks north, south, east and west: a pedestal on each. Then one on each diagonal, two blocks over and two across. Same height as the altar."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture: Infusion Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/infusion-altar.md\"}}"
+			]
+			dependencies: [
+				"2ADEC73CA5895582"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:infusion_pedestal"
+			}
+			rewards: [
+				{
+					id: "39513294440561F1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3B979837475B1BC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					count: 4
+				}
+				{
+					id: "60EAA51DA41FEEC0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "689141219DEFC465"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "50F27132C1F1DC9F"
+			title: "The Infusion Altar"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"The seed base goes on the altar, the other items on the pedestals, one item each. Then click the altar with the wand. If nothing happens, a pedestal is one block off."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture: Infusion Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/infusion-altar.md\"}}"
+			]
+			dependencies: [
+				"02F30B725B0CA18D"
+			]
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "6489AAD133F144AC"
@@ -331,32 +497,36 @@
 			]
 		}
 		{
-			id: "58C0F44631F67B29"
-			title: "Iron Orchard"
-			x: 5.081d
-			y: 6.55d
+			id: "330CB096C7767464"
+			title: "The First Real Seed"
+			x: 5.056d
+			y: 8.238d
 			description: [
-				"Infuse a seed base with iron and Tertium Essence on the altar. Your pickaxe can retire from iron duty."
+				"Make Dirt Seeds or Stone Seeds. Press R on one: it shows what goes on the altar and on the pedestals. The crop gives essence that you craft into the block itself."
 			]
 			dependencies: [
 				"50F27132C1F1DC9F"
 			]
+			dependency_requirement: "one_completed"
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
-					id: "37147F3B88042D3E"
+					id: "32FC2D64C006EF95"
 					type: "xp_levels"
 					xp_levels: 3
 				}
 				{
-					id: "660ECB819EFD9DF5"
+					id: "7EEC16C669253310"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "mysticalagriculture:prosperity_seed_base"
 					}
+					count: 2
 				}
 				{
-					id: "41FE98642846B1BC"
+					id: "31A214A99584E93D"
 					type: "item"
 					item: {
 						Count: 1b
@@ -367,88 +537,482 @@
 			]
 			tasks: [
 				{
-					id: "538D45B32EAACA41"
+					id: "1F38A2E9A000E10A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mysticalagriculture:iron_seeds"
+						id: "mysticalagriculture:dirt_seeds"
+					}
+				}
+				{
+					id: "6F6BBDFF77858290"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:stone_seeds"
 					}
 				}
 			]
 		}
 		{
-			id: "1885E51D3638FC57"
-			title: "Diamond Garden"
-			x: 1.894d
-			y: 6.55d
+			id: "16ABC8B79949B23C"
+			title: "Mobs Pay Too"
+			x: 2.3d
+			y: 6.5d
 			description: [
-				"Infuse a seed base with diamonds and Supremium Essence. Yes, really, you are growing diamonds."
+				"Zombies, skeletons and their friends drop Inferium Essence now and then. One night of fighting fills a pocket."
 			]
 			dependencies: [
-				"58C0F44631F67B29"
+				"0B87643241BBB7A1"
 			]
+			shape: "pentagon"
 			rewards: [
 				{
-					id: "3A9394856420FC26"
+					id: "2BCE69010F09CE86"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 2
 				}
 				{
-					id: "0AD9EE2DA37CA4FC"
+					id: "2763B2549197B030"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:diamond"
+						id: "mysticalagriculture:inferium_essence"
 					}
-					count: 2
+					count: 8
 				}
 				{
-					id: "7DC8638A02ABC3B0"
+					id: "6C1A751F8C241546"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 5
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1BFD0747A8EAEC51"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:zombie"}
+					}
+				}
+			]
+		}
+		{
+			id: "4F2871EA3C1884A6"
+			title: "Nine in a Block"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Craft nine essence into an Inferium Block to save room in the chest. It crafts back into essence whenever you want."
+			]
+			dependencies: [
+				"0B87643241BBB7A1"
+			]
+			rewards: [
+				{
+					id: "35FC9C39F9E52F25"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 				{
-					id: "533F1A14BFDEAC88"
+					id: "5032AE86CF84FA80"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 8
+				}
+				{
+					id: "5C5D874B245F84F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "4F91B50D6FA6545E"
+					id: "62874EB9772EDD67"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mysticalagriculture:diamond_seeds"
+						id: "mysticalagriculture:inferium_block"
 					}
 				}
 			]
 		}
 		{
-			id: "75A3FB05FBF7C840"
-			title: "Fancy Dirt"
-			x: 14.963d
-			y: 4.3d
+			id: "1E9C1F73071268BF"
+			title: "Bottled Experience"
+			x: 5.071d
+			y: 4.0d
 			description: [
-				"Right-click farmland with essence. Resource crops give a second seed only on essence farmland."
+				"GregTech meets Mystical Agriculture: the LV Assembler fills glass bottles with Inferium Essence and gives Bottles o' Enchanting. Any essence farm is now an experience farm."
 			]
-			optional: true
+			dependencies: [
+				"0B87643241BBB7A1"
+			]
 			rewards: [
 				{
-					id: "22B4B9DE38E2E075"
+					id: "06471F8E4D5C7508"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4040417A13D1B247"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "0B3C168533ADA1ED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1DFF965B816B0590"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "2177CAE2466A23DE"
+			title: "Ore in Other Worlds"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Mystical Agradditions adds Inferium and Prosperity Ore to the Nether and the End. Mine it there when the Overworld runs dry."
+			]
+			dependencies: [
+				"0283C46265DFB407"
+			]
+			rewards: [
+				{
+					id: "1FCAA28438DCB58A"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "2E748DA79043357E"
+					id: "32AB12EEFE4B95A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					count: 4
+				}
+				{
+					id: "13CD2D2287C6D239"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "319D2C20075DF2E7"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+		}
+		{
+			id: "2DCE2C736AE6F3AB"
+			title: "Seed Bases by Machine"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"GregTech meets Mystical Agriculture: the LV Assembler makes seed bases from shards and wheat seeds, more of them than the crafting grid does. Press R on the base to see it."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-agriculture.md\"}}"
+			]
+			dependencies: [
+				"6BA1A685AD7FE695"
+			]
+			rewards: [
+				{
+					id: "1B42746E5EC6BA73"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "311260E292851400"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					count: 4
+				}
+				{
+					id: "01851C8C27D74153"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5E709FE586EF6F18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_seed_base"
+					}
+					count: 6L
+				}
+			]
+		}
+		{
+			id: "24A7A8B9F8DB615E"
+			title: "Wood Seeds"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"A field that grows logs. Handy when the nearest forest is far, or when you cut it all down."
+			]
+			dependencies: [
+				"330CB096C7767464"
+			]
+			rewards: [
+				{
+					id: "1F63091E975CD627"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4C856191B60E0910"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_sapling"
+					}
+					count: 4
+				}
+				{
+					id: "34C585F202547B15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6043CDE5A21A6871"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:wood_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "3BD3139888AE4963"
+			title: "Dirt on Demand"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Harvest your dirt or stone crop and craft the essence into blocks. Press U on the essence to see how much it gives. A builder never runs out again."
+			]
+			dependencies: [
+				"24A7A8B9F8DB615E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "70CE80892B42B639"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "62881A43831C52DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 8
+				}
+				{
+					id: "74A9274AA54FDC75"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "145F031FC6BF814F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dirt"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "1357FD90DBA16E3D"
+			title: "Ice Seeds"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Ice from a field, in any biome. Press U on Ice Essence to see all the cold things it makes."
+			]
+			dependencies: [
+				"24A7A8B9F8DB615E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7A321820C6A0B9BE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "57021087E9946C1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:packed_ice"
+					}
+					count: 4
+				}
+				{
+					id: "1AC13A2EBB52B840"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "07DA5AABA1C654B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:ice_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "2DCFB230D167C44F"
+			title: "Deepslate Seeds"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"The dark stone from deep down, without the long walk. Good for building, and some recipes want it."
+			]
+			dependencies: [
+				"24A7A8B9F8DB615E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "087EAB5CF594FAD1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3D4864589536E67E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobbled_deepslate"
+					}
+					count: 16
+				}
+				{
+					id: "64DBD0E6FC222152"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "043E0C2C381D074C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:deepslate_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "7DCD4E50C5AA6BBC"
+			title: "Nine by Nine"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"One water block keeps the farmland wet for four blocks around it. So a square of nine by nine with water in the middle is the classic field."
+			]
+			dependencies: [
+				"4FA1709E3EE20416"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:water_bucket"
+			}
+			rewards: [
+				{
+					id: "42C7C8E4E70A20A2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "684E22E227727778"
 					type: "item"
 					item: {
 						Count: 1b
@@ -456,53 +1020,55 @@
 					}
 				}
 				{
-					id: "617EBF3101695D63"
+					id: "36503C00C0F186AD"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 2
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "6B66AA288FF988B6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:inferium_farmland"
-					}
-					count: 8L
+					id: "6DD2265354172785"
+					type: "checkmark"
 				}
 			]
 		}
 		{
-			id: "6A47330C7251D7F1"
-			title: "Splash Zone"
-			x: 18.788d
-			y: 4.3d
+			id: "21B616758CB1CA64"
+			title: "Walk, Do Not Jump"
+			x: 12.786d
+			y: 4.0d
 			description: [
-				"Fill the can at a water source, then hold right-click on crops to speed them up. Your wrist is the engine."
+				"Jumping on farmland turns it back into dirt and pops the seed out. Walk on it, or lay a path of slabs between the rows."
 			]
-			optional: true
+			dependencies: [
+				"7DCD4E50C5AA6BBC"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:oak_slab"
+			}
 			rewards: [
 				{
-					id: "3AD20737B0E07B44"
+					id: "5768295783F370E6"
 					type: "xp_levels"
 					xp_levels: 1
 				}
 				{
-					id: "76C79333F882E249"
+					id: "7FCCB31AD65405FD"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:bone_meal"
+						id: "minecraft:oak_slab"
 					}
 					count: 16
 				}
 				{
-					id: "29811EFCE90FAA5C"
+					id: "47250872FCAF035D"
 					type: "item"
 					item: {
 						Count: 1b
@@ -513,40 +1079,88 @@
 			]
 			tasks: [
 				{
-					id: "03E7B90FD028C42F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:watering_can"
-					}
+					id: "2ED95990696006D8"
+					type: "checkmark"
 				}
 			]
 		}
 		{
-			id: "74D7AE4BE4E14E9A"
-			title: "Instant Crops"
-			x: 14.963d
-			y: 6.55d
+			id: "001F8A33FE694411"
+			title: "Crops Need Light"
+			x: 15.357d
+			y: 4.0d
 			description: [
-				"Bone meal does nothing on resource crops. This fertilizer grows them at once, for farmers who skip the waiting part."
+				"Like wheat, these crops stop growing in the dark. Put torches around a field underground."
 			]
-			optional: true
+			dependencies: [
+				"5A360C7FD1246F7C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:torch"
+			}
 			rewards: [
 				{
-					id: "77F8699DE43DDE08"
+					id: "36940431D82B87DC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "384A2395D16A8E1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "6A2FB07F029A1B50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "429D393CEEC55259"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2C03D887E6D25E8C"
+			title: "The Sickle"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Swing a sickle at a grown crop and it breaks the crops around it too. You still plant again by hand. A Scythe does it better: right-click, and the plants stay in the ground."
+			]
+			dependencies: [
+				"5A360C7FD1246F7C"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "152490C610401AA1"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "04BD57FD4AAC8458"
+					id: "5E077547FFCDB39F"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:diamond"
+						id: "mysticalagriculture:inferium_essence"
 					}
+					count: 8
 				}
 				{
-					id: "62ED6542F281FD43"
+					id: "72A328B0AEBE5A79"
 					type: "item"
 					item: {
 						Count: 1b
@@ -557,88 +1171,53 @@
 			]
 			tasks: [
 				{
-					id: "5AA6AC2D3A3468A9"
+					id: "34EFFC2CB1C563D0"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mysticalagriculture:mystical_fertilizer"
+						id: "mysticalagriculture:inferium_sickle"
 					}
-					count: 4L
+				}
+				{
+					id: "5F4C9326CF5CAA06"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:diamond_sickle"
+					}
 				}
 			]
 		}
 		{
-			id: "03431BB2CDD122DD"
-			title: "Boost From Below"
-			x: 18.788d
-			y: 6.55d
+			id: "245E33FD2799949E"
+			title: "Horn of the Wild"
+			x: 20.5d
+			y: 4.0d
 			description: [
-				"Put it below the farmland. It speeds up the first plant above it, and you can stack several."
+				"Botania meets Mystical Agriculture: blow the Horn of the Wild near a field and it breaks the plants all around you. Mind the flowers you wanted to keep."
 			]
+			dependencies: [
+				"2C03D887E6D25E8C"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
-					id: "2BB9523C717442A2"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "6C09B887F12F85D2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:mystical_fertilizer"
-					}
-					count: 2
-				}
-				{
-					id: "583437DDA9A1BE7F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "4ED20BD6762871E6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:inferium_growth_accelerator"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "61B6FD3E7E6A5060"
-			title: "Frame Job"
-			x: 1.894d
-			y: 9.8d
-			description: [
-				"Craft the core of the Mystical machines, such as the reprocessor, harvester and soul extractor."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "2D3D05445AD97476"
+					id: "274BF94E0C0372D1"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "0B019E3A31716D97"
+					id: "45ADD2F6A696A763"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:iron_ingot"
+						id: "minecraft:wheat_seeds"
 					}
 					count: 8
 				}
 				{
-					id: "35CBD02D679EF909"
+					id: "59E48B4D9CD0D13A"
 					type: "item"
 					item: {
 						Count: 1b
@@ -649,330 +1228,109 @@
 			]
 			tasks: [
 				{
-					id: "5445E15AC506D205"
+					id: "5A768415279DFA0E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mysticalagriculture:machine_frame"
+						id: "botania:horn_grass"
 					}
 				}
 			]
 		}
 		{
-			id: "58270C6C244E170F"
-			title: "Robot Farmhand"
-			x: 5.081d
-			y: 9.8d
+			id: "51BE6F8192277454"
+			title: "R on a Seed"
+			x: 20.7d
+			y: 11.5d
 			description: [
-				"The Harvester burns solid fuel, harvests grown crops and replants them. It never asks for a lunch break."
+				"Search a seed in EMI and press R: you see the altar recipe, the middle item and the eight pedestal items. On any essence, U shows everything it makes."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-agriculture.md\"}}"
 			]
 			dependencies: [
-				"61B6FD3E7E6A5060"
+				"6BA1A685AD7FE695"
 			]
-			optional: true
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:prosperity_seed_base"
+			}
 			rewards: [
 				{
-					id: "03103191CCC8F3DC"
+					id: "1D1E97531F533A90"
 					type: "xp_levels"
-					xp_levels: 4
+					xp_levels: 1
 				}
 				{
-					id: "6FBA9EA62AD7BA96"
+					id: "6A80085AF354D8D2"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:coal_block"
+						id: "mysticalagriculture:inferium_essence"
 					}
 					count: 8
 				}
 				{
-					id: "323BC0BFD1E5763A"
+					id: "39C2C49B8E70A374"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "1BB5470E27AAEE9C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:harvester"
-					}
-				}
-			]
-		}
-		{
-			id: "0B332185B666F0D9"
-			title: "Trade Up"
-			x: 8.078d
-			y: 9.8d
-			description: [
-				"Craft 4 lower essence with an Infusion Crystal in a crafting grid to get the next tier."
-			]
-			rewards: [
-				{
-					id: "0EFBA0A175C2EEED"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "2123241AD63D5980"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:prosperity_shard"
-					}
-					count: 8
-				}
-				{
-					id: "2D7F7B75C1C9EC22"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "543C66EFA2CD0381"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:prudentium_essence"
-					}
-					count: 32L
-				}
-			]
-		}
-		{
-			id: "1B5A52F08B3B60F9"
-			title: "Third Tier's Charm"
-			x: 10.883d
-			y: 9.8d
-			description: [
-				"Make Tertium Essence for iron and many other metal seeds."
-			]
-			dependencies: [
-				"0B332185B666F0D9"
-			]
-			rewards: [
-				{
-					id: "7B5FCDBA5272C63E"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "37AA021597C6B8EA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:prudentium_essence"
-					}
-					count: 8
-				}
-				{
-					id: "2F71489820BB28FA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "4241C80B9CE7A40F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:tertium_essence"
-					}
-					count: 32L
-				}
-			]
-		}
-		{
-			id: "58CB8790CEC20679"
-			title: "Imperial Ambitions"
-			x: 13.688d
-			y: 9.8d
-			description: [
-				"Tier 4 essence unlocks seeds such as gold and blaze."
-			]
-			dependencies: [
-				"1B5A52F08B3B60F9"
-			]
-			rewards: [
-				{
-					id: "76352FBE41373355"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "148AFF68CE448A58"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:tertium_essence"
-					}
-					count: 8
-				}
-				{
-					id: "22F3FA84425310DE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "51B0ED58DC96F729"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "009CF17C0CAF2DCD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:imperium_essence"
-					}
-					count: 32L
+					id: "4FC58F8990C39BB7"
+					type: "checkmark"
 				}
 			]
 		}
 		{
-			id: "54E61A7DFA27C38A"
-			title: "Supreme Juice"
-			x: 16.492d
-			y: 9.8d
+			id: "51D74B02E4CFB33F"
+			title: "A Lever Instead"
+			x: 15.357d
+			y: 14.0d
 			description: [
-				"Supremium opens diamond seeds, the Master Crystal, Supremium gear and Awakening. It really does live up to the name."
+				"Put a lever or a button next to the altar. One click starts the craft, just like the wand, and later a machine can do the clicking."
 			]
 			dependencies: [
-				"58CB8790CEC20679"
+				"00248C6CE0702CB6"
 			]
-			shape: "diamond"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:lever"
+			}
 			rewards: [
 				{
-					id: "7A5609F3BBB8088B"
+					id: "58228F3F3CCE3768"
 					type: "xp_levels"
-					xp_levels: 10
+					xp_levels: 1
 				}
 				{
-					id: "0AB829A268F396D5"
+					id: "313ED9F57076FC85"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "mysticalagriculture:imperium_essence"
+						id: "minecraft:lever"
 					}
-					count: 8
 				}
 				{
-					id: "100C5B0B29096703"
-					type: "choice"
-					table_id: 2393940491549531312L
-				}
-				{
-					id: "45D79826264F0C1F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "414A554FF484D03C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "4831370FBCA700F1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:supremium_essence"
-					}
-					count: 32L
-				}
-			]
-		}
-		{
-			id: "4C9AEBDAEF9BC098"
-			title: "Forever Crystal"
-			x: 19.297d
-			y: 9.8d
-			description: [
-				"The Master Infusion Crystal never wears out. Finally, a lifetime warranty that means it."
-			]
-			dependencies: [
-				"54E61A7DFA27C38A"
-			]
-			rewards: [
-				{
-					id: "1DCA23E787F98B02"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "62902E1E2D15FDF4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:supremium_essence"
-					}
-					count: 4
-				}
-				{
-					id: "1A2F8F9A0F44ED35"
+					id: "1F84FC1FC0B66D7D"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
-				}
-				{
-					id: "38540EB182DF0DBC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "74B4F07720BBFCFC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:master_infusion_crystal"
-					}
+					id: "31CEF7C34C3F130A"
+					type: "checkmark"
 				}
 			]
 		}

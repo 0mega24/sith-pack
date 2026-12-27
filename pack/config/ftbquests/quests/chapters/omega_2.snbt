@@ -10,26 +10,33 @@
 	id: "051D0942D35D6DAF"
 	images: [
 		{
-			x: 10.5d
-			y: 5.55d
-			width: 24.5d
-			height: 12.95d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omega_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "23DF613AB329A8C0"
+			linked_quest: "01F5EC5D3F4699C4"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "29C64DC6481CD217"
 			title: "The First Torch"
-			x: 1.575d
-			y: 4.3d
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"Made on day one, wanted again on the last day."
-				"Helps with: Trophy of Wasted Time. It replaces one Ultimate Singularity."
+				"Three torches, a glass bottle and a plank, from your first day in Alpha. Lost it? Make another. It goes at the start of the shelf."
 			]
 			rewards: [
 				{
@@ -69,11 +76,13 @@
 		{
 			id: "79F1886B8957AC2A"
 			title: "Front Door Key"
-			x: 4.125d
-			y: 4.3d
+			x: 4.218d
+			y: 11.3d
 			description: [
-				"The key to a house worth filling."
-				"Helps with: Hoarding License. It replaces four of the nine Million Furnaces."
+				"A gold ingot, a drawer Upgrade Template and a tripwire hook, top to bottom. Storage Drawers meets the plain game. It opens nothing. It proves you live here."
+			]
+			dependencies: [
+				"29C64DC6481CD217"
 			]
 			rewards: [
 				{
@@ -113,11 +122,13 @@
 		{
 			id: "7057DDC0FF62F044"
 			title: "Blue-Ribbon Potato Sack"
-			x: 6.675d
-			y: 4.3d
+			x: 5.836d
+			y: 9.15d
 			description: [
-				"64 potatoes in, worth 128 in the compressor."
-				"Helps with: Golden Potato. It replaces half of the million potatoes."
+				"Seven crates of potatoes, some paper and some string. It does nothing for the million potatoes in Golden Potato. It only looks proud."
+			]
+			dependencies: [
+				"79F1886B8957AC2A"
 			]
 			rewards: [
 				{
@@ -157,11 +168,13 @@
 		{
 			id: "7F35C4C0C6A22576"
 			title: "Foreman's Tag"
-			x: 9.225d
-			y: 4.3d
+			x: 7.455d
+			y: 11.3d
 			description: [
-				"Proof of a proper hole in the ground."
-				"Helps with: Monument to Dirt. It replaces three of the four terrasteel blocks."
+				"An iron ingot on top, cobblestone at both sides of a GregTech bronze plate, dirt below. Proof of a proper hole in the ground."
+			]
+			dependencies: [
+				"7057DDC0FF62F044"
 			]
 			rewards: [
 				{
@@ -201,11 +214,13 @@
 		{
 			id: "259759D98F9F83F0"
 			title: "Range Safety Card"
-			x: 1.575d
-			y: 6.55d
+			x: 9.073d
+			y: 9.15d
 			description: [
-				"Signed by nobody, laminated by hand."
-				"Helps with: Gun Permit. It replaces three of the four diamond ammo crates."
+				"Three paper on top, iron nuggets at both sides of a Target block, gunpowder below. Signed by nobody, laminated by hand."
+			]
+			dependencies: [
+				"7F35C4C0C6A22576"
 			]
 			rewards: [
 				{
@@ -245,11 +260,13 @@
 		{
 			id: "1A5137367C7361E0"
 			title: "Map of Nowhere"
-			x: 4.125d
-			y: 6.55d
+			x: 10.691d
+			y: 11.3d
 			description: [
-				"It shows every place you have not been."
-				"Helps with: Bucket of Nothing. It replaces four large spatial cells."
+				"A map in the middle, with a compass, a recovery compass, an ender pearl, Waystones warp dust and paper around it. Press R for the places. It shows where you have not been."
+			]
+			dependencies: [
+				"259759D98F9F83F0"
 			]
 			rewards: [
 				{
@@ -289,11 +306,13 @@
 		{
 			id: "4F11BA594E0AFFFB"
 			title: "Librarian's Bookmark"
-			x: 6.675d
-			y: 6.55d
+			x: 12.309d
+			y: 9.15d
 			description: [
-				"Marks page 1 of far too many."
-				"Helps with: Encyclopedia of Too Much. It replaces six of the eight echoing shelves."
+				"An Apotheosis Library in the middle, lapis on top, string at the sides, red wool below. Yes, the whole library goes in. Marks page 1 of far too many."
+			]
+			dependencies: [
+				"1A5137367C7361E0"
 			]
 			rewards: [
 				{
@@ -333,11 +352,13 @@
 		{
 			id: "69186AA9E28E3127"
 			title: "Ender Passport"
-			x: 9.225d
-			y: 6.55d
+			x: 13.927d
+			y: 11.3d
 			description: [
-				"Stamped in two dimensions."
-				"Helps with: Seal Battle."
+				"A book with obsidian, an eye of ender, blaze powder, a ghast tear and chorus fruit around it. The Seal of Battle eats one, so make two: one for the seal, one for the shelf."
+			]
+			dependencies: [
+				"4F11BA594E0AFFFB"
 			]
 			rewards: [
 				{
@@ -377,11 +398,13 @@
 		{
 			id: "79796B7D22A66913"
 			title: "Breakfast Program"
-			x: 1.575d
-			y: 8.8d
+			x: 15.545d
+			y: 9.15d
 			description: [
-				"10 PRINT TOAST."
-				"Helps with: Self Aware Toaster. It replaces two of the four Self Aware models."
+				"A ComputerCraft floppy disk with bread above and below it and redstone at the sides. 10 PRINT TOAST."
+			]
+			dependencies: [
+				"69186AA9E28E3127"
 			]
 			rewards: [
 				{
@@ -421,11 +444,13 @@
 		{
 			id: "76212350371EE627"
 			title: "Rubber Tongue Guard"
-			x: 4.125d
-			y: 8.8d
+			x: 17.164d
+			y: 11.3d
 			description: [
-				"Safety first, licking second."
-				"Helps with: Do Not Lick Battery. It replaces six of the ten nitro cells."
+				"GregTech meets Powah: GregTech rubber plates around a basic Powah battery, a slime ball below. Press R for the shape. Safety first, licking second."
+			]
+			dependencies: [
+				"79796B7D22A66913"
 			]
 			rewards: [
 				{
@@ -465,11 +490,13 @@
 		{
 			id: "0FAB6AA2CB137432"
 			title: "Shoebox of Receipts"
-			x: 6.675d
-			y: 8.8d
+			x: 18.782d
+			y: 9.15d
 			description: [
-				"Every bolt, in no order."
-				"Helps with: Gregtech Tax Return. It replaces six computation arrays."
+				"Paper around a GregTech basic circuit, with brown wool and a steel plate in the bottom row. Every bolt you ever made, in no order."
+			]
+			dependencies: [
+				"76212350371EE627"
 			]
 			rewards: [
 				{
@@ -507,13 +534,73 @@
 			]
 		}
 		{
+			id: "32B1050C6BFFD325"
+			title: "The Shelf"
+			x: 20.4d
+			y: 11.3d
+			description: [
+				"Pick a wall where people walk past. Hang one item frame for each keepsake and put them in, in chapter order. Leave room: more are coming."
+			]
+			dependencies: [
+				"0FAB6AA2CB137432"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:item_frame"
+			}
+			rewards: [
+				{
+					id: "53933BACC1B9CE78"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2F1C4EFC0D9D7CD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glow_item_frame"
+					}
+					count: 4
+				}
+				{
+					id: "7B23E156002BBA93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "61A4ABE803A29FF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0F6CB8F6DB41C381"
+					type: "checkmark"
+				}
+			]
+		}
+		{
 			id: "7AA26B8DC68DFF13"
 			title: "Containment Lid"
-			x: 9.225d
-			y: 8.8d
+			x: 20.6d
+			y: 4.0d
 			description: [
-				"Rated for one small singularity."
-				"Helps with: Black Hole in a Jar. It replaces five of the eight infinite cells."
+				"Mekanism: two steel casings with an HDPE sheet between them on top, glass below that, a refined obsidian ingot at the bottom. Rated for one small singularity."
+			]
+			dependencies: [
+				"0FAB6AA2CB137432"
 			]
 			rewards: [
 				{
@@ -553,11 +640,13 @@
 		{
 			id: "2AF095A065DA516A"
 			title: "Florist's Ribbon"
-			x: 11.775d
-			y: 4.3d
+			x: 2.4d
+			y: 6.0d
 			description: [
-				"Holds a bouquet too large for hands."
-				"Helps with: Flower Power Bouquet. It replaces five gaiasteel blocks."
+				"Botania: mana string around a pink tulip, with a manasteel ingot below. Holds a bouquet too large for hands."
+			]
+			dependencies: [
+				"7057DDC0FF62F044"
 			]
 			rewards: [
 				{
@@ -597,11 +686,13 @@
 		{
 			id: "65E52B10736335FA"
 			title: "Hall Pass, Signed by a Wixie"
-			x: 14.325d
-			y: 4.3d
+			x: 12.671d
+			y: 15.8d
 			description: [
-				"The signature is a small paw print."
-				"Helps with: Arcane Homework. It replaces one of the two 256k source cells."
+				"Ars Nouveau: paper in the Enchanting Apparatus, with two source gems, a feather and an ink sac on the pedestals. The signature is a small paw print."
+			]
+			dependencies: [
+				"4F11BA594E0AFFFB"
 			]
 			rewards: [
 				{
@@ -641,11 +732,13 @@
 		{
 			id: "1D753A83E7E3A6FA"
 			title: "Pen That Writes in Red"
-			x: 16.875d
-			y: 4.3d
+			x: 11.5d
+			y: 13.45d
 			description: [
-				"The ink is not ink."
-				"Helps with: Blood Contract. It replaces four of the five top capacity runes."
+				"Blood Magic: a Weak Blood Orb with redstone at the sides, a feather on top and an iron nugget below. The ink is not ink."
+			]
+			dependencies: [
+				"4F11BA594E0AFFFB"
 			]
 			rewards: [
 				{
@@ -685,11 +778,13 @@
 		{
 			id: "39E422AB7CD5AFEB"
 			title: "Apology Letter to a Seed"
-			x: 19.425d
-			y: 4.3d
+			x: 4.675d
+			y: 13.45d
 			description: [
-				"Dear Seed, we are sorry."
-				"Helps with: Seed of Regret. It replaces four insanium gemstone blocks."
+				"Mystical Agriculture: soulium dust in the middle, with seeds, inferium essence, a poppy and paper around it. Press R for the shape. Dear Seed, we are sorry."
+			]
+			dependencies: [
+				"7057DDC0FF62F044"
 			]
 			rewards: [
 				{
@@ -729,11 +824,13 @@
 		{
 			id: "383A40F3DECEA2BA"
 			title: "Tiny Picket Sign"
-			x: 11.775d
-			y: 6.55d
+			x: 2.4d
+			y: 4.0d
 			description: [
-				"FAIR POLLEN NOW."
-				"Helps with: Bee Union Card. It replaces two of the top hive upgrades."
+				"Three paper on top, honeycomb at both sides of a dandelion, a stick below. For the bees of Rho. FAIR POLLEN NOW."
+			]
+			dependencies: [
+				"7057DDC0FF62F044"
 			]
 			rewards: [
 				{
@@ -773,11 +870,13 @@
 		{
 			id: "540D7B6E21CDFB59"
 			title: "The One Piece of Paper"
-			x: 14.325d
-			y: 6.55d
+			x: 20.6d
+			y: 6.0d
 			description: [
-				"There is only one. In every timeline."
-				"Helps with: Quantum Paperweight. It replaces eight data entanglers."
+				"One paper in a corner and one AE2 Calculation Processor in the middle. There is only one. In every timeline."
+			]
+			dependencies: [
+				"0FAB6AA2CB137432"
 			]
 			rewards: [
 				{
@@ -817,11 +916,13 @@
 		{
 			id: "0D3AD1D0F3E7129D"
 			title: "Zombie Exit Interview"
-			x: 16.875d
-			y: 6.55d
+			x: 9.225d
+			y: 13.45d
 			description: [
-				"Reason for leaving: sunlight."
-				"Helps with: Seal Harvest."
+				"A blank Hostile Neural Networks data model with paper, rotten flesh, ink, a feather and a bone. The Seal of Harvest eats one, so make two. Reason for leaving: sunlight."
+			]
+			dependencies: [
+				"259759D98F9F83F0"
 			]
 			rewards: [
 				{
@@ -861,11 +962,13 @@
 		{
 			id: "4F15141A1ECC0DBC"
 			title: "The Red Button"
-			x: 19.425d
-			y: 6.55d
+			x: 16.05d
+			y: 13.45d
 			description: [
-				"It does nothing. Everyone presses it."
-				"Helps with: Seal Machines."
+				"A stone button on top, red concrete at both sides of a Just Dire Things Ferricore ingot, a redstone block below. The Seal of Machines eats one. Everyone presses it."
+			]
+			dependencies: [
+				"76212350371EE627"
 			]
 			rewards: [
 				{
@@ -905,11 +1008,13 @@
 		{
 			id: "2D5A110D3039D044"
 			title: "Runner-Up Crown"
-			x: 11.775d
-			y: 8.8d
+			x: 6.95d
+			y: 13.45d
 			description: [
-				"For everything that lost to you."
-				"Helps with: Seal Battle."
+				"A Wither Skeleton skull in a cup of gold: two gold nuggets on top, gold ingots around and below. The Seal of Battle eats one, so make two. For everything that lost to you."
+			]
+			dependencies: [
+				"259759D98F9F83F0"
 			]
 			rewards: [
 				{
@@ -949,11 +1054,13 @@
 		{
 			id: "7E479154639DF170"
 			title: "Pinch of Chaos Salt"
-			x: 14.325d
-			y: 8.8d
+			x: 13.775d
+			y: 13.45d
 			description: [
-				"Add to taste. Then run."
-				"Helps with: Chaos Snack. It replaces four of the eight stable chaos."
+				"Dragon's breath on top, Draconium dust at both sides of a glass bottle, sugar below. Add to taste. Then run."
+			]
+			dependencies: [
+				"69186AA9E28E3127"
 			]
 			rewards: [
 				{
@@ -993,11 +1100,13 @@
 		{
 			id: "54EC1DFF6C9E542F"
 			title: "Casserole Lid"
-			x: 16.875d
-			y: 8.8d
+			x: 20.6d
+			y: 13.45d
 			description: [
-				"Heavier than the kitchen."
-				"Helps with: Neutron Casserole. It replaces four neutron gears."
+				"Avaritia meets a plain cauldron: a Diamond Lattice on top, iron ingots at both sides of the cauldron. Heavier than the kitchen."
+			]
+			dependencies: [
+				"32B1050C6BFFD325"
 			]
 			rewards: [
 				{
@@ -1037,11 +1146,13 @@
 		{
 			id: "3914DE975DBEAA9E"
 			title: "The Last Excuse"
-			x: 19.425d
-			y: 8.8d
+			x: 18.325d
+			y: 13.45d
 			description: [
-				"Just one more machine, then bed."
-				"Helps with: Overkill Ingot. It replaces two of the four infinity blocks."
+				"The three circuits of Psi, a clock and dirt, in a frame of paper. Press R for the shape. Just one more machine, then bed."
+			]
+			dependencies: [
+				"32B1050C6BFFD325"
 			]
 			rewards: [
 				{
@@ -1078,6 +1189,205 @@
 				}
 			]
 		}
+		{
+			id: "32D53A96C6A91F80"
+			title: "Item Frame"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Eight sticks around leather. Place it on a wall, then right-click it with a keepsake. Click again to turn it. Hit it and the keepsake falls out."
+			]
+			dependencies: [
+				"79F1886B8957AC2A"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "06A0179D9EDE6F96"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "18369991554CF4A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 4
+				}
+				{
+					id: "4E70C4E83F9B6F3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6DBC2E46A2E49466"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:item_frame"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3CA18FB9FE7D687C"
+			title: "A Frame That Glows"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"An item frame and a glow ink sac. The keepsake stays bright at night, with no torch next to it."
+			]
+			dependencies: [
+				"32D53A96C6A91F80"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "1457B0F940305281"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "265F6F150C7CA61A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glow_ink_sac"
+					}
+					count: 4
+				}
+				{
+					id: "03C55516D4897FFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "00C51387A289AAA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glow_item_frame"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "325CAA8014401C19"
+			title: "On a Pedestal"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"Extended Crafting meets a museum: its Pedestal holds one item and shows it on top. Right-click with a keepsake to put it on."
+			]
+			dependencies: [
+				"32D53A96C6A91F80"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "50C2226EE7D653C6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "71650C72641C6C6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:black_iron_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "54580BA7C38C0314"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1E2BDDA6D787DEFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:pedestal"
+					}
+				}
+			]
+		}
+		{
+			id: "64FDAD78732E291E"
+			title: "Arcane Pedestal"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"Ars Nouveau's pedestal shows an item too. Keep it away from the Enchanting Apparatus, or your keepsake ends up in a recipe."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau: Enchanting Apparatus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/ars-apparatus.md\"}}"
+			]
+			dependencies: [
+				"32D53A96C6A91F80"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "056D18E6D464F0F1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2032259E5360E26A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "51F4F4331468F795"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "185D438AF794D0AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:arcane_pedestal"
+					}
+				}
+			]
+		}
 	]
-	title: "Keepsake Shelf"
+	title: "The Keepsake Shelf"
 }

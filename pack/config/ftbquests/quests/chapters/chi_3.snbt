@@ -1,0 +1,1387 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "chi_3"
+	group: "481C1D159629642A"
+	icon: {
+		Count: 1b
+		id: "draconicevolution:energy_core"
+	}
+	id: "5AFCD532DFBC8DA8"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/chi_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "3353E253E62725E4"
+			linked_quest: "03A41BAF52D46883"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "6A72A80BFFB78559"
+			linked_quest: "6BCF3CDB18927C28"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "3A219D4EF407024F"
+			title: "Wireless Power"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"The Wyvern Energy Controller goes into Wyvern tools, and two go into the Energy Core. Relay crystals pass power to each other through the air: place two, a little apart, and link them."
+			]
+			rewards: [
+				{
+					id: "7AAD30B63FDD2C67"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6C5574250CCA9F0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 8
+				}
+				{
+					id: "7F6DD3D6EE13EDB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "39DC83F01289834D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:wyvern_energy_core"
+					}
+				}
+				{
+					id: "1FAE101A8F72365F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:basic_relay_crystal"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "189D6DF90031AFC5"
+			title: "The Energy Core"
+			x: 10.696d
+			y: 5.328d
+			description: [
+				"Make the Energy Core block. It is the heart of a battery that can hold more power than all your cubes together. Press R for the recipe."
+				""
+				"{\"text\": \"Helper page: Draconic: Energy Core\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/energy-core.md\"}}"
+			]
+			dependencies: [
+				"3A219D4EF407024F"
+			]
+			rewards: [
+				{
+					id: "2855C645C6618C34"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "771066AC861C85BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_block"
+					}
+				}
+				{
+					id: "2FC981296477A908"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1903C95E63C74034"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1D63A00F96F436B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:energy_core"
+					}
+				}
+			]
+		}
+		{
+			id: "6D630FFB05BADC5D"
+			title: "Place It, Open It"
+			x: 13.972d
+			y: 5.573d
+			description: [
+				"Place the Energy Core where you have room on every side. Open it and turn on the build guide: ghost blocks show the ball for the tier you choose. Tier 1 needs none."
+				""
+				"{\"text\": \"Helper page: Draconic: Energy Core\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/energy-core.md\"}}"
+			]
+			dependencies: [
+				"189D6DF90031AFC5"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:energy_core"
+			}
+			rewards: [
+				{
+					id: "5DA9AACB362718B9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7CCEFE43ED992611"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 8
+				}
+				{
+					id: "70157EEEB03A906B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7E37426C47614267"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "732ED77C468C7D3D"
+			title: "Four Stabilizers"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"Make four Energy Core Stabilizers. Put one on each of four sides, in a straight line with the core, at most 15 blocks away. The guide does not show them. They are not optional."
+				""
+				"{\"text\": \"Helper page: Draconic: Energy Core\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/energy-core.md\"}}"
+			]
+			dependencies: [
+				"6D630FFB05BADC5D"
+			]
+			rewards: [
+				{
+					id: "22A6652BC3FEE300"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "50517399583904DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "4F7A579C7655BCD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3DE0B9A7FD78479E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "435B547CBFC40CCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:energy_core_stabilizer"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "32D100B959484B13"
+			title: "Fill the Guide"
+			x: 17.944d
+			y: 9.862d
+			description: [
+				"Higher tiers want a shell of blocks around the core. The guide shows which ones and where. Place them on the ghost blocks, or let the core's assemble button do it from your bag."
+			]
+			dependencies: [
+				"732ED77C468C7D3D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:redstone_block"
+			}
+			rewards: [
+				{
+					id: "4AA2632335865C88"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "64527CB0C92C5EAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 4
+				}
+				{
+					id: "6C05E48ADE484545"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "338F128D75A8F43A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "52D06FB56EE980DA"
+			title: "Switch It On"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"When the shape is right, press the activate button in the core's screen. The stabilizers start to spin. If not, the screen says what is wrong: the stabilizers or the shell."
+				""
+				"{\"text\": \"Helper page: Draconic: Energy Core\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/energy-core.md\"}}"
+			]
+			dependencies: [
+				"32D100B959484B13"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:energy_core_stabilizer"
+			}
+			rewards: [
+				{
+					id: "180DE84243D2CFBB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5D52E7CF96A839A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_block"
+					}
+				}
+				{
+					id: "70DBD0BC543E4521"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1388E1F74F2AA05B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "33816F8D86808563"
+			title: "Energy Pylon"
+			x: 12.304d
+			y: 12.772d
+			description: [
+				"The pylon moves power in and out of the core. Place it below the running core, up to 18 blocks to the side, with a glass block right on top. The glass turns into a glowing ball when it finds the core."
+				""
+				"{\"text\": \"Helper page: Draconic: Energy Core\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/energy-core.md\"}}"
+			]
+			dependencies: [
+				"52D06FB56EE980DA"
+			]
+			rewards: [
+				{
+					id: "7C2A0798E0D41FBC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5C73BE05991C673D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass"
+					}
+					count: 4
+				}
+				{
+					id: "149F7DE355842F8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4B12917883D083DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6A903B2922C3FDA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:energy_pylon"
+					}
+				}
+			]
+		}
+		{
+			id: "03082CFB368F3C57"
+			title: "In and Out"
+			x: 9.028d
+			y: 12.527d
+			description: [
+				"Make a second pylon. Click the glowing ball, not the pylon, to switch it between in and out. One takes power from your generators, the other gives it to the base."
+				""
+				"{\"text\": \"Helper page: Draconic: Energy Core\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/energy-core.md\"}}"
+			]
+			dependencies: [
+				"33816F8D86808563"
+			]
+			rewards: [
+				{
+					id: "41B6B7BDA2B580A4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3A73014B2CEC47F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 16
+				}
+				{
+					id: "4819E6260AE7F29D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4FF65CFE8EDB3A59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:energy_pylon"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "5EE77167B38E1F24"
+			title: "Flux Gate"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"A gate on a cable that lets only as much power through as you set. One value for redstone off, one for redstone on. The reactor below needs two."
+			]
+			dependencies: [
+				"03082CFB368F3C57"
+			]
+			rewards: [
+				{
+					id: "144CBEBD0F217747"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5A6639630B0E3FAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:comparator"
+					}
+					count: 2
+				}
+				{
+					id: "214D70A29E25FD6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "66ED9579DEE47C64"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2184EF77463B41BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:flux_gate"
+					}
+				}
+			]
+		}
+		{
+			id: "77936BB686A56F2D"
+			title: "Grow the Core"
+			x: 5.056d
+			y: 8.238d
+			description: [
+				"Deactivate the core, press Tier Up and build what the guide shows. From tier 5 each stabilizer must be a flat 3 by 3 of nine. Never break the core with power in it: the power is gone too."
+				""
+				"{\"text\": \"Helper page: Draconic: Energy Core\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/energy-core.md\"}}"
+			]
+			dependencies: [
+				"5EE77167B38E1F24"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "draconicevolution:energy_core"
+			}
+			rewards: [
+				{
+					id: "2208204D04FD0F56"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "485C04AD807E9963"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_block"
+					}
+					count: 4
+				}
+				{
+					id: "60690CD69547A842"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "06DDA6C4CABFBDB1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7FD81E6E021C1EF5"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6C7C4B86EF52F9AA"
+			title: "Reactor Core"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"The Draconic Reactor burns awakened draconium for enormous power. All its parts want eight to ten Chaotic injectors and a chaos shard, so do the last page first and then come back here."
+			]
+			dependencies: [
+				"77936BB686A56F2D"
+			]
+			rewards: [
+				{
+					id: "2F6292C04C532840"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "449B93CEEF4D858C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:awakened_draconium_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "08DEA22D330A2369"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "4223CE8782266144"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6F2DBDD9152A81FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:reactor_core"
+					}
+				}
+			]
+		}
+		{
+			id: "2A2B4A8028BFB815"
+			title: "Reactor Stabilizers"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Each stabilizer is built from parts: rotors, a frame and a focus ring. Press R on each part. Place four around the core, in line with it and facing it, 4 to 7 blocks away with air between."
+			]
+			dependencies: [
+				"6C7C4B86EF52F9AA"
+			]
+			rewards: [
+				{
+					id: "5F718DBCD4B2740A"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "5948467BAC4967A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:awakened_draconium_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "4A765B0F67DF4633"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7513C450BA8BBC98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "18497EB1CDF019C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:reactor_stabilizer"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "65C6851C6BA2C748"
+			title: "Reactor Injector"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"The Reactor Energy Injector goes 4 to 7 blocks above or below the core, facing it. Power goes in here to hold the field that keeps the core together."
+			]
+			dependencies: [
+				"2A2B4A8028BFB815"
+			]
+			rewards: [
+				{
+					id: "42FAB579A5461950"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "64129122051B560E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_block"
+					}
+					count: 2
+				}
+				{
+					id: "10D69223F5D1D4D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3227FC3B67D7BC78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4FB16A97087A58B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:reactor_injector"
+					}
+				}
+			]
+		}
+		{
+			id: "2EFE962E9FEB36E3"
+			title: "Fuel"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Open the core and put awakened draconium in: one ingot at least, eight blocks at most. It slowly burns into chaos. Never run it until the fuel is gone."
+			]
+			dependencies: [
+				"65C6851C6BA2C748"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:awakened_draconium_block"
+			}
+			rewards: [
+				{
+					id: "7088DA235847A835"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7572490EBCD51297"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:awakened_draconium_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "16D82F5E0AA54583"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1BE476FC8B243422"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "70E25AF0CE7BB78B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "42E2CA2F336B8B59"
+			title: "Two Gates"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Power out comes from a stabilizer. Put one Flux Gate on that cable and one on the cable from the Energy Core to the injector. The gates set the speed of the reactor."
+			]
+			dependencies: [
+				"2EFE962E9FEB36E3"
+			]
+			rewards: [
+				{
+					id: "34513CBD51E9A16B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4E57BB3273550345"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 4
+				}
+				{
+					id: "446AD3049535EB1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "6FCCA8991FFCF32A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2DB9AE333FF34A4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:flux_gate"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7FB2E66920E30B61"
+			title: "Charge, Then Activate"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Feed the injector power and press charge. At 2000 degrees, with field and saturation half full, the activate button works. Raise the output gate a little at a time."
+			]
+			dependencies: [
+				"42E2CA2F336B8B59"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "draconicevolution:reactor_core"
+			}
+			rewards: [
+				{
+					id: "17C5BF24660A4EAE"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "0FB39545A9FE3E4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:awakened_draconium_ingot"
+					}
+				}
+				{
+					id: "387167D6E402B46E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "20592B68E57BB253"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "57E5AD2342D54BCE"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5777C5BCC16083D4"
+			title: "Keep It Calm"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Watch the field strength and the temperature in the core's screen. Too much power out too fast, and the field drops. If it reaches zero, the reactor explodes very, very widely."
+			]
+			dependencies: [
+				"7FB2E66920E30B61"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "draconicevolution:reactor_stabilizer"
+			}
+			rewards: [
+				{
+					id: "5480FE653C67DB04"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "32D3BA46D66B05EE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:chaos_shard"
+					}
+				}
+				{
+					id: "10E1E1438BE79410"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "292DE818A771A1D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1C84C8D304FCB5BD"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "79B15A1756A13EC8"
+			title: "Far From Home"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Build the reactor far from your base and your family's base. If it goes wrong, you lose a hole in the ground, not the house."
+			]
+			dependencies: [
+				"5777C5BCC16083D4"
+			]
+			shape: "heart"
+			icon: {
+				Count: 1b
+				id: "minecraft:tnt"
+			}
+			rewards: [
+				{
+					id: "596B520F987C675D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "10DC924A16D2145C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_sign"
+					}
+					count: 4
+				}
+				{
+					id: "143D84E3F147934A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0484BFF260B4B882"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "397E4205431518A8"
+			title: "Crystal Binder"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Sneak and right-click one crystal with the binder, then right-click the other: now they are linked. The same way links a crystal to a machine."
+			]
+			dependencies: [
+				"3A219D4EF407024F"
+			]
+			rewards: [
+				{
+					id: "3D5218E21149BAE6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0C46D04BBAEFECA8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:basic_relay_crystal"
+					}
+				}
+				{
+					id: "36B7BB7FA79B30C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0ABF47F400835993"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:crystal_binder"
+					}
+				}
+			]
+		}
+		{
+			id: "1E971D5C1EDDDBB8"
+			title: "I/O Crystal"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Put it on a cable, a pylon or a machine. It takes power in or gives it out for the crystal net. Link it to a relay."
+			]
+			dependencies: [
+				"33816F8D86808563"
+			]
+			rewards: [
+				{
+					id: "2524B6DD60A88EBC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5736304CCB2572B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "10180EBA8580C55A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5D936047250F5AEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:basic_io_crystal"
+					}
+				}
+			]
+		}
+		{
+			id: "351171F35346CB4E"
+			title: "Wireless Crystal"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"It powers blocks around it with no cable at all. Link each machine with the binder. Fusion injectors love this one."
+			]
+			dependencies: [
+				"397E4205431518A8"
+			]
+			rewards: [
+				{
+					id: "20E93690D6CF1324"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2F9CB9AD6F3DD18E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "55AFC2ED3DFAA87F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "05F922B70B8E282F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:basic_wireless_crystal"
+					}
+				}
+			]
+		}
+		{
+			id: "77BA427023AF8257"
+			title: "Power for GregTech"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"GregTech meets Draconic. An Energy Converter turns Draconic power (FE) into GregTech power (EU). Hit it with a Soft Mallet to flip the direction. Pick the voltage of the machine it feeds."
+			]
+			dependencies: [
+				"03082CFB368F3C57"
+			]
+			rewards: [
+				{
+					id: "64B8F60C7DDB422F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "164C019ED53C4F93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_battery_hull"
+					}
+				}
+				{
+					id: "220A11E40CC4549A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "0DFCB4DD8E75386E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7EDF89C31D5F7EEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_1a_energy_converter"
+					}
+				}
+			]
+		}
+		{
+			id: "2BCEE8D4FA0D8B53"
+			title: "The Other Battery"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"The Mekanism Induction Matrix is the second road to big storage. It is easier to start, and the Energy Core grows bigger. Both talk to each other by cable."
+			]
+			dependencies: [
+				"77BA427023AF8257"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3BA7FF709644262A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1C4B3D080442C3C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_port"
+					}
+				}
+				{
+					id: "71CE1383051C7EA5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "47D625A8C3178547"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "590B25824872A446"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:induction_casing"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "19A28BCECA264F47"
+			title: "A Powah Cell"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Powah meets Draconic. A Powah Energy Cell between your generators and the input pylon smooths the flow into the Energy Core. Press R on it to see each tier."
+			]
+			dependencies: [
+				"77BA427023AF8257"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7C532CDD47E71400"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "059642E3FB4CADC9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:uraninite"
+					}
+					count: 16
+				}
+				{
+					id: "71D2E3C8A146BA47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "58B22ED74421115D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4BF1E3DBB20789C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energy_cell_niotic"
+					}
+				}
+			]
+		}
+		{
+			id: "416532DC2732F0BC"
+			title: "Flux Into the Core"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Flux Networks meets Draconic. Put a Flux Plug against the output pylon, and a Flux Point by any machine of the same network. No cables across the base."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"77BA427023AF8257"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7C8B734042F696AE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4372B568993BC194"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_point"
+					}
+				}
+				{
+					id: "0EB5DC9F0293E03C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2E3C7CDDFD2C44CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_plug"
+					}
+				}
+			]
+		}
+	]
+	title: "A Storm in a Core"
+}

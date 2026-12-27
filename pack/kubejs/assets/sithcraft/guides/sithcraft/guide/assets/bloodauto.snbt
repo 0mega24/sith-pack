@@ -1,0 +1,35 @@
+{
+    DataVersion: 3465,
+    size: [5, 3, 3],
+    data: [
+        {pos: [0, 0, 0], state: "minecraft:polished_blackstone_bricks"},
+        {pos: [0, 0, 1], state: "minecraft:nether_bricks"},
+        {pos: [0, 0, 2], state: "minecraft:polished_blackstone_bricks"},
+        {pos: [1, 0, 0], state: "minecraft:nether_bricks"},
+        {pos: [1, 0, 1], state: "minecraft:polished_blackstone_bricks"},
+        {pos: [1, 0, 2], state: "minecraft:nether_bricks"},
+        {pos: [2, 0, 0], state: "minecraft:polished_blackstone_bricks"},
+        {pos: [2, 0, 1], state: "minecraft:nether_bricks"},
+        {pos: [2, 0, 2], state: "minecraft:polished_blackstone_bricks"},
+        {pos: [3, 0, 0], state: "minecraft:nether_bricks"},
+        {pos: [3, 0, 1], state: "minecraft:polished_blackstone_bricks"},
+        {pos: [3, 0, 2], state: "minecraft:nether_bricks"},
+        {pos: [4, 0, 0], state: "minecraft:polished_blackstone_bricks"},
+        {pos: [4, 0, 1], state: "minecraft:nether_bricks"},
+        {pos: [4, 0, 2], state: "minecraft:polished_blackstone_bricks"},
+        {pos: [2, 1, 1], state: "bloodmagic:altar", nbt: {Items:[],bloodAltar:{Amount:0,FluidName:"minecraft:empty",accelerationUpgrades:0,bufferCapacity:0,capacity:10000,capacityMultiplier:0.0f,chargeFrequency:0,chargeRate:0,consumptionMultiplier:0.0f,consumptionRate:0,cooldownAfterCrafting:0,currentTierDisplayed:"ONE",demonBloodDuration:0,dislocationMultiplier:0.0f,drainRate:0,efficiencyMultiplier:0.0f,fillable:0b,inputAmount:0,internalCounter:80,isActive:0b,isResultBlock:0b,isUpgraded:0b,liquidRequired:0,lockdownDuration:0,maxCharge:0,orbCapacityMultiplier:0.0f,outputAmount:0,progress:0,sacrificeMultiplier:0.0f,selfSacrificeMultiplier:0.0f,totalCharge:0,upgradeLevel:"ONE"},id:"bloodmagic:altar"}},
+        {pos: [3, 1, 1], state: "ae2:cable_bus{light_level:0,waterlogged:false}", nbt: {cable:{gn:{p:-1},id:"ae2:fluix_smart_cable",visual:{channelsEast:8,channelsUp:8,connections:["up","east"],missingChannel:0b,powered:0b}},hasRedstone:2,visual:{},west:{config:[{"#":0L,"#c":"ae2:i",id:"bloodmagic:blankslate"}],fuzzy_mode:"IGNORE_ALL",gn:{p:-1},id:"ae2:import_bus",redstone_controlled:"IGNORE",visual:{missingChannel:0b,powered:0b}},id:"ae2:cable_bus"}},
+        {pos: [4, 1, 1], state: "ae2:cable_bus{light_level:0,waterlogged:false}", nbt: {cable:{gn:{p:-1},id:"ae2:fluix_smart_cable",visual:{channelsUp:8,channelsWest:8,connections:["up","west"],missingChannel:0b,powered:0b}},hasRedstone:2,visual:{},id:"ae2:cable_bus"}},
+        {pos: [2, 2, 1], state: "ae2:cable_bus{light_level:0,waterlogged:false}", nbt: {cable:{gn:{p:-1},id:"ae2:fluix_smart_cable",visual:{channelsEast:8,connections:["east"],missingChannel:0b,powered:0b}},down:{config:[{"#":0L,"#c":"ae2:i",id:"minecraft:stone"}],craft_only:"NO",fuzzy_mode:"IGNORE_ALL",gn:{p:-1},id:"ae2:export_bus",nextSlot:0,redstone_controlled:"IGNORE",scheduling_mode:"DEFAULT",visual:{missingChannel:0b,powered:0b}},hasRedstone:2,visual:{},id:"ae2:cable_bus"}},
+        {pos: [3, 2, 1], state: "ae2:cable_bus{light_level:0,waterlogged:false}", nbt: {cable:{gn:{p:-1},id:"ae2:fluix_smart_cable",visual:{channelsDown:8,channelsEast:8,channelsWest:8,connections:["down","west","east"],missingChannel:0b,powered:0b}},hasRedstone:2,visual:{},id:"ae2:cable_bus"}},
+        {pos: [4, 2, 1], state: "ae2:energy_acceptor", nbt: {internalCurrentPower:0.0d,proxy:{p:-1},visual:{},id:"ae2:energy_acceptor"}}
+    ],
+    entities: [],
+    palette: [
+        "minecraft:polished_blackstone_bricks",
+        "minecraft:nether_bricks",
+        "bloodmagic:altar",
+        "ae2:cable_bus{light_level:0,waterlogged:false}",
+        "ae2:energy_acceptor"
+    ]
+}

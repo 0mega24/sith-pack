@@ -10,23 +10,31 @@
 	id: "7AAD6A81B3CBBC18"
 	images: [
 		{
-			x: 10.5d
-			y: 8.3d
-			width: 24.5d
-			height: 19.367d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/beta_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4C89F368EEC7B843"
+			linked_quest: "0C8E5537932CF956"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "00A2440ABDFB5EAE"
 			title: "A Drop of Red"
-			x: 2.213d
-			y: 4.3d
+			x: 14.2d
+			y: 4.0d
 			description: [
 				"One poppy makes one red dye. Every small flower makes a color."
 			]
@@ -70,8 +78,8 @@
 		{
 			id: "3AA5D6C5A0F01E5E"
 			title: "Dye the Wool"
-			x: 6.037d
-			y: 4.3d
+			x: 14.2d
+			y: 7.96d
 			description: [
 				"Wool and dye, side by side in the grid."
 			]
@@ -116,15 +124,63 @@
 			]
 		}
 		{
+			id: "416AF04D1A4A8C9B"
+			title: "A Painting"
+			x: 14.8d
+			y: 9.94d
+			description: [
+				"Sticks and wool. Not the one you wanted? Break it and hang it again."
+			]
+			dependencies: [
+				"3AA5D6C5A0F01E5E"
+			]
+			rewards: [
+				{
+					id: "269F4EC0A564071C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "45865F64D747774C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:item_frame"
+					}
+					count: 4
+				}
+				{
+					id: "07702695FBA33F6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "16A40240502A0437"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:painting"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
 			id: "5188327C0F88A6ED"
 			title: "Dye the Sheep"
-			x: 6.037d
-			y: 6.55d
+			x: 14.8d
+			y: 13.9d
 			description: [
 				"Right-click a sheep with a dye. It stays that color, and so do its lambs."
 			]
 			dependencies: [
-				"3AA5D6C5A0F01E5E"
+				"416AF04D1A4A8C9B"
 			]
 			shape: "circle"
 			icon: {
@@ -165,8 +221,8 @@
 		{
 			id: "5CF055BE61869CA4"
 			title: "Concrete"
-			x: 2.213d
-			y: 6.55d
+			x: 19.2d
+			y: 13.9d
 			description: [
 				"Sand, gravel, dye. Then pour water next to the powder. It sets at once."
 			]
@@ -213,8 +269,8 @@
 		{
 			id: "34949B13E9C9FD94"
 			title: "Glazed Tiles"
-			x: 2.213d
-			y: 8.8d
+			x: 18.6d
+			y: 7.96d
 			description: [
 				"Dye terracotta, then smelt it. Turn while you place it: four tiles make one picture."
 			]
@@ -261,8 +317,8 @@
 		{
 			id: "29E6E1257B034EB6"
 			title: "Your Own Flag"
-			x: 6.037d
-			y: 8.8d
+			x: 18.6d
+			y: 4.0d
 			description: [
 				"A loom, six wool and a stick. Then put pattern on pattern."
 			]
@@ -270,7 +326,7 @@
 				"34949B13E9C9FD94"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "29B5EAC0FFD79406"
@@ -317,10 +373,13 @@
 		{
 			id: "0313C298ADA393D7"
 			title: "Blue Light"
-			x: 9.544d
-			y: 4.3d
+			x: 19.2d
+			y: 9.94d
 			description: [
-				"A torch over soul sand burns blue, and piglins hate it."
+				"Soul sand on the left and a lantern on the right, in the crafting grid. It burns blue, and piglins hate it. Soul sand is in the Nether, see Theta."
+			]
+			dependencies: [
+				"34949B13E9C9FD94"
 			]
 			rewards: [
 				{
@@ -361,10 +420,13 @@
 		{
 			id: "1CAEE948A744D755"
 			title: "Glowing Pictures"
-			x: 12.731d
-			y: 4.3d
+			x: 14.2d
+			y: 11.92d
 			description: [
 				"An item in this frame shines, even in the dark."
+			]
+			dependencies: [
+				"416AF04D1A4A8C9B"
 			]
 			rewards: [
 				{
@@ -406,10 +468,13 @@
 		{
 			id: "70DB5DDA94F8BAF6"
 			title: "Candles"
-			x: 9.544d
-			y: 6.55d
+			x: 16.4d
+			y: 7.96d
 			description: [
 				"Up to four on one block. They also fit on a cake."
+			]
+			dependencies: [
+				"3AA5D6C5A0F01E5E"
 			]
 			rewards: [
 				{
@@ -451,10 +516,13 @@
 		{
 			id: "2BCA31A15AF2F6D8"
 			title: "Paper Lamps"
-			x: 12.731d
-			y: 6.55d
+			x: 20.8d
+			y: 7.96d
 			description: [
-				"Soft light for a quiet room."
+				"Soft light for a quiet room. The glowstone inside is from the Nether, see Theta."
+			]
+			dependencies: [
+				"34949B13E9C9FD94"
 			]
 			rewards: [
 				{
@@ -496,10 +564,13 @@
 		{
 			id: "283C55C800F96023"
 			title: "From the Sea"
-			x: 11.137d
-			y: 8.8d
+			x: 19.2d
+			y: 5.98d
 			description: [
 				"Five prismarine crystals and four shards. It shines under water too."
+			]
+			dependencies: [
+				"34949B13E9C9FD94"
 			]
 			rewards: [
 				{
@@ -540,10 +611,13 @@
 		{
 			id: "36280EC0587FE3FF"
 			title: "Flower Pot"
-			x: 15.919d
-			y: 4.3d
+			x: 16.4d
+			y: 4.0d
 			description: [
 				"Three bricks. Put it on a windowsill, or on a shelf, or everywhere."
+			]
+			dependencies: [
+				"00A2440ABDFB5EAE"
 			]
 			rewards: [
 				{
@@ -586,10 +660,13 @@
 		{
 			id: "2F2DE3AA05E62C1C"
 			title: "Green Walls"
-			x: 19.106d
-			y: 4.3d
+			x: 17.0d
+			y: 5.98d
 			description: [
 				"Vines climb down a wall by themselves. Shears take them along."
+			]
+			dependencies: [
+				"36280EC0587FE3FF"
 			]
 			rewards: [
 				{
@@ -631,10 +708,13 @@
 		{
 			id: "6745139EBA4FB019"
 			title: "A Flowering Tree"
-			x: 15.919d
-			y: 6.55d
+			x: 12.0d
+			y: 4.0d
 			description: [
 				"An azalea and some bone meal. There is a cave below every wild one."
+			]
+			dependencies: [
+				"00A2440ABDFB5EAE"
 			]
 			rewards: [
 				{
@@ -675,10 +755,13 @@
 		{
 			id: "01E3F6EEBE193EF7"
 			title: "Pink Wood"
-			x: 19.106d
-			y: 6.55d
+			x: 14.8d
+			y: 5.98d
 			description: [
 				"From a cherry grove, high in the mountains."
+			]
+			dependencies: [
+				"00A2440ABDFB5EAE"
 			]
 			rewards: [
 				{
@@ -720,10 +803,13 @@
 		{
 			id: "2EDCB28E21E9C5D7"
 			title: "On the Water"
-			x: 17.512d
-			y: 8.8d
+			x: 21.4d
+			y: 9.94d
 			description: [
 				"Put lily pads on a pond. You can walk on them, and boats break them."
+			]
+			dependencies: [
+				"41FBD1527F3A7F0C"
 			]
 			rewards: [
 				{
@@ -763,57 +849,15 @@
 			]
 		}
 		{
-			id: "416AF04D1A4A8C9B"
-			title: "A Painting"
-			x: 2.212d
-			y: 12.05d
-			description: [
-				"Sticks and wool. Not the one you wanted? Break it and hang it again."
-			]
-			rewards: [
-				{
-					id: "269F4EC0A564071C"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "45865F64D747774C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:item_frame"
-					}
-					count: 4
-				}
-				{
-					id: "07702695FBA33F6B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "16A40240502A0437"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:painting"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
 			id: "4113D3CF843C6B38"
 			title: "Show Off Armor"
-			x: 6.037d
-			y: 12.05d
+			x: 12.6d
+			y: 9.94d
 			description: [
 				"Click the stand with a piece of armor to dress it."
+			]
+			dependencies: [
+				"416AF04D1A4A8C9B"
 			]
 			rewards: [
 				{
@@ -853,10 +897,13 @@
 		{
 			id: "50342C3BB372CDC1"
 			title: "A Real Bookshelf"
-			x: 9.862d
-			y: 12.05d
+			x: 17.0d
+			y: 9.94d
 			description: [
 				"A chiseled bookshelf holds six books, and you see each one."
+			]
+			dependencies: [
+				"416AF04D1A4A8C9B"
 			]
 			rewards: [
 				{
@@ -897,10 +944,13 @@
 		{
 			id: "4FCD497F16F1AB47"
 			title: "Teddy"
-			x: 4.125d
-			y: 14.3d
+			x: 12.0d
+			y: 7.96d
 			description: [
-				"Fur and patience. It listens."
+				"One wool with string around it. It listens."
+			]
+			dependencies: [
+				"3AA5D6C5A0F01E5E"
 			]
 			rewards: [
 				{
@@ -941,10 +991,13 @@
 		{
 			id: "531C9D9821EDCACD"
 			title: "Tiny Potato"
-			x: 7.95d
-			y: 14.3d
+			x: 12.6d
+			y: 5.98d
 			description: [
-				"A potato, a mana pool, and it has a face. Nobody knows what it wants. Everybody loves it."
+				"A potato in a mana pool (see Nu), and it has a face. Nobody knows what it wants. Everybody loves it."
+			]
+			dependencies: [
+				"4FCD497F16F1AB47"
 			]
 			rewards: [
 				{
@@ -985,10 +1038,13 @@
 		{
 			id: "53FB559C9405004E"
 			title: "A Path"
-			x: 14.325d
-			y: 12.05d
+			x: 21.4d
+			y: 13.9d
 			description: [
 				"Use a shovel on grass. You also walk faster on it."
+			]
+			dependencies: [
+				"5CF055BE61869CA4"
 			]
 			rewards: [
 				{
@@ -1031,10 +1087,13 @@
 		{
 			id: "41FBD1527F3A7F0C"
 			title: "A Pond"
-			x: 18.15d
-			y: 12.05d
+			x: 20.8d
+			y: 11.92d
 			description: [
 				"Two buckets of water in a hole of two by two never run dry."
+			]
+			dependencies: [
+				"5CF055BE61869CA4"
 			]
 			rewards: [
 				{
@@ -1076,10 +1135,13 @@
 		{
 			id: "22B9868A22CFA92F"
 			title: "A Bench"
-			x: 14.325d
-			y: 14.3d
+			x: 18.6d
+			y: 11.92d
 			description: [
 				"A stair with a sign on each side. Sit down in your mind."
+			]
+			dependencies: [
+				"5CF055BE61869CA4"
 			]
 			shape: "circle"
 			icon: {
@@ -1121,10 +1183,13 @@
 		{
 			id: "276F8A3C4646DFDA"
 			title: "A Bell"
-			x: 18.15d
-			y: 14.3d
+			x: 16.4d
+			y: 11.92d
 			description: [
-				"Ring it for dinner."
+				"Hang it up, then ring it for dinner."
+			]
+			dependencies: [
+				"22B9868A22CFA92F"
 			]
 			rewards: [
 				{

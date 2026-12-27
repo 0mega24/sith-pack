@@ -1,41 +1,163 @@
 # Kappa | Power | powah:energizing_orb | #e8c23f
 
-== First Generators | mekanismgenerators:heat_generator | Burn it, spin it, or point it at the sun
--~ Pick one to start
-power:heatgen | First Spark | Burn fuel in it or place it next to lava for power. | mekanismgenerators:heat_generator | minecraft:lava_bucket | xp=2
-power:solar | Sunny Side Up | Solar needs no fuel, but it stops at night and in rain. | mekanismgenerators:solar_generator | mekanismgenerators:solar_panel*3 | xp=2
-power:wind | Blow Me Away | Place it high with open sky above, because more height gives more power. | mekanismgenerators:wind_generator | mekanism:basic_universal_cable*16 | xp=4
-utility:cy_gen | Burn Notice | The Fuel Generator burns anything that burns in a furnace. | cyclic:generator_fuel ; cyclic:energy_pipe*8 | minecraft:charcoal*32 | xp=2
-utility:biofuel | Salad Power | The Bioreactor turns crops into biofuel for the Biofuel Generator. | industrialforegoing:bioreactor ; industrialforegoing:biofuel_generator | minecraft:slime_ball*8 | xp=4
-utility:panels | Day And Night | Panels give free power, solar by day and lunar by night. | miniutilities:solar_panel*4 | minecraft:ender_pearl*4 | xp=4
--- Carry and keep it
-power:cable | Plugged In | Cables move power between machines, and better tiers carry more. | mekanism:basic_universal_cable*8 | mekanism:configurator
-power:cube | Power Cube | Store power in it and set its sides with the Configurator. | mekanism:basic_energy_cube | mekanism:energy_tablet*2 | xp=2
-power:induction | Battery Included | Cells hold the power and providers set how fast it moves. You need both, or you own a very expensive box. | mekanism:induction_casing*8 ; mekanism:induction_port*2 ; mekanism:basic_induction_cell ; mekanism:basic_induction_provider | mekanism:induction_casing*16 | xp=8 shape=hexagon
+== First Generators | mekanismgenerators:heat_generator | Burn it, spin it, or point it at the sun | shape=stage scene=gens
+-- From a fire to a wire
+fe | What Power Is | Mod machines run on power, called FE (some books say RF; it is the same). A generator makes it, a cable carries it, a battery keeps it. Every machine screen has a bar that shows how much it holds. | check | minecraft:redstone*16 | xp=1 icon=minecraft:redstone
+utility:cy_gen | Burn Notice | Cyclic's Combustion Generator burns anything a furnace burns: coal, charcoal, planks. Put fuel in its slot and run Cyclic energy pipes to a machine. When its store is full it waits. That is not broken. | cyclic:generator_fuel ; cyclic:energy_pipe*8 | minecraft:charcoal*32 | xp=2
+power:heatgen | First Spark | Mekanism's Heat Generator burns furnace fuel or lava from a bucket. Lava blocks touching its sides also give a little power, for free and forever. | mekanismgenerators:heat_generator | minecraft:lava_bucket | xp=2
+power:cable | Plugged In | Mekanism's universal cables carry power for every mod, so a Cyclic generator can run a Mekanism machine. Place them from generator to machine; they join by themselves. Better tiers carry more. | mekanism:basic_universal_cable*8 | mekanism:configurator
+power:solar | Sunny Side Up | The Solar Generator needs no fuel. Place it with nothing above it. It stops at night and makes less in rain, so pair it with something that burns. Infused Alloy: see Mu. | mekanismgenerators:solar_generator | mekanismgenerators:solar_panel*3 | xp=2
+power:wind | Blow Me Away | The higher the Wind Generator stands, the more it makes. Put it on a tall pole with open air around it, and leave room above: it is a tall machine. | mekanismgenerators:wind_generator | mekanism:basic_universal_cable*16 | xp=4
+biofuel | Crushed Salad | Botany Pots and Mekanism meet: let a pot farm drop seeds and crops, and put them in a Mekanism Crusher. Out comes Bio Fuel, the food of the next generator. Steel Casing and circuit: see Mu. | mekanism:crusher ; mekanism:bio_fuel*16 | minecraft:wheat_seeds*32 | xp=2
+bio | Bio-Generator | Feed it Bio Fuel and it makes steady power. A crusher and a small farm keep it running all day while you do something else. | mekanismgenerators:bio_generator | mekanism:bio_fuel*32 | xp=3
+gasburn | A Real Generator | Mekanism, GregTech and Powah meet: an MV assembler builds this from a Heat Generator, steel plates and a Powah capacitor. It burns gases, best of all ethylene. Press R on it to see both recipes. | mekanismgenerators:gas_burning_generator | mekanism:basic_pressurized_tube*8 | xp=8 shape=gear size=1.5
+-* Other things to burn
+utility:biofuel | Salad Power | Industrial Foregoing's Bioreactor turns crops and seeds into liquid biofuel. It needs power and water too. Pipe the biofuel into the Biofuel Generator. A Botany Pot farm can feed it by itself. Its frame and plastic: see Upsilon. | industrialforegoing:bioreactor ; industrialforegoing:biofuel_generator | minecraft:slime_ball*8 | xp=4 from=utility:cy_gen
+foodgen | It Eats Your Lunch | Cyclic's Devouring Generator burns food instead of coal. Press U on it to see what it takes. Keep it away from the good chest. | cyclic:generator_food | minecraft:bread*16 | xp=2 from=utility:cy_gen
+coalblock | Coal, Packed Tight | A block of coal burns a little longer than nine coal and fits in one slot. Fewer refills, same work. | minecraft:coal_block*4 | minecraft:coal*16 | from=utility:cy_gen
+myfurnace | Mushroom Furnace | Industrial Foregoing's mycelial generators each eat one kind of thing. The Furnace one burns furnace fuel. Press U on it to see the list. Its frame: see Upsilon. | industrialforegoing:mycelial_furnace | minecraft:coal*16 | xp=2 from=power:heatgen
+culinary | Leftovers | The Culinary Mycelial Generator eats food. Food that fills you more gives more power. | industrialforegoing:mycelial_culinary | minecraft:baked_potato*16 | xp=2 from=kappa:bio
+slimey | Slime Power | The Slimey Mycelial Generator eats slime balls. A slime chunk or a slime farm pays here. Advanced Frame: see Upsilon. | industrialforegoing:mycelial_slimey | minecraft:slime_ball*8 | xp=2 from=kappa:culinary
+frosty | Cold Power | The Frosty Mycelial Generator eats snow and ice. A snow golem in a box is a very small, very cold power plant. | industrialforegoing:mycelial_frosty | minecraft:snow_block*16 | xp=2 from=kappa:slimey
+explosive | Loud Power | The Explosive Mycelial Generator eats TNT and gunpowder. It does not explode. You may still stand back. | industrialforegoing:mycelial_explosive | minecraft:gunpowder*16 | xp=2 from=kappa:frosty
+-~ Sun, wind and gas
+cauldron | Lava That Refills | Put lava on top of a block, hang a pointed dripstone under that block, and put a cauldron under the tip. The cauldron slowly fills with lava for the Heat Generator. | minecraft:pointed_dripstone ; minecraft:cauldron | minecraft:bucket | xp=2 from=power:heatgen
+advcable | Thicker Cable | Advanced universal cable carries much more power per second. Press R on it. You only need it where the old cable is too slow. | mekanism:advanced_universal_cable*8 | mekanism:basic_universal_cable*16 | xp=2 from=power:cable
+lunar | Night Shift | Evolved Mekanism's Lunar Generator works at night, when solar rests. Put one next to each solar generator and the lights stay on. | evolvedmekanism:lunar_generator | mekanismgenerators:solar_panel*3 | xp=4 from=power:solar
+cysolar | Flat Panel | Cyclic's Solar Panel Generator is small and cheap. The same rule holds: open sky above it. | cyclic:generator_solar | minecraft:daylight_detector | xp=2 from=power:solar
+advwind | Taller Wind | Evolved Mekanism makes a bigger wind generator. Press R on it. The higher rule still holds. Its circuit: see Mu. | evolvedmekanism:advanced_wind_generator | mekanism:basic_universal_cable*16 | xp=5 from=power:wind
+tower | Up on a Pole | Build a tower somewhere high, put a wind generator on top and run a cable down. Bonus points if it looks like a lighthouse. | check | minecraft:ladder*32 | icon=mekanismgenerators:wind_generator shape=heart xp=2 from=power:wind
+separator | Water Into Gas | Mekanism's Electrolytic Separator splits water into hydrogen and oxygen. Burning that hydrogen gives back less power than the split cost, so it is fuel for jetpacks, not for the house. Infused Alloy: see Mu. | mekanism:electrolytic_separator | minecraft:water_bucket | xp=3 from=kappa:gasburn
+@gregtech:lvsteam
+@power:gasburn
 
-== Powah | powah:crystal_blazing | Crystals that get hotter by the tier
--- Start
-utility:paste | Paste Makes Waste | Mix coal, clay and lava into Dielectric Paste. Every Powah machine starts from this goo. | powah:dielectric_paste*8 ; powah:dielectric_casing*2 | minecraft:clay_ball*16
-utility:capacitor | Tiny But Mighty | Craft a basic capacitor and split it into tiny ones. Then pick a first generator. | powah:capacitor_basic_tiny*4 | minecraft:redstone*32 | xp=2
--~ Burn something
-utility:furnator | Fuel Around | It burns furnace fuel and is the easy choice. | powah:furnator_starter | minecraft:coal_block*8 | xp=2
-utility:magmator | Lava Lunch | It burns lava, so use a pump or a tank to keep it fed. | powah:magmator_starter | minecraft:bucket*4 | xp=2
-utility:thermo | Hot And Cold | Put it on a heat source such as lava and give it water. You need blaze powder to craft it. | powah:thermo_generator_starter | minecraft:blaze_powder*8 | xp=3
--- Crystals
-utility:orb | Orb-viously | Rods beam power into the orb and change the items inside. Iron and gold become Energized Steel. | powah:energizing_orb ; powah:energizing_rod_starter*4 ; powah:steel_energized*8 | choice:utility:orb | xp=6 shape=hexagon size=1.5 one
-utility:cells | Hard Cell | Hardened cells and cables store and move far more power. | powah:energy_cell_hardened ; powah:energy_cable_hardened*8 | powah:steel_energized*8 | xp=4 optional
-utility:crystals | Crystal Clear | Energize blaze powder and diamonds, because each tier of Powah needs its own crystal. | powah:crystal_blazing*4 ; powah:crystal_niotic*2 | minecraft:diamond*4 | xp=5
-utility:reactor | Glow Big | Build one reactor from 36 reactor blocks and feed it uraninite. Add coolant for more output. | observe:#forge:ores/uraninite ; powah:reactor_basic*36 | powah:uraninite*32 | xp=10 shape=diamond size=1.5
-utility:nitro | Nitro Boost | The top Powah material costs a Nether Star and a large power supply. | powah:crystal_spirited*4 ; powah:crystal_nitro | choice:utility:nitro | xp=20 shape=gear size=1.5
--~ Send it far
-utility:ender | Long Distance Relationship | Ender cells share their power over any distance. | powah:ender_cell_basic*2 | powah:player_transmitter_starter | xp=6 optional
+== Powah | powah:crystal_blazing | Crystals that get hotter by the tier | shape=ring scene=powah
+-- Orb, crystals, reactor
+utility:paste | Paste Makes Waste | Dielectric Paste is the goo every Powah machine starts from. Press R on it: coal, clay and lava make a stack. Then turn paste into Dielectric Casing. | powah:dielectric_paste*8 ; powah:dielectric_casing*2 | minecraft:clay_ball*16
+utility:capacitor | Tiny But Mighty | Capacitors set the tier of every Powah recipe. Craft a basic one, then press R on the tiny capacitor: the starter machines use those. | powah:capacitor_basic_tiny*4 | minecraft:redstone*32 | xp=2
+utility:furnator | Fuel Around | The Starter Furnator burns furnace fuel and makes power. It is the easy first Powah generator. Put it near where the orb will stand. | powah:furnator_starter | minecraft:coal_block*8 | xp=2
+cable | Powah Cable | Powah cables join to anything that takes power. Run them from the Furnator to the place for the orb. | powah:energy_cable_starter*8 | powah:dielectric_paste*8 | xp=1
+rods | Rods Around the Orb | Place the Energizing Orb. Put rods at most 4 blocks away and run cable to the rods. Power the rods, not the orb: that is the mistake everybody makes once. | check | powah:energizing_rod_starter*2 | icon=powah:energizing_rod_starter xp=2
+utility:orb | The Energizing Orb | Right-click the orb with each item; an empty hand takes them out. The rods beam power until the recipe is done. Start with iron and gold: they become Energized Steel. Press U on the orb to see every recipe. | powah:energizing_orb ; powah:energizing_rod_starter*4 ; powah:steel_energized*8 | choice:utility:orb | xp=6 shape=gear size=1.5 one
+utility:crystals | Crystal Clear | Energize blaze powder into Blazing crystals and a diamond into a Niotic crystal. Each Powah tier needs its own crystal, and each costs more power. | powah:crystal_blazing*4 ; powah:crystal_niotic*2 | minecraft:diamond*4 | xp=5
+utility:cells | Hard Cell | An Energy Cell stores power; hardened cells and cables move far more. Put a cell between the generators and the machines, so a quiet hour does not stop the orb. | powah:energy_cell_hardened ; powah:energy_cable_hardened*8 | powah:steel_energized*8 | xp=4
+utility:reactor | Glow Big | Mine uraninite deep down. Place 36 reactor blocks as a solid block 3 wide, 3 deep and 4 high; it forms by itself. Feed it uraninite. Coolant, such as water, gives more output. | observe:#forge:ores/uraninite ; powah:reactor_basic*36 | powah:uraninite*32 | xp=10 shape=gear size=1.5
+utility:nitro | Nitro Boost | Nitro is the top Powah crystal. It costs a Nether Star and a lot of power, so use better rods first. Press R on it to see the orb recipe. | powah:crystal_spirited*4 ; powah:crystal_nitro | choice:utility:nitro | xp=20 shape=gear size=1.5
+-* Pick a generator
+utility:magmator | Lava Lunch | The Magmator burns lava. Fill it from a bucket, or let a pump keep it full. Good next to a lava lake. | powah:magmator_starter | minecraft:bucket*4 | xp=2 from=utility:furnator
+furnup | Better Furnator | Each Powah machine comes in tiers named after the crystals: starter, basic, hardened and up. A higher tier makes more. Press R on it. | powah:furnator_basic | powah:capacitor_basic*2 | xp=3 from=utility:furnator
+-~ Cheaper with friends
+capgt | Wired by GregTech | GregTech and Powah meet: an LV assembler makes two basic capacitors from red alloy plates, paste and copper. Press R on the capacitor to see it. | powah:capacitor_basic*2 | gtceu:red_alloy_plate*2 | xp=3 from=utility:paste
+capplate | Plates, Not Crystals | In the assembler each better capacitor takes a metal plate plus a part from another mod: Mekanism alloy, Ars Nouveau source gem, Botania mana pearl. Press R to find yours. | powah:capacitor_hardened*2 | gtceu:steel_plate*4 | xp=4 from=utility:capacitor
+niosrc | Diamond Split in Two | Ars Nouveau and Powah meet: energize one diamond with two Source Gems and you get two Niotic crystals for the diamond, not one. | powah:crystal_niotic*4 | ars_nouveau:source_gem*4 | xp=4 from=utility:crystals
+spiritars | Spirit in a Chamber | Ars Nouveau's Imbuement Chamber turns a Blazing crystal into a Spirited one. It needs Source from a jar nearby, and patience. | powah:crystal_spirited | powah:crystal_blazing*4 | xp=5 from=utility:crystals
+cellup | Upgrade, Not Rebuild | Flux Networks and Powah meet: in a GregTech assembler, a cell, two capacitors and flux dust make the next cell. Keep the old cell in the recipe; no need to start over. | powah:energy_cell_blazing | fluxnetworks:flux_dust*8 | xp=6 from=utility:cells
+reactorup | Reactor, Next Tier | Swap reactor blocks up in the assembler with a capacitor and a Mekanism alloy. You do not craft the blocks again from paste. | powah:reactor_hardened*4 | mekanism:alloy_infused*4 | xp=6 from=utility:reactor
+nitroblast | Six from One Star | GregTech and Powah meet: the Electric Blast Furnace turns a Blazing crystal and a Nether Star into six Nitro crystals. | powah:crystal_nitro*6 | powah:crystal_blazing*4 | xp=10 from=utility:nitro
+-~ Around the orb
+book | The Powah Manual | The book lists every Powah machine and how to build the reactor. Read it in bed. | powah:book | minecraft:paper*8 | xp=1 from=utility:paste
+snowball | Lightning Snowball | Energize a snowball, then throw it. Lightning strikes where it lands. Not near the house, and not near the dog. | powah:charged_snowball*4 | minecraft:snowball*16 | xp=2 shape=heart from=utility:orb
+hopper | Charge in a Chest | The Energy Hopper charges the items inside the box it points into. Put tools in a chest, put the hopper on it, give it power. | powah:energy_hopper_starter | minecraft:chest | xp=2 from=utility:cells
+utility:ender | Long Distance Relationship | Ender Cells on the same channel share one store of power, at any distance. Put one at home and one at the mine. | powah:ender_cell_basic*2 | powah:player_transmitter_starter | xp=6 optional from=utility:cells
+transmitter | Charge on the Go | The Player Transmitter charges what you carry. Right-click a Binding Card to bind it to you, then put it in the transmitter. | powah:binding_card | powah:capacitor_basic*2 | xp=3 from=utility:ender
+dryice | Cold Feet | Dry Ice is the coolant the reactor likes best. Press R on it, and keep a stack next to the reactor. | powah:dry_ice*4 | minecraft:packed_ice*8 | xp=3 from=utility:reactor
+@ars:imbue
+@gregtech:ebf
 
-== Flux Networks | fluxnetworks:flux_core | Power with no cable, to any place you like
--- Set it up
-power:fluxdust | Flux Around | Drop redstone on bedrock, put obsidian one air block above it, and left-click the obsidian. Yes, punching it is the recipe. | fluxnetworks:flux_dust*8 | minecraft:obsidian*8
-utility:flux_core | Flux Control | Add a controller to a network for wireless charging of the gear you carry. Your pockets become outlets. | fluxnetworks:flux_core*4 ; fluxnetworks:flux_controller | fluxnetworks:flux_dust*16 | xp=4
-power:fluxplug | Plug It In | Plugs take power from generators into your network. | fluxnetworks:flux_plug | fluxnetworks:flux_dust*8 | xp=2
-power:fluxpoint | Get The Point | Points give power to machines anywhere on the same network. Your cables may now retire. | fluxnetworks:flux_point | fluxnetworks:flux_configurator | xp=3
--- Store it
-utility:flux_storage | Rainy Day Fund | This battery sits on the network and fills from spare power. | fluxnetworks:basic_flux_storage | fluxnetworks:flux_block | xp=4
-utility:flux_big | Gargantuan Appetite | Upgrade the storage twice. It keeps your base alive when the generators stop. | fluxnetworks:gargantuan_flux_storage | fluxnetworks:flux_core*8 | xp=10 shape=hexagon size=1.5
+== Flux Networks | fluxnetworks:flux_core | Power with no cable, to any place you like | shape=stage scene=flux
+-- Build a network
+power:fluxdust | Flux Around | Drop redstone on bedrock, put obsidian one air block above it, and left-click the obsidian. Yes, punching it is the recipe. Bedrock is at the very bottom of the world. | fluxnetworks:flux_dust*8 | minecraft:obsidian*8
+power:fluxplug | Plug It In | A Flux Plug goes against a generator and takes its power into the network. Right-click the plug to open its screen. | fluxnetworks:flux_plug | fluxnetworks:flux_dust*8 | xp=2
+net | Name Your Network | In the plug's screen make a new network, give it a name and connect the plug. Every flux block starts disconnected. That is the mistake everybody makes. | check | fluxnetworks:flux_dust*8 | icon=fluxnetworks:flux_plug xp=2
+power:fluxpoint | Get The Point | A Flux Point goes against a machine. Connect it to the same network, and power jumps from plug to point at any distance, even into another world. | fluxnetworks:flux_point | fluxnetworks:flux_configurator | xp=3
+utility:flux_storage | Rainy Day Fund | Connect the storage to the network. It fills when the generators make more than you use, and pays back when they stop. | fluxnetworks:basic_flux_storage | fluxnetworks:flux_block | xp=4
+utility:flux_core | Flux Control | Connect a Flux Controller to the network, then turn on wireless charging in the network screen. Tools and batteries in your bag now charge anywhere. | fluxnetworks:flux_core*4 ; fluxnetworks:flux_controller | fluxnetworks:flux_dust*16 | xp=4
+herc | Herculean Storage | The middle size of flux storage. Press R on it: the smaller storage is part of the recipe, so nothing is wasted. | fluxnetworks:herculean_flux_storage | fluxnetworks:flux_core*4 | xp=6
+utility:flux_big | Gargantuan Appetite | The biggest flux storage. It keeps the whole base running through a night without wind or sun. | fluxnetworks:gargantuan_flux_storage | fluxnetworks:flux_core*8 | xp=10 shape=gear size=1.5
+-~ Tricks with flux
+fluxblock | A Block of Flux | Nine flux dust in one block. It keeps the chest tidy and glows a little. | fluxnetworks:flux_block | fluxnetworks:flux_dust*9 | xp=1 from=power:fluxdust
+coreasm | Cores from Tablets | Mekanism and Flux Networks meet: a GregTech MV assembler makes four Flux Cores from two Energy Tablets, flux dust and obsidian. Press R on a Flux Core to compare. | fluxnetworks:flux_core*8 | mekanism:energy_tablet*2 | xp=4 from=power:fluxdust
+plugall | One Plug Each | Put a plug on every generator from the first page: Mekanism, Cyclic and Powah generators all fill the same network. | check | fluxnetworks:flux_plug | icon=fluxnetworks:flux_plug xp=2 from=power:fluxplug
+priority | Who Eats First | Every plug and point has a priority in its screen. The higher number gets power first. Give it to the machine that must never stop. | check | fluxnetworks:flux_dust*8 | icon=fluxnetworks:flux_point xp=2 from=power:fluxpoint
+copy | Copy and Paste | Crouch and right-click a flux block with the Configurator to copy its settings, then right-click another to paste them. | check | fluxnetworks:flux_point | icon=fluxnetworks:flux_configurator xp=2 from=power:fluxpoint
+share | Share the Network | In the network screen choose who may join: only you, people with a password, or anyone. Then the family can add their own plugs. | check | fluxnetworks:flux_plug ; fluxnetworks:flux_point | icon=fluxnetworks:flux_controller xp=2 from=kappa:net
+transup | Transmitter Upgrade | Powah and Flux Networks meet: in a GregTech assembler a Flux Core upgrades a Powah Player Transmitter to the next tier. | powah:player_transmitter_hardened | fluxnetworks:flux_core*2 | xp=5 from=utility:flux_core
+-- Power inside AE2
+aecharged | Charged Redstone | AppFlux lets an AE2 network store FE, the power of the other mods. Its parts start with Charged Redstone. Press R on it. | appflux:charged_redstone*4 | minecraft:redstone*16 | xp=2 from=utility:flux_storage
+aepress | Energy Press | The AE2 Inscriber needs this press to print energy circuits. Charge an iron block in the AE2 Charger to get one; the Inscriber copies it. | appflux:energy_processor_press | ae2:silicon*8 | xp=3 from=kappa:aecharged
+aeproc | Energy Processor | Print it in the Inscriber, the same way as the other AE2 processors. | appflux:energy_processor*2 | appflux:charged_redstone*4 | xp=3 from=kappa:aepress
+aehousing | FE Cell Housing | The empty case of an FE cell. A storage part goes inside. | appflux:fe_cell_housing | appflux:energy_processor*2 | xp=2 from=kappa:aeproc
+aecell | FE in a Cell | Put the 1k FE cell in an ME Drive. Your AE2 network now keeps power, not only items. Core and drive: see Sigma. | appflux:fe_1k_cell ; ae2:drive | appflux:core_1k*2 | xp=4 from=kappa:aehousing
+aecell4k | A Bigger FE Cell | Four times the room. Press R on it: the same housing, a bigger part. | appflux:fe_4k_cell | appflux:core_4k | xp=4 from=kappa:aecell
+aeportable | FE in Your Pocket | A portable FE cell holds power you can carry around. | appflux:fe_1k_portable_cell | appflux:core_1k | xp=3 from=kappa:aecell4k
+aeaccessor | Flux Accessor | AE2 and every FE mod meet here: put the Flux Accessor on your ME network next to a machine, and the machine takes FE from your FE cells. | appflux:flux_accessor | appflux:fe_cell_housing | xp=5 from=power:fluxpoint
+aeinduct | Induction Card | An upgrade card that sends FE from the network to machines next to an AE2 block. Press U on it to see where it fits. | appflux:induction_card | appflux:energy_processor*2 | xp=4 from=kappa:aeaccessor
+@storage:controller
+
+== Sun, Lava and Atoms | mekanismgenerators:advanced_solar_generator | Power that keeps running while you sleep | shape=ring scene=solar
+-- Free power, bigger each time
+utility:panels | A Field of Panels | Mini Utilities solar panels make free power by day. Place them in a group under open sky. Alone they do nothing yet: the next quest is the part they need. | miniutilities:solar_panel*4 | minecraft:ender_pearl*4 | xp=4
+panelctrl | The Panel Controller | The panels send their power to a Solar Panel Controller near them. Take the power out of the controller with a cable, not out of the panels. | miniutilities:solar_panel_controller | miniutilities:solar_panel*2 | xp=3
+powsolar | Powah Panel | Powah's own solar panel, with the usual tiers. Open sky above it, and it fills a cell all day. | powah:solar_panel_starter | powah:dielectric_paste*8 | xp=2
+solarhard | Panel With a Sensor | GregTech and Powah meet: in an assembler, a GregTech sensor and a capacitor upgrade a Basic Powah panel to a Hardened one. The sensor turns it to the sun. | powah:solar_panel_hardened | powah:capacitor_hardened | xp=4
+utility:thermo | Hot And Cold | Put the Thermo Generator on top of lava and give it water. Heat below and water inside make power. You need blaze powder to craft it. | powah:thermo_generator_starter | minecraft:blaze_powder*8 | xp=3
+rfcell2 | A Bigger RFTools Cell | RFTools Power and Powah meet: an HV assembler upgrades a Low powercell to Medium with Blazing crystals and an infused diamond. Cells placed side by side join into one store. | rftoolspower:cell2 | rftoolspower:cell1 | xp=6
+blazegen | Blazing Generator | RFTools' Blazing Generator burns Blazing Rods. You make those from blaze rods in the Blazing Agitator. Press U on it to see the chain. | rftoolspower:blazing_generator | minecraft:blaze_rod*4 | xp=5
+advsolar | The Big Solar | Mekanism and Powah meet: an MV assembler upgrades a Solar Generator with a hardened capacitor and reinforced alloy. It is wide, so give it room and open sky. | mekanismgenerators:advanced_solar_generator | mekanism:alloy_reinforced*2 | xp=8 shape=gear size=1.5
+-~ More panels
+aesolar | Sun for AE2 | Insane AE's solar panel feeds your ME network directly. No cable, no converter: just put it against the network. Its processor: see Sigma. | insaneae:solar_panel | ae2:fluix_crystal*4 | xp=3 from=utility:panels
+aeadv | Better Sun for AE2 | Powah, Mekanism and Insane AE meet: a hardened capacitor and reinforced alloy upgrade the AE solar panel in the assembler. | insaneae:advanced_solar_panel | powah:capacitor_hardened | xp=5 from=kappa:aesolar
+solarblaze | Blazing Panel | The next Powah panel. Same recipe idea: the old panel, the next capacitor and a better sensor. Press R on it. | powah:solar_panel_blazing | powah:capacitor_blazing | xp=6 from=kappa:solarhard
+solarniotic | Niotic Panel | One more step. Each tier makes a lot more than the one before. | powah:solar_panel_niotic | powah:capacitor_niotic | xp=10 from=kappa:solarblaze
+gtsolar | GregTech Solar | GregTech has its own panel. It makes EU, the GregTech power, not FE. It needs parts from the end of Lambda, so leave it for later. | gtceu:lv_solar_panel | gtceu:tin_single_cable*8 | xp=4 optional from=kappa:solarhard
+thermobasic | Better Thermo | The Basic Thermo Generator makes more from the same lava and water. Press R on it. | powah:thermo_generator_basic | minecraft:water_bucket | xp=3 from=utility:thermo
+-~ RFTools power
+rfjoin | Cells Hold Hands | Place two or three powercells touching each other. They share one store, and the smart wrench sets each face to take power in or give it out. | check | rftoolspower:cell1 | icon=rftoolspower:cell1 xp=2 from=kappa:rfcell2
+rfcore | Power Core | The Power Core is the heart inside a powercell. Press U on it to see what else uses it. | rftoolspower:power_core1 | minecraft:redstone*16 | xp=2 from=kappa:rfcell2
+rfmonitor | Power Monitor | The Power Monitor watches a cell and gives a redstone signal when it runs low. Use it to start a backup generator. | rftoolspower:power_monitor | minecraft:redstone_torch*4 | xp=3 from=kappa:rfcell2
+rflevel | Power Level | A small screen that shows how full the cell is, so you do not have to open it. | rftoolspower:power_level | minecraft:glowstone_dust*8 | xp=2 from=kappa:rfmonitor
+blagit | Blazing Agitator | Put blaze rods in the agitator. It slowly turns them into Blazing Rods for the generator. | rftoolspower:blazing_agitator | minecraft:blaze_rod*4 | xp=3 from=kappa:blazegen
+blrod | A Blazing Rod | One rod from the agitator. Put it in the generator, or improve it first. | rftoolspower:blazing_rod | minecraft:blaze_powder*8 | xp=2 from=kappa:blagit
+blinfuse | Blazing Infuser | The infuser adds items to a Blazing Rod to make it burn better. Press U on it to see which items. | rftoolspower:blazing_infuser | minecraft:blaze_rod*4 | xp=4 from=kappa:blrod
+endergenic | Endergenic | It makes a lot of power from ender pearls, but only with exact timing. Read the RFTools manual first. Leave it for a rainy day. | rftoolspower:endergenic | minecraft:ender_pearl*4 | xp=8 optional from=kappa:blazegen
+pearlinj | Pearl Injector | It shoots pearls into the Endergenic. The timing is the whole game. | rftoolspower:pearl_injector | minecraft:ender_pearl*8 | xp=4 optional from=kappa:endergenic
+-~ Atoms
+geiger | Geiger Counter | In other worlds it warns you of radiation. This pack turned radiation off, so it stays quiet. A Mekanism reactor can still blow up. Its circuit: see Mu. | mekanism:geiger_counter | minecraft:redstone*16 | xp=2 from=kappa:advsolar
+dosimeter | Dosimeter | It shows how much radiation you have taken. Here that is always none, so it makes a calm pocket watch. | mekanism:dosimeter | minecraft:milk_bucket | xp=2 from=kappa:geiger
+evosolar | Even Bigger Solar | Evolved Mekanism has solar generators past the advanced one. Press R on it to see the next step. Its circuit: see Mu. | evolvedmekanism:advanced_solar_generator | mekanism:alloy_reinforced*4 | xp=8 from=kappa:advsolar
+@power:fission
+@utility:rf_power
+
+== Carry the Charge | wirelesschargers:basic_wireless_player_charger | Store it, carry it, charge it, change it | shape=side scene=charge
+-- Store it, then build the matrix
+power:cube | Power Cube | Mekanism's Energy Cube stores power. Open it: the side tab sets which faces take power in and which push it out. Infused Alloy: see Mu. | mekanism:basic_energy_cube | mekanism:energy_tablet*2 | xp=2
+cubepowah | A Cube from a Cell | Powah and Mekanism meet: in a GregTech assembler a Powah energy cell becomes the Energy Cube of its tier. Press R on the cube. | mekanism:advanced_energy_cube | mekanism:alloy_infused*4 | xp=4
+wplayer | Wireless Charger | Flux Networks and Powah meet: glowstone, a capacitor and a Flux Core make it. Give it power, and your tools charge while you stand near it. | wirelesschargers:basic_wireless_player_charger | minecraft:glowstone*4 | xp=4
+wblock | Charge the Room | The block charger sends power to machines around it. Put it in the middle of a workshop, and fewer cables. | wirelesschargers:basic_wireless_block_charger | minecraft:glowstone*4 | xp=3
+indframe | The Matrix Frame | The Induction Matrix is a hollow box of Induction Casing, at least 3 by 3 by 3. Build the edges and corners first, then the walls. Leave the inside empty for now. | check | mekanism:induction_casing*16 | icon=mekanism:induction_casing xp=3
+indcell | Cells Inside | Induction Cells hold the power. Place them inside the box. Powah and Mekanism meet: an assembler makes one from an Energy Cube and a Blazing crystal. | mekanism:basic_induction_cell | powah:crystal_blazing*2 | xp=4
+indprov | Providers Inside | Providers set how fast power goes in and out. Place them inside too. Flux dust helps make them in the assembler. Circuits: see Mu. | mekanism:basic_induction_provider | fluxnetworks:flux_dust*4 | xp=4
+indport | Ports in the Wall | Swap a wall block for an Induction Port. Crouch and right-click it with the Configurator to switch it between input and output. Use one of each. | check | mekanism:induction_port | icon=mekanism:induction_port xp=3
+power:induction | Battery Included | Close the last wall and the matrix forms. Cells hold the power and providers move it. You need both, or you own a very expensive box. The port wants an Elite Circuit, see Mu. | mekanism:induction_casing*8 ; mekanism:induction_port*2 ; mekanism:basic_induction_cell ; mekanism:basic_induction_provider | mekanism:induction_casing*16 | xp=8 shape=gear size=1.5
+-~ Batteries and cubes
+tablet | Energy Tablet | A Mekanism battery item. Many Mekanism recipes want a full one, so charge it in a cube first. | mekanism:energy_tablet | minecraft:redstone*16 | xp=1 from=power:cube
+cubeconf | Set the Sides | Open the cube and set one face to take power in and one to push it out. A cube that only takes in never gives back. | check | mekanism:configurator | icon=mekanism:basic_energy_cube xp=2 from=power:cube
+cybat | Cyclic Battery | A simple block battery from Cyclic. Good between a small generator and a small machine. | cyclic:battery | minecraft:redstone_block*2 | xp=2 from=power:cube
+elitecube | Elite Cube | Two tiers up. The Powah cell in the recipe saves you a lot of alloy. | mekanism:elite_energy_cube | mekanism:alloy_reinforced*4 | xp=6 from=kappa:cubepowah
+batstart | Powah Battery | A battery you carry in your bag. Put it in a Powah Energy Discharger to pour the power back into a machine. | powah:battery_starter | powah:capacitor_basic_tiny*2 | xp=2 from=kappa:cubepowah
+dischg | Energy Discharger | It empties batteries and tools put inside it into the cables next to it. | powah:energy_discharger_starter | powah:dielectric_paste*8 | xp=2 from=kappa:cubepowah
+battough | Tablet Inside | Mekanism and Powah meet: in the assembler an Energy Tablet goes inside each better Powah battery. | powah:battery_hardened | mekanism:energy_tablet | xp=4 from=kappa:batstart
+tongue | Tongue Guard | A Powah battery wrapped in GregTech rubber, so you can test the charge the old way. Please do not. | kubejs:tongue_guard | minecraft:slime_ball*4 | xp=3 shape=hexagon size=1.35 from=kappa:battough
+potato | Potato Battery | A compressed potato, copper and iron nuggets in an LV assembler make a real Powah battery. Your science teacher was right. | powah:battery_basic | minecraft:potato*8 | xp=2 shape=heart from=kappa:cybat
+-~ Wireless and far away
+wplayer2 | Advanced Charger | It reaches farther and charges faster. Press R on it. | wirelesschargers:advanced_wireless_player_charger | minecraft:glowstone*8 | xp=5 from=kappa:wplayer
+coil | Jetpack Coils | Iron Jetpacks and Powah meet: an assembler makes better jetpack coils from Powah capacitors and red alloy. Charge the jetpack at the wireless charger. | ironjetpacks:advanced_coil*2 | gtceu:red_alloy_plate*4 | xp=4 from=kappa:wplayer
+glass | A Window In | You may swap casing on the flat walls (not on edges) for Structural Glass. Then you see the power rise inside. | mekanism:structural_glass*4 | mekanism:induction_casing*4 | xp=2 from=kappa:indframe
+entangle | Power Elsewhere | The Quantum Entangloporter sends power to another Entangloporter on the same frequency, even in another world. Refined obsidian and its circuit: see Mu. | mekanism:quantum_entangloporter*2 | mekanism:energy_tablet*2 | xp=8 from=kappa:indport
+advcell | Bigger Cells | Advanced Induction Cells hold much more. Swap them into the matrix; it re-forms by itself. | mekanism:advanced_induction_cell | powah:crystal_niotic*2 | xp=8 from=power:induction
+-~ FE into GregTech
+conv | Energy Converter | GregTech machines run on EU, not FE. The Energy Converter turns one into the other. Hit it with a Soft Mallet to switch the direction. | gtceu:lv_1a_energy_converter | gtceu:tin_single_cable*8 | xp=4 from=kappa:wblock
+convmv | MV Converter | An LV converter gives LV, and a machine that gets more than its tier explodes. For MV machines use the MV converter. | gtceu:mv_1a_energy_converter | gtceu:copper_single_cable*8 | xp=6 from=kappa:conv
+gtbat | GregTech Battery | GregTech tools and the battery buffer take GregTech batteries, not FE ones. A canner fills an empty battery hull with sodium dust. Charge it in a buffer. | gtceu:lv_sodium_battery | gtceu:battery_alloy_ingot*4 | xp=3 from=kappa:convmv
+@gregtech:lvbuffer
+@gregtech:transformer

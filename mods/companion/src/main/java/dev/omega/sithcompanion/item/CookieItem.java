@@ -27,7 +27,7 @@ public class CookieItem extends Item {
     public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity by) {
         if (!level.isClientSide && by instanceof Player p) {
             p.addEffect(new MobEffectInstance(GOOD.get(level.random.nextInt(GOOD.size())), 2400));
-            p.displayClientMessage(Component.translatable("sithcompanion.cookie." + level.random.nextInt(LINES)), false);
+            p.displayClientMessage(Component.translatable("sithcompanion.cookie." + level.random.nextInt(LINES), Component.keybind("key.sithcompanion.explain")), false);
         }
         return super.finishUsingItem(stack, level, by);
     }

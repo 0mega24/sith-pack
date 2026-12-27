@@ -25,6 +25,7 @@ import net.minecraftforge.event.entity.living.AnimalTameEvent;
 import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraftforge.event.entity.player.AdvancementEvent;
 import net.minecraftforge.event.entity.player.PlayerWakeUpEvent;
+import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -96,7 +97,7 @@ public class Scrapbook extends SavedData {
 
     @SubscribeEvent
     public static void woke(PlayerWakeUpEvent e) {
-        if (e.getEntity() instanceof ServerPlayer p && !e.wakeImmediately()) {
+        if (e.getEntity() instanceof ServerPlayer p && !e.wakeImmediately() && !e.updateLevel()) {
             of(p.serverLevel()).once("sleep" + p.getUUID(), p, Kind.FIRST, "item:minecraft:red_bed", Component.translatable("sithcompanion.scrap.sleep", p.getName()));
         }
     }
@@ -117,8 +118,8 @@ public class Scrapbook extends SavedData {
             Component.translatable("sithcompanion.scrap.first", p.getName(), d.getTitle().copy().withStyle(s -> s.withColor(0x9C1D20))).append("\n").append(d.getDescription()));
     }
 
-    /** One page for each new way to die. */
-    @SubscribeEvent
+    /** One page for each new way to die. Last, because a totem or an armor can still say no. */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void died(LivingDeathEvent e) {
         LivingEntity who = e.getEntity();
         if (who instanceof ServerPlayer p && !e.isCanceled()) {

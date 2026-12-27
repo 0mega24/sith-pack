@@ -1,0 +1,1340 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "kappa_4"
+	group: "0C2375C64A51DA11"
+	icon: {
+		Count: 1b
+		id: "mekanismgenerators:advanced_solar_generator"
+	}
+	id: "7F3CFAD84ACC3C72"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/kappa_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "296558C9CCDF1C38"
+			linked_quest: "1F74A615722D272D"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "6F9956C2B7715BE9"
+			linked_quest: "20CB9106742AF8E0"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "52C7EBCC870ED577"
+			title: "A Field of Panels"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Mini Utilities solar panels make free power by day. Place them in a group under open sky. Alone they do nothing yet: the next quest is the part they need."
+				""
+				"{\"text\": \"Helper page: Mini Utilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/miniutilities.md\"}}"
+			]
+			rewards: [
+				{
+					id: "4CDCC184AF5CF828"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7CFD5290466E231D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "175065E4A60B024C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3948368669F21CAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:solar_panel"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2C0A46FF091BCF5F"
+			title: "The Panel Controller"
+			x: 11.5d
+			y: 5.3d
+			description: [
+				"The panels send their power to a Solar Panel Controller near them. Take the power out of the controller with a cable, not out of the panels."
+			]
+			dependencies: [
+				"52C7EBCC870ED577"
+			]
+			rewards: [
+				{
+					id: "419DB34CCE9A4D0C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "117CDA44782F9762"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:solar_panel"
+					}
+					count: 2
+				}
+				{
+					id: "7832D9A27431220E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "657A18D91D6A9CD1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:solar_panel_controller"
+					}
+				}
+			]
+		}
+		{
+			id: "08B018A7E7C19DD6"
+			title: "Powah Panel"
+			x: 15.518d
+			y: 6.075d
+			description: [
+				"Powah's own solar panel, with the usual tiers. Open sky above it, and it fills a cell all day."
+			]
+			dependencies: [
+				"2C0A46FF091BCF5F"
+			]
+			rewards: [
+				{
+					id: "39A16F8A4ED28456"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "49B774517C5493E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+				{
+					id: "7E4102E056037AAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "42B157E2D8F9F5BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:solar_panel_starter"
+					}
+				}
+			]
+		}
+		{
+			id: "784122378899E28F"
+			title: "Panel With a Sensor"
+			x: 18.1d
+			y: 9.05d
+			description: [
+				"GregTech and Powah meet: in an assembler, a GregTech sensor and a capacitor upgrade a Basic Powah panel to a Hardened one. The sensor turns it to the sun."
+			]
+			dependencies: [
+				"08B018A7E7C19DD6"
+			]
+			rewards: [
+				{
+					id: "7089B443A3BBCAE9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0FF488D5F0327710"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_hardened"
+					}
+				}
+				{
+					id: "3E1AE52A9777034E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "47F882FA9801A3B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:solar_panel_hardened"
+					}
+				}
+			]
+		}
+		{
+			id: "42F8CA003CC832E2"
+			title: "Hot And Cold"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"Put the Thermo Generator on top of lava and give it water. Heat below and water inside make power. You need blaze powder to craft it."
+				""
+				"{\"text\": \"Helper page: Powah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/powah.md\"}}"
+			]
+			dependencies: [
+				"784122378899E28F"
+			]
+			rewards: [
+				{
+					id: "361661DE7BFBA05C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "753970FBFD24052B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 8
+				}
+				{
+					id: "09060C1CBF7FC9CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "104DF804FD4E1037"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:thermo_generator_starter"
+					}
+				}
+			]
+		}
+		{
+			id: "3582D7214162D51F"
+			title: "A Bigger RFTools Cell"
+			x: 11.5d
+			y: 12.8d
+			description: [
+				"RFTools Power and Powah meet: an HV assembler upgrades a Low powercell to Medium with Blazing crystals and an infused diamond. Cells placed side by side join into one store."
+			]
+			dependencies: [
+				"42F8CA003CC832E2"
+			]
+			rewards: [
+				{
+					id: "0F750B076537B7FA"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0D9495FBA53891AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:cell1"
+					}
+				}
+				{
+					id: "6DCFB5307C54244B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3EAAC746480D37D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7362294094AE6E5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:cell2"
+					}
+				}
+			]
+		}
+		{
+			id: "2443A3B9C2A263DF"
+			title: "Blazing Generator"
+			x: 7.482d
+			y: 12.025d
+			description: [
+				"RFTools' Blazing Generator burns Blazing Rods. You make those from blaze rods in the Blazing Agitator. Press U on it to see the chain."
+			]
+			dependencies: [
+				"3582D7214162D51F"
+			]
+			rewards: [
+				{
+					id: "3269D72D1E06EF19"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "75CAAB9414F0DBAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 4
+				}
+				{
+					id: "5FDDCEFB179F1661"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6C334B20FC9A85B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1A3ADF3014D487BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:blazing_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "64BB39CCB54930E9"
+			title: "The Big Solar"
+			x: 4.9d
+			y: 9.05d
+			description: [
+				"Mekanism and Powah meet: an MV assembler upgrades a Solar Generator with a hardened capacitor and reinforced alloy. It is wide, so give it room and open sky."
+			]
+			dependencies: [
+				"2443A3B9C2A263DF"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "6FB597513609C2B0"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "40312A1085E7421F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_reinforced"
+					}
+					count: 2
+				}
+				{
+					id: "0C6D7263457F996D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "1D3477B100E65B87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0340FA58E52331D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanismgenerators:advanced_solar_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "3196C16F39719ADC"
+			title: "Sun for AE2"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Insane AE's solar panel feeds your ME network directly. No cable, no converter: just put it against the network. Its processor: see Sigma."
+			]
+			dependencies: [
+				"52C7EBCC870ED577"
+			]
+			rewards: [
+				{
+					id: "61F6E3C965AFE506"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0BB97F3D942ABDA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "062BDA67D29254E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6452BBFA61F523C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:solar_panel"
+					}
+				}
+			]
+		}
+		{
+			id: "27012F7DD973F979"
+			title: "Better Sun for AE2"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Powah, Mekanism and Insane AE meet: a hardened capacitor and reinforced alloy upgrade the AE solar panel in the assembler."
+			]
+			dependencies: [
+				"3196C16F39719ADC"
+			]
+			rewards: [
+				{
+					id: "743A0C1B58878F6D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "44529731419B0930"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_hardened"
+					}
+				}
+				{
+					id: "6AC02979143DFD8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2B8B2ECB9EAD8C2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "618A718CFD4B8858"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:advanced_solar_panel"
+					}
+				}
+			]
+		}
+		{
+			id: "54C1223821065B75"
+			title: "Blazing Panel"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"The next Powah panel. Same recipe idea: the old panel, the next capacitor and a better sensor. Press R on it."
+			]
+			dependencies: [
+				"784122378899E28F"
+			]
+			rewards: [
+				{
+					id: "5008B507502C13BC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1D3D3B36998046B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_blazing"
+					}
+				}
+				{
+					id: "254364F1B580D018"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "13E124F9882FBFCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "138A55B5B245B6D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:solar_panel_blazing"
+					}
+				}
+			]
+		}
+		{
+			id: "2D59DA9E89F08BFB"
+			title: "Niotic Panel"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"One more step. Each tier makes a lot more than the one before."
+			]
+			dependencies: [
+				"54C1223821065B75"
+			]
+			rewards: [
+				{
+					id: "441CA515F23063D0"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "7DC2E7048EA2F1D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:capacitor_niotic"
+					}
+				}
+				{
+					id: "6B1F1DD6444AB42A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "38C1E932CB330FAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3AADF6DE8702477C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:solar_panel_niotic"
+					}
+				}
+			]
+		}
+		{
+			id: "4282CA252D00F127"
+			title: "GregTech Solar"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"GregTech has its own panel. It makes EU, the GregTech power, not FE. It needs parts from the end of Lambda, so leave it for later."
+			]
+			dependencies: [
+				"784122378899E28F"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "4BCEE4EEB2A5A29A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "31C1C0096AFF89E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:tin_single_cable"
+					}
+					count: 8
+				}
+				{
+					id: "50203A863C2B440E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "358187D805C24E04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_solar_panel"
+					}
+				}
+			]
+		}
+		{
+			id: "6BD74510B15CB27C"
+			title: "Better Thermo"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"The Basic Thermo Generator makes more from the same lava and water. Press R on it."
+			]
+			dependencies: [
+				"42F8CA003CC832E2"
+			]
+			rewards: [
+				{
+					id: "0BEC4668815C50C7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2D536FAD69994522"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+				{
+					id: "5E23D141B6045A14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2944D8FF1FD855A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:thermo_generator_basic"
+					}
+				}
+			]
+		}
+		{
+			id: "3F3E9FB2A93552BE"
+			title: "Cells Hold Hands"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Place two or three powercells touching each other. They share one store, and the smart wrench sets each face to take power in or give it out."
+			]
+			dependencies: [
+				"3582D7214162D51F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "rftoolspower:cell1"
+			}
+			rewards: [
+				{
+					id: "07C19B78B8CC0558"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "77D519979B09ED37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:cell1"
+					}
+				}
+				{
+					id: "7676506CEC08DA9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "264F900CBF063192"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2F598BA71C3C0BBF"
+			title: "Power Core"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"The Power Core is the heart inside a powercell. Press U on it to see what else uses it."
+			]
+			dependencies: [
+				"3582D7214162D51F"
+			]
+			rewards: [
+				{
+					id: "7CD50C14E83C0E2C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "275835CAF5076D99"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "79EC2312DFAA694C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "55177A2AA70641B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:power_core1"
+					}
+				}
+			]
+		}
+		{
+			id: "66D71E568B70F3E9"
+			title: "Power Monitor"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"The Power Monitor watches a cell and gives a redstone signal when it runs low. Use it to start a backup generator."
+			]
+			dependencies: [
+				"3582D7214162D51F"
+			]
+			rewards: [
+				{
+					id: "3318581852343029"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0055BCE4105F15A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_torch"
+					}
+					count: 4
+				}
+				{
+					id: "0A5A2CC8F9DE76E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "44782C6F976A4650"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:power_monitor"
+					}
+				}
+			]
+		}
+		{
+			id: "252AA11DA354A9C6"
+			title: "Power Level"
+			x: 20.5d
+			y: 14.0d
+			description: [
+				"A small screen that shows how full the cell is, so you do not have to open it."
+			]
+			dependencies: [
+				"66D71E568B70F3E9"
+			]
+			rewards: [
+				{
+					id: "5800F45BC0EA950A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "06DF8467D788D1E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 8
+				}
+				{
+					id: "659E773267F08702"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2C6A0AB3D445FD12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:power_level"
+					}
+				}
+			]
+		}
+		{
+			id: "2561F5AC67ABF3FE"
+			title: "Blazing Agitator"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Put blaze rods in the agitator. It slowly turns them into Blazing Rods for the generator."
+			]
+			dependencies: [
+				"2443A3B9C2A263DF"
+			]
+			rewards: [
+				{
+					id: "3192CA0542B17BCF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "68711F07A0639F29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 4
+				}
+				{
+					id: "4F242D297BD23313"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "58DE45CC47990430"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:blazing_agitator"
+					}
+				}
+			]
+		}
+		{
+			id: "3E785C24DBB7A8A9"
+			title: "A Blazing Rod"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"One rod from the agitator. Put it in the generator, or improve it first."
+			]
+			dependencies: [
+				"2561F5AC67ABF3FE"
+			]
+			rewards: [
+				{
+					id: "0A9AEA4C1BFBEC66"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "73F4D383ADB4185A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 8
+				}
+				{
+					id: "0DD8D5AC40F76EF6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3B34D1C764B2AD62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:blazing_rod"
+					}
+				}
+			]
+		}
+		{
+			id: "1DD3EF89777C1867"
+			title: "Blazing Infuser"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"The infuser adds items to a Blazing Rod to make it burn better. Press U on it to see which items."
+			]
+			dependencies: [
+				"3E785C24DBB7A8A9"
+			]
+			rewards: [
+				{
+					id: "3D42FCE0E8332624"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0C6E8FF21851308F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 4
+				}
+				{
+					id: "3CBA06A78D5ECDD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "077C5CF062B258BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:blazing_infuser"
+					}
+				}
+			]
+		}
+		{
+			id: "007A48710F5DF190"
+			title: "Endergenic"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"It makes a lot of power from ender pearls, but only with exact timing. Read the RFTools manual first. Leave it for a rainy day."
+			]
+			dependencies: [
+				"2443A3B9C2A263DF"
+			]
+			hide_dependency_lines: true
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "193C4B7EE5FA74E6"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "32A4F3F66B0C2619"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "03A220E1D95F5BB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "034837297CEBCD30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "17E63DD91988EA6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:endergenic"
+					}
+				}
+			]
+		}
+		{
+			id: "2C9421F705088832"
+			title: "Pearl Injector"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"It shoots pearls into the Endergenic. The timing is the whole game."
+			]
+			dependencies: [
+				"007A48710F5DF190"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "01AEF177148FA5FD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "312EDAE88A348CDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "5F6B2818D8D2EDD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "03CFEBF29DD761E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolspower:pearl_injector"
+					}
+				}
+			]
+		}
+		{
+			id: "22F4D398B087AA5E"
+			title: "Geiger Counter"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"In other worlds it warns you of radiation. This pack turned radiation off, so it stays quiet. A Mekanism reactor can still blow up. Its circuit: see Mu."
+			]
+			dependencies: [
+				"64BB39CCB54930E9"
+			]
+			rewards: [
+				{
+					id: "39DDD7FA206185F9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "06217C45489A54A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "0B62F27D864E6954"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "47823F07BC1EA1E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:geiger_counter"
+					}
+				}
+			]
+		}
+		{
+			id: "468A3CD474AEDB37"
+			title: "Dosimeter"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"It shows how much radiation you have taken. Here that is always none, so it makes a calm pocket watch."
+			]
+			dependencies: [
+				"22F4D398B087AA5E"
+			]
+			rewards: [
+				{
+					id: "51F84F07F58605EE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "29793E714A051145"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "2B9C2F4FE9816606"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1B2FCAF02DFD0C2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:dosimeter"
+					}
+				}
+			]
+		}
+		{
+			id: "7F2627DF2026DBEC"
+			title: "Even Bigger Solar"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Evolved Mekanism has solar generators past the advanced one. Press R on it to see the next step. Its circuit: see Mu."
+			]
+			dependencies: [
+				"64BB39CCB54930E9"
+			]
+			rewards: [
+				{
+					id: "03C3AB223F152709"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4111F5B0ED45675F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_reinforced"
+					}
+					count: 4
+				}
+				{
+					id: "5D1FD8F6233114E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2E6C6CCEE352D7BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "47D1F0CAB4985CB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evolvedmekanism:advanced_solar_generator"
+					}
+				}
+			]
+		}
+	]
+	title: "Sun, Lava and Atoms"
+}

@@ -10,28 +10,83 @@
 	id: "712C86DA87FD8D9D"
 	images: [
 		{
-			x: 10.5d
-			y: 4.425d
-			width: 24.5d
-			height: 10.325d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/phi_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "47DEE738A6BC485C"
+			linked_quest: "7628AD5B4E623267"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
+		{
+			id: "4EC98085366FE490"
+			title: "Bigger Versions"
+			x: 14.2d
+			y: 4.0d
+			description: [
+				"Mutant Monsters adds huge versions of the zombie, skeleton, creeper and enderman. They are rare and come out at night, like the small ones. Fight each one once with good armor and food."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mutantmonsters:mutant_zombie_spawn_egg"
+			}
+			rewards: [
+				{
+					id: "23981B34484D93AD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "49E86B57CE2D8DF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "443BE12C04AA273B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "627565AC53906C24"
+					type: "checkmark"
+				}
+			]
+		}
 		{
 			id: "3F77EE2394598612"
 			title: "Extra Large Zombie"
-			x: 2.85d
-			y: 4.3d
+			x: 14.8d
+			y: 5.98d
 			description: [
-				"Mutant Zombies are rare night spawns. When one falls, set it on fire with flint and steel or it stands up again."
+				"A Mutant Zombie slams the ground and calls the dead. When it falls, set it on fire with flint and steel at once, or it stands up again."
 			]
-			shape: "diamond"
-			size: 1.35d
+			dependencies: [
+				"4EC98085366FE490"
+			]
+			shape: "pentagon"
 			rewards: [
 				{
 					id: "1DA7D3EB3A608BE5"
@@ -89,76 +144,17 @@
 			]
 		}
 		{
-			id: "7632620922FD16D9"
-			title: "Hulk Smash"
-			x: 2.85d
-			y: 6.55d
+			id: "78495D448DC5EA7C"
+			title: "Bone to Pick"
+			x: 14.2d
+			y: 7.96d
 			description: [
-				"The zombie drops the Hulk Hammer; kill another Mutant Zombie with it. Family reunion, the hard way."
+				"Its arrows hit very hard and come several at a time. Keep a wall or a tree between you and step out to hit it. It drops bones that become armor."
 			]
 			dependencies: [
 				"3F77EE2394598612"
 			]
-			optional: true
-			rewards: [
-				{
-					id: "3767C6FCA94F7EC7"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "678BA8C32A663F91"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:enchanted_golden_apple"
-					}
-				}
-				{
-					id: "332B8736EC45E7B5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "4BD5387AAD71F8A1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "19AEA6B21587C024"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:flint_and_steel"
-					}
-				}
-				{
-					id: "6E11CA8EE73D4AB7"
-					type: "advancement"
-					advancement: "mutantmonsters:hulk_smash"
-				}
-			]
-		}
-		{
-			id: "78495D448DC5EA7C"
-			title: "Bone to Pick"
-			x: 7.95d
-			y: 4.3d
-			description: [
-				"Its arrows hit very hard, so keep cover between you. It drops bones that become armor."
-			]
-			shape: "diamond"
-			size: 1.35d
+			shape: "pentagon"
 			rewards: [
 				{
 					id: "658E703C46222359"
@@ -210,14 +206,17 @@
 		{
 			id: "3815C9E554E89D21"
 			title: "Rib Cage Chic"
-			x: 7.95d
-			y: 6.55d
+			x: 14.2d
+			y: 11.92d
 			description: [
-				"Craft the limbs, ribs and shoulder pads into the Mutant Skeleton chestplate. Fashion is whatever survives."
+				"Press R on the Mutant Skeleton Chestplate: its parts come from the skeleton. You may need more than one fight to get them all."
+				""
+				"{\"text\": \"Helper page: Mutants and bosses\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mutants.md\"}}"
 			]
 			dependencies: [
 				"78495D448DC5EA7C"
 			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -266,13 +265,15 @@
 		{
 			id: "248A7D762FE71EE0"
 			title: "Maximum Hiss"
-			x: 12.412d
-			y: 4.3d
+			x: 14.8d
+			y: 13.9d
 			description: [
-				"It jumps, summons minions and explodes when it dies. Run when it starts to swell."
+				"It jumps at you, calls small creepers and explodes when it dies. When it starts to swell, run. Fight it far from your house."
 			]
-			shape: "diamond"
-			size: 1.35d
+			dependencies: [
+				"3815C9E554E89D21"
+			]
+			shape: "pentagon"
 			rewards: [
 				{
 					id: "6AA80CF3D3EBCADB"
@@ -331,69 +332,64 @@
 			]
 		}
 		{
-			id: "16CA09919271B0DC"
-			title: "Little Boom"
-			x: 12.412d
-			y: 6.55d
+			id: "31697081D6DBB88F"
+			title: "Creeper Shard"
+			x: 19.2d
+			y: 13.9d
 			description: [
-				"Hatch the egg it leaves behind and tame the little one. Parenting has never been this explosive."
+				"The Mutant Creeper leaves a Creeper Shard behind. Pick it up: two recipes below use it."
 			]
 			dependencies: [
 				"248A7D762FE71EE0"
 			]
-			optional: true
 			rewards: [
 				{
-					id: "5E817F88E0FCC404"
+					id: "179171FAE008FD42"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 3
 				}
 				{
-					id: "54758FB07D4A94EB"
+					id: "45C760B227E04E61"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:tnt"
+						id: "minecraft:gunpowder"
 					}
-					count: 16
+					count: 8
 				}
 				{
-					id: "1CD619508DFA9A79"
+					id: "7DF1590E02450076"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 6
-				}
-				{
-					id: "7F8009A5CE0AA881"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 3
 				}
 			]
 			tasks: [
 				{
-					id: "0A4420E096717FBD"
-					type: "advancement"
-					advancement: "mutantmonsters:you_da_bomby"
+					id: "04F6A7B5AE3FBB15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mutantmonsters:creeper_shard"
+					}
 				}
 			]
 		}
 		{
 			id: "7AE725D9418A216D"
 			title: "Block Thrower"
-			x: 15.919d
-			y: 4.3d
+			x: 19.2d
+			y: 9.94d
 			description: [
-				"The Mutant Enderman teleports and throws blocks. Keep moving and watch the sky."
+				"The Mutant Enderman teleports, grabs blocks and throws them at you. Keep moving, and look up often."
 			]
-			shape: "diamond"
-			size: 1.35d
+			dependencies: [
+				"31697081D6DBB88F"
+			]
+			shape: "pentagon"
 			rewards: [
 				{
 					id: "0DFED27B7D3A9B0A"
@@ -451,39 +447,287 @@
 			]
 		}
 		{
-			id: "23C385D05CC038CD"
-			title: "Name Tag Villains"
-			x: 19.106d
-			y: 4.3d
+			id: "2F642A5BA8E1114A"
+			title: "Endersoul Hand"
+			x: 18.6d
+			y: 7.96d
 			description: [
-				"Named monsters with glowing gear are mini bosses; kill one and take its loot. They dressed up just for you."
+				"The Mutant Enderman drops its hand. Keep it: Blood Magic can turn it into eyes of ender."
+				""
+				"{\"text\": \"Helper page: Mutants and bosses\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mutants.md\"}}"
+			]
+			dependencies: [
+				"7AE725D9418A216D"
 			]
 			rewards: [
 				{
-					id: "060AB0D84B0462CE"
+					id: "7691EF700AE7734E"
 					type: "xp_levels"
-					xp_levels: 8
+					xp_levels: 3
 				}
 				{
-					id: "38D1696B37925C65"
+					id: "7B77D213B7093348"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "apotheosis:sigil_of_socketing"
+						id: "minecraft:ender_pearl"
 					}
-					count: 3
+					count: 4
 				}
 				{
-					id: "573BE8B900C12EC7"
+					id: "048BB04A57C6636A"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 8
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "55B98C87A7D29A2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mutantmonsters:endersoul_hand"
+					}
+				}
+			]
+		}
+		{
+			id: "2E2C3F21CF9256F5"
+			title: "The Full Bone Suit"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"Make the skull, leggings and boots from Mutant Skeleton parts. Press R on each one. With the chestplate you wear the whole skeleton."
+				""
+				"{\"text\": \"Helper page: Mutants and bosses\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mutants.md\"}}"
+			]
+			dependencies: [
+				"2F642A5BA8E1114A"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "62A227C48807C4F0"
+					type: "xp_levels"
+					xp_levels: 10
 				}
 				{
-					id: "7C28E83313902C6E"
+					id: "6D994DC6E6FB7D6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 4
+				}
+				{
+					id: "24861A794322EF46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4D8658CB5BCD587B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4F1A70E253C6C229"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mutantmonsters:mutant_skeleton_skull"
+					}
+				}
+				{
+					id: "74EC12F029E4376C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mutantmonsters:mutant_skeleton_leggings"
+					}
+				}
+				{
+					id: "4CF3EEB2AA97323C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mutantmonsters:mutant_skeleton_boots"
+					}
+				}
+			]
+		}
+		{
+			id: "7632620922FD16D9"
+			title: "Hulk Smash"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"The zombie drops the Hulk Hammer. Hold it and right-click to smash the ground. Kill another Mutant Zombie with it, and keep the flint and steel ready."
+				""
+				"{\"text\": \"Helper page: Nether Portal\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/nether-portal.md\"}}"
+			]
+			dependencies: [
+				"3F77EE2394598612"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "3767C6FCA94F7EC7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "678BA8C32A663F91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_golden_apple"
+					}
+				}
+				{
+					id: "332B8736EC45E7B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4BD5387AAD71F8A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "19AEA6B21587C024"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flint_and_steel"
+					}
+				}
+				{
+					id: "6E11CA8EE73D4AB7"
+					type: "advancement"
+					advancement: "mutantmonsters:hulk_smash"
+				}
+			]
+		}
+		{
+			id: "7E10EA175665AC01"
+			title: "Spare Ribs"
+			x: 16.4d
+			y: 7.96d
+			description: [
+				"The Mutant Skeleton drops ribs. Keep four after the armor: two recipes here want them."
+			]
+			dependencies: [
+				"7632620922FD16D9"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "1C8EB8DD4F7F6633"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4D7C5DFC0A850A2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_block"
+					}
+					count: 2
+				}
+				{
+					id: "4975CE6E2733D4B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5D45C917A1F0677D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mutantmonsters:mutant_skeleton_rib"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "384FD67907335986"
+			title: "A Skull From Bones"
+			x: 17.0d
+			y: 5.98d
+			description: [
+				"Mutant Monsters meets the Wither. Four ribs, two bone blocks and one Wither Skeleton skull, in any order in the grid, give two skulls. One skull in, two out."
+			]
+			dependencies: [
+				"7632620922FD16D9"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "minecraft:wither_skeleton_skull"
+			}
+			rewards: [
+				{
+					id: "3882085C72E8D7CC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F5B0B46005BF0E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "5E2B940072B34AC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "75688DFA740D2F0B"
 					type: "item"
 					item: {
 						Count: 1b
@@ -494,56 +738,631 @@
 			]
 			tasks: [
 				{
-					id: "35DD74A36284E497"
-					type: "advancement"
-					advancement: "apotheosis:affix/boss"
+					id: "1911DA6A64DF36DC"
+					type: "checkmark"
 				}
 			]
 		}
 		{
-			id: "5148CC0A0DD33C3A"
-			title: "Slayer of All"
-			x: 17.512d
-			y: 6.55d
+			id: "024204E6237BAB4A"
+			title: "Two Crossbows"
+			x: 14.8d
+			y: 9.94d
 			description: [
-				"The vanilla bosses and the four mutants are dead. Gaia and the Chaos Guardian are still waiting, so do not unpack yet."
+				"GregTech, Mekanism and Mutant Monsters meet. An MV Assembler turns two ribs, two Infused Alloy and three string into two crossbows. A rib already has the right bend."
 			]
-			shape: "octagon"
-			size: 1.35d
+			dependencies: [
+				"7632620922FD16D9"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "minecraft:crossbow"
+			}
 			rewards: [
 				{
-					id: "4A65BC1D0603BD70"
+					id: "7380F002A443725F"
 					type: "xp_levels"
-					xp_levels: 25
+					xp_levels: 5
 				}
 				{
-					id: "3D82879DE64A0AB7"
-					type: "choice"
-					table_id: 6476378861922318050L
-				}
-				{
-					id: "705F124F04D3F49B"
+					id: "14C0311BE73B2E6A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "mekanism:alloy_infused"
 					}
-					count: 3
+					count: 2
 				}
 				{
-					id: "3CA89929A38AC0F1"
+					id: "036AE9CE5FF761A5"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:platinum_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4147AAB63B360DD9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "21A31AF8173C4189"
+					id: "5E24C92515A6C608"
 					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "16CA09919271B0DC"
+			title: "Little Boom"
+			x: 16.4d
+			y: 11.92d
+			description: [
+				"The Mutant Creeper can leave an egg. Hatch it and tame the little creeper. It follows you around, which is either cute or worrying."
+			]
+			dependencies: [
+				"7632620922FD16D9"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "5E817F88E0FCC404"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "54758FB07D4A94EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 16
+				}
+				{
+					id: "1CD619508DFA9A79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7F8009A5CE0AA881"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A4420E096717FBD"
+					type: "advancement"
+					advancement: "mutantmonsters:you_da_bomby"
+				}
+			]
+		}
+		{
+			id: "327C9D9AD586B4B8"
+			title: "A Creeper Head"
+			x: 18.6d
+			y: 11.92d
+			description: [
+				"Blood Magic meets Mutant Monsters. Put a Creeper Shard in a tier 3 Blood Altar: for 4,000 LP it becomes a creeper head. No charged creeper needed."
+			]
+			dependencies: [
+				"7632620922FD16D9"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "144DEB6C152A126D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "110DCE7E0A062098"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:weakbloodorb"
+					}
+				}
+				{
+					id: "2759D0CD0442681A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6D1621DE3C776438"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7B345B3FE56BBCD0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:creeper_head"
+					}
+				}
+			]
+		}
+		{
+			id: "6D76327D20CBC9BD"
+			title: "Two Mythic Scraps"
+			x: 17.0d
+			y: 13.9d
+			description: [
+				"Ars Nouveau, Apotheosis and Mutant Monsters meet. The Enchanting Apparatus turns one Nether Star, two Luminous Crystal Shards and two Creeper Shards into two Godforged Pearls. Press R on the pearl to see where each one goes."
+			]
+			dependencies: [
+				"7632620922FD16D9"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "42DAF9E97F9CF318"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "0CE4D5B8CDD560CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:rare_material"
+					}
+					count: 2
+				}
+				{
+					id: "28534C06A899BC41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "3E3B624B0D484677"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6B4DEB74D486D1F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:mythic_material"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "07C9846185188530"
+			title: "A Hand Full of Eyes"
+			x: 21.4d
+			y: 9.94d
+			description: [
+				"Blood Magic meets Mutant Monsters again. The Endersoul Hand in a tier 4 Blood Altar gives sixteen eyes of ender, for 20,000 LP. That is a whole End portal from one hand."
+			]
+			dependencies: [
+				"7632620922FD16D9"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "0FD2628EE17822BC"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7E65FF16470FDC52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "65DAC1300E33BFAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5968E078F2882757"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2DBC7EDEE99C128D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_eye"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "73995D4D8266A9BF"
+			title: "Light Keeps Them Away"
+			x: 12.0d
+			y: 4.0d
+			description: [
+				"Mutants appear in the dark, like other monsters. Torches around your house and farm keep them out. Out in the wild at night, you are on your own."
+			]
+			dependencies: [
+				"4EC98085366FE490"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:torch"
+			}
+			rewards: [
+				{
+					id: "2F4F1A09E23F143C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5E07DB160C7AE395"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "3D533AFBB7C09550"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "54CACEC494C3E383"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "34324DA7ADC94A84"
+			title: "Regeneration"
+			x: 16.4d
+			y: 4.0d
+			description: [
+				"An awkward potion and a ghast tear in a brewing stand. Drink it in a long fight: your hearts come back by themselves."
+			]
+			dependencies: [
+				"4EC98085366FE490"
+			]
+			rewards: [
+				{
+					id: "45E982A9E38CEA2A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6BB68A22F5F744E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ghast_tear"
+					}
+				}
+				{
+					id: "62818347E71D7B9E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "659C1DB3D8BC85A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:regeneration"}
+					}
+				}
+			]
+		}
+		{
+			id: "05F52C123B9D3054"
+			title: "Strength"
+			x: 12.6d
+			y: 5.98d
+			description: [
+				"An awkward potion and blaze powder. Your hits do more for a few minutes. The zombie has a lot of health, so this helps."
+			]
+			dependencies: [
+				"3F77EE2394598612"
+			]
+			rewards: [
+				{
+					id: "50828F53D1477DBA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "366FE083DB53CAA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 2
+				}
+				{
+					id: "74DADB6351B59BC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2E00F713C07FD3C0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {Potion:"minecraft:strength"}
+					}
+				}
+			]
+		}
+		{
+			id: "66783D2D63AB0E15"
+			title: "Hold Up a Shield"
+			x: 12.0d
+			y: 7.96d
+			description: [
+				"Put a shield in your left hand (F) and hold right-click to block. Arrows from the front stop on it. Wood and one iron ingot make one."
+			]
+			dependencies: [
+				"78495D448DC5EA7C"
+			]
+			rewards: [
+				{
+					id: "52A8A77D510905C2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6B58DFA95B383228"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "25172998A46054BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "35C6C51EF29FF61B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shield"
+					}
+				}
+			]
+		}
+		{
+			id: "1F579249EF1C05C1"
+			title: "Shoot From Afar"
+			x: 12.6d
+			y: 13.9d
+			description: [
+				"Fight the Mutant Creeper with a bow from as far as you can. Close by, its jump and its blast hurt the most."
+			]
+			dependencies: [
+				"248A7D762FE71EE0"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:bow"
+			}
+			rewards: [
+				{
+					id: "3C2D7F3F1A21C0F8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3703BA9B8E95E8BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "61E5BD40E052AF68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2020134B22B5784F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2427EE6B01AB3E1F"
+			title: "A Quick Wall"
+			x: 20.8d
+			y: 11.92d
+			description: [
+				"Carry a stack of cobblestone. When the enderman throws blocks or a mutant charges, place a wall between you and it, drink, and step out again."
+			]
+			dependencies: [
+				"7AE725D9418A216D"
+			]
+			rewards: [
+				{
+					id: "4D6D303DDC76E111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "049F2710DAFD10F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "05828882D216340A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "052C2796C61D1BC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "0E3567C14AADB646"
+			title: "Show It Off"
+			x: 19.2d
+			y: 5.98d
+			description: [
+				"Put the bone suit on an armor stand next to your door. Right-click the stand with each piece. It frightens nobody, but it looks good."
+			]
+			dependencies: [
+				"2E2C3F21CF9256F5"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "533272FD727CF0A4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "54D5878AD99558E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_block"
+					}
+					count: 4
+				}
+				{
+					id: "3262947676D83E3E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "41247EB96005F849"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:armor_stand"
+					}
 				}
 			]
 		}

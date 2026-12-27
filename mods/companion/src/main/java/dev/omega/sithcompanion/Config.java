@@ -8,7 +8,7 @@ import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraftforge.common.ForgeConfigSpec;
 import net.minecraftforge.registries.ForgeRegistries;
 
-/** config/sithcompanion-common.toml */
+/** config/sithcompanion-common.toml for the world, config/sithcompanion-client.toml for the screen */
 public final class Config {
     private static final ForgeConfigSpec.Builder B = new ForgeConfigSpec.Builder();
 
@@ -21,7 +21,7 @@ public final class Config {
             "minecraft:depth_strider=3",
             "minecraft:quick_charge=5", "minecraft:swift_sneak=5", "minecraft:lure=10",
             "minecraft:protection=9", "minecraft:fire_protection=10", "minecraft:blast_protection=10",
-            "minecraft:projectile_protection=10", "minecraft:feather_falling=7", "minecraft:frost_walker=14"), o -> o instanceof String s && s.contains("="));
+            "minecraft:projectile_protection=10", "minecraft:feather_falling=7", "minecraft:frost_walker=14"), o -> o instanceof String s && s.matches("[^=]+=\\s*\\d{1,4}\\s*"));
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> GUN_TIERS = B
         .comment("Items that tune a gun in an anvil, in order. Each one multiplies its damage by gunTierPower")
         .defineList("gunTiers", List.of(
@@ -32,7 +32,25 @@ public final class Config {
     public static final ForgeConfigSpec.IntValue FOUNTAIN_RATE = B
         .comment("Experience points a second from an Experience Fountain")
         .defineInRange("fountainPointsPerSecond", 2000, 1, 1000000);
+    public static final ForgeConfigSpec.BooleanValue HIGH_FIVES = B.comment("Crouch at a friend with an empty hand for a high five").define("highFives", true);
+    public static final ForgeConfigSpec.BooleanValue PETS_GO_HOME = B
+        .comment("A pet that somebody patted goes to the bed of its owner when it would die").define("petsGoHome", true);
+    public static final ForgeConfigSpec.BooleanValue PARTIES = B
+        .comment("Animals dance and crops grow faster near a jukebox that plays").define("jukeboxParties", true);
+    public static final ForgeConfigSpec.IntValue OOPS_SECONDS = B
+        .comment("How long the Oops Button can take back a block, in seconds").defineInRange("oopsButtonSeconds", 30, 1, 3600);
+    public static final ForgeConfigSpec.IntValue DANCE_CROUCHES = B
+        .comment("Crouches in four seconds that make a dance recipe work").defineInRange("danceCrouches", 5, 1, 20);
     public static final ForgeConfigSpec SPEC = B.build();
+
+    private static final ForgeConfigSpec.Builder C = new ForgeConfigSpec.Builder();
+    public static final ForgeConfigSpec.BooleanValue FLOATING_ITEMS = C.comment("The souvenirs of this pack turn and float in the quest book").define("floatingItems", true);
+    public static final ForgeConfigSpec.BooleanValue QUEST_NAMES = C.comment("The name of a quest stands under its icon").define("questNames", true);
+    public static final ForgeConfigSpec.BooleanValue FIT_PAGE = C.comment("A page of the quest book opens in the middle, as large as it fits").define("fitQuestPages", true);
+    public static final ForgeConfigSpec.BooleanValue SEASONS = C.comment("Chests know what day it is").define("seasons", true);
+    public static final ForgeConfigSpec.BooleanValue QUEST_KEY_GIVEN = C
+        .comment("The quest book got its first key, L. From then on the key is yours to change or to clear").define("questKeyGiven", false);
+    public static final ForgeConfigSpec CLIENT = C.build();
 
     private static List<? extends String> parsed;
     private static Map<Enchantment, Integer> caps = Map.of();

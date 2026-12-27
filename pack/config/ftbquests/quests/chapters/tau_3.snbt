@@ -1,0 +1,1286 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "tau_3"
+	group: "4ACACDA4B2AF761D"
+	icon: {
+		Count: 1b
+		id: "minecraft:spawner"
+	}
+	id: "775889516A1A9309"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/tau_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "2EDD74467E600F96"
+			linked_quest: "482DFD2F07BDC0D5"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "17A1E728AC688D49"
+			linked_quest: "24CC8A937BAD2D5A"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "19EA939008F4AE15"
+			linked_quest: "3E15E2F998D12BA2"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "6FF5E35ADEE8B25B"
+			title: "Find a Cage"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"A Monster Spawner is a black cage with a tiny spinning mob inside. Look in small mossy rooms underground, in mineshafts and in Nether fortresses. Torches on and around it stop it while you work."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:spawner"
+			}
+			rewards: [
+				{
+					id: "0C6E6A5D9785F169"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "33C18C3153E6D7E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "34624523CFBEFE3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "50E444F43585562B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "736D4FF4D3AF057F"
+			title: "Silk Hands"
+			x: 11.04d
+			y: 5.309d
+			description: [
+				"A pickaxe with Silk Touch picks blocks up whole. Get it at the enchanting table, or put a Silk Touch book on your pickaxe at an anvil."
+			]
+			dependencies: [
+				"6FF5E35ADEE8B25B"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:enchanted_book"
+			}
+			rewards: [
+				{
+					id: "68B153152F118A59"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "32CC05C80F11FF51"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 8
+				}
+				{
+					id: "6F18004AAE25F55A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3E37F7B96EBBEBCE"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3F9157EDEA254E57"
+			title: "Take It Home"
+			x: 14.7d
+			y: 5.77d
+			description: [
+				"Mine the spawner with Silk Touch. With Apotheosis it drops as an item, with its mob still inside. Clear the room first, the other mobs are not done with you."
+			]
+			dependencies: [
+				"736D4FF4D3AF057F"
+			]
+			rewards: [
+				{
+					id: "3DDC268E99D71D0D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "764D4C7532CA3ED0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "0CFE9CAA16322F8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "12173023C19A48E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7564BB19C10F8CF7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spawner"
+					}
+				}
+			]
+		}
+		{
+			id: "602A6EDF71CDC227"
+			title: "Stay Close"
+			x: 17.682d
+			y: 7.737d
+			description: [
+				"Place it in a dark room like the Dark Room. A spawner only works while a player is within 16 blocks. Waiting far away is the mistake everybody makes here: stay close."
+			]
+			dependencies: [
+				"3F9157EDEA254E57"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:clock"
+			}
+			rewards: [
+				{
+					id: "516A00FF549B5915"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3457EA69A144AAC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "24F49C79CE08824B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "581AA64D966E782E"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1B36993D117D4DF1"
+			title: "Feed the Cage"
+			x: 17.097d
+			y: 11.037d
+			description: [
+				"Apotheosis lets you right-click a spawner with items to change it: faster, more mobs, no player needed, and more. Press U on the Monster Spawner to see each item."
+			]
+			dependencies: [
+				"602A6EDF71CDC227"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:spawner"
+			}
+			rewards: [
+				{
+					id: "1ADD0ECE4DC9C156"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2EC55ED9618CCFD6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "3E0BB9E86CE3879D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "78A76C3CDF9C7446"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "73647F594F8A7331"
+			title: "Catch an Egg"
+			x: 13.811d
+			y: 12.563d
+			description: [
+				"Apotheosis adds the Capturing enchantment for weapons. Mobs you kill with it sometimes drop their spawn egg. Look for it at the enchanting table."
+			]
+			dependencies: [
+				"1B36993D117D4DF1"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:zombie_spawn_egg"
+			}
+			rewards: [
+				{
+					id: "7E2BE54AB920E1E1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "263F0C4A1D86418B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 2
+				}
+				{
+					id: "58ECFA86C82CB981"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0E38B74CE5AF15FF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "011564412D0087C9"
+			title: "Change the Mob"
+			x: 10.128d
+			y: 12.718d
+			description: [
+				"Right-click the spawner with a spawn egg, and it spawns that mob from now on. Pick the mob whose drops you want most."
+			]
+			dependencies: [
+				"73647F594F8A7331"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:skeleton_spawn_egg"
+			}
+			rewards: [
+				{
+					id: "3C7D2F5F0F473481"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6ADAFD4A75108EB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 16
+				}
+				{
+					id: "3AC2E3BF9923588A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "57C67A8950C6C8DF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3F848AD12BB9F935"
+			title: "Mash Under It"
+			x: 6.634d
+			y: 11.583d
+			description: [
+				"Mob Grinding Utils meets the Apotheosis spawner. Build the Dark Room machines around it: upgraded fans to push the mobs together, the Masher there, and the Absorption Hopper under the floor."
+				""
+				"{\"text\": \"Helper page: The Job: Mob Drops\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/mobs.md\"}}"
+			]
+			dependencies: [
+				"011564412D0087C9"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mob_grinding_utils:saw"
+			}
+			rewards: [
+				{
+					id: "6161B80B7353C838"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "175B89330FAE4CFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:absorption_upgrade"
+					}
+				}
+				{
+					id: "4FD6BEB4E861EDBB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "03034317FB8695D3"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "529FF704D5616993"
+			title: "Call a Boss"
+			x: 4.949d
+			y: 8.593d
+			description: [
+				"Ars Nouveau meets Apotheosis: a Totem of Undying, rotten flesh and bones in the Enchanting Apparatus make a Boss Summoner. Use it in a wide, open place, dressed for a fight."
+			]
+			dependencies: [
+				"3F848AD12BB9F935"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "13FD2107574AFC75"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "164E8C6FDBE05DCF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "23684BF88471117A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2253F0A991BB6BA1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "116FEE3B32526A29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:boss_summoner"
+					}
+				}
+			]
+		}
+		{
+			id: "6AE0554B5B833D8F"
+			title: "Copy And Crush"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Industrial Foregoing: right-click a mob with the Imprisonment Tool. Put the tool in the Mob Duplicator, which makes copies of that mob with Essence. The Mob Crusher next to the copies kills them. They need Plastic: see Upsilon."
+				""
+				"{\"text\": \"Helper page: Industrial Foregoing\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/industrial-foregoing.md\"}}"
+			]
+			dependencies: [
+				"3F9157EDEA254E57"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "0D0018E76937ABBE"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "676FB4D6639B0B44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ghast_tear"
+					}
+					count: 2
+				}
+				{
+					id: "1D20EFC01668FC18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 7
+				}
+				{
+					id: "7142344C6A65BEAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "40032C903B1F6EFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_imprisonment_tool"
+					}
+				}
+				{
+					id: "16465023B0977163"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_duplicator"
+					}
+				}
+				{
+					id: "6F04FA6A08672C17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_crusher"
+					}
+				}
+			]
+		}
+		{
+			id: "18C413396128C45C"
+			title: "Essence Loop"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"The Mob Crusher turns kills into Essence, the liquid XP of Industrial Foregoing. Pipe it back into the Duplicator, and the farm pays for itself."
+			]
+			dependencies: [
+				"6AE0554B5B833D8F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "industrialforegoing:essence_bucket"
+			}
+			rewards: [
+				{
+					id: "64EB22D4389700DB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4CE8D800B6DD4CE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "074AFB4155907049"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4B8F361B5CF049D6"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4569FBD45DFFCF63"
+			title: "Wider Area"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Range Addons make the working area of an Industrial Foregoing machine bigger. Click the area button in its screen to see the box it works in."
+			]
+			dependencies: [
+				"18C413396128C45C"
+			]
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "6605C8B0D2A31FD7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "24FEA508447C565F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "316F88C3C82F72CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1CAAB64DA9E82D93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:range_addon0"
+					}
+				}
+			]
+		}
+		{
+			id: "4EC451202FD8270C"
+			title: "Soul Searching"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Find the Deep Dark and build the Soul Laser with its sculk parts. Soul Pipes carry the souls to Industrial Foregoing machines. The laser is in Upsilon. Walk softly, the Warden has excellent hearing."
+			]
+			dependencies: [
+				"4569FBD45DFFCF63"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "3FB2C07F1EBC1B5B"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "6C429D4DDDEAF505"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoingsouls:soul_surge"
+					}
+				}
+				{
+					id: "2AE5F03BF1E1036A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "4517EAA4C257BE73"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7936D534BB42EC43"
+					type: "biome"
+					biome: "minecraft:deep_dark"
+				}
+				{
+					id: "3FC0F7E5C613BD46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoingsouls:soul_laser_base"
+					}
+				}
+				{
+					id: "4E6518680954C94F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoingsouls:soul_network_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2A6F36F5DD437884"
+			title: "Meat and Slime"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"The Mob Slaughter Factory turns mobs into Liquid Meat and Pink Slime instead of drops. Pink Slime is what the Advanced Machine Frame of Industrial Foregoing needs. It wants Plastic: see Upsilon."
+			]
+			dependencies: [
+				"4EC451202FD8270C"
+			]
+			rewards: [
+				{
+					id: "528C5BF0335F44EF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "23F5285CA15CA7A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "4AB09FCB409CCBAD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4DCE180EA250FA4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_slaughter_factory"
+					}
+				}
+			]
+		}
+		{
+			id: "459C9B06AA5C3680"
+			title: "Dinner Is Served"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"Fill the Meat Feeder with Liquid Meat and keep it in your bag. It feeds you when you get hungry. Do not ask what is in it."
+			]
+			dependencies: [
+				"2A6F36F5DD437884"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "4C118EFBE88D9396"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3B34B7EFBE261BEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 4
+				}
+				{
+					id: "6F3D1670BCCAD4F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "73FAD6BB1E5353F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:meat_feeder"
+					}
+				}
+			]
+		}
+		{
+			id: "3C35A39DDCE820CF"
+			title: "Count the Mobs"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"The Mob Detector gives a redstone signal that grows with the number of mobs in its area. Use it to stop the Duplicator when the room is full. It wants Plastic: see Upsilon."
+			]
+			dependencies: [
+				"459C9B06AA5C3680"
+			]
+			rewards: [
+				{
+					id: "1EC8AB4CE1687921"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "53617C5DA59173F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:comparator"
+					}
+				}
+				{
+					id: "72BDD7782158E204"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "77B73D8626C4E9EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:mob_detector"
+					}
+				}
+			]
+		}
+		{
+			id: "313BEDA1780A01DF"
+			title: "Box of Ghosts"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"When a mob dies, an EvilCraft Vengeance Spirit, its angry ghost, may rise. A Box of Eternal Closure near it draws the spirit in. Origins of Darkness, the EvilCraft book, shows how."
+			]
+			dependencies: [
+				"73647F594F8A7331"
+			]
+			rewards: [
+				{
+					id: "2EDE6BE44BBF57BA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "01D25C75F7A26071"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4
+				}
+				{
+					id: "498632E041AE9E42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4EC0DA4E434F7388"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:box_of_eternal_closure"
+					}
+				}
+			]
+		}
+		{
+			id: "01F48EA27A1EF4D1"
+			title: "Spirit to Egg"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"The Spirit Reanimator turns a boxed spirit into a spawn egg of that mob, with blood and a plain egg. EvilCraft meets Apotheosis: that egg changes your spawner."
+			]
+			dependencies: [
+				"313BEDA1780A01DF"
+			]
+			rewards: [
+				{
+					id: "2D4017239B45EDC1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "775E9B292EB21611"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:egg"
+					}
+					count: 8
+				}
+				{
+					id: "5B712CC286DD9440"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "739E3C5E216BE4F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1AA66F208105D6B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:spirit_reanimator"
+					}
+				}
+			]
+		}
+		{
+			id: "248A6A8A0F7BF628"
+			title: "Spiked Plate"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Mobs on an EvilCraft Spiked Plate get hurt, and their blood runs into a tank under the plate. Use it as the floor under a spawner, and you farm blood too."
+			]
+			dependencies: [
+				"602A6EDF71CDC227"
+			]
+			rewards: [
+				{
+					id: "3AA0B08E6CC06F20"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3EE8096C47AEDF80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_tank"
+					}
+				}
+				{
+					id: "72C695642C1EFE9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4961DEB39366BFCC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:spiked_plate"
+					}
+				}
+			]
+		}
+		{
+			id: "4E03C07D7594D66E"
+			title: "Raise a Helper"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"The EvilCraft Necromancer Staff calls zombies out of the ground to fight for you. Aim it at monsters, not at your family."
+			]
+			dependencies: [
+				"6FF5E35ADEE8B25B"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "5057738817032522"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4056B99B4F50AFFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rotten_flesh"
+					}
+					count: 8
+				}
+				{
+					id: "7D7B4A86D588733E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4010DF5C08308A7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:necromancer_staff"
+					}
+				}
+			]
+		}
+		{
+			id: "195C64100E94561A"
+			title: "Soulium Spawner"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Mystical Agriculture has its own spawner. Fill the Soulium Spawner with mob essence, like Zombie Essence, and it spawns that mob. No dungeon needed."
+			]
+			dependencies: [
+				"3F9157EDEA254E57"
+			]
+			rewards: [
+				{
+					id: "0C181FD0E2A10516"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "447AA22A8ADAEC3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 16
+				}
+				{
+					id: "32217601EA80ED9B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "500E09870EAA9FFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3E8A99B3ABC39890"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_spawner"
+					}
+				}
+			]
+		}
+		{
+			id: "0447B9AE0C30EDF8"
+			title: "Piglin in a Box"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Easy Piglins: sneak and right-click a piglin to pick it up, then put it in the Barterer. Give it gold and it trades by itself. A GregTech Assembler at LV makes it with half the gold."
+				""
+				"{\"text\": \"Helper page: Easy Villagers and Easy Piglins\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/villagers.md\"}}"
+			]
+			dependencies: [
+				"011564412D0087C9"
+			]
+			rewards: [
+				{
+					id: "5E308D3C1C2CFD15"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "57AD3C45C0766F11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "57D916CFDAD45F83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7688638ECE60DAB2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_piglins:barterer"
+					}
+				}
+			]
+		}
+		{
+			id: "51880F118B167447"
+			title: "Blaze Cage"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Nether fortresses have blaze spawners. Build your farm around one there, or carry it home. Blaze rods are worth the trouble: brewing, power and more."
+			]
+			dependencies: [
+				"6FF5E35ADEE8B25B"
+			]
+			rewards: [
+				{
+					id: "4D3041528EE56BAE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "47659B922AD55C82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:magma_cream"
+					}
+					count: 4
+				}
+				{
+					id: "7EA1056F8BD691B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2267099B17BEEAD6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "5D4B20C89B71A320"
+			title: "A Spare Life"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Evokers in mansions and raids drop the Totem of Undying. One goes into the Boss Summoner, and one belongs in your other hand during the fight."
+			]
+			dependencies: [
+				"529FF704D5616993"
+			]
+			rewards: [
+				{
+					id: "07B569BDBFB84BA5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "60C691B48FB8D905"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "4604967940E74303"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "549A228C85DCD93A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0352E95629C2F335"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:totem_of_undying"
+					}
+				}
+			]
+		}
+	]
+	title: "Glass Spawners"
+}

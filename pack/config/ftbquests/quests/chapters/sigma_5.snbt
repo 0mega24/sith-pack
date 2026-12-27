@@ -10,391 +10,75 @@
 	id: "4A79AD14903F603F"
 	images: [
 		{
-			x: 10.5d
-			y: 4.425d
-			width: 24.5d
-			height: 10.325d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/sigma_5.png"
 			order: -1
 		}
 	]
 	order_index: 4
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "302288DE99B97C82"
+			linked_quest: "6F418503A828C45D"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "5855CFA6E8797A74"
-			title: "Going Insane"
-			x: 1.787d
-			y: 4.3d
+			id: "0301FA16FB875C1A"
+			title: "Processors in Crates"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Press an entangled singularity between the logic press and the MEGA press. Insane parts start here, and the name is fair warning."
+				"ECO and Insane parts eat processors by the dozen. A GregTech EV circuit assembler makes 32 at once from silicon blocks. Press R on a processor to see it."
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
-					id: "7CBECA0BC47594AD"
+					id: "525E26079219E85C"
 					type: "xp_levels"
-					xp_levels: 12
+					xp_levels: 8
 				}
 				{
-					id: "0D5F5D41814781AD"
+					id: "5C28B070E139E818"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "megacells:accumulation_processor"
-					}
-					count: 4
-				}
-				{
-					id: "042FEC04DC0C07A7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "462EF7B7B618D179"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "expatternprovider:silicon_block"
 					}
 					count: 2
 				}
-			]
-			tasks: [
 				{
-					id: "1B00AB7BF5B0AFE8"
+					id: "1CAEAD669F014382"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "insaneae:insane_processor_press"
-					}
-				}
-				{
-					id: "20CFAAFBEA94B22A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "insaneae:insane_processor"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "23F6586289D5A194"
-			title: "Gigabyte Club"
-			x: 4.762d
-			y: 4.3d
-			description: [
-				"A 1G component takes three 256M MEGA components, matter balls and an Accumulation Processor. Each higher step takes three of the step below."
-			]
-			dependencies: [
-				"5855CFA6E8797A74"
-			]
-			shape: "hexagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "7AB8A18014DD8F72"
-					type: "xp_levels"
-					xp_levels: 15
-				}
-				{
-					id: "67B1FD5570E2C225"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "megacells:mega_item_cell_housing"
-					}
-				}
-				{
-					id: "625E0E7AB78BBD92"
-					type: "choice"
-					table_id: 895238297980979843L
-				}
-				{
-					id: "6E43495AEC1B24E3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "03393F158B91C295"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "210395AAD6E24EA0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "insaneae:item_storage_cell_1g"
-					}
-				}
-			]
-		}
-		{
-			id: "56FEE3C76E8B4454"
-			title: "Absurd CPUs"
-			x: 7.737d
-			y: 4.3d
-			description: [
-				"Insane crafting storage and co-processors come in sizes far past MEGA."
-			]
-			dependencies: [
-				"23F6586289D5A194"
-			]
-			rewards: [
-				{
-					id: "0E70819C820AECA0"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "0C952B9745368CC7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "insaneae:insane_processor"
-					}
-					count: 4
-				}
-				{
-					id: "3A00E75A8034F38B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "3661EA1CE39D5C07"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "151E31F9AD0376D6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "insaneae:1g_crafting_storage"
-					}
-				}
-				{
-					id: "6F1D93A9DC20377F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "insaneae:1k_crafting_accelerator"
-					}
-				}
-			]
-		}
-		{
-			id: "7795D35C5C1285C3"
-			title: "Pattern Overload"
-			x: 7.737d
-			y: 6.55d
-			description: [
-				"The Quantum CPU holds 1620 crafting-table patterns and crafts them itself at enormous speed. The Insane Pattern Provider is for the rest."
-			]
-			dependencies: [
-				"56FEE3C76E8B4454"
-			]
-			rewards: [
-				{
-					id: "51DA21D943C059EA"
-					type: "xp_levels"
-					xp_levels: 15
-				}
-				{
-					id: "581762733FB7160C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2:singularity"
+						id: "kubejs:bronze_coin"
 					}
 					count: 8
 				}
 				{
-					id: "3F7E9902AA32BFDC"
+					id: "1C0607B57D890E34"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "142DA6FDCD7F9CCE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "5382174345A201AD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "insaneae:insane_pattern_provider"
-					}
-				}
-				{
-					id: "58148A00CE11910B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "insaneae:quantum_cpu"
-					}
-				}
-			]
-		}
-		{
-			id: "170CB2C97427841B"
-			title: "Power Hungry"
-			x: 4.762d
-			y: 6.55d
-			description: [
-				"Hyperdense Energy Cells hold the power these parts drain. AE Solar Panels work in direct sky light."
-			]
-			dependencies: [
-				"7795D35C5C1285C3"
-			]
-			rewards: [
-				{
-					id: "2B6D1B59A78A3684"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "5FC80C16B5A94834"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "insaneae:fluix_compressed_dense_cable"
-					}
-					count: 8
-				}
-				{
-					id: "5E417B173951190E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 2
-				}
-				{
-					id: "594263FCB578E1C4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "03BC8FE9616D5C12"
+					id: "2D8B4A776F1C4726"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "insaneae:hyperdense_energy_cell"
-					}
-				}
-				{
-					id: "59D50997C99E3C90"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "insaneae:solar_panel"
-					}
-				}
-			]
-		}
-		{
-			id: "0CAE98EB6DED4E48"
-			title: "Cosmic Appetite"
-			x: 1.787d
-			y: 6.55d
-			description: [
-				"The Devourer of Cosmic Silence is ExtendedAE Plus's last disk, with no limit on types or amount. Its Oblivion Singularity comes from a singularity, nether star and netherite block in an explosion."
-			]
-			dependencies: [
-				"170CB2C97427841B"
-			]
-			dependency_requirement: "one_completed"
-			shape: "diamond"
-			size: 1.35d
-			rewards: [
-				{
-					id: "02633B6B03AC2C0A"
-					type: "xp_levels"
-					xp_levels: 25
-				}
-				{
-					id: "2E06434CCE8055AB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:nether_star"
-					}
-					count: 2
-				}
-				{
-					id: "6B7EBE10806C7A54"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-				}
-				{
-					id: "7BE1B33304DA272E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "04D1E0823DCCD864"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "extendedae_plus:infinity_biginteger_cell"
+						id: "gtceu:ev_circuit_assembler"
 					}
 				}
 			]
@@ -402,10 +86,13 @@
 		{
 			id: "657E3C56C5DEF019"
 			title: "Struck Lucky"
-			x: 10.659d
-			y: 4.3d
+			x: 11.04d
+			y: 5.309d
 			description: [
-				"Lightning that hits AE2 budding certus can turn it into energized budding crystal. A lightning rod aims it, which beats flying a kite."
+				"Lightning that hits AE2 budding certus can turn it into energized budding crystal. Put a lightning rod on top and wait for a storm."
+			]
+			dependencies: [
+				"0301FA16FB875C1A"
 			]
 			rewards: [
 				{
@@ -456,10 +143,10 @@
 		{
 			id: "38036BBE8D7C089D"
 			title: "Explosive Alloys"
-			x: 13.528d
-			y: 4.3d
+			x: 14.7d
+			y: 5.77d
 			description: [
-				"Aluminium and tungsten come from GregTech here. Crystal ingots and the first superconductive ingots form in an explosion."
+				"Neo ECO AE uses aluminium and tungsten from GregTech here. Crystal ingots and the first superconductive ingots form in an explosion. Press R on them."
 			]
 			dependencies: [
 				"657E3C56C5DEF019"
@@ -522,16 +209,18 @@
 		{
 			id: "1A343CD8F3B98B18"
 			title: "Work Station"
-			x: 16.397d
-			y: 4.3d
+			x: 17.682d
+			y: 7.737d
 			description: [
 				"Print and press the superconducting processor, then build the Integrated Working Station. It makes most Neo ECO parts."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
 			]
 			dependencies: [
 				"38036BBE8D7C089D"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "69BAF78D7687FF14"
@@ -588,16 +277,18 @@
 		{
 			id: "453E63FAD35ACED9"
 			title: "ECO Storage"
-			x: 19.266d
-			y: 4.3d
+			x: 17.097d
+			y: 11.037d
 			description: [
-				"This multiblock holds drives, energy cells and matrices from 16M. To auto-build it, right-click its controller with the Structure Terminal, select Build, close the panel, then Shift-right-click the controller."
+				"A multiblock of drives and cells. To build it, right-click its controller with the Structure Terminal, pick Build, close the screen, then crouch and right-click the controller."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
 			]
 			dependencies: [
 				"1A343CD8F3B98B18"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "7A5294B593340981"
@@ -666,10 +357,12 @@
 		{
 			id: "77802A6AA30E6D68"
 			title: "ECO Computing"
-			x: 17.831d
-			y: 6.55d
+			x: 13.811d
+			y: 12.563d
 			description: [
-				"One multiblock runs many crafting jobs and replaces your wall of CPUs. The wall had a good run."
+				"One multiblock runs many crafting jobs and replaces your wall of CPUs. Build it with the Structure Terminal, like the storage."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
 			]
 			dependencies: [
 				"453E63FAD35ACED9"
@@ -738,10 +431,12 @@
 		{
 			id: "1D59E7AAC19FA0CD"
 			title: "ECO Crafting"
-			x: 14.962d
-			y: 6.55d
+			x: 10.128d
+			y: 12.718d
 			description: [
-				"This multiblock pattern provider uses pattern buses to hold recipes and worker cores to run them in large batches."
+				"This multiblock is a pattern provider: pattern buses hold the recipes and worker cores run them in large batches."
+				""
+				"{\"text\": \"Helper page: AE2: Advanced AE, ECO and quantum\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-quantum.md\"}}"
 			]
 			dependencies: [
 				"77802A6AA30E6D68"
@@ -808,18 +503,73 @@
 			]
 		}
 		{
-			id: "0D6587B9AEB02297"
-			title: "Cloud Nine"
-			x: 12.094d
-			y: 6.55d
+			id: "55DBFD44F7765CD3"
+			title: "The Second Tier"
+			x: 6.634d
+			y: 11.583d
 			description: [
-				"L9 is the top ECO tier. Upgrade each controller through L6, and match the energy cells to the controller."
+				"Mekanism meets ECO: an EV assembler turns an L4 controller into L6 with an AE2 controller, Accumulation Processors and an ultimate control circuit."
 			]
 			dependencies: [
 				"1D59E7AAC19FA0CD"
 			]
-			shape: "diamond"
-			size: 1.35d
+			rewards: [
+				{
+					id: "32F2C90929E7E210"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "5C0C10AF33AC338B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:ultimate_control_circuit"
+					}
+				}
+				{
+					id: "4A127E8C821570EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7A017D4353A0661A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "35269CCA32DFA4E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:storage_system_l6"
+					}
+				}
+			]
+		}
+		{
+			id: "0D6587B9AEB02297"
+			title: "Cloud Nine"
+			x: 4.949d
+			y: 8.593d
+			description: [
+				"L9 is the top ECO tier. Upgrade each controller through L6, and match the energy cells to the controller."
+			]
+			dependencies: [
+				"55DBFD44F7765CD3"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "7C7B51425F41DED5"
@@ -861,6 +611,955 @@
 					item: {
 						Count: 1b
 						id: "neoecoae:computation_system_l9"
+					}
+				}
+			]
+		}
+		{
+			id: "19924EF842868F8A"
+			title: "Grown, Not Struck"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"No storm? GregTech and Powah meet here: an MV autoclave grows energized crystals from charged certus and a blazing crystal."
+			]
+			dependencies: [
+				"657E3C56C5DEF019"
+			]
+			rewards: [
+				{
+					id: "0C30F5D343F394D2"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2EF31268852D269B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_blazing"
+					}
+					count: 4
+				}
+				{
+					id: "5C109432D6907023"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "220715337E4D1CC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0C4371BEB0478014"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_autoclave"
+					}
+				}
+			]
+		}
+		{
+			id: "372B916932B39359"
+			title: "Aluminium Alloy"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"A GregTech assembler makes aluminium alloy from aluminium and steel, so you do not need Neo ECO's own aluminium ore."
+			]
+			dependencies: [
+				"19924EF842868F8A"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "2D6AFF5724E458A5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0D071A57355408D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "710E85D018D452F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "59BCB0E76127DD52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:aluminium_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6BC8CC583FABB305"
+			title: "The Short Way"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Powah meets Mekanism here: the Energizing Orb makes superconductive ingots from crystals, atomic alloy and tungstensteel. Much shorter than the long assembly."
+				""
+				"{\"text\": \"Helper page: Powah: Energizing Orb\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/powah-orb.md\"}}"
+			]
+			dependencies: [
+				"19924EF842868F8A"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "6AC5A758995CA0BB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "263C843BBC9922BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 2
+				}
+				{
+					id: "7C187FDD52ECF2E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "769FC7524DBE0023"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7528A0E3BDCBB992"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:energizing_orb"
+					}
+				}
+			]
+		}
+		{
+			id: "2C6B77778E6EE4C8"
+			title: "Processors in Bulk"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"A GregTech circuit assembler makes 4 superconducting processors at once from printed silicon, a superconductive ingot and a nano processor."
+			]
+			dependencies: [
+				"19924EF842868F8A"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "0606DE277265CE35"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2BB54A9EFAFD1E8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:printed_silicon"
+					}
+					count: 8
+				}
+				{
+					id: "25627C5E78A2B2E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3046BC5B434C6756"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F8FB16CEAC4C14F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_circuit_assembler"
+					}
+				}
+			]
+		}
+		{
+			id: "038F26B4928E525C"
+			title: "Old Parts, New Cells"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"MEGA meets ECO: a GregTech assembler turns a MEGA component into an ECO one, with crystal ingots and an Adept Circuit."
+			]
+			dependencies: [
+				"19924EF842868F8A"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "2015B3F95E77ABF7"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1EAE35D48ED95D81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:crystal_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "1E0E6BE9893123E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "28E032835F783DFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62CD5E5D600A26DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:eco_cell_component_16m"
+					}
+				}
+			]
+		}
+		{
+			id: "49CABBCF32C6FE64"
+			title: "Network Switches"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"The towers link up with switches. A GregTech IV assembler makes one from crystal matrices, two L9 parallel cores, singularities and two IV robot arms. Any one switch counts."
+			]
+			dependencies: [
+				"19924EF842868F8A"
+			]
+			dependency_requirement: "one_completed"
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "000BAA267F807CEE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4B1A3ADF5B77B02A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:crystal_matrix"
+					}
+					count: 8
+				}
+				{
+					id: "4A694BD36239C0F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7D56C2E8D33504C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5A2DF96E9C99322B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:crafting_network_switch"
+					}
+				}
+				{
+					id: "40A0D10B8A3CB323"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "neoecoae:computation_network_switch"
+					}
+				}
+			]
+		}
+		{
+			id: "5855CFA6E8797A74"
+			title: "Going Insane"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Press an entangled singularity in the Inscriber to get the Insane press. Insane parts start here. Press R on the press to see the slots."
+				""
+				"{\"text\": \"Helper page: AE2: bigger and bigger cells\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-bigger-cells.md\"}}"
+			]
+			dependencies: [
+				"0301FA16FB875C1A"
+			]
+			rewards: [
+				{
+					id: "7CBECA0BC47594AD"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "0D5F5D41814781AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:accumulation_processor"
+					}
+					count: 4
+				}
+				{
+					id: "042FEC04DC0C07A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "462EF7B7B618D179"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1B00AB7BF5B0AFE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:insane_processor_press"
+					}
+				}
+				{
+					id: "20CFAAFBEA94B22A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:insane_processor"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0F31B9EED678938A"
+			title: "Diamond Weave"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Avaritia and GregTech meet InsaneAE: diamond lattice and a quantum processor make insane processors in a circuit assembler."
+				""
+				"{\"text\": \"Helper page: Re-Avaritia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/avaritia.md\"}}"
+			]
+			dependencies: [
+				"0301FA16FB875C1A"
+			]
+			rewards: [
+				{
+					id: "74B092CC9984D53E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2FA480608D29C658"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:printed_silicon"
+					}
+					count: 4
+				}
+				{
+					id: "6A6A8CE52F201150"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "2079091BC38454CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "182AEE5BC71AC184"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "avaritia:diamond_lattice"
+					}
+				}
+			]
+		}
+		{
+			id: "23F6586289D5A194"
+			title: "Gigabyte Club"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"The 1G cell holds about a thousand MEGA 1M cells. Each step up takes three of the step below. Press R on the component for the rest."
+				""
+				"{\"text\": \"Helper page: AE2: bigger and bigger cells\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-bigger-cells.md\"}}"
+			]
+			dependencies: [
+				"5855CFA6E8797A74"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			rewards: [
+				{
+					id: "7AB8A18014DD8F72"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "67B1FD5570E2C225"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "megacells:mega_item_cell_housing"
+					}
+				}
+				{
+					id: "625E0E7AB78BBD92"
+					type: "choice"
+					table_id: 895238297980979843L
+				}
+				{
+					id: "6E43495AEC1B24E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "03393F158B91C295"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "210395AAD6E24EA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:item_storage_cell_1g"
+					}
+				}
+			]
+		}
+		{
+			id: "56FEE3C76E8B4454"
+			title: "Absurd CPUs"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Insane crafting storage and co-processors come in sizes far past MEGA. A GregTech IV assembler makes the 1G storage from MEGA storage."
+			]
+			dependencies: [
+				"23F6586289D5A194"
+			]
+			rewards: [
+				{
+					id: "0E70819C820AECA0"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "0C952B9745368CC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:insane_processor"
+					}
+					count: 4
+				}
+				{
+					id: "3A00E75A8034F38B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "3661EA1CE39D5C07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "151E31F9AD0376D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:1g_crafting_storage"
+					}
+				}
+				{
+					id: "6F1D93A9DC20377F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:1k_crafting_accelerator"
+					}
+				}
+			]
+		}
+		{
+			id: "311DF704C256A328"
+			title: "Swap Accelerators"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Old MAE2 accelerators are not lost: an assembler turns them into InsaneAE ones with an insane processor."
+			]
+			dependencies: [
+				"56FEE3C76E8B4454"
+			]
+			rewards: [
+				{
+					id: "4137E2CEE15F82C4"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3D95ABEBF391783F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:insane_processor"
+					}
+					count: 2
+				}
+				{
+					id: "19C85F316578EF64"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5DD23254C43D26AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4477B001D9CA5DA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:16x_crafting_accelerator"
+					}
+				}
+			]
+		}
+		{
+			id: "7795D35C5C1285C3"
+			title: "Pattern Overload"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"The Quantum CPU holds a huge number of crafting patterns and crafts them itself, very fast. The Insane Pattern Provider is for the rest."
+			]
+			dependencies: [
+				"1D59E7AAC19FA0CD"
+			]
+			rewards: [
+				{
+					id: "51DA21D943C059EA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "581762733FB7160C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+					count: 8
+				}
+				{
+					id: "3F7E9902AA32BFDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "142DA6FDCD7F9CCE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5382174345A201AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:insane_pattern_provider"
+					}
+				}
+				{
+					id: "58148A00CE11910B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:quantum_cpu"
+					}
+				}
+			]
+		}
+		{
+			id: "170CB2C97427841B"
+			title: "Power Hungry"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Hyperdense Energy Cells hold the power these parts use. AE Solar Panels make power under open sky."
+			]
+			dependencies: [
+				"453E63FAD35ACED9"
+			]
+			rewards: [
+				{
+					id: "2B6D1B59A78A3684"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "5FC80C16B5A94834"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:fluix_compressed_dense_cable"
+					}
+					count: 8
+				}
+				{
+					id: "5E417B173951190E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "594263FCB578E1C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "03BC8FE9616D5C12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:hyperdense_energy_cell"
+					}
+				}
+				{
+					id: "59D50997C99E3C90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:solar_panel"
+					}
+				}
+			]
+		}
+		{
+			id: "2BE4431C4370CF57"
+			title: "Turbo Card"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"The Turbo Card is the InsaneAE speed card. Put it where a speed card goes."
+			]
+			dependencies: [
+				"7795D35C5C1285C3"
+			]
+			rewards: [
+				{
+					id: "42CBEF15B3A374DD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1BC0EB502EEC0A84"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:speed_card"
+					}
+					count: 4
+				}
+				{
+					id: "376A640AA3F86858"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "662BD4D4D12E4BE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "48672535C27E0E8D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "insaneae:turbo_card"
+					}
+				}
+			]
+		}
+		{
+			id: "0BE3D882722E57A0"
+			title: "One Piece of Paper"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Paper and a calculation processor in a crafting grid. There is only one. In every timeline."
+			]
+			dependencies: [
+				"1A343CD8F3B98B18"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "679D11057B8808C9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "45CE8C3A80811CDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+				{
+					id: "5848FB6CE0BB1357"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "742FC1344A741AC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:one_piece_of_paper"
+					}
+				}
+			]
+		}
+		{
+			id: "0CAE98EB6DED4E48"
+			title: "Cosmic Appetite"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"The Devourer of Cosmic Silence is the last disk of ExtendedAE Plus, with no limit on kinds or amount. It needs an Oblivion Singularity; press R on it."
+			]
+			dependencies: [
+				"0D6587B9AEB02297"
+			]
+			dependency_requirement: "one_completed"
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "02633B6B03AC2C0A"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "2E06434CCE8055AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+					count: 2
+				}
+				{
+					id: "6B7EBE10806C7A54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7BE1B33304DA272E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "04D1E0823DCCD864"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedae_plus:infinity_biginteger_cell"
 					}
 				}
 			]

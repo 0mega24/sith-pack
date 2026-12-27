@@ -1,0 +1,1483 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "upsilon_5"
+	group: "4C4A9ADB9D20E810"
+	icon: {
+		Count: 1b
+		id: "torchmaster:megatorch"
+	}
+	id: "143093617DCCCF55"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/upsilon_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "70BB0F51AFA62337"
+			linked_quest: "0DF4388B8745132B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "657118CF33B01444"
+			linked_quest: "0E7BE2AEFF643407"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "31D7EE1AF6A55270"
+			title: "Mega Torch"
+			x: 8.8d
+			y: 4.0d
+			description: [
+				"Place a Torchmaster Mega Torch in the middle of your base. Monsters stop spawning in a big area around it. Monsters from outside can still walk in."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			rewards: [
+				{
+					id: "129C76DD9D3E0B2F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4435D525FF80A43A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "68F82A776A2FA1F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3224B592B75AB8D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "torchmaster:megatorch"
+					}
+				}
+			]
+		}
+		{
+			id: "26DC2C75F2D3F2FD"
+			title: "Trash Can"
+			x: 8.2d
+			y: 5.98d
+			description: [
+				"An Item Trash Can deletes everything you put or pipe into it. Set its filter, or one day it eats your diamonds."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"31D7EE1AF6A55270"
+			]
+			rewards: [
+				{
+					id: "523CA40AC217F8E5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "213E45072ABB2CCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+					count: 2
+				}
+				{
+					id: "183D422058389202"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6B729FE2AD91F3B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "trashcans:item_trash_can"
+					}
+				}
+			]
+		}
+		{
+			id: "7DF9BFD78844BA54"
+			title: "Item Collector"
+			x: 8.8d
+			y: 7.96d
+			description: [
+				"The Basic Item Collector picks up dropped items around it. Open it to set the area. Only the Advanced one has a filter."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"26DC2C75F2D3F2FD"
+			]
+			rewards: [
+				{
+					id: "546C0F31861CFBBA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "566E4530198BE6B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "0849E89D4D722AD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "070870DFCB405739"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemcollectors:basic_collector"
+					}
+				}
+			]
+		}
+		{
+			id: "28B57CDE6D6673A7"
+			title: "Entangled Binder"
+			x: 8.8d
+			y: 11.92d
+			description: [
+				"The Entangled Binder links an Entangled Block to a chest or machine far away. First click the chest or machine with it. Its tooltip shows which click does what."
+			]
+			dependencies: [
+				"7DF9BFD78844BA54"
+			]
+			rewards: [
+				{
+					id: "430816AC48C5A09C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "527EE3C15DB14665"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "5B9B0FF9BE874FBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3CD7A0CA33746864"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "entangled:item"
+					}
+				}
+			]
+		}
+		{
+			id: "2FFA262F8C9C0F9E"
+			title: "Entangled Block"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"Now click the Entangled Block with the Binder. Pipes and hoppers on it reach the far block, even a Mekanism machine or an AE2 interface."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"28B57CDE6D6673A7"
+			]
+			rewards: [
+				{
+					id: "153843375F7C62A2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7E65FEAE5194C07F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "37B5833256FF8FE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7DF4C46B611BA730"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3CCD769A529A5355"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "entangled:block"
+					}
+				}
+			]
+		}
+		{
+			id: "3892D88B022CB3AD"
+			title: "Keep It Running"
+			x: 3.8d
+			y: 13.9d
+			description: [
+				"A Single Chunk Loader keeps its chunk working while you are far away. Press F3 and G together to see chunk borders, and put it in the chunk with your machines."
+			]
+			dependencies: [
+				"2FFA262F8C9C0F9E"
+			]
+			rewards: [
+				{
+					id: "2B039C7A98DF0FC0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5F65A43FB7316189"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "660946A34F1359F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7F590C47825173AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4B0912C92538A675"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "chunkloaders:single_chunk_loader"
+					}
+				}
+			]
+		}
+		{
+			id: "34B98AF91466D029"
+			title: "Save That Buff"
+			x: 3.8d
+			y: 9.94d
+			description: [
+				"Right-click a Potion Filter while a potion effect is active. It needs 1 hour of that effect in total, so brew in bulk."
+			]
+			dependencies: [
+				"3892D88B022CB3AD"
+			]
+			rewards: [
+				{
+					id: "1B95598FCE44581D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2BF12F542259791C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald_block"
+					}
+				}
+				{
+					id: "2F309384E128E56B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7CABAD8569EC181D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pylons:potion_filter"
+					}
+				}
+			]
+		}
+		{
+			id: "3711CB6C6BF92C56"
+			title: "Forever Buffs"
+			x: 4.4d
+			y: 7.96d
+			description: [
+				"Put the filled filter in an Infusion Pylon to keep that effect. Here it is made with Waystones Warp Dust and Botania Livingrock. Keep its chunk loaded."
+				""
+				"{\"text\": \"Helper page: Chargers, tesseracts and pylons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/small-power.md\"}}"
+			]
+			dependencies: [
+				"34B98AF91466D029"
+			]
+			rewards: [
+				{
+					id: "0D4E20A96D3F7038"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "06FDCF7828292D70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
+					}
+					count: 8
+				}
+				{
+					id: "7904AA773A28A0C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 8
+				}
+				{
+					id: "7CEA1132830B1061"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "61678E68E7BF4C93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pylons:infusion_pylon"
+					}
+				}
+			]
+		}
+		{
+			id: "2C1F05AA54AAD15A"
+			title: "Earn Your Wings"
+			x: 4.4d
+			y: 4.0d
+			description: [
+				"Kill the Wither for a Nether Star, then craft the Angel Ring (press R). With it you fly like in creative mode. Pack your best gear for the fight."
+				""
+				"{\"text\": \"Helper page: Mini Utilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/miniutilities.md\"}}"
+			]
+			dependencies: [
+				"3711CB6C6BF92C56"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "2F27C6D7F94C5D57"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "2C1211A9C4E88281"
+					type: "choice"
+					table_id: 8527461993332726426L
+				}
+				{
+					id: "7C241F37C2925F96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "55CA4782E3323DB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7229326EAD4F7CC3"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither"}
+					}
+				}
+				{
+					id: "1E8EE38EEEE21F46"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:angel_ring"
+					}
+				}
+			]
+		}
+		{
+			id: "385DCD5D78BA14D7"
+			title: "Dread Lamp"
+			x: 10.4d
+			y: 5.98d
+			description: [
+				"The Dread Lamp stops animals from spawning around it. Use it where a cow would be in the way."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"31D7EE1AF6A55270"
+			]
+			rewards: [
+				{
+					id: "32FDB92A8C975616"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0061FD30F12BC30D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "1BD48D73C0ED5F42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "73BB1C2E9AF0C4F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "torchmaster:dreadlamp"
+					}
+				}
+			]
+		}
+		{
+			id: "258976D62D285ACA"
+			title: "Feral Flare Lantern"
+			x: 11.0d
+			y: 4.0d
+			description: [
+				"Place it in a dark cave or a big room. It fills the dark around it with lights you cannot see."
+			]
+			dependencies: [
+				"31D7EE1AF6A55270"
+			]
+			rewards: [
+				{
+					id: "49AB44E0271BDEF5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1E37DE5A0540DDF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 8
+				}
+				{
+					id: "05947E34BA7185C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7692FFEDDEC1BA87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "torchmaster:feral_flare_lantern"
+					}
+				}
+			]
+		}
+		{
+			id: "39CF1A5073D66229"
+			title: "Frozen Pearl"
+			x: 13.1d
+			y: 4.0d
+			description: [
+				"Use the Frozen Pearl to take the hidden lights of the lantern away again."
+			]
+			dependencies: [
+				"258976D62D285ACA"
+			]
+			rewards: [
+				{
+					id: "50B22F55A5CEE6B0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "718AD5F37374B7F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:snowball"
+					}
+					count: 8
+				}
+				{
+					id: "4B4780B6544FA2A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "729FDB8A864EC50F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "torchmaster:frozen_pearl"
+					}
+				}
+			]
+		}
+		{
+			id: "6F3A6A2F9A058BAC"
+			title: "Spikes"
+			x: 6.6d
+			y: 4.0d
+			description: [
+				"Mini Utilities Iron Spikes hurt the mobs that walk on them. Put them at the bottom of a mob farm, and not on your garden path."
+			]
+			dependencies: [
+				"31D7EE1AF6A55270"
+			]
+			rewards: [
+				{
+					id: "7A61ED8F8747E7A5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "46E024A49313777C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "19069FB058FD8723"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4B5EAD151914BCB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:iron_spikes"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "6C972A5842A86D57"
+			title: "Advanced Collector"
+			x: 8.2d
+			y: 9.94d
+			description: [
+				"A bigger area than the basic one. In this pack a GregTech Assembler (LV) makes it with Infused Alloy and a Fluix Crystal: Mekanism and AE2 in one block."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"7DF9BFD78844BA54"
+			]
+			rewards: [
+				{
+					id: "143F9B52DD468BC7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7B9D8C242894D4F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "2AD8A44B7618CA20"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4BC657F1A43C264F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "440E6C21928E84C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemcollectors:advanced_collector"
+					}
+				}
+			]
+		}
+		{
+			id: "0F9B2D44A3481662"
+			title: "Fluid Trash Can"
+			x: 6.6d
+			y: 7.96d
+			description: [
+				"It deletes the fluid you pipe in. Good for spare water or lava from a machine."
+			]
+			dependencies: [
+				"6C972A5842A86D57"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "765AFDD82E2960D8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6C6E43FDC384E277"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+				}
+				{
+					id: "71258E0DF2FF9D7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1013A0D4E644239C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "trashcans:liquid_trash_can"
+					}
+				}
+			]
+		}
+		{
+			id: "34F01C2AA51D6E7E"
+			title: "Energy Trash Can"
+			x: 6.0d
+			y: 9.94d
+			description: [
+				"It eats FE. Use it to test a new generator."
+			]
+			dependencies: [
+				"6C972A5842A86D57"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "535AD45F6C505E6C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "28EF1E8ED6BFBBB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "040551B57A144181"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4F82C071BAACB625"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "trashcans:energy_trash_can"
+					}
+				}
+			]
+		}
+		{
+			id: "72A7A066E380984A"
+			title: "Bigger Chunk Loader"
+			x: 6.6d
+			y: 11.92d
+			description: [
+				"The Basic, Advanced and Ultimate Chunk Loaders keep a bigger square of chunks around them working. One is enough for most bases."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"6C972A5842A86D57"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3D2641A83845EF90"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5B936B4C26AD47A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+				{
+					id: "200C9293D5390A04"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2F3C72F8D65FB5EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4C658DA4F943B186"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "chunkloaders:basic_chunk_loader"
+					}
+				}
+			]
+		}
+		{
+			id: "3765A43D6A78EDFD"
+			title: "Golden Hopper"
+			x: 10.4d
+			y: 9.94d
+			description: [
+				"The Cyclic Golden Hopper moves items like a hopper, only more of them."
+			]
+			dependencies: [
+				"7DF9BFD78844BA54"
+			]
+			rewards: [
+				{
+					id: "7149D2BF8B3CC880"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "35B41D7D7B0A2045"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "25247F06144B1829"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "24C88DC74D7B68C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:hopper_gold"
+					}
+				}
+			]
+		}
+		{
+			id: "662D1E40860EC13E"
+			title: "Wireless Redstone"
+			x: 10.4d
+			y: 13.9d
+			description: [
+				"The Cyclic Wireless Transmitter sends a redstone signal to its Receiver without wires. Use a GPS Marker on the Receiver, then put the marker in the Transmitter."
+			]
+			dependencies: [
+				"2FFA262F8C9C0F9E"
+			]
+			rewards: [
+				{
+					id: "15A782DF9D0C88CA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "08E522066B4D6C0A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "73538554DA888298"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "06840A8315EAED37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:wireless_transmitter"
+					}
+				}
+				{
+					id: "1CB1D8325C0457AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:wireless_receiver"
+					}
+				}
+			]
+		}
+		{
+			id: "2BEE1FF11777E2E4"
+			title: "Experience Pylon"
+			x: 4.4d
+			y: 11.92d
+			description: [
+				"The Cyclic Experience Pylon pulls in the XP orbs around it and stores them. Click it with an empty hand to take XP back; stand on it and crouch to put XP in."
+			]
+			dependencies: [
+				"34B98AF91466D029"
+			]
+			rewards: [
+				{
+					id: "6D324936F90B285F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6882B7E0EDA30DBC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "5E2849AD48711086"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "3911207755DA2D8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:experience_pylon"
+					}
+				}
+			]
+		}
+		{
+			id: "26A03F3C5C9A526D"
+			title: "Powered Anvil"
+			x: 1.6d
+			y: 13.9d
+			description: [
+				"The Powered Diamond Anvil repairs the tools inside it with FE. Your pickaxe goes in worn and comes out new."
+				""
+				"{\"text\": \"Helper page: Cyclic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/cyclic.md\"}}"
+			]
+			dependencies: [
+				"3892D88B022CB3AD"
+			]
+			rewards: [
+				{
+					id: "3B550BDCD237C499"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4DA79DC8FD208D0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "6ADB808FDA606DF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "42221AB53267899A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0608E41345071324"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:anvil"
+					}
+				}
+			]
+		}
+		{
+			id: "388D70105E539645"
+			title: "Crafting Machine"
+			x: 11.0d
+			y: 11.92d
+			description: [
+				"The Cyclic Crafting Machine crafts one recipe again and again, with FE. Set the recipe in its screen once."
+			]
+			dependencies: [
+				"28B57CDE6D6673A7"
+			]
+			rewards: [
+				{
+					id: "5A3C27DD08A0A6FF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3C05C02AD9F14ED6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:crafting_table"
+					}
+					count: 2
+				}
+				{
+					id: "6736797F49D1C6BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "23489AC29754A118"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "48211459B54B4440"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "6B9BE37E80F12421"
+			title: "Bottled Time"
+			x: 6.0d
+			y: 13.9d
+			description: [
+				"Keep Time in a Bottle in your bag and it stores time. Click a furnace, crop or machine with it to speed it up. Here a GregTech Assembler (LV) makes it with Botania mana powder."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"3892D88B022CB3AD"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "6417368ED8F3B7E9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "73765ADE3035B3C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:clock"
+					}
+				}
+				{
+					id: "2E6EC72FD4AC6B27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "00BB770786C21517"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tiab:time_in_a_bottle"
+					}
+				}
+			]
+		}
+		{
+			id: "7D2B41311D83648D"
+			title: "Handle With Care"
+			x: 2.2d
+			y: 4.0d
+			description: [
+				"The Semi-Stable Ingot makes the Mini Utilities Unstable tools and armor. It explodes ten seconds after you make it, so have the rest of the recipe ready first."
+				""
+				"{\"text\": \"Helper page: Mini Utilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/miniutilities.md\"}}"
+			]
+			dependencies: [
+				"2C1F05AA54AAD15A"
+			]
+			rewards: [
+				{
+					id: "71A66F4429B6DFA4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "23F62F2B8FF22AE7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:destruction_pickaxe"
+					}
+				}
+				{
+					id: "114FDDB5D191E9EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "00B672D2276C51EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:unstable_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "6FE3180537F5EB2C"
+			title: "Angel Block"
+			x: 3.8d
+			y: 5.98d
+			description: [
+				"Place an Angel Block in the air, with nothing under it. Start a bridge or a sky base from there."
+			]
+			dependencies: [
+				"2C1F05AA54AAD15A"
+			]
+			rewards: [
+				{
+					id: "2082A25CA8D479C9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "79212D348DE656B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:scaffolding"
+					}
+					count: 8
+				}
+				{
+					id: "3AEA9AA72BDAEEB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "32EF4494481A56FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:angel_block"
+					}
+				}
+			]
+		}
+		{
+			id: "0DE7D4CB47A126D5"
+			title: "Golden Lasso"
+			x: 2.2d
+			y: 7.96d
+			description: [
+				"Click a farm animal with the Golden Lasso to carry it along. Click the ground to let it out."
+			]
+			dependencies: [
+				"3711CB6C6BF92C56"
+			]
+			rewards: [
+				{
+					id: "607E8DD1D400DC43"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6716EEA45FABE749"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lead"
+					}
+					count: 2
+				}
+				{
+					id: "3557139D936CBC83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "32585256304C2E9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:golden_lasso"
+					}
+				}
+			]
+		}
+		{
+			id: "22A1A1BC4EBD2BA9"
+			title: "No Monsters Here"
+			x: 6.0d
+			y: 5.98d
+			description: [
+				"The Interdiction Pylon stops the mobs in its Mob Filter from spawning near it. Here it is made with a Mekanism Steel Casing instead of a netherite block."
+				""
+				"{\"text\": \"Helper page: Chargers, tesseracts and pylons\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/small-power.md\"}}"
+			]
+			dependencies: [
+				"3711CB6C6BF92C56"
+			]
+			rewards: [
+				{
+					id: "5E89BDDA87A311CD"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6AC0291B14AD5F09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pylons:mob_filter"
+					}
+				}
+				{
+					id: "28A15DDB27C7FC9D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "497275767E155751"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7C0030912CB8FB05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pylons:interdiction_pylon"
+					}
+				}
+			]
+		}
+		{
+			id: "15A9501964989D5A"
+			title: "Iron Drum"
+			x: 11.0d
+			y: 7.96d
+			description: [
+				"A Mini Utilities drum holds a lot of one fluid. Pipe it in and out like a tank."
+			]
+			dependencies: [
+				"26DC2C75F2D3F2FD"
+			]
+			rewards: [
+				{
+					id: "3B7D9220F03B9196"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0E6A0CC06E29E0AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "5A522104C18B6CEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7E7D9CE361A8A46A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:iron_drum"
+					}
+				}
+			]
+		}
+	]
+	title: "Little Machines"
+}

@@ -90,6 +90,7 @@ public class Companion {
         for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, TILES, TYPES, SERIALIZERS, TABS)) r.register(bus);
         HighFive.register();
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT, Config.CLIENT);
     }
 
     public static ResourceLocation id(String path) {

@@ -10,28 +10,45 @@
 	id: "61EB190F51099D6E"
 	images: [
 		{
-			x: 10.5d
-			y: 4.925d
-			width: 24.5d
-			height: 11.492d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/psi_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "6C4648D61C2321FA"
+			linked_quest: "2E547D22A8631136"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "553B42D60AA02CD9"
+			linked_quest: "12C83801A4DE645B"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "4B4F951BF032716D"
 			title: "Acolyte Circuit"
-			x: 1.787d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"GregTech, Botania and Ars Nouveau agree on something for the first time. Make many: small versions of large machines want them."
+				"Manasteel in the corners, a mana rune on top, GregTech basic circuits left and right, a source gem in the middle, a steel plate below. You get four. GregTech, Botania and Ars Nouveau meet here. Make plenty."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "251908B2C6A96175"
@@ -81,16 +98,16 @@
 		{
 			id: "0FBEAF6509AB4FED"
 			title: "Adept Circuit"
-			x: 4.762d
-			y: 4.3d
+			x: 11.5d
+			y: 5.3d
 			description: [
-				"Mekanism, AE2, Powah, Blood Magic and Elementium, in one Enchanting Apparatus."
+				"Ars Nouveau's Enchanting Apparatus: an Acolyte Circuit in the middle; on the pedestals two Mekanism advanced circuits, two AE2 engineering processors, a blazing crystal, infused slate and elementium. Two come out."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
 			]
 			dependencies: [
 				"4B4F951BF032716D"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
 					id: "77D65AA6186BCFD5"
@@ -138,246 +155,20 @@
 			]
 		}
 		{
-			id: "753376FCB6FB7983"
-			title: "Lord Circuit"
-			x: 7.737d
-			y: 4.3d
+			id: "11619FEEAD727CE0"
+			title: "Seal of Machines"
+			x: 15.518d
+			y: 6.075d
 			description: [
-				"The late game of six mods, joined in Draconic fusion."
+				"Titanium in the two top corners and a platinum coin in the two bottom ones, an Adept Circuit on top, then a nitro crystal, an AE2 controller and an ultimate control circuit across the middle, the Red Button below. GregTech, Mekanism, Powah and AE2 in one seal."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
 			]
 			dependencies: [
 				"0FBEAF6509AB4FED"
 			]
-			shape: "gear"
-			size: 1.35d
-			rewards: [
-				{
-					id: "1E1446DFFE7E4BEF"
-					type: "xp_levels"
-					xp_levels: 20
-				}
-				{
-					id: "382A6B3A3CF63C6E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:adept_circuit"
-					}
-					count: 2
-				}
-				{
-					id: "23401851ECC348FF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
-					id: "6BAD80560305433C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "46B6268558943904"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:lord_circuit"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "4B0F0BC9B57719D0"
-			title: "The Red Button"
-			x: 10.659d
-			y: 4.3d
-			description: [
-				"It does nothing. Everyone presses it. The first seal needs one."
-			]
-			rewards: [
-				{
-					id: "2B0DB800EB868656"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "2E3E20D8457910F7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "573A86558AAFA2A9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "5491EC0F202D5DB4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:red_button"
-					}
-				}
-			]
-		}
-		{
-			id: "432594E697998425"
-			title: "Runner-Up Crown"
-			x: 13.528d
-			y: 4.3d
-			description: [
-				"For everything that lost to you."
-			]
-			rewards: [
-				{
-					id: "09AB67959F58BC1C"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "3CF3B19D021AEE8B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "0D5ADB1F8BC71BC2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "50EBD96198E7097C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:runner_up_crown"
-					}
-				}
-			]
-		}
-		{
-			id: "174C06A39B2156DA"
-			title: "Ender Passport"
-			x: 16.397d
-			y: 4.3d
-			description: [
-				"Stamped in two dimensions."
-			]
-			rewards: [
-				{
-					id: "002E3176E90155FC"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "14927C62003CF1FB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "76E70BC31AA0D57D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "7C2EC81D52D64A31"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:ender_passport"
-					}
-				}
-			]
-		}
-		{
-			id: "70C80D46180B75D2"
-			title: "Zombie Exit Interview"
-			x: 19.266d
-			y: 4.3d
-			description: [
-				"Reason for leaving: sunlight."
-			]
-			rewards: [
-				{
-					id: "21B17FF3AEE8CFC1"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "783894936E069DEF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-				}
-				{
-					id: "330E84B9E1EE4585"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "2EA9A9EEC96161A0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:exit_interview"
-					}
-				}
-			]
-		}
-		{
-			id: "11619FEEAD727CE0"
-			title: "Seal of Machines"
-			x: 2.053d
-			y: 7.55d
-			description: [
-				"GregTech, Mekanism, Powah and AE2."
-			]
 			shape: "octagon"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "7606BCDC61D35B45"
@@ -426,13 +217,18 @@
 		{
 			id: "43DB6BC75745F0E1"
 			title: "Seal of Magic"
-			x: 5.559d
-			y: 7.55d
+			x: 18.1d
+			y: 9.05d
 			description: [
-				"Botania, Ars Nouveau, Blood Magic and EvilCraft."
+				"Terrasteel in the two top corners and a platinum coin in the two bottom ones, a Gaia ingot on top, then demon slate, an Adept Circuit and a dark power gem across the middle, a Wilden Tribute below. Botania, Blood Magic, EvilCraft and Ars Nouveau in one."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"11619FEEAD727CE0"
 			]
 			shape: "octagon"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "10E8859A84A6970E"
@@ -481,13 +277,18 @@
 		{
 			id: "3A754C964412D56B"
 			title: "Seal of Battle"
-			x: 9.066d
-			y: 7.55d
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"Bosses, mutants and one mythic drop."
+				"Echo shards in the two top corners and a platinum coin in the two bottom ones, a Nether Star on top, then the Runner-Up Crown, mythic material and the Ender Passport across the middle, an endersoul hand below. Bosses, mutants and Apotheosis gear."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"43DB6BC75745F0E1"
 			]
 			shape: "octagon"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "34CDC18FD6C88ED2"
@@ -536,13 +337,18 @@
 		{
 			id: "2F6E97CFE688A53E"
 			title: "Seal of Harvest"
-			x: 12.572d
-			y: 7.55d
+			x: 11.5d
+			y: 12.8d
 			description: [
-				"Crops, bees and very good data about monsters."
+				"Supremium essence in the two top corners and a platinum coin in the two bottom ones, an Ender prediction on top, then a honey treat, the Zombie Exit Interview and a royal treat across the middle, fertilizer below (four bone meal and a snail shell). Crops, bees and mob data."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"3A754C964412D56B"
 			]
 			shape: "octagon"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "362D534C1C2A04FD"
@@ -589,15 +395,81 @@
 			]
 		}
 		{
-			id: "01F5EC5D3F4699C4"
-			title: "The Holocron"
-			x: 17.512d
-			y: 7.55d
+			id: "753376FCB6FB7983"
+			title: "Lord Circuit"
+			x: 7.482d
+			y: 12.025d
 			description: [
-				"Four seals around a dragon heart. The largest table and every creative item ask for it."
+				"Draconic fusion at Wyvern tier. The Adept Circuit goes in the core; terrasteel, a draconium core, an ultimate control circuit, a quantum processor, a supremium ingot and demon slate go in the injectors. Two come out."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"2F6E97CFE688A53E"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
+			rewards: [
+				{
+					id: "1E1446DFFE7E4BEF"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "382A6B3A3CF63C6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:adept_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "23401851ECC348FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6BAD80560305433C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "46B6268558943904"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:lord_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "01F5EC5D3F4699C4"
+			title: "The Holocron"
+			x: 4.9d
+			y: 9.05d
+			description: [
+				"Lord Circuits in the corners, a dragon heart in the middle, the seals around it: Machines on top, Magic left, Battle right, Harvest below. The Ultimate Table and every creative item ask for it. Keep it safe."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"753376FCB6FB7983"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "739300A0C87E32C5"
@@ -640,6 +512,977 @@
 						Count: 1b
 						id: "kubejs:holocron"
 					}
+				}
+			]
+		}
+		{
+			id: "4B0F0BC9B57719D0"
+			title: "The Red Button"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"A stone button on top, red concrete at both sides of a Just Dire Things Ferricore ingot, a redstone block below. It does nothing. Everyone presses it. The Seal of Machines needs one."
+			]
+			dependencies: [
+				"11619FEEAD727CE0"
+			]
+			rewards: [
+				{
+					id: "2B0DB800EB868656"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2E3E20D8457910F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "573A86558AAFA2A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5491EC0F202D5DB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:red_button"
+					}
+				}
+			]
+		}
+		{
+			id: "39F4B8B60B297C11"
+			title: "Titanium"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"GregTech titanium comes out of the Electric Blast Furnace, and it wants hot coils. Press R on the ingot to see the recipe and the heat. Two go in the top corners of the Seal of Machines."
+			]
+			dependencies: [
+				"11619FEEAD727CE0"
+			]
+			rewards: [
+				{
+					id: "5E12A7E14D8E5FAA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "3F1C8BB12FF2CD65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "07CE92DD8F07F9FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "215514D1FE3BADD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3B2299366C3C698F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:titanium_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "31BDBCE0539AD55B"
+			title: "Nitro Crystal"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"Powah's best crystal, made in the Energizing Orb with a lot of power. Press R on it for the parts. One goes in the Seal of Machines."
+			]
+			dependencies: [
+				"11619FEEAD727CE0"
+			]
+			rewards: [
+				{
+					id: "495AD458528DF23E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "34D3BEE3F9C2D584"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_blazing"
+					}
+					count: 4
+				}
+				{
+					id: "7E3CD9F24EF155AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "663DA39EBB2739C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "352D75698ED5494B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_nitro"
+					}
+				}
+			]
+		}
+		{
+			id: "659EA5B9000C351D"
+			title: "Gaia Ingot"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"Botania's last metal. It needs Gaia Spirit, which only the Gaia Guardian drops. Press R on the ingot, then press R on the spirit. Bring friends to that fight."
+			]
+			dependencies: [
+				"43DB6BC75745F0E1"
+			]
+			rewards: [
+				{
+					id: "3991E7CC31BE73CC"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "3DBADB83803B395A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:terrasteel_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "03D250CE5DD9EDD1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "14DACE65BD1775D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "77D40E044664622F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:gaia_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "762784010EBDB3EA"
+			title: "Wilden Tribute"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"The Wilden Chimera, the Ars Nouveau boss, drops it. You call the Chimera with a ritual: the Ars chapter shows how. The Seal of Magic wants one."
+			]
+			dependencies: [
+				"43DB6BC75745F0E1"
+			]
+			rewards: [
+				{
+					id: "5FE0131697A8AB40"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "246987CF51517231"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8
+				}
+				{
+					id: "605043992107F736"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0DFD87C41C04C98D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "004C0F4F4B514134"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:wilden_tribute"
+					}
+				}
+			]
+		}
+		{
+			id: "6263637EC4D83111"
+			title: "Dark Power Gem"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"EvilCraft: a dark gem soaked in blood becomes a dark power gem. Press R on it to see the machine. The Seal of Magic wants one in the middle row."
+			]
+			dependencies: [
+				"43DB6BC75745F0E1"
+			]
+			rewards: [
+				{
+					id: "3017DC2B4AB3CF2A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "705941F3A285240F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4
+				}
+				{
+					id: "3D1246BDD3DF8FF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "35E6179D4185293C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "688EAB547C62C1D2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_power_gem"
+					}
+				}
+			]
+		}
+		{
+			id: "432594E697998425"
+			title: "Runner-Up Crown"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"A Wither Skeleton skull with two gold nuggets on top, and gold ingots at both sides and along the bottom. For everything that lost to you. The Seal of Battle eats it."
+			]
+			dependencies: [
+				"3A754C964412D56B"
+			]
+			rewards: [
+				{
+					id: "09AB67959F58BC1C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3CF3B19D021AEE8B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "0D5ADB1F8BC71BC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "50EBD96198E7097C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:runner_up_crown"
+					}
+				}
+			]
+		}
+		{
+			id: "174C06A39B2156DA"
+			title: "Ender Passport"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"A book in the middle, obsidian in the corners, an eye of ender on top, blaze powder left, a ghast tear right, chorus fruit below. Stamped in two dimensions."
+			]
+			dependencies: [
+				"3A754C964412D56B"
+			]
+			rewards: [
+				{
+					id: "002E3176E90155FC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "14927C62003CF1FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "76E70BC31AA0D57D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7C2EC81D52D64A31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:ender_passport"
+					}
+				}
+			]
+		}
+		{
+			id: "57EB3DD1F4683709"
+			title: "Mythic Material"
+			x: 20.5d
+			y: 14.0d
+			description: [
+				"EMI calls it the Godforged Pearl, the material of mythic gear. Break a mythic item down in the Salvaging Table to get one. The strongest Apotheosis bosses are the best place to find such an item."
+			]
+			dependencies: [
+				"3A754C964412D56B"
+			]
+			rewards: [
+				{
+					id: "01A798D4C34120AE"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "732398171CA67889"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7DDADE69FE5AA716"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "02E6298600CEE02D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "32AE071C72F40761"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:mythic_material"
+					}
+				}
+			]
+		}
+		{
+			id: "70C80D46180B75D2"
+			title: "Zombie Exit Interview"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"A blank Hostile Neural Networks data model in the middle, paper in the corners, rotten flesh on top, ink left, a feather right, a bone below. Reason for leaving: sunlight."
+			]
+			dependencies: [
+				"2F6E97CFE688A53E"
+			]
+			rewards: [
+				{
+					id: "21B17FF3AEE8CFC1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "783894936E069DEF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "330E84B9E1EE4585"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2EA9A9EEC96161A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:exit_interview"
+					}
+				}
+			]
+		}
+		{
+			id: "5AC9E886A7A393D7"
+			title: "End Prediction"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Hostile Neural Networks: a Simulation Chamber turns a trained data model of an End mob into Generalized Ender Predictions. An Enderman model is the easy start. It needs power and prediction matrices."
+			]
+			dependencies: [
+				"2F6E97CFE688A53E"
+			]
+			rewards: [
+				{
+					id: "1883AD18F7AF184A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "0B7EE03A22699532"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "75D01A48AE25709F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "4E2E4740E0E5DC58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7C0F53A4DB834B76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:end_prediction"
+					}
+				}
+			]
+		}
+		{
+			id: "5D7A44C42BF4BBB9"
+			title: "Fertilizer"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Industrial Foregoing's fertilizer. In this pack four bone meal and a snail shell in a crafting grid give four. Press R on it for the machine way. The Seal of Harvest wants one at the bottom."
+			]
+			dependencies: [
+				"2F6E97CFE688A53E"
+			]
+			rewards: [
+				{
+					id: "50D152EF174A42EA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "71A8FFAC15C3C9E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "23C5990537962E9E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4C509DF5ADC08424"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "293333F309A6F5C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:fertilizer"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "010ED4DDE795C7DA"
+			title: "Dragon Heart"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"With Draconic Evolution, the Ender Dragon drops a dragon heart when she dies. Fight her again and pick it up before you leave the island. The Holocron has it in the middle."
+			]
+			dependencies: [
+				"753376FCB6FB7983"
+			]
+			rewards: [
+				{
+					id: "7D838A1DDB4FF35E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "0EA0154EE0BA9920"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:end_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "36613375429BB529"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4E05A030C5019339"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "13452ED4EFEF1514"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:dragon_heart"
+					}
+				}
+			]
+		}
+		{
+			id: "5CB9D14C641B7279"
+			title: "Acolytes by Machine"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"A GregTech Circuit Assembler makes Acolyte Circuits in batches of 16, 32 or 64 from a manasteel block, source gem blocks and GregTech circuits. MV wants sixteen good circuits, the bigger machines one processor."
+			]
+			dependencies: [
+				"4B4F951BF032716D"
+			]
+			rewards: [
+				{
+					id: "6B73C652F6113FC0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "107AA1DAF5724094"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:acolyte_circuit"
+					}
+					count: 4
+				}
+				{
+					id: "22CD196E2AE08F6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "518271B042662848"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2597726EA5538DCC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:mv_circuit_assembler"
+					}
+				}
+			]
+		}
+		{
+			id: "321E965D477F704C"
+			title: "Adepts by Machine"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"No apparatus needed: an EV or LuV Circuit Assembler turns Acolyte Circuits, an ultimate control circuit and a quantum or crystal processor into 8 or 24 Adept Circuits. Mekanism and GregTech take over."
+			]
+			dependencies: [
+				"5CB9D14C641B7279"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "7C1CBB1BA72FBAED"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "3A9845E8FEE5E6B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:adept_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "4DA515138A600F18"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "75232E20A57723E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7BBD7CEE4BA26205"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ev_circuit_assembler"
+					}
+				}
+			]
+		}
+		{
+			id: "5D099F108909D4E6"
+			title: "Lords by Machine"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"A UV Circuit Assembler makes 16 Lord Circuits from 8 Adept Circuits, a terrasteel block, a wyvern core and a wetware processor. No fusion and no injectors."
+			]
+			dependencies: [
+				"5CB9D14C641B7279"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "5FF85DE39C648A52"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "668364019C1D1E15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:lord_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "6D72720D5541AEE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7601C1744F82D08A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "249695A8EDF26FEC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:uv_circuit_assembler"
+					}
+				}
+			]
+		}
+		{
+			id: "58CF3FA22B979CD7"
+			title: "Two Controllers"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"AE2 meets GregTech: smooth sky stone in the corners, Acolyte Circuits top and bottom, fluix crystals left and right, an LV machine hull in the middle. Two ME controllers come out."
+				""
+				"{\"text\": \"Helper page: Channels (Forget Them)\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper ae2/channels.md\"}}"
+			]
+			dependencies: [
+				"4B4F951BF032716D"
+			]
+			rewards: [
+				{
+					id: "118D9897618A7503"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4F24B13D39CC70D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "4890B173752898AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "53AA81F269553AA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:controller"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "0B0ADF6F4A7D421A"
+			title: "Draconium Cores"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"A GregTech Assembler at EV makes two draconium cores from draconium dust, gold and one Adept Circuit. Handy: every Lord Circuit wants a core."
+				""
+				"{\"text\": \"Helper page: Draconic Evolution\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/draconic.md\"}}"
+			]
+			dependencies: [
+				"0FBEAF6509AB4FED"
+			]
+			rewards: [
+				{
+					id: "5E372DA0A19BAD21"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5992B5CA2FF0B917"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "698FE06B7E3E0822"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "23FEA8F967420208"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5990398C955230E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "draconicevolution:draconium_core"
+					}
+					count: 2L
 				}
 			]
 		}

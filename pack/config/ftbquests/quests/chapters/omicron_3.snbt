@@ -5,48 +5,58 @@
 	group: "17D4DB4495E608DE"
 	icon: {
 		Count: 1b
-		id: "evilcraft:dark_gem"
+		id: "bloodmagic:soulforge"
 	}
 	id: "6AD4BF97B75C2691"
 	images: [
 		{
-			x: 10.5d
-			y: 3.3d
-			width: 24.5d
-			height: 7.7d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/omicron_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "71819F28B58BA618"
+			linked_quest: "286CD5CCB172C49D"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "4B107504D4ED39BD"
-			title: "Dark Dig"
-			x: 1.575d
-			y: 4.3d
+			id: "1877ACF5DEA4CB63"
+			title: "It's a Snare"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Mine Dark Ore underground for EvilCraft's Dark Gems. It likes the same depths as redstone."
+				"Demon Will is the second power of Blood Magic, left behind by monsters. Throw a Soul Snare at a hostile mob, then kill it. It drops Demon Will. Rude, but it works."
+				""
+				"{\"text\": \"Helper page: Blood Magic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/blood-magic.md\"}}"
 			]
 			rewards: [
 				{
-					id: "05FFD1556143F6D1"
+					id: "2DA48493D9D43599"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "30DFC2E609A1BEAA"
+					id: "04A397AFA14EB378"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:iron_ingot"
+						id: "bloodmagic:soulsnare"
 					}
 					count: 8
 				}
 				{
-					id: "68FE2B2E940851B1"
+					id: "1066687632A02775"
 					type: "item"
 					item: {
 						Count: 1b
@@ -57,93 +67,146 @@
 			]
 			tasks: [
 				{
-					id: "7D516FFC83397502"
+					id: "22B3A0CB6CDC0E8D"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evilcraft:dark_gem"
+						id: "bloodmagic:soulsnare"
 					}
 					count: 4L
 				}
-			]
-		}
-		{
-			id: "72439433E40259F4"
-			title: "Blood Collector"
-			x: 4.125d
-			y: 4.3d
-			description: [
-				"Keep the Blood Extractor in your inventory, and it fills with blood when you kill mobs. Do not spill it on the carpet."
-			]
-			dependencies: [
-				"4B107504D4ED39BD"
-			]
-			rewards: [
 				{
-					id: "6C4C8711845CA705"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "1F18A63C634C30DD"
+					id: "37C11F863F23D3F0"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evilcraft:dark_spike"
+						id: "bloodmagic:basemonstersoul"
 					}
-					count: 16
+				}
+			]
+		}
+		{
+			id: "5DE6AF90AD7EA390"
+			title: "Demon Workshop"
+			x: 11.04d
+			y: 5.309d
+			description: [
+				"The Hellfire Forge crafts with Demon Will. Put the items in, and a Tartaric Gem with enough Will in the gem slot. Press U on the forge for its recipes."
+				""
+				"{\"text\": \"Helper page: Blood Magic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/blood-magic.md\"}}"
+			]
+			dependencies: [
+				"1877ACF5DEA4CB63"
+			]
+			rewards: [
+				{
+					id: "0ABB4ED1A8CDE261"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 				{
-					id: "4BD1E132C996CF1D"
+					id: "667410A773702115"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 8
+				}
+				{
+					id: "52997E946CE6307B"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 2
+					count: 3
 				}
 			]
 			tasks: [
 				{
-					id: "0402119F9C31A4E8"
+					id: "5525DE39C7A0D08B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evilcraft:blood_extractor"
+						id: "bloodmagic:soulforge"
 					}
 				}
 			]
 		}
 		{
-			id: "07C2A5505155B799"
-			title: "Infusion Confusion"
-			x: 6.675d
-			y: 4.3d
+			id: "43B266CE5C796F44"
+			title: "Will Power"
+			x: 14.7d
+			y: 5.77d
 			description: [
-				"The Blood Infuser uses blood to craft, and its core needs shards. Break Hardened Blood with flint and steel to get them."
+				"The Tartaric Gem stores Demon Will. Keep it in your inventory: Will you pick up goes into the gem, not into your bag."
 			]
 			dependencies: [
-				"72439433E40259F4"
+				"5DE6AF90AD7EA390"
 			]
-			shape: "hexagon"
-			size: 1.35d
 			rewards: [
 				{
-					id: "588829D53A218A45"
+					id: "7287ECBDDE74261B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0650A40A21C538B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_sword"
+					}
+				}
+				{
+					id: "481DAE1ECE4EBF22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "507355419A080FD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulgempetty"
+					}
+				}
+			]
+		}
+		{
+			id: "784E6E7A67AE216E"
+			title: "Sword with Feelings"
+			x: 17.682d
+			y: 7.737d
+			description: [
+				"The Sentient Sword gets Demon Will from every hostile mob it kills, no snare needed. The more Will your gem holds, the harder it hits. Keep the gem with you."
+			]
+			dependencies: [
+				"43B266CE5C796F44"
+			]
+			rewards: [
+				{
+					id: "4C8A55F04B58B213"
 					type: "xp_levels"
 					xp_levels: 4
 				}
 				{
-					id: "634D7C28D4DE2739"
+					id: "4BBDAD8F1B445576"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evilcraft:dark_power_gem"
+						id: "bloodmagic:soulgemlesser"
 					}
-					count: 2
 				}
 				{
-					id: "403ECF611C3AB141"
+					id: "2F6B3EB698E13916"
 					type: "item"
 					item: {
 						Count: 1b
@@ -154,207 +217,259 @@
 			]
 			tasks: [
 				{
-					id: "1C9E19A94ADC6B6B"
+					id: "66F1E757CA21F52D"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evilcraft:blood_infuser"
+						id: "bloodmagic:soulsword"
 					}
 				}
 			]
 		}
 		{
-			id: "1BE7FD75592D4A4E"
-			title: "Witch Way Up"
-			x: 9.225d
-			y: 4.3d
+			id: "77A5D473C09A7743"
+			title: "Sentient Tools"
+			x: 17.097d
+			y: 11.037d
 			description: [
-				"The Broom needs crushed gems, so mine Dark Ore with Fortune. Keep it fed with blood, or your witch cruise slows to a crawl."
+				"The Sentient Pickaxe and Axe work like the sword: they get stronger with the Will in your gem. Make them in the Hellfire Forge."
 			]
 			dependencies: [
-				"07C2A5505155B799"
+				"784E6E7A67AE216E"
 			]
 			rewards: [
 				{
-					id: "333B6E78ED6DADC5"
+					id: "3E21C088CE7DFC06"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 4
 				}
 				{
-					id: "185D3016F5CBC1C5"
+					id: "68E4E76FB0781E7C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evilcraft:blood_orb_empty"
-					}
-				}
-				{
-					id: "04B590041AD8B0EA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "6B82D9AE385F7AF8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "2A3B8BE4733D3775"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "evilcraft:broom"
-					}
-				}
-			]
-		}
-		{
-			id: "5987755326A5DD25"
-			title: "Dead Wood"
-			x: 11.775d
-			y: 4.3d
-			description: [
-				"Infuse a dead bush with blood to grow an Undead Tree. Its wood makes Dark Sticks."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "36D4D2A6565DD9B9"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "41E1F2EAB76A29FF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bone_meal"
-					}
-					count: 16
-				}
-				{
-					id: "357E2838F0502A28"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "033325C336A3715E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "evilcraft:undead_sapling"
-					}
-				}
-				{
-					id: "5C1D18C2E3045C5B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "evilcraft:dark_stick"
-					}
-					count: 4L
-				}
-			]
-		}
-		{
-			id: "64F538010C159930"
-			title: "Weather Bottling"
-			x: 14.325d
-			y: 4.3d
-			description: [
-				"Throw an empty Weather Container into the core of a Dark Temple to bottle the weather. Finally, rain in a jar."
-			]
-			dependencies: [
-				"5987755326A5DD25"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "15053B595D4F1A10"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "554A1B34C8D344B3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "evilcraft:weather_container"
-					}
-					count: 2
-				}
-				{
-					id: "594D45E4F06169AA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "68C060755AC47F8E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "50A27FACE562FDE7"
-					type: "structure"
-					structure: "evilcraft:dark_temple"
-				}
-			]
-		}
-		{
-			id: "5C262EB122FEB8B4"
-			title: "Ghost Hunting"
-			x: 16.875d
-			y: 4.3d
-			description: [
-				"Make a Vengeance Ring from Crushed Dark Gems to see the spirits of killed mobs. They can see you too, awkwardly."
-			]
-			dependencies: [
-				"64F538010C159930"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "32A5E8A7EFB6B1BF"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "53983000117B30BE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "evilcraft:dark_gem"
+						id: "bloodmagic:soulsnare"
 					}
 					count: 8
 				}
 				{
-					id: "6940D682028DBE98"
+					id: "0258A33CC0FD6CB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "388D8E5E8E8621B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulpickaxe"
+					}
+				}
+				{
+					id: "7822D9275EF3881B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulaxe"
+					}
+				}
+			]
+		}
+		{
+			id: "5724F4BA53D124B8"
+			title: "Ash and Dash"
+			x: 13.811d
+			y: 12.563d
+			description: [
+				"The Alchemy Table crafts with LP from the Blood Orb in its orb slot. Make Arcane Ashes in it first. Press U on the table to see all it can make."
+			]
+			dependencies: [
+				"77A5D473C09A7743"
+			]
+			rewards: [
+				{
+					id: "6715FE2A6925DB2E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1E04767BB366B697"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "60E9F1A005E97F15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5B003E8863A784F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:alchemytable"
+					}
+				}
+				{
+					id: "22694E5A792DD4D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:arcaneashes"
+					}
+				}
+			]
+		}
+		{
+			id: "0ABF996A1DEF1C30"
+			title: "Draw an Array"
+			x: 10.128d
+			y: 12.718d
+			description: [
+				"Right-click the ground with Arcane Ashes to draw a circle. Right-click it with the first item, then with the second, and wait. Press U on the ashes to see every array."
+			]
+			dependencies: [
+				"5724F4BA53D124B8"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:arcaneashes"
+			}
+			rewards: [
+				{
+					id: "6EDD81FDB8BCA250"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5647FE3DFA3AE65A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "58EDE482E42147B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0C1CFA1C2B13EECB"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1F6F30A62B321D13"
+			title: "Common Gem"
+			x: 6.634d
+			y: 11.583d
+			description: [
+				"The Common Tartaric Gem holds more Will than the smaller ones. The forge makes it with 240 Will and an Imbued Slate."
+			]
+			dependencies: [
+				"0ABF996A1DEF1C30"
+			]
+			rewards: [
+				{
+					id: "0AEEEDF419D54865"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "30F7FC1221271B1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulsnare"
+					}
+					count: 8
+				}
+				{
+					id: "0C1F7083DBDCB4E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "72D4B0042AB39097"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "188B3DB4F3217E57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulgemcommon"
+					}
+				}
+			]
+		}
+		{
+			id: "3BE5B5D8167BF496"
+			title: "Crystal Clear"
+			x: 4.949d
+			y: 8.593d
+			description: [
+				"Place the Demon Crucible and put a gem with Will in it: it lets the Will out into the chunk. The Demon Crystallizer in the same chunk then grows a Will crystal on top of itself."
+			]
+			dependencies: [
+				"1F6F30A62B321D13"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "104FD48EDF9BAC5B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6760C530F3AADDC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:amethyst_shard"
+					}
+					count: 8
+				}
+				{
+					id: "5C38A82612EB1DD6"
 					type: "item"
 					item: {
 						Count: 1b
@@ -363,7 +478,7 @@
 					count: 6
 				}
 				{
-					id: "17E584D4CC4F8E4E"
+					id: "68B8AACD234A3974"
 					type: "item"
 					item: {
 						Count: 1b
@@ -374,89 +489,835 @@
 			]
 			tasks: [
 				{
-					id: "6E2B1FDEFBFA498B"
+					id: "180EAB1FB4F82EA7"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evilcraft:vengeance_ring"
+						id: "bloodmagic:demoncrucible"
 					}
 				}
 				{
-					id: "3EC3EC2C78A34EE9"
-					type: "kill"
-					entity: "evilcraft:vengeance_spirit"
-					value: 3L
-					icon: {
+					id: "2110337B276E8896"
+					type: "item"
+					item: {
 						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"evilcraft:vengeance_spirit"}
+						id: "bloodmagic:demoncrystallizer"
 					}
 				}
 			]
 		}
 		{
-			id: "24CC8A937BAD2D5A"
-			title: "Soul Food"
-			x: 19.425d
-			y: 4.3d
+			id: "6EB3DB503A49859A"
+			title: "Five Kinds of Will"
+			x: 7.643d
+			y: 4.0d
 			description: [
-				"Wall in a mob-sized space with Dark Blood Bricks and this block, such as 3x4x3 for a zombie. It cooks captured spirits for drops."
+				"Plain Demon Will is the Raw kind. Four more exist: Corrosive, Destructive, Vengeful and Steadfast. Strong forge recipes want them. Start with Raw."
 			]
 			dependencies: [
-				"5C262EB122FEB8B4"
+				"1877ACF5DEA4CB63"
 			]
-			shape: "gear"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:basemonstersoul_corrosive"
+			}
 			rewards: [
 				{
-					id: "00611938F20C5AF6"
+					id: "6AD68C813B4A0F5A"
 					type: "xp_levels"
-					xp_levels: 12
+					xp_levels: 1
 				}
 				{
-					id: "62F1BA469F424390"
-					type: "choice"
-					table_id: 3583678924170993602L
-				}
-				{
-					id: "7C39CC0FB4B403A3"
+					id: "3A13B54C503B3C9A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "bloodmagic:soulsnare"
 					}
-					count: 3
+					count: 4
 				}
 				{
-					id: "0A3E202CE581C6FF"
+					id: "7B671D73BECB01EC"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A768E7533E304E7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "701B159686D4B2B4"
+			title: "Lesser Gem"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"The Lesser Tartaric Gem holds more Will than the petty one. If the sword quest gave you one, this is a free tick."
+			]
+			dependencies: [
+				"43B266CE5C796F44"
+			]
+			rewards: [
+				{
+					id: "079ABBC56C8ACCA9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "572DAA10142E61C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulsnare"
+					}
+					count: 4
+				}
+				{
+					id: "0DC15840FBD4F256"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "1F1A89EC887E1B3F"
+					id: "1A38CD678BB3A817"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evilcraft:spirit_furnace"
+						id: "bloodmagic:soulgemlesser"
+					}
+				}
+			]
+		}
+		{
+			id: "5FE6A0A66D24493F"
+			title: "Will Gauge"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"The Demon Will Aura Gauge shows how much Will floats in the chunk you stand in. Keep it on your hotbar while you grow crystals."
+			]
+			dependencies: [
+				"3BE5B5D8167BF496"
+			]
+			rewards: [
+				{
+					id: "72E4825D2D00F6E2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "37A5DBB833964C95"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulsnare"
+					}
+					count: 4
+				}
+				{
+					id: "0989E29FDD64DC90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4905F96BCE532F98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:demonwillgauge"
+					}
+				}
+			]
+		}
+		{
+			id: "3D75448386D682E8"
+			title: "Sentient Scythe"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"The Sentient Scythe is a weapon and a hoe at once, and it gets the same Will bonus as the sword."
+			]
+			dependencies: [
+				"784E6E7A67AE216E"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "15E197A2145FF5E0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0DC5A3DB86607C47"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "3A1570CA3C57132F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "402EA4C04FEC4BDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulscythe"
+					}
+				}
+			]
+		}
+		{
+			id: "42A6BE75C29FDC5B"
+			title: "Greater Gem"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"The Greater Tartaric Gem holds a lot of Will. It takes 1,000 Will, a Demonic Slate and a Weak Blood Shard, so do the last page first."
+			]
+			dependencies: [
+				"1F6F30A62B321D13"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0BEC4587E627E1F8"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6B4D0AB3DEE3F121"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulsnare"
+					}
+					count: 8
+				}
+				{
+					id: "4F82D6D3ADE1AEB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3B69B36BE6000BFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E369ED3A04C3813"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulgemgreater"
+					}
+				}
+			]
+		}
+		{
+			id: "650EC0D3456042EC"
+			title: "Dark Ashes"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"EvilCraft meets Blood Magic: a Crushed Dark Gem with redstone, gunpowder and lapis in the Alchemy Table makes three Arcane Ashes at once."
+			]
+			dependencies: [
+				"5724F4BA53D124B8"
+			]
+			rewards: [
+				{
+					id: "011C0B3C87835CC7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "656CD02F5D7CDFDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem_crushed"
+					}
+					count: 2
+				}
+				{
+					id: "36AD87FB3C436D85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "06BF06D4DCE9B563"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:arcaneashes"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "51FD09CE71D309E7"
+			title: "Slate and Boom"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"EvilCraft meets Blood Magic again: drop a Dark Gem and a Blank Slate on the ground, light TNT next to them and stand back. A Dark Power Gem is left."
+			]
+			dependencies: [
+				"650EC0D3456042EC"
+			]
+			rewards: [
+				{
+					id: "28BDA2E4C33020F3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "23435E048082B357"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2
+				}
+				{
+					id: "266B9AA1DE709FAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "34712D58EE361A21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_power_gem"
+					}
+				}
+			]
+		}
+		{
+			id: "2D0E49027262B8E9"
+			title: "Lava Crystal"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"The Lava Crystal is furnace fuel that does not burn up. It takes LP from your Soul Network instead. Bind it to you first. Press R on it for the recipe."
+			]
+			dependencies: [
+				"5724F4BA53D124B8"
+			]
+			rewards: [
+				{
+					id: "33B3DAC58F3ED2F4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "17A44812D252B472"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:charcoal"
+					}
+					count: 16
+				}
+				{
+					id: "67438E87E255D164"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "46784D52343AE32D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:lavacrystal"
+					}
+				}
+			]
+		}
+		{
+			id: "175A76C23F2F2CD5"
+			title: "Iron Furnace Fuel"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Iron Furnaces meets Blood Magic: the Lava Crystal also burns in an Iron Furnace. A fast furnace with fuel that never runs out, paid in LP."
+				""
+				"{\"text\": \"Helper page: Iron Furnaces\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/iron-furnaces.md\"}}"
+			]
+			dependencies: [
+				"2D0E49027262B8E9"
+			]
+			rewards: [
+				{
+					id: "33853EE4819CFB95"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2C93E0BCF9A1AFCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "61B47747B747192C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "17650CC2E918EC5D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:iron_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "000495B59FCC7F04"
+			title: "Alchemy Flask"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"A glass bottle in a tier 2 altar becomes the Alchemy Flask, a potion you can drink many times. Add effects to it in the Alchemy Table. Press U on it to see what goes in."
+			]
+			dependencies: [
+				"5724F4BA53D124B8"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "4694F9B258FFA5F1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1F942646DDACD75A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "10FED12986CAC195"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "54EDDBBDB52DA37B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:alchemy_flask"
+					}
+				}
+			]
+		}
+		{
+			id: "304A564D8D0E6935"
+			title: "Anointments"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Anointments are oils from the Alchemy Table that give a tool a bonus for a number of uses, like more damage or Fortune. Hold the oil in one hand and the tool in the other, then right-click."
+			]
+			dependencies: [
+				"000495B59FCC7F04"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "24795FB923BD575F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "261504E31ABAB7CC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 4
+				}
+				{
+					id: "39DA6484C69BE988"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6DE8A2CAE4B954EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:melee_anointment"
+					}
+				}
+			]
+		}
+		{
+			id: "283C5BD7828B3F6B"
+			title: "Living Armor"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Living Armor learns as you use it: it gets upgrades from running, fighting and getting hit. Press R on the Living Chestplate to see the array that makes it."
+			]
+			dependencies: [
+				"0ABF996A1DEF1C30"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "4B74B226777F55E6"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "34B8F43292285E76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "04DB12DCC1CD1504"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "5639C9A6D1CA0ED4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1D74F34182A9F39A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:livingplate"
+					}
+				}
+			]
+		}
+		{
+			id: "4F00C03C9D77A83F"
+			title: "Grow a Crystal"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Break the grown crystal on the Crystallizer to get Demon Will Crystals. They are Will you can carry and use in recipes."
+			]
+			dependencies: [
+				"3BE5B5D8167BF496"
+			]
+			rewards: [
+				{
+					id: "2D2D74F0F8B41C9C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "780DD40F4C53A43E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:soulsnare"
+					}
+					count: 8
+				}
+				{
+					id: "17E21E2D8C31D174"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4931996AD4B4A3A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:defaultcrystal"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1076EFC4A35B2462"
+			title: "Demon Pylon"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"The Demon Pylon pulls Will from the chunks around it into its own chunk. Put it next to your crystals, and they get more Will to grow from."
+			]
+			dependencies: [
+				"4F00C03C9D77A83F"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "58AD53E049A627B3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2B02D9BE3C7DC6C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:amethyst_shard"
+					}
+					count: 8
+				}
+				{
+					id: "5E6B9A2D03C06E07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "5C08BFDCE6712E14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:demonpylon"
+					}
+				}
+			]
+		}
+		{
+			id: "40F5814442FF1226"
+			title: "Air Mail"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Put an Input Node on one chest, an Output Node on another, and a Master Routing Node near them. With the Node Router, sneak and right-click one node, then the next, up to 16 blocks apart. Items then fly from input to output."
+			]
+			dependencies: [
+				"4F00C03C9D77A83F"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "5EA88351B5CDFD42"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "62D36D85436B65DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:outputroutingnode"
+					}
+					count: 2
+				}
+				{
+					id: "011088B5A5F09366"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "61119DA4098260C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5E0D6A4172CF1233"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:masterroutingnode"
 					}
 				}
 				{
-					id: "2A3894413D9664CA"
+					id: "2B7115D6806E985E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "evilcraft:dark_blood_brick"
+						id: "bloodmagic:inputroutingnode"
 					}
-					count: 33L
+				}
+			]
+		}
+		{
+			id: "116ED16DA89A31A9"
+			title: "Mail for Machines"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"Routing nodes work on any block that holds items, from any mod. Put an Output Node on a GregTech machine, and the routing net fills it for you."
+			]
+			dependencies: [
+				"4F00C03C9D77A83F"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "6CD9F49DFB9CB8C8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "32A96425FD982F53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:itemroutingnode"
+					}
+					count: 2
+				}
+				{
+					id: "7BE87617427AAEF4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0C19E769E669AAB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:outputroutingnode"
+					}
+					count: 2L
 				}
 			]
 		}
 	]
-	title: "EvilCraft"
+	title: "Demon Will"
 }

@@ -1,0 +1,1236 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "tau_5"
+	group: "4ACACDA4B2AF761D"
+	icon: {
+		Count: 1b
+		id: "ae2:storage_bus"
+	}
+	id: "41FE215140598562"
+	images: [
+		{
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/tau_5.png"
+			order: -1
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "39F6D36B4DA58EBA"
+			linked_quest: "54C5449C2481810B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "057D5809A3F65D1F"
+			linked_quest: "6BCF3CDB18927C28"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "4DB65FCC0D09A524"
+			linked_quest: "30E49E6098D4578E"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "4161D8AEA29E3E44"
+			title: "Keep It Loaded"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"Craft a Basic Chunk Loader, then put it in the grid: it splits into nine Single ones. Each keeps its chunk running when nobody is near. Machines keep going. Natural monsters do not: they only appear near a player."
+			]
+			rewards: [
+				{
+					id: "5050828C8AAC0976"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "71942AA1650B6035"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "5C9ABEA24E343206"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "78F01213DA71A905"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "chunkloaders:single_chunk_loader"
+					}
+				}
+			]
+		}
+		{
+			id: "2BCC8C13F59A7DB8"
+			title: "Run a Cable"
+			x: 4.825d
+			y: 11.3d
+			description: [
+				"Lay cable from your AE2 network to the farm. Fluix Glass Cable is fine. Every bus on this page sits on that cable."
+				""
+				"{\"text\": \"Helper page: Your First Network\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper ae2/first-network.md\"}}"
+			]
+			dependencies: [
+				"4161D8AEA29E3E44"
+			]
+			rewards: [
+				{
+					id: "4B1B15F4C8195B97"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "62253B185F24ABBE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:quartz_fiber"
+					}
+					count: 4
+				}
+				{
+					id: "60BE6EE02BED8D43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "33AE18842B0396D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "6FE56E02151AD5DB"
+			title: "Loot on the Network"
+			x: 7.05d
+			y: 9.15d
+			description: [
+				"Put a Storage Bus on the cable, facing the chest under the Absorption Hopper. AE2 meets Mob Grinding Utils: the loot now shows up in your terminal."
+			]
+			dependencies: [
+				"2BCC8C13F59A7DB8"
+			]
+			rewards: [
+				{
+					id: "37E37F56A8DAA438"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7BDA503C829C4423"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 8
+				}
+				{
+					id: "05364316D7EA4055"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6DF84FE1687B677C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:storage_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "6B2A04176AE5BF20"
+			title: "Empty the Printer"
+			x: 9.275d
+			y: 11.3d
+			description: [
+				"Put an Import Bus on the Loot Fabricator. It pulls the printed drops into the network, so Hostile Neural Networks fills your AE2 drives."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
+			]
+			dependencies: [
+				"6FE56E02151AD5DB"
+			]
+			rewards: [
+				{
+					id: "4DAA7F4694EC1C93"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4BD92DEFAA0299DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "0E58746201D00F24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0308AEC9B144713D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:import_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "752ED68199C78E34"
+			title: "A Cell for Liquids"
+			x: 11.5d
+			y: 9.15d
+			description: [
+				"A Fluid Storage Cell in your ME Drive holds liquids: XP, Essence, blood. The terminal shows them next to your items."
+			]
+			dependencies: [
+				"6B2A04176AE5BF20"
+			]
+			rewards: [
+				{
+					id: "5712CF833C264E79"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "17316AADCA53CFE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "2C4D89B4DBAB494D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7C9152F0936A041D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluid_storage_cell_1k"
+					}
+				}
+			]
+		}
+		{
+			id: "5FCFF177D40BC5FF"
+			title: "Tanks Too"
+			x: 13.725d
+			y: 11.3d
+			description: [
+				"Put a second Storage Bus on the Singularity Tank. Its liquid XP is now on the network as well, ready for any machine that wants it."
+				""
+				"{\"text\": \"Helper page: Mob Grinding Utils\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mob-farms.md\"}}"
+			]
+			dependencies: [
+				"752ED68199C78E34"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mob_grinding_utils:tank"
+			}
+			rewards: [
+				{
+					id: "29A61B86ED1D0C04"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0A1895E76DF683FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 8
+				}
+				{
+					id: "7C980830A0D3118E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1AB4001F8AD5FC05"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "726F0AAAA6CBFC91"
+			title: "Matrix Delivery"
+			x: 15.95d
+			y: 9.15d
+			description: [
+				"Put an Export Bus on the Simulation Chamber and set it to Prediction Matrix. It keeps the chamber fed from the network. No more running back with a stack."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
+			]
+			dependencies: [
+				"5FCFF177D40BC5FF"
+			]
+			rewards: [
+				{
+					id: "6840B0283C98B944"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "196171653B8AD057"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 16
+				}
+				{
+					id: "294F3231C0EC729E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "786328A6FE3F6BAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "5667D1569FC9B3E6"
+			title: "Enough Is Enough"
+			x: 18.175d
+			y: 11.3d
+			description: [
+				"A Level Emitter watches one item. Type a number and set it to give redstone while you have less than that. Wire it to the Masher: the farm stops when you have enough."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
+			]
+			dependencies: [
+				"726F0AAAA6CBFC91"
+			]
+			rewards: [
+				{
+					id: "5288EAE1818DA867"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7E71A949CE87C44F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "152E3FFCC9663D60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0A54F7B411A2FEE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:level_emitter"
+					}
+				}
+			]
+		}
+		{
+			id: "506D9D442A33EFCA"
+			title: "All Quiet"
+			x: 20.4d
+			y: 9.15d
+			description: [
+				"Open the terminal at home. Drops, Predictions, XP and Essence all show up, and nobody had to stand in the dark. That is the whole factory."
+				""
+				"{\"text\": \"Helper page: Your First Network\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper ae2/first-network.md\"}}"
+			]
+			dependencies: [
+				"5667D1569FC9B3E6"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "ae2:terminal"
+			}
+			rewards: [
+				{
+					id: "024307CE8995AF6B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "278C6600750AE7BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "1E9DC6929AA543B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7D46FA3518F74C2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0CE2F53CF6801E67"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "60080E25511C87D7"
+			title: "Or Just Pipes"
+			x: 5.643d
+			y: 15.8d
+			description: [
+				"No AE2 yet? Pipez Item Pipes carry drops from the hopper to a chest far away. The pipe end at the hopper must pull: set it with the Pipez Wrench."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"2BCC8C13F59A7DB8"
+			]
+			rewards: [
+				{
+					id: "2EE1D5DF6BA517CA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "64072227F28E3019"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:wrench"
+					}
+				}
+				{
+					id: "79D7216EFD2E6EB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6AAE5F740AAE3F60"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "57D4F54D66DC8E36"
+			title: "Floor Sweeper"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"The Item Collector picks up items lying in a box around it. Use one where drops land out of the hopper's reach, and empty it with a bus or a pipe."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"60080E25511C87D7"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "4EAEC289AD24F0C9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "21C182DB86F09FCD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "42DA0D99532BB56C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "751127AE5D3F3DFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemcollectors:basic_collector"
+					}
+				}
+			]
+		}
+		{
+			id: "29FB896D2BC9BC7E"
+			title: "Auto Trader"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Easy Villagers: a GregTech Assembler at MV makes the Auto Trader from a Trader, an emerald block and a hopper. It trades by itself. Put an Import Bus on it."
+				""
+				"{\"text\": \"Helper page: Easy Villagers and Easy Piglins\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/villagers.md\"}}"
+			]
+			dependencies: [
+				"60080E25511C87D7"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "11DE7D1D4B91D5DD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0FA53DF8523D554C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "729F7B70D39A9A89"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5321354826A93349"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "33D1F48822ECAE32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "easy_villagers:auto_trader"
+					}
+				}
+			]
+		}
+		{
+			id: "7308F87CC5B72E42"
+			title: "Essence Barrel"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"An Industrial Foregoing Black Hole Tank holds a huge amount of one liquid. Fill one with Essence from the Mob Crusher. Its machine frame is taught in Upsilon."
+			]
+			dependencies: [
+				"752ED68199C78E34"
+			]
+			rewards: [
+				{
+					id: "468AFFD58494C178"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6B6290A60732B619"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "0A62DD181FD6F093"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "74904B69D2B05598"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:common_black_hole_tank"
+					}
+				}
+			]
+		}
+		{
+			id: "1D08B3533A08D3D7"
+			title: "Essence at Work"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"The Enchantment Applicator puts enchanted books on tools and pays with Essence instead of your levels. Pipe Essence in from the Black Hole Tank. It wants Plastic: see Upsilon."
+			]
+			dependencies: [
+				"7308F87CC5B72E42"
+			]
+			rewards: [
+				{
+					id: "7FDDDC1554DC0EB3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4C55CA24EC219353"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 4
+				}
+				{
+					id: "6AED55EE69F74644"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "00B71287C5A2B83D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:enchantment_applicator"
+					}
+				}
+			]
+		}
+		{
+			id: "50E1DB6D2071F07D"
+			title: "Liquid Lines"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"Pipez Fluid Pipes move liquid XP from the hopper into tanks, and Essence from the Crusher back to the Duplicator."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"752ED68199C78E34"
+			]
+			rewards: [
+				{
+					id: "426AB2BA88C5180B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "63974767176C4898"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+				}
+				{
+					id: "4B87FD7E4A2FA613"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6E45B19BFE5C9E5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:fluid_pipe"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "6E56F820F51BFD20"
+			title: "Experience Pylon"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"The Cyclic Experience Pylon gathers XP orbs near it and stores them. Open it to take levels out or put them in. It fits well next to the XP Tap."
+			]
+			dependencies: [
+				"5FCFF177D40BC5FF"
+			]
+			rewards: [
+				{
+					id: "69B132E5262C32F5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6FB55F76042D4034"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "3BCCAA18ED65CAD5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4DD5755A851E0BEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "cyclic:experience_pylon"
+					}
+				}
+			]
+		}
+		{
+			id: "460F80DC8D315EF6"
+			title: "Jelly Line"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Pipe liquid XP into the XP Solidifier. Then an Export Bus puts the jelly babies into the Entity Spawner. The spawner now feeds itself."
+			]
+			dependencies: [
+				"726F0AAAA6CBFC91"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "mob_grinding_utils:solid_xp_baby"
+			}
+			rewards: [
+				{
+					id: "4A6F83374EC7BECC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "588F9F2D87E6403C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:solid_xp_baby"
+					}
+					count: 8
+				}
+				{
+					id: "7413111987DA6580"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4122BCA6929628DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F5B039D50375B08"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "521CC4060F19C0CD"
+			title: "Matrices on Order"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Put a Prediction Matrix pattern in a Pattern Provider next to a Molecular Assembler. Then you can order matrices in the terminal, and AE2 crafts them."
+				""
+				"{\"text\": \"Helper page: Level 4: Make It When Asked\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-order.md\"}}"
+			]
+			dependencies: [
+				"726F0AAAA6CBFC91"
+			]
+			rewards: [
+				{
+					id: "2BEF22D8FD0A07A7"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "172FC327DB515F68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "hostilenetworks:prediction_matrix"
+					}
+					count: 8
+				}
+				{
+					id: "5E2CEE4A2C51F3E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "71F04ECBA6471CDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "767DA0FED8A4E19D"
+			title: "Power Without Wires"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"A Flux Point from Flux Networks powers the chambers and machines at the farm. No long cable from the generators."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
+			]
+			dependencies: [
+				"4161D8AEA29E3E44"
+			]
+			rewards: [
+				{
+					id: "6FA09941AC209733"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "10E622C13E911D70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+				{
+					id: "167223D066BDF3A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "671732E3D4885CF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_point"
+					}
+				}
+			]
+		}
+		{
+			id: "6A007DFDFC351BC4"
+			title: "Someone Must Be Near"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Dark rooms and real spawners need a player nearby. Simulation Chambers and the Duplicator do not. So build the dark farm close to where you spend your time."
+			]
+			dependencies: [
+				"4161D8AEA29E3E44"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:red_bed"
+			}
+			rewards: [
+				{
+					id: "70E895A5B892A5FC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1CC6CF8E883891AD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+				{
+					id: "5A30FB479817E46F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0C010FDE10ACBD29"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "71E1E7B68AE5F933"
+			title: "A Bigger Loader"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"The Basic Chunk Loader keeps a wider square of chunks around it loaded. Good when the factory grows past one chunk."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"4161D8AEA29E3E44"
+			]
+			rewards: [
+				{
+					id: "5A7DDA3F9F2D21A8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "794649998D65473D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "4A46C6A615255838"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "12659021BC5D9A78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "chunkloaders:basic_chunk_loader"
+					}
+				}
+			]
+		}
+		{
+			id: "27D7A0E5FE86E206"
+			title: "Too Much Flesh"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"Put a Storage Bus on an Item Trash Can and set its filter to the junk you never use, like rotten flesh. Give that bus the lowest priority."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"5667D1569FC9B3E6"
+			]
+			rewards: [
+				{
+					id: "6BBF16CC19065F74"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "51AE0E2C7F2EC544"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lava_bucket"
+					}
+				}
+				{
+					id: "0A51F1AFD79C7C8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6139BDEC1AB61402"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "trashcans:item_trash_can"
+					}
+				}
+			]
+		}
+		{
+			id: "19DCE845033BE5CF"
+			title: "Pocket Terminal"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"Put a Wireless Access Point on the network and carry a Wireless Terminal. Check the farm loot from anywhere in range."
+			]
+			dependencies: [
+				"506D9D442A33EFCA"
+			]
+			rewards: [
+				{
+					id: "7398E6AB3127D3FD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "266FC18F1E98DE07"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 8
+				}
+				{
+					id: "4660E36FDFBC7AE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "50E8D7EF6C9129E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:wireless_access_point"
+					}
+				}
+			]
+		}
+		{
+			id: "06F4B9792699BFBB"
+			title: "Show the Count"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"A Storage Monitor shows how many of one thing you have. Put one by the door, set to liquid XP or Prediction Matrices."
+			]
+			dependencies: [
+				"752ED68199C78E34"
+			]
+			rewards: [
+				{
+					id: "6DCD03AF523DE7FE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "16248B19271D206D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glow_ink_sac"
+					}
+					count: 2
+				}
+				{
+					id: "3733CE2247E9C869"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "020CA8658F77F555"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:storage_monitor"
+					}
+				}
+			]
+		}
+	]
+	title: "The Quiet Factory"
+}

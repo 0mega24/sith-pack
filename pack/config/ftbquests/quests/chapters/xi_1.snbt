@@ -10,25 +10,35 @@
 	id: "147C91C85FB84132"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/xi_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "637C7F1281D38203"
+			linked_quest: "016B4BF59A5F8F5B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "6DB3F62CE974D33C"
 			title: "Dear Diary"
-			x: 2.212d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"The Worn Notebook is your Ars Nouveau guide. Someone spilled magic on it."
+				"Ars Nouveau is a mod of spells that you write yourself. The Worn Notebook is its guide: right-click it to read. Press R on it to see the recipe. Every Ars block in this chapter has a page in it."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-nouveau.md\"}}"
 			]
 			rewards: [
 				{
@@ -67,15 +77,114 @@
 			]
 		}
 		{
-			id: "1B845B12C312367F"
-			title: "Colorful Lumber"
-			x: 6.037d
-			y: 4.3d
+			id: "3C336831C417871C"
+			title: "Spell It Out"
+			x: 10.696d
+			y: 5.328d
 			description: [
-				"Archwood trees grow rarely in any biome, in four colors. Replant their saplings, or enjoy a very long walk."
+				"[\"\", \"The Novice Spell Book holds your spells. Press \", {\"keybind\": \"key.ars_nouveau.open_book\", \"color\": \"yellow\"}, \" to open it. A spell is a row of glyphs, the words of magic: first a form, like Projectile, then an effect, like Break.\"]"
+				""
+				"{\"text\": \"Helper page: Ars Nouveau\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-nouveau.md\"}}"
 			]
 			dependencies: [
 				"6DB3F62CE974D33C"
+			]
+			rewards: [
+				{
+					id: "113FD93B492C9C74"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "15A12AF53C848497"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "4D1E86899F68005B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4A355A1959E17E15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:novice_spell_book"
+					}
+				}
+			]
+		}
+		{
+			id: "335708D6700FA9F3"
+			title: "First Cast"
+			x: 13.972d
+			y: 5.573d
+			description: [
+				"In the open book, click Projectile, then Break, give the spell a name and save it. Hold the book and right-click toward a stone block. Each cast costs mana, and mana comes back by itself."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-nouveau.md\"}}"
+			]
+			dependencies: [
+				"3C336831C417871C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "ars_nouveau:novice_spell_book"
+			}
+			rewards: [
+				{
+					id: "76F9715F872CBC9E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "441BBA4A27C1FD83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 8
+				}
+				{
+					id: "1569FCEF4E788204"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "306DFC59DC8FD136"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1B845B12C312367F"
+			title: "Colorful Lumber"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"Archwood trees grow in the wild in four bright colors, but they are not common. Cut one and replant its saplings near home. Most Ars blocks need archwood planks."
+			]
+			dependencies: [
+				"335708D6700FA9F3"
 			]
 			rewards: [
 				{
@@ -115,107 +224,17 @@
 			]
 		}
 		{
-			id: "3C336831C417871C"
-			title: "Spell It Out"
-			x: 9.862d
-			y: 4.3d
+			id: "73027A3606C4CE8A"
+			title: "Gem Incubator"
+			x: 17.944d
+			y: 9.862d
 			description: [
-				"Press C to build your own spells from glyphs. Spelling counts."
+				"The Imbuement Chamber turns lapis or amethyst into Source Gems. Right-click it with one item and wait. It is slow on its own and much faster with a full Source Jar next to it."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-nouveau.md\"}}"
 			]
 			dependencies: [
 				"1B845B12C312367F"
-			]
-			shape: "hexagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "113FD93B492C9C74"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "15A12AF53C848497"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:gold_ingot"
-					}
-					count: 4
-				}
-				{
-					id: "4D1E86899F68005B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "4A355A1959E17E15"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_spell_book"
-					}
-				}
-			]
-		}
-		{
-			id: "01C28F81CF5171AA"
-			title: "Scribble Bit"
-			x: 9.862d
-			y: 6.55d
-			description: [
-				"Use your spell book on the Scribe's Table, pick a glyph, then throw in the items. Each glyph also costs xp."
-			]
-			dependencies: [
-				"3C336831C417871C"
-			]
-			rewards: [
-				{
-					id: "4EC389145B235AD5"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "45F1BAE3C472F5A9"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "0A0D43E3A7A50528"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "46E340455F227312"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:scribes_table"
-					}
-				}
-			]
-		}
-		{
-			id: "73027A3606C4CE8A"
-			title: "Gem Incubator"
-			x: 6.037d
-			y: 6.55d
-			description: [
-				"The Imbuement Chamber turns lapis or amethyst into Source Gems. Patience is sold separately."
-			]
-			dependencies: [
-				"01C28F81CF5171AA"
 			]
 			rewards: [
 				{
@@ -256,10 +275,10 @@
 		{
 			id: "1BD2E8E27C01043A"
 			title: "Hoard of Gems"
-			x: 2.212d
-			y: 6.55d
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"The chamber is slow without a Source Jar nearby. Almost every Ars recipe needs gems, so make more than seems polite."
+				"Source Gems are in almost every Ars recipe. Keep the chamber busy and make more than seems polite."
 			]
 			dependencies: [
 				"73027A3606C4CE8A"
@@ -304,10 +323,15 @@
 		{
 			id: "5D774018253849AA"
 			title: "Jar of Magic"
-			x: 14.325d
-			y: 4.3d
+			x: 12.304d
+			y: 12.772d
 			description: [
-				"The Source Jar stores Source, the magic power for Ars machines. Do not confuse it with jam."
+				"Source is the magic power of Ars blocks, and the Source Jar keeps it. Place it right next to the chamber: Ars blocks drink from jars close to them. An empty jar does nothing, so fill it next."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau: Enchanting Apparatus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/ars-apparatus.md\"}}"
+			]
+			dependencies: [
+				"1BD2E8E27C01043A"
 			]
 			rewards: [
 				{
@@ -348,10 +372,12 @@
 		{
 			id: "66D28878F48704B2"
 			title: "Farm Fresh Source"
-			x: 18.15d
-			y: 4.3d
+			x: 9.028d
+			y: 12.527d
 			description: [
-				"The Agronomic Sourcelink makes Source from crops and trees that grow within 15 blocks. Your wheat now has a day job."
+				"The Agronomic Sourcelink makes Source when crops and trees grow near it, and puts it in jars close by. Place it in your farm with a jar beside it. Your wheat now has a day job."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau: Enchanting Apparatus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/ars-apparatus.md\"}}"
 			]
 			dependencies: [
 				"5D774018253849AA"
@@ -393,221 +419,31 @@
 			]
 		}
 		{
-			id: "42C5E105890B68AB"
-			title: "Long Distance Source"
-			x: 18.15d
-			y: 6.55d
+			id: "01C28F81CF5171AA"
+			title: "Scribble Bit"
+			x: 6.061d
+			y: 11.174d
 			description: [
-				"Link jars and relays with the Dominion Wand to move Source over a distance. No cables, no tripping."
+				"Right-click the Scribe's Table with your book and pick a glyph. Then give the table the items it asks for. Each glyph also costs some xp levels. Some glyphs need a better book, and the table says so."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ars-nouveau.md\"}}"
 			]
 			dependencies: [
 				"66D28878F48704B2"
 			]
 			rewards: [
 				{
-					id: "496D6FBF3C9AEF65"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "68B89A158CBD4CC4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:relay"
-					}
-				}
-				{
-					id: "22A3D70CEF16C2FC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "028FFDE221C6BE64"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:relay"
-					}
-				}
-				{
-					id: "1D6A99BA5BAC264B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:dominion_wand"
-					}
-				}
-			]
-		}
-		{
-			id: "5C5D3B5CC03593AF"
-			title: "Source Juice"
-			x: 14.325d
-			y: 6.55d
-			description: [
-				"The Source Condenser turns the Source in jars into a fluid for tanks and pipes."
-			]
-			dependencies: [
-				"42C5E105890B68AB"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "295B53BD7BD65B5F"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "729A53BEC2335126"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "starbunclemania:fluid_jar"
-					}
-				}
-				{
-					id: "187ABCC1839466B8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "025A2ECF3430556F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "starbunclemania:source_condenser"
-					}
-				}
-			]
-		}
-		{
-			id: "0DD2BE71D0097A0E"
-			title: "Hot Source"
-			x: 2.0d
-			y: 9.8d
-			description: [
-				"The Volcanic Sourcelink burns fuel, and archwood gives more. Its heat can turn stone below it into magma and lava, so mind your floor."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "0D8B3386D18440F8"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "6FFF34B7C97779BD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:coal_block"
-					}
-					count: 8
-				}
-				{
-					id: "6E3A51A3D6D8DD12"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "10CC4C8356FCB9AB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:volcanic_sourcelink"
-					}
-				}
-			]
-		}
-		{
-			id: "17953D9C4276F2DB"
-			title: "Snack Powered"
-			x: 5.4d
-			y: 9.8d
-			description: [
-				"The Mycelial Sourcelink eats food for Source, and Sourceberry food is worth the most. It has no complaints about leftovers."
-			]
-			optional: true
-			rewards: [
-				{
-					id: "3AA3A916D2DF5CAD"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "4A145BAA3B6BAFF9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:source_berry_pie"
-					}
-					count: 8
-				}
-				{
-					id: "37B837FAECED637B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "24653622FADFFFE0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:mycelial_sourcelink"
-					}
-				}
-			]
-		}
-		{
-			id: "349E8284859FD555"
-			title: "Magic Masonry"
-			x: 8.8d
-			y: 9.8d
-			description: [
-				"Sourcestone is the building stone of the pedestals, the core and the apparatus."
-			]
-			rewards: [
-				{
-					id: "45E1543E9F3F44E1"
+					id: "4EC389145B235AD5"
 					type: "xp_levels"
 					xp_levels: 2
 				}
 				{
-					id: "066455DB1E9D9F89"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:gold_ingot"
-					}
-					count: 6
+					id: "45F1BAE3C472F5A9"
+					type: "xp_levels"
+					xp_levels: 5
 				}
 				{
-					id: "423988C917E53F27"
+					id: "0A0D43E3A7A50528"
 					type: "item"
 					item: {
 						Count: 1b
@@ -618,24 +454,28 @@
 			]
 			tasks: [
 				{
-					id: "233423561E7CB0DB"
+					id: "46E340455F227312"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_nouveau:sourcestone"
+						id: "ars_nouveau:scribes_table"
 					}
-					count: 32L
 				}
 			]
 		}
 		{
 			id: "0BA308E090522BEF"
 			title: "Magic Green Thumb"
-			x: 12.2d
-			y: 9.8d
+			x: 5.056d
+			y: 8.238d
 			description: [
-				"Learn Grow and Harvest, and spells from your book can run your farm. Gardening, but from a chair."
+				"Write the Grow and Harvest glyphs at the table, then right-click each glyph to learn it. A spell of Touch and Harvest picks ripe crops you click. Gardening, but from a chair."
 			]
+			dependencies: [
+				"01C28F81CF5171AA"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "5BE995E5E28007AA"
@@ -677,101 +517,840 @@
 			]
 		}
 		{
-			id: "3BF585D706449E41"
-			title: "Point and Zap"
-			x: 15.6d
-			y: 9.8d
+			id: "425A0744C8A9A1C9"
+			title: "Let There Be Light"
+			x: 2.3d
+			y: 11.5d
 			description: [
-				"The Ray glyph from Too Many Glyphs instantly hits what you look at, with no projectile and limited range."
+				"The Light glyph makes a magic light where the spell lands. Projectile and Light lights up a dark cave from far away. No torches to carry."
 			]
-			optional: true
+			dependencies: [
+				"01C28F81CF5171AA"
+			]
 			rewards: [
 				{
-					id: "65D193E345B3C3E2"
+					id: "72201709D8F963C0"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 2
 				}
 				{
-					id: "5D1891F59105F7B8"
+					id: "6EE642F5C9492581"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_nouveau:source_gem"
+						id: "minecraft:glowstone_dust"
 					}
 					count: 8
 				}
 				{
-					id: "56048340C5AEC730"
+					id: "45195710B9E665C5"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 3
+					count: 2
 				}
 			]
 			tasks: [
 				{
-					id: "0C10DBDE4C2692F1"
+					id: "4B6588F274EA7F3C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "toomanyglyphs:glyph_ray"
+						id: "ars_nouveau:glyph_light"
 					}
 				}
 			]
 		}
 		{
-			id: "70624439F281FB32"
-			title: "Chain Reaction"
-			x: 19.0d
-			y: 9.8d
+			id: "5D07C4F8F9A19B3F"
+			title: "Louder Spells"
+			x: 7.643d
+			y: 14.0d
 			description: [
-				"The Chaining glyph from Too Many Glyphs jumps a spell from one target to the next ones. Sharing is caring."
+				"Amplify makes the effect in front of it stronger. Put it after Break, and the spell breaks harder blocks. Each one costs more mana, so do not stack them for fun."
 			]
-			optional: true
+			dependencies: [
+				"01C28F81CF5171AA"
+			]
 			rewards: [
 				{
-					id: "0921909CF8084E84"
+					id: "3FC7265996D3C6D3"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 2
 				}
 				{
-					id: "21E29A44F3F9DA84"
+					id: "6455EFA8193DA53C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "ars_nouveau:manipulation_essence"
+						id: "ars_nouveau:source_gem"
 					}
 					count: 2
 				}
 				{
-					id: "3FAA4F88BC4884E9"
+					id: "21590A52CD52B29C"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 5
+					count: 2
 				}
+			]
+			tasks: [
 				{
-					id: "29DB59832A61C0C5"
+					id: "5AE7E3084B5498B1"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "ars_nouveau:glyph_amplify"
+					}
+				}
+			]
+		}
+		{
+			id: "2B0762A7668FE34C"
+			title: "Copy a Spell"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Ars Instrumentum meets Cyclic: two Blank Parchments and a Cyclic amber gem make two Scrolls of Spelltransfer. They copy spells from one book to another, so the whole family gets your best spell."
+			]
+			dependencies: [
+				"01C28F81CF5171AA"
+			]
+			rewards: [
+				{
+					id: "760C5D4F27D4DE08"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7855571316EAA813"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:blank_parchment"
+					}
+					count: 2
+				}
+				{
+					id: "499C067208237C83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "02665D6E3BE3EA97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_instrumentum:copy_paste_spell_scroll"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "23BAD24BAA1D6E50"
+			title: "Wider Spells"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Area of Effect makes the effect reach the blocks around it too. Put it after Break, and one cast digs a small square. Mind what stands next to your target."
+			]
+			dependencies: [
+				"5D07C4F8F9A19B3F"
+			]
+			rewards: [
+				{
+					id: "5284365A7FC6CC8D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "488B50E2DEBD4F50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 2
+				}
+				{
+					id: "2CCFBA9F7934A748"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0303FCD2681323CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:glyph_aoe"
+					}
+				}
+			]
+		}
+		{
+			id: "3418D3341E23275D"
+			title: "Magic Torch"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"The Magelight Torch is a torch with a soft magic flame. Press R on it to see the recipe. It does what a torch does, only it looks better doing it."
+			]
+			dependencies: [
+				"425A0744C8A9A1C9"
+			]
+			rewards: [
+				{
+					id: "10C9257AA1E68517"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "038362F2B5423914"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "7C1DEA7004517F4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "08DB0D81249511C7"
+					id: "468DC9F2BF2C74C9"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "toomanyglyphs:glyph_chaining"
+						id: "ars_nouveau:magelight_torch"
 					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "5C972851060D72A8"
+			title: "Grabby Spell"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"The Pickup glyph pulls dropped items around the target into your bag. Put it at the end of a mining or farming spell, and you never chase drops again."
+			]
+			dependencies: [
+				"0BA308E090522BEF"
+			]
+			rewards: [
+				{
+					id: "1177C867C5D973A9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7ED16EA09147895E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+				}
+				{
+					id: "00A0A85BBF648F30"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "77374FDB4E1A6978"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:glyph_pickup"
+					}
+				}
+			]
+		}
+		{
+			id: "0CE945801921B3FD"
+			title: "Kind Spell"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Heal mends what the spell hits. Self and Heal mends you. Touch and Heal mends the friend you click on. Good to have on family trips."
+			]
+			dependencies: [
+				"0BA308E090522BEF"
+			]
+			rewards: [
+				{
+					id: "49A0141EA8A92F3A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2098E0F5EFB665B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 4
+				}
+				{
+					id: "3D8130C0077D82FA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "49698F1427831A8B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:glyph_heal"
+					}
+				}
+			]
+		}
+		{
+			id: "4A246AC8B3633014"
+			title: "Farm by Spell"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Write a spell of Touch, Harvest and Area of Effect, and click the middle of a ripe field. Add Grow in a second spell for a quick start."
+			]
+			dependencies: [
+				"0BA308E090522BEF"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "ars_nouveau:glyph_harvest"
+			}
+			rewards: [
+				{
+					id: "717FBE453BEA0D01"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7E0027165362B4FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "7951F3BB09982C26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2731E792B1EBC8FC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "44B7A8C934AB2F16"
+			title: "Clean Slate"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Dispel takes potion effects off what it hits. Keep it in mind: you need it later to catch a Wixie, a small helper that lives in witches."
+			]
+			dependencies: [
+				"3C336831C417871C"
+			]
+			rewards: [
+				{
+					id: "1E5885F34A02AECA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "34168F67ADC8B31D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "2F681870DAE3C9DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7FCCE235EDC98C21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:glyph_dispel"
+					}
+				}
+			]
+		}
+		{
+			id: "51242B738DD33156"
+			title: "Mana Comes Back"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Every spell costs mana. When it runs out, wait a little and it fills again. Magic robes, rings and a better book give you more of it later."
+			]
+			dependencies: [
+				"335708D6700FA9F3"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "ars_nouveau:source_gem"
+			}
+			rewards: [
+				{
+					id: "47E3DBA911A904EE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "63242748E6096877"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "1BEDD3B9910EC098"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "15096D4F9968947D"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6DC31E0727D9CBD4"
+			title: "Plant Some Color"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Plant archwood saplings next to your base, so you never walk far for planks again. Any of the four colors counts."
+			]
+			dependencies: [
+				"1B845B12C312367F"
+			]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{
+					id: "60AE7BFDBFF72AED"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5B270EBC6DED6A7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 8
+				}
+				{
+					id: "4761BD9C1401252D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6069028CE498139B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:red_archwood_sapling"
+					}
+				}
+				{
+					id: "76AB356C1568BE05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:blue_archwood_sapling"
+					}
+				}
+				{
+					id: "023F53E8A13E1D2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:purple_archwood_sapling"
+					}
+				}
+				{
+					id: "3F10B89B99B58CA0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:green_archwood_sapling"
+					}
+				}
+			]
+		}
+		{
+			id: "5A8306DC8A3D7815"
+			title: "Archwood Chest"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"A chest made of archwood. Press R on it to see the recipe. It holds things like any chest, but it matches your magic room."
+			]
+			dependencies: [
+				"6DC31E0727D9CBD4"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "1FC0FA9BA87F75C0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "51A82331B8746080"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:archwood_planks"
+					}
+					count: 8
+				}
+				{
+					id: "70850F88AA0B578F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7DE0D874057D9D52"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:archwood_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "45A460FDC7E69CD8"
+			title: "Sourceberries"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Sourceberry bushes grow in the wild here and there. Plant the berries near home like any bush. Food made of them is worth a lot of Source later, in the Mycelial Sourcelink."
+			]
+			dependencies: [
+				"1B845B12C312367F"
+			]
+			rewards: [
+				{
+					id: "3E5C096FFFDE4CCA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "57FF04B5BD2B0AB0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 8
+				}
+				{
+					id: "2E021E4164109FE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "27382C5E29D077D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:sourceberry_bush"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "127E67B3E2590C84"
+			title: "Gem Brick"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Pack your gems into a Source Gem Block. Press R on it for the recipe. Rituals and bigger recipes ask for blocks, and they take less room in a chest."
+			]
+			dependencies: [
+				"1BD2E8E27C01043A"
+			]
+			rewards: [
+				{
+					id: "26B6244409DE1698"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "61905FA27C7CC360"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "51C5E38A7F3DEC31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5F4214392CE897A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem_block"
+					}
+				}
+			]
+		}
+		{
+			id: "61E86D3E2E1503C7"
+			title: "Into the Tome"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Akashic Tome meets Ars: sneak and right-click the tome with your Worn Notebook to put it inside. One book for every guide, and the notebook is never lost."
+				""
+				"{\"text\": \"Helper page: Little helpers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/little-helpers.md\"}}"
+			]
+			dependencies: [
+				"6DB3F62CE974D33C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "akashictome:tome"
+			}
+			rewards: [
+				{
+					id: "221F77D3E310985F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "608F3F12D58EA641"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+				{
+					id: "2BA50E5A62511FFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "221393B3D93794CD"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "55B03A924658BF1E"
+			title: "Gems by Machine"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Mekanism meets Ars: an amethyst block in the Enrichment Chamber gives four Source Gems. It needs power, not Source, and no waiting at the chamber."
+			]
+			dependencies: [
+				"1BD2E8E27C01043A"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "63F2CDEF4398FA5A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7EE7B6F73438E51C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:amethyst_block"
+					}
+					count: 2
+				}
+				{
+					id: "09EA2A56D73D967E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0815196C231D7811"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "00DA85AF3BD52043"
+			title: "Gems From a Puddle"
+			x: 20.5d
+			y: 14.0d
+			description: [
+				"Botania meets Ars: throw an amethyst block and Botania Mana Powder into water and wait a little. Eight Source Gems come out."
+			]
+			dependencies: [
+				"55B03A924658BF1E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "27480FAB2F17C121"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2BCF4326BE8A9363"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 4
+				}
+				{
+					id: "52E1C202DC3EC941"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1B124B094F5AE51D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8L
 				}
 			]
 		}

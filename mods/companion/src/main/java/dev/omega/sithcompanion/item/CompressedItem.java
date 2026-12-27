@@ -2,11 +2,9 @@ package dev.omega.sithcompanion.item;
 
 import dev.omega.sithcompanion.Compression.Chain;
 import dev.omega.sithcompanion.PressRecipe;
-import dev.omega.sithcompanion.compat.Glint;
 import java.util.List;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
@@ -17,12 +15,10 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.level.Level;
-import net.minecraftforge.common.capabilities.ICapabilityProvider;
-import net.minecraftforge.fml.ModList;
 import net.minecraftforge.items.ItemHandlerHelper;
 import org.jetbrains.annotations.Nullable;
 
-/** Many items in one. It looks like the item it was made of, with a glint in the colour of its tier. */
+/** Many items in one. It looks like the item it was made of, with the number of its tier in the corner. */
 public class CompressedItem extends Item {
     private final Chain chain;
     public final int tier;
@@ -47,18 +43,12 @@ public class CompressedItem extends Item {
 
     @Override
     public Component getName(ItemStack s) {
+        return getDescription();
+    }
+
+    @Override
+    public Component getDescription() {
         return Component.translatable("sithcompanion.tier." + Math.min(tier, 3), base().getDescription());
-    }
-
-    @Override
-    public boolean isFoil(ItemStack s) {
-        return true;
-    }
-
-    @Override
-    @Nullable
-    public ICapabilityProvider initCapabilities(ItemStack s, @Nullable CompoundTag tag) {
-        return ModList.get().isLoaded("quark") ? Glint.of(tier) : null;
     }
 
     @Override

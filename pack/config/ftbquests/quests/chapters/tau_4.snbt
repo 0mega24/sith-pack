@@ -1,0 +1,1266 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "tau_4"
+	group: "4ACACDA4B2AF761D"
+	icon: {
+		Count: 1b
+		id: "minecraft:rotten_flesh"
+	}
+	id: "47B242F42494BDBB"
+	images: [
+		{
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/tau_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "1DC4A1B3DE606BB6"
+			linked_quest: "6F64E30BA2BA379F"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "48E847D3C9B20E81"
+			linked_quest: "31C8728A9EA25D5D"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "1DA60B5AD83876C7"
+			title: "Ask the Book"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"Point at any drop and press U. EMI lists every recipe that uses it, from every mod. Almost nothing from your farm is junk."
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:knowledge_book"
+			}
+			rewards: [
+				{
+					id: "74E184B3F7A2D83B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5BE86D14830C78F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "6D0210D62D8E31DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "65C07278A3EF0AEF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2ADE060F12B48EE4"
+			title: "Rotten Flesh"
+			x: 4.578d
+			y: 11.3d
+			description: [
+				"Zombies drop it. A GregTech Assembler makes Generalized Predictions with it, and it goes into the Boss Summoner. Do not eat it unless you must."
+			]
+			dependencies: [
+				"1DA60B5AD83876C7"
+			]
+			rewards: [
+				{
+					id: "0745857B5D38FCC4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3F4AA71A482E8EE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 4
+				}
+				{
+					id: "4F6BB86621C43886"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3DA9253215B50594"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rotten_flesh"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "6A2C4D924E7C6F55"
+			title: "Bones"
+			x: 6.556d
+			y: 9.15d
+			description: [
+				"Skeletons drop them. Bone meal makes crops grow, and Bone Blocks go into the Beheading upgrade."
+			]
+			dependencies: [
+				"2ADE060F12B48EE4"
+			]
+			rewards: [
+				{
+					id: "28D482BF63515F36"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2CDDCC0C46141330"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "73D6B464B693C3FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "647CFC9306DAD84E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3262F3486067A46B"
+			title: "String"
+			x: 8.533d
+			y: 11.3d
+			description: [
+				"Spiders drop it. Bows, fishing rods, wool and many machine recipes want it."
+			]
+			dependencies: [
+				"6A2C4D924E7C6F55"
+			]
+			rewards: [
+				{
+					id: "2C9475FC54502ABF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7A76E80B04E3F688"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lead"
+					}
+					count: 2
+				}
+				{
+					id: "51CF199207C99F93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "61CC7FCA19E3E8F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "4899FEE41E76DC54"
+			title: "Spider Eyes"
+			x: 10.511d
+			y: 9.15d
+			description: [
+				"Spiders drop these too. They go into potions, and into the Arthropod upgrade for the Masher."
+			]
+			dependencies: [
+				"3262F3486067A46B"
+			]
+			rewards: [
+				{
+					id: "16680ACE48EB19E2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2AF242DB371D1084"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sugar"
+					}
+					count: 4
+				}
+				{
+					id: "26047FB1D9D8E4C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1ACFEE7D9FB005AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spider_eye"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5D2C51707A14CDA9"
+			title: "Gunpowder"
+			x: 12.489d
+			y: 11.3d
+			description: [
+				"Creepers drop it, if they die before they explode. TNT, fireworks for flying, and a long list of recipes."
+			]
+			dependencies: [
+				"4899FEE41E76DC54"
+			]
+			rewards: [
+				{
+					id: "645E2EF24970327A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "239330101BF47F13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+				{
+					id: "212630C702953990"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "26CD5AA5B9B3CAED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "0994C5DA49C6D2AD"
+			title: "Ender Pearls"
+			x: 14.467d
+			y: 9.15d
+			description: [
+				"Endermen drop them. Throw one to teleport, or make Eyes of Ender. An Ender Inhibitor keeps Endermen in the farm."
+			]
+			dependencies: [
+				"5D2C51707A14CDA9"
+			]
+			rewards: [
+				{
+					id: "77890119857DA511"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "20BA23AAB4BAE9E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 4
+				}
+				{
+					id: "757FC5A46082D979"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "64EE4DD8203F1DAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "5C0E85CCC180C5B4"
+			title: "Blaze Rods"
+			x: 16.444d
+			y: 11.3d
+			description: [
+				"Blazes drop them in the Nether. Brewing, blaze powder, and fuel for many machines."
+			]
+			dependencies: [
+				"0994C5DA49C6D2AD"
+			]
+			rewards: [
+				{
+					id: "230B502A18759C63"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "361E1B3FDD589578"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cobblestone"
+					}
+					count: 16
+				}
+				{
+					id: "5D7B43AC9D95864E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3ADC017EE9FEF42A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "734E97E60875496A"
+			title: "Mob Heads"
+			x: 18.422d
+			y: 9.15d
+			description: [
+				"With Beheading upgrades in the Masher, mobs sometimes drop their heads. Wear one, hang one on the wall, or put one on a note block: it plays that mob's sound."
+			]
+			dependencies: [
+				"5C0E85CCC180C5B4"
+			]
+			rewards: [
+				{
+					id: "1371D1408001973B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "40FF7F81B00F2767"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:note_block"
+					}
+				}
+				{
+					id: "1EAFA5D4E3E3270C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "665CCFAB7CA54585"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:skeleton_skull"
+					}
+				}
+			]
+		}
+		{
+			id: "1C468866AD5F0FEF"
+			title: "Something for Everyone"
+			x: 20.4d
+			y: 11.3d
+			description: [
+				"Bring a good pile of each from the farm. Then put each kind in its own labelled chest, so you find it when a recipe asks."
+			]
+			dependencies: [
+				"734E97E60875496A"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "7B0299803B89079E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "26BCF4B563C062F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 4
+				}
+				{
+					id: "6166330DC1A4069B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_sign"
+					}
+					count: 4
+				}
+				{
+					id: "7C0ABBB54648BD62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "043646B412E894F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "48FFAABBCDD91433"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rotten_flesh"
+					}
+					count: 32L
+				}
+				{
+					id: "57912299D681629F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 32L
+				}
+				{
+					id: "3EE0185979921B25"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:string"
+					}
+					count: 16L
+				}
+				{
+					id: "58F110DA4C0113E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "249C238C22980B17"
+			title: "Just the Head"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"AE2 meets Hostile Neural Networks: drop rotten flesh and a Prediction Matrix on the floor together and set off TNT beside them. A Zombie Head comes out. Stand back. You probably did not need the rest."
+			]
+			dependencies: [
+				"2ADE060F12B48EE4"
+			]
+			rewards: [
+				{
+					id: "79F75873BA1A4941"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5B39378FDE99BE50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rotten_flesh"
+					}
+					count: 8
+				}
+				{
+					id: "4A695704BFC16657"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2D4108C1A785A87A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:zombie_head"
+					}
+				}
+			]
+		}
+		{
+			id: "1EC17A03AFB0A5FB"
+			title: "Flesh Seeds"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"Mystical Agriculture grows mob drops as crops. Zombie Seeds grow Zombie Essence, and that crafts into rotten flesh. Press R on the seeds for the recipe."
+			]
+			dependencies: [
+				"2ADE060F12B48EE4"
+			]
+			rewards: [
+				{
+					id: "387F7B27A37E026B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1F64DCBFDA89AF2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 16
+				}
+				{
+					id: "4115B51E0DABC271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5201B7BCF8D88597"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:zombie_seeds"
+					}
+				}
+			]
+		}
+		{
+			id: "4D7E6CD6108A2D83"
+			title: "Bone Blocks"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Nine bones make a Bone Block. In a GregTech Assembler at LV, steel plates, a Bone Block and an EvilCraft Dark Gem make two Beheading upgrades."
+			]
+			dependencies: [
+				"6A2C4D924E7C6F55"
+			]
+			rewards: [
+				{
+					id: "4550094CC026AB43"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4243D5AD8C64048B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_plate"
+					}
+					count: 2
+				}
+				{
+					id: "32A36CE73A7562BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "07268C8E22316FE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_block"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5138F64E1CE8E4E1"
+			title: "Spider Smasher"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"The Arthropod upgrade makes the Masher hit spiders much harder. GregTech Assembler at LV: steel plates, a spider eye and an EvilCraft Dark Gem."
+			]
+			dependencies: [
+				"4899FEE41E76DC54"
+			]
+			rewards: [
+				{
+					id: "2572E922A7C47E52"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "786EF8DDDF240959"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spider_eye"
+					}
+					count: 4
+				}
+				{
+					id: "1D8673561753D883"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "17883144E653553C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:saw_upgrade_arthropod"
+					}
+				}
+			]
+		}
+		{
+			id: "7F67289674C907FE"
+			title: "Wool Without Sheep"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"Four string in a square make a block of white wool. Beds and carpets, no shears needed."
+			]
+			dependencies: [
+				"3262F3486067A46B"
+			]
+			rewards: [
+				{
+					id: "2F932A276F0C4A78"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0A4FFC4B5AF29A22"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lime_dye"
+					}
+					count: 4
+				}
+				{
+					id: "479CAF6D484AA269"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "29FCD55F33BA2E50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0C7CE53AAB89C195"
+			title: "Blood TNT"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Blood Magic's Alchemy Table makes two TNT from gunpowder, redstone and cutting fluid. For mining, not for the house."
+			]
+			dependencies: [
+				"5D2C51707A14CDA9"
+			]
+			rewards: [
+				{
+					id: "5F69E42691CF72C1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3C6876BFEB0ECEFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gunpowder"
+					}
+					count: 4
+				}
+				{
+					id: "01B72B427C47FC77"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "38DCF9A315DC332E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7F8BBB4362264549"
+			title: "Eyes of Ender"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"An ender pearl and blaze powder make an Eye of Ender. Throw it up and follow where it flies: it leads to the End portal."
+			]
+			dependencies: [
+				"0994C5DA49C6D2AD"
+			]
+			rewards: [
+				{
+					id: "46792402F84A93BE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3535B5FF3442402C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "5AF8CFCD60E17AD9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1EF4896298974E9E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_eye"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "21420C30288C1934"
+			title: "Fire Teeth"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"The Fire upgrade sets mobs on fire, so meat drops cooked. GregTech Assembler at LV: steel plates, blaze powder and an EvilCraft Dark Gem."
+			]
+			dependencies: [
+				"5C0E85CCC180C5B4"
+			]
+			rewards: [
+				{
+					id: "609C90BD2D5A6C7D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "18593D98CE4944B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 4
+				}
+				{
+					id: "03A9FBAF11E5C3B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "51D9355BE9EB353D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mob_grinding_utils:saw_upgrade_fire"
+					}
+				}
+			]
+		}
+		{
+			id: "44C5569E168F1C29"
+			title: "Brewing Stand"
+			x: 17.357d
+			y: 15.8d
+			description: [
+				"One blaze rod on three cobblestone makes a Brewing Stand. Blaze powder is its fuel. Potions start here."
+				""
+				"{\"text\": \"Helper page: The Job: Potions\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/potions.md\"}}"
+			]
+			dependencies: [
+				"5C0E85CCC180C5B4"
+			]
+			rewards: [
+				{
+					id: "55E5ABEE43A6E6F7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "704EC2F1D9235C9A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 6
+				}
+				{
+					id: "3361400E90309006"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1A992CC4B70CE4C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:brewing_stand"
+					}
+				}
+			]
+		}
+		{
+			id: "617E164EE96E5DA8"
+			title: "Three Black Skulls"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"Wither Skeletons drop these, more often with the Beheading upgrade. Three of them on soul sand build the Wither."
+			]
+			dependencies: [
+				"734E97E60875496A"
+			]
+			rewards: [
+				{
+					id: "6B2AD58FE0376AB0"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "30642172CAAFC502"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:soul_sand"
+					}
+					count: 4
+				}
+				{
+					id: "07A3EFCCDAE062F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "14F670304FB80E02"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "744E4B8184557C5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "204894FA26CEA829"
+			title: "Two Snowmen"
+			x: 20.6d
+			y: 4.0d
+			description: [
+				"Blood Magic's Alchemy Table turns a Pressed Pumpkin (from the Matter Press) and four snow blocks into two Snow Golem eggs. Press R on the egg. They throw snowballs at monsters, very bravely."
+			]
+			dependencies: [
+				"734E97E60875496A"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "6CDF1A1F9B114A80"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "304A9FC7F6AA7EC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:snowball"
+					}
+					count: 16
+				}
+				{
+					id: "28767572153EEE2B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4DCC91868047CB66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:snow_golem_spawn_egg"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2DF087406565873B"
+			title: "XP Pearls"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"Mini Utilities Experience Pearls hold XP. A GregTech Assembler at MV makes four from an egg, Bottles o' Enchanting and an emerald. Use one to get the XP back."
+				""
+				"{\"text\": \"Helper page: Experience, stored and spent\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/experience.md\"}}"
+			]
+			dependencies: [
+				"1C468866AD5F0FEF"
+			]
+			rewards: [
+				{
+					id: "05B11F07715D2CF0"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "459B89421EFF1EE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 2
+				}
+				{
+					id: "2F4BE09FE7BA7D0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "27FA80DCAB1CFE11"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:experience_pearl"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "60396D349E03E3E1"
+			title: "Pearls in Pearls"
+			x: 19.7d
+			y: 15.8d
+			description: [
+				"One compressed pearl holds nine pearls, the next 81, the next 729. GregTech Assemblers at HV, EV and IV make them with Field Generators and Mystical Agriculture essence."
+			]
+			dependencies: [
+				"2DF087406565873B"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "03FAA14322505872"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "6906C6CCAB080B13"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_block"
+					}
+					count: 4
+				}
+				{
+					id: "502543302129E5B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "68B83EAEFB8FDF19"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "32E26C3A35DF4EA3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:experience_pearl_1x"
+					}
+				}
+			]
+		}
+		{
+			id: "024B1A88B85B2630"
+			title: "Well of Suffering"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Blood Magic's Well of Suffering ritual hurts the mobs near your Blood Altar and fills the altar with their blood. Build it next to a spawner room."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"60396D349E03E3E1"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:altar"
+			}
+			rewards: [
+				{
+					id: "08CDCAE2923098A7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "67DC9A9A99D5B372"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:ritualstone"
+					}
+					count: 4
+				}
+				{
+					id: "7A1089FD6C7DA59D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1AF576F44B8625C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3D15A6C1FBDDFF97"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	title: "Drops for Everyone"
+}

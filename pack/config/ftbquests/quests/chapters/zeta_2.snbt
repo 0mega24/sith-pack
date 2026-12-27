@@ -5,49 +5,226 @@
 	group: "4D413C49984E7DB3"
 	icon: {
 		Count: 1b
-		id: "artifacts:bunny_hoppers"
+		id: "minecraft:mossy_stone_bricks"
 	}
 	id: "4C19C04D742B08B5"
 	images: [
 		{
-			x: 10.5d
-			y: 4.425d
-			width: 24.5d
-			height: 10.325d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/zeta_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "190D93DBCBE3CF30"
+			linked_quest: "158CAC67E0210EC7"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "7C0222DE8977408F"
+			linked_quest: "290C8767906C6517"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "54446597E4EC35F7"
+			linked_quest: "0526204423939A2B"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "4F77A2A2499801B4"
-			title: "That Chest Bit Me"
-			x: 1.575d
-			y: 4.3d
+			id: "154DDD5C13E1177D"
+			title: "Dungeon Crawl"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Underground campsites often hide a Mimic instead of a chest. Kill it for an artifact."
+				"YUNG's dungeons are bigger than the old ones: catacombs, spider caves and skeleton halls, all with spawners. Ask the Explorer's Compass, and bring torches and food."
 			]
-			shape: "diamond"
-			size: 1.35d
 			rewards: [
 				{
-					id: "2D3E2AA420FC7AC6"
+					id: "3F73AA13C0D193C7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "476E106C8456381F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 64
+				}
+				{
+					id: "3E49A29A514B3413"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "20B93EB63E58864A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "75D6501589382DBA"
+					type: "structure"
+					structure: "#betterdungeons:better_dungeons"
+				}
+			]
+		}
+		{
+			id: "496C69E3DB147FA9"
+			title: "Stop the Cage"
+			x: 11.5d
+			y: 5.3d
+			description: [
+				"A spawner is a small black cage with a fire inside. It makes monsters while you are near. Put torches on it and around it, and it stops."
+			]
+			dependencies: [
+				"154DDD5C13E1177D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:spawner"
+			}
+			rewards: [
+				{
+					id: "1C97ACC9520EC058"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2F8424CC61F050CB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "6825A4FF76BE63E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0B7456B709FED1D1"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "24E958E7E0476722"
+			title: "Take the Cage Home"
+			x: 15.518d
+			y: 6.075d
+			description: [
+				"Apotheosis lets a Silk Touch pickaxe pick up a spawner. It costs the pickaxe 100 durability, so do not use your best one. Apotheosis meets YUNG's dungeons."
+			]
+			dependencies: [
+				"496C69E3DB147FA9"
+			]
+			rewards: [
+				{
+					id: "1A75AD5565A224CF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "35AE56BF28FCCA4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "68DF2DA705655672"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6FB4C94333E46C33"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6FE2ABBBFC7B4DF5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:spawner"
+					}
+				}
+			]
+		}
+		{
+			id: "496B6831FACCAE9F"
+			title: "Sandy Secrets"
+			x: 18.1d
+			y: 9.05d
+			description: [
+				"YUNG's desert temples are big and full of traps. Inside you get Mining Fatigue until the curse is broken. Milk takes it away for a while."
+			]
+			dependencies: [
+				"24E958E7E0476722"
+			]
+			rewards: [
+				{
+					id: "2147B2331ABE0775"
 					type: "xp_levels"
 					xp_levels: 6
 				}
 				{
-					id: "4596F4591FD23947"
+					id: "375538B59618A186"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:iron_sword"
+						id: "minecraft:milk_bucket"
 					}
 				}
 				{
-					id: "33C86CF05878C912"
+					id: "70F2370F6CACB78E"
 					type: "item"
 					item: {
 						Count: 1b
@@ -56,7 +233,7 @@
 					count: 6
 				}
 				{
-					id: "3CD73D50B6986FEB"
+					id: "7DF1A44140E0A4E3"
 					type: "item"
 					item: {
 						Count: 1b
@@ -67,142 +244,128 @@
 			]
 			tasks: [
 				{
-					id: "2C5E43A42C019E21"
-					type: "kill"
-					entity: "artifacts:mimic"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"artifacts:mimic"}
-					}
+					id: "6C6989E6FFB32425"
+					type: "structure"
+					structure: "betterdeserttemples:desert_temple"
 				}
 			]
 		}
 		{
-			id: "05AB2D0952F28D6B"
-			title: "Hop to It"
-			x: 4.125d
-			y: 4.3d
+			id: "6EC66E65F99601A4"
+			title: "Wake the Pharaoh"
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"Bunny Hoppers go in a Curios slot, like other artifacts, and let you jump higher with no fall damage. Boing."
+				"Kill the Pharaoh deep in the temple to lift the curse. After that you may dig as you like. Nobody likes being woken up."
 			]
-			optional: true
+			dependencies: [
+				"496B6831FACCAE9F"
+			]
 			rewards: [
 				{
-					id: "1BB86D121AE89EB3"
+					id: "16BE790AD419D308"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 10
 				}
 				{
-					id: "0DACA7D7263DCF00"
+					id: "1B61DC27FCC46B1D"
+					type: "choice"
+					table_id: 8824982882214294290L
+				}
+				{
+					id: "515B7E491B233C38"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:rabbit_foot"
+						id: "kubejs:silver_coin"
 					}
 					count: 2
 				}
 				{
-					id: "7A8551461DA4C2EB"
+					id: "6B37175FE9FFF6DE"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "66839B6688F00499"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "kubejs:gold_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "008C1A7EAC451953"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "artifacts:bunny_hoppers"
-					}
+					id: "6D360CA2516B79FA"
+					type: "advancement"
+					advancement: "betterdeserttemples:temple_clear"
 				}
 			]
 		}
 		{
-			id: "519DD8AA668227DC"
-			title: "Hands On"
-			x: 6.675d
-			y: 4.3d
+			id: "02E35ECF82BF6A64"
+			title: "Jungle Temple"
+			x: 11.5d
+			y: 12.8d
 			description: [
-				"Digging Claws are a found artifact that lets bare hands mine faster and break harder blocks. Manicure not included."
+				"YUNG's jungle temples hide under vines and have traps. Look at the floor before you step, and at the walls before you pull a lever."
 			]
-			optional: true
+			dependencies: [
+				"6EC66E65F99601A4"
+			]
 			rewards: [
 				{
-					id: "032048248FCDD69C"
+					id: "46AD117ABEB726B4"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 4
 				}
 				{
-					id: "5EB0DCCE2FF0F27A"
+					id: "18F15C89164A417A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:torch"
+						id: "minecraft:arrow"
 					}
 					count: 32
 				}
 				{
-					id: "57CAB126DB255CC2"
+					id: "130029F3EAD945B3"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 5
-				}
-				{
-					id: "0EDF3AFA9B3FD599"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 4
 				}
 			]
 			tasks: [
 				{
-					id: "3595D3B80854657D"
-					type: "item"
-					item: {
+					id: "137CD9774A93C829"
+					type: "structure"
+					structure: "betterjungletemples:jungle_temple"
+					icon: {
 						Count: 1b
-						id: "artifacts:digging_claws"
+						id: "minecraft:mossy_cobblestone"
 					}
 				}
 			]
 		}
 		{
-			id: "44306B75D1332EB6"
-			title: "Dark Dust"
-			x: 9.225d
-			y: 4.3d
+			id: "4BC50586758168D1"
+			title: "Eyes of Ender"
+			x: 7.482d
+			y: 12.025d
 			description: [
-				"Craft redstone, ender pearls and a diamond into Shadow Dust, which most crafted artifacts need. Try not to sneeze."
+				"An ender pearl and blaze powder make one. Throw it: it flies toward the nearest stronghold and falls. Pick it up again. Now and then one breaks."
+			]
+			dependencies: [
+				"02E35ECF82BF6A64"
 			]
 			rewards: [
 				{
-					id: "1B1F30D4C7818E18"
+					id: "7F0ADC26B6C0FD64"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 3
 				}
 				{
-					id: "040FB5826617E83E"
+					id: "52D2A8C2CC7934F7"
 					type: "item"
 					item: {
 						Count: 1b
@@ -211,236 +374,66 @@
 					count: 4
 				}
 				{
-					id: "3A4B6FFD9D581B24"
+					id: "65C9F847A05400CE"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "0CF8A1C9AD71BFB8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "2870143A80F75521"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "moreartifacts:shadow_dust"
-					}
-				}
-			]
-		}
-		{
-			id: "3CA1A73D3566383A"
-			title: "Faster Feet"
-			x: 2.85d
-			y: 6.55d
-			description: [
-				"Craft Leather Treads, then upgrade them with Shadow Dust into Blazing Treads."
-			]
-			rewards: [
-				{
-					id: "4D6F7BE11AEB6F40"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "24E4B6742385E73D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:blaze_rod"
-					}
-					count: 4
-				}
-				{
-					id: "5C4C27AD6B63DFCB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "23686950A2A27EDC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "2F2D9656BCC01908"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "moreartifacts:leather_treads"
-					}
-				}
-				{
-					id: "4310832757BA7BAB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "moreartifacts:blazing_treads"
-					}
-				}
-			]
-		}
-		{
-			id: "7E9C229F1130C6F9"
-			title: "Iron Fist"
-			x: 5.4d
-			y: 6.55d
-			description: [
-				"The Mechanical Glove adds melee damage and is the base for stronger claws and gloves. High fives are now a hazard."
-			]
-			rewards: [
-				{
-					id: "328B1305A5E36482"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "48462B2329E59005"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "moreartifacts:shadow_dust"
-					}
-					count: 2
-				}
-				{
-					id: "14B7F0641A66FF01"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "53EA37BEA2A5F181"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "75CC18B98F990810"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "moreartifacts:mechanical_glove"
-					}
-				}
-			]
-		}
-		{
-			id: "05C811AF789CA337"
-			title: "Immune System"
-			x: 7.95d
-			y: 6.55d
-			description: [
-				"The Ankh Charm blocks most debuffs. Combine the smaller charms step by step; EMI shows the tree."
-			]
-			shape: "gear"
-			size: 1.35d
-			optional: true
-			rewards: [
-				{
-					id: "669A0E7B433A9BD9"
-					type: "xp_levels"
-					xp_levels: 15
-				}
-				{
-					id: "01377F843CAF8CDF"
-					type: "choice"
-					table_id: 4661328504072237990L
-				}
-				{
-					id: "29E378E11E964692"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
 					}
 					count: 3
 				}
-				{
-					id: "1C8067E125529835"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
 			]
 			tasks: [
 				{
-					id: "26F52CFAE0BDED25"
+					id: "74E0148D5087E4BC"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "moreartifacts:ankh_charm"
+						id: "minecraft:ender_eye"
 					}
+					count: 6L
 				}
 			]
 		}
 		{
-			id: "4D5C5B4A28F36C24"
-			title: "Belt and Braces"
-			x: 12.412d
-			y: 4.3d
+			id: "6E579338F222DA52"
+			title: "The Stronghold"
+			x: 4.9d
+			y: 9.05d
 			description: [
-				"Relics come from structure chests and level up as you use them. The Leather Belt adds relic slots."
+				"Dig down where the eyes sink. YUNG's strongholds are mazes with libraries, cells and a portal room. Put torches on one side only, so you know the way back."
 			]
-			optional: true
+			dependencies: [
+				"4BC50586758168D1"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
-					id: "7D3C4731738953F5"
+					id: "0245E9A781DBF2C1"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 8
 				}
 				{
-					id: "2128A93FF79745BB"
+					id: "26DFC26A247BB9D8"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:leather"
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "51989F0BEFE38CE3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 8
 				}
 				{
-					id: "1F902D7018691E47"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "1AC043EDB694C412"
+					id: "66469A4136ADD25F"
 					type: "item"
 					item: {
 						Count: 1b
@@ -451,153 +444,92 @@
 			]
 			tasks: [
 				{
-					id: "5854EA43F9DDB406"
-					type: "item"
-					item: {
+					id: "15222DDA6B15B55E"
+					type: "structure"
+					structure: "betterstrongholds:stronghold"
+					icon: {
 						Count: 1b
-						id: "relics:leather_belt"
+						id: "minecraft:end_portal_frame"
 					}
 				}
 			]
 		}
 		{
-			id: "580B67DA2ADC1749"
-			title: "Mirror, Mirror"
-			x: 12.412d
-			y: 6.55d
+			id: "21CE2F285F6EA4DB"
+			title: "The Deep Dark"
+			x: 2.3d
+			y: 6.5d
 			description: [
-				"Use it to return to your respawn point, if that is within its range; leveling it extends the range. It keeps its beauty opinions to itself."
+				"Deep under big mountains the stone turns black and blue: sculk. Walk slowly here, sneak, and do not step on the sculk sensors."
 			]
-			optional: true
+			dependencies: [
+				"6E579338F222DA52"
+			]
 			rewards: [
 				{
-					id: "2EBA6C1A8ABC7DF2"
+					id: "703F368F026E6B51"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 4
 				}
 				{
-					id: "3F94AD1312208439"
+					id: "23199CA7F2389406"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "waystones:warp_scroll"
-					}
-					count: 4
-				}
-				{
-					id: "16D24D06662CBE9E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "3C365C4E3FA0630B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "440899074E1AE62C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "relics:magic_mirror"
-					}
-				}
-			]
-		}
-		{
-			id: "56DE2DAFD8626E4E"
-			title: "Borrowed Powers"
-			x: 15.919d
-			y: 4.3d
-			description: [
-				"Ability Totems hide in dungeon, village and temple chests. Right-click one and move its ability to yourself."
-			]
-			shape: "diamond"
-			size: 1.35d
-			rewards: [
-				{
-					id: "31175143FCD51C76"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "51AFC660DFE6A7A8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:experience_bottle"
+						id: "minecraft:white_wool"
 					}
 					count: 16
 				}
 				{
-					id: "2C825F362CDF9802"
+					id: "2611C2FB536101FF"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 5
-				}
-				{
-					id: "6A765F53D5E2C79B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
+					count: 4
 				}
 			]
 			tasks: [
 				{
-					id: "79F34B006F466B0F"
-					type: "item"
-					item: {
+					id: "53418AB5B55DBD63"
+					type: "biome"
+					biome: "minecraft:deep_dark"
+					icon: {
 						Count: 1b
-						id: "everlastingabilities:ability_totem"
+						id: "minecraft:sculk"
 					}
 				}
 			]
 		}
 		{
-			id: "079BC6F6F0B6CDF3"
-			title: "Three Into One"
-			x: 19.106d
-			y: 4.3d
+			id: "6D900238D529E189"
+			title: "Quiet Feet"
+			x: 2.3d
+			y: 9.0d
 			description: [
-				"Craft 3 totems together for a new random one. Active abilities make you hungry faster."
+				"Sneak past a sculk sensor so it does not hear you. Shriekers call the Warden after a few noises. The one mistake: running. Walking on wool makes no sound."
 			]
 			dependencies: [
-				"56DE2DAFD8626E4E"
+				"21CE2F285F6EA4DB"
 			]
-			shape: "circle"
 			rewards: [
 				{
-					id: "795DD310DF118404"
+					id: "1C6C9E6C1AB1E6B9"
 					type: "xp_levels"
 					xp_levels: 3
 				}
 				{
-					id: "6F17AE017B949152"
+					id: "72893B43BBAAA5B4"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:golden_carrot"
+						id: "minecraft:white_wool"
 					}
-					count: 16
+					count: 8
 				}
 				{
-					id: "4C43DF9EBA2558DF"
+					id: "6B0C9CD6B1774BD6"
 					type: "item"
 					item: {
 						Count: 1b
@@ -608,67 +540,782 @@
 			]
 			tasks: [
 				{
-					id: "317CAFA8556070E2"
+					id: "52AC4A1D313D4BF1"
+					type: "advancement"
+					advancement: "minecraft:adventure/avoid_vibration"
+					icon: {
+						Count: 1b
+						id: "minecraft:sculk_sensor"
+					}
+				}
+			]
+		}
+		{
+			id: "31603843AF1143A3"
+			title: "Echo Shards"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"They are only in Ancient City chests. They make a recovery compass, and Just Dire Things wants them for its best goo. The Ancient City meets Just Dire Things."
+			]
+			dependencies: [
+				"6D900238D529E189"
+			]
+			rewards: [
+				{
+					id: "588ED8C116F9BA2B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "07C47E5FBB8EE564"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:compass"
+					}
+				}
+				{
+					id: "1BD73FBC06265FF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "066E51E0CD94BE72"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0E97563F22FDF0B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:echo_shard"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "448413498D85716D"
+			title: "Recovery Compass"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"Eight echo shards around a compass. It points to the place where you died last. Keep it in your bag: one day it saves a long search."
+			]
+			dependencies: [
+				"31603843AF1143A3"
+			]
+			rewards: [
+				{
+					id: "708F93A99EFBA1FF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "77FCF77704BAA8B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:echo_shard"
+					}
+					count: 4
+				}
+				{
+					id: "5E4A92CDF7AEF170"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "793611A8B0C5AD1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:recovery_compass"
+					}
+				}
+			]
+		}
+		{
+			id: "24BB906E51F8B8F5"
+			title: "Catalyst in a Bang"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Drop compressed cobbled deepslate (Sith Companion, press R) and an echo shard, light TNT next to them and stand back: four sculk catalysts. A mob that dies near one turns the floor to sculk."
+			]
+			dependencies: [
+				"448413498D85716D"
+			]
+			rewards: [
+				{
+					id: "59DEB1B45A95AED6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5B43BCC388A7D628"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2
+				}
+				{
+					id: "6EF1B68A9E01E2EF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "067C59DE70CF354C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sculk_catalyst"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "37F62A9BD38B68D6"
+			title: "Map of Nowhere"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Paper around an ender pearl, a compass, a map, a recovery compass and warp dust. It shows every place you have not been. Hang it on the wall at home."
+			]
+			dependencies: [
+				"24BB906E51F8B8F5"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "1F0105A9BB212B00"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "660C1CA696312539"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "41FB8E24D040A4D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "01450EE103BD33AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "120A2B505ED45CC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:map_of_nowhere"
+					}
+				}
+			]
+		}
+		{
+			id: "56A593BB3F540DC6"
+			title: "Wet Sponge"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Elder Guardians, the big grey fish in ocean monuments, drop one. Dry it in a furnace, and it soaks up water again."
+			]
+			dependencies: [
+				"496B6831FACCAE9F"
+			]
+			rewards: [
+				{
+					id: "23FA23D92B442703"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "49779159B6DDD6DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "6DAFB988DD2532D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "05FE62456E9323B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wet_sponge"
+					}
+				}
+			]
+		}
+		{
+			id: "380EA95A0570BF5C"
+			title: "Tide Trim"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Elder Guardians sometimes drop this smithing template. On a smithing table it draws a wave pattern on armor."
+			]
+			dependencies: [
+				"56A593BB3F540DC6"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "41061A765F532EAE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0BA41694C9F875D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+				}
+				{
+					id: "3D563F297A855640"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "29FE356A4375513A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "37063A34B589555D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tide_armor_trim_smithing_template"
+					}
+				}
+			]
+		}
+		{
+			id: "5AFACFFF33862B00"
+			title: "House Call"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Woodland Mansions stand in dark forests and are very far apart. Evokers inside drop totems, and vindicators hit hard. Wipe your feet."
+			]
+			dependencies: [
+				"6EC66E65F99601A4"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0146DA456F631D09"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4515F816667C75A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "0C2D72553726D5B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "478168CC01153B1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0328E9EA441A1185"
+					type: "structure"
+					structure: "minecraft:mansion"
+				}
+			]
+		}
+		{
+			id: "517BA0475722A3B6"
+			title: "Vex Trim"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"A smithing template from mansion chests. Rare enough to show off."
+			]
+			dependencies: [
+				"5AFACFFF33862B00"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "3E7EA5873E479162"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5978467525F17150"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "0ECE991167295463"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0BE967D552014CA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0442BE7A66972071"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:vex_armor_trim_smithing_template"
+					}
+				}
+			]
+		}
+		{
+			id: "1893454C5F0D1029"
+			title: "A Little Helper"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Allays sit in cages in mansions and pillager towers. Free one, give it an item, and it brings you more of the same from the ground."
+			]
+			dependencies: [
+				"05A29F1BA861E8AA"
+			]
+			rewards: [
+				{
+					id: "33B7BE34773CF6EB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5C5AB4B62712BE81"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:amethyst_shard"
+					}
+					count: 4
+				}
+				{
+					id: "552DC23FF11807E2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "791A22C96C23A665"
+					type: "advancement"
+					advancement: "minecraft:husbandry/allay_deliver_item_to_player"
+					icon: {
+						Count: 1b
+						id: "minecraft:amethyst_shard"
+					}
+				}
+			]
+		}
+		{
+			id: "1D42B5394F596901"
+			title: "Witch Hut"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"YUNG's witch huts stand in swamps. Witches throw potions at you. Bring milk: it clears the bad effects."
+			]
+			dependencies: [
+				"02E35ECF82BF6A64"
+			]
+			rewards: [
+				{
+					id: "14F28E2EE17BA6EC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5C2B558CAAADFC83"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "655A00715F53EAA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "25D21CB3F0FD5603"
+					type: "structure"
+					structure: "betterwitchhuts:witch_hut"
+					icon: {
+						Count: 1b
+						id: "minecraft:cauldron"
+					}
+				}
+			]
+		}
+		{
+			id: "2BACA90DB9597ACF"
+			title: "Old Mines"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"YUNG's mineshafts have rails, carts with chests and cave spiders. Cut the cobwebs with a sword or shears, they slow you down."
+			]
+			dependencies: [
+				"154DDD5C13E1177D"
+			]
+			rewards: [
+				{
+					id: "7F7549965342D622"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4B13E70F52B4915F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rail"
+					}
+					count: 16
+				}
+				{
+					id: "159AB5EF0F188531"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "40AC8C73642566FA"
+					type: "structure"
+					structure: "bettermineshafts:mineshaft"
+					icon: {
+						Count: 1b
+						id: "minecraft:rail"
+					}
+				}
+			]
+		}
+		{
+			id: "095535CB6D292A91"
+			title: "Nether Fortress"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Dark red brick halls in the Nether. Blazes live there, and their rods make the blaze powder for eyes of ender."
+			]
+			dependencies: [
+				"4BC50586758168D1"
+			]
+			rewards: [
+				{
+					id: "14CCEC010BB35427"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7863D69BC920A320"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "40BB4776A75CB17B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "70A9DF9AC2EEB85A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2BDCFEE9F3F2AD88"
+					type: "advancement"
+					advancement: "minecraft:nether/find_fortress"
+				}
+			]
+		}
+		{
+			id: "05AC22C6CB8B9057"
+			title: "New Villages"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"This pack adds many new villages and towns. Each biome builds its own kind. The Explorer's Compass lists them all."
+			]
+			dependencies: [
+				"154DDD5C13E1177D"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:bell"
+			}
+			rewards: [
+				{
+					id: "1B1679B79265F6DB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1B13737489168724"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 4
+				}
+				{
+					id: "4E0F86ECF8C1DC8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2B9DECC8EDB6FA6E"
 					type: "checkmark"
 				}
 			]
 		}
 		{
-			id: "779A7E63C84BDC02"
-			title: "Powers to Go"
-			x: 17.512d
-			y: 6.55d
+			id: "05A29F1BA861E8AA"
+			title: "Watchtower"
+			x: 7.643d
+			y: 4.0d
 			description: [
-				"An Ability Bottle also takes abilities back out of you, so you can store them or give them away. No receipt needed."
+				"Pillagers stand on tall wooden towers. Kill the one with the banner and you get Bad Omen: the next village you walk into gets a raid. Drink milk first if you are not ready."
 			]
 			dependencies: [
-				"079BC6F6F0B6CDF3"
+				"154DDD5C13E1177D"
 			]
+			shape: "pentagon"
 			rewards: [
 				{
-					id: "6286EB3A2E5E31AF"
+					id: "7C38B87FBD3B589C"
 					type: "xp_levels"
-					xp_levels: 5
+					xp_levels: 3
 				}
 				{
-					id: "34DFA1958F07B3DF"
+					id: "1DF4359C334AF97B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:experience_bottle"
+						id: "minecraft:arrow"
 					}
-					count: 16
+					count: 32
 				}
 				{
-					id: "7C3D22380F0AF28D"
+					id: "2F58558BBBA01F40"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 5
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3F60986A33023E0A"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:pillager"}
+					}
+				}
+			]
+		}
+		{
+			id: "2B3C45C549C72EFC"
+			title: "Ring the Bell"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Ring a village bell and the villagers run inside. Mine it with a pickaxe and take it home."
+			]
+			dependencies: [
+				"05AC22C6CB8B9057"
+			]
+			rewards: [
+				{
+					id: "087CB0CEA6A7EBB9"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 				{
-					id: "2FB3D11E8757C81F"
+					id: "70D83090DBCA4D2E"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:silver_coin"
+						id: "minecraft:emerald"
+					}
+					count: 2
+				}
+				{
+					id: "51E8C71EB6DF1870"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "1F350E2B11A4C908"
+					id: "189A708AC93EA2AF"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "everlastingabilities:ability_bottle"
+						id: "minecraft:bell"
 					}
 				}
 			]
 		}
 	]
-	title: "Artifacts and Relics"
+	title: "Places With Walls"
 }

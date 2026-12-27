@@ -1,157 +1,160 @@
 # Beta | A Place to Live | sophisticatedbackpacks:backpack | #c98b5a
 
-== Moving In | minecraft:oak_door | The things that make a base worth coming home to
--~ Comfort first
-start:tome | One Fat Book | Every mod's guide book fits inside this one; right-click to pick one. Shift+right-click a mod's block to switch to its book, and left-click the air to turn it back into the tome. | akashictome:tome | minecraft:book*3 | xp=2
-start:pack | Deep Pockets | A backpack takes upgrades later, like magnets and auto-pickup. Your pockets can finally relax. | sophisticatedbackpacks:backpack | sophisticatedbackpacks:iron_backpack | xp=2 shape=gear size=1.35
-sleepbag | Bed to Go | A bed that lives in your bag. It does not move the place where you wake up after dying. | sleeping_bags:red_sleeping_bag | minecraft:pumpkin_pie*4
-bigchest | A Bigger Chest | Put two chests side by side. They become one with double the room. | minecraft:chest*2 | minecraft:oak_sign*2
-endchest | The Same Chest Everywhere | Every ender chest opens the same box, and only you see your things in it. | minecraft:ender_chest | minecraft:ender_pearl*4 | xp=4
+== Moving In | minecraft:oak_door | The things that make a base worth coming home to | shape=side scene=bedroom
 -- Walls that keep the night out
 walls | Four Walls | Stone does not burn, and creepers have trouble with it. Wood looks nicer. Do what you like. | minecraft:stone_bricks*32 | minecraft:oak_planks*32
 window | A Window | Smelt sand into glass, then six glass into sixteen panes. | minecraft:glass_pane*16 | minecraft:sand*32
 roof | A Roof | Stairs make a good roof. Hold them, look at the edge, and they turn to face you. | minecraft:oak_stairs*16 | minecraft:oak_slab*16
 lights | Light Every Corner | Monsters appear only in full darkness. One torch lights a small room. | minecraft:lantern*2 | minecraft:torch*32
 fence | A Fence | One and a half blocks high. Nothing on legs jumps over it, except a goat. | minecraft:oak_fence*16 ; minecraft:oak_fence_gate | minecraft:lead*2 | xp=2
--* Pick a floor
 floor | Look Down | You see the floor more than any other part of the house. | check | minecraft:white_carpet*8 | icon=minecraft:spruce_planks
-floorwool | Carpet | Two wool make three carpets. Bare feet approve. | minecraft:white_carpet*9 | minecraft:white_wool*4
-floortile | Checkers | Polished diorite and polished deepslate, one of each, over and over. | minecraft:polished_diorite*8 ; minecraft:polished_deepslate*8 | minecraft:quartz_block*8
-floormoss | Moss | Bone meal on moss makes more moss. The floor grows. | minecraft:moss_block*8 | minecraft:bone_meal*16
--~ Rooms worth having
 bedroom | A Bedroom | A bed, a lamp and somewhere to put your shoes. | minecraft:white_bed ; minecraft:lantern ; minecraft:armor_stand | minecraft:pink_carpet*8
 workshop | A Workshop | Table, furnace, anvil, stonecutter: all in one place, so you stop looking for them. | minecraft:stonecutter ; minecraft:anvil | minecraft:iron_ingot*8 | xp=2
-critic | The House Critic | A card that scores the room you stand in, from one to ten. Once a day it also pays. | sithcompanion:house_critic | minecraft:painting*4 | xp=2
-elevator | Upstairs, Fast | Two elevator blocks above each other. Jump goes up, crouch goes down. | elevatorid:elevator_white*2 | minecraft:ender_pearl*2 | xp=3
-power:additions | Glow Up | Craft HDPE sheets into Mekanism Additions glow panels to light a base. | mekanismadditions:white_glow_panel*4 | mekanismadditions:white_balloon*4 | xp=3 optional
+critic | The House Critic | A card that scores the room you stand in, from one to ten. Once a day it also pays. | sithcompanion:house_critic | minecraft:painting*4 | xp=2 shape=gear size=1.5
+-~ Comfort first
+start:tome | One Fat Book | Every mod's guide book fits inside this one; right-click to pick one. Shift+right-click a mod's block to switch to its book, and left-click the air to turn it back into the tome. | akashictome:tome | minecraft:book*3 | xp=2 from=beta:workshop
+start:pack | Deep Pockets | A backpack takes upgrades later, like magnets and auto-pickup. Your pockets can finally relax. | sophisticatedbackpacks:backpack | sophisticatedbackpacks:iron_backpack | xp=2 shape=gear size=1.35 from=beta:bedroom
+sleepbag | Bed to Go | A bed that lives in your bag. It does not move the place where you wake up after dying. | sleeping_bags:red_sleeping_bag | minecraft:pumpkin_pie*4 | from=beta:bedroom
+bigchest | A Bigger Chest | Put two chests side by side. They become one with double the room. | minecraft:chest*2 | minecraft:oak_sign*2 | from=beta:walls
+endchest | The Same Chest Everywhere | Every ender chest opens the same box, and only you see your things in it. | minecraft:ender_chest | minecraft:ender_pearl*4 | xp=4 from=beta:bigchest
+-* Pick a floor
+floorwool | Carpet | Two wool make three carpets. Bare feet approve. | minecraft:white_carpet*9 | minecraft:white_wool*4 | from=beta:floor
+floortile | Checkers | Polished diorite and polished deepslate, one of each, over and over. | minecraft:polished_diorite*8 ; minecraft:polished_deepslate*8 | minecraft:quartz_block*8 | from=beta:floor
+floormoss | Moss | Bone meal on moss makes more moss. The floor grows. | minecraft:moss_block*8 | minecraft:bone_meal*16 | from=beta:floor
+-~ Rooms worth having
+elevator | Upstairs, Fast | Two elevator blocks above each other. Jump goes up, crouch goes down. | elevatorid:elevator_white*2 | minecraft:ender_pearl*2 | xp=3 from=beta:roof
+power:additions | Glow Up | Craft HDPE sheets into Mekanism Additions glow panels to light a base. HDPE comes from Mekanism, see Mu. | mekanismadditions:white_glow_panel*4 | mekanismadditions:white_balloon*4 | xp=3 optional from=beta:lights
 -~ Build faster
-power:gadget | Block Party | Place many blocks at once. Your clicking finger sends its thanks. | buildinggadgets2:gadget_building | minecraft:stone_bricks*64 | xp=2
-wand | A Builder's Wand | Click a wall and it grows by one row. It takes the blocks from your bag. | constructionwand:stone_wand | minecraft:bricks*32 | xp=2
-unkillable:magnet | Item Magnet | The Item Dislocator pulls dropped items to you. Your knees will thank you. | draconicevolution:magnet | minecraft:ender_pearl*8 | xp=3 optional
-utility:angelblock | Floating Foundation | You can place an Angel Block in mid air. Gravity files a complaint. | miniutilities:angel_block | miniutilities:stone_drum*2
-utility:cy_user | Helping Hands | The User right-clicks with an item, while the Breaker and Placer work on blocks. | cyclic:user ; cyclic:breaker ; cyclic:placer | minecraft:redstone_block*4 | xp=4
+power:gadget | Block Party | Place many blocks at once. Your clicking finger sends its thanks. | buildinggadgets2:gadget_building | minecraft:stone_bricks*64 | xp=2 from=beta:walls
+wand | A Builder's Wand | Click a wall and it grows by one row. It takes the blocks from your bag. | constructionwand:stone_wand | minecraft:bricks*32 | xp=2 from=beta:walls
+unkillable:magnet | Item Magnet | The Item Dislocator pulls dropped items to you. Your knees will thank you. It needs draconium, see Delta. | draconicevolution:magnet | minecraft:ender_pearl*8 | xp=3 optional from=start:pack
+utility:angelblock | Floating Foundation | You can place an Angel Block in mid air. Gravity files a complaint. | miniutilities:angel_block | miniutilities:stone_drum*2 | from=beta:roof
+utility:cy_user | Helping Hands | The User right-clicks with an item, while the Breaker and Placer work on blocks. | cyclic:user ; cyclic:breaker ; cyclic:placer | minecraft:redstone_block*4 | xp=4 from=beta:workshop
+@alpha:home
 
-== A House with a Face | minecraft:flower_pot | Color, light and plants. No wrong answers here
+== A House with a Face | minecraft:flower_pot | Color, light and plants. No wrong answers here | shape=side scene=facade
 -- Color
 reddye | A Drop of Red | One poppy makes one red dye. Every small flower makes a color. | minecraft:red_dye*2 | minecraft:poppy*4
 wooldye | Dye the Wool | Wool and dye, side by side in the grid. | minecraft:red_wool*4 | minecraft:white_wool*8
+painting | A Painting | Sticks and wool. Not the one you wanted? Break it and hang it again. | minecraft:painting*2 | minecraft:item_frame*4
 sheepdye | Dye the Sheep | Right-click a sheep with a dye. It stays that color, and so do its lambs. | check | minecraft:shears | icon=minecraft:magenta_dye
 concrete | Concrete | Sand, gravel, dye. Then pour water next to the powder. It sets at once. | minecraft:light_blue_concrete*8 | minecraft:white_dye*16
 glazed | Glazed Tiles | Dye terracotta, then smelt it. Turn while you place it: four tiles make one picture. | minecraft:light_blue_glazed_terracotta*4 | minecraft:terracotta*16 | xp=2
-banner | Your Own Flag | A loom, six wool and a stick. Then put pattern on pattern. | minecraft:loom ; minecraft:white_banner | minecraft:creeper_banner_pattern | shape=gear size=1.35 xp=3
+banner | Your Own Flag | A loom, six wool and a stick. Then put pattern on pattern. | minecraft:loom ; minecraft:white_banner | minecraft:creeper_banner_pattern | xp=3 shape=gear size=1.5
 -~ Light
-soul | Blue Light | A torch over soul sand burns blue, and piglins hate it. | minecraft:soul_lantern | minecraft:soul_sand*8
-glowframe | Glowing Pictures | An item in this frame shines, even in the dark. | minecraft:glow_item_frame*2 | minecraft:glow_ink_sac*4
-candle | Candles | Up to four on one block. They also fit on a cake. | minecraft:candle*4 | minecraft:honeycomb*4
-paperlamp | Paper Lamps | Soft light for a quiet room. | quark:paper_lantern*2 | minecraft:bamboo*16
-sealamp | From the Sea | Five prismarine crystals and four shards. It shines under water too. | minecraft:sea_lantern | minecraft:prismarine_shard*8 | xp=2
+soul | Blue Light | Soul sand on the left and a lantern on the right, in the crafting grid. It burns blue, and piglins hate it. Soul sand is in the Nether, see Theta. | minecraft:soul_lantern | minecraft:soul_sand*8 | from=beta:glazed
+glowframe | Glowing Pictures | An item in this frame shines, even in the dark. | minecraft:glow_item_frame*2 | minecraft:glow_ink_sac*4 | from=beta:painting
+candle | Candles | Up to four on one block. They also fit on a cake. | minecraft:candle*4 | minecraft:honeycomb*4 | from=beta:wooldye
+paperlamp | Paper Lamps | Soft light for a quiet room. The glowstone inside is from the Nether, see Theta. | quark:paper_lantern*2 | minecraft:bamboo*16 | from=beta:glazed
+sealamp | From the Sea | Five prismarine crystals and four shards. It shines under water too. | minecraft:sea_lantern | minecraft:prismarine_shard*8 | xp=2 from=beta:glazed
 -~ Plants
-pot | Flower Pot | Three bricks. Put it on a windowsill, or on a shelf, or everywhere. | stat:minecraft:pot_flower*3|minecraft:flower_pot | minecraft:blue_orchid*4
-vine | Green Walls | Vines climb down a wall by themselves. Shears take them along. | minecraft:vine*8 | minecraft:bone_meal*8
-azalea | A Flowering Tree | An azalea and some bone meal. There is a cave below every wild one. | minecraft:flowering_azalea | minecraft:moss_block*8
-cherry | Pink Wood | From a cherry grove, high in the mountains. | minecraft:cherry_planks*16 | minecraft:cherry_sapling*4 | xp=2
-lily | On the Water | Put lily pads on a pond. You can walk on them, and boats break them. | minecraft:lily_pad*4 | minecraft:big_dripleaf*2
+pot | Flower Pot | Three bricks. Put it on a windowsill, or on a shelf, or everywhere. | stat:minecraft:pot_flower*3|minecraft:flower_pot | minecraft:blue_orchid*4 | from=beta:reddye
+vine | Green Walls | Vines climb down a wall by themselves. Shears take them along. | minecraft:vine*8 | minecraft:bone_meal*8 | from=beta:pot
+azalea | A Flowering Tree | An azalea and some bone meal. There is a cave below every wild one. | minecraft:flowering_azalea | minecraft:moss_block*8 | from=beta:reddye
+cherry | Pink Wood | From a cherry grove, high in the mountains. | minecraft:cherry_planks*16 | minecraft:cherry_sapling*4 | xp=2 from=beta:reddye
+lily | On the Water | Put lily pads on a pond. You can walk on them, and boats break them. | minecraft:lily_pad*4 | minecraft:big_dripleaf*2 | from=beta:pond
 -~ On the wall and on the shelf
-painting | A Painting | Sticks and wool. Not the one you wanted? Break it and hang it again. | minecraft:painting*2 | minecraft:item_frame*4
-stand | Show Off Armor | Click the stand with a piece of armor to dress it. | minecraft:armor_stand | minecraft:leather_helmet
-shelf | A Real Bookshelf | A chiseled bookshelf holds six books, and you see each one. | minecraft:chiseled_bookshelf | minecraft:book*6
-teddy | Teddy | Fur and patience. It listens. | naturalist:teddy_bear | minecraft:cookie*16
-potato | Tiny Potato | A potato, a mana pool, and it has a face. Nobody knows what it wants. Everybody loves it. | botania:tiny_potato | minecraft:baked_potato*8 | xp=2
+stand | Show Off Armor | Click the stand with a piece of armor to dress it. | minecraft:armor_stand | minecraft:leather_helmet | from=beta:painting
+shelf | A Real Bookshelf | A chiseled bookshelf holds six books, and you see each one. | minecraft:chiseled_bookshelf | minecraft:book*6 | from=beta:painting
+teddy | Teddy | One wool with string around it. It listens. | naturalist:teddy_bear | minecraft:cookie*16 | from=beta:wooldye
+potato | Tiny Potato | A potato in a mana pool (see Nu), and it has a face. Nobody knows what it wants. Everybody loves it. | botania:tiny_potato | minecraft:baked_potato*8 | xp=2 from=beta:teddy
 -~ Outside
-path | A Path | Use a shovel on grass. You also walk faster on it. | stat:minecraft:walk_one_cm*100000|minecraft:dirt_path | minecraft:gravel*16
-pond | A Pond | Two buckets of water in a hole of two by two never run dry. | minecraft:water_bucket*2 | minecraft:lily_pad*4
-bench | A Bench | A stair with a sign on each side. Sit down in your mind. | check | minecraft:oak_stairs*8 | icon=minecraft:oak_stairs
-bell | A Bell | Ring it for dinner. | stat:minecraft:bell_ring|minecraft:bell | minecraft:cake
+path | A Path | Use a shovel on grass. You also walk faster on it. | stat:minecraft:walk_one_cm*100000|minecraft:dirt_path | minecraft:gravel*16 | from=beta:concrete
+pond | A Pond | Two buckets of water in a hole of two by two never run dry. | minecraft:water_bucket*2 | minecraft:lily_pad*4 | from=beta:concrete
+bench | A Bench | A stair with a sign on each side. Sit down in your mind. | check | minecraft:oak_stairs*8 | icon=minecraft:oak_stairs from=beta:concrete
+bell | A Bell | Hang it up, then ring it for dinner. | stat:minecraft:bell_ring|minecraft:bell | minecraft:cake | from=beta:bench
+@gamma:potflower
 
-== Boxes and Drawers | storagedrawers:upgrade_template | Everything has a place. You will even know which
+== Boxes and Drawers | storagedrawers:upgrade_template | Everything has a place. You will even know which | shape=stage scene=store
 -- Drawers
-drawer | One Drawer, One Thing | A drawer holds a lot of one item and shows it on the front. Right-click puts in, left-click takes out. | storagedrawers:oak_full_drawers_1 | minecraft:oak_log*16 | xp=2
-drawer4 | Four Small Ones | The same block in four parts, for things you have less of. | storagedrawers:oak_full_drawers_4 | minecraft:chest*2
-upg | Room for More | Crouch and click a drawer with an upgrade. Copper first. | storagedrawers:upgrade_template ; storagedrawers:copper_storage_upgrade | minecraft:copper_ingot*16
-lock | Lock It | With the key, an empty drawer remembers what belongs in it. | storagedrawers:drawer_key | minecraft:gold_ingot*4
-ctrl | The Controller | Put it against a wall of drawers. Click it twice, and your whole bag sorts itself into them. | storagedrawers:controller | storagedrawers:iron_storage_upgrade*2 | shape=gear size=1.35 xp=5
-void | Enough Cobblestone | A drawer with this upgrade throws away what does not fit. It never fills up, and it never stops a farm. | storagedrawers:void_upgrade | minecraft:obsidian*4 | xp=2
--- Bigger chests
 copperc | Copper Chest | A chest with a metal edge and more room. An upgrade changes a chest without emptying it. | ironchest:copper_chest | minecraft:copper_ingot*8
 ironc | Iron Chest | Double chest, single block. | ironchest:iron_chest | minecraft:iron_ingot*8 | xp=2
-goldc | Gold Chest | More again. It also looks expensive, because it is. | ironchest:gold_chest | minecraft:gold_ingot*8 | xp=3
-diac | Diamond Chest | The last size. Nobody has filled one in a day. Is that a challenge? | ironchest:diamond_chest | minecraft:diamond*2 | xp=5
+drawer | One Drawer, One Thing | A drawer holds a lot of one item and shows it on the front. Right-click puts in, left-click takes out. | storagedrawers:oak_full_drawers_1 | minecraft:oak_log*16 | xp=2
+drawer4 | Four Small Ones | The same block in four parts, for things you have less of. | storagedrawers:oak_full_drawers_4 | minecraft:chest*2
+upg | Room for More | Click a drawer with the upgrade in your hand. Do not crouch. Copper first. | storagedrawers:upgrade_template ; storagedrawers:copper_storage_upgrade | minecraft:copper_ingot*16
+lock | Lock It | With the key, an empty drawer remembers what belongs in it. | storagedrawers:drawer_key | minecraft:gold_ingot*4
+void | Enough Cobblestone | A drawer with this upgrade throws away what does not fit. It never fills up, and it never stops a farm. | storagedrawers:void_upgrade | minecraft:obsidian*4 | xp=2
+ctrl | The Controller | Put it against a wall of drawers. Click it twice, and your whole bag sorts itself into them. | storagedrawers:controller | storagedrawers:iron_storage_upgrade*2 | xp=5 shape=gear size=1.5
+-- Bigger chests
+goldc | Gold Chest | More again. It also looks expensive, because it is. | ironchest:gold_chest | minecraft:gold_ingot*8 | xp=3 from=beta:ironc
+diac | Diamond Chest | The last size. Nobody has filled one in a day. Is that a challenge? | ironchest:diamond_chest | minecraft:diamond*2 | xp=5 from=beta:goldc
 -- Smart barrels
-sbarrel | A Smart Barrel | It takes upgrades like a backpack does, and it stays put. | sophisticatedstorage:barrel | minecraft:oak_planks*32 | xp=2
-scompact | Tidy by Itself | The compacting upgrade turns nine ingots into a block when they arrive. | sophisticatedstorage:compacting_upgrade | minecraft:iron_ingot*18 | xp=3
-smagnet | It Picks Things Up | A barrel with a magnet eats what falls next to it. Good under a mob farm. | sophisticatedstorage:magnet_upgrade | minecraft:ender_pearl*4 | xp=3
-sstack | Taller Stacks | Every slot holds more of the same. | sophisticatedstorage:stack_upgrade_tier_1 | minecraft:iron_block | xp=3
-scontrol | All Barrels, One Block | The storage controller joins the barrels around it, and hoppers can use it. | sophisticatedstorage:controller | minecraft:diamond*2 | xp=5
+sbarrel | A Smart Barrel | It takes upgrades like a backpack does, and it stays put. | sophisticatedstorage:barrel | minecraft:oak_planks*32 | xp=2 from=beta:copperc
+scompact | Tidy by Itself | The compacting upgrade turns nine ingots into a block when they arrive. | sophisticatedstorage:compacting_upgrade | minecraft:iron_ingot*18 | xp=3 from=beta:upg
+smagnet | It Picks Things Up | A barrel with a magnet eats what falls next to it. Good under a mob farm. | sophisticatedstorage:magnet_upgrade | minecraft:ender_pearl*4 | xp=3 from=beta:sbarrel
+sstack | Taller Stacks | Every slot holds more of the same. | sophisticatedstorage:stack_upgrade_tier_1 | minecraft:iron_block | xp=3 from=beta:upg
+scontrol | All Barrels, One Block | The storage controller joins the barrels around it, and hoppers can use it. | sophisticatedstorage:controller | minecraft:diamond*2 | xp=5 from=beta:ctrl
 -~ Move it
-shulker | A Box That Remembers | Break it, and everything stays inside. You find the shells in the End, so this can wait. | minecraft:shulker_box | minecraft:purple_dye*4 | xp=5 optional
-tape | Packing Tape | Tape a full chest and carry it away. | packingtape:tape | minecraft:slime_ball*4 | xp=2
-hopper | A Hopper | Items fall in at the top and come out at the end of the pipe. Crouch to place it against a chest. | minecraft:hopper*2 | minecraft:chest*2 | xp=2
-trash | A Trash Can | It is gone. Do not test this with your sword. | trashcans:item_trash_can | minecraft:stone*32 | xp=2
+shulker | A Box That Remembers | Break it, and everything stays inside. You find the shells in the End, so this can wait. | minecraft:shulker_box | minecraft:purple_dye*4 | xp=5 optional from=beta:diac
+tape | Packing Tape | Tape a full chest and carry it away. | packingtape:tape | minecraft:slime_ball*4 | xp=2 from=beta:copperc
+hopper | A Hopper | Items fall in at the top and come out at the end of the pipe. Crouch to place it against a chest. | minecraft:hopper*2 | minecraft:chest*2 | xp=2 from=beta:ctrl
+trash | A Trash Can | It is gone. Do not test this with your sword. | trashcans:item_trash_can | minecraft:stone*32 | xp=2 from=beta:void
 -~ In your backpack
-bagpick | Pick It Up for Me | New blocks go into the backpack, not into your hands. | sophisticatedbackpacks:pickup_upgrade | minecraft:string*8 | xp=2
-bagcraft | A Table in Your Bag | Craft from the backpack, anywhere. | sophisticatedbackpacks:crafting_upgrade | minecraft:crafting_table | xp=2
-bagfeed | It Feeds You | Put food in the backpack. It serves you before you get hungry. | sophisticatedbackpacks:feeding_upgrade | minecraft:golden_carrot*16 | xp=3
-bagvoid | No More Dirt | Choose what you never want to see again. It disappears on pickup. | sophisticatedbackpacks:void_upgrade | minecraft:obsidian*4 | xp=2
-bagjuke | Music on Your Back | A jukebox in your backpack. Your friends hear it too. Sorry, friends. | sophisticatedbackpacks:jukebox_upgrade | minecraft:music_disc_chirp | xp=3
-baggold | A Better Bag | Put the backpack in the middle of four gold ingots and more. What is inside stays inside. | sophisticatedbackpacks:gold_backpack | minecraft:gold_ingot*8 | xp=3
+bagpick | Pick It Up for Me | New blocks go into the backpack, not into your hands. | sophisticatedbackpacks:pickup_upgrade | minecraft:string*8 | xp=2 from=beta:drawer
+bagcraft | A Table in Your Bag | Craft from the backpack, anywhere. | sophisticatedbackpacks:crafting_upgrade | minecraft:crafting_table | xp=2 from=beta:drawer
+bagfeed | It Feeds You | Put food in the backpack. It serves you before you get hungry. | sophisticatedbackpacks:feeding_upgrade | minecraft:golden_carrot*16 | xp=3 from=beta:drawer4
+bagvoid | No More Dirt | Choose what you never want to see again. It disappears on pickup. | sophisticatedbackpacks:void_upgrade | minecraft:obsidian*4 | xp=2 from=beta:void
+bagjuke | Music on Your Back | A jukebox in your backpack. Your friends hear it too. Sorry, friends. | sophisticatedbackpacks:jukebox_upgrade | minecraft:music_disc_chirp | xp=3 from=beta:bagfeed
+baggold | A Better Bag | Put an iron backpack in the middle of eight gold ingots. What is inside stays inside. | sophisticatedbackpacks:gold_backpack | minecraft:gold_ingot*8 | xp=3 from=beta:ironc
+@storage:meteorite
 
-== Villagers at Work | minecraft:emerald | Trades, babies and iron, all from one small room
--- Meet and move them
+== Villagers at Work | minecraft:emerald | Trades, babies and iron, all from one small room | shape=stage scene=village
+-- Meet them and let them work
 start:village | Meet the Neighbors | The Explorer's Compass finds a village fast. Trade with the villagers you meet; they love a haggle. | structure:#minecraft:village | minecraft:emerald*8 | xp=3
 start:villager | Pocket Villager | Sneak and right-click a villager to pick it up as an item. Nobody asked how they feel about it. | easy_villagers:villager | minecraft:glass_pane*16 | xp=3
 start:trader | Desk Job | Put a villager and its job block in a Trader. It trades from the block and never wanders off. | easy_villagers:trader | minecraft:lectern ; minecraft:emerald*8 | xp=4
 start:breeder | Baby Boom | Give a Breeder two villagers and food, and it makes baby villagers. No further questions. | easy_villagers:breeder | minecraft:bread*64 | xp=4 shape=gear size=1.35
 incubator | Grow Up | Babies become adults in here, fast. Nobody has to hear about their dreams. | easy_villagers:incubator | minecraft:emerald*8 | xp=3
--- Let them work
-start:converter | Bargain Fever | The Converter infects and cures a villager for big discounts. Feed it golden apples and weakness potions. | easy_villagers:converter | minecraft:golden_apple*4 | xp=5
-start:autotrader | Trade While Sleeping | The Auto Trader trades by itself from its inventory. It costs a netherite ingot, so it had better work hard. | easy_villagers:auto_trader | minecraft:emerald_block*4 | xp=8 optional
-start:ironfarm | Free Iron | The Iron Farm takes one villager and makes iron forever. Forever is a very good price. | easy_villagers:iron_farm | minecraft:iron_block*4 | xp=6 shape=hexagon
 vfarmer | Free Bread | A Farmer block with a villager and seeds. It plants, harvests and never complains. | easy_villagers:farmer | minecraft:hay_block*4 | xp=3
+start:converter | Bargain Fever | The Converter infects and cures a villager for big discounts. Feed it golden apples and weakness potions. | easy_villagers:converter | minecraft:golden_apple*4 | xp=5
+start:ironfarm | Free Iron | The Iron Farm takes one villager and makes iron forever. Forever is a very good price. | easy_villagers:iron_farm | minecraft:iron_block*4 | xp=6 shape=gear size=1.5
 -* Give them a job
-jobs | Every Job Has a Block | Place one of these next to a villager without a job. Break it before you trade once, and they choose again. | stat:minecraft:talked_to_villager*5|minecraft:emerald | minecraft:emerald*4 | xp=2
-jobfarmer | Farmer | Buys what you grow: wheat, potatoes, pumpkins. The easiest first emeralds. | minecraft:composter | minecraft:potato*32
-joblib | Librarian | Sells enchanted books. Break and place the lectern until the first book is the one you want. | minecraft:lectern | minecraft:book*8 | xp=2
-jobcleric | Cleric | Takes rotten flesh and pays for it. Really. | minecraft:brewing_stand | minecraft:rotten_flesh*32
-jobfletch | Fletcher | Thirty-two sticks for an emerald. You own a forest. | minecraft:fletching_table | minecraft:stick*64
-jobsmith | Toolsmith | Later this one sells diamond tools. | minecraft:smithing_table | minecraft:coal*16
-jobarmor | Armorer | Sells diamond armor when you know each other better. | minecraft:blast_furnace | minecraft:iron_ingot*8
-jobmason | Mason | Clay in, emeralds out. | minecraft:stonecutter | minecraft:clay_ball*32
-jobcarto | Cartographer | Sells maps to mansions and monuments. | minecraft:cartography_table | minecraft:paper*24
+jobs | Every Job Has a Block | Place one of these next to a villager without a job. Break it before you trade once, and they choose again. | stat:minecraft:talked_to_villager*5|minecraft:emerald | minecraft:emerald*4 | xp=2 from=start:village
+jobfarmer | Farmer | Buys what you grow: wheat, potatoes, pumpkins. The easiest first emeralds. | minecraft:composter | minecraft:potato*32 | from=beta:vfarmer
+joblib | Librarian | Sells enchanted books. Break and place the lectern until the first book is the one you want. | minecraft:lectern | minecraft:book*8 | xp=2 from=start:trader
+jobcleric | Cleric | Takes rotten flesh and pays for it. Really. | minecraft:brewing_stand | minecraft:rotten_flesh*32 | from=start:converter
+jobfletch | Fletcher | Thirty-two sticks for an emerald. You own a forest. | minecraft:fletching_table | minecraft:stick*64 | from=start:villager
+jobsmith | Toolsmith | Later this one sells diamond tools. | minecraft:smithing_table | minecraft:coal*16 | from=beta:jobs
+jobarmor | Armorer | Sells diamond armor when you know each other better. | minecraft:blast_furnace | minecraft:iron_ingot*8 | from=beta:incubator
+jobmason | Mason | Clay in, emeralds out. Later he sells nice stone. | minecraft:stonecutter | minecraft:clay_ball*32 | from=start:villager
+jobcarto | Cartographer | Sells maps to mansions and monuments. | minecraft:cartography_table | minecraft:paper*24 | from=start:village
 -~ Good business
-trade10 | A Regular | Ten trades. They start to give you a better look at the shelf. | stat:minecraft:traded_with_villager*10|minecraft:emerald | minecraft:emerald*8 | xp=2
-trade100 | A Friend of the House | One hundred trades. | stat:minecraft:traded_with_villager*100|minecraft:emerald_block | minecraft:emerald_block*2 | xp=5
-mending | The Best Book | Mending repairs a tool with experience. A librarian sells it, if you are stubborn. | minecraft:enchanted_book{StoredEnchantments:[{id:"minecraft:mending",lvl:1s}]} | minecraft:experience_bottle*16 | xp=5
-golem | The Big Quiet One | Four iron blocks and a carved pumpkin. It guards the village and gives flowers to children. | minecraft:iron_block*4 ; minecraft:carved_pumpkin | minecraft:poppy*8 | xp=3
-wander | The Man with Two Llamas | He sells strange plants. Click him, he does not stay long. | check | minecraft:lead*2 | icon=minecraft:llama_spawn_egg
-raid | Hero | Leave the man with the banner alone until you are ready. Win a raid and every price falls. | adv:minecraft:adventure/hero_of_the_village | minecraft:emerald_block*4 | xp=8 optional
+trade10 | A Regular | Ten trades. They start to give you a better look at the shelf. | stat:minecraft:traded_with_villager*10|minecraft:emerald | minecraft:emerald*8 | xp=2 from=start:trader
+trade100 | A Friend of the House | One hundred trades. They know your name now. | stat:minecraft:traded_with_villager*100|minecraft:emerald_block | minecraft:emerald_block*2 | xp=5 from=beta:trade10
+mending | The Best Book | Mending repairs a tool with experience. A librarian sells it, if you are stubborn. | minecraft:enchanted_book{StoredEnchantments:[{id:"minecraft:mending",lvl:1s}]} | minecraft:experience_bottle*16 | xp=5 from=beta:joblib
+golem | The Big Quiet One | Four iron blocks and a carved pumpkin. It guards the village and gives flowers to children. | minecraft:iron_block*4 ; minecraft:carved_pumpkin | minecraft:poppy*8 | xp=3 from=start:ironfarm
+wander | The Man with Two Llamas | He sells strange plants. Click him, he does not stay long. | check | minecraft:lead*2 | icon=minecraft:llama_spawn_egg from=start:village
+raid | Hero | Leave the man with the banner alone until you are ready. Win a raid and every price falls. | adv:minecraft:adventure/hero_of_the_village | minecraft:emerald_block*4 | xp=8 optional from=beta:golem
+start:autotrader | Trade While Sleeping | The Auto Trader trades by itself from its inventory. It costs a netherite ingot, so it had better work hard. | easy_villagers:auto_trader | minecraft:emerald_block*4 | xp=8 optional from=start:converter
+@alpha:village
 
-== Small Joys | sithcompanion:party_cannon | Nothing here makes you stronger. Do it anyway
--~ For the house
-fountain | Experience Fountain | Drop loot in it and it becomes levels. Crouch and click to put your own levels in, safe from every fall. | sithcompanion:experience_fountain | minecraft:experience_bottle*8 | xp=3 shape=hexagon size=1.35
-cannon | Party Cannon | Fill it with eggs, snowballs or fireworks. It throws them across the garden. | sithcompanion:party_cannon | minecraft:firework_rocket*16 | xp=2
-cookie | Fortune Cookie | One cookie, one very true sentence. | sithcompanion:fortune_cookie | minecraft:cookie*8
-oops | Oops Button | It undoes the last thing you broke or placed, for thirty seconds. | sithcompanion:oops_button | kubejs:silver_coin | xp=2
-frontkey | Front Door Key | It opens nothing. It is proof that you live here, and one silly goal wants it. | kubejs:front_door_key | kubejs:silver_coin | xp=2
--- Friends with fur
+== Small Joys | sithcompanion:party_cannon | Nothing here makes you stronger. Do it anyway | shape=side scene=joys
+-- Friends with fur, and music
 dog | A Dog | Feed bones to a wolf until hearts appear. Click it to make it sit. | adv:minecraft:husbandry/tame_an_animal | minecraft:bone*8 | xp=2
 collar | A Nice Collar | Click your pet with a dye. | minecraft:light_blue_dye | minecraft:cooked_beef*8
 puppies | Puppies | Two pets, some food, a third pet. Works for almost every animal. | stat:minecraft:animals_bred*2|minecraft:wheat | minecraft:lead*2 | xp=2
 nametag | A Name | Write it on an anvil, then click the animal. Now it never disappears. | minecraft:name_tag | minecraft:experience_bottle*4 | xp=2
-hat | A Hat with Ears | There are forty hats in here. This one is a fox. | animalhats:chapeuderaposa_1_helmet | minecraft:sweet_berries*8
--- Music
+hat | A Hat with Ears | There are twenty-five hats in here. This one is a fox. | animalhats:chapeuderaposa_1_helmet | minecraft:sweet_berries*8
 notebox | One Note | Click to change the note, hit to play it. The block below is the instrument. | stat:minecraft:play_noteblock*5|minecraft:note_block | minecraft:note_block*4
 jukebox | A Jukebox | A diamond in eight planks. Things on the floor near it can change while it plays. More about that in Delta. | minecraft:jukebox | minecraft:music_disc_cat | xp=2
 disc | Put a Record On | Creepers drop records when a skeleton shoots them. Or buy one in the shop. | stat:minecraft:play_record|minecraft:music_disc_cat | minecraft:music_disc_wait | xp=2
 parrot | Dance | Parrots dance next to a jukebox. So do you. | check | minecraft:wheat_seeds*16 | icon=minecraft:parrot_spawn_egg
+picnic | A Picnic | A cake, a carpet, a view. The next chapter waits. | stat:minecraft:eat_cake_slice*2|minecraft:cake | minecraft:honey_bottle*4 | xp=2 shape=gear size=1.5
+-~ For the house
+fountain | Experience Fountain | Click it with bottles of enchanting or pressed blocks and it keeps the experience. Crouch and click with an empty hand to put your own levels in, stand on it to get them back. Its parts come from Upsilon and Omicron. | sithcompanion:experience_fountain | minecraft:experience_bottle*8 | xp=3 shape=hexagon size=1.35 from=beta:nametag
+cannon | Party Cannon | Fill it with eggs, snowballs or fireworks. Each push of a button on it throws one. Eggs come out as chickens. | sithcompanion:party_cannon | minecraft:firework_rocket*16 | xp=2 from=beta:fireworks
+cookie | Fortune Cookie | One cookie, one very true sentence. | sithcompanion:fortune_cookie | minecraft:cookie*8 | from=beta:picnic
+oops | Oops Button | It undoes the last thing you broke or placed, for thirty seconds. Keep the block that fell out: the button puts it back. | sithcompanion:oops_button | kubejs:silver_coin | xp=2 from=beta:notebox
+frontkey | Front Door Key | It opens nothing. It is proof that you live here, and one silly goal wants it. | kubejs:front_door_key | kubejs:silver_coin | xp=2 from=beta:picnic
 -- Rainy days
-rod | Go Fishing | Cast, wait for the splash, click. Rain makes fish hungry. | stat:minecraft:fish_caught*3|minecraft:fishing_rod | minecraft:cooked_salmon*8
-catch | A Good Catch | Twenty-five. Somewhere in there is a saddle or an old boot. | stat:minecraft:fish_caught*25|minecraft:cod | minecraft:nautilus_shell*2 | xp=4
-aquarium | An Aquarium | Glass, water and a fish from a bucket. | minecraft:tropical_fish_bucket | minecraft:brain_coral_block*4 | xp=2
+rod | Go Fishing | Cast, wait for the splash, click. Rain makes fish hungry. | stat:minecraft:fish_caught*3|minecraft:fishing_rod | minecraft:cooked_salmon*8 | from=beta:dog
+catch | A Good Catch | Twenty-five. Somewhere in there is a saddle or an old boot. | stat:minecraft:fish_caught*25|minecraft:cod | minecraft:nautilus_shell*2 | xp=4 from=beta:rod
+aquarium | An Aquarium | Glass, water and a fish from a bucket. | minecraft:tropical_fish_bucket | minecraft:brain_coral_block*4 | xp=2 from=beta:catch
 -~ With two
-snow | Snowball Fight | Four snowballs make a snow block. This is not what they are for. | minecraft:snowball*16 | minecraft:carved_pumpkin*2
-snowman | Do You Want To | Two snow blocks and a carved pumpkin. Not in the desert. | minecraft:snow_block*2 ; minecraft:carved_pumpkin | minecraft:carrot*8
-race | Boat Race | On ice a boat is faster than a horse. | stat:minecraft:boat_one_cm*50000|minecraft:oak_boat | minecraft:packed_ice*32 | xp=2
-fireworks | Fireworks | Paper, gunpowder and a firework star. The dye sets the color. | minecraft:firework_star ; minecraft:firework_rocket*3 | minecraft:firework_rocket*16 | xp=2
-compass | Where Are You? | The Friend Compass points at your friend, or at your bed when you play alone. | sithcompanion:friend_compass | minecraft:cake | xp=2
-scrap | Our Scrapbook | It writes down your first times, with the day. Read it together in half a year. | sithcompanion:scrapbook | minecraft:writable_book*2 | shape=heart size=1.35 xp=3
-picnic | A Picnic | A cake, a carpet, a view. The next chapter waits. | stat:minecraft:eat_cake_slice*2|minecraft:cake | minecraft:honey_bottle*4 | xp=2
+snow | Snowball Fight | Four snowballs make a snow block. This is not what they are for. | minecraft:snowball*16 | minecraft:carved_pumpkin*2 | from=beta:hat
+snowman | Do You Want To | Two snow blocks and a carved pumpkin. Not in the desert. | minecraft:snow_block*2 ; minecraft:carved_pumpkin | minecraft:carrot*8 | from=beta:snow
+race | Boat Race | On ice a boat is faster than a horse. | stat:minecraft:boat_one_cm*50000|minecraft:oak_boat | minecraft:packed_ice*32 | xp=2 from=beta:collar
+fireworks | Fireworks | Paper, gunpowder and a firework star. The dye sets the color. | minecraft:firework_star ; minecraft:firework_rocket*3 | minecraft:firework_rocket*16 | xp=2 from=beta:disc
+compass | Where Are You? | Hold the Friend Compass: an arrow and a number show your nearest friend. Crouch while you hold it, and it shows your bed. Right-click to wave. | sithcompanion:friend_compass | minecraft:cake | xp=2 from=beta:puppies
+scrap | Our Scrapbook | It writes down your first times, with the day. Read it together in half a year. | sithcompanion:scrapbook | minecraft:writable_book*2 | shape=heart size=1.35 xp=3 from=beta:picnic
+@alpha:pet

@@ -10,28 +10,50 @@
 	id: "67AB6CACC5B8E8A1"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/upsilon_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "1E280C9762AA034A"
+			linked_quest: "044771BF2C31A2B3"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "1FF4FDF1371377D9"
+			linked_quest: "290C8767906C6517"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "04F2A0E84C4BCA8E"
+			linked_quest: "76D493C88ED33912"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "6E3E93EC1428222E"
-			title: "Dire Reading"
-			x: 1.575d
-			y: 4.3d
+			title: "First Goo"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Craft a Tier 1 Goo Block, then craft it with a book for the guide. Yes, the guide is made of goo. Do not lick it."
+				"Craft a Primogel Goo (press R) and place it in your base. Goo is a living block that slowly changes the blocks touching it. New goo is asleep: click it with sugar or rotten flesh to wake it."
+				""
+				"{\"text\": \"Helper page: Just Dire Things\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/just-dire-things.md\"}}"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
 					id: "6A9CF8365CFD7449"
@@ -66,11 +88,13 @@
 		}
 		{
 			id: "4CBD92CD7B6D5041"
-			title: "Iron, But Hungrier"
-			x: 4.125d
-			y: 4.3d
+			title: "Iron Into Ferricore"
+			x: 11.5d
+			y: 5.3d
 			description: [
-				"Put an Iron Block next to a Tier 1 Goo and wait. The goo turns it into Ferricore ore. Mine it, smelt it, feel smug."
+				"Put an Iron Block on any side of the awake goo and wait a few minutes. It turns into Ferricore ore. Mine it and smelt what drops. Ferricore is the first dire metal: iron that takes upgrades."
+				""
+				"{\"text\": \"Helper page: Just Dire Things\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/just-dire-things.md\"}}"
 			]
 			dependencies: [
 				"6E3E93EC1428222E"
@@ -114,11 +138,11 @@
 		}
 		{
 			id: "0AD838B9DB99B763"
-			title: "Goo, Now Spicier"
-			x: 6.675d
-			y: 4.3d
+			title: "Blazebloom Goo"
+			x: 15.518d
+			y: 6.075d
 			description: [
-				"Wrap a Tier 1 Goo in blaze powder, redstone and nether wart. It is now Tier 2 and slightly warm."
+				"The second goo is made with Nether things: press R on it. Wake it with nether wart or blaze powder. Each goo eats its own food, so keep some of each near it."
 			]
 			dependencies: [
 				"4CBD92CD7B6D5041"
@@ -170,11 +194,11 @@
 		}
 		{
 			id: "167C3DE797AA82CB"
-			title: "Gold With a Temper"
-			x: 9.225d
-			y: 4.3d
+			title: "Gold Into Blazegold"
+			x: 18.1d
+			y: 9.05d
 			description: [
-				"Tier 2 Goo turns Gold Blocks into Blazegold ore. Handle it with oven mitts."
+				"Put a Gold Block next to an awake Blazebloom Goo and wait. Mine the ore and smelt it. A Primogel Goo cannot do this one, so check which goo you used."
 			]
 			dependencies: [
 				"0AD838B9DB99B763"
@@ -227,11 +251,11 @@
 		}
 		{
 			id: "59617055E9A70CFF"
-			title: "Goo From the End"
-			x: 11.775d
-			y: 4.3d
+			title: "VoidShimmer Goo"
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"Ender pearls, end stone and dragon's breath around a Tier 2 Goo. Yes, you must bottle the dragon's breath. Yes, the dragon must be home."
+				"The third goo wants End things: press R. For dragon's breath, hold an empty bottle in the purple cloud the dragon breathes. Wake this goo with chorus fruit or an ender pearl."
 			]
 			dependencies: [
 				"167C3DE797AA82CB"
@@ -283,11 +307,11 @@
 		}
 		{
 			id: "6867D6411DA66DC1"
-			title: "Diamonds Were a Phase"
-			x: 14.325d
-			y: 4.3d
+			title: "Diamond Into Celestigem"
+			x: 11.5d
+			y: 12.8d
 			description: [
-				"Tier 3 Goo turns Diamond Blocks into Celestigem ore. It takes a while. Bring a snack."
+				"VoidShimmer Goo turns a Diamond Block into Celestigem ore. One goo works on every side at once, so put more than one block around it. It takes a while. Bring a snack."
 			]
 			dependencies: [
 				"59617055E9A70CFF"
@@ -339,11 +363,11 @@
 		}
 		{
 			id: "5BBE1C056C222604"
-			title: "Goo That Listens"
-			x: 16.875d
-			y: 4.3d
+			title: "Shadowpulse Goo"
+			x: 7.482d
+			y: 12.025d
 			description: [
-				"Sculk, a shrieker and echo shards around a Tier 3 Goo. Visit an Ancient City. Quietly."
+				"The last goo wants sculk and echo shards from an Ancient City: press R. Wake it with sculk or a sculk catalyst. In the City, crouch: the Warden hears footsteps."
 			]
 			dependencies: [
 				"6867D6411DA66DC1"
@@ -396,16 +420,16 @@
 		{
 			id: "3E8993250146504C"
 			title: "Eclipse Alloy"
-			x: 19.425d
-			y: 4.3d
+			x: 4.9d
+			y: 9.05d
 			description: [
-				"Tier 4 Goo eats a Netherite Block and gives back Eclipse Alloy. The most expensive snack in the game."
+				"Shadowpulse Goo turns a Netherite Block into Eclipse Alloy ore. It is the best and dearest metal here. Check that the goo is awake before you leave the block on it."
 			]
 			dependencies: [
 				"5BBE1C056C222604"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "33E5DD5C0A0F6E4E"
@@ -449,12 +473,831 @@
 			]
 		}
 		{
+			id: "77B2C262606727B5"
+			title: "Coal, Improved"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Put a Coal Block or a charcoal block next to Primogel Goo. It turns into Primal Coal ore. Primal Coal burns longer in any furnace, and in a Powah Furnator too: two mods, one fire."
+			]
+			dependencies: [
+				"4CBD92CD7B6D5041"
+			]
+			rewards: [
+				{
+					id: "18F5D709FB88C966"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "14D213477CC3E886"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 4
+				}
+				{
+					id: "0FA2524AD3A30874"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5074E30CB921361B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t1"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "7C2688CF0F0B8EB1"
+			title: "Blaze Ember"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Craft nine Primal Coal into a block and put it next to Blazebloom Goo. You get Blaze Ember, which burns longer still."
+			]
+			dependencies: [
+				"77B2C262606727B5"
+			]
+			rewards: [
+				{
+					id: "461D9EA07DCF24BF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "74604AB499D2D290"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coalblock_t1"
+					}
+					count: 2
+				}
+				{
+					id: "5E8C232618E5A4C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "47CC7ABF1C64E99D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0823CDA2D0D4E45D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t2"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "176EE51858D87DCF"
+			title: "Voidflame Coal"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"A Blaze Ember block next to VoidShimmer Goo turns into Voidflame Coal ore."
+			]
+			dependencies: [
+				"7C2688CF0F0B8EB1"
+			]
+			rewards: [
+				{
+					id: "4D9831AD0C9EDAD2"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4C92FB883A0871E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coalblock_t2"
+					}
+					count: 2
+				}
+				{
+					id: "5F664A54DE7BE126"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "64619D4EC1C3B49E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "11657660EED0D836"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t3"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3177FBCE744E00D3"
+			title: "The Final Coal"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"A Voidflame Coal block next to Shadowpulse Goo gives Eclipse Ember, the best coal here. One piece smelts more than your whole base did last week."
+			]
+			dependencies: [
+				"176EE51858D87DCF"
+			]
+			rewards: [
+				{
+					id: "4D570E1D665CBF9A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "7D374FA4A8FD8B3D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coalblock_t3"
+					}
+					count: 2
+				}
+				{
+					id: "2528A6DA40783689"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "20DB9451F5D67146"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "702A773AEA15B88D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t4"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "50397C56A2AA6DEB"
+			title: "Coal Into Power"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"The Simple Coal Generator burns anything a furnace burns and makes FE, the power most mods use. Dire coal lasts longest. Move the power with cables or a Transmitter."
+				""
+				"{\"text\": \"Helper page: Just Dire Things\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/just-dire-things.md\"}}"
+			]
+			dependencies: [
+				"77B2C262606727B5"
+			]
+			rewards: [
+				{
+					id: "5B7F7409F0AFF7FA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4E199B93C3D0B515"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t1"
+					}
+					count: 32
+				}
+				{
+					id: "4B5631B11D13B5BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "072878AE96BEF5DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:generatort1"
+					}
+				}
+			]
+		}
+		{
+			id: "2519799DB87F1813"
+			title: "Battery in Your Pocket"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Keep the Pocket Generator in your bag, or in a Curios slot, and give it fuel. It charges the tools and armor you carry."
+			]
+			dependencies: [
+				"4CBD92CD7B6D5041"
+			]
+			rewards: [
+				{
+					id: "775786549DD3CD88"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7C642F4BCA005436"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t1"
+					}
+					count: 16
+				}
+				{
+					id: "00835CFE6430CA29"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "7412E100349212BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:pocket_generator"
+					}
+				}
+			]
+		}
+		{
+			id: "7DB1CBE4564D9272"
+			title: "Power Without Cables"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"An Energy Transmitter sends FE to machines near it and to other Transmitters. It feeds any mod that takes FE, like Mekanism. Put one by the generator and one by the machines."
+			]
+			dependencies: [
+				"50397C56A2AA6DEB"
+			]
+			rewards: [
+				{
+					id: "51B775430276280A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "23BE346B54BB28CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 8
+				}
+				{
+					id: "0C52F5426C454D15"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "33BB7012120E8D49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "71EFC4A8E6A41B0E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:energytransmitter"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "70AFD276A8D69BF7"
+			title: "Burn It, But Wet"
+			x: 20.5d
+			y: 14.0d
+			description: [
+				"The Simple Fuel Generator burns the refined dire fuels. Each better fuel gives more FE from one bucket."
+			]
+			dependencies: [
+				"3F30DC88E4AE923A"
+			]
+			rewards: [
+				{
+					id: "359FF71A9FE89092"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "0FA6CE6FDE1753F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 4
+				}
+				{
+					id: "39E9EB62BAAA42E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "2AD2A004A26ED5F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6310ED4AE9941A28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:generatorfluidt1"
+					}
+				}
+			]
+		}
+		{
+			id: "078D7DE29156E485"
+			title: "Shapeshifting Water"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Throw a Polymorphic Catalyst into a water source block. The water turns into Polymorphic Fluid. Pick it up with a bucket."
+			]
+			dependencies: [
+				"0AD838B9DB99B763"
+			]
+			rewards: [
+				{
+					id: "5DAFB1C1FCDAA149"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3840F2CE8C147979"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:polymorphic_catalyst"
+					}
+					count: 4
+				}
+				{
+					id: "258BA7CDCB81724F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "321C105C4DB0B604"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "641F52CDF8C60B91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:polymorphic_fluid_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "3F30DC88E4AE923A"
+			title: "Blaze Ember Fuel"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Throw Blaze Ember into a pool of Polymorphic Fluid, then put Blazebloom Goo next to the fluid to refine it. Take the fuel with a bucket."
+			]
+			dependencies: [
+				"078D7DE29156E485"
+			]
+			rewards: [
+				{
+					id: "4EE834FAD7B4D658"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "565909382AC58B5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "63DB58AEF7E9357E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "298660D585702E91"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "31CEB9E5871AE87C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:refined_t2_fluid_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "5405457AB75F6CD2"
+			title: "Voidflame Fuel"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Throw Voidflame Coal into Blaze Ember Fuel, then let VoidShimmer Goo finish it."
+			]
+			dependencies: [
+				"3F30DC88E4AE923A"
+			]
+			rewards: [
+				{
+					id: "2A88E79FDE17C823"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6C44F22A29B2DAB3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t3"
+					}
+					count: 8
+				}
+				{
+					id: "53556773B86816DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "127F5B50910FBB42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "224F70D35AD84DDA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:refined_t3_fluid_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "33E9857078C8754F"
+			title: "Eclipse Ember Fuel"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Throw Eclipse Ember into Voidflame Fuel, then let Shadowpulse Goo finish it. It is the best fuel for the Fuel Generator."
+			]
+			dependencies: [
+				"5405457AB75F6CD2"
+			]
+			rewards: [
+				{
+					id: "39415B65BEAE8DC1"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "432F9541C410E843"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:coal_t4"
+					}
+					count: 8
+				}
+				{
+					id: "0D680300F2A87A65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "1429B806593E3C0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2985B362275792F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:refined_t4_fluid_bucket"
+					}
+				}
+			]
+		}
+		{
+			id: "610C98C18DB47F31"
+			title: "When Goo Sleeps"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Now and then a goo falls asleep after a job. It stops, and its food floats above it. Nothing is broken: feed it again. Tier 1 eats sugar, 2 nether wart, 3 chorus fruit, 4 sculk."
+				""
+				"{\"text\": \"Helper page: Just Dire Things\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/just-dire-things.md\"}}"
+			]
+			dependencies: [
+				"6E3E93EC1428222E"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "justdirethings:gooblock_tier1"
+			}
+			rewards: [
+				{
+					id: "22C9F385194042C1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "323C05FF0A636522"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sugar"
+					}
+					count: 16
+				}
+				{
+					id: "75A75D86AB5E2321"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5D84D5A16BBF8F89"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "068543EC740A5613"
+			title: "Blazegold by Power"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"No Blazebloom Goo yet? Powah meets Just Dire Things: 2 Ferricore Ingots, a blaze rod and a gold ingot on a Powah Energizing Orb give 2 Blazegold Ingots. It wants a lot of power."
+			]
+			dependencies: [
+				"0AD838B9DB99B763"
+			]
+			rewards: [
+				{
+					id: "111CCF74AFD6A931"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4E55C84268B43AD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 2
+				}
+				{
+					id: "5C5566147025E5F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "40E4D00D0556F6C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "15563C4B30AEC84F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "justdirethings:blazegold_ingot"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3FA19D8FCB6BC40C"
+			title: "A Quarry, Three Mods"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"The RFTools Builder digs out a whole area for you. Here a GregTech Assembler (HV) makes it from a Celestigem, an Acolyte Circuit and an RFTools Machine Frame."
+				""
+				"{\"text\": \"Helper page: RFTools\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/rftools.md\"}}"
+			]
+			dependencies: [
+				"6867D6411DA66DC1"
+			]
+			rewards: [
+				{
+					id: "5A8B00941498240D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "291AB26D908F20C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:shape_card_quarry"
+					}
+				}
+				{
+					id: "7CB4415E555EAAC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "53019C688F90F9AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "28F36D496A5ECEDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "rftoolsbuilder:builder"
+					}
+				}
+			]
+		}
+		{
 			id: "3A66E9B7B06427F4"
 			title: "Show Off"
-			x: 2.212d
-			y: 7.55d
+			x: 2.3d
+			y: 11.5d
 			description: [
 				"One storage block of each dire metal. Place them where your friends must walk past."
+			]
+			dependencies: [
+				"3E8993250146504C"
 			]
 			shape: "octagon"
 			optional: true
@@ -519,641 +1362,6 @@
 					item: {
 						Count: 1b
 						id: "justdirethings:eclipsealloy_block"
-					}
-				}
-			]
-		}
-		{
-			id: "77B2C262606727B5"
-			title: "Coal, Improved"
-			x: 5.719d
-			y: 7.55d
-			description: [
-				"Tier 1 Goo turns a Coal Block into ore for Tier 1 coal. It burns longer. That is the whole joke."
-			]
-			rewards: [
-				{
-					id: "18F5D709FB88C966"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
-					id: "14D213477CC3E886"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:coal_block"
-					}
-					count: 4
-				}
-				{
-					id: "0FA2524AD3A30874"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 3
-				}
-			]
-			tasks: [
-				{
-					id: "5074E30CB921361B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coal_t1"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "7C2688CF0F0B8EB1"
-			title: "Coal, Improved Again"
-			x: 8.906d
-			y: 7.55d
-			description: [
-				"Feed a Tier 1 coal block to Tier 2 Goo."
-			]
-			dependencies: [
-				"77B2C262606727B5"
-			]
-			rewards: [
-				{
-					id: "461D9EA07DCF24BF"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "74604AB499D2D290"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coalblock_t1"
-					}
-					count: 2
-				}
-				{
-					id: "5E8C232618E5A4C1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "47CC7ABF1C64E99D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0823CDA2D0D4E45D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coal_t2"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "176EE51858D87DCF"
-			title: "Coal, Now With Ambition"
-			x: 8.906d
-			y: 9.8d
-			description: [
-				"Feed a Tier 2 coal block to Tier 3 Goo."
-			]
-			dependencies: [
-				"7C2688CF0F0B8EB1"
-			]
-			rewards: [
-				{
-					id: "4D9831AD0C9EDAD2"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "4C92FB883A0871E6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coalblock_t2"
-					}
-					count: 2
-				}
-				{
-					id: "5F664A54DE7BE126"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "64619D4EC1C3B49E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "11657660EED0D836"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coal_t3"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "3177FBCE744E00D3"
-			title: "The Final Coal"
-			x: 5.719d
-			y: 9.8d
-			description: [
-				"Feed a Tier 3 coal block to Tier 4 Goo. One piece smelts more than your whole base did last week."
-			]
-			dependencies: [
-				"176EE51858D87DCF"
-			]
-			rewards: [
-				{
-					id: "4D570E1D665CBF9A"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "7D374FA4A8FD8B3D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coalblock_t3"
-					}
-					count: 2
-				}
-				{
-					id: "2528A6DA40783689"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "20DB9451F5D67146"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "702A773AEA15B88D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coal_t4"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "2519799DB87F1813"
-			title: "Battery Not Included"
-			x: 11.775d
-			y: 7.55d
-			description: [
-				"A furnace in your pocket that charges your gear. Your pants are now a power plant."
-			]
-			rewards: [
-				{
-					id: "775786549DD3CD88"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "7C642F4BCA005436"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coal_t1"
-					}
-					count: 16
-				}
-				{
-					id: "00835CFE6430CA29"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "7412E100349212BA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:pocket_generator"
-					}
-				}
-			]
-		}
-		{
-			id: "50397C56A2AA6DEB"
-			title: "Burn It"
-			x: 14.325d
-			y: 7.55d
-			description: [
-				"The Tier 1 Generator burns anything that burns. Dire coal burns best."
-			]
-			shape: "hexagon"
-			rewards: [
-				{
-					id: "5B7F7409F0AFF7FA"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "4E199B93C3D0B515"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coal_t1"
-					}
-					count: 32
-				}
-				{
-					id: "4B5631B11D13B5BB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 4
-				}
-			]
-			tasks: [
-				{
-					id: "072878AE96BEF5DF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:generatort1"
-					}
-				}
-			]
-		}
-		{
-			id: "70AFD276A8D69BF7"
-			title: "Burn It, But Wet"
-			x: 11.775d
-			y: 9.8d
-			description: [
-				"The fluid generator burns refined dire fuel. Each fuel tier burns longer than the last."
-			]
-			shape: "hexagon"
-			rewards: [
-				{
-					id: "359FF71A9FE89092"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "0FA6CE6FDE1753F9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bucket"
-					}
-					count: 4
-				}
-				{
-					id: "39E9EB62BAAA42E1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "2AD2A004A26ED5F9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "6310ED4AE9941A28"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:generatorfluidt1"
-					}
-				}
-			]
-		}
-		{
-			id: "7DB1CBE4564D9272"
-			title: "Wireless, Somehow"
-			x: 14.325d
-			y: 9.8d
-			description: [
-				"The Energy Transmitter sends power to machines and to other transmitters nearby. No cables. No questions."
-			]
-			rewards: [
-				{
-					id: "51B775430276280A"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "23BE346B54BB28CA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:redstone_block"
-					}
-					count: 8
-				}
-				{
-					id: "0C52F5426C454D15"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "33BB7012120E8D49"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "71EFC4A8E6A41B0E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:energytransmitter"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "078D7DE29156E485"
-			title: "Shapeshifting Water"
-			x: 16.875d
-			y: 7.55d
-			description: [
-				"Throw a Polymorphic Catalyst into a water source. The water is now something else. Science has no comment."
-			]
-			rewards: [
-				{
-					id: "5DAFB1C1FCDAA149"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "3840F2CE8C147979"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:polymorphic_catalyst"
-					}
-					count: 4
-				}
-				{
-					id: "258BA7CDCB81724F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "321C105C4DB0B604"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "641F52CDF8C60B91"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:polymorphic_fluid_bucket"
-					}
-				}
-			]
-		}
-		{
-			id: "3F30DC88E4AE923A"
-			title: "Refined Taste"
-			x: 19.425d
-			y: 7.55d
-			description: [
-				"Throw Tier 2 coal into polymorphic fluid, then let Tier 2 Goo refine it. Generator fuel, freshly squeezed."
-			]
-			dependencies: [
-				"078D7DE29156E485"
-			]
-			rewards: [
-				{
-					id: "4EE834FAD7B4D658"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "565909382AC58B5A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bucket"
-					}
-					count: 2
-				}
-				{
-					id: "63DB58AEF7E9357E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "298660D585702E91"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "31CEB9E5871AE87C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:refined_t2_fluid_bucket"
-					}
-				}
-			]
-		}
-		{
-			id: "5405457AB75F6CD2"
-			title: "More Refined"
-			x: 19.425d
-			y: 9.8d
-			description: [
-				"Tier 3 coal into refined Tier 2 fuel, then Tier 3 Goo to finish it."
-			]
-			dependencies: [
-				"3F30DC88E4AE923A"
-			]
-			rewards: [
-				{
-					id: "2A88E79FDE17C823"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "6C44F22A29B2DAB3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coal_t3"
-					}
-					count: 8
-				}
-				{
-					id: "53556773B86816DA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "127F5B50910FBB42"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "224F70D35AD84DDA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:refined_t3_fluid_bucket"
-					}
-				}
-			]
-		}
-		{
-			id: "33E9857078C8754F"
-			title: "Most Refined"
-			x: 16.875d
-			y: 9.8d
-			description: [
-				"Tier 4 coal, refined Tier 3 fuel, Tier 4 Goo. Your generator will write you a thank-you note."
-			]
-			dependencies: [
-				"5405457AB75F6CD2"
-			]
-			shape: "diamond"
-			rewards: [
-				{
-					id: "39415B65BEAE8DC1"
-					type: "xp_levels"
-					xp_levels: 12
-				}
-				{
-					id: "432F9541C410E843"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:coal_t4"
-					}
-					count: 8
-				}
-				{
-					id: "0D680300F2A87A65"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "1429B806593E3C0F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "2985B362275792F1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "justdirethings:refined_t4_fluid_bucket"
 					}
 				}
 			]

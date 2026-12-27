@@ -18,6 +18,8 @@ import dev.omega.sithcompanion.item.CriticItem;
 import dev.omega.sithcompanion.item.OopsItem;
 import dev.shadowsoffire.apotheosis.ench.asm.EnchHooks;
 import dev.shadowsoffire.apotheosis.ench.library.EnchLibraryTile;
+import io.netty.buffer.Unpooled;
+import java.util.List;
 import java.util.UUID;
 import java.util.function.Consumer;
 import net.minecraft.core.BlockPos;
@@ -25,9 +27,12 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.network.FriendlyByteBuf;
+import net.minecraft.network.protocol.game.ClientboundCustomPayloadPacket;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.entity.animal.Wolf;
@@ -40,16 +45,23 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.EnchantmentInstance;
 import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.CakeBlock;
 import net.minecraft.world.level.block.DispenserBlock;
 import net.minecraft.world.level.block.JukeboxBlock;
 import net.minecraft.world.level.block.entity.JukeboxBlockEntity;
 import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
+import net.minecraftforge.common.ForgeConfigSpec;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.common.util.FakePlayer;
 import net.minecraftforge.event.AnvilUpdateEvent;
+import net.minecraftforge.event.TickEvent;
+import net.minecraftforge.event.entity.player.PlayerWakeUpEvent;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.level.BlockEvent;
 import net.minecraftforge.fml.LogicalSide;
@@ -88,6 +100,18 @@ public class CompanionTests {
     // ---- crafting in the world
 
     @GameTest(template = "box")
+    public static void chestsKnowTheDay(GameTestHelper t) {
+        for (String line : List.of("2026-12-25 christmas", "2026-12-23 null", "2026-12-31 new_year", "2027-01-01 new_year", "2027-02-14 valentine",
+            "2027-03-28 easter", "2027-03-26 easter", "2027-03-25 null", "2028-04-16 easter", "2029-04-01 fools", "2027-05-04 sith", "2027-07-04 july",
+            "2027-10-31 halloween", "2026-11-26 thanksgiving", "2027-11-25 thanksgiving", "2027-11-26 null", "2027-08-10 null")) {
+            String[] p = line.split(" ");
+            String look = Season.of(java.time.LocalDate.parse(p[0]));
+            t.assertTrue(p[1].equals(String.valueOf(look)), p[0] + " is " + look);
+        }
+        t.succeed();
+    }
+
+    @GameTest(template = "box")
     public static void lightningCraftsAndKeepsTheRest(GameTestHelper h) {
         drop(h, Items.CLAY_BALL, 9);
         drop(h, Items.BRICK, 8);
@@ -99,6 +123,16 @@ public class CompanionTests {
             check(h, count(h, Items.CLAY_BALL) == 1 && count(h, Items.BRICK) == 0, "one clay ball stays");
             h.succeed();
         });
+    }
+
+    /** Without this no player can join: the book is one message. */
+    @GameTest(template = "box")
+    public static void aBookLargerThanOneMegabyteGoesOut(GameTestHelper h) {
+        var book = new FriendlyByteBuf(Unpooled.wrappedBuffer(new byte[5_000_000]));
+        var wire = new FriendlyByteBuf(Unpooled.buffer());
+        new ClientboundCustomPayloadPacket(new ResourceLocation("ftbquests:book"), book).write(wire);
+        check(h, new ClientboundCustomPayloadPacket(wire).getData().readableBytes() == 5_000_000, "all of it arrives");
+        h.succeed();
     }
 
     @GameTest(template = "box")
@@ -209,6 +243,8 @@ public class CompanionTests {
 
     private static void withQuest(GameTestHelper h, dev.ftb.mods.ftblibrary.config.Tristate consumes, Consumer<Object[]> then) {
         ServerQuestFile f = ServerQuestFile.INSTANCE;
+        // the file is saved after the test, so the last run left its quests here
+        for (Chapter old : List.copyOf(f.getAllChapters())) f.deleteObject(old.id);
         ServerPlayer p = player(h);
         var team = FTBTeamsAPI.api().getManager().getTeamForPlayerID(p.getUUID()).orElse(null);
         if (team == null) {
@@ -229,7 +265,7 @@ public class CompanionTests {
         try {
             then.accept(new Object[] {p, f.getOrCreateTeamData(team), q});
         } finally {
-            f.deleteObject(c.id); // the file is saved, and the next run would find it
+            f.deleteObject(c.id);
         }
     }
 
@@ -427,6 +463,7 @@ public class CompanionTests {
         ItemStack a = new ItemStack(small), b = new ItemStack(large);
         check(h, small.choose(a, h.getLevel(), new ItemStack(Items.COBBLESTONE)), "chooses");
         check(h, !small.choose(a, h.getLevel(), new ItemStack(cobble(1))), "one filter, first tier only");
+        check(h, cobble(1).getDescription().equals(cobble(1).getName(new ItemStack(cobble(1)))), "the list of chosen items shows " + cobble(1).getDescription());
         check(h, large.choose(b, h.getLevel(), new ItemStack(Items.COBBLESTONE)) && !large.choose(b, h.getLevel(), new ItemStack(Items.STICK)), "a stick has no tiers");
         for (int i = 0; i < 4; i++) p.getInventory().add(new ItemStack(Items.COBBLESTONE, 60));
         for (int i = 0; i < 3; i++) p.getInventory().add(new ItemStack(cobble(1), i < 2 ? 64 : 31));
@@ -448,6 +485,140 @@ public class CompanionTests {
         f.insertItem(0, new ItemStack(Items.EXPERIENCE_BOTTLE, 3), false);
         long n = ((FountainBlock.Tile) h.getBlockEntity(MID)).points();
         check(h, n == 2 * 160 * 160 + 21, "points " + n);
+        h.succeed();
+    }
+
+    /** Breaks the block like a player with this in hand. Returns what fell out. */
+    private static int breakBlock(GameTestHelper h, ServerPlayer p, Block b, ItemStack tool) {
+        h.setBlock(MID, b);
+        p.setItemInHand(InteractionHand.MAIN_HAND, tool);
+        p.gameMode.destroyBlock(h.absolutePos(MID));
+        p.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
+        return drops(h).stream().mapToInt(e -> e.getItem().getCount()).sum();
+    }
+
+    private static java.util.List<ItemEntity> drops(GameTestHelper h) {
+        return h.getLevel().getEntitiesOfClass(ItemEntity.class, new AABB(h.absolutePos(MID)).inflate(3));
+    }
+
+    /** Gravel drops flint now and then. The button must want what really fell, not a second roll of the dice. */
+    @GameTest(template = "box")
+    public static void oopsWantsWhatReallyDropped(GameTestHelper h) {
+        ServerPlayer p = player(h);
+        for (int i = 0; i < 60; i++) {
+            breakBlock(h, p, Blocks.GRAVEL, ItemStack.EMPTY);
+            check(h, OopsItem.undo(p).equals("done"), "round " + i + ", on the ground: " + drops(h));
+            check(h, drops(h).isEmpty(), "nothing stays behind: " + drops(h));
+        }
+        check(h, breakBlock(h, p, Blocks.STONE, ItemStack.EMPTY) == 0, "a bare hand gets nothing from stone");
+        check(h, OopsItem.undo(p).equals("done"), "so there is nothing to pay");
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
+    public static void oopsTakesTheExperienceBack(GameTestHelper h) {
+        ServerPlayer p = player(h);
+        breakBlock(h, p, Blocks.EMERALD_ORE, new ItemStack(Items.IRON_PICKAXE)); // 3 to 7 points
+        check(h, OopsItem.undo(p).equals("drops"), "the experience is still on the ground");
+        p.giveExperiencePoints(7);
+        check(h, OopsItem.undo(p).equals("done"), "undo with the emerald and the points");
+        long left = FountainBlock.points(p);
+        h.getLevel().getEntitiesOfClass(net.minecraft.world.entity.ExperienceOrb.class, new AABB(h.absolutePos(MID)).inflate(4)).forEach(o -> o.discard());
+        check(h, left <= 4, "at least 3 points are paid, left " + left);
+        h.succeed();
+    }
+
+    private static void place(GameTestHelper h, ServerPlayer p, Item what) {
+        p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(what));
+        BlockPos floor = h.absolutePos(MID.below());
+        p.getMainHandItem().useOn(new UseOnContext(p, InteractionHand.MAIN_HAND, new BlockHitResult(Vec3.atCenterOf(floor), Direction.UP, floor, false)));
+    }
+
+    @GameTest(template = "box")
+    public static void oopsTakesBackAPlacedBlock(GameTestHelper h) {
+        ServerPlayer p = player(h);
+        place(h, p, Items.CAKE);
+        h.assertBlockPresent(Blocks.CAKE, MID);
+        h.setBlock(MID, Blocks.CAKE.defaultBlockState().setValue(CakeBlock.BITES, 3));
+        check(h, OopsItem.undo(p).equals("changed"), "half a cake is not a cake");
+        h.setBlock(MID, Blocks.AIR);
+        place(h, p, Items.STONE);
+        check(h, OopsItem.undo(p).equals("done") && p.getInventory().countItem(Items.STONE) == 1, "the stone comes back");
+        p.gameMode.changeGameModeForPlayer(GameType.CREATIVE);
+        place(h, p, Items.STONE);
+        String said = OopsItem.undo(p);
+        check(h, said.equals("done") && h.getBlockState(MID).isAir(), "in creative too, got " + said);
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
+    public static void oopsNeedsARealNight(GameTestHelper h) {
+        ServerPlayer p = player(h);
+        ItemStack b = new ItemStack(Companion.OOPS.get());
+        b.setDamageValue(5);
+        p.getInventory().add(b);
+        MinecraftForge.EVENT_BUS.post(new PlayerWakeUpEvent(p, false, true));
+        check(h, p.getInventory().getItem(0).getDamageValue() == 5, "lying down and getting up is not sleep");
+        MinecraftForge.EVENT_BUS.post(new PlayerWakeUpEvent(p, false, false));
+        check(h, p.getInventory().getItem(0).getDamageValue() == 0, "a night is");
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
+    public static void criticPaysOnceADayEvenAfterDeath(GameTestHelper h) {
+        ServerPlayer p = player(h), again = player(h);
+        for (int x = 3; x <= 5; x++) for (int y = 1; y <= 5; y++) for (int z = 3; z <= 5; z++) h.setBlock(new BlockPos(x, y, z), x == 4 && z == 4 && y > 1 && y < 5 ? Blocks.AIR : Blocks.OAK_PLANKS);
+        Companion.CRITIC.get().use(h.getLevel(), p, InteractionHand.MAIN_HAND);
+        again.restoreFrom(p, false);
+        check(h, again.getPersistentData().toString().contains("SithCritic"), "remembers the visit: " + again.getPersistentData());
+        h.succeed();
+    }
+
+    /** Look at a friend and crouch. */
+    @GameTest(template = "box")
+    public static void crouchingAtAFriendIsAHighFive(GameTestHelper h) {
+        ServerPlayer a = player(h), b = player(h);
+        b.setPos(a.position().add(0, 0, 2));
+        h.getLevel().addFreshEntity(a);
+        h.getLevel().addFreshEntity(b);
+        a.setYRot(0); // south
+        b.setYRot(180);
+        for (ServerPlayer p : new ServerPlayer[] {a, b}) {
+            p.setShiftKeyDown(true);
+            WorldCrafting.dance(new TickEvent.PlayerTickEvent(TickEvent.Phase.END, p));
+        }
+        boolean both = a.hasEffect(MobEffects.LUCK) && b.hasEffect(MobEffects.LUCK);
+        a.discard();
+        b.discard();
+        check(h, both, "two raised hands are a high five");
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
+    public static void fountainKeepsPointsWhenMoved(GameTestHelper h) {
+        h.setBlock(MID, Companion.FOUNTAIN.get());
+        h.getLevel().destroyBlock(h.absolutePos(MID), true);
+        check(h, !drops(h).get(0).getItem().hasTag(), "an empty one stacks");
+        drops(h).forEach(e -> e.discard());
+        h.setBlock(MID, Companion.FOUNTAIN.get());
+        ((FountainBlock.Tile) h.getBlockEntity(MID)).add(31600);
+        h.getLevel().destroyBlock(h.absolutePos(MID), true);
+        ServerPlayer p = player(h);
+        p.setPos(p.position().add(3, 0, 0));
+        ItemStack s = drops(h).get(0).getItem().copy();
+        p.setItemInHand(InteractionHand.MAIN_HAND, s);
+        BlockPos floor = h.absolutePos(MID.below());
+        s.useOn(new UseOnContext(p, InteractionHand.MAIN_HAND, new BlockHitResult(Vec3.atCenterOf(floor), Direction.UP, floor, false)));
+        long n = ((FountainBlock.Tile) h.getBlockEntity(MID)).points();
+        check(h, n == 31600, "300 levels move with it, got " + n);
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
+    public static void badCapsAreRefused(GameTestHelper h) {
+        ForgeConfigSpec.ValueSpec caps = Config.SPEC.get("enchantmentCaps");
+        check(h, caps.test(java.util.List.of("minecraft:lure = 10")), "a level is fine");
+        for (String s : new String[] {"minecraft:lure=ten", "minecraft:lure=", "minecraft:lure=99999999999", "minecraft:lure=-1"}) check(h, !caps.test(java.util.List.of(s)), "refuses " + s);
         h.succeed();
     }
 }

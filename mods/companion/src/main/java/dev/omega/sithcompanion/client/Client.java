@@ -7,6 +7,7 @@ import dev.ftb.mods.ftbquests.quest.Quest;
 import dev.ftb.mods.ftbquests.quest.task.ItemTask;
 import dev.ftb.mods.ftbquests.quest.task.Task;
 import dev.omega.sithcompanion.Companion;
+import dev.omega.sithcompanion.Config;
 import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.ChatFormatting;
@@ -21,16 +22,19 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.minecraftforge.client.event.ScreenEvent;
+import net.minecraftforge.client.settings.KeyConflictContext;
+import net.minecraftforge.client.settings.KeyModifier;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.player.ItemTooltipEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.ForgeRegistries;
+import org.lwjgl.glfw.GLFW;
 
 /** The "explain this" key, the scrapbook screen and the quest key. */
 @Mod.EventBusSubscriber(modid = Companion.ID, value = Dist.CLIENT)
 public final class Client {
-    private static final KeyMapping EXPLAIN = new KeyMapping("key.sithcompanion.explain", InputConstants.KEY_H, "key.categories.sithcompanion");
+    private static final KeyMapping EXPLAIN = new KeyMapping("key.sithcompanion.explain", KeyConflictContext.GUI, InputConstants.Type.KEYSYM, InputConstants.KEY_H, "key.categories.sithcompanion");
     private static boolean checkedQuestKey;
 
     @Mod.EventBusSubscriber(modid = Companion.ID, value = Dist.CLIENT, bus = Mod.EventBusSubscriber.Bus.MOD)
@@ -59,7 +63,10 @@ public final class Client {
     }
 
     private static boolean held() {
-        return !EXPLAIN.isUnbound() && InputConstants.isKeyDown(Minecraft.getInstance().getWindow().getWindow(), EXPLAIN.getKey().getValue());
+        long window = Minecraft.getInstance().getWindow().getWindow();
+        InputConstants.Key key = EXPLAIN.getKey();
+        if (EXPLAIN.isUnbound() || !EXPLAIN.getKeyModifier().isActive(KeyConflictContext.GUI)) return false;
+        return key.getType() == InputConstants.Type.MOUSE ? GLFW.glfwGetMouseButton(window, key.getValue()) == GLFW.GLFW_PRESS : InputConstants.isKeyDown(window, key.getValue());
     }
 
     @SubscribeEvent
@@ -81,19 +88,35 @@ public final class Client {
     /** Shift and the key open the quest itself. */
     @SubscribeEvent
     public static void press(ScreenEvent.KeyPressed.Post e) {
-        if (!EXPLAIN.matches(e.getKeyCode(), e.getScanCode()) || !Screen.hasShiftDown()) return;
-        if (!(e.getScreen() instanceof AbstractContainerScreen<?> s) || s.getSlotUnderMouse() == null) return;
+        if (EXPLAIN.matches(e.getKeyCode(), e.getScanCode())) openQuest(e.getScreen());
+    }
+
+    @SubscribeEvent
+    public static void click(ScreenEvent.MouseButtonPressed.Post e) {
+        if (EXPLAIN.matchesMouse(e.getButton())) openQuest(e.getScreen());
+    }
+
+    private static void openQuest(Screen screen) {
+        if (!Screen.hasShiftDown()) return;
+        if (!(screen instanceof AbstractContainerScreen<?> s) || s.getSlotUnderMouse() == null) return;
         List<Quest> q = wanted(s.getSlotUnderMouse().getItem());
         if (!q.isEmpty()) ClientQuestFile.openBookToQuestObject(q.get(0).id);
     }
 
-    /** FTB Quests ships without a key. It gets L; vanilla uses that for advancements, which the quests replace. */
+    /** Once: the waypoint key of JourneyMap moves to Ctrl+B. FTB Quests ships without a key. It gets L once; vanilla uses that for advancements, which the quests replace. */
     @SubscribeEvent
     public static void questKey(TickEvent.ClientTickEvent e) {
         Minecraft mc = Minecraft.getInstance();
         if (checkedQuestKey || mc.player == null) return;
         checkedQuestKey = true;
         KeyMapping quests = FTBQuestsClient.KEY_QUESTS;
+        if (Config.QUEST_KEY_GIVEN.get()) return;
+        Config.QUEST_KEY_GIVEN.set(true);
+        Config.QUEST_KEY_GIVEN.save();
+        for (KeyMapping k : mc.options.keyMappings) // B opens the backpack, and must not ask for a waypoint too
+            if (k.getName().equals("key.journeymap.create_waypoint") && k.isDefault()) k.setKeyModifierAndCode(KeyModifier.CONTROL, k.getKey());
+        mc.options.save();
+        KeyMapping.resetMapping();
         if (quests == null || !quests.isUnbound()) return;
         InputConstants.Key l = InputConstants.Type.KEYSYM.getOrCreate(InputConstants.KEY_L);
         if (mc.options.keyAdvancements.getKey().equals(l)) mc.options.setKey(mc.options.keyAdvancements, InputConstants.UNKNOWN);

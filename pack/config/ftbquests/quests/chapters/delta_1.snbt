@@ -10,23 +10,38 @@
 	id: "3CD5567C914A37DF"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/delta_1.png"
 			order: -1
 		}
 	]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "74615F7B71B002FD"
+			linked_quest: "5E39E4BE8CDB2649"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "393929A2D643451A"
+			linked_quest: "0B7D08BBA277EE56"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "3927E213E8A22005"
 			title: "Two Pickaxes"
-			x: 2.213d
-			y: 4.3d
+			x: 8.8d
+			y: 4.0d
 			description: [
 				"One breaks. It always breaks at the bottom."
 			]
@@ -70,8 +85,8 @@
 		{
 			id: "5BDE2823E6C36F04"
 			title: "Snacks"
-			x: 6.037d
-			y: 4.3d
+			x: 8.2d
+			y: 5.98d
 			description: [
 				"Take more than you think."
 			]
@@ -118,8 +133,8 @@
 		{
 			id: "17F0262878E40591"
 			title: "Torches on the Left"
-			x: 6.037d
-			y: 6.55d
+			x: 8.8d
+			y: 7.96d
 			description: [
 				"Place every torch on the left wall. On the way home they are all on your right."
 			]
@@ -164,64 +179,15 @@
 			]
 		}
 		{
-			id: "1929F4F0FF2570B8"
-			title: "Take Water"
-			x: 2.213d
-			y: 6.55d
-			description: [
-				"Water turns lava into stone, stops a fire and lets you swim up a wall."
-			]
-			dependencies: [
-				"17F0262878E40591"
-			]
-			shape: "gear"
-			size: 1.35d
-			rewards: [
-				{
-					id: "3AE662E28F63BD3C"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "72CECFAFE36D05CA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:bucket"
-					}
-					count: 2
-				}
-				{
-					id: "799107893401C1E1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3C91994006B64434"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:water_bucket"
-					}
-				}
-			]
-		}
-		{
 			id: "390D0921C92950B8"
 			title: "A Stack of Anything"
-			x: 4.125d
-			y: 8.8d
+			x: 8.8d
+			y: 11.92d
 			description: [
 				"To close a hole, or to build a bridge over one."
 			]
 			dependencies: [
-				"1929F4F0FF2570B8"
+				"17F0262878E40591"
 			]
 			rewards: [
 				{
@@ -261,12 +227,62 @@
 			]
 		}
 		{
+			id: "1929F4F0FF2570B8"
+			title: "Take Water"
+			x: 8.2d
+			y: 13.9d
+			description: [
+				"Water turns lava into stone, stops a fire and lets you swim up a wall."
+			]
+			dependencies: [
+				"390D0921C92950B8"
+			]
+			rewards: [
+				{
+					id: "3AE662E28F63BD3C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "72CECFAFE36D05CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "799107893401C1E1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3C91994006B64434"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+			]
+		}
+		{
 			id: "5951E52545234429"
 			title: "Never Straight Down"
-			x: 9.544d
-			y: 4.3d
+			x: 3.8d
+			y: 13.9d
 			description: [
 				"Dig a staircase. You can walk out of a staircase."
+			]
+			dependencies: [
+				"1929F4F0FF2570B8"
 			]
 			shape: "circle"
 			icon: {
@@ -308,8 +324,8 @@
 		{
 			id: "00E822B3E99BA0DD"
 			title: "Listen"
-			x: 12.731d
-			y: 4.3d
+			x: 4.4d
+			y: 11.92d
 			description: [
 				"Water, lava, zombies: you hear a cave before you see it."
 			]
@@ -355,8 +371,8 @@
 		{
 			id: "018A4581D973F39E"
 			title: "Gravel Falls"
-			x: 12.731d
-			y: 6.55d
+			x: 4.4d
+			y: 7.96d
 			description: [
 				"Hold a torch under it: a falling block breaks on a torch."
 			]
@@ -403,8 +419,8 @@
 		{
 			id: "01336485897CBB96"
 			title: "Below Zero"
-			x: 9.544d
-			y: 6.55d
+			x: 3.8d
+			y: 5.98d
 			description: [
 				"Under height zero the stone turns dark and hard. Diamonds like it there."
 			]
@@ -451,14 +467,16 @@
 		{
 			id: "2E4B6E978911FF50"
 			title: "Bedrock"
-			x: 11.137d
-			y: 8.8d
+			x: 4.4d
+			y: 4.0d
 			description: [
 				"The floor of the world. Nothing breaks it. Almost nothing."
 			]
 			dependencies: [
 				"01336485897CBB96"
 			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "3341685C12B3A7FE"
@@ -500,10 +518,13 @@
 		{
 			id: "09E6C403851B57A1"
 			title: "An Old Mine"
-			x: 15.919d
-			y: 4.3d
+			x: 1.6d
+			y: 13.9d
 			description: [
 				"Rails, cobwebs, chests in carts. The small spiders are the bad ones."
+			]
+			dependencies: [
+				"5951E52545234429"
 			]
 			rewards: [
 				{
@@ -541,10 +562,13 @@
 		{
 			id: "5609D4318F57A987"
 			title: "The Green Cave"
-			x: 19.106d
-			y: 4.3d
+			x: 6.6d
+			y: 11.92d
 			description: [
 				"Glow berries, moss and axolotls. The nicest place under the ground."
+			]
+			dependencies: [
+				"00E822B3E99BA0DD"
 			]
 			rewards: [
 				{
@@ -582,10 +606,13 @@
 		{
 			id: "175D874149ADC6EC"
 			title: "The Pointed Cave"
-			x: 15.919d
-			y: 6.55d
+			x: 3.8d
+			y: 9.94d
 			description: [
 				"Look up. Do not stand below the thing you looked at."
+			]
+			dependencies: [
+				"018A4581D973F39E"
 			]
 			rewards: [
 				{
@@ -623,10 +650,13 @@
 		{
 			id: "17EA83B2D47543DA"
 			title: "A Crystal Egg"
-			x: 19.106d
-			y: 6.55d
+			x: 1.6d
+			y: 5.98d
 			description: [
 				"A round shell of basalt, full of amethyst."
+			]
+			dependencies: [
+				"01336485897CBB96"
 			]
 			rewards: [
 				{
@@ -667,11 +697,15 @@
 		{
 			id: "162A0D57E25E1E1E"
 			title: "The Quiet Place"
-			x: 15.919d
-			y: 8.8d
+			x: 6.0d
+			y: 5.98d
 			description: [
 				"Blue plants, no monsters. Crouch. Do not run, do not open anything. Leave."
 			]
+			dependencies: [
+				"01336485897CBB96"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -718,10 +752,13 @@
 		{
 			id: "1DDBAAD7BD676000"
 			title: "A Cage That Turns"
-			x: 19.106d
-			y: 8.8d
+			x: 8.2d
+			y: 9.94d
 			description: [
 				"It makes monsters until you light it up. Do not break it: later it becomes a farm."
+			]
+			dependencies: [
+				"17F0262878E40591"
 			]
 			rewards: [
 				{
@@ -765,10 +802,13 @@
 		{
 			id: "430C03E2A0B76CA8"
 			title: "A Ladder"
-			x: 1.575d
-			y: 12.05d
+			x: 11.0d
+			y: 11.92d
 			description: [
 				"It also holds back water."
+			]
+			dependencies: [
+				"390D0921C92950B8"
 			]
 			rewards: [
 				{
@@ -810,10 +850,13 @@
 		{
 			id: "7928EF1B8BCE9EF4"
 			title: "A Rope"
-			x: 4.125d
-			y: 12.05d
+			x: 10.4d
+			y: 9.94d
 			description: [
 				"Hang it from the top. Click it to make it longer."
+			]
+			dependencies: [
+				"430C03E2A0B76CA8"
 			]
 			rewards: [
 				{
@@ -854,10 +897,13 @@
 		{
 			id: "7AAC2C67DB583F20"
 			title: "Slow Falling"
-			x: 6.675d
-			y: 12.05d
+			x: 10.4d
+			y: 13.9d
 			description: [
 				"Water below you works too, if you aim well."
+			]
+			dependencies: [
+				"1929F4F0FF2570B8"
 			]
 			rewards: [
 				{
@@ -898,10 +944,13 @@
 		{
 			id: "565E4C28E69FEADE"
 			title: "Light From Far Away"
-			x: 9.225d
-			y: 12.05d
+			x: 6.6d
+			y: 7.96d
 			description: [
 				"It throws torches where you look."
+			]
+			dependencies: [
+				"17F0262878E40591"
 			]
 			rewards: [
 				{
@@ -942,10 +991,13 @@
 		{
 			id: "50E43ABA7B68ABD3"
 			title: "See in the Dark"
-			x: 11.775d
-			y: 12.05d
+			x: 10.4d
+			y: 5.98d
 			description: [
 				"A golden carrot in an awkward potion. Or buy twenty minutes in the shop."
+			]
+			dependencies: [
+				"5BDE2823E6C36F04"
 			]
 			shape: "circle"
 			icon: {
@@ -987,10 +1039,13 @@
 		{
 			id: "7C56A3CA557C75ED"
 			title: "A Lamp on Your Head"
-			x: 14.325d
-			y: 12.05d
+			x: 11.0d
+			y: 7.96d
 			description: [
-				"The Glowing Helmet lights the way."
+				"The Vision Helmet lets you see in the dark. Right-click turns it on and off. The glowstone in it is from the Nether, see Theta."
+			]
+			dependencies: [
+				"50E43ABA7B68ABD3"
 			]
 			rewards: [
 				{
@@ -1031,10 +1086,13 @@
 		{
 			id: "1008BA104C82C2D2"
 			title: "Home, Now"
-			x: 16.875d
-			y: 12.05d
+			x: 6.6d
+			y: 4.0d
 			description: [
 				"Type /home. First type /sethome where you live."
+			]
+			dependencies: [
+				"2E4B6E978911FF50"
 			]
 			shape: "circle"
 			icon: {
@@ -1076,10 +1134,13 @@
 		{
 			id: "1215CD6671D7C1E0"
 			title: "Lost Something?"
-			x: 19.425d
-			y: 12.05d
+			x: 11.0d
+			y: 4.0d
 			description: [
 				"If things go wrong you keep your bag. The next cave is not worse for it."
+			]
+			dependencies: [
+				"3927E213E8A22005"
 			]
 			shape: "circle"
 			icon: {

@@ -10,28 +10,45 @@
 	id: "1805DF0CFE564BA8"
 	images: [
 		{
-			x: 10.5d
-			y: 4.425d
-			width: 24.5d
-			height: 10.325d
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/psi_2.png"
 			order: -1
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "47EC32521114B823"
+			linked_quest: "55453BBADBFCF5D0"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "67F47D58222DD2AE"
+			linked_quest: "665EE6E99C9EB33A"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "3FBCE422D3989625"
 			title: "Matter Press"
-			x: 1.575d
-			y: 4.3d
+			x: 2.6d
+			y: 9.15d
 			description: [
-				"160 of one thing go in, one comes out. It takes items by hand, hopper or pipe. A redstone signal makes it open them again."
+				"Iron ingots in the corners, a piston on top, a hopper below, GregTech bronze plates at both sides of an anvil. Place it anywhere. It counts what you give it: every 160 of one thing become one pressed item."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "4E585FF3BEB442E1"
@@ -71,10 +88,12 @@
 		{
 			id: "6069038F8F02B61B"
 			title: "Pressed"
-			x: 4.125d
-			y: 4.3d
+			x: 4.578d
+			y: 11.3d
 			description: [
-				"160 cobblestone in one slot. Your chests can breathe."
+				"Right-click the press with cobblestone in your hand. 160 cobblestone become one Pressed Cobblestone. Right-click with an empty hand to take out what is done. Your chests can breathe."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
 			]
 			dependencies: [
 				"3FBCE422D3989625"
@@ -116,15 +135,267 @@
 			]
 		}
 		{
-			id: "6C3391D834FC7BBD"
-			title: "Dense"
-			x: 4.125d
-			y: 6.55d
+			id: "4C04E6E57EDA0EDC"
+			title: "Hopper In, Chest Out"
+			x: 6.556d
+			y: 9.15d
 			description: [
-				"160 of those: 25,600 in one item. It still opens again."
+				"Put a hopper on top of the press, and a hopper with a chest under it. Empty your pockets into the top hopper after a mining trip; the pressed items drop into the chest."
+				""
+				"{\"text\": \"Helper page: Level 1: Hoppers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/hoppers.md\"}}"
 			]
 			dependencies: [
 				"6069038F8F02B61B"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:hopper"
+			}
+			rewards: [
+				{
+					id: "009E47C0245875E0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "41B76AF26DB4AAEC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "6B870FCD0F5FF1F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "26D44C20E90F7D70"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1539CC1B93FE7622"
+			title: "Empty It Now and Then"
+			x: 8.533d
+			y: 11.3d
+			description: [
+				"The press holds only so much. When it is full it stops taking items, and the hopper above it fills up instead. Take out what is done after each trip, and keep the pile moving."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"4C04E6E57EDA0EDC"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "sithcompanion:matter_press"
+			}
+			rewards: [
+				{
+					id: "779B68536E97054A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "469785F0560661E0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "149E63F99E11F5D9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7AA3C201EADAAAE8"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1B70F99528A7D8BB"
+			title: "Open It Again"
+			x: 10.511d
+			y: 9.15d
+			description: [
+				"Give the press a redstone signal: a lever on its side is enough. Now it opens pressed items instead of making them. Put a Pressed Cobblestone in and the cobblestone comes back. Turn the lever off before you press again."
+			]
+			dependencies: [
+				"1539CC1B93FE7622"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:lever"
+			}
+			rewards: [
+				{
+					id: "0EF3538327FE1E92"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "574F59CF811917AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lever"
+					}
+					count: 2
+				}
+				{
+					id: "1F10AC4F36487740"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "344ADDEFA1F4DCFC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "114871E251F4BC52"
+			title: "Pressed Iron"
+			x: 12.489d
+			y: 11.3d
+			description: [
+				"Metals press too: 160 iron ingots become one Pressed Iron. Tin, lead, nickel and other GregTech metals work as well, and the same metal from two mods counts together."
+			]
+			dependencies: [
+				"1B70F99528A7D8BB"
+			]
+			rewards: [
+				{
+					id: "1217AA7FA1AED17B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3954812DC1F593D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 32
+				}
+				{
+					id: "13625FF17D486F34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7152448150EA7239"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:iron_ingot_1"
+					}
+				}
+			]
+		}
+		{
+			id: "10CF9E86D586613A"
+			title: "Steel by the Block"
+			x: 14.467d
+			y: 9.15d
+			description: [
+				"Drop one Pressed Iron and one Pressed Coal on the floor next to TNT, and light it. One Pressed Steel lands nearby: 160 steel from one bang. Only one of each on the floor, and stand back."
+			]
+			dependencies: [
+				"114871E251F4BC52"
+			]
+			rewards: [
+				{
+					id: "3B899BA846CC45B8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2389ED8E00F9A589"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 8
+				}
+				{
+					id: "06886467B5060F68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "30008BFC99CCE8B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3A8B3675DF31244C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:steel_ingot_1"
+					}
+				}
+			]
+		}
+		{
+			id: "6C3391D834FC7BBD"
+			title: "Dense"
+			x: 16.444d
+			y: 11.3d
+			description: [
+				"Feed the press 160 Pressed Cobblestone. That is 25,600 cobblestone in one item, and it still opens again with the lever."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"10CF9E86D586613A"
 			]
 			rewards: [
 				{
@@ -172,18 +443,78 @@
 			]
 		}
 		{
-			id: "6092E62E91BFCA94"
-			title: "Collapsed"
-			x: 1.575d
-			y: 6.55d
+			id: "4E5F616873044D04"
+			title: "Two Singularities"
+			x: 18.422d
+			y: 9.15d
 			description: [
-				"409,600, and there is no way back. This is what an endless ME cell is made of."
+				"Throw a dense metal, like Dense Iron, and one AE2 singularity into the void below the End islands. Two metal singularities for Extended Crafting come back. No power needed. Do not jump after them."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
 			dependencies: [
 				"6C3391D834FC7BBD"
 			]
-			shape: "octagon"
-			size: 1.35d
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "extendedcrafting:singularity"
+			}
+			rewards: [
+				{
+					id: "2548596F4F8292AC"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "76E668776CCB77C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+				}
+				{
+					id: "58725EDF45C0760C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "40EF95CB516776D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "44B7BEE66C08DC1B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6092E62E91BFCA94"
+			title: "Collapsed"
+			x: 20.4d
+			y: 11.3d
+			description: [
+				"Feed the press 16 Dense Cobblestone: 409,600 cobblestone in one item. There is no way back, and only the press does this step. It is what an endless ME cell is made of."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"4E5F616873044D04"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "7E757290B19D8A04"
@@ -232,10 +563,15 @@
 		{
 			id: "1CBA9A352498A7A0"
 			title: "Pocket Compactor"
-			x: 6.994d
-			y: 4.3d
+			x: 4.675d
+			y: 13.45d
 			description: [
-				"Right-click it with an item. It presses that item while you mine, and leaves one stack for building."
+				"Leather, a piston, bronze plates, a redstone block and a chest: press R for the shape. Right-click it with an item to choose that item. Carry it while you mine: it presses it and leaves one stack loose for building."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"6069038F8F02B61B"
 			]
 			shape: "hexagon"
 			rewards: [
@@ -277,15 +613,16 @@
 		{
 			id: "32A60AD0588F50C4"
 			title: "Three Pockets"
-			x: 10.181d
-			y: 4.3d
+			x: 5.643d
+			y: 15.8d
 			description: [
-				"The same, for three kinds of item."
+				"It presses three kinds of item, and it turns Pressed into Dense too. Sophisticated Backpacks, Mekanism and Botania parts go into it: press R."
 			]
 			dependencies: [
 				"1CBA9A352498A7A0"
 			]
 			shape: "hexagon"
+			size: 1.1d
 			rewards: [
 				{
 					id: "107C55748F2EA3A3"
@@ -334,15 +671,16 @@
 		{
 			id: "4BA2501E1DA7E9E5"
 			title: "Seven Pockets"
-			x: 8.587d
-			y: 6.55d
+			x: 3.3d
+			y: 15.8d
 			description: [
-				"Seven pockets that never fill up."
+				"Seven kinds of item that never fill up. It wants an Adept Circuit, AE2 singularities, atomic alloy and a draconium core. It never collapses anything: that one-way step stays in the press."
 			]
 			dependencies: [
-				"32A60AD0588F50C4"
+				"1CBA9A352498A7A0"
 			]
 			shape: "hexagon"
+			size: 1.1d
 			rewards: [
 				{
 					id: "5F74C1567DE2E6BD"
@@ -388,118 +726,15 @@
 			]
 		}
 		{
-			id: "10CF9E86D586613A"
-			title: "Steel by the Block"
-			x: 14.325d
-			y: 4.3d
-			description: [
-				"Pressed iron and pressed coal, one TNT, 160 steel."
-			]
-			rewards: [
-				{
-					id: "3B899BA846CC45B8"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "2389ED8E00F9A589"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:tnt"
-					}
-					count: 8
-				}
-				{
-					id: "06886467B5060F68"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 5
-				}
-				{
-					id: "30008BFC99CCE8B8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3A8B3675DF31244C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sithcompanion:steel_ingot_1"
-					}
-				}
-			]
-		}
-		{
-			id: "4E5F616873044D04"
-			title: "Two Singularities"
-			x: 18.15d
-			y: 4.3d
-			description: [
-				"Drop a dense metal and an AE2 singularity into the void. Two metal singularities come back. No power needed."
-			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "extendedcrafting:singularity"
-			}
-			rewards: [
-				{
-					id: "2548596F4F8292AC"
-					type: "xp_levels"
-					xp_levels: 15
-				}
-				{
-					id: "76E668776CCB77C2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2:singularity"
-					}
-				}
-				{
-					id: "58725EDF45C0760C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-				}
-				{
-					id: "40EF95CB516776D1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "44B7BEE66C08DC1B"
-					type: "checkmark"
-				}
-			]
-		}
-		{
 			id: "23A27B953373500F"
 			title: "A Very Bad Smell"
-			x: 16.237d
-			y: 6.55d
+			x: 18.325d
+			y: 13.45d
 			description: [
-				"One dense rotten flesh in the Experience Fountain is about 230 levels."
+				"Put one Dense Rotten Flesh in the Experience Fountain. It turns into about 230 levels. The fountain is in the Eta chapter. Open a window."
+			]
+			dependencies: [
+				"6C3391D834FC7BBD"
 			]
 			rewards: [
 				{
@@ -543,6 +778,627 @@
 						Count: 1b
 						id: "sithcompanion:rotten_flesh_2"
 					}
+				}
+			]
+		}
+		{
+			id: "72E3246F42CD4B35"
+			title: "Your Own Meteorite"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"AE2 meets the press: drop one Pressed Cobblestone and one ender pearl next to TNT and light it. 64 sky stone blocks land nearby."
+			]
+			dependencies: [
+				"6069038F8F02B61B"
+			]
+			rewards: [
+				{
+					id: "13099F1E3A82721F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0F87D1401B88D9FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2
+				}
+				{
+					id: "591021F5552A9128"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7B4EF2C0C6D316BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:sky_stone_block"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "03CDEEA1C055175B"
+			title: "Mana Doubles It"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Botania meets the press: throw one Pressed Wheat into a full mana pool. 64 loaves of bread come out, more than the 53 you get by hand. Mana kneads the dough and leaves nothing on the floor."
+			]
+			dependencies: [
+				"6069038F8F02B61B"
+			]
+			rewards: [
+				{
+					id: "6C69AB1DBAE0386A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2ACFBC7E1015A367"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+				{
+					id: "6496C8F708EC95A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "71894FDEEAECB34A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "1C245DEE3CE90BDC"
+			title: "Bronze by the Crate"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Three Pressed Copper and one Pressed Tin, anywhere in a crafting grid, make four Pressed Bronze. That is 640 bronze ingots for GregTech's steam machines."
+			]
+			dependencies: [
+				"114871E251F4BC52"
+			]
+			rewards: [
+				{
+					id: "602B13201BA42914"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "40BD30222E4DE0C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:copper_ingot"
+					}
+					count: 32
+				}
+				{
+					id: "7E01B2F3300413C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6CCBB792561C44DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:bronze_ingot_1"
+					}
+				}
+			]
+		}
+		{
+			id: "18F5B2891BA9F9A1"
+			title: "Powah Mixes Metals"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"Powah meets the press: Pressed Gold and Pressed Silver in the Energizing Orb make two Pressed Electrum. Press R on it for the power it wants."
+			]
+			dependencies: [
+				"114871E251F4BC52"
+			]
+			rewards: [
+				{
+					id: "4D46EE5E1283A79F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "75C8E42283E4BA2F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:crystal_blazing"
+					}
+					count: 2
+				}
+				{
+					id: "704209D26B6DEA32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1DA8865038E5F1E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "02670D445FD2D887"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:electrum_ingot_1"
+					}
+				}
+			]
+		}
+		{
+			id: "528F28F32CB3087C"
+			title: "A Wall of Glass"
+			x: 2.4d
+			y: 4.0d
+			description: [
+				"Industrial Foregoing meets AE2: in the Dissolution Chamber, one Pressed Sand, seven quartz and a bucket of water make 64 quartz glass."
+			]
+			dependencies: [
+				"4C04E6E57EDA0EDC"
+			]
+			rewards: [
+				{
+					id: "059CB5CB68868DE8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "12A4DF26B79CF355"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 16
+				}
+				{
+					id: "4F111DF9E9CA4126"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "7D8726C4500AB88A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1338ADB2358CE6A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:quartz_glass"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "2B7C165C038438D7"
+			title: "A Real Potato Battery"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"GregTech meets Powah: a GregTech Assembler turns Pressed Potato, four copper ingots and eight iron nuggets into a basic Powah battery. It holds real power."
+			]
+			dependencies: [
+				"4C04E6E57EDA0EDC"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "3A28C947E3003030"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3DB211A0D1E4969E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:potato"
+					}
+					count: 16
+				}
+				{
+					id: "46C1751A66434847"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "76BC25A2D1F311AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "powah:battery_basic"
+					}
+				}
+			]
+		}
+		{
+			id: "195D6004D2F10ADB"
+			title: "Obsidian for a Reactor"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"Mekanism's Combiner: one Pressed Obsidian and one enriched diamond give 64 refined obsidian dust. That is a whole reactor frame."
+			]
+			dependencies: [
+				"1539CC1B93FE7622"
+			]
+			rewards: [
+				{
+					id: "6F57FDDFC1686298"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6631D806890980A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:obsidian"
+					}
+					count: 16
+				}
+				{
+					id: "6ACAA96BEBFA8C56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "10946D34F5D8338F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "28409FFBA80D13CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:dust_refined_obsidian"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "12283D801984E7DC"
+			title: "A Dark Floor"
+			x: 7.986d
+			y: 15.8d
+			description: [
+				"Blood Magic meets the press: one Pressed Dirt on the Blood Altar gives 16 cursed earth from Mini Utilities. Monsters spawn on it in the dark."
+				""
+				"{\"text\": \"Helper page: Mini Utilities\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/miniutilities.md\"}}"
+			]
+			dependencies: [
+				"1539CC1B93FE7622"
+			]
+			rewards: [
+				{
+					id: "2208A7F02E16850F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "72DEBA22BCC900D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:dirt"
+					}
+					count: 32
+				}
+				{
+					id: "6A53360C928125CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7AE3AAAD52898C55"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "miniutilities:cursed_earth"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "661FC39271928AB5"
+			title: "Carbon by the Stack"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Mekanism's Enrichment Chamber turns one Pressed Coal into 64 enriched carbon. Pressed Redstone and Pressed Diamond work the same way."
+			]
+			dependencies: [
+				"10CF9E86D586613A"
+			]
+			rewards: [
+				{
+					id: "6B990E27C376DEE1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6978B5DEB735E19F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 32
+				}
+				{
+					id: "03F7CF4F10D934AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4CD5C70CDD239C50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:enriched_carbon"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "6C6731B33528C7C1"
+			title: "Wither Bones"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"One Pressed Bone on the Blood Altar gives two Wither Skeleton skulls. The altar needs a higher tier for this: press R on the skull to see which."
+			]
+			dependencies: [
+				"1B70F99528A7D8BB"
+			]
+			rewards: [
+				{
+					id: "0EACB25CD5C112B8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "337444A0E953D6B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 32
+				}
+				{
+					id: "08771C33AAFC3DA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4B08C5C13E877AEE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "24FCBD1973CB226F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wither_skeleton_skull"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "1DF8977D2DE58898"
+			title: "Bookshelves"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"A GregTech Assembler turns Pressed Sugar Cane and Pressed Leather into 64 bookshelves. An enchanting room in one craft."
+			]
+			dependencies: [
+				"1B70F99528A7D8BB"
+			]
+			rewards: [
+				{
+					id: "481538D4C859B750"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6AA575E4F46516CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+				{
+					id: "1F8482F8DFC1B5C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "732D59D9330CA0CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bookshelf"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "7B45BD93CC6731A7"
+			title: "Pearls Go Bang"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"AE2 meets the press: drop one Pressed Ender Pearl and one fluix block next to TNT. Four AE2 singularities land nearby, for the void trick or for quantum links."
+			]
+			dependencies: [
+				"4E5F616873044D04"
+			]
+			rewards: [
+				{
+					id: "11B767462136E7CF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7047AA6318390E21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 2
+				}
+				{
+					id: "67B5E85DEA604843"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1BBD107C77698FDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "52D9D8A3605D3C41"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:singularity"
+					}
+					count: 4L
 				}
 			]
 		}

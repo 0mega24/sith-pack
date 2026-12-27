@@ -1,0 +1,1315 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "pi_3"
+	group: "1254D4FEA1EE87CC"
+	icon: {
+		Count: 1b
+		id: "mysticalagriculture:harvester"
+	}
+	id: "515A4BAF1098298D"
+	images: [
+		{
+			x: 11.5d
+			y: 9.0d
+			width: 26.833d
+			height: 21.0d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/pi_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "711A225B71258AB6"
+			linked_quest: "5829C727D1E11628"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "66F07CC71D6590F1"
+			linked_quest: "01BFB37D1E178D02"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "4B2C21395FCB160D"
+			linked_quest: "0E7BE2AEFF643407"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "67B7E4B5C0CC6C55"
+			title: "A Seed in a Pot"
+			x: 2.6d
+			y: 9.15d
+			description: [
+				"A Botany Pot grows a seed without a field. Put the soil in first, then the seed. These seeds want essence farmland of their tier or higher, plain farmland will not do. Craft it: a hoe, the essence and dirt."
+				""
+				"{\"text\": \"Helper page: The Job: Farm and Pots\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/farm.md\"}}"
+			]
+			rewards: [
+				{
+					id: "1FB28C72E25230C8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5DEFEF01D291A3A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 8
+				}
+				{
+					id: "17590DF6D8BD5D80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4D837F4D3CDD4323"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanypots:terracotta_botany_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "70E557A5013E1FDA"
+			title: "A Pot That Empties"
+			x: 4.825d
+			y: 11.3d
+			description: [
+				"A Hopper Botany Pot drops its harvest into the chest or hopper right below it. Place the chest first, then the pot on top."
+				""
+				"{\"text\": \"Helper page: The Job: Farm and Pots\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/farm.md\"}}"
+			]
+			dependencies: [
+				"67B7E4B5C0CC6C55"
+			]
+			rewards: [
+				{
+					id: "1AD677F6B249AD2B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "31D3D58A0542186C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+				{
+					id: "5E4EF94A6484EDB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2BCAF62E0AB04212"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanypots:terracotta_hopper_botany_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "24E308CFA6A35FB4"
+			title: "A Row of Pots"
+			x: 7.05d
+			y: 9.15d
+			description: [
+				"Four hopper pots, four seeds, and the right essence farmland in each. Iron wants Tertium Farmland. One pot grows one seed: for more iron, make more pots."
+				""
+				"{\"text\": \"Helper page: The Job: Farm and Pots\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/farm.md\"}}"
+			]
+			dependencies: [
+				"70E557A5013E1FDA"
+			]
+			rewards: [
+				{
+					id: "19918BF7208B1566"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6AE44F8CD446A6A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+					count: 4
+				}
+				{
+					id: "4E9B85B3995F7EAF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3810E82942B607A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanypots:terracotta_hopper_botany_pot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "61B6FD3E7E6A5060"
+			title: "Machine Frame"
+			x: 9.275d
+			y: 11.3d
+			description: [
+				"Craft the frame. It is the core of every Mystical machine: the reprocessor, the harvester and the soul extractor."
+			]
+			dependencies: [
+				"24E308CFA6A35FB4"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "2D3D05445AD97476"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0B019E3A31716D97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "35CBD02D679EF909"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5445E15AC506D205"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:machine_frame"
+					}
+				}
+			]
+		}
+		{
+			id: "58270C6C244E170F"
+			title: "The Harvester"
+			x: 11.5d
+			y: 9.15d
+			description: [
+				"It wants Soulium Ingots, see the next page. It cuts the three by three field in front of it and plants again. Stand in the field when you place it, so its front looks at the crops. Same height as the crops. Then give it coal."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-agriculture.md\"}}"
+			]
+			dependencies: [
+				"61B6FD3E7E6A5060"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "03103191CCC8F3DC"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6FBA9EA62AD7BA96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 8
+				}
+				{
+					id: "323BC0BFD1E5763A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1BB5470E27AAEE9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:harvester"
+					}
+				}
+			]
+		}
+		{
+			id: "5951BD6C36150F33"
+			title: "Seed Reprocessor"
+			x: 13.725d
+			y: 11.3d
+			description: [
+				"It turns one spare seed into two of its essence. The recipe wants Soulium Ingots, so do the next page first."
+			]
+			dependencies: [
+				"58270C6C244E170F"
+			]
+			rewards: [
+				{
+					id: "3CA728E5CCF11601"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1DFB07089743BF6C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 4
+				}
+				{
+					id: "5E51D979FC526032"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5445B65C740CFF32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:seed_reprocessor"
+					}
+				}
+			]
+		}
+		{
+			id: "47B22A6E846747BB"
+			title: "Machine Upgrade"
+			x: 15.95d
+			y: 9.15d
+			description: [
+				"Put an Inferium Machine Upgrade in a Mystical machine and it works faster. A harvester also reaches further. Press U on the upgrade to see where it fits."
+			]
+			dependencies: [
+				"5951BD6C36150F33"
+			]
+			rewards: [
+				{
+					id: "59AEF0692A02EF9F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3883F965087DE95B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prudentium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "0B82DBA0796AA1BA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7AD42163325E34CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "5E00BA27E7B9210A"
+			title: "Into the Network"
+			x: 18.175d
+			y: 11.3d
+			description: [
+				"Applied Energistics meets your pots: put an Import Bus on the chest under them. Everything they grow goes into your ME system. No network yet? See Sigma."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
+			]
+			dependencies: [
+				"47B22A6E846747BB"
+			]
+			rewards: [
+				{
+					id: "26FFCAB4FBB49071"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6ACBA680E7E9C36F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 16
+				}
+				{
+					id: "4FEFE70AE5711B90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4321DCE2A412BC88"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:import_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "588503087294DC20"
+			title: "The Farm Feeds You"
+			x: 20.4d
+			y: 9.15d
+			description: [
+				"Grow iron in pots, let the import bus pull it in, and find the essence in your terminal. You never have to walk to the field again."
+			]
+			dependencies: [
+				"5E00BA27E7B9210A"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "4E43D03AF006ED8C"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "27567A460267CB59"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prosperity_seed_base"
+					}
+					count: 2
+				}
+				{
+					id: "37CAD764ED5F59D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "69B166383B62E7F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "72D11BD4BEB837BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:iron_essence"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "50A3E14409B9CC5E"
+			title: "What Goes in a Pot"
+			x: 2.4d
+			y: 13.45d
+			description: [
+				"Search a seed in EMI and press U: if a Botany Pot shows up, the seed grows in a pot, and you see which soil it wants."
+				""
+				"{\"text\": \"Helper page: The Job: Farm and Pots\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/farm.md\"}}"
+			]
+			dependencies: [
+				"67B7E4B5C0CC6C55"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "botanypots:terracotta_botany_pot"
+			}
+			rewards: [
+				{
+					id: "3E3787EA70886B80"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6E90B0582C567558"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat_seeds"
+					}
+					count: 8
+				}
+				{
+					id: "54D289079D7144DB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "710A85DF449E9462"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4B391CBE6F8BBFC5"
+			title: "Essence While Asleep"
+			x: 2.4d
+			y: 6.0d
+			description: [
+				"Inferium Seeds on Inferium Farmland in a hopper pot make essence day and night. The cheapest farm here, and you need lots of essence."
+				""
+				"{\"text\": \"Helper page: Mystical Agriculture\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/mystical-agriculture.md\"}}"
+			]
+			dependencies: [
+				"67B7E4B5C0CC6C55"
+			]
+			rewards: [
+				{
+					id: "48BF0529FCF413D4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7BFF8B9DC69303F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_seeds"
+					}
+					count: 2
+				}
+				{
+					id: "466926349C766E08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "46A4E1B1AD2EA3AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 64L
+				}
+			]
+		}
+		{
+			id: "13927A50C0B65599"
+			title: "A Farm in the Cellar"
+			x: 2.4d
+			y: 4.0d
+			description: [
+				"Pots need no water, so they fit anywhere: under the house, in a wall, on a shelf."
+				""
+				"{\"text\": \"Helper page: The Job: Farm and Pots\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/farm.md\"}}"
+			]
+			dependencies: [
+				"67B7E4B5C0CC6C55"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "botanypots:terracotta_hopper_botany_pot"
+			}
+			rewards: [
+				{
+					id: "6CA0CD7BFFA344C6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "181A333B20A1D748"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+				{
+					id: "22779A0D789E4739"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5BD9DB017C233739"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "50E1FC8E25343D16"
+			title: "Many Pots, One Chest"
+			x: 4.675d
+			y: 13.45d
+			description: [
+				"A pot only fills the block right under it. Put a hopper under each pot and point all hoppers into one chest."
+				""
+				"{\"text\": \"Helper page: Level 1: Hoppers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/hoppers.md\"}}"
+			]
+			dependencies: [
+				"70E557A5013E1FDA"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:hopper"
+			}
+			rewards: [
+				{
+					id: "3DC6BF8CF05909CC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "039781C6EED31AE2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+					count: 2
+				}
+				{
+					id: "469DBED940772631"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7A6E2EE7E56B7715"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "358A05A37A8DD7E1"
+			title: "Diamonds in a Pot"
+			x: 6.95d
+			y: 13.45d
+			description: [
+				"Diamond seeds work in a pot too, on Supremium Farmland. A small pot, a big smile."
+			]
+			dependencies: [
+				"24E308CFA6A35FB4"
+			]
+			rewards: [
+				{
+					id: "4836534C12F4B172"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7006570E8D274066"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+				}
+				{
+					id: "1C058128862797A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0A5FBF925342C4DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7EF206FA6948AA6D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:diamond_essence"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "094C0EF7497B0294"
+			title: "Essence Furnace"
+			x: 9.225d
+			y: 13.45d
+			description: [
+				"The Inferium Furnace cooks faster than a normal furnace, and each tier is faster again."
+			]
+			dependencies: [
+				"61B6FD3E7E6A5060"
+			]
+			rewards: [
+				{
+					id: "5A7765905AF28465"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1494F2796644CC70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "3225E653DB191DBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "487B906C11626D89"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_furnace"
+					}
+				}
+			]
+		}
+		{
+			id: "6C22889154EC59E6"
+			title: "Fuel for Machines"
+			x: 13.775d
+			y: 13.45d
+			description: [
+				"Mystical machines burn fuel in a fuel slot, like a furnace. Coal blocks last long. Mystical Agradditions adds essence coal: each tier burns twice as long as the one before."
+			]
+			dependencies: [
+				"58270C6C244E170F"
+			]
+			rewards: [
+				{
+					id: "3A793F082427AED6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4F5C683DFF93DF19"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal_block"
+					}
+					count: 4
+				}
+				{
+					id: "0534930AFC41D0D6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "46B08A0343DF120B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagradditions:inferium_coal"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "0C9F2CF15093CAC0"
+			title: "Where the Harvest Goes"
+			x: 11.5d
+			y: 13.45d
+			description: [
+				"The harvester keeps what it cuts inside. Put a hopper or a pipe under it so the harvest flows into a chest. It is a good place for spare seeds too."
+				""
+				"{\"text\": \"Helper page: Level 1: Hoppers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/hoppers.md\"}}"
+			]
+			dependencies: [
+				"58270C6C244E170F"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:hopper"
+			}
+			rewards: [
+				{
+					id: "6ED877B6344ECBD5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6EEC8AFA3FA8A567"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:hopper"
+					}
+				}
+				{
+					id: "33793C960DDAD842"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7C1464C3783A0CAF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3A1CB508FAEF8DFF"
+			title: "Plant Gatherer"
+			x: 12.671d
+			y: 15.8d
+			description: [
+				"Industrial Foregoing meets Mystical Agriculture: the Plant Gatherer harvests these crops too, and runs on power instead of coal. It needs Plastic, see chapter Upsilon."
+			]
+			dependencies: [
+				"58270C6C244E170F"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "68F855B649B572CB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5BB36FAD00E5A2C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 16
+				}
+				{
+					id: "6BEA39AA5D3681A5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "62384706803988AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plant_gatherer"
+					}
+				}
+			]
+		}
+		{
+			id: "00CBBCE9E6E7922D"
+			title: "Plant Sower"
+			x: 10.329d
+			y: 15.8d
+			description: [
+				"The Industrial Foregoing Plant Sower plants seeds back into the field. Pair it with the gatherer. It needs Plastic too."
+			]
+			dependencies: [
+				"3A1CB508FAEF8DFF"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "095590D52E6647A0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2A17DD8E463A245A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_seeds"
+					}
+					count: 4
+				}
+				{
+					id: "6D87CC839565278C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "136A7C8524DE3F24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "industrialforegoing:plant_sower"
+					}
+				}
+			]
+		}
+		{
+			id: "79CCE707D3D9545A"
+			title: "Seeds to the Machine"
+			x: 15.014d
+			y: 15.8d
+			description: [
+				"Pipez meets Mystical Agriculture: run an item pipe from the harvest chest into the reprocessor, and spare seeds turn into essence by themselves."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"5951BD6C36150F33"
+			]
+			rewards: [
+				{
+					id: "6075A79C5916AB59"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "53A80F6609B48D4B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 16
+				}
+				{
+					id: "3CE43C59319E40B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0BCDDEC1E9017730"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:item_pipe"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "181C765158CAE729"
+			title: "A Better Upgrade"
+			x: 16.05d
+			y: 13.45d
+			description: [
+				"Each tier of upgrade is faster than the last. Press R on the Prudentium Machine Upgrade."
+			]
+			dependencies: [
+				"47B22A6E846747BB"
+			]
+			rewards: [
+				{
+					id: "6FC6C7819D2C5909"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "573162EB6A535625"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:tertium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "24C9DE2F83BBAD36"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "22E001CC2FBC475A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prudentium_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "64972161ADA492AD"
+			title: "Top Upgrade"
+			x: 17.357d
+			y: 15.8d
+			description: [
+				"The Supremium Machine Upgrade. Your machines are now in a hurry."
+			]
+			dependencies: [
+				"181C765158CAE729"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "119012369692BB7D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "5D4BEB6205AF374F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "5AE7A66277C1ACFC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4407D838CFDA252D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "015A3CA81C525231"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "32C46AF79300B1E9"
+			title: "Look, Do Not Take"
+			x: 19.7d
+			y: 15.8d
+			description: [
+				"A Storage Bus on the chest lets the network see what is inside without moving it. Use it instead of the import bus if you like your chest full."
+			]
+			dependencies: [
+				"5E00BA27E7B9210A"
+			]
+			rewards: [
+				{
+					id: "6ACC74044B86DE94"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "06EC00FAB904362E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 16
+				}
+				{
+					id: "4FCA6C5298E851CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6D6F30620CF275D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:storage_bus"
+					}
+				}
+			]
+		}
+		{
+			id: "6918CDF0905C8446"
+			title: "Search for Essence"
+			x: 18.325d
+			y: 13.45d
+			description: [
+				"Open the terminal and type essence. Every kind your pots grow is there, and the number keeps rising."
+				""
+				"{\"text\": \"Helper page: Your First Network\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper ae2/first-network.md\"}}"
+			]
+			dependencies: [
+				"32C46AF79300B1E9"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "ae2:terminal"
+			}
+			rewards: [
+				{
+					id: "13ED2AD3CF3A23A5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6DA48E24EBFB1408"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:prudentium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "1064D65F93AE1B7B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3B3094E0927B5002"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3AB40ECAF382933C"
+			title: "Ingots on Request"
+			x: 20.6d
+			y: 13.45d
+			description: [
+				"Make a crafting pattern that turns Iron Essence into iron ingots. Put it in a Pattern Provider with a Molecular Assembler beside it. Now the network crafts iron when you ask."
+				""
+				"{\"text\": \"Helper page: Level 4: Make It When Asked\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-order.md\"}}"
+			]
+			dependencies: [
+				"32C46AF79300B1E9"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "02C387EB55E179C4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "01AAC4CBECA45FC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "09530D5BD4AAF86E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1D23FDC9DC170313"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7862D53C5491E55D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_provider"
+					}
+				}
+				{
+					id: "4D0DD3BAF9E10454"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:molecular_assembler"
+					}
+				}
+			]
+		}
+	]
+	title: "The Small Farm Factory"
+}

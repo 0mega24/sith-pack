@@ -10,7 +10,7 @@ from math import ceil
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data/tacz.json"
-DUMP = Path(__file__).parent.parent / "out/recipe_dump.json"  # from server_scripts/recipe_dump.js in pack/kubejs
+DUMP = Path(__file__).parent.parent / "out/recipe_dump.json"  # written by recipes/recipe_dump.js, see CONTRIBUTING.md
 IRON, COPPER, POWDER = "forge:ingots/iron", "forge:ingots/copper", "forge:gunpowder"
 STARTER = 30  # iron; a gun at or below this keeps its vanilla recipe
 CLASSES = {  # class: (part, mod that makes it, guns). Every gun not named is a rifle

@@ -7,6 +7,7 @@ import java.util.HashSet;
 import java.util.Set;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
@@ -88,8 +89,10 @@ public class CriticItem extends Item {
             }
             p.displayClientMessage(Component.translatable("sithcompanion.critic.score", n, Component.translatable("sithcompanion.critic." + level.random.nextInt(COMPLAINTS))), false);
             long day = level.getDayTime() / 24000 + 1;
-            if (p.getPersistentData().getLong("SithCritic") != day) {
-                p.getPersistentData().putLong("SithCritic", day);
+            CompoundTag kept = p.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG); // the rest is lost with a death
+            if (kept.getLong("SithCritic") != day) {
+                kept.putLong("SithCritic", day);
+                p.getPersistentData().put(Player.PERSISTED_NBT_TAG, kept);
                 Item coin = ForgeRegistries.ITEMS.getValue(new ResourceLocation("kubejs", "bronze_coin"));
                 if (coin != null) ItemHandlerHelper.giveItemToPlayer(p, new ItemStack(coin, n));
             }

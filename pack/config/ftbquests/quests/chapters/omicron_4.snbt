@@ -1,0 +1,1264 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "omicron_4"
+	group: "17D4DB4495E608DE"
+	icon: {
+		Count: 1b
+		id: "evilcraft:dark_gem"
+	}
+	id: "6E9D0BD002289D2F"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/omicron_4.png"
+			order: -1
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "3AE8FBFA23D5D898"
+			linked_quest: "57DFD4E07803849E"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "4B107504D4ED39BD"
+			title: "Dark Dig"
+			x: 14.2d
+			y: 4.0d
+			description: [
+				"EvilCraft is a mod of dark magic that runs on blood. It starts with Dark Ore deep underground. Mine it for Dark Gems."
+				""
+				"{\"text\": \"Helper page: EvilCraft\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/evilcraft.md\"}}"
+			]
+			rewards: [
+				{
+					id: "05FFD1556143F6D1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "30DFC2E609A1BEAA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "68FE2B2E940851B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7D516FFC83397502"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "52FBD7E9491EEC01"
+			title: "Origins of Darkness"
+			x: 14.8d
+			y: 5.98d
+			description: [
+				"Origins of Darkness is the EvilCraft guide book. It has no recipe: look in dungeon chests, or feed a Darkened Apple to an animal and throw a plain book at what rises from it. Every block here has its page in there."
+			]
+			dependencies: [
+				"4B107504D4ED39BD"
+			]
+			rewards: [
+				{
+					id: "517A2EF450A51A77"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "584DF81A892D2767"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 2
+				}
+				{
+					id: "35BA56E87F68FF0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1B09FA0A91E53973"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:origins_of_darkness"
+					}
+				}
+			]
+		}
+		{
+			id: "72439433E40259F4"
+			title: "Blood Collector"
+			x: 14.2d
+			y: 7.96d
+			description: [
+				"Keep the Blood Extractor in your inventory, and it fills with blood when you kill mobs. Blood is the fuel of every EvilCraft machine. Do not spill it on the carpet."
+				""
+				"{\"text\": \"Helper page: EvilCraft\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/evilcraft.md\"}}"
+			]
+			dependencies: [
+				"52FBD7E9491EEC01"
+			]
+			rewards: [
+				{
+					id: "6C4C8711845CA705"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1F18A63C634C30DD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_spike"
+					}
+					count: 16
+				}
+				{
+					id: "4BD1E132C996CF1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0402119F9C31A4E8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:blood_extractor"
+					}
+				}
+			]
+		}
+		{
+			id: "4A20A9429EF43677"
+			title: "Dark Tank"
+			x: 14.8d
+			y: 9.94d
+			description: [
+				"The Dark Tank stores blood. Pour your Blood Extractor into it, and put it next to the Blood Infuser later on."
+				""
+				"{\"text\": \"Helper page: EvilCraft\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/evilcraft.md\"}}"
+			]
+			dependencies: [
+				"72439433E40259F4"
+			]
+			rewards: [
+				{
+					id: "728F355C1EA33EE2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0EA6FD65606AD6FC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 2
+				}
+				{
+					id: "438DB89AAE062D01"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5774F58159311D57"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_tank"
+					}
+				}
+			]
+		}
+		{
+			id: "67433ADC2E6BE487"
+			title: "Hardened Blood"
+			x: 14.2d
+			y: 11.92d
+			description: [
+				"Place the blood of a full Blood Extractor on the floor and wait until it dries to Hardened Blood. Right-click that with flint and steel to break it into shards. The Blood Infuser needs eight."
+			]
+			dependencies: [
+				"4A20A9429EF43677"
+			]
+			rewards: [
+				{
+					id: "5E0BC99DD3513790"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1C25C056FB4EDB3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flint_and_steel"
+					}
+				}
+				{
+					id: "45AC8A41BE6DE403"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "63B1AEF6891D4543"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:hardened_blood_shard"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "7ED8F672259EB433"
+			title: "Dark Power Gem"
+			x: 14.8d
+			y: 13.9d
+			description: [
+				"A Dark Power Gem is a Dark Gem charged with blood. Throw a Dark Gem in a pool of five blood blocks. Or light TNT next to a Dark Gem and a Blank Slate. The Blood Infuser and most EvilCraft machines need one."
+			]
+			dependencies: [
+				"67433ADC2E6BE487"
+			]
+			rewards: [
+				{
+					id: "366B64969617C9CC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "11EC73A478349ACE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4
+				}
+				{
+					id: "7A2901E4A1EEC01D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4070E843E41EAF93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_power_gem"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "07C2A5505155B799"
+			title: "Infusion Confusion"
+			x: 19.2d
+			y: 13.9d
+			description: [
+				"The Blood Infuser crafts with blood. Fill it with blood, put the item in, and wait. Press U on the infuser to see its recipes. Its core takes eight Hardened Blood Shards and a Dark Power Gem."
+				""
+				"{\"text\": \"Helper page: EvilCraft\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/evilcraft.md\"}}"
+			]
+			dependencies: [
+				"7ED8F672259EB433"
+			]
+			rewards: [
+				{
+					id: "588829D53A218A45"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "634D7C28D4DE2739"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_power_gem"
+					}
+					count: 2
+				}
+				{
+					id: "403ECF611C3AB141"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "1C9E19A94ADC6B6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:blood_infuser"
+					}
+				}
+			]
+		}
+		{
+			id: "5C262EB122FEB8B4"
+			title: "Ghost Hunting"
+			x: 18.6d
+			y: 11.92d
+			description: [
+				"Wear the Vengeance Ring to see Vengeance Spirits, the angry ghosts of killed mobs. Swords do not hurt them. Only the Piercing Vengeance Focus does, and it takes End Crystals and chorus fruit. Kill three, once you have been to the End."
+			]
+			dependencies: [
+				"07C2A5505155B799"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "32A5E8A7EFB6B1BF"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "53983000117B30BE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 8
+				}
+				{
+					id: "6940D682028DBE98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "17E584D4CC4F8E4E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6E2B1FDEFBFA498B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:vengeance_ring"
+					}
+				}
+				{
+					id: "3EC3EC2C78A34EE9"
+					type: "kill"
+					entity: "evilcraft:vengeance_spirit"
+					value: 3L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"evilcraft:vengeance_spirit"}
+					}
+				}
+			]
+		}
+		{
+			id: "23D6B7E46D12E33C"
+			title: "Box of Closure"
+			x: 19.2d
+			y: 9.94d
+			description: [
+				"The Box of Eternal Closure keeps a Vengeance Spirit inside. It takes crushed Dark Gems, two Potions of Weakness and an ender chest. Put it down and push a spirit to it with the beam of a Vengeance Focus."
+			]
+			dependencies: [
+				"5C262EB122FEB8B4"
+			]
+			rewards: [
+				{
+					id: "746E3F2A387B8C94"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "29197F32C92281CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4
+				}
+				{
+					id: "0D48D80EA4196031"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0FDA1516C057B129"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:box_of_eternal_closure"
+					}
+				}
+			]
+		}
+		{
+			id: "1D024C56412B941D"
+			title: "Promises"
+			x: 18.6d
+			y: 7.96d
+			description: [
+				"Promises are upgrades for the Blood Infuser. Make a Bowl of Promises, then the Promise of Tenacity I, then II. With II in the infuser it can make the bricks of the next step."
+			]
+			dependencies: [
+				"23D6B7E46D12E33C"
+			]
+			rewards: [
+				{
+					id: "4F4136382F9620A9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2E61901EFDC04C4A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4
+				}
+				{
+					id: "5C555606B4644F32"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "20AD753194C2233A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:promise_tier_1"
+					}
+				}
+			]
+		}
+		{
+			id: "7F963C6C21FDED10"
+			title: "Dark Blood Bricks"
+			x: 19.2d
+			y: 5.98d
+			description: [
+				"Dark Blood Bricks are the walls of the Spirit Furnace, and it needs over thirty. Each is a Dark Brick and 1,000 mB of blood in an infuser with Tenacity II."
+			]
+			dependencies: [
+				"1D024C56412B941D"
+			]
+			rewards: [
+				{
+					id: "7E64A6E4D51C7A29"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2767353BDEC224E4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_brick"
+					}
+					count: 8
+				}
+				{
+					id: "7D5A08E36FF99E5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "29B9651C7AE35002"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_blood_brick"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "24CC8A937BAD2D5A"
+			title: "Soul Food"
+			x: 18.6d
+			y: 4.0d
+			description: [
+				"Build a hollow box of Dark Blood Bricks, 3 wide, 3 deep and 4 tall, with a 1 by 2 space inside: the size of a zombie. Put the Spirit Furnace in place of one wall brick. Give it blood and a caught spirit, and it cooks out that mob's drops."
+				""
+				"{\"text\": \"Helper page: EvilCraft\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/evilcraft.md\"}}"
+			]
+			dependencies: [
+				"7F963C6C21FDED10"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "00611938F20C5AF6"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "62F1BA469F424390"
+					type: "choice"
+					table_id: 3583678924170993602L
+				}
+				{
+					id: "7C39CC0FB4B403A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0A3E202CE581C6FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1F1A89EC887E1B3F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:spirit_furnace"
+					}
+				}
+				{
+					id: "2A3894413D9664CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_blood_brick"
+					}
+					count: 33L
+				}
+			]
+		}
+		{
+			id: "407AAE026F5F55AF"
+			title: "Crushed Dark Gem"
+			x: 16.4d
+			y: 4.0d
+			description: [
+				"Crushed Dark Gems go into the Vengeance Ring, the broom and Arcane Ashes. Press R on one to see how to crush the gems."
+			]
+			dependencies: [
+				"4B107504D4ED39BD"
+			]
+			rewards: [
+				{
+					id: "45850DB9D8BEDAFA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2C01485E9FEB015D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4
+				}
+				{
+					id: "6B4D8DDE2291739D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2FA9E4032190C233"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem_crushed"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "64F538010C159930"
+			title: "Weather Bottling"
+			x: 12.0d
+			y: 4.0d
+			description: [
+				"Dark Temples stand out in the open. Throw an empty Weather Container into the core on top of one to bottle the weather. Finally, rain in a jar."
+			]
+			dependencies: [
+				"4B107504D4ED39BD"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "15053B595D4F1A10"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "554A1B34C8D344B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:weather_container"
+					}
+					count: 2
+				}
+				{
+					id: "594D45E4F06169AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "68C060755AC47F8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "50A27FACE562FDE7"
+					type: "structure"
+					structure: "evilcraft:dark_temple"
+				}
+			]
+		}
+		{
+			id: "49344B38FFAA3080"
+			title: "Weather Machine"
+			x: 12.6d
+			y: 5.98d
+			description: [
+				"The Environmental Accumulator is the core on a Dark Temple. You cannot take it whole: when you break it, only its Core drops. The Sanguinary one, made from that Core, does the same job at home with blood."
+			]
+			dependencies: [
+				"64F538010C159930"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "1BB4FED151BDC125"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "298CC623545FD1A2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:weather_container"
+					}
+					count: 2
+				}
+				{
+					id: "42607A4C7A5CA607"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "51378D4A60BD6B7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:environmental_accumulation_core"
+					}
+				}
+			]
+		}
+		{
+			id: "1EB22B7B094716E8"
+			title: "Spiked Plate"
+			x: 12.0d
+			y: 7.96d
+			description: [
+				"Mobs that walk on the Spiked Plate get hurt, and their blood runs into a Sanguinary Pedestal right under the plate. Put one there; a plain tank does not work."
+			]
+			dependencies: [
+				"72439433E40259F4"
+			]
+			rewards: [
+				{
+					id: "55DD37D3DE5CCDC6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2E84EACED9565AE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_spike"
+					}
+					count: 8
+				}
+				{
+					id: "432CE698B7C67AC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "28B98D5100B2DD97"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:spiked_plate"
+					}
+				}
+			]
+		}
+		{
+			id: "4A594C6B0E5412C5"
+			title: "Blood Chest"
+			x: 16.4d
+			y: 7.96d
+			description: [
+				"EvilCraft helps every mod here: the Blood Chest repairs damaged tools and armor inside it with blood, tools of other mods too. Keep it filled with blood. Careful: it sometimes adds a curse."
+			]
+			dependencies: [
+				"72439433E40259F4"
+			]
+			rewards: [
+				{
+					id: "0227E63BADDCA706"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "39EEEDA6B08F1752"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:hardened_blood_shard"
+					}
+					count: 4
+				}
+				{
+					id: "5FB2FC0D99C254BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0F4B145C1F09A957"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:blood_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "7424DCC18E142CF7"
+			title: "Blood by Pipe"
+			x: 12.6d
+			y: 9.94d
+			description: [
+				"Pipez meets EvilCraft: a Pipez fluid pipe moves blood from a Dark Tank into the Blood Infuser. Use the Pipez wrench on the tank side of the pipe to make it pull."
+				""
+				"{\"text\": \"Helper page: Level 2: Pipes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/pipes.md\"}}"
+			]
+			dependencies: [
+				"4A20A9429EF43677"
+			]
+			rewards: [
+				{
+					id: "07CD2A9A397214D0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "31C882F77E7FAB93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 2
+				}
+				{
+					id: "7E4EE4291E584B3B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "527930398BEFB28A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "pipez:fluid_pipe"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5987755326A5DD25"
+			title: "Dead Wood"
+			x: 20.8d
+			y: 11.92d
+			description: [
+				"Put a dead bush in the Blood Infuser to get an Undead Sapling. It grows into an Undead Tree, and its wood makes Dark Sticks."
+			]
+			dependencies: [
+				"07C2A5505155B799"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "36D4D2A6565DD9B9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "41E1F2EAB76A29FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+				{
+					id: "357E2838F0502A28"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "033325C336A3715E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:undead_sapling"
+					}
+				}
+				{
+					id: "5C1D18C2E3045C5B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_stick"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0FF1651B0FB0E3D6"
+			title: "Blood Bank"
+			x: 21.4d
+			y: 13.9d
+			description: [
+				"Sith Companion meets EvilCraft: press 160 rotten flesh in the Matter Press, then put the pressed flesh in the Blood Infuser. Out come 32 Hardened Blood Shards. A mob farm is a blood bank."
+			]
+			dependencies: [
+				"07C2A5505155B799"
+			]
+			rewards: [
+				{
+					id: "77F1301DAA79EA1E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3F4BCE95F7DCFD6B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:rotten_flesh"
+					}
+					count: 32
+				}
+				{
+					id: "74CD377113F10950"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2F0E4433A2C7BFF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:hardened_blood_shard"
+					}
+					count: 32L
+				}
+			]
+		}
+		{
+			id: "709C51A587004325"
+			title: "Daisy Bricks"
+			x: 17.0d
+			y: 5.98d
+			description: [
+				"Botania meets EvilCraft: put brick blocks around a Pure Daisy, and they turn into Dark Bricks. Even a pure flower has bad days."
+			]
+			dependencies: [
+				"7F963C6C21FDED10"
+			]
+			rewards: [
+				{
+					id: "4C976E419AFB37B3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "655042F6F73997EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bricks"
+					}
+					count: 16
+				}
+				{
+					id: "6A6CF93D94277D4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "5C7C5B8CD34960F8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_brick"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "1BE7FD75592D4A4E"
+			title: "Witch Way Up"
+			x: 16.4d
+			y: 11.92d
+			description: [
+				"The Broom flies. It needs Crushed Dark Gems to make; press R on it. Keep it fed with blood, or your witch cruise slows to a crawl."
+				""
+				"{\"text\": \"Helper page: EvilCraft\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/evilcraft.md\"}}"
+			]
+			dependencies: [
+				"7ED8F672259EB433"
+			]
+			shape: "heart"
+			rewards: [
+				{
+					id: "333B6E78ED6DADC5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "185D3016F5CBC1C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:blood_orb_empty"
+					}
+				}
+				{
+					id: "04B590041AD8B0EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "6B82D9AE385F7AF8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2A3B8BE4733D3775"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:broom"
+					}
+				}
+			]
+		}
+		{
+			id: "2CC45C7BFB5DE842"
+			title: "Exalted Crafter"
+			x: 17.0d
+			y: 13.9d
+			description: [
+				"The Exalted Crafter is a crafting table you carry. It keeps what you leave in the grid, like a small chest."
+			]
+			dependencies: [
+				"1BE7FD75592D4A4E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "4AECD4514C077129"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "03FEB7BBE0DCDED3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 2
+				}
+				{
+					id: "1DC2BAFBA90820C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3E6A092A838A8B96"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:exalted_crafter"
+					}
+				}
+			]
+		}
+		{
+			id: "20AE55E24A859169"
+			title: "Spirit Reanimator"
+			x: 17.0d
+			y: 9.94d
+			description: [
+				"The Spirit Reanimator uses blood and a box with a spirit inside to make a spawn egg of that mob from an egg. The spirit is used up."
+			]
+			dependencies: [
+				"1BE7FD75592D4A4E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			rewards: [
+				{
+					id: "49D868785B3C9F1D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "52688ABF0D84D8C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4
+				}
+				{
+					id: "14984B0B9B4060C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "51AA753721E636AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7E5A719B64F8FAE5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:spirit_reanimator"
+					}
+				}
+			]
+		}
+	]
+	title: "EvilCraft"
+}

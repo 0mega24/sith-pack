@@ -10,28 +10,36 @@
 	id: "6BF6EA4C96E97EC3"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/psi_3.png"
 			order: -1
 		}
 	]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "79CB15CB171BAC64"
+			linked_quest: "01F5EC5D3F4699C4"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "63D8406F4E494682"
 			title: "Back in Black"
-			x: 1.757d
-			y: 4.3d
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Mix iron and black dye. Black Iron is the frame of every Extended Crafting block."
+				"Black Iron is the frame of every Extended Crafting block. It is iron and black dye: press R on the ingot for the exact recipe. Make extra, every table and crafter wants some."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
 					id: "37B30AEE9B27C525"
@@ -72,10 +80,10 @@
 		{
 			id: "15AD5AD13E404FF5"
 			title: "Glow Powder"
-			x: 4.671d
-			y: 4.3d
+			x: 11.5d
+			y: 5.3d
 			description: [
-				"Mix glowstone, redstone and gunpowder into Luminessence. Every component needs one."
+				"Luminessence is glowstone, redstone and gunpowder, mixed. Press R on it. Every Extended Crafting component needs some."
 			]
 			dependencies: [
 				"63D8406F4E494682"
@@ -120,10 +128,12 @@
 		{
 			id: "6B759BA6478D6545"
 			title: "Table Manners"
-			x: 7.586d
-			y: 4.3d
+			x: 15.518d
+			y: 6.075d
 			description: [
-				"The Basic Table has a 3x3 grid. Each higher tier is built from two of the tier before it."
+				"The Basic Table has a 3x3 grid and makes the first Extended Crafting recipes. Each bigger table is built from the one before it, so do not skip this one. Press R on it."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
 			dependencies: [
 				"15AD5AD13E404FF5"
@@ -167,10 +177,12 @@
 		{
 			id: "3E094F8D321DAFCB"
 			title: "Bigger Table"
-			x: 10.5d
-			y: 4.3d
+			x: 18.1d
+			y: 9.05d
 			description: [
-				"The Advanced Table has a 5x5 grid. Gold is its material."
+				"The Advanced Table has a 5x5 grid. It is built from two Basic Tables, so make a second one. Then right-click it, lay out the shape EMI shows, and take the result."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
 			dependencies: [
 				"6B759BA6478D6545"
@@ -212,15 +224,83 @@
 			]
 		}
 		{
-			id: "6D2A5BACD7CB225B"
-			title: "Elite Seating"
-			x: 13.414d
-			y: 4.3d
+			id: "25FCEC5BF4FF4775"
+			title: "Elite Parts"
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"The Elite Table has a 7x7 grid. Diamonds are its material."
+				"The Elite Table wants four Elite Components and one Elite Catalyst, and each Catalyst eats four more Components. In this pack the Ultimate Table wants them again, two Catalysts even. Make a pile now."
 			]
 			dependencies: [
 				"3E094F8D321DAFCB"
+			]
+			rewards: [
+				{
+					id: "27F5BA477B1FABD7"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6B09778F979354CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "23A74C921678035C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "7AABFA2B02EEFF43"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7E535C8BCFE56BD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:elite_component"
+					}
+					count: 4L
+				}
+				{
+					id: "588384A3804A16B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:elite_catalyst"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "6D2A5BACD7CB225B"
+			title: "Elite Seating"
+			x: 11.5d
+			y: 12.8d
+			description: [
+				"The Elite Table has a 7x7 grid. It wants two Advanced Tables, four Elite Components and an Elite Catalyst. Crystaltine is made on it, and so is everything after."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
+			]
+			dependencies: [
+				"25FCEC5BF4FF4775"
 			]
 			rewards: [
 				{
@@ -268,18 +348,76 @@
 			]
 		}
 		{
-			id: "48391ED9534F4E21"
-			title: "Biggest Table"
-			x: 16.329d
-			y: 4.3d
+			id: "2156BFA26C1AEE8C"
+			title: "Fancy Metal"
+			x: 7.482d
+			y: 12.025d
 			description: [
-				"The Ultimate Table has a 9x9 grid, and Avaritia's big recipes also work here. That is a table for 81."
+				"Crystaltine is made on the Elite Table or bigger, from diamonds, lapis, iron, gold and Nether Stars. Press R on the ingot for the layout. The last components want it."
 			]
 			dependencies: [
 				"6D2A5BACD7CB225B"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			rewards: [
+				{
+					id: "38FF83F70AA2DDDA"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2611AC2E0D78585B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_star"
+					}
+				}
+				{
+					id: "35BA60CE769421F9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "7242EA91C5CB5187"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "10968AC1B0A9A1A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:crystaltine_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "48391ED9534F4E21"
+			title: "Biggest Table"
+			x: 4.9d
+			y: 9.05d
+			description: [
+				"The Ultimate Table has a 9x9 grid. Here it is made from the Elite Table, the Holocron, a Lord Circuit and the elite parts: press R. Avaritia's big recipes work on it too. A table for 81."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
+			]
+			dependencies: [
+				"2156BFA26C1AEE8C"
+			]
+			shape: "gear"
+			size: 1.9d
 			rewards: [
 				{
 					id: "1AAEE09960E6FA53"
@@ -331,70 +469,17 @@
 			]
 		}
 		{
-			id: "2AF1D1DDC4335139"
-			title: "Hands Off"
-			x: 19.243d
-			y: 4.3d
-			description: [
-				"Lay out a recipe and shift-click one of the top right recipe slots to save it. Power the table, and a chest on top feeds it."
-			]
-			dependencies: [
-				"48391ED9534F4E21"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "3017F5F481C74E42"
-					type: "xp_levels"
-					xp_levels: 6
-				}
-				{
-					id: "7EB5E7C48FC5D97F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "extendedcrafting:redstone_component"
-					}
-					count: 4
-				}
-				{
-					id: "75CBDBF24463FCF1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "45F77E6E9C3E95B9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "42B964F41B28DAED"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "extendedcrafting:ultimate_auto_table"
-					}
-				}
-			]
-		}
-		{
 			id: "25CA65D8E1134215"
 			title: "Slow Cooker"
-			x: 2.213d
-			y: 7.55d
+			x: 15.357d
+			y: 4.0d
 			description: [
-				"The Ender Crafter works over time. Alternators within 3 blocks speed it up."
+				"The Ender Crafter works on its own time. Place Ender Alternators within 3 blocks of it: each one makes it faster. Ender Stars and Enhanced Ender Ingots are made here; plain ones are iron and a pearl."
 			]
+			dependencies: [
+				"6B759BA6478D6545"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -442,13 +527,112 @@
 			]
 		}
 		{
+			id: "62845924868A66D9"
+			title: "Start Small"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"The Basic Auto Table crafts one saved recipe by itself. Practice on it before you build the big ones. It needs power, and Crystaltine in its parts."
+			]
+			dependencies: [
+				"2156BFA26C1AEE8C"
+			]
+			rewards: [
+				{
+					id: "5F927D9B2C82CBFB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4DCD405CFED408BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:luminessence"
+					}
+					count: 4
+				}
+				{
+					id: "45BD46132A3E4297"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3235338EC355C2FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:basic_auto_table"
+					}
+				}
+			]
+		}
+		{
+			id: "4F55951169630890"
+			title: "Redstone Ingots"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Redstone Ingots go into flux parts and the redstone components. One is iron and redstone, in any crafting grid."
+			]
+			dependencies: [
+				"3E094F8D321DAFCB"
+			]
+			rewards: [
+				{
+					id: "168F6E87FF1B5ADF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "77E51721595339C5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:redstone_block"
+					}
+					count: 4
+				}
+				{
+					id: "0E7DF38A870F2A9F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4CF5C3FD964A5EB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:redstone_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
 			id: "7D256F8505C3D335"
 			title: "Pressure Cooker"
-			x: 6.037d
-			y: 7.55d
+			x: 20.7d
+			y: 6.5d
 			description: [
-				"Flux Crafting is like Ender Crafting, but the alternators need power. Make a Flux Star."
+				"Flux Crafting is like Ender Crafting, but its Flux Alternators need power: run a cable to each one. Make a Flux Star in it."
 			]
+			dependencies: [
+				"4F55951169630890"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -504,13 +688,66 @@
 			]
 		}
 		{
+			id: "3EC790463502DB59"
+			title: "Table in Your Pocket"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"The Handheld Crafting Table opens a 3x3 grid wherever you are. Right-click it. Good for the far end of a mine."
+			]
+			dependencies: [
+				"6B759BA6478D6545"
+			]
+			rewards: [
+				{
+					id: "2F3AEED02D0A8722"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0E11F476502854CE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:black_iron_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "3A67841CDE7C6452"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0F1FD6A899238414"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:handheld_table"
+					}
+				}
+			]
+		}
+		{
 			id: "31B544E3E9C5E3F4"
 			title: "Pedestal Party"
-			x: 4.125d
-			y: 9.8d
+			x: 20.7d
+			y: 11.5d
 			description: [
-				"Power a Crafting Core and put pedestals on its level, up to 3 blocks away."
+				"The Crafting Core is an altar: the main item goes on the core, the rest on Pedestals at the same height, up to 3 blocks away. Give the core power and it starts."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
+			dependencies: [
+				"3E094F8D321DAFCB"
+			]
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -558,15 +795,199 @@
 			]
 		}
 		{
+			id: "2AF1D1DDC4335139"
+			title: "Hands Off"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"It is built from the Ultimate Table. Lay out a recipe in an Auto Table and shift-click one of the recipe slots at the top right to save it. Give it power and put a chest on top: the chest feeds it."
+			]
+			dependencies: [
+				"48391ED9534F4E21"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "3017F5F481C74E42"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "7EB5E7C48FC5D97F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:redstone_component"
+					}
+					count: 4
+				}
+				{
+					id: "75CBDBF24463FCF1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "45F77E6E9C3E95B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42B964F41B28DAED"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:ultimate_auto_table"
+					}
+				}
+			]
+		}
+		{
+			id: "572EE378F7ECB41A"
+			title: "Stars by Magic"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Ars Nouveau meets Extended Crafting: the Enchanting Apparatus turns Luminessence, a Nether Star, a Lord Circuit and a Gaia ingot into two Ender Stars."
+			]
+			dependencies: [
+				"25CA65D8E1134215"
+			]
+			rewards: [
+				{
+					id: "7A1397154FD48859"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "7BC8BE427DF5AF65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:luminessence"
+					}
+					count: 4
+				}
+				{
+					id: "51308BBBDE1874E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "01EEC568145B8807"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6F5E7C1A56AEBD08"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:ender_star"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "40A6542AF03FBBAE"
+			title: "Tables on the Network"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"AE2 meets Extended Crafting: Packaged Auto's encoder saves a big table recipe, and the Package Crafter of that size makes it for your network. One crafter for each table size."
+				""
+				"{\"text\": \"Helper page: Packaged Auto\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/packaged-auto.md\"}}"
+			]
+			dependencies: [
+				"2AF1D1DDC4335139"
+			]
+			rewards: [
+				{
+					id: "1BF1C8D98EB5E272"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1591AD76D35080D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 4
+				}
+				{
+					id: "2F488C70478DDD0F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "0222AB792522D8BD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "02CCEA48A6DDC436"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedexcrafting:advanced_crafter"
+					}
+				}
+				{
+					id: "45C703D82906F8E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "packagedauto:encoder"
+					}
+				}
+			]
+		}
+		{
 			id: "74E128FEADBE3C1F"
 			title: "Squeeze Harder"
-			x: 9.862d
-			y: 7.55d
+			x: 15.357d
+			y: 14.0d
 			description: [
-				"The Quantum Compressor makes singularities from power, an Ultimate Catalyst and a very large stack. Breaking it destroys the items stored inside."
+				"The Quantum Compressor packs a huge pile of one material into a singularity. It needs power and an Ultimate Catalyst in its catalyst slot. Its screen shows how many it still wants."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
-			shape: "gear"
-			size: 1.35d
+			dependencies: [
+				"6D2A5BACD7CB225B"
+			]
 			rewards: [
 				{
 					id: "3477F1476C2D8941"
@@ -623,10 +1044,12 @@
 		{
 			id: "5564E2B558ADE721"
 			title: "First Singularity"
-			x: 13.687d
-			y: 7.55d
+			x: 12.786d
+			y: 14.0d
 			description: [
-				"Most singularities need 10,000 of one material. Automate the input, unless clicking is your hobby."
+				"Each one wants 10,000 of one material. AE2 meets Extended Crafting: put an Export Bus on the compressor, set to that material, and let the network feed it. Clicking is not a hobby."
+				""
+				"{\"text\": \"Helper page: Extended Crafting\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/extended-crafting.md\"}}"
 			]
 			dependencies: [
 				"74E128FEADBE3C1F"
@@ -679,16 +1102,16 @@
 		{
 			id: "4967F5E87303FD19"
 			title: "All Together Now"
-			x: 13.687d
-			y: 9.8d
+			x: 7.643d
+			y: 14.0d
 			description: [
-				"Craft every material singularity in the EMI recipe together on the Ultimate Table. Autocrafting helps a lot."
+				"Nineteen different singularities, the metals, gems and dusts, together on the Ultimate Table make the Ultimate Singularity. Press R on it for the list. Autocrafting helps a lot."
 			]
 			dependencies: [
 				"5564E2B558ADE721"
 			]
-			shape: "diamond"
-			size: 1.35d
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "71227B51AA4F53AD"
@@ -742,10 +1165,10 @@
 		{
 			id: "36691701102F7F0E"
 			title: "Forever Dense"
-			x: 9.862d
-			y: 9.8d
+			x: 2.5d
+			y: 14.0d
 			description: [
-				"In this pack the Eternal Singularity is the Ultimate Singularity put in a crafting grid. Enjoy the one easy step."
+				"In this pack the Eternal Singularity is just the Ultimate Singularity put in a crafting grid. Enjoy the one easy step."
 			]
 			dependencies: [
 				"4967F5E87303FD19"
@@ -796,65 +1219,166 @@
 			]
 		}
 		{
-			id: "2156BFA26C1AEE8C"
-			title: "Fancy Metal"
-			x: 18.15d
-			y: 7.55d
+			id: "327D4C65B1FD5618"
+			title: "Nine Dense Things"
+			x: 2.3d
+			y: 11.5d
 			description: [
-				"Make Crystaltine on an Elite Table or bigger from diamonds, lapis, iron, gold and Nether Stars."
+				"The Matter Press meets Extended Crafting: one Dense item of each of nine stones, nine crops or nine mob drops makes the Ultimate Singularity too. Press R on it and look for the other recipes."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
 			]
+			dependencies: [
+				"36691701102F7F0E"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "sithcompanion:cobblestone_2"
+			}
 			rewards: [
 				{
-					id: "38FF83F70AA2DDDA"
+					id: "702D27369BE71F34"
 					type: "xp_levels"
-					xp_levels: 6
+					xp_levels: 10
 				}
 				{
-					id: "2611AC2E0D78585B"
+					id: "6F1AF6386DECCEF8"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:nether_star"
+						id: "sithcompanion:cobblestone_1"
 					}
+					count: 4
 				}
 				{
-					id: "35BA60CE769421F9"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 6
-				}
-				{
-					id: "7242EA91C5CB5187"
+					id: "439FA1FAE7EF708B"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "72BE735E3716D885"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "10968AC1B0A9A1A4"
+					id: "06BFC17B152E52E7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "50326741B8AC7BB4"
+			title: "Components"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Every table tier has a Component and a Catalyst, and Luminessence goes into them. Press R on the Advanced Component before you build the Advanced Table."
+			]
+			dependencies: [
+				"15AD5AD13E404FF5"
+			]
+			rewards: [
+				{
+					id: "61D26ED1AA1F9238"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "12A0FCA3B7F0A3C3"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "extendedcrafting:crystaltine_ingot"
+						id: "extendedcrafting:luminessence"
+					}
+					count: 4
+				}
+				{
+					id: "0BA959284BC3A21A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2C00131CED4D4774"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:advanced_component"
 					}
 					count: 4L
 				}
 			]
 		}
 		{
+			id: "6D411B0F24EC45DE"
+			title: "Black Iron Frame"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Black Iron in the corners, glass at the sides, a Black Iron Slate in the middle. Press U on it to see which Extended Crafting blocks are built around one."
+			]
+			dependencies: [
+				"63D8406F4E494682"
+			]
+			rewards: [
+				{
+					id: "5A3418FF3DA31F40"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "458767F3385EBCAE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:black_iron_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "46834435480C45B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0443C0F3EDC67DB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "extendedcrafting:frame"
+					}
+				}
+			]
+		}
+		{
 			id: "1A4162BACDC5675E"
 			title: "Catalyst Parts"
-			x: 18.15d
-			y: 9.8d
+			x: 5.071d
+			y: 14.0d
 			description: [
-				"Put Crystaltine Components around Black Iron to make the Crystaltine Catalyst."
+				"Crystaltine Components are the parts of the top tier. Four of them help make the Crystaltine Catalyst: press R on both."
 			]
 			dependencies: [
 				"2156BFA26C1AEE8C"

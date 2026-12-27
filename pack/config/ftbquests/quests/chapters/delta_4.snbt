@@ -10,23 +10,38 @@
 	id: "049BEC1ADFD82648"
 	images: [
 		{
-			x: 10.5d
-			y: 8.3d
-			width: 24.5d
-			height: 19.367d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/delta_4.png"
 			order: -1
 		}
 	]
 	order_index: 3
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "42259BE908D05CE2"
+			linked_quest: "0F62ED47F964EC21"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "3C07D8B102A5FFCA"
+			linked_quest: "06C35B6B1D0B1598"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
 			id: "243C6BFD600965B7"
 			title: "A Blast Furnace"
-			x: 1.894d
-			y: 4.3d
+			x: 14.2d
+			y: 4.0d
 			description: [
 				"Twice as fast, only for ore and metal."
 			]
@@ -67,15 +82,109 @@
 			]
 		}
 		{
-			id: "582764A3F367ED5F"
-			title: "Copper Furnace"
-			x: 5.081d
-			y: 4.3d
+			id: "4E4247A1B75FD69A"
+			title: "Crush It First"
+			x: 14.2d
+			y: 7.96d
 			description: [
-				"Put a plate on a normal furnace and it is a better one. Nothing falls out."
+				"Ore, then dust, then metal. Dust gives more. That is the whole secret of the next ten chapters."
 			]
 			dependencies: [
 				"243C6BFD600965B7"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "gtceu:iron_dust"
+			}
+			rewards: [
+				{
+					id: "3E265B52C1E1CD57"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7D03771E879F96F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:flint"
+					}
+					count: 8
+				}
+				{
+					id: "6FBF737FBE48EA33"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "195E6FEC2919CC2B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0360312A9C7CB98B"
+			title: "By Hand"
+			x: 14.8d
+			y: 9.94d
+			description: [
+				"Drop an anvil on raw ore and it becomes crushed ore. A GregTech hammer and crushed ore in the crafting grid make dust, and dust smelts into metal."
+			]
+			dependencies: [
+				"4E4247A1B75FD69A"
+			]
+			rewards: [
+				{
+					id: "75ACB7A85578B1AD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "770DD6BCAE03F38B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_file"
+					}
+				}
+				{
+					id: "76A715FA6D2BF0D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "36F0AFCE06280306"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_hammer"
+					}
+				}
+			]
+		}
+		{
+			id: "582764A3F367ED5F"
+			title: "Copper Furnace"
+			x: 14.8d
+			y: 13.9d
+			description: [
+				"Eight copper around a normal furnace. The Stone to Copper Upgrade does the same to one that already stands: crouch and click it."
+			]
+			dependencies: [
+				"0360312A9C7CB98B"
 			]
 			rewards: [
 				{
@@ -116,10 +225,12 @@
 		{
 			id: "0F1A425009A201A3"
 			title: "Iron Furnace"
-			x: 5.081d
-			y: 6.55d
+			x: 19.2d
+			y: 13.9d
 			description: [
-				"Faster again."
+				"Faster again than the copper one."
+				""
+				"{\"text\": \"Helper page: Iron Furnaces\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/iron-furnaces.md\"}}"
 			]
 			dependencies: [
 				"582764A3F367ED5F"
@@ -163,10 +274,10 @@
 		{
 			id: "76EE5ACC72B6738F"
 			title: "Gold Furnace"
-			x: 1.894d
-			y: 6.55d
+			x: 18.6d
+			y: 7.96d
 			description: [
-				"Faster again, and shiny."
+				"Faster again, and very shiny. It wants a whole gold block too."
 			]
 			dependencies: [
 				"0F1A425009A201A3"
@@ -210,16 +321,18 @@
 		{
 			id: "5985EB3C086969E1"
 			title: "Diamond Furnace"
-			x: 1.894d
-			y: 8.8d
+			x: 18.6d
+			y: 4.0d
 			description: [
 				"You will not wait for iron again."
+				""
+				"{\"text\": \"Helper page: Iron Furnaces\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/iron-furnaces.md\"}}"
 			]
 			dependencies: [
 				"76EE5ACC72B6738F"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.9d
 			rewards: [
 				{
 					id: "09DDA9D4035F29CA"
@@ -266,69 +379,17 @@
 			]
 		}
 		{
-			id: "186F4204D4E9E061"
-			title: "Netherite Furnace"
-			x: 5.081d
-			y: 8.8d
-			description: [
-				"It eats a stack while you say furnace."
-			]
-			dependencies: [
-				"5985EB3C086969E1"
-			]
-			optional: true
-			rewards: [
-				{
-					id: "49D4CDD6D3D945B3"
-					type: "xp_levels"
-					xp_levels: 8
-				}
-				{
-					id: "16632ED5D9686E78"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:netherite_scrap"
-					}
-					count: 2
-				}
-				{
-					id: "35F10C1D226FEBD3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 8
-				}
-				{
-					id: "3D765A351E643112"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "044A641DAB8B4C53"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ironfurnaces:netherite_furnace"
-					}
-				}
-			]
-		}
-		{
 			id: "26C779E11F1A50A6"
 			title: "Blasting Augment"
-			x: 9.225d
-			y: 4.3d
+			x: 12.6d
+			y: 13.9d
 			description: [
 				"The furnace becomes a blast furnace, and keeps its speed."
+				""
+				"{\"text\": \"Helper page: Iron Furnaces\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/iron-furnaces.md\"}}"
+			]
+			dependencies: [
+				"582764A3F367ED5F"
 			]
 			rewards: [
 				{
@@ -369,10 +430,13 @@
 		{
 			id: "6A26BC9C5CC44F16"
 			title: "Smoking Augment"
-			x: 13.05d
-			y: 4.3d
+			x: 12.0d
+			y: 11.92d
 			description: [
-				"The same for food."
+				"The same trick, but for food."
+			]
+			dependencies: [
+				"26C779E11F1A50A6"
 			]
 			rewards: [
 				{
@@ -413,10 +477,13 @@
 		{
 			id: "1CBBE86E9E022D70"
 			title: "Fuel Augment"
-			x: 9.225d
-			y: 6.55d
+			x: 20.8d
+			y: 11.92d
 			description: [
 				"Slower, but the coal lasts longer."
+			]
+			dependencies: [
+				"0F1A425009A201A3"
 			]
 			rewards: [
 				{
@@ -456,10 +523,13 @@
 		{
 			id: "7C7C0FF0DF33A257"
 			title: "Speed Augment"
-			x: 13.05d
-			y: 6.55d
+			x: 21.4d
+			y: 9.94d
 			description: [
 				"Faster, but the coal does not last."
+			]
+			dependencies: [
+				"1CBBE86E9E022D70"
 			]
 			rewards: [
 				{
@@ -500,10 +570,13 @@
 		{
 			id: "0B9FA8DC8632B916"
 			title: "A Furnace That Makes Power"
-			x: 11.137d
-			y: 8.8d
+			x: 19.2d
+			y: 9.94d
 			description: [
 				"The Generator Augment turns fuel into electricity. A very easy first generator."
+			]
+			dependencies: [
+				"76EE5ACC72B6738F"
 			]
 			shape: "hexagon"
 			rewards: [
@@ -545,10 +618,13 @@
 		{
 			id: "08DE9D26BF46E137"
 			title: "A Bucket of Lava"
-			x: 16.875d
-			y: 4.3d
+			x: 12.0d
+			y: 4.0d
 			description: [
 				"It burns for a hundred items. You get the bucket back."
+			]
+			dependencies: [
+				"243C6BFD600965B7"
 			]
 			rewards: [
 				{
@@ -589,10 +665,13 @@
 		{
 			id: "181843F1C7F49A8C"
 			title: "Coal Blocks"
-			x: 19.425d
-			y: 4.3d
+			x: 12.6d
+			y: 5.98d
 			description: [
 				"Nine coal, but it burns as long as ten."
+			]
+			dependencies: [
+				"243C6BFD600965B7"
 			]
 			rewards: [
 				{
@@ -634,10 +713,13 @@
 		{
 			id: "738DFBC7F26AE97D"
 			title: "Charcoal"
-			x: 16.875d
-			y: 6.55d
+			x: 12.0d
+			y: 7.96d
 			description: [
-				"Trees never run out."
+				"Smelt a log. Trees never run out."
+			]
+			dependencies: [
+				"181843F1C7F49A8C"
 			]
 			rewards: [
 				{
@@ -679,10 +761,13 @@
 		{
 			id: "304D196D28ED1DB7"
 			title: "Blaze Rods"
-			x: 19.425d
-			y: 6.55d
+			x: 9.9d
+			y: 4.0d
 			description: [
 				"Twelve items for each rod. A blaze farm runs a kitchen."
+			]
+			dependencies: [
+				"08DE9D26BF46E137"
 			]
 			rewards: [
 				{
@@ -722,103 +807,14 @@
 			]
 		}
 		{
-			id: "4E4247A1B75FD69A"
-			title: "Crush It First"
-			x: 2.212d
-			y: 12.05d
-			description: [
-				"Ore, then dust, then metal. Dust gives more. That is the whole secret of the next ten chapters."
-			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "gtceu:iron_dust"
-			}
-			rewards: [
-				{
-					id: "3E265B52C1E1CD57"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "7D03771E879F96F5"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:flint"
-					}
-					count: 8
-				}
-				{
-					id: "6FBF737FBE48EA33"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "195E6FEC2919CC2B"
-					type: "checkmark"
-				}
-			]
-		}
-		{
-			id: "0360312A9C7CB98B"
-			title: "By Hand"
-			x: 6.037d
-			y: 12.05d
-			description: [
-				"A GregTech hammer crushes raw ore in the crafting grid."
-			]
-			dependencies: [
-				"4E4247A1B75FD69A"
-			]
-			rewards: [
-				{
-					id: "75ACB7A85578B1AD"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "770DD6BCAE03F38B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:iron_file"
-					}
-				}
-				{
-					id: "76A715FA6D2BF0D4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "36F0AFCE06280306"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:iron_hammer"
-					}
-				}
-			]
-		}
-		{
 			id: "02B8A01D084EAF24"
 			title: "By Machine"
-			x: 9.862d
-			y: 12.05d
+			x: 16.4d
+			y: 11.92d
 			description: [
-				"Mekanism's Enrichment Chamber makes two dusts from one ore."
+				"Mekanism's Enrichment Chamber makes two dusts from one ore block, or four from three raw ore. Its casing and circuits are in Mu."
+				""
+				"{\"text\": \"Helper page: Mekanism: More Metal from One Ore\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mek/ores.md\"}}"
 			]
 			dependencies: [
 				"0360312A9C7CB98B"
@@ -863,8 +859,8 @@
 		{
 			id: "52699129C91EF0F2"
 			title: "Your First Alloy"
-			x: 7.95d
-			y: 14.3d
+			x: 17.0d
+			y: 9.94d
 			description: [
 				"Three copper and one tin. Bronze starts GregTech."
 			]
@@ -911,8 +907,8 @@
 		{
 			id: "1D6D1A36C660E485"
 			title: "Your First Steel"
-			x: 4.125d
-			y: 14.3d
+			x: 16.4d
+			y: 7.96d
 			description: [
 				"Iron that went through more than you did."
 			]
@@ -958,10 +954,13 @@
 		{
 			id: "633A103C2218633C"
 			title: "Iron Bars"
-			x: 14.325d
-			y: 12.05d
+			x: 21.4d
+			y: 13.9d
 			description: [
 				"Six iron, sixteen bars. Good windows for bad neighborhoods."
+			]
+			dependencies: [
+				"0F1A425009A201A3"
 			]
 			rewards: [
 				{
@@ -1003,10 +1002,13 @@
 		{
 			id: "20B88BA8C5013001"
 			title: "An Anvil"
-			x: 18.15d
-			y: 12.05d
+			x: 18.6d
+			y: 11.92d
 			description: [
 				"Thirty-one iron, and it is worth it: repair, name, combine. It also falls on things."
+			]
+			dependencies: [
+				"0F1A425009A201A3"
 			]
 			rewards: [
 				{
@@ -1046,10 +1048,13 @@
 		{
 			id: "2EA6CF9E6C872B39"
 			title: "Netherite"
-			x: 14.325d
-			y: 14.3d
+			x: 19.2d
+			y: 5.98d
 			description: [
 				"Four scrap, four gold. Then a smithing table and a template."
+			]
+			dependencies: [
+				"5985EB3C086969E1"
 			]
 			rewards: [
 				{
@@ -1097,12 +1102,73 @@
 			]
 		}
 		{
+			id: "186F4204D4E9E061"
+			title: "Netherite Furnace"
+			x: 21.4d
+			y: 5.98d
+			description: [
+				"It eats a stack while you say furnace."
+			]
+			dependencies: [
+				"2EA6CF9E6C872B39"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "49D4CDD6D3D945B3"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "16632ED5D9686E78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+				{
+					id: "35F10C1D226FEBD3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3D765A351E643112"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "044A641DAB8B4C53"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ironfurnaces:netherite_furnace"
+					}
+				}
+			]
+		}
+		{
 			id: "77CFD4FF06BA06F8"
 			title: "A Wall of Iron"
-			x: 18.15d
-			y: 14.3d
+			x: 17.0d
+			y: 5.98d
 			description: [
 				"Sixteen blocks of iron. Take a picture."
+			]
+			dependencies: [
+				"1D6D1A36C660E485"
 			]
 			rewards: [
 				{

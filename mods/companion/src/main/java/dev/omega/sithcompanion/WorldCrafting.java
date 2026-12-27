@@ -41,7 +41,7 @@ public final class WorldCrafting {
     /** Times of the last crouches of a player, newest last. */
     private static final Map<Player, Deque<Long>> CROUCHES = new WeakHashMap<>();
     private static final Map<Player, Boolean> WAS_DOWN = new WeakHashMap<>();
-    private static final int CROUCHES_NEEDED = 5, CROUCH_TICKS = 80;
+    private static final int CROUCH_TICKS = 80;
 
     /** Crafts with every item in the box. Returns true when something was made. */
     public static boolean at(ServerLevel level, How how, AABB box, Vec3 out, String animal, int times, int limit) {
@@ -121,13 +121,14 @@ public final class WorldCrafting {
         boolean down = p.isShiftKeyDown();
         if (Boolean.valueOf(down).equals(WAS_DOWN.put(p, down)) || !down) return;
         crouched(p, p.level().getGameTime());
+        Fun.greet(p);
     }
 
     static void crouched(ServerPlayer p, long now) {
         Deque<Long> mine = CROUCHES.computeIfAbsent(p, k -> new ArrayDeque<>());
         mine.addLast(now);
         while (now - mine.peekFirst() > CROUCH_TICKS) mine.removeFirst();
-        if (mine.size() < CROUCHES_NEEDED) return;
+        if (mine.size() < Config.DANCE_CROUCHES.get()) return;
         mine.clear();
         ServerLevel level = p.serverLevel();
         int dancers = 1;

@@ -1,0 +1,1363 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "eta_3"
+	group: "0A95FE9EA6DBF7D4"
+	icon: {
+		Count: 1b
+		id: "apotheosis:library"
+	}
+	id: "2683A2CC61DD1451"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/eta_3.png"
+			order: -1
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "1B54BBC31222AB31"
+			linked_quest: "12C83801A4DE645B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "74744A2BEFCE8E58"
+			linked_quest: "6203EFB05590B300"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "74955CEB447D95FE"
+			linked_quest: "1B7385CB94E63474"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "5CCB2C3F020CE28C"
+			title: "Hellshelf"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"The first shelf past plain books, from the Nether: more Eterna, plus Quanta. Press R for the recipe. Industrial Foregoing also makes it: two bookshelves and two amethyst with Essence in the Dissolution Chamber."
+				""
+				"{\"text\": \"Helper page: Enchanting Room\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/enchanting.md\"}}"
+			]
+			rewards: [
+				{
+					id: "7B2B439D13A702AD"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "7B1EF924EFA3DD80"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_bricks"
+					}
+					count: 16
+				}
+				{
+					id: "154D5F6B629A4647"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0CB9553F567A1626"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:hellshelf"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "40C4B4F514BD4D52"
+			title: "Seashelf"
+			x: 11.5d
+			y: 5.3d
+			description: [
+				"The ocean shelf: more Eterna, plus Arcana. Press R on it for the recipe. Mix both kinds around the table."
+				""
+				"{\"text\": \"Helper page: Enchanting Room\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/enchanting.md\"}}"
+			]
+			dependencies: [
+				"5CCB2C3F020CE28C"
+			]
+			rewards: [
+				{
+					id: "6024F196913755F7"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6B79BBD517679DD7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_shard"
+					}
+					count: 8
+				}
+				{
+					id: "324B8F736DA36F17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4A029A1435373B37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:seashelf"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "33C301B416BF5A69"
+			title: "The Library"
+			x: 15.518d
+			y: 6.075d
+			description: [
+				"The Enchantment Library stores books. Ars Nouveau meets Apotheosis: the Enchanting Apparatus makes it from an enchanting table, two Hellshelves and two Seashelves. Press R to see both recipes."
+				""
+				"{\"text\": \"Helper page: Enchanting Room\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/enchanting.md\"}}"
+			]
+			dependencies: [
+				"40C4B4F514BD4D52"
+			]
+			rewards: [
+				{
+					id: "188C1641AE28D2E6"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3C17D840E53E92AB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 8
+				}
+				{
+					id: "5C1EC4A36CEB6DF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "072AB91BF9726871"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F67AF8B609DD797"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:library"
+					}
+				}
+			]
+		}
+		{
+			id: "293702B9DD52C1CF"
+			title: "Feed the Library"
+			x: 18.1d
+			y: 9.05d
+			description: [
+				"Put enchanted books in, and it keeps their enchantments as points. Take out a book of any level you have points for. The mistake: it never goes past the best book you put in."
+			]
+			dependencies: [
+				"33C301B416BF5A69"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:enchanted_book"
+			}
+			rewards: [
+				{
+					id: "0C95BDF75BC6525F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "51D568EA5A52EAF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "446DA65382BD3E42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5304477EF52CF49F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "78A3CACB8A171BC3"
+			title: "Infusion"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"Some items change when you enchant them at exact numbers. Press U on the enchanting table: EMI lists each infusion and the numbers it needs. Start with a Hellshelf: fifteen of them around the table are enough."
+			]
+			dependencies: [
+				"293702B9DD52C1CF"
+			]
+			rewards: [
+				{
+					id: "40430079D40165FF"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "71DCA25327CE2CF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:hellshelf"
+					}
+					count: 2
+				}
+				{
+					id: "69931BCB315B3172"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "0BB1B84D76E73A42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20E36CAC17A1F704"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:infused_hellshelf"
+					}
+				}
+			]
+		}
+		{
+			id: "56D2B05E47B0670C"
+			title: "Past Thirty"
+			x: 11.5d
+			y: 12.8d
+			description: [
+				"Better shelves push the table far past level 30: each point of Eterna is worth two levels. Build until a line reads 50, then enchant at it."
+			]
+			dependencies: [
+				"78A3CACB8A171BC3"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "apotheosis:infused_hellshelf"
+			}
+			rewards: [
+				{
+					id: "3CEDE99896FCCAC5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5505183E058E9892"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+				{
+					id: "07C71B82D2B1D47F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0B7B340B7DCC9CE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20FC7EB59DF952D0"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4E5B05CE7DC91AE9"
+			title: "Endshelf"
+			x: 7.482d
+			y: 12.025d
+			description: [
+				"The shelves from the End come after the Nether and sea ones. They need Infused Dragon's Breath: see Infused Breath on this page. Press R on them."
+			]
+			dependencies: [
+				"56D2B05E47B0670C"
+			]
+			rewards: [
+				{
+					id: "435295393E86AB8F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "311BC0A62B9344D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:end_stone"
+					}
+					count: 16
+				}
+				{
+					id: "7B1CB09156065DBD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "5C4AA141DCA6B740"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4531B537414F5895"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:endshelf"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "69C51816A7F09B72"
+			title: "Library of Alexandria"
+			x: 4.9d
+			y: 9.05d
+			description: [
+				"The big library holds much higher levels. GregTech and AE2 meet here: an HV Assembler builds it from a library, four Engineering Processors and two ender chests."
+				""
+				"{\"text\": \"Helper page: Enchanting Room\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/enchanting.md\"}}"
+			]
+			dependencies: [
+				"4E5B05CE7DC91AE9"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "2E800F25EA150296"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "05767D0953136F68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 16
+				}
+				{
+					id: "6B3BE531DD84B00D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5A5517D868D01936"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4B0C942D72471286"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:ender_library"
+					}
+				}
+			]
+		}
+		{
+			id: "0495957C3836095E"
+			title: "Liquid Experience"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Essence is liquid experience from Industrial Foregoing, made by the Mob Crusher. Carry a bucket or a tank of it. The Dissolution Chamber uses it for the shelves here."
+			]
+			dependencies: [
+				"5CCB2C3F020CE28C"
+			]
+			rewards: [
+				{
+					id: "0991D9E4C70FC312"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0510BAFBC5020C76"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bucket"
+					}
+					count: 2
+				}
+				{
+					id: "31F5A1EB3BE879C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "10552A8FF34E19C7"
+					type: "fluid"
+					fluid: "industrialforegoing:essence"
+					amount: 1000L
+				}
+			]
+		}
+		{
+			id: "5BB153C5447ADAB2"
+			title: "Blazing Hellshelf"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"Industrial Foregoing meets Apotheosis: two nether bricks, two bookshelves and a blaze rod with Essence in the Dissolution Chamber. The usual way is an infusion."
+			]
+			dependencies: [
+				"0495957C3836095E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "4BA11731A44D31F7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "27040A3FD0438AB8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 2
+				}
+				{
+					id: "7AF8C6E7DB2E774C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "06CF07C41B3CAA19"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0A5669B2756F65B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:blazing_hellshelf"
+					}
+				}
+			]
+		}
+		{
+			id: "295BD1586947579E"
+			title: "Glowing Hellshelf"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"The same chamber and the same bricks and shelves, with glowstone in place of the blaze rod."
+			]
+			dependencies: [
+				"0495957C3836095E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "2928601924529BF3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "61542FFFA7438A24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone"
+					}
+					count: 4
+				}
+				{
+					id: "0BEB793518A60453"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "4868BA6CDF36DEA2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2C1333AFCC94540A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:glowing_hellshelf"
+					}
+				}
+			]
+		}
+		{
+			id: "5261800DDDC61EF9"
+			title: "Heart of the Sea"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Ars Nouveau meets the sea: throw a prismarine shard and a Water Essence into water, and they come back as a Heart of the Sea."
+			]
+			dependencies: [
+				"0495957C3836095E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "3257B362DBE70104"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0085FD69D565E0B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_shard"
+					}
+					count: 4
+				}
+				{
+					id: "76C36944F580468C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2CFC08EDD2F674AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:heart_of_the_sea"
+					}
+				}
+			]
+		}
+		{
+			id: "2F5ED6E778ACDC74"
+			title: "Heart-Forged Seashelf"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Two prismarine bricks, two bookshelves and the Heart of the Sea, with Essence, in the Dissolution Chamber."
+			]
+			dependencies: [
+				"0495957C3836095E"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "2447CF7141F0B7F2"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4D4824B9A71DB90D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_crystals"
+					}
+					count: 4
+				}
+				{
+					id: "3814B26AC06A8801"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "00776073A2ED5561"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "015BC51E7B964BB1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:heart_seashelf"
+					}
+				}
+			]
+		}
+		{
+			id: "32743470AEAB48D1"
+			title: "Crystalline Seashelf"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"The same as the Heart-Forged one, with prismarine crystals in place of the heart."
+			]
+			dependencies: [
+				"0495957C3836095E"
+			]
+			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "361C1B7D66DA4271"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "14F333DB02A74815"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_bricks"
+					}
+					count: 4
+				}
+				{
+					id: "0AAED05B7DA17951"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "542674C7EA883784"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3071CFC143009AA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:crystal_seashelf"
+					}
+				}
+			]
+		}
+		{
+			id: "0878AEB93E4380E7"
+			title: "Deep Reading"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"The Dormant Deepshelf starts the deep shelves. Press R for its recipe, then press U on it to see the infusion that wakes it up."
+			]
+			dependencies: [
+				"78A3CACB8A171BC3"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "356DCE61A124EAA3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "057074D0FB39DD17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 12
+				}
+				{
+					id: "5AFB3B3BC6980137"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "45AB10A54284A938"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "010EB8F3FE1476A4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:dormant_deepshelf"
+					}
+				}
+			]
+		}
+		{
+			id: "470DF541F1123DAB"
+			title: "Treasure Shelf"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"Built around an infused Deepshelf, it lets the table give treasure enchantments, like Mending, that normally come only from loot and trades."
+			]
+			dependencies: [
+				"56D2B05E47B0670C"
+			]
+			rewards: [
+				{
+					id: "73A4E7403AA007AD"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "68CAEF63385EDECF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+				{
+					id: "61D94E0C466AE6FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "4DFE7FF405EDB032"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2467D086F39D3291"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:treasure_shelf"
+					}
+				}
+			]
+		}
+		{
+			id: "45D41619D3EC5ADE"
+			title: "Filter Shelf"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Put up to six books with one enchantment each in the Seashelf of Aquatic Filtration. While it stands there, the table does not give those enchantments. Good against Bane of Arthropods."
+			]
+			dependencies: [
+				"56D2B05E47B0670C"
+			]
+			rewards: [
+				{
+					id: "139623ABB02A03DB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "302449F9CAB2BFF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:book"
+					}
+					count: 4
+				}
+				{
+					id: "62A12FAE7475B5DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "72AB7776D0013A5E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "464E7B21F0B30781"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:filtering_shelf"
+					}
+				}
+			]
+		}
+		{
+			id: "35BB946E9F31E486"
+			title: "More Clues"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"The Hellshelf of Sight shows more of what each line will give before you click."
+			]
+			dependencies: [
+				"56D2B05E47B0670C"
+			]
+			rewards: [
+				{
+					id: "722E3632267B50A8"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5614A48268556D73"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+				{
+					id: "4E3EC50039F7C101"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "37C21815C15EEF8F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:sightshelf"
+					}
+				}
+			]
+		}
+		{
+			id: "2E45677F4A5F6B52"
+			title: "No Bad Luck"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"The Shelf of Seabound Rectification keeps Quanta from pulling your enchantment down. It can still swing up."
+			]
+			dependencies: [
+				"4E5B05CE7DC91AE9"
+			]
+			rewards: [
+				{
+					id: "20A0135B01454283"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "44DC177993BDC9D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_shard"
+					}
+					count: 8
+				}
+				{
+					id: "5D4EFF09D059DF35"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "111D5D56BF4370C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "22377669BF29AA85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:rectifier"
+					}
+				}
+			]
+		}
+		{
+			id: "1F385B3AF11FC09D"
+			title: "Infused Breath"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Enchant a bottle of dragon's breath at the right numbers for Infused Dragon's Breath. Press U on it to see which shelves want it."
+			]
+			dependencies: [
+				"78A3CACB8A171BC3"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5D35C4DE893EB41A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1FB087EF891FB9B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "12E3B96CE659851B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "600329367DA8C053"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3578F5C4115D9CB6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apotheosis:infused_breath"
+					}
+				}
+			]
+		}
+		{
+			id: "299AC94F7C8CDD17"
+			title: "A Trident"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"Craft an Inert Trident, then infuse it in the table: it wakes up as a real trident. Press U on it for the numbers."
+			]
+			dependencies: [
+				"78A3CACB8A171BC3"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5A6DCA9AB8699AE4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "36C9710E1397BDCB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:prismarine_shard"
+					}
+					count: 8
+				}
+				{
+					id: "2FBF508859D0A830"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "66C7C56BF1BFA317"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0C7CE67BE3A1B8B7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:trident"
+					}
+				}
+			]
+		}
+		{
+			id: "01558616018D0B11"
+			title: "One Level Higher"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Quark's Ancient Tomes hide in dungeon chests. On the anvil, join one to a book or item that has that enchantment at its top level, and it goes one level higher."
+				""
+				"{\"text\": \"Helper page: Quark\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/quark.md\"}}"
+			]
+			dependencies: [
+				"293702B9DD52C1CF"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "56E65706EDF58817"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "7790892903708E69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "6947A8D795A7EF3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "552408F9D6DE1B94"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "560E48FA92C82733"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "quark:ancient_tome"
+					}
+				}
+			]
+		}
+		{
+			id: "26D21DD79F496ECC"
+			title: "Curse Breaker"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Blood Magic meets Apothic: a Nether Star in a tier 3 Blood Altar becomes a Curse Breaker. In your inventory, pick it up and right-click it onto a cursed item."
+			]
+			dependencies: [
+				"293702B9DD52C1CF"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "5657D04C01C5DB9F"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "1DA0483A436595A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "758F792446776903"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0784F892A3781AB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6BC5A3D6ED96DD10"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "apothic_infnite:curse_breaker"
+					}
+				}
+			]
+		}
+		{
+			id: "2A296C1902F4A2D6"
+			title: "A Bookmark"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Lapis, two string, a library and red wool make this keepsake. Press R for the shape. It marks page one of far too many."
+			]
+			dependencies: [
+				"33C301B416BF5A69"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "772A7CBF32B25AA8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1A2A09E01A52BB7C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+				}
+				{
+					id: "0B98FC464340743E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "0F49EE66E755AC8E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bookmark"
+					}
+				}
+			]
+		}
+	]
+	title: "The Big Library"
+}

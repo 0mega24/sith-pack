@@ -10,25 +10,97 @@
 	id: "52B56852035EB46E"
 	images: [
 		{
-			x: 10.5d
-			y: 6.05d
-			width: 24.5d
-			height: 14.117d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/lambda_6.png"
 			order: -1
 		}
 	]
 	order_index: 5
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "26A6F2D6DFFFB472"
+			linked_quest: "44B4977A346835EB"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "6ED7695AA3D53A73"
+			linked_quest: "6D7DC467173780BC"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
+		{
+			id: "4975B207E822A7F3"
+			title: "Naquadah Coils"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Blast naquadah from the End with HSS-G coils, then build naquadah coils. They reach 7200 K, enough for trinium and naquadah alloy."
+			]
+			rewards: [
+				{
+					id: "20F054FF871A0399"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "71E5B4494378B501"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:naquadah_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "33B4C573166112C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "75A971D8180204DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1AEA45E42DBF2767"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:naquadah_coil_block"
+					}
+					count: 16L
+				}
+			]
+		}
 		{
 			id: "064C18746C1E3766"
 			title: "No Resistance"
-			x: 2.85d
-			y: 4.3d
+			x: 10.128d
+			y: 5.382d
 			description: [
-				"Get trinium from enriched naquadah processing and blast it with naquadah coils. Extract it to a fluid for the superconducting coil blocks that hold the fusion plasma."
+				"Superconducting coils hold the fusion plasma in place. Press R on one to see which superconductor it needs. Trinium comes from naquadah, and it needs the naquadah coils of the last step."
+			]
+			dependencies: [
+				"4975B207E822A7F3"
 			]
 			rewards: [
 				{
@@ -88,10 +160,10 @@
 		{
 			id: "11358D12555F191E"
 			title: "Fusion Shell"
-			x: 6.675d
-			y: 4.3d
+			x: 12.872d
+			y: 5.382d
 			description: [
-				"Fusion casings and fusion glass surround the coils. Check the EMI preview for the full ring."
+				"Fusion casings and fusion glass wrap around the coils in a big ring. EMI shows the whole ring; build it one quarter at a time."
 			]
 			dependencies: [
 				"064C18746C1E3766"
@@ -154,10 +226,10 @@
 		{
 			id: "6858A735C7045F9F"
 			title: "Power Reserves"
-			x: 10.5d
-			y: 4.3d
+			x: 15.518d
+			y: 6.075d
 			description: [
-				"Each LuV energy hatch adds 10M EU of reactor storage. Europium needs 150M EU to start, so install at least 15."
+				"The reactor stores power before it starts a recipe. Each LuV energy hatch adds to that store, and europium needs a big store, so place many hatches."
 			]
 			dependencies: [
 				"11358D12555F191E"
@@ -211,16 +283,16 @@
 		{
 			id: "2A9D5A5B79CF33FE"
 			title: "Tiny Sun"
-			x: 14.325d
-			y: 4.3d
+			x: 17.682d
+			y: 7.737d
 			description: [
-				"The Mk 1 reactor fuses light elements into heavy ones. Fuse neodymium with hydrogen into molten europium."
+				"The Mk 1 fusion reactor joins light elements into heavy ones. Fill its store, then press U on the controller to see what it can fuse. Europium is the one you want first."
 			]
 			dependencies: [
 				"6858A735C7045F9F"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			shape: "gear"
+			size: 1.5d
 			rewards: [
 				{
 					id: "572BECAD79C2BE4F"
@@ -274,10 +346,10 @@
 		{
 			id: "629403D594C00B8F"
 			title: "Eureka Europium"
-			x: 18.15d
-			y: 4.3d
+			x: 17.702d
+			y: 10.333d
 			description: [
-				"Cast the reactor's molten europium into ingots with a fluid solidifier. Fusion coils and ZPM motors use it."
+				"The reactor gives molten europium. Pour it into ingots with a fluid solidifier and an ingot mold. Fusion coils and ZPM motors need it."
 			]
 			dependencies: [
 				"2A9D5A5B79CF33FE"
@@ -329,186 +401,18 @@
 			]
 		}
 		{
-			id: "4975B207E822A7F3"
-			title: "Naquadah Coils"
-			x: 1.575d
-			y: 7.55d
-			description: [
-				"Blast End naquadah with HSS-G coils, then build naquadah coils (7200 K). Trinium and naquadah alloy need them."
-			]
-			rewards: [
-				{
-					id: "20F054FF871A0399"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "71E5B4494378B501"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:naquadah_ingot"
-					}
-					count: 8
-				}
-				{
-					id: "33B4C573166112C7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "75A971D8180204DE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "1AEA45E42DBF2767"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:naquadah_coil_block"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "4D46DEC3BF8A5321"
-			title: "Super Plastic"
-			x: 4.125d
-			y: 7.55d
-			description: [
-				"Polybenzimidazole is the plastic of fusion casings and of the ZPM and UV hulls. Its long chemical chain is best run in large chemical reactors."
-			]
-			dependencies: [
-				"4975B207E822A7F3"
-			]
-			rewards: [
-				{
-					id: "0624620ACEEF2F20"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "33EA1755635C0D0B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:polybenzimidazole_plate"
-					}
-					count: 4
-				}
-				{
-					id: "766A4CA6996D4A78"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "0BA82465A9346B0D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "0D11B925A26009A8"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:polybenzimidazole_plate"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
-			id: "2719A93A5D340A93"
-			title: "Alloy of Legends"
-			x: 6.675d
-			y: 7.55d
-			description: [
-				"Naquadah alloy needs 7200 K, 2 IV energy hatches, and liquid helium in the freezer. It is the ZPM bottleneck."
-			]
-			dependencies: [
-				"4D46DEC3BF8A5321"
-			]
-			rewards: [
-				{
-					id: "11AE2064DCC94CA1"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "7FCCCCDF05CD6C7E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:naquadah_ingot"
-					}
-					count: 8
-				}
-				{
-					id: "665F5992685B6F75"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "41C0A3B14DCD9BA4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "173D49AD649442C6"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:naquadah_alloy_ingot"
-					}
-					count: 16L
-				}
-			]
-		}
-		{
 			id: "1FCF37622B92978A"
 			title: "ZPM Tier"
-			x: 5.4d
-			y: 9.8d
+			x: 15.563d
+			y: 12.005d
 			description: [
-				"The Mk 2 reactor and UV parts need research data orbs, so build the research station next. ZPM voltage is 131072 EU/t."
+				"ZPM is 131072 EU a tick. The Mk 2 reactor and UV parts need research on data orbs, so build the research station next."
 			]
 			dependencies: [
-				"2719A93A5D340A93"
+				"629403D594C00B8F"
 			]
 			shape: "gear"
-			size: 1.35d
+			size: 1.5d
 			rewards: [
 				{
 					id: "1F929B41E8D65C98"
@@ -560,72 +464,16 @@
 			]
 		}
 		{
-			id: "3FA59844BA9144EE"
-			title: "ZPM Circuits"
-			x: 2.85d
-			y: 9.8d
+			id: "5AFEA1AEDD7AB80E"
+			title: "Research Station"
+			x: 12.872d
+			y: 12.718d
 			description: [
-				"The Mk 1 reactor controller needs the quantum processor mainframe. Keep your cleanroom circuit line fed with SMD parts."
+				"It writes research onto data orbs, and it needs computation to run. Its controller comes off the assembly line."
 			]
 			dependencies: [
 				"1FCF37622B92978A"
 			]
-			rewards: [
-				{
-					id: "70F90DF63CC21EBE"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "215BB2BD6FFE0B14"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:ram_chip"
-					}
-					count: 32
-				}
-				{
-					id: "048BD7746565EAD4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "71A003EF8AC03AE4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "5A969A5AEDCDC8EB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:quantum_processor_mainframe"
-					}
-					count: 2L
-				}
-			]
-		}
-		{
-			id: "5AFEA1AEDD7AB80E"
-			title: "Research Station"
-			x: 9.225d
-			y: 7.55d
-			description: [
-				"It scans onto data orbs and needs computation to run. Its controller comes from the assembly line."
-			]
-			shape: "hexagon"
-			size: 1.35d
 			rewards: [
 				{
 					id: "398E7FC35B895EEE"
@@ -688,12 +536,488 @@
 			]
 		}
 		{
+			id: "7E876C8247D484E5"
+			title: "Fusion Coils"
+			x: 10.128d
+			y: 12.718d
+			description: [
+				"Fusion coil blocks are made from superconductors and europium. Press R for the exact recipe. The Mk 2 reactor is built around them."
+			]
+			dependencies: [
+				"5AFEA1AEDD7AB80E"
+			]
+			rewards: [
+				{
+					id: "09B5C1DEF659DFDA"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "670D9A00018486EA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:europium_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "208FD70BD466E19E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "1BD548BF7B93F61D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3208BE4820FB6F66"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:fusion_coil"
+					}
+				}
+			]
+		}
+		{
+			id: "549CFBDE3B5AF96D"
+			title: "Bigger Sun"
+			x: 7.482d
+			y: 12.025d
+			description: [
+				"The Mk 2 reactor stores more power, through ZPM energy hatches. Darmstadtium needs a large store, so place at least ten hatches."
+			]
+			dependencies: [
+				"7E876C8247D484E5"
+			]
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{
+					id: "3B6C984836A46D43"
+					type: "xp_levels"
+					xp_levels: 22
+				}
+				{
+					id: "7A421D3021638865"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:vanadium_gallium_single_cable"
+					}
+					count: 32
+				}
+				{
+					id: "15A6FA53A330D509"
+					type: "choice"
+					table_id: 1561033660924145924L
+				}
+				{
+					id: "42D9A30CB30017CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "2C89EB5BE2613460"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6D03A70DEE83BEA7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:zpm_fusion_reactor"
+					}
+				}
+				{
+					id: "368C6ACC3686784B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:zpm_energy_input_hatch"
+					}
+					count: 10L
+				}
+			]
+		}
+		{
+			id: "0BDCF60F589F6AA9"
+			title: "Say Darmstadtium"
+			x: 5.318d
+			y: 10.363d
+			description: [
+				"Fuse it in the Mk 2 reactor, then cast the molten metal into ingots. It is the UV bottleneck, and a spelling test."
+			]
+			dependencies: [
+				"549CFBDE3B5AF96D"
+			]
+			rewards: [
+				{
+					id: "1B5F6FD949D478B1"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "15DBCAD4E7AC08AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:arsenic_dust"
+					}
+					count: 8
+				}
+				{
+					id: "2B2A2D538E6B369F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "2496A9A8E6171B70"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "63844F5B79CE8142"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:darmstadtium_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "705918FD9BA7B8E6"
+			title: "Ultimate Voltage"
+			x: 5.298d
+			y: 7.767d
+			description: [
+				"UV is 524288 EU a tick, the last tier of this pack. You beat GregTech, mostly."
+			]
+			dependencies: [
+				"0BDCF60F589F6AA9"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "6E21286FD76CAF3B"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "6C3E6C1196B40318"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:yttrium_barium_cuprate_single_cable"
+					}
+					count: 32
+				}
+				{
+					id: "13B188E9311E49BD"
+					type: "choice"
+					table_id: 6559067120558192392L
+				}
+				{
+					id: "2021CE8CE52A4837"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "196C111C1054C7B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2BF73D1B12132D82"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:uv_machine_hull"
+					}
+				}
+			]
+		}
+		{
+			id: "610D0DEE6CA7F26B"
+			title: "UV Cable"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"Yttrium barium cuprate carries UV power and goes into the UV hull. Try saying it three times fast."
+			]
+			dependencies: [
+				"0BDCF60F589F6AA9"
+			]
+			rewards: [
+				{
+					id: "7183A3426CB124E3"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "5A66FD54B8A23A16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:polybenzimidazole_plate"
+					}
+					count: 8
+				}
+				{
+					id: "75D13FE47B22E851"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "214A0F12A585DC21"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "65F9AB3F78153F8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:yttrium_barium_cuprate_single_cable"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "4D46DEC3BF8A5321"
+			title: "Super Plastic"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Polybenzimidazole, or PBI, is the plastic of the ZPM and UV hulls. Its chemistry chain is long, so run it in large chemical reactors."
+			]
+			dependencies: [
+				"11358D12555F191E"
+			]
+			rewards: [
+				{
+					id: "0624620ACEEF2F20"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "33EA1755635C0D0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:polybenzimidazole_plate"
+					}
+					count: 4
+				}
+				{
+					id: "766A4CA6996D4A78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "0BA82465A9346B0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0D11B925A26009A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:polybenzimidazole_plate"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "2719A93A5D340A93"
+			title: "Alloy of Legends"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"Naquadah alloy is the ZPM bottleneck. It needs naquadah coils and the vacuum freezer. Press R on the ingot to follow it."
+			]
+			dependencies: [
+				"1FCF37622B92978A"
+			]
+			rewards: [
+				{
+					id: "11AE2064DCC94CA1"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "7FCCCCDF05CD6C7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:naquadah_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "665F5992685B6F75"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "41C0A3B14DCD9BA4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "173D49AD649442C6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:naquadah_alloy_ingot"
+					}
+					count: 16L
+				}
+			]
+		}
+		{
+			id: "3FA59844BA9144EE"
+			title: "ZPM Circuits"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"The quantum processor mainframe is a ZPM circuit, and the Mk 2 controller wants it. Keep your cleanroom line fed with SMDs, the tiny surface parts."
+			]
+			dependencies: [
+				"1FCF37622B92978A"
+			]
+			rewards: [
+				{
+					id: "70F90DF63CC21EBE"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "215BB2BD6FFE0B14"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:ram_chip"
+					}
+					count: 32
+				}
+				{
+					id: "048BD7746565EAD4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 9
+				}
+				{
+					id: "71A003EF8AC03AE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5A969A5AEDCDC8EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:quantum_processor_mainframe"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
 			id: "0F9ABCF00A0E3389"
 			title: "Number Cruncher"
-			x: 11.775d
-			y: 7.55d
+			x: 12.786d
+			y: 14.0d
 			description: [
-				"The HPCA supplies computation: add computation and cooling parts, then link it to the research station with optical pipe."
+				"The HPCA makes computation. Fill it with computation and cooling parts, then link it to the research station with optical pipe."
 			]
 			dependencies: [
 				"5AFEA1AEDD7AB80E"
@@ -762,197 +1086,15 @@
 			]
 		}
 		{
-			id: "7E876C8247D484E5"
-			title: "Fusion Coils"
-			x: 14.325d
-			y: 7.55d
-			description: [
-				"Europium plates and superconductors make the fusion coil block. The Mk 2 reactor is built around it."
-			]
-			dependencies: [
-				"0F9ABCF00A0E3389"
-			]
-			rewards: [
-				{
-					id: "09B5C1DEF659DFDA"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "670D9A00018486EA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:europium_ingot"
-					}
-					count: 4
-				}
-				{
-					id: "208FD70BD466E19E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "1BD548BF7B93F61D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "3208BE4820FB6F66"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:fusion_coil"
-					}
-				}
-			]
-		}
-		{
-			id: "549CFBDE3B5AF96D"
-			title: "Bigger Sun"
-			x: 13.05d
-			y: 9.8d
-			description: [
-				"Each ZPM energy hatch adds 20M EU, and darmstadtium needs 200M EU to start, so install at least 10."
-			]
-			dependencies: [
-				"7E876C8247D484E5"
-			]
-			shape: "hexagon"
-			size: 1.35d
-			rewards: [
-				{
-					id: "3B6C984836A46D43"
-					type: "xp_levels"
-					xp_levels: 22
-				}
-				{
-					id: "7A421D3021638865"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:vanadium_gallium_single_cable"
-					}
-					count: 32
-				}
-				{
-					id: "15A6FA53A330D509"
-					type: "choice"
-					table_id: 1561033660924145924L
-				}
-				{
-					id: "42D9A30CB30017CA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 5
-				}
-				{
-					id: "2C89EB5BE2613460"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-				}
-			]
-			tasks: [
-				{
-					id: "6D03A70DEE83BEA7"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:zpm_fusion_reactor"
-					}
-				}
-				{
-					id: "368C6ACC3686784B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:zpm_energy_input_hatch"
-					}
-					count: 10L
-				}
-			]
-		}
-		{
-			id: "0BDCF60F589F6AA9"
-			title: "Say Darmstadtium"
-			x: 10.5d
-			y: 9.8d
-			description: [
-				"Fuse arsenic with ruthenium in the Mk 2 reactor, then cast the molten metal into ingots. This is the UV bottleneck, and a spelling test."
-			]
-			dependencies: [
-				"549CFBDE3B5AF96D"
-			]
-			rewards: [
-				{
-					id: "1B5F6FD949D478B1"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					id: "15DBCAD4E7AC08AC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:arsenic_dust"
-					}
-					count: 8
-				}
-				{
-					id: "2B2A2D538E6B369F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 9
-				}
-				{
-					id: "2496A9A8E6171B70"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "63844F5B79CE8142"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:darmstadtium_ingot"
-					}
-					count: 8L
-				}
-			]
-		}
-		{
 			id: "67F412726150671B"
 			title: "Crystal Clear"
-			x: 16.875d
-			y: 7.55d
+			x: 10.214d
+			y: 14.0d
 			description: [
-				"The crystal processor mainframe is an assembly line recipe researched on a data orb."
+				"The crystal processor mainframe is a UV circuit. It is made in the assembly line, from research on a data orb."
+			]
+			dependencies: [
+				"5AFEA1AEDD7AB80E"
 			]
 			rewards: [
 				{
@@ -999,42 +1141,44 @@
 			]
 		}
 		{
-			id: "610D0DEE6CA7F26B"
-			title: "UV Cable"
-			x: 19.425d
-			y: 7.55d
+			id: "16F0874821755EF0"
+			title: "Flux Into Fusion"
+			x: 15.357d
+			y: 4.0d
 			description: [
-				"Yttrium barium cuprate carries UV power and goes into the UV hull."
+				"Flux Networks meets GregTech: a flux point sends FE into an LuV energy converter. Hit the converter once with a soft mallet so it makes EU, and cable it to the reactor."
+				""
+				"{\"text\": \"Helper page: Flux Networks\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/flux-networks.md\"}}"
 			]
 			dependencies: [
-				"67F412726150671B"
+				"6858A735C7045F9F"
 			]
 			rewards: [
 				{
-					id: "7183A3426CB124E3"
+					id: "2CA4B053B17B43B7"
 					type: "xp_levels"
-					xp_levels: 9
+					xp_levels: 8
 				}
 				{
-					id: "5A66FD54B8A23A16"
+					id: "02CFAA932C82D8A9"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:polybenzimidazole_plate"
+						id: "gtceu:niobium_titanium_single_cable"
 					}
-					count: 8
+					count: 4
 				}
 				{
-					id: "75D13FE47B22E851"
+					id: "16BAB8B06FF308E2"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 9
+					count: 8
 				}
 				{
-					id: "214A0F12A585DC21"
+					id: "02E65BA422C4D144"
 					type: "item"
 					item: {
 						Count: 1b
@@ -1045,75 +1189,178 @@
 			]
 			tasks: [
 				{
-					id: "65F9AB3F78153F8C"
+					id: "268525D2AC88F5DF"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:yttrium_barium_cuprate_single_cable"
+						id: "gtceu:luv_1a_energy_converter"
 					}
-					count: 8L
+				}
+				{
+					id: "7F546981A7C6DFB1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "fluxnetworks:flux_point"
+					}
 				}
 			]
 		}
 		{
-			id: "705918FD9BA7B8E6"
-			title: "Ultimate Voltage"
-			x: 19.425d
-			y: 9.8d
+			id: "06B23195E2B44078"
+			title: "A Big Battery"
+			x: 17.929d
+			y: 4.0d
 			description: [
-				"This is the last tier of this pack, at 524288 EU/t. You beat GregTech (mostly)."
+				"Powah meets GregTech: a Nitro energy cell holds a lot of FE for the converter, so the reactor fills fast after a restart."
 			]
 			dependencies: [
-				"610D0DEE6CA7F26B"
+				"16F0874821755EF0"
 			]
-			shape: "gear"
-			size: 1.35d
 			rewards: [
 				{
-					id: "6E21286FD76CAF3B"
+					id: "01E79514E2E1EDA3"
 					type: "xp_levels"
-					xp_levels: 25
+					xp_levels: 6
 				}
 				{
-					id: "6C3E6C1196B40318"
+					id: "4D05B4606DCA262B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:yttrium_barium_cuprate_single_cable"
+						id: "powah:capacitor_nitro"
 					}
-					count: 32
 				}
 				{
-					id: "13B188E9311E49BD"
-					type: "choice"
-					table_id: 6559067120558192392L
-				}
-				{
-					id: "2021CE8CE52A4837"
+					id: "6C019CE30F28B8AE"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
 					}
-					count: 3
+					count: 6
 				}
 				{
-					id: "196C111C1054C7B3"
+					id: "7C31E110E40E0AE0"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:platinum_coin"
+						id: "kubejs:silver_coin"
 					}
 					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "2BF73D1B12132D82"
+					id: "5CC21862F07BB4EA"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:uv_machine_hull"
+						id: "powah:energy_cell_nitro"
+					}
+				}
+			]
+		}
+		{
+			id: "2881FC3D2C22361B"
+			title: "Fuel on Demand"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"AE2 meets GregTech: place a pattern provider against the input hatch of the reactor. It pushes in the fluids for a recipe whenever the network asks."
+				""
+				"{\"text\": \"Helper page: Level 4: Make It When Asked\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-order.md\"}}"
+			]
+			dependencies: [
+				"2A9D5A5B79CF33FE"
+			]
+			rewards: [
+				{
+					id: "5FE31EEA87444DD6"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "19C50F0680B1CA03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 4
+				}
+				{
+					id: "6B55492034F60CA9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "463DD6FB0D8D5E6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "00588F9A38245B87"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_provider"
+					}
+				}
+			]
+		}
+		{
+			id: "38B486E3E47DE008"
+			title: "Molten Storage"
+			x: 20.7d
+			y: 11.5d
+			description: [
+				"AE2 meets GregTech: a fluid storage cell keeps molten europium and other liquids on the network, not in a room full of tanks."
+			]
+			dependencies: [
+				"629403D594C00B8F"
+			]
+			rewards: [
+				{
+					id: "5FDA1CCD29E6546A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0D79E5FD96F79271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluid_storage_cell_1k"
+					}
+				}
+				{
+					id: "0DBA1972FBAD0359"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "70EB7DA982547861"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:fluid_storage_cell_4k"
 					}
 				}
 			]
@@ -1121,16 +1368,15 @@
 		{
 			id: "00983D6184C6DD24"
 			title: "Victory Lap"
-			x: 16.875d
-			y: 9.8d
+			x: 2.3d
+			y: 9.0d
 			description: [
-				"The largest reactor is fed only by UV hatches. Its controller needs UHV circuits."
+				"The largest reactor takes only UV energy hatches, and its controller needs UHV circuits. For the very patient."
 			]
 			dependencies: [
 				"705918FD9BA7B8E6"
 			]
-			shape: "hexagon"
-			size: 1.35d
+			size: 0.85d
 			optional: true
 			rewards: [
 				{
@@ -1178,6 +1424,55 @@
 					item: {
 						Count: 1b
 						id: "gtceu:uv_fusion_reactor"
+					}
+				}
+			]
+		}
+		{
+			id: "5F829F4DF5E9E897"
+			title: "Tax Season"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"A shoebox of every GregTech receipt: paper, brown wool, an LV circuit and a steel plate. Every bolt, in no order. Keep it on a shelf."
+			]
+			dependencies: [
+				"705918FD9BA7B8E6"
+			]
+			shape: "hexagon"
+			size: 1.35d
+			rewards: [
+				{
+					id: "7E0AC9166C22CED7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6E3FB8DC3AC0EA78"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_plate"
+					}
+					count: 4
+				}
+				{
+					id: "04E767E226243B2C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "214C514F03FCF173"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:receipt_shoebox"
 					}
 				}
 			]

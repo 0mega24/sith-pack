@@ -10,79 +10,81 @@
 	id: "61C6398D6EEEC612"
 	images: [
 		{
-			x: 10.5d
-			y: 7.175d
-			width: 24.5d
-			height: 16.742d
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/delta_5.png"
 			order: -1
 		}
 	]
 	order_index: 4
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "56D4272ACB241A22"
+			linked_quest: "30EBB31F71FD172B"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
 	quests: [
 		{
-			id: "76A2592C07AD11D1"
-			title: "One Big Bang"
-			x: 1.757d
-			y: 4.3d
+			id: "0D4A48F557B0687F"
+			title: "It Is All in EMI"
+			x: 7.437d
+			y: 6.095d
 			description: [
-				"Drop an iron block and a coal block, light TNT next to them and stand back. Twelve steel."
+				"Search the thing you want. A recipe with TNT, a drop of water or a bolt in it needs no machine."
 			]
-			shape: "gear"
-			size: 1.35d
+			shape: "circle"
 			icon: {
 				Count: 1b
-				id: "minecraft:tnt"
+				id: "minecraft:knowledge_book"
 			}
 			rewards: [
 				{
-					id: "0B86BE25E65CB989"
+					id: "57BAB5001EF5BC59"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 1
 				}
 				{
-					id: "07CB81A159364A0D"
+					id: "50E6F1E5800EC835"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "minecraft:tnt"
+						id: "minecraft:paper"
 					}
-					count: 4
+					count: 8
 				}
 				{
-					id: "71DCCD2B25FF6478"
+					id: "23CCC0DEDA4AA888"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "kubejs:bronze_coin"
 					}
-					count: 3
+					count: 1
 				}
 			]
 			tasks: [
 				{
-					id: "713514F67CBEE1F3"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:steel_ingot"
-					}
-					count: 12L
+					id: "25CF5FAD7A1B06E0"
+					type: "checkmark"
 				}
 			]
 		}
 		{
 			id: "112257654B3704BE"
 			title: "Too Hot for a Furnace"
-			x: 4.671d
-			y: 4.3d
+			x: 12.075d
+			y: 5.314d
 			description: [
 				"Sandstone and coal under TNT. Sixteen glass."
 			]
 			dependencies: [
-				"76A2592C07AD11D1"
+				"0D4A48F557B0687F"
 			]
 			rewards: [
 				{
@@ -124,8 +126,8 @@
 		{
 			id: "422414AB493BA167"
 			title: "TNT From TNT"
-			x: 7.586d
-			y: 4.3d
+			x: 16.556d
+			y: 6.64d
 			description: [
 				"One TNT and one gunpowder in a blast give four TNT. It is official now."
 			]
@@ -172,8 +174,8 @@
 		{
 			id: "16AE024C63DA62DA"
 			title: "Pressure Makes Diamonds"
-			x: 10.5d
-			y: 4.3d
+			x: 17.457d
+			y: 10.664d
 			description: [
 				"A coal block and one gunpowder. Two diamonds, some of them in the wall."
 			]
@@ -220,8 +222,8 @@
 		{
 			id: "510DE08317A8CC49"
 			title: "A Book Bursts"
-			x: 13.414d
-			y: 4.3d
+			x: 13.264d
+			y: 12.664d
 			description: [
 				"A book, lapis and glowstone in a blast: eight bottles of experience."
 			]
@@ -268,8 +270,8 @@
 		{
 			id: "084E57E04C654B79"
 			title: "A Chest From Everywhere"
-			x: 16.329d
-			y: 4.3d
+			x: 8.555d
+			y: 12.406d
 			description: [
 				"One obsidian, one pearl, one TNT. An ender chest lies in the hole."
 			]
@@ -313,33 +315,39 @@
 			]
 		}
 		{
-			id: "6D15390AA28FA462"
-			title: "The Honest Duplicator"
-			x: 19.243d
-			y: 4.3d
+			id: "76A2592C07AD11D1"
+			title: "One Big Bang"
+			x: 4.981d
+			y: 9.637d
 			description: [
-				"TNT and power in, more TNT out. No glitch, no shame."
+				"Drop an iron block and a coal block, light TNT next to them and stand back. Twelve steel."
 			]
 			dependencies: [
 				"084E57E04C654B79"
 			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "minecraft:tnt"
+			}
 			rewards: [
 				{
-					id: "4C7CC4CCC5B31461"
+					id: "0B86BE25E65CB989"
 					type: "xp_levels"
 					xp_levels: 3
 				}
 				{
-					id: "099B5FD42DAEC450"
+					id: "07CB81A159364A0D"
 					type: "item"
 					item: {
 						Count: 1b
 						id: "minecraft:tnt"
 					}
-					count: 8
+					count: 4
 				}
 				{
-					id: "10761C7DA8494DBC"
+					id: "71DCCD2B25FF6478"
 					type: "item"
 					item: {
 						Count: 1b
@@ -350,22 +358,26 @@
 			]
 			tasks: [
 				{
-					id: "000C27234986715F"
+					id: "713514F67CBEE1F3"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "sithcompanion:honest_duplicator"
+						id: "gtceu:steel_ingot"
 					}
+					count: 12L
 				}
 			]
 		}
 		{
 			id: "1EF6BA0D52E27C05"
 			title: "Falling Anvil"
-			x: 2.212d
-			y: 7.55d
+			x: 7.643d
+			y: 4.0d
 			description: [
 				"Drop an anvil on ingots and they become plates. Three blocks up is plenty."
+			]
+			dependencies: [
+				"0D4A48F557B0687F"
 			]
 			icon: {
 				Count: 1b
@@ -411,10 +423,13 @@
 		{
 			id: "6620285AC1C878A0"
 			title: "Piston and Obsidian"
-			x: 2.212d
-			y: 9.8d
+			x: 10.214d
+			y: 4.0d
 			description: [
 				"A piston that pushes items against obsidian squeezes them together."
+			]
+			dependencies: [
+				"1EF6BA0D52E27C05"
 			]
 			shape: "circle"
 			icon: {
@@ -456,10 +471,13 @@
 		{
 			id: "080A02A7B0B3E4FD"
 			title: "Mind Your Head"
-			x: 2.212d
-			y: 12.05d
+			x: 20.7d
+			y: 11.5d
 			description: [
 				"The anvil does not care who stands below."
+			]
+			dependencies: [
+				"16AE024C63DA62DA"
 			]
 			shape: "circle"
 			icon: {
@@ -500,10 +518,13 @@
 		{
 			id: "5BD3B6243222B518"
 			title: "Leave It in the Pond"
-			x: 5.719d
-			y: 7.55d
+			x: 2.5d
+			y: 4.0d
 			description: [
 				"Dirt and wheat seeds in water become grass. Gravel and bone meal become clay."
+			]
+			dependencies: [
+				"0D4A48F557B0687F"
 			]
 			icon: {
 				Count: 1b
@@ -548,10 +569,13 @@
 		{
 			id: "7BA23298FD4131DB"
 			title: "Grass, Please"
-			x: 8.906d
-			y: 7.55d
+			x: 2.3d
+			y: 6.5d
 			description: [
 				"Dirt and seeds in a pond. Wait a little."
+			]
+			dependencies: [
+				"5BD3B6243222B518"
 			]
 			rewards: [
 				{
@@ -593,10 +617,13 @@
 		{
 			id: "21BE2CED7A2240EE"
 			title: "Washed Up"
-			x: 5.719d
-			y: 9.8d
+			x: 12.786d
+			y: 4.0d
 			description: [
 				"An iron nugget and prismarine crystals. The water gives you a shell."
+			]
+			dependencies: [
+				"112257654B3704BE"
 			]
 			rewards: [
 				{
@@ -637,10 +664,15 @@
 		{
 			id: "72E82FFBD7576C8C"
 			title: "Cold Lava"
-			x: 8.906d
-			y: 9.8d
+			x: 12.786d
+			y: 14.0d
 			description: [
 				"Cobblestone and a dark gem in water make eight obsidian."
+				""
+				"{\"text\": \"Helper page: Nether Portal\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/nether-portal.md\"}}"
+			]
+			dependencies: [
+				"084E57E04C654B79"
 			]
 			rewards: [
 				{
@@ -682,10 +714,13 @@
 		{
 			id: "5D03DF69B4C8E7A9"
 			title: "Bottle a Storm"
-			x: 11.775d
-			y: 7.55d
+			x: 15.357d
+			y: 14.0d
 			description: [
 				"Lightning hits a rod and mixes what lies below it."
+			]
+			dependencies: [
+				"510DE08317A8CC49"
 			]
 			shape: "circle"
 			icon: {
@@ -727,10 +762,13 @@
 		{
 			id: "1E9FA7944A11931A"
 			title: "Lost and Found"
-			x: 14.325d
-			y: 7.55d
+			x: 10.214d
+			y: 14.0d
 			description: [
 				"Some things that fall out of the world come back changed, at the nearest lodestone."
+			]
+			dependencies: [
+				"084E57E04C654B79"
 			]
 			shape: "circle"
 			icon: {
@@ -771,10 +809,13 @@
 		{
 			id: "4A3EE8E1C34743EF"
 			title: "Feed It"
-			x: 11.775d
-			y: 9.8d
+			x: 15.357d
+			y: 4.0d
 			description: [
 				"Animals eat what you drop next to them. Some give something back."
+			]
+			dependencies: [
+				"422414AB493BA167"
 			]
 			shape: "circle"
 			icon: {
@@ -816,10 +857,13 @@
 		{
 			id: "5B792B898D07CBC2"
 			title: "Dance for the Plants"
-			x: 14.325d
-			y: 9.8d
+			x: 2.3d
+			y: 9.0d
 			description: [
 				"Crouch five times near the items, or play a record. More dancers, more result."
+			]
+			dependencies: [
+				"7BA23298FD4131DB"
 			]
 			shape: "circle"
 			icon: {
@@ -858,57 +902,15 @@
 			]
 		}
 		{
-			id: "0D4A48F557B0687F"
-			title: "It Is All in EMI"
-			x: 13.05d
-			y: 12.05d
-			description: [
-				"Search the thing you want. A recipe with TNT, a drop of water or a bolt in it needs no machine."
-			]
-			shape: "circle"
-			icon: {
-				Count: 1b
-				id: "minecraft:knowledge_book"
-			}
-			rewards: [
-				{
-					id: "57BAB5001EF5BC59"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-				{
-					id: "50E6F1E5800EC835"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "minecraft:paper"
-					}
-					count: 8
-				}
-				{
-					id: "23CCC0DEDA4AA888"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:bronze_coin"
-					}
-					count: 1
-				}
-			]
-			tasks: [
-				{
-					id: "25CF5FAD7A1B06E0"
-					type: "checkmark"
-				}
-			]
-		}
-		{
 			id: "05CA7D06AF0C8E2A"
 			title: "Foreman's Tag"
-			x: 16.875d
-			y: 7.55d
+			x: 5.071d
+			y: 4.0d
 			description: [
 				"Proof of a proper hole in the ground. Keep it."
+			]
+			dependencies: [
+				"0D4A48F557B0687F"
 			]
 			shape: "hexagon"
 			rewards: [
@@ -947,12 +949,66 @@
 			]
 		}
 		{
+			id: "6D15390AA28FA462"
+			title: "The Honest Duplicator"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Put TNT on top of it and a button on its side. Each push drops one lit copy below, and the TNT on top stays. It needs infused alloy, see Mu."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"422414AB493BA167"
+			]
+			rewards: [
+				{
+					id: "4C7CC4CCC5B31461"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "099B5FD42DAEC450"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:tnt"
+					}
+					count: 8
+				}
+				{
+					id: "10761C7DA8494DBC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "000C27234986715F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "sithcompanion:honest_duplicator"
+					}
+				}
+			]
+		}
+		{
 			id: "1A5735F929525E1E"
 			title: "Too Much Stone?"
-			x: 19.425d
-			y: 7.55d
+			x: 2.5d
+			y: 14.0d
 			description: [
 				"The Matter Press packs 160 cobblestone into one. You can open it again."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"76A2592C07AD11D1"
 			]
 			rewards: [
 				{
@@ -993,10 +1049,15 @@
 		{
 			id: "3B260C7E53BC3A49"
 			title: "Pressed Cobblestone"
-			x: 16.875d
-			y: 9.8d
+			x: 5.071d
+			y: 14.0d
 			description: [
 				"One hundred and sixty in one slot."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"1A5735F929525E1E"
 			]
 			rewards: [
 				{
@@ -1037,10 +1098,15 @@
 		{
 			id: "01541230660DB7E5"
 			title: "The Press in Your Pocket"
-			x: 19.425d
-			y: 9.8d
+			x: 7.643d
+			y: 14.0d
 			description: [
-				"Click it with an item. It packs that item while you mine."
+				"In your bag, pick up an item and right-click the Compactor with it. It packs that item while you mine, and keeps 64 loose ones."
+				""
+				"{\"text\": \"Helper page: Sith Companion and the matter press\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/sith-companion.md\"}}"
+			]
+			dependencies: [
+				"3B260C7E53BC3A49"
 			]
 			rewards: [
 				{
@@ -1090,10 +1156,13 @@
 		{
 			id: "37F3B52AD18B5813"
 			title: "One Bang, 160 Steel"
-			x: 18.15d
-			y: 12.05d
+			x: 2.3d
+			y: 11.5d
 			description: [
 				"One pressed iron, one pressed coal, one TNT. Take a step back. Then another one."
+			]
+			dependencies: [
+				"76A2592C07AD11D1"
 			]
 			shape: "gear"
 			size: 1.35d

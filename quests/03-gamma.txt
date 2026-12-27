@@ -1,153 +1,160 @@
 # Gamma | Kitchen and Garden | cookingforblockheads:oven | #8fbf4d
 
-== The First Field | minecraft:wheat | Seeds, water and a little patience
+== The First Field | minecraft:wheat | Seeds, water and a little patience | shape=ring scene=field
 -- From grass to bread
 seeds | Seeds | Hit tall grass. Now and then a seed falls out. | minecraft:wheat_seeds*8 | minecraft:bone_meal*8
 hoe | A Hoe | Two stones, two sticks. It turns dirt into a field. | minecraft:stone_hoe | minecraft:wheat_seeds*8
 water | Water in the Middle | One block of water keeps four blocks in each direction wet. | minecraft:water_bucket | minecraft:oak_fence*16
-plant | Plant It | Click the wet field with seeds. Do not jump on it: feet turn a field back into dirt. | adv:minecraft:husbandry/plant_seed | minecraft:bone_meal*8
+plant | Plant It | Click the wet field with seeds. Keep it wet: a dry field turns back into dirt. Feet do no harm here while it is wet. | adv:minecraft:husbandry/plant_seed | minecraft:bone_meal*8
+bonemeal | Bone Meal | Crush a bone, throw it on a plant. The plant is in a hurry now. | minecraft:bone_meal*16 | minecraft:bone*8
 wheat | Golden Means Ready | Right-click a ripe plant. You get the harvest, and it plants itself again. | minecraft:wheat*16 | minecraft:carrot*4
 bread | Bread | Three wheat in a row. The first meal you did not have to chase. | minecraft:bread*8 | minecraft:hay_block*2 | shape=gear size=1.35 xp=2
 -~ More things to grow
-carrot | Carrots | Zombies drop them, villages grow them. A carrot is its own seed. | minecraft:carrot*16 | minecraft:golden_carrot*4
-potato | Potatoes | The same as carrots, but better after an oven. | minecraft:potato*16 | minecraft:baked_potato*8
-beet | Beetroot | Six of them make a soup. | minecraft:beetroot*8 | minecraft:beetroot_soup
-pumpkin | Pumpkins | The stem stays, the pumpkin grows next to it. Leave it some room. | minecraft:pumpkin*4 | minecraft:pumpkin_pie*2
-melon | Melons | Like a pumpkin, but you may eat it at once. | minecraft:melon_slice*16 | minecraft:glistering_melon_slice*2
-cane | Sugar Cane | Next to water, on sand or dirt. Leave the lowest block, and it comes back. | minecraft:sugar_cane*16 | minecraft:paper*12
-berry | Sweet Berries | They taste good and they have thorns. Foxes do not care. | minecraft:sweet_berries*8 | minecraft:sweet_berries*16
-cocoa | Cocoa | It hangs on jungle trees. For cookies. | minecraft:cocoa_beans*8 | minecraft:cookie*16
-bamboo | Bamboo | It grows while you look at it. Almost. | minecraft:bamboo*32 | minecraft:scaffolding*8
+carrot | Carrots | Zombies drop them, villages grow them. A carrot is its own seed. | minecraft:carrot*16 | minecraft:golden_carrot*4 | from=gamma:wheat
+potato | Potatoes | The same as carrots, but better after an oven. | minecraft:potato*16 | minecraft:baked_potato*8 | from=gamma:carrot
+beet | Beetroot | Six of them make one bowl of soup. | minecraft:beetroot*8 | minecraft:beetroot_soup | from=gamma:plant
+pumpkin | Pumpkins | The stem stays, the pumpkin grows next to it. Leave it some room. | minecraft:pumpkin*4 | minecraft:pumpkin_pie*2 | from=gamma:plant
+melon | Melons | Like a pumpkin, but you may eat it at once. | minecraft:melon_slice*16 | minecraft:glistering_melon_slice*2 | from=gamma:pumpkin
+cane | Sugar Cane | Next to water, on sand or dirt. Leave the lowest block, and it comes back. | minecraft:sugar_cane*16 | minecraft:paper*12 | from=gamma:water
+berry | Sweet Berries | They taste good and they have thorns. Foxes do not care. | minecraft:sweet_berries*8 | minecraft:sweet_berries*16 | from=gamma:seeds
+cocoa | Cocoa | It hangs on jungle trees. For cookies. | minecraft:cocoa_beans*8 | minecraft:cookie*16 | from=gamma:seeds
+bamboo | Bamboo | It grows while you look at it. Almost. | minecraft:bamboo*32 | minecraft:scaffolding*8 | from=gamma:cocoa
 -- Make it grow
-bonemeal | Bone Meal | Crush a bone, throw it on a plant. The plant is in a hurry now. | minecraft:bone_meal*16 | minecraft:bone*8
-compost | The Compost Bin | Leftovers in, bone meal out. | minecraft:composter | minecraft:oak_leaves*32
-naturalfert | Green Fertilizer | From Farming for Blockheads. It makes the harvest larger. | farmingforblockheads:green_fertilizer | minecraft:bone_meal*16 | xp=2
-sprinkler | A Sprinkler | It waters the plants around it, and they grow faster. | cyclic:sprinkler | minecraft:water_bucket | xp=3
-wcan | A Watering Can | Fill it, hold right-click over the field, watch. | mysticalagriculture:watering_can | mysticalagriculture:inferium_essence*8 | xp=2
+compost | The Compost Bin | Leftovers in, bone meal out. | minecraft:composter | minecraft:oak_leaves*32 | from=gamma:bonemeal
+naturalfert | Green Fertilizer | From Farming for Blockheads. It makes the harvest larger. | farmingforblockheads:green_fertilizer | minecraft:bone_meal*16 | xp=2 from=gamma:compost
+sprinkler | A Sprinkler | Put water in it with a bucket. It waters the plants around it, and they grow faster. Press R: it wants a cauldron and terra glass. | cyclic:sprinkler | minecraft:water_bucket | xp=3 from=gamma:water
+wcan | A Watering Can | Fill it, hold right-click over the field, watch. | mysticalagriculture:watering_can | mysticalagriculture:inferium_essence*8 | xp=2 from=gamma:water
 -- Trees
-sapling | Plant What You Cut | Leaves drop saplings. One back for each tree is a fair deal. | minecraft:oak_sapling*4 | minecraft:apple*4
-bigtree | A Very Large Tree | Four dark oak saplings in a square make one thick tree. | minecraft:dark_oak_sapling*4 | minecraft:dark_oak_log*16
-market | The Market | A shop for seeds and saplings. It wants emeralds. It has every plant that you can't find. | farmingforblockheads:market | minecraft:emerald*8 | xp=3 shape=hexagon
-farmbig | A Real Farmer | Five hundred wheat. The bread problem is solved. | minecraft:wheat*500 | minecraft:hay_block*16 | xp=5
+sapling | Plant What You Cut | Leaves drop saplings. One back for each tree is a fair deal. | minecraft:oak_sapling*4 | minecraft:apple*4 | from=gamma:hoe
+bigtree | A Very Large Tree | Four dark oak saplings in a square make one thick tree. | minecraft:dark_oak_sapling*4 | minecraft:dark_oak_log*16 | from=gamma:sapling
+market | The Market | A shop for seeds and saplings. It wants emeralds. It has every plant that you can't find. | farmingforblockheads:market | minecraft:emerald*8 | xp=3 shape=hexagon from=gamma:seeds
+farmbig | A Real Farmer | Five hundred wheat. The bread problem is solved. | minecraft:wheat*500 | minecraft:hay_block*16 | xp=5 from=gamma:bread
+@resources:ess
 
-== Pots That Farm | botanypots:terracotta_hopper_botany_pot | One pot, no walking, food forever
+== Pots That Farm | botanypots:terracotta_hopper_botany_pot | One pot, no walking, food forever | shape=stage scene=pots
 -- Pots
 resources:basicpot | Pot Luck | Put soil and a seed in a Botany Pot. It grows without any farmland or water. | adv:botanypots:husbandry/get_basic_pot | minecraft:hopper
-resources:pot | Lazy Farming | Put a seed and soil in a Hopper Botany Pot above a chest. It grows and drops the harvest into the chest, no hands needed. | botanypots:terracotta_hopper_botany_pot | minecraft:chest*4 | xp=3 shape=gear size=1.35
-resources:elite | Pot Upgrade | The Elite pot grows twice as fast and gives twice the drops. | botanypotstiers:elite_terracotta_botany_pot | minecraft:iron_block*2 | xp=4
-resources:ultra | Overachieving Pot | The Ultra pot is six times faster with six times the drops. It costs a Nether Star, and it knows its worth. | botanypotstiers:ultra_terracotta_botany_pot | minecraft:diamond_block | xp=8 optional
--* Fill a pot
 potfill | What Goes In | Almost everything with a seed. Look at a pot in EMI for the full list. | check | minecraft:dirt*8 | icon=botanypots:white_terracotta_botany_pot
-pottree | A Tree in a Pot | A sapling in a pot gives logs. The tree is very small and does not mind. | minecraft:oak_log*32 | minecraft:oak_sapling*4 | xp=2
 potflower | Flowers in a Pot | For dyes, and later for Botania. | minecraft:poppy*16 | minecraft:bone_meal*16
 potcactus | Cactus | It wants sand in the pot, not dirt. | minecraft:cactus*16 | minecraft:green_dye*8
+pottree | A Tree in a Pot | A sapling in a pot gives logs. The tree is very small and does not mind. | minecraft:oak_log*32 | minecraft:oak_sapling*4 | xp=2
 potwart | Nether Wart | It wants soul sand. You need it for every potion. | minecraft:nether_wart*16 | minecraft:soul_sand*8 | xp=2
-potchorus | Chorus | It wants end stone. Eat one and you are somewhere else. | minecraft:chorus_fruit*8 | minecraft:end_stone*8 | xp=3
+resources:pot | Lazy Farming | Put a seed and soil in a Hopper Botany Pot above a chest. It grows and drops the harvest into the chest, no hands needed. | botanypots:terracotta_hopper_botany_pot | minecraft:chest*4 | xp=3 shape=gear size=1.35
+-~ Later pots
+resources:elite | Pot Upgrade | The Elite pot grows eight times as fast and gives eight times the drops. | botanypotstiers:elite_terracotta_botany_pot | minecraft:iron_block*2 | xp=4 from=resources:pot
+resources:ultra | Overachieving Pot | The Ultra pot is twenty-four times faster with twenty-four times the drops. It costs a Nether Star, and it knows its worth. | botanypotstiers:ultra_terracotta_botany_pot | minecraft:diamond_block | xp=8 optional from=resources:elite
+potchorus | Chorus | It wants end stone. Eat one and you are somewhere else. | minecraft:chorus_fruit*8 | minecraft:end_stone*8 | xp=3 from=gamma:potwart
 -~ Machines for the field
-utility:cy_farm | Hands-Free Farming | Use the Harvester for crops, the Forester for trees and the Collector for the drops. | cyclic:harvester ; cyclic:forester ; cyclic:collector | minecraft:emerald*4 | xp=5
-utility:plants | Green Thumb | The Sower plants and the Gatherer harvests the area in front of it. | industrialforegoing:plant_sower ; industrialforegoing:plant_gatherer | minecraft:bone_meal*32 | xp=4 optional
-peat | Peat | Dig it wet, dry it in a furnace, burn it for a long time. | cyclic:peat_fuel | cyclic:peat_unbaked*8 | xp=2
-snad | Snad | Sand, spelled by someone in a hurry. Sugar cane and cactus grow faster on it. | snad:snad*2 | minecraft:sugar_cane*16 | xp=2
-fertile | Rich Soil | Click a field with green fertilizer. Now it gives a larger harvest. | observe:farmingforblockheads:fertilized_farmland_rich|farmingforblockheads:fertilized_farmland_rich | farmingforblockheads:green_fertilizer*4 | xp=2
-dispenser | The Dispenser Trick | A dispenser with bone meal, a button, a plant. Click, click, tree. | minecraft:dispenser | minecraft:bone_meal*32
+utility:cy_farm | Hands-Free Farming | Use the Harvester for crops, the Forester for trees and the Collector for the drops. Press R first: they are not cheap. | cyclic:harvester ; cyclic:forester ; cyclic:collector | minecraft:emerald*4 | xp=5 from=resources:pot
+utility:plants | Green Thumb | The Sower plants and the Gatherer harvests the area in front of it. Needs Plastic, see Upsilon. | industrialforegoing:plant_sower ; industrialforegoing:plant_gatherer | minecraft:bone_meal*32 | xp=4 optional from=gamma:pottree
+peat | Peat | Press R on Dry Peat Bog and craft some. Place it next to water and wait until it is soaked. Dig it, smelt it, and burn it in a generator. | cyclic:peat_fuel | cyclic:peat_unbaked*8 | xp=2 from=gamma:potfill
+snad | Snad | Sand, spelled by someone in a hurry. Sugar cane and cactus grow faster on it. | snad:snad*2 | minecraft:sugar_cane*16 | xp=2 from=gamma:potcactus
+fertile | Rich Soil | Click a field with green fertilizer. Now it gives a larger harvest. | observe:farmingforblockheads:fertilized_farmland_rich|farmingforblockheads:fertilized_farmland_rich | farmingforblockheads:green_fertilizer*4 | xp=2 from=gamma:potfill
+dispenser | The Dispenser Trick | A dispenser with bone meal, a button, a plant. Click, click, tree. | minecraft:dispenser | minecraft:bone_meal*32 | from=gamma:pottree
 -- Store the harvest
-hay | Bale It | Nine wheat in one block. It also saves you when you fall on it. | minecraft:hay_block*8 | minecraft:lead*2
-bonebl | Bone Blocks | Nine bone meal, one block. | minecraft:bone_block*4 | minecraft:bone_meal*18
-kelp | A Block of Snacks | Dried kelp burns for a very long time. It is also food. Choose. | minecraft:dried_kelp_block*2 | minecraft:kelp*16
-sack | Blue-Ribbon Potato Sack | Sixty-four potatoes, some paper, some string and a GregTech assembler. Keep it: a million potatoes is a lot, and this counts double. | kubejs:potato_sack | kubejs:silver_coin | xp=2 shape=hexagon
+hay | Bale It | Nine wheat in one block. It also saves you when you fall on it. | minecraft:hay_block*8 | minecraft:lead*2 | from=resources:pot
+bonebl | Bone Blocks | Nine bone meal, one block. | minecraft:bone_block*4 | minecraft:bone_meal*18 | from=gamma:potflower
+kelp | A Block of Snacks | Dried kelp burns for a very long time. It is also food. Choose. | minecraft:dried_kelp_block*2 | minecraft:kelp*16 | from=gamma:potfill
+sack | Blue-Ribbon Potato Sack | Seven crates of potatoes, some paper and some string, at a crafting table. It is a prize, not food. Hang it in the kitchen. | kubejs:potato_sack | kubejs:silver_coin | xp=2 shape=hexagon from=gamma:hay
 -~ Numbers
-grow1 | One Double Chest | Three thousand carrots is what fits in one. | minecraft:carrot*3456 | minecraft:golden_carrot*64 | xp=5
-grow2 | Wool Without a Sheep | String from a spider, four for one wool. Or ask a sheep. | minecraft:white_wool*64 | minecraft:red_dye*16
-grow3 | Ink, Bones and Sugar | Sixty-four of each. A good shelf looks like this. | minecraft:ink_sac*64 ; minecraft:bone*64 ; minecraft:sugar*64 | minecraft:experience_bottle*16 | xp=4
-sell | Sell It | The bounty board buys what you grow. It never says it has enough. // [[Show me the jobs|bounties:welcome]] | check | kubejs:bronze_coin*5 | icon=kubejs:bronze_coin
+grow1 | One Double Chest | Three thousand carrots is what fits in one. | minecraft:carrot*3456 | minecraft:golden_carrot*64 | xp=5 from=resources:basicpot
+grow2 | Wool Without a Sheep | String from a spider, four for one wool. Or ask a sheep. | minecraft:white_wool*64 | minecraft:red_dye*16 | from=gamma:potflower
+grow3 | Ink, Bones and Sugar | Sixty-four of each. A good shelf looks like this. | minecraft:ink_sac*64 ; minecraft:bone*64 ; minecraft:sugar*64 | minecraft:experience_bottle*16 | xp=4 from=gamma:potwart
+sell | Sell It | The bounty board buys what you grow. It never says it has enough. // [[Show me the jobs|bounties:welcome]] | check | kubejs:bronze_coin*5 | icon=kubejs:bronze_coin from=gamma:grow1
+@resources:seeds
+@resources:accel
 
-== The Kitchen | cookingforblockheads:cooking_table | One big machine that looks like a room
+== The Kitchen | cookingforblockheads:cooking_table | One big machine that looks like a room | shape=side scene=kitchen
 -- The book
 cookbook | A Cook Book | It shows only the food that you can make right now, with what you carry. | cookingforblockheads:recipe_book | minecraft:bread*8 | xp=2
 cookbook2 | Now It Cooks | The second edition also makes the food. Click it. | cookingforblockheads:crafting_book | minecraft:cooked_beef*8 | xp=2
-ctable | The Cooking Table | The book, as furniture. Every kitchen block that touches it joins in. | cookingforblockheads:cooking_table | cookingforblockheads:counter*2 | shape=gear size=1.35 xp=3
--~ Join them side by side
+counter | A Counter | A chest that looks like a kitchen. | cookingforblockheads:counter*2 | cookingforblockheads:white_kitchen_floor*8
 fridge | A Fridge | The table takes food out of it. Put a second one on top, and it is one tall fridge. | cookingforblockheads:fridge | minecraft:milk_bucket | xp=2
 oven | An Oven | The table puts food in, and the oven cooks it. It wants coal. | cookingforblockheads:oven | minecraft:coal*16 | xp=2
 sink | A Sink | Water that never ends, for every recipe that needs a bucket. | cookingforblockheads:sink | minecraft:water_bucket
-counter | A Counter | A chest that looks like a kitchen. | cookingforblockheads:counter*2 | cookingforblockheads:white_kitchen_floor*8
-cabinet | A Cabinet | The same, but on the wall. | cookingforblockheads:cabinet*2 | minecraft:sugar*16
-corner | The Corner | So the counter goes around. | cookingforblockheads:corner | cookingforblockheads:cabinet
-toolrack | A Tool Rack | Two hooks for two things. | cookingforblockheads:tool_rack | minecraft:stone_axe
-spice | A Spice Rack | For the small things on the wall. | cookingforblockheads:spice_rack | minecraft:cocoa_beans*8
-fruit | A Fruit Basket | It shows the fruit that is in it. | cookingforblockheads:fruit_basket | minecraft:apple*8
-milkjar | A Milk Jar | It holds milk for the table. | cookingforblockheads:milk_jar | minecraft:milk_bucket
-floor | A Checkered Floor | Kitchen blocks that stand apart still work together when this floor joins them. | cookingforblockheads:black_kitchen_floor*8 ; cookingforblockheads:white_kitchen_floor*8 | minecraft:quartz*16
+ctable | The Cooking Table | The book, as furniture. Every kitchen block that touches it joins in. | cookingforblockheads:cooking_table | cookingforblockheads:counter*2 | shape=gear size=1.35 xp=3
+-~ Join them side by side
+cabinet | A Cabinet | The same, but on the wall. | cookingforblockheads:cabinet*2 | minecraft:sugar*16 | from=gamma:counter
+corner | The Corner | So the counter goes around. | cookingforblockheads:corner | cookingforblockheads:cabinet | from=gamma:cabinet
+toolrack | A Tool Rack | Two hooks for two things. | cookingforblockheads:tool_rack | minecraft:stone_axe | from=gamma:counter
+spice | A Spice Rack | For the small things on the wall. | cookingforblockheads:spice_rack | minecraft:cocoa_beans*8 | from=gamma:ctable
+fruit | A Fruit Basket | It shows the fruit that is in it. | cookingforblockheads:fruit_basket | minecraft:apple*8 | from=gamma:fridge
+milkjar | A Milk Jar | It holds milk for the table. | cookingforblockheads:milk_jar | minecraft:milk_bucket | from=gamma:fridge
+floor | A Checkered Floor | Kitchen blocks that stand apart still work together when this floor joins them. | cookingforblockheads:black_kitchen_floor*8 ; cookingforblockheads:white_kitchen_floor*8 | minecraft:quartz*16 | from=gamma:ctable
 -- Better machines
-toaster | A Toaster | Bread in, toast out. It is not self-aware. Not this one. | cookingforblockheads:toaster | minecraft:bread*8 | xp=2
-heater | No More Coal | A heating unit makes the oven run on power. | cookingforblockheads:heating_unit | minecraft:redstone*16 | xp=3
-ice | Ice Cubes | An ice unit in the fridge makes snow and ice for recipes. | cookingforblockheads:ice_unit | minecraft:snowball*16 | xp=2
-keepfresh | The Last Ingredient | With this in the fridge, the table never takes the last one of a thing. | cookingforblockheads:preservation_chamber | minecraft:golden_carrot*8 | xp=3
-cow | A Cow in a Jar | Drop an anvil on a cow that stands on a milk jar. We are so sorry. She is fine, and the milk never ends. | cookingforblockheads:cow_jar | minecraft:bucket*3 | xp=3 shape=hexagon
+toaster | A Toaster | Bread in, toast out. It is not self-aware. Not this one. | cookingforblockheads:toaster | minecraft:bread*8 | xp=2 from=gamma:oven
+heater | No More Coal | A heating unit makes the oven run on power. | cookingforblockheads:heating_unit | minecraft:redstone*16 | xp=3 from=gamma:oven
+ice | Ice Cubes | An ice unit in the fridge makes snow and ice for recipes. | cookingforblockheads:ice_unit | minecraft:snowball*16 | xp=2 from=gamma:fridge
+keepfresh | The Last Ingredient | With this in the fridge, the table never takes the last one of a thing. | cookingforblockheads:preservation_chamber | minecraft:golden_carrot*8 | xp=3 from=gamma:ice
+cow | A Cow in a Jar | Drop an anvil on a cow that stands on a milk jar. We are so sorry. She is fine, and the milk never ends. | cookingforblockheads:cow_jar | minecraft:bucket*3 | xp=3 shape=hexagon from=gamma:milkjar
 -~ Without a kitchen
-campfire | Four on the Fire | A campfire needs no fuel. | minecraft:campfire | minecraft:cooked_porkchop*4
-smoker | A Smoker | It cooks food twice as fast as a furnace, and nothing else. | minecraft:smoker | minecraft:cooked_mutton*8
-fastfood | Fast Food | A potato, a stick and TNT. Eight baked potatoes, some of them near you. | minecraft:baked_potato*8 | minecraft:tnt | xp=2
-feedup | Never Hungry | A feeding upgrade in your backpack eats from what you cook here. | sophisticatedbackpacks:feeding_upgrade | minecraft:cooked_beef*16 | xp=2
-program | Breakfast Program | 10 PRINT TOAST. A keepsake for much later. The Iota chapter explains the computer. | kubejs:breakfast_program | kubejs:silver_coin | xp=3 optional
+campfire | Four on the Fire | A campfire needs no fuel. | minecraft:campfire | minecraft:cooked_porkchop*4 | from=gamma:cookbook
+smoker | A Smoker | It cooks food twice as fast as a furnace, and nothing else. | minecraft:smoker | minecraft:cooked_mutton*8 | from=gamma:oven
+fastfood | Fast Food | A potato, a stick and TNT. Eight baked potatoes, some of them near you. | minecraft:baked_potato*8 | minecraft:tnt | xp=2 from=gamma:campfire
+feedup | Never Hungry | A feeding upgrade in your backpack eats from what you cook here. | sophisticatedbackpacks:feeding_upgrade | minecraft:cooked_beef*16 | xp=2 from=gamma:cookbook2
+program | Breakfast Program | 10 PRINT TOAST. A keepsake for much later. The Iota chapter explains the computer. | kubejs:breakfast_program | kubejs:silver_coin | xp=3 optional from=gamma:toaster
+@start:pack
 
-== Animals | minecraft:egg | Milk, wool, eggs and one pig with a saddle
+== Animals | minecraft:egg | Milk, wool, eggs and one pig with a saddle | shape=ring scene=barn
 -- A barn
 lure | Follow Me | Hold wheat, and cows and sheep walk behind you. Pigs want a carrot, chickens want seeds. | minecraft:wheat*8 | minecraft:lead*2
 pen | A Pen | Fence, gate, a torch. Close the gate. Close it again to be sure. | minecraft:oak_fence*24 ; minecraft:oak_fence_gate | minecraft:wheat*16
 breed | One, Two, Three | Feed two of the same kind. Small hearts, then a small animal. | adv:minecraft:husbandry/breed_an_animal | minecraft:hay_block*2 | xp=2
-breed25 | A Full Barn | Twenty-five babies. You run a school now. | stat:minecraft:animals_bred*25|minecraft:hay_block | minecraft:golden_carrot*8 | xp=4
-trough | A Trough | Put food in, and the animals feed themselves and keep having babies. | animal_feeding_trough:feeding_trough | minecraft:wheat*32 | xp=3 shape=gear size=1.35
--~ What they give
 shears | Shears | Wool without harm. It grows back when the sheep eats grass. | minecraft:shears | minecraft:white_wool*8
 milk | Milk | Click a cow with an empty bucket. She looks the other way. | minecraft:milk_bucket | minecraft:cake
 eggs | Eggs | Chickens leave them everywhere. Throw one: sometimes a chick comes out. | minecraft:egg*16 | minecraft:wheat_seeds*32
-nest | A Nest | Chickens lay their eggs in it, so you stop looking in the grass. | farmingforblockheads:chicken_nest | minecraft:egg*8 | xp=2
-leather | Leather | For books, bags and item frames. | minecraft:leather*16 | minecraft:rabbit_hide*8
-feather | Feathers | For arrows, and for one very light pillow. | minecraft:feather*16 | minecraft:arrow*32
-fur | Fur and Antlers | Bears lose fur, deer lose antlers. You only have to pick them up. | naturalist:fur*2 ; naturalist:antler | minecraft:leather*8 | xp=2
-honey | Honey | A campfire under the hive keeps the bees calm. Then use a bottle. | minecraft:honey_bottle | minecraft:honeycomb*4 | xp=2
+breed25 | A Full Barn | Twenty-five babies. You run a school now. | stat:minecraft:animals_bred*25|minecraft:hay_block | minecraft:golden_carrot*8 | xp=4
+trough | A Trough | Put food in, and the animals feed themselves and keep having babies. | animal_feeding_trough:feeding_trough | minecraft:wheat*32 | xp=3 shape=gear size=1.35
+-~ What they give
+nest | A Nest | Chickens lay their eggs in it, so you stop looking in the grass. | farmingforblockheads:chicken_nest | minecraft:egg*8 | xp=2 from=gamma:eggs
+leather | Leather | For books, bags and item frames. | minecraft:leather*16 | minecraft:rabbit_hide*8 | from=gamma:milk
+feather | Feathers | For arrows, and for one very light pillow. | minecraft:feather*16 | minecraft:arrow*32 | from=gamma:eggs
+fur | Fur and Antlers | Shear a bear while it sleeps: that is the fur. Drop eight apples next to a deer: it gives two antlers. Deer drop none by themselves. | naturalist:fur*2 ; naturalist:antler | minecraft:leather*8 | xp=2 from=gamma:leather
+honey | Honey | A campfire under the hive keeps the bees calm. Then use a bottle. | minecraft:honey_bottle | minecraft:honeycomb*4 | xp=2 from=gamma:breed
 -~ Ride it
-saddle | A Saddle | In this pack you can make one. EMI shows how. A bronze box from the shop may hold one too. | minecraft:saddle | minecraft:golden_carrot*8 | xp=3
-horse | A Horse | Sit on it until it stops throwing you off. Then the saddle. | stat:minecraft:horse_one_cm*50000|minecraft:saddle | minecraft:iron_horse_armor | xp=3
-pig | A Pig | A saddle on a pig, a carrot on a stick in your hand. Slow, and worth it. | stat:minecraft:pig_one_cm*10000|minecraft:carrot_on_a_stick | minecraft:cooked_porkchop*8 | xp=3
-strider | A Strider | It walks on lava. It wants a fungus on a stick. | stat:minecraft:strider_one_cm*10000|minecraft:warped_fungus_on_a_stick | minecraft:warped_fungus*8 | xp=4 optional
+saddle | A Saddle | In this pack you can make one. EMI shows how. A bronze box from the shop may hold one too. | minecraft:saddle | minecraft:golden_carrot*8 | xp=3 from=gamma:pen
+horse | A Horse | Sit on it until it stops throwing you off. Then the saddle. | stat:minecraft:horse_one_cm*50000|minecraft:saddle | minecraft:iron_horse_armor | xp=3 from=gamma:saddle
+pig | A Pig | A saddle on a pig, a carrot on a stick in your hand. Slow, and worth it. | stat:minecraft:pig_one_cm*10000|minecraft:carrot_on_a_stick | minecraft:cooked_porkchop*8 | xp=3 from=gamma:lure
+strider | A Strider | It walks on lava. It wants a fungus on a stick. | stat:minecraft:strider_one_cm*10000|minecraft:warped_fungus_on_a_stick | minecraft:warped_fungus*8 | xp=4 optional from=gamma:pig
 -~ Wild ones
-butterfly | A Butterfly | A net, a slow step, and you have it. | naturalist:bug_net ; naturalist:butterfly | minecraft:pink_tulip*8 | xp=2
-snail | A Snail | It fits in a bucket. It is in no hurry. | naturalist:snail_bucket | minecraft:bone_meal*8
-duck | Duck Eggs | Look near a river. | naturalist:duck_egg | naturalist:cooked_egg*4
-frog | A Frog | It eats small slimes. Which color it has depends on where it grew up. | minecraft:tadpole_bucket | minecraft:slime_ball*8 | xp=2
-axolotl | An Axolotl | In the lush caves, under azalea trees. It fights with you, and then it plays dead. | minecraft:axolotl_bucket | minecraft:tropical_fish_bucket | xp=3 shape=heart size=1.35
-turtle | Turtles | They come home to one beach to lay eggs. Do not step on them. | minecraft:turtle_egg | minecraft:seagrass*16 | xp=2
-crab | A Crab | It dances to music. Of course it does. | quark:crab_bucket | minecraft:sand*32 | xp=2
+butterfly | A Butterfly | A net, a slow step, and you have it. | naturalist:bug_net ; naturalist:butterfly | minecraft:pink_tulip*8 | xp=2 from=gamma:lure
+snail | A Snail | It fits in a bucket. It is in no hurry. | naturalist:snail_bucket | minecraft:bone_meal*8 | from=gamma:milk
+duck | Duck Eggs | Ducks live near rivers. Look there. | naturalist:duck_egg | naturalist:cooked_egg*4 | from=gamma:eggs
+frog | A Frog | It eats small slimes. Which color it has depends on where it grew up. | minecraft:tadpole_bucket | minecraft:slime_ball*8 | xp=2 from=gamma:snail
+axolotl | An Axolotl | In the lush caves, under azalea trees. It fights with you, and then it plays dead. | minecraft:axolotl_bucket | minecraft:tropical_fish_bucket | xp=3 shape=heart size=1.35 from=gamma:frog
+turtle | Turtles | They come home to one beach to lay eggs. Do not step on them. | minecraft:turtle_egg | minecraft:seagrass*16 | xp=2 from=gamma:breed
+crab | A Crab | It dances to music. Of course it does. | quark:crab_bucket | minecraft:sand*32 | xp=2 from=gamma:turtle
+@resources:nest
+@start:breeder
 
-== A Full Menu | minecraft:cake | Food you eat because you want to
--- Simple plates
-bakedp | Baked Potato | One potato, some fire. | minecraft:baked_potato*16 | minecraft:potato*16
+== A Full Menu | minecraft:cake | Food you eat because you want to | shape=ring scene=feast
+-- From plate to cake
+bakedp | Baked Potato | One potato, some fire, a short wait. | minecraft:baked_potato*16 | minecraft:potato*16
 fish | Fish | A cooked salmon fills more than bread does. | minecraft:cooked_salmon*4 | minecraft:cod*8
 beetsoup | Beetroot Soup | Six beetroots and a bowl. It is very red. | minecraft:beetroot_soup | minecraft:bowl*4
 rabbit | Rabbit Stew | Rabbit, carrot, potato, mushroom, bowl. The best thing in a bowl. | minecraft:rabbit_stew | minecraft:carrot*16 | xp=2
-odd | Suspicious Stew | A mushroom stew with one flower. The flower decides what happens to you. | minecraft:suspicious_stew | minecraft:poppy*4 | xp=2
--- Sweet
 cookie | Cookies | Two wheat, one cocoa. Eight at once. | minecraft:cookie*16 | minecraft:cocoa_beans*8
 pie | Pumpkin Pie | Pumpkin, sugar, egg. No oven needed. Nobody asks. | minecraft:pumpkin_pie*2 | minecraft:sugar*16
 cake | Cake | Three milk, two sugar, one egg, three wheat. You get the buckets back. | minecraft:cake | minecraft:candle*4 | xp=2 shape=gear size=1.35
-bang | Surprise Cake | Wheat, sugar and an egg on the ground, and TNT. A cake appears. Do this outside. | minecraft:cake*2 | minecraft:tnt*2 | xp=2
-endless | Inventory Cake | A cake that you carry in your bag, with many more slices. | cyclic:inventory_cake | minecraft:cake*2 | xp=3
+-~ More sweet
+bang | Surprise Cake | Wheat, sugar and an egg on the ground, and TNT. A cake appears. Do this outside. | minecraft:cake*2 | minecraft:tnt*2 | xp=2 from=gamma:cake
+endless | Inventory Cake | Eat it, and your bag gets a second page of slots. It wants a cake, a pie, a cookie, an ender chest and a few odd things: press R. | cyclic:inventory_cake | minecraft:cake*2 | xp=3 from=gamma:cake
 -~ Gold food
-gapple | Golden Apple | Eight gold around an apple. Extra hearts for a moment. | minecraft:golden_apple*2 | minecraft:gold_ingot*8 | xp=2
-gcarrot | Golden Carrot | The best food for a long day, and it is not even hard to make. | minecraft:golden_carrot*16 | minecraft:gold_nugget*16 | xp=2
-gsteak | Golden Steak | From Midas' kitchen. A steak that costs more than the cow. | midashunger:cooked_golden_beef | minecraft:cooked_beef*8 | xp=3
-gpie | Golden Pie | Dessert for a king with bad teeth. | midashunger:golden_pumpkin_pie | minecraft:pumpkin*8 | xp=3
-gshiny | Shiny Carrot | A honey treat and a golden carrot. It glows. | midashunger:enchanted_golden_carrot | productivebees:honey_treat*2 | xp=4
-gnotch | The Legendary Apple | In this pack you can craft it from gold blocks and an apple. Keep it for a bad day. | minecraft:enchanted_golden_apple | minecraft:gold_block*2 | xp=6 shape=hexagon
--~ Odd apples
-aiiron | Iron Apple | Eat it and see. Every one of these does something else. | cyclic:apple_iron | minecraft:iron_ingot*8 | xp=2
-aichoc | Chocolate Apple | It takes away poison and other bad things. Finally, a reason. | cyclic:apple_chocolate | minecraft:cocoa_beans*4 | xp=2
-aiender | Ender Apple | Eat it, and you feel where old buildings are. | cyclic:apple_ender | minecraft:ender_pearl*2 | xp=2
-aihoney | Honey Apple | Sweet, and it fills you up. | cyclic:apple_honey | minecraft:honey_bottle*2 | xp=2
+gapple | Golden Apple | Eight gold around an apple. Extra hearts for a moment. | minecraft:golden_apple*2 | minecraft:gold_ingot*8 | xp=2 from=gamma:rabbit
+gcarrot | Golden Carrot | The best food for a long day, and it is not even hard to make. | minecraft:golden_carrot*16 | minecraft:gold_nugget*16 | xp=2 from=gamma:rabbit
+gsteak | Golden Steak | From Midas' kitchen. A steak that costs more than the cow. | midashunger:cooked_golden_beef | minecraft:cooked_beef*8 | xp=3 from=gamma:bakedp
+gpie | Golden Pie | Dessert for a king with bad teeth. | midashunger:golden_pumpkin_pie | minecraft:pumpkin*8 | xp=3 from=gamma:pie
+gshiny | Shiny Carrot | A honey treat and a golden carrot. It glows. The treat is in Rho. | midashunger:enchanted_golden_carrot | productivebees:honey_treat*2 | xp=4 from=gamma:gcarrot
+gnotch | The Legendary Apple | In this pack you can craft it from gold blocks and an apple. Keep it for a bad day. | minecraft:enchanted_golden_apple | minecraft:gold_block*2 | xp=6 shape=hexagon from=gamma:gapple
+-~ Odd food
+odd | Suspicious Stew | A mushroom stew with one flower. The flower decides what happens to you. | minecraft:suspicious_stew | minecraft:poppy*4 | xp=2 from=gamma:beetsoup
+aihoney | Honey Apple | Sweet, and it fills you up. The other three apples start with this one. | cyclic:apple_honey | minecraft:honey_bottle*2 | xp=2 from=gamma:cookie
+aichoc | Chocolate Apple | It takes away poison and other bad things. Finally, a reason. | cyclic:apple_chocolate | minecraft:cocoa_beans*4 | xp=2 from=gamma:aihoney
+aiiron | Iron Apple | Eat it and see. Every one of these does something else. | cyclic:apple_iron | minecraft:iron_ingot*8 | xp=2 from=gamma:aichoc
+aiender | Ender Apple | Eat it, and you feel where old buildings are. | cyclic:apple_ender | minecraft:ender_pearl*2 | xp=2 from=gamma:aiiron
 -~ Never cook again
-diet | A Balanced Diet | One bite of everything there is. The list is long, and one of them is a spider eye. | adv:minecraft:husbandry/balanced_diet | minecraft:enchanted_golden_apple | xp=10 optional
-eternal | Eternal Steak | It is in old chests, or in the back room of the shop. It is never empty. | artifacts:eternal_steak | minecraft:cooked_beef*32 | xp=5 optional
-bigpot | For the Whole Village | A hundred steaks. Someone is having a party. | minecraft:cooked_beef*100 | minecraft:cake*3 | xp=3
-thanks | Thanks for Dinner | Give something you cooked to somebody else. | check | minecraft:sunflower | icon=minecraft:sunflower shape=heart size=1.35
+diet | A Balanced Diet | One bite of everything there is. The list is long, and one of them is a spider eye. | adv:minecraft:husbandry/balanced_diet | minecraft:enchanted_golden_apple | xp=10 optional from=gamma:bakedp
+bigpot | For the Whole Village | A hundred steaks. Someone is having a party. | minecraft:cooked_beef*100 | minecraft:cake*3 | xp=3 from=gamma:cake
+eternal | Eternal Steak | It is in old chests, or in the back room of the shop. It is never empty. | artifacts:eternal_steak | minecraft:cooked_beef*32 | xp=5 optional from=gamma:bigpot
+thanks | Thanks for Dinner | Give something you cooked to somebody else. | check | minecraft:sunflower | icon=minecraft:sunflower shape=heart size=1.35 from=gamma:pie
+@start:brew

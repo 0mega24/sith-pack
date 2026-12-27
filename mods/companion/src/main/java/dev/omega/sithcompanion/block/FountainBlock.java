@@ -189,7 +189,7 @@ public class FountainBlock extends BaseEntityBlock {
         @Override
         protected void saveAdditional(CompoundTag t) {
             super.saveAdditional(t);
-            t.putLong("Points", points);
+            if (points > 0) t.putLong("Points", points); // the drop of an empty one has no data, so it stacks
         }
 
         @Override

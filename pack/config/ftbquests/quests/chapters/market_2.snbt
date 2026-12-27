@@ -10,10 +10,10 @@
 	id: "25D6910F4B321CF0"
 	images: [
 		{
-			x: 10.5d
-			y: 8.3d
-			width: 24.5d
-			height: 19.367d
+			x: 11.5d
+			y: 11.0d
+			width: 26.833d
+			height: 25.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/market_2.png"
 			order: -1
@@ -25,11 +25,14 @@
 		{
 			id: "446CD5C8876ACFAE"
 			title: "Cat"
-			x: 1.734d
-			y: 4.3d
+			x: 2.562d
+			y: 8.9d
 			description: [
 				"Feed it raw cod or salmon to make a friend."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:cat_spawn_egg"
@@ -63,11 +66,14 @@
 		{
 			id: "0EA98C8B08366202"
 			title: "Shiba"
-			x: 4.603d
-			y: 4.3d
+			x: 5.488d
+			y: 8.9d
 			description: [
 				"Feed it bones. Then throw an arrow and see what happens."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "quark:shiba_spawn_egg"
@@ -101,8 +107,9 @@
 		{
 			id: "32B30B9211DCF3FD"
 			title: "Fox"
-			x: 7.472d
-			y: 4.3d
+			x: 8.413d
+			y: 8.9d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:fox_spawn_egg"
@@ -136,11 +143,14 @@
 		{
 			id: "261EBFA2862F4CC3"
 			title: "Axolotl"
-			x: 10.341d
-			y: 4.3d
+			x: 11.338d
+			y: 8.9d
 			description: [
 				"It wants water, tropical fish and your full attention."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:axolotl_spawn_egg"
@@ -174,11 +184,14 @@
 		{
 			id: "0F29AE833EDF77AD"
 			title: "Parrot"
-			x: 1.734d
-			y: 6.55d
+			x: 2.562d
+			y: 11.1d
 			description: [
 				"Seeds, never cookies. It dances next to a jukebox."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:parrot_spawn_egg"
@@ -212,8 +225,9 @@
 		{
 			id: "434CA6A564EC07C2"
 			title: "Panda"
-			x: 4.603d
-			y: 6.55d
+			x: 5.488d
+			y: 11.1d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:panda_spawn_egg"
@@ -247,11 +261,14 @@
 		{
 			id: "20F01951E0D9F58A"
 			title: "Allay"
-			x: 7.472d
-			y: 6.55d
+			x: 8.413d
+			y: 11.1d
 			description: [
 				"Give it an item, and it brings you more of that item."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:allay_spawn_egg"
@@ -285,8 +302,9 @@
 		{
 			id: "08BA4F3D3F00B549"
 			title: "Duck"
-			x: 10.341d
-			y: 6.55d
+			x: 11.338d
+			y: 11.1d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "naturalist:duck_spawn_egg"
@@ -320,8 +338,9 @@
 		{
 			id: "41A0936917C486FA"
 			title: "Butterflies"
-			x: 4.603d
-			y: 8.8d
+			x: 5.487d
+			y: 13.3d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "naturalist:butterfly_spawn_egg"
@@ -356,11 +375,14 @@
 		{
 			id: "0977346846554A16"
 			title: "Elephant"
-			x: 7.472d
-			y: 8.8d
+			x: 8.412d
+			y: 13.3d
 			description: [
 				"Check the height of your door first."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "naturalist:elephant_spawn_egg"
@@ -394,8 +416,8 @@
 		{
 			id: "1B487949FD819E35"
 			title: "Fox Hat"
-			x: 13.263d
-			y: 4.3d
+			x: 14.317d
+			y: 8.9d
 			hide_dependency_lines: true
 			icon: {
 				Count: 1b
@@ -430,12 +452,14 @@
 		{
 			id: "26599750EE6CAE5F"
 			title: "Cow Hat"
-			x: 16.238d
-			y: 4.3d
+			x: 17.35d
+			y: 8.9d
 			dependencies: [
 				"1B487949FD819E35"
 			]
 			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			icon: {
 				Count: 1b
 				id: "animalhats:chapeudevaca_helmet"
@@ -470,12 +494,14 @@
 		{
 			id: "463CB82F356E8F90"
 			title: "Bunny Hat"
-			x: 19.213d
-			y: 4.3d
+			x: 20.383d
+			y: 8.9d
 			dependencies: [
 				"1B487949FD819E35"
 			]
 			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			icon: {
 				Count: 1b
 				id: "animalhats:chapeudecoelho_helmet"
@@ -510,12 +536,14 @@
 		{
 			id: "3A612F1071E12A57"
 			title: "Bee Hat"
-			x: 13.263d
-			y: 6.55d
+			x: 14.317d
+			y: 11.1d
 			dependencies: [
 				"1B487949FD819E35"
 			]
 			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			icon: {
 				Count: 1b
 				id: "animalhats:chapeu_abelha_happy_helmet"
@@ -550,12 +578,14 @@
 		{
 			id: "281BE79E094E25A6"
 			title: "Polar Bear Hat"
-			x: 16.238d
-			y: 6.55d
+			x: 17.35d
+			y: 11.1d
 			dependencies: [
 				"1B487949FD819E35"
 			]
 			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			icon: {
 				Count: 1b
 				id: "animalhats:chapeu_urso_polar_helmet"
@@ -590,12 +620,14 @@
 		{
 			id: "07C088B8A5585C53"
 			title: "Slime Hat"
-			x: 19.213d
-			y: 6.55d
+			x: 20.383d
+			y: 11.1d
 			dependencies: [
 				"1B487949FD819E35"
 			]
 			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			icon: {
 				Count: 1b
 				id: "animalhats:chapeu_slime_terra_helmet"
@@ -630,12 +662,14 @@
 		{
 			id: "4C307AEAB8FDAD5D"
 			title: "Wolf Hat"
-			x: 16.238d
-			y: 8.8d
+			x: 17.35d
+			y: 13.3d
 			dependencies: [
 				"1B487949FD819E35"
 			]
 			hide_dependency_lines: true
+			shape: "diamond"
+			size: 1.1d
 			icon: {
 				Count: 1b
 				id: "animalhats:chapeu_lobo_snowy_helmet"
@@ -670,8 +704,9 @@
 		{
 			id: "001671AC8A08B29F"
 			title: "Teddy Bear"
-			x: 1.575d
-			y: 12.05d
+			x: 2.4d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "naturalist:teddy_bear"
@@ -705,8 +740,9 @@
 		{
 			id: "2E6A0B60A67834FE"
 			title: "Paintings"
-			x: 4.125d
-			y: 12.05d
+			x: 5.0d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:painting"
@@ -741,8 +777,9 @@
 		{
 			id: "50AFF92D00B97848"
 			title: "Glow Frames"
-			x: 6.675d
-			y: 12.05d
+			x: 7.6d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:glow_item_frame"
@@ -777,8 +814,9 @@
 		{
 			id: "11CA8F4E8E0A6413"
 			title: "Flower Box"
-			x: 9.225d
-			y: 12.05d
+			x: 10.2d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:poppy"
@@ -843,8 +881,9 @@
 		{
 			id: "0BDD85D275D6E957"
 			title: "Jukebox"
-			x: 11.775d
-			y: 12.05d
+			x: 12.8d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:jukebox"
@@ -878,8 +917,9 @@
 		{
 			id: "4177DA40D199C8ED"
 			title: "Disc: Cat"
-			x: 2.85d
-			y: 14.3d
+			x: 3.7d
+			y: 18.65d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:music_disc_cat"
@@ -913,8 +953,9 @@
 		{
 			id: "49ECC1A3F0862C25"
 			title: "Disc: Wait"
-			x: 5.4d
-			y: 14.3d
+			x: 6.3d
+			y: 18.65d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:music_disc_wait"
@@ -948,8 +989,9 @@
 		{
 			id: "2CD41FED22D2441A"
 			title: "Disc: Pigstep"
-			x: 7.95d
-			y: 14.3d
+			x: 8.9d
+			y: 18.65d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:music_disc_pigstep"
@@ -983,11 +1025,14 @@
 		{
 			id: "279B0FA1FFB069C0"
 			title: "Sleeping Bag"
-			x: 10.5d
-			y: 14.3d
+			x: 11.5d
+			y: 18.65d
 			description: [
 				"A bed that fits in a pocket."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "sleeping_bags:pink_sleeping_bag"
@@ -1021,8 +1066,9 @@
 		{
 			id: "4222EA028048A19A"
 			title: "Fortune Cookies"
-			x: 14.325d
-			y: 12.05d
+			x: 15.4d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "sithcompanion:fortune_cookie"
@@ -1057,8 +1103,9 @@
 		{
 			id: "06F052ED7FDD70BB"
 			title: "Whoopee Cushion"
-			x: 16.875d
-			y: 12.05d
+			x: 18.0d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "artifacts:whoopee_cushion"
@@ -1092,8 +1139,9 @@
 		{
 			id: "44B672B0D4906915"
 			title: "Party Cannon"
-			x: 19.425d
-			y: 12.05d
+			x: 20.6d
+			y: 16.45d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "sithcompanion:party_cannon"
@@ -1127,11 +1175,14 @@
 		{
 			id: "2FA90007FF040515"
 			title: "Snow and Eggs"
-			x: 14.325d
-			y: 14.3d
+			x: 15.4d
+			y: 18.65d
 			description: [
 				"Party cannon ammunition."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:snowball"
@@ -1176,11 +1227,14 @@
 		{
 			id: "74D7326D6A2BE706"
 			title: "Pool Flamingo"
-			x: 16.875d
-			y: 14.3d
+			x: 18.0d
+			y: 18.65d
 			description: [
 				"You can swim in the air for a moment. It is as good as it sounds."
+				""
+				"{\"text\": \"Helper page: Coins, circuits, seals and keepsakes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/keepsakes.md\"}}"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "artifacts:helium_flamingo"
@@ -1214,8 +1268,9 @@
 		{
 			id: "360AEC7DB4B385F7"
 			title: "Goat Horn"
-			x: 19.425d
-			y: 14.3d
+			x: 20.6d
+			y: 18.65d
+			hide_dependency_lines: true
 			icon: {
 				Count: 1b
 				id: "minecraft:goat_horn"
