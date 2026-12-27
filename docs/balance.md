@@ -70,8 +70,10 @@ A gun you like on day two is still useful on the last day.
 - One iron ingot of value is about two to three bronze in the shop.
 - A job pays up to four times the price of its material. The rest is payment for the work.
 - It must not be possible to buy the parts of a job and sell the result all day with a large gain.
-- A surprise box gives back 45 to 70 percent of its price in coins. The rest is luck and fun.
+- A surprise box gives back 45 to 90 percent of its price in coins. The rest is luck and fun.
 - Money is a second way to get an item, never the only one.
+- Coins are also a part. A Lord Circuit takes a gold coin, each of the four seals takes two platinum, and every creative
+  item takes a kyber or an infinity coin. The bounty boards pay for all of them, so no coin is needed that you cannot earn.
 
 ## Death and danger
 
