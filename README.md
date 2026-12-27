@@ -193,11 +193,21 @@ to the size from the table, set minimum memory to 512 MB, and add these Java arg
 
 ## Resource packs
 
-The server sends a required resource pack (about 1 MB) with the item textures, item names and enchanted books. Accept
-it once. You download it again only when it changes, and Sith Companion keeps it loaded, so joining and leaving the
-server does not reload the textures. The enchanted books look is also the resource pack "sithcraft-books". In single
-player, switch it on in Options, Resource Packs. Other packs can change colors and items in
-assets/sithcompanion/enchanted_books.json.
+![Small marks on potions, machines and gear](docs/images/item-marks.webp)
+
+The server sends a required resource pack (about 1.2 MB) with the item textures, item names and the three looks below.
+Accept it once. You download it again only when it changes, and Sith Companion keeps it loaded, so joining and leaving
+the server does not reload the textures.
+
+Each look is also a separate resource pack:
+
+- sithcraft-books: the enchanted books. Other packs can change their colors and items in
+  assets/sithcompanion/enchanted_books.json.
+- sithcraft-clear: a smaller, lower shield and totem in the hand, and a see-through pumpkin.
+- sithcraft-casings: joined casings on the big machines.
+
+In single player, switch each pack on separately in Options, Resource Packs. The small marks on items have switches in
+config/sithcompanion-client.toml.
 
 ## Run a server
 
