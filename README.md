@@ -7,12 +7,12 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 292 | 3,347 | 4,257 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
+| 292 (264 on a server) | 3,347 | 4,252 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
 - **The mods need each other.** A Mekanism circuit comes out of a GregTech assembler. A Botania rune goes into the first joint circuit.
-  Most of these recipes are a cheaper second way, and the original still works.
+  Most of these recipes are a cheaper second way, and nearly every original still works.
 - **Deep if you want it.** GregTech runs from the first bronze to the last fusion reactor. You can also skip it and
   keep bees.
 
@@ -22,12 +22,12 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 ## The quest book
 
-24 chapters, Alpha to Omega, easy to absurd. A page is a road around the real thing: a lit portal, a running factory,
-the altar you are about to build. Follow the road and you never get stuck. Leave it wherever a side quest looks nice.
+24 chapters, Alpha to Omega, easy to absurd. Each page is a road of quests around a picture of the real thing: a lit
+portal, a running factory, the altar you are about to build. Follow the road and you never get stuck. Leave it wherever a side quest looks nice.
 
-| ![Around a mana pool in a ring of flowers](docs/images/pages/nu_1.webp) | ![A camp under a tree, and everything a pair of hands can do](docs/images/pages/alpha_1.webp) |
+| ![A camp under a tree, and everything a pair of hands can do](docs/images/pages/alpha_1.webp) | ![Around a mana pool in a ring of flowers](docs/images/pages/nu_1.webp) |
 |---|---|
-| **Petals and Mana** | **Hands, Feet and Screens** |
+| **Hands, Feet and Screens** | **Petals and Mana** |
 | ![Four ways to smelt iron: hoppers, pipes, a network, a network on order](docs/images/pages/iota_1.webp) | ![Coke oven, blast furnace, boiler and electric furnace side by side](docs/images/pages/lambda_1.webp) |
 | **Let It Run by Itself** | **Stone, Bronze and Steam** |
 | ![Bee houses in a comb of quests](docs/images/pages/rho_1.webp) | ![A souvenir from every chapter](docs/images/pages/omega_2.webp) |
@@ -46,7 +46,7 @@ layer by layer. Almost every mod has a page with its first steps and with the re
 
 ### Coins, a shop and jobs that never run out
 
-Six coins, nine of one for one of the next: bronze, silver, gold, platinum, kyber, infinity. The shop has five pages,
+Six coins, each worth nine of the one before: bronze, silver, gold, platinum, kyber, infinity. The shop has five pages,
 from torches and hats to an Infinity Ingot. A machine part goes on sale when you have made it once. Four bounty
 boards buy what your base makes. The first one wants wheat, the last one wants 409,600 potatoes.
 
@@ -67,8 +67,8 @@ flowchart LR
   S --> H(("Holocron")) --> O["Omega<br>infinity and nonsense"]
 ```
 
-The middle has no fixed order. Start the chapter that looks nice: each one makes the others cheaper. The goal and the
-power of each chapter are in [Balance](docs/balance.md).
+The middle has no fixed order. Start the chapter that looks nice: each one makes the others cheaper. Each chapter's
+goal and power level are in [Balance](docs/balance.md).
 
 ## Recipes across mods
 
@@ -76,23 +76,26 @@ Three circuits carry the pack. Each one joins the mods of its stage, and the nex
 
 | 1. Acolyte Circuit | 2. Adept Circuit | 3. Lord Circuit |
 |---|---|---|
-| ![](docs/images/items/acolyte_circuit.webp) | ![](docs/images/items/adept_circuit.webp) | ![](docs/images/items/lord_circuit.webp) |
+| ![Acolyte Circuit](docs/images/items/acolyte_circuit.webp) | ![Adept Circuit](docs/images/items/adept_circuit.webp) | ![Lord Circuit](docs/images/items/lord_circuit.webp) |
 | ![Manasteel, a mana rune, GregTech circuits and a source gem](docs/images/recipes/recipe-acolyte.png) | ![An Ars Nouveau apparatus with parts from five mods](docs/images/recipes/adept_circuit.png) | ![Draconic fusion around an Adept Circuit](docs/images/recipes/lord_circuit.png) |
 | Botania, Ars Nouveau, GregTech | Mekanism, AE2, Powah, Blood Magic, Botania | The late game of six mods |
 
-Four seals and four Lord Circuits around a dragon heart open the largest table and every creative item:
+Four seals and four Lord Circuits around a dragon heart make the Holocron, which opens the largest table and every
+creative item:
 
 <img src="docs/images/items/seal_battle.webp" width="96" alt="Seal of Battle"> <img src="docs/images/items/seal_harvest.webp" width="96" alt="Seal of Harvest"> <img src="docs/images/items/seal_machines.webp" width="96" alt="Seal of Machines"> <img src="docs/images/items/seal_magic.webp" width="96" alt="Seal of Magic">
 
 ![The Holocron](docs/images/items/holocron.webp) ![Four seals and four Lord Circuits around a dragon heart](docs/images/recipes/recipe-holocron.png)
 
-The other recipes are shortcuts between mods, and the originals still work. **[See them](docs/recipes.md)**, or point at
+The other recipes are shortcuts between mods, and the originals still work. Only Avaritia's big-table recipes moved,
+to the Extended Crafting tables. **[See them](docs/recipes.md)**, or point at
 any item in the game and press **R** for its recipes or **U** for its uses. **H** shows which quest wants it.
 
 ## Big machines
 
 Ten multiblocks as large as houses, for the late game. Each one takes 30 or more recipes from many mods, and the
-GregTech Terminal builds it for you. Better parts raise its tier: faster, more at once, new colors. The top tiers
+GregTech Terminal builds it for you. Each has 3 to 8 tiers, and better parts raise it: faster, more at once, new
+colors. The top tiers
 shorten the long recipe ladders of the endgame.
 
 | ![Event Horizon](docs/images/machines/horizon.webp) | ![Fusion Core](docs/images/machines/core.webp) | ![Blood Maw](docs/images/machines/maw.webp) |
@@ -111,9 +114,11 @@ Hatches go in any casing. Mana and source hatches feed in from Botania and Ars N
 
 ## Kyber, the Force and other sharp things
 
+![The five kyber weapons side by side: Twinfang, Starchain, Faultline, Duskreaper and Cometlance](docs/images/kyber.webp)
+
 Five kyber weapons (Twinfang, Starchain, Faultline, Duskreaper and Cometlance) come in six colors, each with its own
 special move. Holocrons teach six Force powers, and the Aspect of the End and Aspect of the Void teleport you. Guns
-stay useful all game: a smithing table makes them stronger ten times.
+stay useful all game: a smithing table upgrades each one up to ten times.
 
 ## Crafting without machines
 
@@ -138,8 +143,12 @@ The pack has a small mod of its own. A mailbox hands your items to the quests th
 levels. A cannon throws eggs. A card gives your living room a score, an Oops Button takes back the last block you broke,
 and a scrapbook writes down your first times. [All of it](mods/companion/README.md).
 
-Every chapter also hides a souvenir. They are silly, they have shapes of their own, and each one is good for something
-later.
+Every chapter hides a souvenir, 24 in all. They are silly and cheap, they have shapes of their own, and each one is good for
+something later.
+
+<img src="docs/images/items/first_torch.webp" width="96" alt="The First Torch"> <img src="docs/images/items/potato_sack.webp" width="96" alt="Blue-Ribbon Potato Sack"> <img src="docs/images/items/foreman_tag.webp" width="96" alt="Foreman's Tag"> <img src="docs/images/items/jar_lid.webp" width="96" alt="Containment Lid"> <img src="docs/images/items/red_pen.webp" width="96" alt="Pen That Writes in Red"> <img src="docs/images/items/receipt_shoebox.webp" width="96" alt="Shoebox of Receipts"> <img src="docs/images/items/red_button.webp" width="96" alt="The Red Button"> <img src="docs/images/items/runner_up_crown.webp" width="96" alt="Runner-Up Crown">
+
+The last chapter has 20 big silly goals, and every one of them leads to the Trophy of Wasted Time.
 
 <img src="docs/images/items/golden_potato.webp" width="96" alt="Golden Potato"> <img src="docs/images/items/black_hole_in_a_jar.webp" width="96" alt="Black Hole in a Jar"> <img src="docs/images/items/flower_power_bouquet.webp" width="96" alt="Flower Power Bouquet"> <img src="docs/images/items/self_aware_toaster.webp" width="96" alt="Self-Aware Toaster"> <img src="docs/images/items/bee_union_card.webp" width="96" alt="Bee Union Card"> <img src="docs/images/items/chaos_snack.webp" width="96" alt="Chaos Snack"> <img src="docs/images/items/gregtech_tax_return.webp" width="96" alt="GregTech Tax Return"> <img src="docs/images/items/trophy_of_wasted_time.webp" width="96" alt="Trophy of Wasted Time">
 
@@ -169,7 +178,7 @@ In an empty folder with a Forge 47.4.0 server and Java 17:
 java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/0mega24/sithcraft/main/pack/pack.toml
 ```
 
-It fetches the 262 mods a server needs. Run it before each start, so the server has the same version as the players. Give
+It fetches the 264 mods a server needs. Run it before each start, so the server has the same version as the players. Give
 it 8 GB.
 
 ## Change it
