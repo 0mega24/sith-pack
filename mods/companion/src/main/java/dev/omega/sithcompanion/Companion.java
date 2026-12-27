@@ -48,6 +48,8 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.common.crafting.CraftingHelper;
+import net.minecraftforge.registries.RegisterEvent;
 import net.minecraftforge.event.server.ServerStartedEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.ModList;
@@ -175,6 +177,7 @@ public class Companion {
         if (ModList.get().isLoaded("botania") && ModList.get().isLoaded("ars_nouveau")) Hatches.register(BLOCKS, ITEMS, TILES);
         for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, TILES, TYPES, SERIALIZERS, SOUNDS, ENTITIES, TABS)) r.register(bus);
         HighFive.register();
+        bus.addListener((RegisterEvent e) -> e.register(ForgeRegistries.Keys.RECIPE_SERIALIZERS, h -> CraftingHelper.register(id("at_least"), AtLeast.SERIALIZER)));
         bus.addListener((FMLLoadCompleteEvent e) -> Quiet.report());
         MinecraftForge.EVENT_BUS.addListener((ServerStartedEvent e) -> Quiet.report());
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);

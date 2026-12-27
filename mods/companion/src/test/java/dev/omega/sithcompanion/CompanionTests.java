@@ -102,6 +102,20 @@ public class CompanionTests {
     // ---- crafting in the world
 
     @GameTest(template = "box")
+    public static void atLeastCountsUp(GameTestHelper h) {
+        String json = "{\"type\":\"sithcompanion:at_least\",\"item\":\"minecraft:enchanted_book\",\"nbt\":\"{StoredEnchantments:[{id:'minecraft:sharpness',lvl:64s}]}\",\"need\":\"{StoredEnchantments:[{lvl:64s}]}\"}";
+        net.minecraft.world.item.crafting.Ingredient i = net.minecraftforge.common.crafting.CraftingHelper.getIngredient(com.google.gson.JsonParser.parseString(json), false);
+        FriendlyByteBuf b = new FriendlyByteBuf(Unpooled.buffer());
+        i.toNetwork(b);
+        i = net.minecraft.world.item.crafting.Ingredient.fromNetwork(b);
+        h.assertTrue(i.test(EnchantedBookItem.createForEnchantment(new EnchantmentInstance(Enchantments.SMITE, 90))), "level 90 is enough");
+        h.assertFalse(i.test(EnchantedBookItem.createForEnchantment(new EnchantmentInstance(Enchantments.SMITE, 5))), "level 5 is not");
+        h.assertFalse(i.test(new ItemStack(Items.ENCHANTED_BOOK)), "an empty book is not");
+        h.assertTrue(i.getItems()[0].hasTag(), "the picture has its enchantment");
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
     public static void chestsKnowTheDay(GameTestHelper t) {
         for (String line : List.of("2026-12-25 christmas", "2026-12-23 null", "2026-12-31 new_year", "2027-01-01 new_year", "2027-02-14 valentine",
             "2027-03-28 easter", "2027-03-26 easter", "2027-03-25 null", "2028-04-16 easter", "2029-04-01 fools", "2027-05-04 sith", "2027-07-04 july",
