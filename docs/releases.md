@@ -75,7 +75,8 @@ the server list and the worlds stay where they are.
    "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/0mega24/sithcraft/main/pack/pack.toml
    ```
 
-5. Press Launch. The first start downloads about 290 mods, later ones only what changed.
+5. Still in **Settings**, open **Java**. Set maximum memory to 4096 MB and add the [Java arguments](../README.md#memory).
+6. Press Launch. The first start downloads about 290 mods, later ones only what changed.
 
 Rather start clean? Choose **Add Instance**, **Import**, and paste this address:
 
