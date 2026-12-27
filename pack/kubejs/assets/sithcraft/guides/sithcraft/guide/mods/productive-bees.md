@@ -54,7 +54,7 @@ An iron bee comes from a Crystalline Bee (quartz nests in the Nether) and an Ash
 <Recipe id="kubejs:cross/picket_sign_1" />
 
 ## Where it leads
-Quest chapter **Rho**. Honey treats go into the <ItemLink id="kubejs:seal_harvest" />, productivity upgrades into the <ItemLink id="kubejs:bee_union_card" />.
+Quest chapter **Rho**. Honey treats go into the <ItemLink id="kubejs:seal_harvest" />, and the Omega productivity upgrade goes into the <ItemLink id="kubejs:bee_union_card" />.
 
 Next: [the modular hive](modular-bees.md), [Mystical Agriculture](mystical-agriculture.md) as the quieter way.
 

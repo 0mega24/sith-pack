@@ -62,7 +62,7 @@ Take the content out before you put a smaller upgrade in.
 </Row>
 
 ## Where it leads
-Quest chapter **Beta**, page "Boxes and Drawers". The <ItemLink id="kubejs:front_door_key" /> starts from an upgrade template. The far end is the <ItemLink id="kubejs:hoarding_license" />.
+Quest chapter **Beta**, page "Boxes and Drawers". The <ItemLink id="kubejs:front_door_key" /> is a gold ingot, a tripwire hook and an oak door. The far end is the <ItemLink id="kubejs:hoarding_license" />.
 
 Next: [backpacks](backpacks.md), [matter press](sith-companion.md) for the millionth cobblestone, and an AE2 network when this wall is full.
 

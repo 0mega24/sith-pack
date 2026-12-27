@@ -2,6 +2,28 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.6.0
+
+- Enchanted books look different now: each of the 111 enchantments has its own cover color and a small item on the
+  cover (Feather Falling a feather, Looting rotten flesh). The level stands on the book in Roman numerals, gold at the
+  highest level, none when there is only one level. A plus means more than one enchantment. The purple shimmer is gone
+  so the colors show. Works in inventories, chests and EMI. Turn it off with "enchantedBooks" in
+  sithcompanion-client.toml. Other packs can change colors and items in assets/sithcompanion/enchanted_books.json.
+- Fixed: the Self-Aware Toaster and the Encyclopedia of Too Much could not be crafted, because their models and books
+  were always refused, which also locked the Monument to Dirt and the Trophy. Now they take a model with 1254 data or
+  more, and any book with an enchantment of level 64 or more.
+- The 20 silly goals in chapter Omega have new recipes. Before, many were walls of the same item (five nearly equal
+  sniper rifles in the gun permit, six computation arrays in the tax return). Now every ingredient has a reason, most
+  fit the Advanced Table (5x5), and the Monument to Dirt and the Trophy use the Elite Table (7x7).
+- No goal is needed more than once, and the Bucket of Nothing takes one Quantum Paperweight, not four.
+- All 24 keepsakes are now really used: each goes into one goal or seal, as the quests always said. Before,
+  20 of them did nothing there. 12 keepsakes have clearer recipes (the bookmark no longer eats a whole library).
+- The Golden Potato: a million potatoes in the Quantum Compressor make a Potato Singularity, and that, gold and the
+  potato sack make the item. That is a lot of potatoes.
+- The Trophy needs less in total: about 15,000 nether stars (was 17,000) and 26,000 AE2 singularities. A bargain.
+- EMI now shows the Self Aware models and the level 64 books in the recipes. Quest texts and guide pages match the
+  new recipes. Goals that a player has already made stay.
+
 ## 0.5.2
 
 - Avaritia's own crafting tables (Sculk, Nether, End, Extreme and the compressed ones) are gone. All big recipes are

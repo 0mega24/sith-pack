@@ -52,6 +52,6 @@ In the game, press **R** on an item for all of its recipes.
 
 ## The souvenirs
 
-Every chapter has one silly thing to make and keep. Each one saves a large part of a goal in Omega.
+Every chapter has one silly thing to make and keep. Each one goes into a goal or a seal, so make a second one for the shelf.
 
 ![first torch](images/items/first_torch.webp) ![front door key](images/items/front_door_key.webp) ![potato sack](images/items/potato_sack.webp) ![foreman tag](images/items/foreman_tag.webp) ![range card](images/items/range_card.webp) ![map of nowhere](images/items/map_of_nowhere.webp) ![bookmark](images/items/bookmark.webp) ![ender passport](images/items/ender_passport.webp) ![breakfast program](images/items/breakfast_program.webp) ![tongue guard](images/items/tongue_guard.webp) ![receipt shoebox](images/items/receipt_shoebox.webp) ![florist ribbon](images/items/florist_ribbon.webp) ![hall pass](images/items/hall_pass.webp) ![red pen](images/items/red_pen.webp) ![seed apology](images/items/seed_apology.webp) ![picket sign](images/items/picket_sign.webp) ![one piece of paper](images/items/one_piece_of_paper.webp) ![exit interview](images/items/exit_interview.webp) ![red button](images/items/red_button.webp) ![runner up crown](images/items/runner_up_crown.webp) ![chaos salt](images/items/chaos_salt.webp) ![casserole lid](images/items/casserole_lid.webp)

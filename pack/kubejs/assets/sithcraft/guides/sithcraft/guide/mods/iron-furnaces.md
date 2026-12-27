@@ -56,7 +56,7 @@ The furnace can move items by itself. Open its small side menu and set each side
 The three fastest furnaces need metals that this pack does not have. Here they are made in a GregTech assembler from titanium, draconium and alfsteel.
 
 ## Where it leads
-Quest chapter **Delta**, page "Hot Stuff". Million furnaces go into the <ItemLink id="kubejs:hoarding_license" />.
+Quest chapter **Delta**, page "Hot Stuff".
 
 Next: [Mekanism add-ons](mekanism-extras.md) for more than one ingot from each ore.
 

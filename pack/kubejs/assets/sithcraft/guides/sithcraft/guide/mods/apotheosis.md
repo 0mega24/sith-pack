@@ -48,7 +48,7 @@ An item that is "infused" is made here too: put a shelf on the table instead of 
 The normal library needs infused shelves. Ours needs four simple ones and the [Ars Nouveau](ars-nouveau.md) apparatus.
 
 ## Where it leads
-Quest chapter **Eta**. The library makes the <ItemLink id="kubejs:bookmark" />, and one enchanted book of level 64 or more goes into the <ItemLink id="kubejs:encyclopedia_of_too_much" /> in chapter Omega.
+Quest chapter **Eta**. Gem dust makes the <ItemLink id="kubejs:bookmark" />, and four enchanted books of level 64 or more go into the <ItemLink id="kubejs:encyclopedia_of_too_much" /> in chapter Omega.
 
 Next: [gems and affixes](apotheosis-gems.md), [experience](experience.md).
 
