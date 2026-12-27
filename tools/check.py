@@ -72,6 +72,8 @@ def main(tag=None):
         for kind in old:
             if gone := sorted(old[kind] - new[kind]):
                 errors.append(f"{len(gone)} {kind}s of {tag} are gone: {' '.join(gone[:12])}")
+    if "maxThreads = 1\n" not in (PACK / "config/fml.toml").read_text():
+        errors.append("fml.toml: maxThreads must stay 1, Mekanism and its addons lock each other up when mods load in parallel")
     print("\n".join(errors) or "ok")
     return bool(errors)
 
