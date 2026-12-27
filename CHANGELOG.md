@@ -2,6 +2,26 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.4.0
+
+- **Ten big machines**: Storm Spire, Event Horizon, Fusion Core, World Drill, Harvest Tree, Crystal Crown, Blood Maw,
+  Mana Lotus, Fractured Spire and Confluence. 30 or more recipes each, across GregTech, AE2, Botania, Ars Nouveau, Blood
+  Magic, Powah and more. The GregTech Terminal builds them, and they run in any rotation.
+- Better coils, motors, seals and metals raise the tier: more speed, more parallels, more recipes, new colors.
+- Hatches go in any casing of a machine. A Parallel Control Hatch multiplies the parallels.
+- **Mana and Source Hatches**: a GregTech style input and output for Botania and Ars Nouveau.
+- **Kyber weapons**: five of them, each with a special move, six crystal colors, and holocrons that teach the Force.
+  Upgrades are in the smithing table.
+- **Aspect of the End** and **Aspect of the Void**: right-click to teleport.
+- **FramedBlocks and LittleTiles**: slopes, corners, panels, and pieces as small as a sixteenth of a block.
+- **Keymap** replaces Controlling: a keyboard that shows what sits on every key. Many mod keys moved to Alt and a letter,
+  so far fewer keys clash. Keys that you changed yourself stay.
+- The recipes for the circuits, the seals and the Holocron are redrawn. The seals and the Holocron use the Advanced
+  Crafting Table.
+- The GregTech recipes for NeoECO cost half the processors, take half the time and give more. Duplicate recipes are gone.
+- One minimap instead of two, and a backup every two hours instead of every 30 minutes.
+- Quests and helper pages for all of it. Press F6.
+
 ## 0.3.0
 
 - **A new quest book.** Every chapter has its own room, built and photographed in the game, and every page has a road to

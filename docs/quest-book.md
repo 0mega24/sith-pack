@@ -184,7 +184,7 @@ Every page of the book, as it looks in the game before the first quest is done.
 |---|---|
 | ![The Holocron: Three circuits, four seals and one very important box](images/pages/psi_1.webp)<br>**The Holocron** | ![Pressed Flat: A place for the millionth cobblestone](images/pages/psi_2.webp)<br>**Pressed Flat** |
 | ![Extended Tables: When nine slots are not enough](images/pages/psi_3.webp)<br>**Extended Tables** | ![The Big Line: Ore in at one end, ingots out of the other](images/pages/psi_4.webp)<br>**The Big Line** |
-| ![Four Seals: Magic factories, fed and emptied by the network](images/pages/psi_5.webp)<br>**Four Seals** |  |
+| ![Machines as Big as Houses: Ten multiblocks, many mods](images/pages/psi_5.webp)<br>**Machines as Big as Houses** | ![Four Seals: Magic factories, fed and emptied by the network](images/pages/psi_6.webp)<br>**Four Seals** |
 
 ## Omega: Pointless Greatness
 
