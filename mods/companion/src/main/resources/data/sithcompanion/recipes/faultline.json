@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gtceu"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "kubejs"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "category": "equipment",
+  "pattern": [
+    "SDS",
+    "SCS",
+    " E "
+  ],
+  "key": {
+    "S": {
+      "item": "gtceu:steel_plate"
+    },
+    "D": {
+      "item": "minecraft:amethyst_cluster"
+    },
+    "C": {
+      "item": "kubejs:acolyte_circuit"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    }
+  },
+  "result": {
+    "item": "sithcompanion:faultline"
+  }
+}

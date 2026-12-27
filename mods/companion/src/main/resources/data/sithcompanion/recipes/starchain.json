@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "kubejs"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "category": "equipment",
+  "pattern": [
+    "SSS",
+    "S C",
+    "D E"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:chain"
+    },
+    "D": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "C": {
+      "item": "kubejs:acolyte_circuit"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    }
+  },
+  "result": {
+    "item": "sithcompanion:starchain"
+  }
+}

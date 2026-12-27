@@ -12,13 +12,15 @@ import net.minecraftforge.network.simple.SimpleChannel;
 public record HighFive(int player, boolean clap) {
     /** How long a raised hand waits, in ticks. */
     public static final int WAIT = 100;
-    private static final SimpleChannel NET = NetworkRegistry.newSimpleChannel(Companion.id("main"), () -> "1", "1"::equals, "1"::equals);
+    static final SimpleChannel NET = NetworkRegistry.newSimpleChannel(Companion.id("main"), () -> "1", "1"::equals, "1"::equals);
 
     static void register() {
         NET.registerMessage(0, HighFive.class, HighFive::write, b -> new HighFive(b.readVarInt(), b.readBoolean()), (m, c) -> {
             c.get().enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> dev.omega.sithcompanion.client.Hands.show(m)));
             c.get().setPacketHandled(true);
         });
+        Force.register(NET);
+        Blades.register(NET);
     }
 
     private void write(FriendlyByteBuf b) {

@@ -1,5 +1,8 @@
 package dev.omega.sithcompanion;
 
+import dev.omega.sithcompanion.item.AspectItem;
+import net.minecraft.world.item.crafting.RecipeType;
+import net.minecraft.world.SimpleContainer;
 import com.mojang.authlib.GameProfile;
 import com.tacz.guns.api.event.common.EntityHurtByGunEvent;
 import com.tacz.guns.api.item.builder.GunItemBuilder;
@@ -59,7 +62,6 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.common.ForgeConfigSpec;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.common.util.FakePlayer;
-import net.minecraftforge.event.AnvilUpdateEvent;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.player.PlayerWakeUpEvent;
 import net.minecraftforge.common.MinecraftForge;
@@ -307,19 +309,38 @@ public class CompanionTests {
 
     // ---- guns
 
+    /** What the smithing table makes of a weapon and a material. */
+    static ItemStack smith(GameTestHelper h, ItemStack weapon, Item material) {
+        var table = new SimpleContainer(ItemStack.EMPTY, weapon, new ItemStack(material));
+        return h.getLevel().getRecipeManager().getRecipeFor(RecipeType.SMITHING, table, h.getLevel()).map(r -> r.assemble(table, h.getLevel().registryAccess())).orElse(ItemStack.EMPTY);
+    }
+
+    /** The jump stops at a wall, steps onto a block, and the strong one lands on what the owner looks at. */
     @GameTest(template = "box")
-    public static void anvilTunesGun(GameTestHelper h) {
+    public static void aspectJumps(GameTestHelper h) {
+        ServerPlayer p = player(h);
+        BlockPos from = h.absolutePos(new BlockPos(1, 2, 3));
+        p.moveTo(from.getX() + 0.5, from.getY(), from.getZ() + 0.5, -90, 0);
+        for (int y = 2; y < 5; y++) for (int z = 0; z < 7; z++) h.setBlock(5, y, z, Blocks.STONE);
+        var to = AspectItem.ahead(h.getLevel(), p, 8);
+        check(h, to != null && to.x > p.getX() + 1.5 && to.x < from.getX() + 4, "before the wall, got " + to);
+        for (int y = 3; y < 5; y++) for (int z = 0; z < 7; z++) h.setBlock(5, y, z, Blocks.AIR);
+        p.setXRot(18);
+        var top = AspectItem.onto(h.getLevel(), p);
+        check(h, top != null && Math.abs(top.y - from.getY() - 1) < 0.01, "on top of the block, got " + top);
+        h.succeed();
+    }
+
+    @GameTest(template = "box")
+    public static void smithingTunesGun(GameTestHelper h) {
         ItemStack gun = GunItemBuilder.create().setId(new ResourceLocation("tacz:ak47")).build();
         // the pack's materials are not in this test, so set one that is
         Config.GUN_TIERS.set(java.util.List.of("minecraft:copper_ingot", "minecraft:diamond"));
-        AnvilUpdateEvent wrong = new AnvilUpdateEvent(gun, new ItemStack(Items.DIAMOND), "", 0, player(h));
-        MinecraftForge.EVENT_BUS.post(wrong);
-        check(h, GunTuning.level(wrong.getOutput()) == 0, "tiers go in order");
-        AnvilUpdateEvent e = new AnvilUpdateEvent(gun, new ItemStack(Items.COPPER_INGOT, 5), "", 0, player(h));
-        MinecraftForge.EVENT_BUS.post(e);
-        check(h, GunTuning.level(e.getOutput()) == 1 && e.getMaterialCost() == 1, "level 1 for one ingot");
+        check(h, smith(h, gun, Items.DIAMOND).isEmpty(), "tiers go in order");
+        ItemStack better = smith(h, gun, Items.COPPER_INGOT);
+        check(h, GunTuning.level(better) == 1, "level 1 for one ingot");
         ServerPlayer p = player(h);
-        p.setItemInHand(InteractionHand.MAIN_HAND, e.getOutput());
+        p.setItemInHand(InteractionHand.MAIN_HAND, better);
         var src = h.getLevel().damageSources().playerAttack(p);
         var hit = new EntityHurtByGunEvent.Pre(p, h.spawn(EntityType.COW, MID), p, new ResourceLocation("tacz:ak47"), new ResourceLocation("tacz:ak47"), 10, Pair.of(src, src), false, 1, LogicalSide.SERVER);
         MinecraftForge.EVENT_BUS.post(hit);
