@@ -2,6 +2,24 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.7.0
+
+- The game now runs with 4 GB of memory when you play on a server, down from 7 GB. The frame rate is the same.
+- Single player also starts with 4 GB, but set 5 GB for it, or new land loads slowly.
+- In a test on the same computer, the memory in use after joining a server went from 3.7 GB to 2.1 GB.
+- The whole game process went from about 10 GB to about 6.3 GB. Java and the graphics driver need some memory
+  outside the 4 GB.
+- Less graphics memory: the big texture sheet for blocks is a quarter of its former size (8192x8192 to 4096x4096).
+- Starting takes about a fifth less processor time. On 8 processor threads, from Launch until the recipe viewer
+  is ready took about 70 seconds before, about 60 seconds now.
+- Models load when you first see them. The recipe viewer shares equal items. Mod files are no longer kept open
+  twice. Gun animations are no longer read a second time by a library that does not use them.
+- Removed: Inventory Particles (the small particles on items in the inventory). It used 280 MB alone.
+- New installs get the 4 GB and matching Java settings by themselves. If you already have the pack, the update
+  brings everything else by itself, but your launcher keeps its memory setting. To change it in Prism: right click
+  the instance, Edit, Settings, Java; set maximum memory to 4096 MB, and put the line from the README into
+  "Java arguments".
+
 ## 0.6.1
 
 - The server now sends a resource pack when you join. It holds the item textures, item names and enchanted books of

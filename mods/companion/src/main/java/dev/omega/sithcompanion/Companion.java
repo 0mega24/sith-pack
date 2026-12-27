@@ -178,7 +178,10 @@ public class Companion {
         for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, TILES, TYPES, SERIALIZERS, SOUNDS, ENTITIES, TABS)) r.register(bus);
         HighFive.register();
         bus.addListener((RegisterEvent e) -> e.register(ForgeRegistries.Keys.RECIPE_SERIALIZERS, h -> CraftingHelper.register(id("at_least"), AtLeast.SERIALIZER)));
-        bus.addListener((FMLLoadCompleteEvent e) -> Quiet.report());
+        bus.addListener((FMLLoadCompleteEvent e) -> {
+            Quiet.report();
+            e.enqueueWork(JarDiet::close);
+        });
         MinecraftForge.EVENT_BUS.addListener((ServerStartedEvent e) -> Quiet.report());
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
         ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT, Config.CLIENT);

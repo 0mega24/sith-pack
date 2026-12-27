@@ -7,7 +7,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 292 (264 on a server) | 3,347 | 4,252 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
+| 290 (264 on a server) | 3,347 | 4,252 | 1.20.1, Forge 47.4.0 | 4 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
@@ -154,7 +154,7 @@ The last chapter has 20 big silly goals, and every one of them leads to the Trop
 
 ## Install
 
-You need [Prism Launcher](https://prismlauncher.org) and 7 GB of memory for the game.
+You need [Prism Launcher](https://prismlauncher.org) and 4 GB of memory for the game.
 
 1. In Prism choose **Add Instance**, then **Import**, and paste this address:
 
@@ -169,6 +169,27 @@ you set them. You played an older copy? [Move your things over](docs/releases.md
 
 The builds in the quest book are lit with
 [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined), which you add yourself.
+
+### Memory
+
+| Where you play            | Maximum memory |
+|---------------------------|----------------|
+| Server, on a small laptop | 3072 MB        |
+| Server                    | 4096 MB        |
+| Single player             | 5120 MB        |
+
+4 GB for the game is enough on a server. For single player, use 5 GB (5120 MB). On a laptop with 16 GB or less,
+3 GB (3072 MB) is enough if you play on a server. The start is only a few seconds slower. Do not go below 3 GB.
+
+Set the minimum memory to 512 MB, so the game takes only what it needs. Java and the graphics driver use memory
+outside of the maximum: with 3 GB and shaders off the whole game takes about 5.5 GB, with 4 GB about 7 GB.
+
+Older installs keep their own setting: in Prism, right click the instance, Edit, Settings, Java. Set maximum memory
+to the size from the table, set minimum memory to 512 MB, and add these Java arguments, which make the start faster:
+
+```
+-XX:+UseStringDeduplication -XX:Tier4InvocationThreshold=20000 -XX:Tier4MinInvocationThreshold=2400 -XX:Tier4CompileThreshold=60000 -XX:Tier4BackEdgeThreshold=160000
+```
 
 ## Resource packs
 

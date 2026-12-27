@@ -80,4 +80,11 @@ WARN [^:]*: (Time from main menu to in-game|Total time to load game|Mod '\w+' to
 WARN [^:]*: (Embeddium has applied one or more workarounds|This is not necessarily an issue, but it may result|com\.leclowndu93150\.keymap\.objects\.Credits|One or more BufferBuilders have been leaked, ModernFix)
 WARN [^:]*: (littletiles:missing#inventory|Exception loading blockstate definition: 'littletiles:blockstates/missing\.json')
 ERROR [^:]*: (Unable to parse animation: melee_3|A mod is calling registerReloadListener at the wrong time|Input item 0 of recipe gtceu:potion_vanilla_)
-ERROR [^:]*: (An error occurred building event handler|Could not find parent net/lopymine/ip/element/texture/AtlasTexture)
+
+# Models are loaded when they are first seen (dynamic_resources of ModernFix), and it reports on that
+WARN [^:]*: Option 'mixin\.perf\.(dynamic_resources|clear_mixin_classinfo)' overriden \(by user configuration\)
+WARN [^:]*: (Posting dynamic ModelEvent\.\w+ to mods took|\s+\w+: [\d.]+ m?s$|Mod '\w+' is calling replaceAll on the model registry|Cleared mixin data structures)
+WARN [^:]*: Unable to load model: '(industrialforegoing:transporter#inventory|minecraft:block)'
+ERROR [^:]*: Exception baking (industrialforegoing|more_bows_and_arrows|miniutilities|littletiles|torchmaster|rftoolsbuilder|ars_additions|ars_nouveau):\S+: \S+ModelMissingException
+WARN [^:]*: Texture medieval_deco:block/(cod|guillotine_turned) with size
+WARN [^:]*: @Redirect conflict\. Skipping mixins\.mae2\.json:CraftingCPUClusterMixin
