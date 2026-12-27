@@ -26,7 +26,7 @@ item_ids:
   <ItemImage id="tacz:target" scale="2" />
 </Row>
 
-Real guns with recoil, sights and loud noises. You build them at a table, mostly from iron. The rounds are copper and gunpowder. Several gun packs add more models and hand weapons.
+Real guns with recoil, sights and loud noises. You build them at a table, mostly from iron. The rounds are copper and gunpowder.
 Good for people who do not like to stand next to a zombie.
 
 ## Start here
@@ -59,6 +59,14 @@ The keys can be different on your computer: Options, Controls, search "TACZ".
 <Recipe id="kubejs:cross/range_card_1" />
 
 A GregTech assembler makes every kind of ammunition from copper and gunpowder. Choose the kind with the number of the programmed circuit.
+
+## Stronger guns
+
+Put a gun and the next material in a Smithing Table, with the template slot empty. Each upgrade multiplies the damage by 1.7, and the gun's tooltip names the next material. The order is Infused Alloy, Manasteel Block, Imbued Slate, Atomic Alloy, Terrasteel Block, Nano Processor Mainframe, Wyvern Core, Neutronium Ingot, Awakened Core and Infinity Ingot. After all ten, a gun does about 200 times its first damage.
+
+## More guns, knives and grenades
+
+Daffa's Arsenal adds over 50 more guns. LesRaisins Tactical adds melee weapons, grenades, a flash shield and medicine. All of it is made at the Gun Smith Table.
 
 ## Guns on the AE2 network
 The <ItemLink id="appliedtacz:gun_smith_table" /> takes parts from the network. The <ItemLink id="appliedtacz:tacz_assembler_ammo" /> makes ammo on order. The <ItemLink id="applied_ammo_box:ammo_box" /> feeds the gun in your hand from the network, with no magazine in your bag.

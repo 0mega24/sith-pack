@@ -24,7 +24,7 @@ Compresses matter under extreme gravity.
 **First recipe:** 6 x <ItemLink id="minecraft:netherite_scrap" /> + 6 x <ItemLink id="minecraft:gold_ingot" /> = 2 x <ItemLink id="minecraft:netherite_ingot" />
 
 * Nothing can be placed inside the horizon.
-* Combines storage components, two at a time.
+* Combines storage components, QIO drives and energy cells, skipping a size each step.
 
 ## Tiers
 

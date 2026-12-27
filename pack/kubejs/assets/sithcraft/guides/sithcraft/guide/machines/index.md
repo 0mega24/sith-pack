@@ -17,6 +17,8 @@ Ten multiblocks that mix the mods of the pack.
 
 The shape never changes. **Tier blocks** do: the lowest one sets the tier, and the tier sets parallels and recipes. Machines also run sideways and upside down.
 
+Storm Spire, Event Horizon, World Drill and Crystal Crown also overclock: a higher voltage energy hatch makes them faster. The others get faster only with better tier blocks. A Parallel Control Hatch multiplies the parallels of all ten.
+
 * [Storm Spire](storm.md): Charges, magnetizes and inscribes with lightning.
 * [Event Horizon](horizon.md): Compresses matter under extreme gravity.
 * [Fusion Core](core.md): Burns the fuels of every mod for power.

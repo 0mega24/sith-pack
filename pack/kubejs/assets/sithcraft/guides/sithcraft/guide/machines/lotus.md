@@ -24,7 +24,7 @@ Mana infusion, runes and elven trade in bulk.
 **First recipe:** 8 x <ItemLink id="minecraft:iron_ingot" /> + 20,000 mana = 8 x <ItemLink id="botania:manasteel_ingot" />
 
 * Spreaders and sparks fill the Mana Input Hatch.
-* Set a circuit where the recipe shows one.
+* Makes Botanical Extra Machinery ingots for about a quarter of the usual metal.
 
 ## Tiers
 

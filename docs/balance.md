@@ -58,9 +58,24 @@ the void. They cover easy materials, and they follow the same limits.
 
 The chapters 11 to 20 have no fixed order. Start the one that looks nice. Each one makes the others cheaper.
 
+## What the end costs
+
+The Trophy of Wasted Time is the last goal. A few recipe ladders multiplied by 3 to 10 at every step, so its full tree
+needed 840,000 1k storage components and 32,768 QIO drives. Top machine tiers now shorten those ladders. Now it needs
+about 17,000 nether stars and 60,000 singularities, and no machine at its best tier needs more than eight hours for
+its share. Rule for new recipes: if a step eats three or more of the step before it, let a big machine shorten it.
+
+| Material | Before | Now |
+|---|---|---|
+| Mana | 411 billion | 0.7 billion |
+| Terrasteel | 2,018,000 | 27,000 |
+| Ender pearls | 2,283,000 | 106,000 |
+| Iron ingots | 2,551,000 | 311,000 |
+| Gaia spirits | 1,055,000 | 2,400 |
+
 ## Guns
 
-A better gun is not a new recipe tree. Put a tier item and the gun in an anvil. There are ten tiers, and each one
+A better gun is not a new recipe tree. Put a tier item and the gun in a smithing table. There are ten tiers, and each one
 multiplies the damage by 1.7. The items come from ten steps of the pack, from an Infused Alloy to an Infinity Ingot.
 A gun you like on day two is still useful on the last day.
 
@@ -80,7 +95,7 @@ A gun you like on day two is still useful on the last day.
 - You keep your items when you die. One player in bed skips the night. Fire does not spread.
 - In a group, a friend can pick you up for one minute.
 - A machine with too much voltage explodes, but it does not take the house with it.
-- Materials in your pocket do not make you ill. Radiation from Mekanism is real.
+- Materials in your pocket do not make you ill. Radiation from Mekanism is off.
 
 ## Check a change
 
