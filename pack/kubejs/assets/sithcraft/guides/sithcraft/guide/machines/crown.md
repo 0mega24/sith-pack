@@ -28,13 +28,15 @@ Grows crystals from dust and seeds.
 
 ## Tiers
 
-<Row>
-  <ItemImage id="ae2:quartz_block" scale="2" />
-  <ItemImage id="ae2:fluix_block" scale="2" />
-  <ItemImage id="powah:niotic_crystal_block" scale="2" />
-  <ItemImage id="powah:spirited_crystal_block" scale="2" />
-  <ItemImage id="powah:nitro_crystal_block" scale="2" />
-</Row>
+| Tier | Tier blocks | Parallels |
+| --- | --- | --- |
+| 1 | 40 x <ItemLink id="ae2:quartz_block" /> | 4 |
+| 2 | 40 x <ItemLink id="ae2:fluix_block" /> | 8 |
+| 3 | 40 x <ItemLink id="powah:niotic_crystal_block" /> | 16 |
+| 4 | 40 x <ItemLink id="powah:spirited_crystal_block" /> | 32 |
+| 5 | 40 x <ItemLink id="powah:nitro_crystal_block" /> | 64 |
+
+To change the tier, see [Upgrade a machine](index.md#tiers).
 
 ## Blocks
 

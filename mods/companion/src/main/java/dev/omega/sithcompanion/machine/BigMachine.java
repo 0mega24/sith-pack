@@ -34,6 +34,8 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
     @DescSynced
     private int look;
     private long measured = -1;
+    /** Parts of the weakest tier in the machine: what the next tier costs. */
+    private int weakest;
     /** Every complete machine, and the places its moving parts fill. */
     private static final Map<BigMachine, LongSet> FIELDS = new WeakHashMap<>();
 
@@ -63,12 +65,23 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
     private int measure(ServerLevel level) {
         Block[] parts = design.parts();
         int low = parts.length;
+        weakest = 0;
         for (BlockPos p : places("part")) {
             if (!level.isLoaded(p)) continue;
             Block b = level.getBlockState(p).getBlock();
-            for (int i = 0; i < low - 1; i++) if (parts[i] == b) low = i + 1;
+            for (int i = 0; i < low; i++) {
+                if (parts[i] != b) continue;
+                if (i + 1 < low) weakest = 0;
+                low = i + 1;
+                weakest++;
+            }
         }
         return low;
+    }
+
+    /** How many parts to replace for the next tier. Asks for grade() first. */
+    public int weakest() {
+        return weakest;
     }
 
     private void dress(ServerLevel level, int look) {

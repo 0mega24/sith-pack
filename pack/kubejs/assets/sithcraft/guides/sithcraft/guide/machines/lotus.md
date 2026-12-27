@@ -28,12 +28,14 @@ Mana infusion, runes and elven trade in bulk.
 
 ## Tiers
 
-<Row>
-  <ItemImage id="botania:manasteel_block" scale="2" />
-  <ItemImage id="botania:elementium_block" scale="2" />
-  <ItemImage id="botania:terrasteel_block" scale="2" />
-  <ItemImage id="mythicbotany:alfsteel_block" scale="2" />
-</Row>
+| Tier | Tier blocks | Parallels |
+| --- | --- | --- |
+| 1 | 21 x <ItemLink id="botania:manasteel_block" /> | 4 |
+| 2 | 21 x <ItemLink id="botania:elementium_block" /> | 16 |
+| 3 | 21 x <ItemLink id="botania:terrasteel_block" /> | 32 |
+| 4 | 21 x <ItemLink id="mythicbotany:alfsteel_block" /> | 64 |
+
+To change the tier, see [Upgrade a machine](index.md#tiers).
 
 ## Blocks
 
