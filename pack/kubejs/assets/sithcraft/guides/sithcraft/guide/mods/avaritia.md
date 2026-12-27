@@ -33,13 +33,13 @@ The last metal and the armor that makes you a god. Nothing here is needed for an
 3. Build a <ItemLink id="avaritia:neutron_collector" /> on a 9x9 table. It needs no power and no fuel, only time: one pile every three minutes. Build several.
 4. 81 piles make one neutron ingot.
 5. Collect all parts of the <ItemLink id="avaritia:infinity_catalyst" />. EMI shows them. Two of them are meals, and the bedrock takes 10,000 deepslate.
-6. Put the seven parts on the **Ultimate Table**, one of each. Avaritia's own table also asks for singularities that this pack turned off.
+6. Put the seven parts on the **Ultimate Table**, one of each. Avaritia's own crafting tables are gone, so by hand this is the place to make it.
 7. One Infinity Ingot takes 11 catalysts, 24 neutron ingots and 10 Crystal Matrix.
 
 <Recipe id="avaritia:diamond_lattice_normal" />
 
 ## Good to know
-- Big recipes work on the <ItemLink id="avaritia:extreme_crafting_table" /> and on the Ultimate Table of [Extended Crafting](extended-crafting.md).
+- Big recipes work only on the tables of [Extended Crafting](extended-crafting.md), up to the 9x9 Ultimate Table. Each table has an auto crafting version.
 - The <ItemLink id="avaritia:neutron_compressor" /> also makes bedrock from deepslate.
 - The Infinity chestplate alone lets you fly, and the helmet alone feeds you. Only the full set keeps you from harm.
 

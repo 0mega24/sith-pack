@@ -2,6 +2,14 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.5.2
+
+- Avaritia's own crafting tables (Sculk, Nether, End, Extreme and the compressed ones) are gone. All big recipes are
+  now only on the Extended Crafting tables, which have auto crafting versions. The 9x9 one is the Ultimate Table from
+  Psi. This removes 67 doubled recipes. The Extreme Smithing Table stays: it makes the Endless Cake and the infinity
+  elytra, clock and totem.
+- The README has new pictures of the Fusion Core and the kyber weapons, and its text is clearer.
+
 ## 0.5.1
 
 - Fixed: the game could freeze at random on the loading screen while mods loaded.
