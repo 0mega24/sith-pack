@@ -2,6 +2,30 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.5.0
+
+- **Fusion Core**: all fuels give far more power, from 8,192 EU/t for the first fuels up to 4,194,304 EU/t per fuel
+  for chaos fragments, times the parallels. It works with Laser Source Hatches and up to four output hatches.
+- The first tier of every machine does more at once.
+- **30 new endgame recipes**: the Mana Lotus makes the Botanical Extra Machinery ingots. The Event Horizon skips storage
+  sizes, QIO drives and energy cells, and makes 16 times more neutronium. The Confluence makes Infinity Catalysts and
+  Endest Pearls.
+- The final trophy costs about one seventeenth of what it did.
+- The Harvest Tree grows potatoes and carrots.
+- Four infinite loops for blood and iron are closed.
+- Powah's better solar panels give more power. Evolved Mekanism's top generators give less.
+- GregTech machines need maintenance a tenth as often.
+- **Four new gun quests**: Stronger Guns (upgrades at the Smithing Table), Daffa's Arsenal, Batter Up and Things to
+  Throw.
+- Vein mining reaches 128 blocks and costs less hunger.
+- Bullets no longer break glass.
+- No more guide books in your inventory on first join. The quests show how to make them.
+- Chunks of players who are away for a week stop loading.
+- Startup on the client went from about 6,800 warnings and errors in the log to about 30. Known harmless messages go
+  only to debug.log now.
+- Fixed: a game crash when you clicked a block in the recipe viewer's preview of a big machine.
+- Fixed: a file conflict that could silently drop recipes at startup.
+
 ## 0.4.0
 
 - **Ten big machines**: Storm Spire, Event Horizon, Fusion Core, World Drill, Harvest Tree, Crystal Crown, Blood Maw,

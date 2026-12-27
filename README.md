@@ -7,7 +7,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 292 | 3,343 | 4,229 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
+| 292 | 3,347 | 4,257 | 1.20.1, Forge 47.4.0 | 7 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
@@ -91,17 +91,29 @@ any item in the game and press **R** for its recipes or **U** for its uses. **H*
 
 ## Big machines
 
-Ten multiblocks as large as houses, for the late game. Each takes 30 or more recipes from many mods, the GregTech
-Terminal builds it for you, and better parts raise its tier: faster, more at once, new colors.
+Ten multiblocks as large as houses, for the late game. Each one takes 30 or more recipes from many mods, and the
+GregTech Terminal builds it for you. Better parts raise its tier: faster, more at once, new colors. The top tiers
+shorten the long recipe ladders of the endgame.
 
 | ![Event Horizon](docs/images/machines/horizon.webp) | ![Fusion Core](docs/images/machines/core.webp) | ![Blood Maw](docs/images/machines/maw.webp) |
 |---|---|---|
 | **Event Horizon** | **Fusion Core** | **Blood Maw** |
 | ![Mana Lotus](docs/images/machines/lotus.webp) | ![Harvest Tree](docs/images/machines/tree.webp) | ![Storm Spire](docs/images/machines/storm.webp) |
 | **Mana Lotus** | **Harvest Tree** | **Storm Spire** |
+| ![World Drill](docs/images/machines/drill.webp) | ![Crystal Crown](docs/images/machines/crown.webp) | ![Fractured Spire](docs/images/machines/spire.webp) |
+| **World Drill** | **Crystal Crown** | **Fractured Spire** |
 
-Also: World Drill, Crystal Crown, Fractured Spire and Confluence. Hatches go in any casing, with mana and source hatches
-for Botania and Ars Nouveau.
+![Confluence](docs/images/machines/conf.webp)
+
+**Confluence**
+
+Hatches go in any casing. Mana and source hatches feed in from Botania and Ars Nouveau.
+
+## Kyber, the Force and other sharp things
+
+Five kyber weapons (Twinfang, Starchain, Faultline, Duskreaper and Cometlance) come in six colors, each with its own
+special move. Holocrons teach six Force powers, and the Aspect of the End and Aspect of the Void teleport you. Guns
+stay useful all game: a smithing table makes them stronger ten times.
 
 ## Crafting without machines
 

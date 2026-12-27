@@ -21,10 +21,10 @@ Burns the fuels of every mod for power.
 
 **Hatches:** in place of any <ItemLink id="gtceu:robust_machine_casing" />, up to 24.
 
-**First recipe:** 4 x <ItemLink id="powah:crystal_blazing" /> = 256 EU/t for 20 s
+**First recipe:** 4 x <ItemLink id="powah:crystal_blazing" /> = 16384 EU/t for 10 s
 
 * Some fuels leave metals behind.
-* The output hatches limit how many fuels burn at once.
+* The output hatches limit how many fuels burn at once. Laser Source Hatches work too.
 
 ## Tiers
 

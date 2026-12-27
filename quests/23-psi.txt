@@ -147,7 +147,7 @@ linepress | Press the Ingots | The Matter Press meets AE2: an export bus feeds i
 -- How it works
 bigm_read | Big Machines | Place a controller, then Sneak + right-click it with the GregTech Terminal while you carry the blocks. EMI shows the build: press U on the controller. | gtceu:terminal | minecraft:cookie*8 | xp=3 shape=gear size=1.5
 bigm_tier | Tier Blocks | The shape never changes, the tier blocks do. The lowest one sets the tier. | check | minecraft:cookie*8 | xp=2 icon=gtceu:kanthal_coil_block
-bigm_hatch | Mana on Tap | Mana and source go through hatches of their own. Aim a spreader at one, or link a relay. | sithcompanion:mana_input_hatch ; sithcompanion:source_input_hatch | botania:mana_pearl*4 | xp=5
+bigm_hatch | Mana on Tap | Mana and source enter the big machines through their own hatches: Mana Input Hatch and Source Input Hatch. Aim a mana spreader at one, or link a source relay. A Parallel Control Hatch (GregTech) multiplies work done at once. | sithcompanion:mana_input_hatch ; sithcompanion:source_input_hatch | botania:mana_pearl*4 | xp=5
 -~ Power
 storm_make | Storm Spire | Charges, magnetizes and inscribes with lightning. Power in. Items in, items out. | gtceu:sith_storm | powah:steel_energized*16 | xp=12 shape=gear size=1.5 from=bigm_tier
 storm_use | Lightning in a Box | Charged certus, energized steel, processors. One tower does the work of five machines. | ae2:charged_certus_quartz_crystal*64 | minecraft:experience_bottle*4 | xp=5 from=storm_make
@@ -155,7 +155,7 @@ horizon_make | Event Horizon | Compresses matter under extreme gravity. Power in
 horizon_use | Point of No Return | 256 matter balls make a singularity at tier 3. | ae2:singularity | minecraft:experience_bottle*4 | xp=5 from=horizon_make
 -~ The small sun
 core_make | Fusion Core | Burns the fuels of every mod for power. Power out. Fuel in as items, fluid, mana or source. | gtceu:sith_core | minecraft:glowstone*16 | xp=20 shape=gear size=1.5 from=bigm_tier
-core_use | First Light | Start with blazing crystals: 256 EU/t. Nether stars give 2,048. | check | minecraft:experience_bottle*4 | xp=5 from=core_make icon=gtceu:sith_core
+core_use | First Light | Fuel for the Fusion Core. At tier 1, four blazing crystals burn for 10 seconds at 16,384 EU/t. At tier 3, a nether star gives 65,536 EU/t. A stronger energy output hatch lets more fuel burn at once. | check | minecraft:experience_bottle*4 | xp=5 from=core_make icon=gtceu:sith_core
 core_fuse | Stellar Netherite | At tier 5, 16 scrap and 64 glowstone dust fuse into 5 netherite ingots. No gold, and it pays you in power. | minecraft:netherite_ingot*5 | minecraft:nether_star | xp=30 from=core_use
 -~ Under the ground
 drill_make | World Drill | Mines the vein of the ore you insert. Power and Drilling Fluid in. One ore in, three ores out. | gtceu:sith_drill | gtceu:hv_electric_motor*2 | xp=16 shape=gear size=1.5 from=bigm_tier

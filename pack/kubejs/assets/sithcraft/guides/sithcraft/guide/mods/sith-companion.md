@@ -15,6 +15,8 @@ item_ids:
   - sithcompanion:house_critic
   - sithcompanion:scrapbook
   - sithcompanion:fortune_cookie
+  - sithcompanion:aspect_of_the_end
+  - sithcompanion:aspect_of_the_void
   - sithcompanion:cobblestone_1
   - sithcompanion:cobblestone_2
   - sithcompanion:cobblestone_3
@@ -66,6 +68,30 @@ What for? Large recipes take pressed items. Dense ones make singularities. Colla
 
 ## Crafting without a machine
 Many recipes of this pack happen in the world: throw the items on the floor, then use TNT, water, lightning, a falling anvil, a piston, the void, an animal or a dance. EMI shows them with a small picture of what to do. All ways with pictures: [Crafting without a Table](world-crafting.md).
+
+## The Aspects
+
+<ItemLink id="sithcompanion:aspect_of_the_end" /> teleports you 8 blocks ahead on right-click, also in midair. It runs on FE: charge it like any other tool that takes power.
+
+<ItemLink id="sithcompanion:aspect_of_the_void" /> goes 12 blocks. Sneak + right-click takes you to the block you look at, up to 60 blocks away. Make it at a Smithing Table from the Aspect of the End, a netherite template and a Wyvern Core.
+
+## Kyber weapons
+
+There are five kyber weapons. Each needs a kyber crystal, and the crystal sets the color. Right-click to ignite, hold right-click to deflect, and attack while you deflect for the special move. Sneak + right-click retracts the blade.
+
+| Weapon | Special move |
+|---|---|
+| Twinfang | Slashing dash |
+| Starchain | Grapple, 12 blocks |
+| Faultline | Crystal eruption |
+| Duskreaper | Draining sweep |
+| Cometlance | Piercing throw |
+
+They get stronger at a Smithing Table. The tooltip names the next material.
+
+## The Force
+
+Holocrons teach Force powers: Push, Pull, Leap, Sense, Heal and Lightning. Heal comes only from the Holocron of Light, Lightning only from the Holocron of Shadow. Hold <KeyBind id="key.sithcompanion.force_wheel" /> to choose a power, and press <KeyBind id="key.sithcompanion.force_use" /> to use it.
 
 ## Only in this pack
 <Row>

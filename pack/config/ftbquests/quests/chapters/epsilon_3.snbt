@@ -403,7 +403,7 @@
 		}
 		{
 			id: "6680FC8D6AE0EBD8"
-			title: "Aim for the Head"
+			title: "Headshots"
 			x: 12.304d
 			y: 12.772d
 			description: [
@@ -625,7 +625,7 @@
 		{
 			id: "47C998CFEA7EB8D2"
 			title: "A Second Gun"
-			x: 10.214d
+			x: 5.071d
 			y: 14.0d
 			description: [
 				"Each kind of gun does one job well. Pick one below and build it at the Gun Smith Table. Remember: each one wants its own kind of round."
@@ -674,8 +674,8 @@
 		{
 			id: "693A4E221C53F1F9"
 			title: "Shotgun"
-			x: 15.357d
-			y: 14.0d
+			x: 2.3d
+			y: 11.5d
 			description: [
 				"Many small pellets: very strong up close, weak far away. Good for caves and doors."
 			]
@@ -732,6 +732,7 @@
 			dependencies: [
 				"47C998CFEA7EB8D2"
 			]
+			hide_dependency_lines: true
 			shape: "circle"
 			size: 1.1d
 			icon: {
@@ -824,14 +825,15 @@
 		{
 			id: "1AB8B3A8AE50E80A"
 			title: "Sniper Rifle"
-			x: 5.071d
-			y: 14.0d
+			x: 2.3d
+			y: 6.5d
 			description: [
 				"One slow and very hard shot. Put a scope on it and stay far away."
 			]
 			dependencies: [
 				"47C998CFEA7EB8D2"
 			]
+			hide_dependency_lines: true
 			shape: "circle"
 			size: 1.1d
 			icon: {
@@ -872,10 +874,178 @@
 			]
 		}
 		{
+			id: "62324742A9F38C29"
+			title: "Stronger Guns"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Put a gun and an Infused Alloy (Mekanism) in a Smithing Table, template slot empty. Each upgrade multiplies damage by 1.7. Ten in all; the tooltip names the next material. The last is an Infinity Ingot."
+			]
+			dependencies: [
+				"47C998CFEA7EB8D2"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				Count: 1b
+				id: "minecraft:smithing_table"
+			}
+			rewards: [
+				{
+					id: "63C0E2B77F1399D7"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "4AF8691B7AAE5960"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
+					count: 4
+				}
+				{
+					id: "364D4F188C235220"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1C8B812F104E4B6E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4BE6642C09D2BF0F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "7C5F517E9FD5A38C"
+			title: "Daffa's Arsenal"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"Over 50 more guns for the same Gun Smith Table. Start with the P99: gold, iron and a little lapis."
+				""
+				"{\"text\": \"Helper page: Guns\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/guns.md\"}}"
+			]
+			dependencies: [
+				"47C998CFEA7EB8D2"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "077563606A3B600A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "627FFD8B4C21FDD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "55823B686C27D342"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "38B2303B7B5150B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+					}
+					icon: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {GunId:"daffas_arsenal:p99_nohak"}
+					}
+				}
+			]
+		}
+		{
+			id: "483E12F11AE1BE90"
+			title: "Batter Up"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"LesRaisins Tactical makes a baseball bat at the Gun Smith Table: three Botania livingwood logs, leather and iron. The same table also makes a dagger and a karambit, both hand weapons."
+			]
+			dependencies: [
+				"47C998CFEA7EB8D2"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "30ACC8164E80E4AB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "41524BB650A0CFDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:leather"
+					}
+					count: 4
+				}
+				{
+					id: "1F4C203606AAE9DA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2D3BDA972D5B1BAC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "lrtactical:melee"
+					}
+					icon: {
+						Count: 1b
+						id: "lrtactical:melee"
+						tag: {MeleeWeaponId:"lrtactical:baseball_bat"}
+					}
+				}
+			]
+		}
+		{
 			id: "631BA33FC528575F"
 			title: "Ammo Storage"
-			x: 20.7d
-			y: 9.0d
+			x: 17.929d
+			y: 4.0d
 			description: [
 				"Iron Ammo Storage is a block that holds your spare rounds. Put it next to the Ammo Assembly Table, so they are close when you need them."
 				""
@@ -974,7 +1144,7 @@
 		{
 			id: "1D164F3291EF9C8A"
 			title: "Glow Pegboard"
-			x: 15.357d
+			x: 10.214d
 			y: 4.0d
 			description: [
 				"The same pegboard, but it shines, so you find your guns in the dark."
@@ -1023,8 +1193,8 @@
 		{
 			id: "3A14E377B81A80E3"
 			title: "Display Case"
-			x: 2.3d
-			y: 9.0d
+			x: 5.071d
+			y: 4.0d
 			description: [
 				"A glass case for your favorite gun. Purely for showing off."
 			]
@@ -1072,7 +1242,7 @@
 		{
 			id: "66E5ADCD7408D4A0"
 			title: "Ammo Box on Your Belt"
-			x: 17.929d
+			x: 15.357d
 			y: 4.0d
 			description: [
 				"Curios meets TaCZ: in this pack the Ammo Box fits in a Curios slot, so it does not take a pocket. Open your inventory and use the small Curios button."
@@ -1122,7 +1292,7 @@
 		{
 			id: "322C7A9A61A22332"
 			title: "A Table by Machine"
-			x: 10.214d
+			x: 7.643d
 			y: 4.0d
 			description: [
 				"GregTech meets TaCZ: once you make steel, the LV Assembler builds a Gun Smith Table from steel plates, iron and a redstone block. Make one more for a friend."
@@ -1173,8 +1343,8 @@
 		{
 			id: "554EC01E3B37D1E4"
 			title: "Gold Ammo Storage"
-			x: 20.7d
-			y: 6.5d
+			x: 20.5d
+			y: 4.0d
 			description: [
 				"GregTech meets Mekanism here: the MV Assembler builds it from steel plates, infused alloy and gold. It holds more than the iron one. The alloy is in Mu."
 			]
@@ -1231,8 +1401,8 @@
 		{
 			id: "1C7080CBC11F1440"
 			title: "Diamond Ammo Storage"
-			x: 20.5d
-			y: 4.0d
+			x: 20.7d
+			y: 6.5d
 			description: [
 				"The HV Assembler upgrades the gold crate with reinforced alloy and diamonds. The biggest crate there is."
 			]
@@ -1289,7 +1459,7 @@
 		{
 			id: "71A7B2EEC83410D1"
 			title: "Moving Target"
-			x: 17.929d
+			x: 15.357d
 			y: 14.0d
 			description: [
 				"A target in a minecart. Put it on a rail loop and practice on something that does not stand still."

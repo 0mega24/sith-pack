@@ -1,0 +1,83 @@
+# Log lines known to be harmless in this pack. They stay in debug.log but are hidden from latest.log and the console.
+# One regular expression per line, matched from the start of "LEVEL logger: message".
+# Delete a line to see its messages again.
+# Add a line only when the cause is known and nothing in the game breaks because of it.
+
+# Mods that look for other mods that are not installed
+WARN mixin: Error loading class: (com/jerry/|io/github/masyumero/emextras/|com/fxd927/|com/simibubi/create/|noobanidus/mods/lootr/|blusunrize/|com/oblivioussp/|team/creative/enhancedvisuals/|net/gobies/|com/mira/|com/ianm1647/|einstein/subtle_effects/|astral_mekanism/|io/github/projectet/|mezz/modnametooltip/|me/shedaniel/rei/|net/fabricmc/|org/jetbrains/annotations/)
+WARN mixin: @Mixin target (com\.jerry\.|io\.github\.masyumero\.|com\.fxd927\.|com\.simibubi\.create\.|noobanidus\.mods\.lootr\.|blusunrize\.|com\.oblivioussp\.|team\.creative\.enhancedvisuals\.|net\.gobies\.|com\.mira\.|com\.ianm1647\.|einstein\.subtle_effects\.)
+WARN KubeJS: Plugin .* (does not load on server side|does not have required mod \w+ loaded), skipping
+WARN Advanced Peripherals: (Successfully loaded integration for|Failed to load integration for create)
+WARN AE2:C: Unable to find class com\.simibubi\.create
+WARN net\.minecraft\.core\.MappedRegistry: Not all defined tags for registry .*worldgen/biome\] are present in data pack: aether:is_aether, undergarden:is_undergarden$
+
+# Shared code names client-only classes on a server; Forge blocks them, as intended
+WARN mixin: (Error loading class|@Mixin target):? (net[./]minecraft[./]client[./]|com[./]mojang[./]blaze3d[./])
+ERROR net\.minecraftforge\.fml\.loading\.RuntimeDistCleaner: Attempted to load class (net/minecraft/client/|com/mojang/blaze3d/|com/lowdragmc/lowdraglib/client/)
+WARN Radium Class Analysis: .*BlockBotanyPot cannot be analysed
+
+# The mod loader and performance mods remarking on each other
+ERROR mixin: Mixin config \S+ does not specify "minVersion" property
+WARN mixin: Reference map '\S+' for \S+ could not be read
+WARN mixin: (Static binding violation|Discarding @Unique|Method overwrite conflict for|@Final field)
+WARN mixin: @Inject\(@At\("INVOKE"\)\) Shift\.BY=
+WARN net\.minecraftforge\.fml\.loading\.moddiscovery\.ModFileParser: .*(fmlcore|javafmllanguage|lowcodelanguage|mclanguage)-\S+ is missing mods\.toml file
+WARN net\.minecraftforge\.jarjar\.selection\.JarSelector: Attempted to select
+WARN (Radium Config|Embeddium): Force-disabling mixin
+WARN ModernFix: (Option '|Initial datapack load took|Dedicated server took|Game took)
+WARN ImmediatelyFast: Draconic Evolution mod detected
+WARN Embeddium-(Workarounds|NvidiaWorkarounds|PostlaunchChecks): 
+(WARN|ERROR) Embeddium-MixinTaintDetector: 
+WARN EMI: \[EMI\] (The following EMI classes have mixins applied|\S+ is tainted by)
+WARN net\.minecraft\.server\.packs\.VanillaPackResourcesBuilder: Assets URL .* uses unexpected schema
+WARN net\.minecraft\.server\.packs\.repository\.Pack: Missing metadata in pack expandedae:exp_blackout
+
+# Registration order and duplicate names inside one mod
+WARN HammerLib: Unable to find registry for tag directory
+ERROR HammerLib: Register attachment for RegisterRecipesEvent
+WARN dev\.architectury\.registry\.registries\.forge\.RegistrarManagerImpl: .*artifacts:mimic\] was not realized
+WARN net\.minecraftforge\.registries\.ForgeRegistry: Registry minecraft:menu: The object .* registered twice for the same name ae2:
+WARN net\.minecraftforge\.registries\.ForgeRegistry: Registry minecraft:sound_event: Object did not get ID it asked for
+WARN GregTechCEu: FluidStorageKey\{gtceu:liquid\} already has an associated fluid for material gtceu:(milk|water|lava)
+WARN Moonlight: Failed to find child for LeavesType
+WARN com\.syaru\.advancedquantumengineering\.AdvancedQuantumEngineering: AQE (storage|co-processor) estimate
+ERROR dan200\.computercraft\.core\.asm\.GenericMethod: GenericSource method class de\.srendi\.advancedperipherals\.common\.addons\.powah
+WARN net\.minecraft\.network\.syncher\.SynchedEntityData: defineId called for: class net\.minecraft\.world\.entity\.TamableAnimal from interface com\.hollingsworth\.arsnouveau
+
+# Mod data that works even though a check complains
+WARN net\.minecraft\.world\.level\.storage\.loot\.LootDataManager: Found loot table element validation problem in \{loot_tables:mutantmonsters:entities/mutant_skeleton/
+WARN GregTechCEu: failed to add recipe from staging into lookup DB: (mekanism:processing|gtceu:smelting)/
+WARN Apotheosis : Adventure: Insufficient number of affixes to satisfy the loot rules \(ignoring backup rules\) of rarity apotheosis:(mythic|ancient)
+WARN evilcraft: Invalid appendix info_book\.evilcraft\.second_age\.tools\.broom
+WARN tacz: Failed to read script file: daffas_arsenal:
+
+# Missing models, textures, sounds and shader settings that no player sees
+WARN net\.minecraft\.client\.ClientRecipeBook: Unknown recipe category
+WARN net\.minecraft\.client\.renderer\.texture\.SpriteContents: (Invalid frame index on sprite ars_additions:|Unused frames in sprite)
+WARN net\.minecraft\.client\.renderer\.texture\.SpriteLoader: Texture (powah:model/tile/beam|bloodmagic:misc/screenshots/)
+WARN net\.minecraft\.client\.renderer\.texture\.atlas\.sources\.SingleFile: Missing sprite: evolvedmekanism:textures/entity/shield/
+WARN net\.minecraft\.client\.renderer\.ShaderInstance: Shader (rendertype_entity_translucent_emissive|brandonscore:\S+|moonlight:\S+|avaritia:\S+) could not find
+WARN mekanism\.common\.Mekanism: Unable to retrieve color marker
+WARN net\.minecraft\.client\.sounds\.SoundEngine: Missing sound for event: (minecraft:item\.goat_horn\.play|minecraft:entity\.goat\.screaming\.horn_break|naturalist:)
+WARN net\.minecraft\.client\.sounds\.SoundManager: File naturalist:sounds/mob/giraffe/idle\.ogg does not exist
+WARN net\.minecraft\.client\.resources\.model\.ModelBakery: Exception loading blockstate definition: '(ars_additions:blockstates/warp_nexus|ars_nouveau:blockstates/magelight_torch|torchmaster:blockstates/invisible_light|rftoolsbuilder:blockstates/invisible_mover|mekanism_extras:blockstates/\w+_energy_cube|industrialforegoing:blockstates/\w+)\.json'
+WARN net\.minecraft\.client\.resources\.model\.ModelBakery: (minecraft:block|advanced_ae:block/crafting/quantum_core_formed|industrialforegoing:transporter#inventory|more_bows_and_arrows:normal_(bow|arrow)#inventory|miniutilities:(ender|flame)_lily_block#inventory|draconicevolution:block/structure_block)
+WARN net\.minecraft\.client\.resources\.model\.ModelManager: Missing textures in model (evilcraft:broom|apotheosis:ancient_material|ars_nouveau:redstone_relay|moreartifacts:dragon_eye)#
+WARN mezz\.jei\.library\.plugins\.vanilla\.ingredients\.ItemStackListFactory: Item Group has no display items
+(WARN|ERROR) guideme\.(indices\.UniqueIndex: Key conflict|navigation\.NavigationTree: Pages) .*(logisticsnetworks|extendedae_plus):
+
+# Guide books that mention removed parts, and shader packs made for newer versions
+WARN [^:]*: Invalid extra recipe mapping: bloodmagic:dungeon
+WARN [^:]*: Invalid extra recipe mapping: bloodmagic:spike_trap
+WARN [^:]*: (Recipe \S+ \(of type minecraft:(crafting|smelting)\) not found|Template references nonexistent recipe mythicbotany:)
+WARN [^:]*: (Guidebook missing Alchemical Reaction Chamber recipe|Invalid icon item stack: Unknown item ID: (agricraft|ars_nouveau):)
+WARN [^:]*: (Found flag [A-Z_]+|Failed to resolve uniform|The following uniforms won't work|Error while parsing the block ID map entry|- The block \S+ has no property with the name)
+
+# Other client startup messages
+WARN draconicevolution: (Reactor detonation initiated|Calculating explosion ETA|\*\*Explosion Imminent)
+WARN [^:]*: \[TACZ-addon compatibility\] .* status=SKIPPED
+WARN [^:]*: (Time from main menu to in-game|Total time to load game|Mod '\w+' took .* to run a deferred task|Recipe registry plugin is slow|Initial datapack load took)
+WARN [^:]*: (Embeddium has applied one or more workarounds|This is not necessarily an issue, but it may result|com\.leclowndu93150\.keymap\.objects\.Credits|One or more BufferBuilders have been leaked, ModernFix)
+WARN [^:]*: (littletiles:missing#inventory|Exception loading blockstate definition: 'littletiles:blockstates/missing\.json')
+ERROR [^:]*: (Unable to parse animation: melee_3|A mod is calling registerReloadListener at the wrong time|Input item 0 of recipe gtceu:potion_vanilla_)
+ERROR [^:]*: (An error occurred building event handler|Could not find parent net/lopymine/ip/element/texture/AtlasTexture)

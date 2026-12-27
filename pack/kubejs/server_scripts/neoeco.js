@@ -29,6 +29,7 @@ const NEOECO = [
 ]
 ServerEvents.recipes(event => NEOECO.forEach(r => {
   event.remove({ id: 'neoecoae:' + r[1] })
+  if (r[0] == 'large_chemical_reactor') return // GregTech copies each Chemical Reactor recipe to the large one
   let n = event.recipes.gtceu[r[0]]('sith:neoeco/' + r[1].split('/')[1] + '_' + r[0]).itemInputs(r[2]).itemOutputs(r[4]).duration(r[5]).EUt(r[6])
   r[7].forEach(i => n.notConsumable(i))
   if (r[3].length) n.inputFluids(r[3])
