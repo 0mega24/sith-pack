@@ -11,6 +11,11 @@
 
 After any change in `pack/`, run `packwiz refresh` in that folder.
 
+The server throws away its settings at each new version and takes those of the pack: `pack/config/`, and
+`pack/defaultconfigs/*-server.toml` for the world. So a setting that you change on the server is gone with the next
+version: change it here. When a mod is added or updated, start a test server once and copy its new files here. Never copy
+`config/resourceful-config-web.json`: it holds a password.
+
 ## A quest
 
 A quest is one line in `quests/`: key, title, text, tasks, rewards, options. This one is in `01-alpha.txt`:

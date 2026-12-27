@@ -1,0 +1,80 @@
+
+#How fast every tier grows plants. One growth tick = one full vanilla random tick of the plant.
+[speed]
+	#Advanced tier: growth ticks applied to every adjacent plant per cycle.
+	#One cycle is the interval from AE2's own config (ae2-common.toml, growthAccelerator, default 10 ticks).
+	#Default 2 = twice the vanilla AE2 Growth Accelerator (which applies 1 tick per cycle).
+	#Range: 1 ~ 64
+	advancedSpeed = 2
+	#Elite tier: growth ticks per adjacent plant per cycle. Default 4.
+	#Range: 1 ~ 64
+	eliteSpeed = 4
+	#Ultimate tier: growth ticks per adjacent plant per cycle. Default 8.
+	#Range: 1 ~ 64
+	ultimateSpeed = 8
+	#Quantum tier: growth ticks per adjacent plant per cycle. Default 16.
+	#Range: 1 ~ 64
+	quantumSpeed = 16
+	#Extra growth ticks added by the Accelerated mode.
+	#Example: Quantum 16 + 2 = 18 ticks per plant per cycle.
+	#Range: 0 ~ 32
+	acceleratedBonus = 2
+	#Extra growth ticks added by the Overdrive mode.
+	#Example: Quantum 16 + 4 = 20 ticks per plant per cycle.
+	#Range: 0 ~ 32
+	overdriveBonus = 4
+	#Safety cap: maximum growth ticks per plant per cycle (tier speed + mode bonus).
+	#Lower it if very high values cause lag. Default 64.
+	#Range: 1 ~ 256
+	maxTicksPerCycle = 64
+
+#Energy cost. The AE network pays this directly while the machine grows plants.
+[energy]
+	#Advanced tier: AE per tick while growing. Default 64.
+	#Range: 1 ~ 1000000
+	advancedPower = 64
+	#Elite tier: AE per tick while growing. Default 256.
+	#Range: 1 ~ 1000000
+	elitePower = 256
+	#Ultimate tier: AE per tick while growing. Default 1024.
+	#Range: 1 ~ 1000000
+	ultimatePower = 1024
+	#Quantum tier: AE per tick while growing. Default 8192.
+	#Range: 1 ~ 1000000
+	quantumPower = 8192
+	#Accelerated mode: the AE/t cost is multiplied by this. Default 2.
+	#Range: 1 ~ 10
+	acceleratedPowerMultiplier = 2
+	#Overdrive mode: the AE/t cost is multiplied by this. Default 5.
+	#Range: 1 ~ 10
+	overdrivePowerMultiplier = 5
+
+#Power handling, internal buffer and Forge Energy input.
+[system]
+	#AE per tick the machine keeps drawing while idle (nothing to grow).
+	#0 = no extra idle keep-alive; the passive 512 AE/t charge still applies while the buffer has room. Default 1.
+	#Range: 0.0 ~ 64.0
+	idleKeepAlive = 1.0
+	#Internal buffer size in percent of the default (32768/131072/524288/4194304 AE).
+	#Applied when a machine is placed or loaded. Default 100.
+	#Range: 10 ~ 1000
+	bufferScalePercent = 100
+	#Forge Energy (FE) needed to store 1 AE received from cables.
+	#The classic rate is 2 FE = 1 AE. Default 2.
+	#Range: 1 ~ 16
+	fePerAE = 2
+	#Which sides accept FE: TOP_BOTTOM (only up and down, classic) or ALL_SIDES.
+	#Allowed Values: TOP_BOTTOM, ALL_SIDES
+	feInput = "TOP_BOTTOM"
+
+#Behaviour toggles.
+[behavior]
+	#Count grown plants, growth time and spent energy (GUI statistics page).
+	statsTracking = true
+	#Apply the -10% AE/t discount for every maxed statistic (up to -40%).
+	powerDiscount = true
+	#Link: All mode broadcasts mode and redstone changes to your linked machines.
+	linkBroadcast = true
+	#If ON, machines stop when the AE network has no power, ignoring the internal buffer.
+	requireGridPower = false
+

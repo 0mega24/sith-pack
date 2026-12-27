@@ -2,6 +2,11 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.8.1
+
+- The pack now holds every mod setting of the server, so nothing old can stay behind there. The values are the same: you
+  notice no difference.
+
 ## 0.8.0
 
 - Potions, splash potions, tipped arrows, Apotheosis potion charms and Botania brews show a small effect icon top left
