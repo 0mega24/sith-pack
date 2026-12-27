@@ -83,26 +83,32 @@ python3 tools/classes.py list A.txt B.txt C.txt
 
 ## Move an old copy over
 
-For everybody who has the pack as a folder or a zip from before it updated itself. It is done once. Keys, the map,
-the server list and the worlds stay where they are.
+This is for everybody who has the pack as a folder or a zip from before it updated itself. You do it once.
 
-1. Close the game. In Prism Launcher select the instance and choose **Folder**, then open `minecraft`.
-2. Download [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest) and
-   put it in that folder.
-3. Delete the `mods` folder.
-4. Back in Prism: **Edit**, **Settings**, **Custom commands**. Switch them on and paste this as the pre-launch command:
+Please do not reuse the old folder. The updater only deletes files that it installed itself, so your old quests,
+recipes and settings would stay and mix with the new ones. Make a new instance and copy a few files over instead.
+
+1. Close the game.
+2. In Prism Launcher choose **Add Instance**, then **Import**, and paste this address:
 
    ```
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/0mega24/sithcraft/main/pack/pack.toml
+   https://github.com/0mega24/sithcraft/releases/latest/download/Sithcraft.zip
    ```
 
-5. Still in **Settings**, open **Java**. Set maximum memory to 4096 MB and add the [Java arguments](../README.md#memory).
-6. Press Launch. The first start downloads about 290 mods, later ones only what changed.
+   Do not press **Launch** yet.
+3. Select the old instance, choose **Folder**, then open `minecraft`. Copy the items below that are there. If one
+   is missing, skip it.
+   - `options.txt`: your keys and video settings
+   - `servers.dat`: your server list
+   - `journeymap`: your map
+   - `shaderpacks`: your shaders
+   - `saves`: your single player worlds
+4. Select the new instance, choose **Folder**, open `minecraft` and paste them there.
+5. Set the memory as shown in [Memory](../README.md#memory).
+6. Press **Launch**. The first start downloads about 290 mods. Later starts only download what changed.
+7. When everything works, you can delete the old instance. Keep it until then.
 
-Rather start clean? Choose **Add Instance**, **Import**, and paste this address:
+Do not copy anything else. Do not copy `mods`, `config` or `kubejs`.
 
-```
-https://github.com/0mega24/sithcraft/releases/latest/download/Sithcraft.zip
-```
-
-Levels, items and quest progress are on the server. They do not move, and nothing happens to them.
+Your levels, items and quest progress on the server are stored on the server. They do not move, and nothing
+happens to them.
