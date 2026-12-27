@@ -657,8 +657,8 @@
 		{
 			id: "48E20566F5D68A92"
 			title: "Blazes"
-			x: 1.6d
-			y: 5.98d
+			x: 2.2d
+			y: 7.96d
 			description: [
 				"They throw fire in the Nether fortress. Fire Protection on your armor makes this a lot less exciting."
 			]
@@ -708,8 +708,8 @@
 		{
 			id: "0A90C662B618A093"
 			title: "Wither Skeletons"
-			x: 2.2d
-			y: 7.96d
+			x: 1.6d
+			y: 9.94d
 			description: [
 				"Black skeletons in the Nether fortress. Their hits turn your hearts black. Bring milk."
 			]
@@ -817,8 +817,8 @@
 		{
 			id: "4FC6743D4A8434A4"
 			title: "Mutant Zombie"
-			x: 2.2d
-			y: 4.0d
+			x: 1.6d
+			y: 5.98d
 			description: [
 				"A huge zombie from Mutant Monsters. Test your best armor on it, from behind a wall if you can. When it falls, light it with flint and steel, or it gets up again."
 			]
@@ -924,10 +924,64 @@
 			]
 		}
 		{
+			id: "461D971494AF280B"
+			title: "Things to Throw"
+			x: 11.0d
+			y: 7.96d
+			description: [
+				"Molotovs (four glass bottles and an Ars Nouveau fire essence), grenades, flashbangs and smoke grenades. All made at the Gun Smith Table. Do not throw them in your own house."
+			]
+			dependencies: [
+				"1CF318C53CAE677B"
+			]
+			shape: "diamond"
+			size: 1.1d
+			rewards: [
+				{
+					id: "72D4A9052F0CF36D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2FFC8609DC490DB7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "458C7EA6218E944D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "6723B89125066350"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "lrtactical:throwable"
+					}
+					icon: {
+						Count: 1b
+						id: "lrtactical:throwable"
+						tag: {ThrowableId:"lrtactical:molotov"}
+					}
+				}
+			]
+		}
+		{
 			id: "254C79A8492ADEFC"
 			title: "TNT by Blood"
 			x: 6.0d
-			y: 9.94d
+			y: 5.98d
 			description: [
 				"Blood Magic meets plain TNT: in the Alchemy Table, gunpowder, redstone and basic cutting fluid make two TNT. Press U on the table to see it. The table needs a slate, see Omicron."
 			]
@@ -975,8 +1029,8 @@
 		{
 			id: "037B9F9CAC5D9298"
 			title: "A Stack of TNT"
-			x: 6.0d
-			y: 5.98d
+			x: 6.6d
+			y: 4.0d
 			description: [
 				"Sith Companion meets TNT: four pressed gunpowder, four sand and one TNT make sixty-four TNT. The Compactor presses the gunpowder for you. Please stand back."
 			]
@@ -1024,8 +1078,8 @@
 		{
 			id: "037E66D4BD9652EF"
 			title: "Honest Duplicator"
-			x: 6.6d
-			y: 11.92d
+			x: 6.0d
+			y: 9.94d
 			description: [
 				"GregTech steel plates, Mekanism infused alloy, TNT, slime and a dispenser make the old TNT duplicator trick as one block. TNT goes on top, a button on the side. The alloy is in Mu."
 				""
@@ -1084,8 +1138,8 @@
 		{
 			id: "540A5D8F037643A3"
 			title: "Spikes"
-			x: 8.2d
-			y: 9.94d
+			x: 6.6d
+			y: 11.92d
 			description: [
 				"Sith Companion meets Mob Grinding Utils: one pressed cactus and four iron ingots make eight spikes. Mobs that walk on them get hurt. Lay them where raiders run in."
 				""
@@ -1136,8 +1190,8 @@
 		{
 			id: "0D03BD0CD44EA9F7"
 			title: "TNT Minecart"
-			x: 11.0d
-			y: 7.96d
+			x: 8.2d
+			y: 9.94d
 			description: [
 				"TNT in a minecart. It explodes when it rolls over an activator rail, or when it crashes hard."
 			]
@@ -1186,7 +1240,7 @@
 		{
 			id: "6A6CD71675831824"
 			title: "Range Safety Card"
-			x: 6.6d
+			x: 2.2d
 			y: 4.0d
 			description: [
 				"Three paper on top; iron nugget, target, iron nugget in the middle; one gunpowder below. Signed by nobody, laminated by hand. Keep it: a silly quest later wants it."
