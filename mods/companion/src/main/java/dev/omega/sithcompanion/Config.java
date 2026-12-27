@@ -93,6 +93,7 @@ public final class Config {
     public static final ForgeConfigSpec.BooleanValue FLOATING_ITEMS = C.comment("The souvenirs of this pack turn and float in the quest book").define("floatingItems", true);
     public static final ForgeConfigSpec.BooleanValue QUEST_NAMES = C.comment("The name of a quest stands under its icon").define("questNames", true);
     public static final ForgeConfigSpec.BooleanValue FIT_PAGE = C.comment("A page of the quest book opens in the middle, as large as it fits").define("fitQuestPages", true);
+    public static final ForgeConfigSpec.BooleanValue ENCHANTED_BOOKS = C.comment("Each enchantment has its own book: a color, a small item and the level").define("enchantedBooks", true);
     public static final ForgeConfigSpec.BooleanValue SEASONS = C.comment("Chests know what day it is").define("seasons", true);
     public static final ForgeConfigSpec.BooleanValue MACHINE_SOUNDS = C.comment("The big machines hum while they wait and while they work. The Blocks slider sets how loud").define("machineSounds", true);
     public static final ForgeConfigSpec.DoubleValue MACHINE_LIGHT = C.comment("How bright the light around the big machines is. 0 turns it off").defineInRange("machineLight", 1.0, 0, 1);

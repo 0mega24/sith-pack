@@ -50,7 +50,7 @@ All mods of this pack meet in a few items. If you ask "what should I do now", th
 </Row>
 
 ## Keepsakes
-Every chapter has one small souvenir with its own recipe, such as <ItemLink id="kubejs:first_torch" /> or <ItemLink id="kubejs:potato_sack" />. **Keep them.** Chapter Omega wants them all on a shelf. The seals eat four of them: the red button, the runner-up crown, the ender passport and the zombie exit interview. Make a second one of those. Each keepsake can also be traded for something small: look at its uses (U).
+Every chapter has one small souvenir with its own recipe, such as <ItemLink id="kubejs:first_torch" /> or <ItemLink id="kubejs:potato_sack" />. **Keep them.** Chapter Omega wants them all on a shelf, and each one is also part of one goal or seal. Give one away, then make another for the shelf; they are cheap. Each keepsake can also be traded for something small: look at its uses (U).
 
 ## Coins
 Quests and bounties pay in coins. Nine of one make one of the next: bronze, silver, gold, platinum, kyber, infinity. The shop is the last chapter of the quest book.

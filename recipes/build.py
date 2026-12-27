@@ -130,7 +130,7 @@ SEPARATE = {"asm", "circ", "autoclave"}  # machines whose slots hold stacks
 def main():
     out = Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
-    keep = [dict(zip("item name goal swaps n cheap saves".split(), r)) for r in rows("keepsakes.txt")]
+    keep = [dict(zip("item name goal".split(), r)) for r in rows("keepsakes.txt")]
     recs, bad, made, seen = [], [], Counter(), {}
     lines = list(rows("recipes.txt"))
     new = {stack(r[4])[0] for r in lines if r[4].startswith("kubejs:")}
@@ -165,13 +165,10 @@ def main():
     for k in keep:
         if "kubejs:" + k["item"] not in made:
             bad.append(f"keepsake {k['item']}: no recipe")
-    goals = (GOAL_DIR / "silly_goals.py").read_text()
-    for k in keep:
-        for i in (k["swaps"], k["cheap"]):
-            if i and i not in known:
-                bad.append(f"{k['item']}: no item {i}")
-        if k["swaps"] and k["swaps"] not in goals and k["swaps"] != "hostilenetworks:data_model":
-            bad.append(f"{k['item']}: the goal does not use {k['swaps']}")
+    # what the quests promise: the goal (or the seal) really needs its keepsake
+    goals = (GOAL_DIR / "silly_goals.py").read_text().split("dict(id='")
+    needs = {g.split("'")[0]: g for g in goals} | {r["o"][0].split(":")[1]: str(r["i"]) for r in recs if r["kind"] == "new"}
+    bad += [f"keepsake {k['item']}: {k['goal']} does not need it" for k in keep if f"'kubejs:{k['item']}'" not in needs.get(k["goal"], "")]
     if (HERE.parent / "local/chapters.txt").exists():
         chapters = []
         for line in (HERE.parent / "local/chapters.txt").read_text().splitlines():

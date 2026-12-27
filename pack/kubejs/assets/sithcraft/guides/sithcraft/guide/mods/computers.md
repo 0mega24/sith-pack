@@ -51,7 +51,7 @@ Advanced Peripherals adds sensors, a chat box and a bridge to your AE2 network.
 **GregTech Assembler, HV:** <ItemImage id="advancedperipherals:peripheral_casing" scale="0.7" /> <ItemLink id="advancedperipherals:peripheral_casing" /> + 8x <ItemImage id="minecraft:end_stone" scale="0.7" /> <ItemLink id="minecraft:end_stone" /> + <ItemImage id="justdirethings:celestigem" scale="0.7" /> <ItemLink id="justdirethings:celestigem" /> = <ItemImage id="advancedperipherals:end_automata_core" scale="0.7" /> <ItemLink id="advancedperipherals:end_automata_core" />
 
 ## Where it leads
-Quest chapter **Iota**, page "Hello, Turtle". The <ItemLink id="kubejs:breakfast_program" /> saves two models in the <ItemLink id="kubejs:self_aware_toaster" />.
+Quest chapter **Iota**, page "Hello, Turtle". The <ItemLink id="kubejs:breakfast_program" /> goes into the <ItemLink id="kubejs:self_aware_toaster" />, with an Advanced Computer and an Advanced Monitor.
 
 Next: [neural networks](neural-networks.md), [RFTools](rftools.md) for screens without code.
 

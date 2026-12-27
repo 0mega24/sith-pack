@@ -59,7 +59,7 @@ Levels go L4, L6, L9.
 You do not need to wait for lightning: an autoclave makes the energized crystals.
 
 ## Where it leads
-Quest chapter **Sigma**. Data entanglers go into the <ItemLink id="kubejs:quantum_paperweight" /> of chapter Omega.
+Quest chapter **Sigma**. Quantum rings and a 256M quantum computer storage go into the <ItemLink id="kubejs:quantum_paperweight" /> of chapter Omega.
 
 Next: [bigger cells](ae2-bigger-cells.md), [Packaged Auto](packaged-auto.md), [Powah](powah.md).
 

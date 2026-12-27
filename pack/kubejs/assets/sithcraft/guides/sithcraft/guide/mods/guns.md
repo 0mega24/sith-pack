@@ -72,7 +72,7 @@ Daffa's Arsenal adds over 50 more guns. LesRaisins Tactical adds melee weapons, 
 The <ItemLink id="appliedtacz:gun_smith_table" /> takes parts from the network. The <ItemLink id="appliedtacz:tacz_assembler_ammo" /> makes ammo on order. The <ItemLink id="applied_ammo_box:ammo_box" /> feeds the gun in your hand from the network, with no magazine in your bag.
 
 ## Where it leads
-Quest chapter **Epsilon**. The <ItemLink id="kubejs:range_card" /> and diamond ammo crates lead to the <ItemLink id="kubejs:gun_permit" /> in chapter Omega.
+Quest chapter **Epsilon**. The <ItemLink id="kubejs:range_card" />, a Glock 17, a minigun and an AI AWP go into the <ItemLink id="kubejs:gun_permit" /> in chapter Omega.
 
 Next: [bows](bows-armor.md), [mutants](mutants.md), [mob farms](mob-farms.md) for gunpowder.
 

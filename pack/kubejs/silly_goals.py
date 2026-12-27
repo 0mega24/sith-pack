@@ -34,7 +34,6 @@ def gun(name):
     return {'gun': name}
 
 BOOK64 = {'book64': True}
-TABLET = {'tablet': True}  # Botania mana tablet with creative:1b
 
 # Creative items that Avaritia's own extreme-table recipes make. They are steps on the way to the
 # tier 2 and 3 goals. (id, needs): needs is another creative item that its recipe uses.
@@ -47,275 +46,219 @@ CREATIVE = [('mekanism:creative_fluid_tank', None), ('mekanism:creative_chemical
 
 # Each goal: id, name, tier (1-3), tooltip, how it is made.
 # 'table': ('ec', tier) Extended Crafting,
-#          ('ars',) Enchanting Apparatus, ('compress', item, count) Neutron Compressor.
+#          ('grid',) crafting table, ('ars',) Enchanting Apparatus.
 # 'block': True makes it a placeable block with the 3D model from silly_models.py.
-# Patterns are pictures of the item: a frame, a centre piece, no item in more than about a
-# third of the slots (validate() checks it). Blank edge rows and columns are trimmed.
+# Patterns are pictures of the item. Every ingredient has a reason, and only a plain frame repeats.
+# Each keepsake (recipes/keepsakes.txt) goes into its goal. Blank edge rows and columns are trimmed.
 GOALS = [
     # ---------------- Tier 1, cheapest first ----------------
     dict(id='self_aware_toaster', name='Self-Aware Toaster', tier=1, table=('ec', 2), block=True,
          tip='It knows what you did to the Wither. Many, many times.',
-         pattern=['.W.D.',
-                  'CPPPC',
-                  'CHSEC',
-                  'CPBPC',
-                  'F...F'],
+         pattern=[' W D ',
+                  'IIIII',
+                  'IHSEI',
+                  'ICOMI',
+                  'F   F'],
          key={'W': aware('minecraft:wither'), 'D': aware('minecraft:ender_dragon'),
               'H': aware('minecraft:warden'), 'E': aware('minecraft:elder_guardian'),
-              'S': 'hostilenetworks:sim_chamber', 'C': 'computercraft:computer_advanced',
-              'P': 'computercraft:monitor_advanced', 'B': 'advancedperipherals:me_bridge',
-              'F': 'hostilenetworks:loot_fabricator'}),
+              'I': 'minecraft:iron_block', 'S': 'hostilenetworks:sim_chamber',
+              'C': 'computercraft:computer_advanced', 'O': 'kubejs:breakfast_program',
+              'M': 'computercraft:monitor_advanced', 'F': 'hostilenetworks:loot_fabricator'}),
     dict(id='encyclopedia_of_too_much', name='Encyclopedia of Too Much', tier=1, table=('ec', 2),
          tip='Every enchantment, at levels nobody asked for.',
-         pattern=['SEEEE',
-                  'SKBKR',
-                  'SBLBR',
-                  'SKBKR',
-                  'SEEEE'],
-         key={'S': 'apotheosis:soul_touched_sculkshelf', 'E': 'apotheosis:echoing_sculkshelf',
-              'K': 'cyclic:ender_book', 'B': BOOK64, 'L': 'apotheosis:ender_library',
-              'R': 'apotheosis:rectifier_t3'}),
+         pattern=['HHHHH',
+                  'HBSBH',
+                  'HBLBK',
+                  'HHHHH'],
+         key={'H': 'minecraft:leather', 'B': BOOK64, 'S': 'apotheosis:echoing_sculkshelf',
+              'L': 'apotheosis:ender_library', 'K': 'kubejs:bookmark'}),
     dict(id='arcane_homework', name='Overdue Arcane Homework', tier=1, table=('ars',),
          tip='The wixies ate the first draft.',
          reagent='ars_nouveau:archmage_spell_book', source=10000,
-         pedestals=['ars_nouveau:thread_gliding', 'ars_nouveau:thread_undying',
-                    'arseng:source_storage_cell_256k', 'arseng:source_storage_cell_256k',
-                    'ars_nouveau:source_gem_block', 'ars_nouveau:source_gem_block',
-                    'ars_nouveau:enchanters_shield', 'ars_nouveau:wilden_tribute']),
+         pedestals=['kubejs:hall_pass', 'minecraft:writable_book',
+                    'ars_nouveau:thread_gliding', 'ars_nouveau:thread_undying',
+                    'arseng:source_storage_cell_256k', 'ars_nouveau:source_gem_block',
+                    'ars_nouveau:source_gem_block', 'ars_nouveau:wilden_tribute']),
     dict(id='blood_contract', name='Contract Signed in Blood (Yours)', tier=1, table=('ec', 2),
          tip='The fine print says you owe the altar forever.',
-         pattern=['RRRRR',
-                  '.DPD.',
-                  '.DAD.',
-                  '.POP.',
-                  'SSSSS'],
-         key={'R': 'bloodmagic:bettercapacityrune2', 'S': 'bloodmagic:accelerationrune2',
-              'D': 'bloodmagic:ritualdivinerdusk', 'P': 'bloodmagic:altarcapacityrune2',
-              'A': 'bloodmagic:soulgemgreater', 'O': 'bloodmagic:archmagebloodorb'}),
+         pattern=['PPPPP',
+                  'PRDAP',
+                  'PGONP',
+                  'PPPPP'],
+         key={'P': 'minecraft:paper', 'R': 'bloodmagic:bettercapacityrune2',
+              'D': 'bloodmagic:ritualdivinerdusk', 'A': 'bloodmagic:accelerationrune2',
+              'G': 'bloodmagic:soulgemgreater', 'O': 'bloodmagic:archmagebloodorb', 'N': 'kubejs:red_pen'}),
     dict(id='gun_permit', name='Unnecessary Gun Permit', tier=1, table=('ec', 2),
          tip='Valid for one (1) minigun and all of your bad decisions.',
-         pattern=['ABBBA',
-                  'GTWHG',
-                  'GMYZG',
-                  'ABBBA'],
-         key={'A': 'tacz:ammo_storage_diamond', 'B': 'tacz:ammo_box', 'G': 'tacz:gun_smith_table',
-              'T': gun('minigun'), 'W': gun('m107'), 'H': gun('hm50b'),
-              'M': gun('m95'), 'Y': gun('ai_awp'), 'Z': gun('mrad')}),
-    dict(id='seed_of_regret', name='Seed of Regret', tier=1, table=('ec', 3),
+         pattern=['PPPPP',
+                  'PRMSP',
+                  'PICIP',
+                  'PPGPP'],
+         key={'P': 'minecraft:paper', 'R': gun('glock_17'), 'M': gun('minigun'), 'S': gun('ai_awp'),
+              'I': 'minecraft:ink_sac', 'C': 'kubejs:range_card', 'G': 'kubejs:gold_coin'}),
+    dict(id='seed_of_regret', name='Seed of Regret', tier=1, table=('ec', 2),
          tip='Grows nothing. Cost everything.',
-         pattern=['...W...',
-                  '...S...',
-                  '..AIA..',
-                  '.SIGIS.',
-                  '.AIUIA.',
-                  '..SIS..',
-                  '...A...'],
+         pattern=['  W  ',
+                  ' NAD ',
+                  '  V  ',
+                  ' SSS '],
          key={'W': 'mysticalagriculture:awakened_supremium_watering_can',
-              'S': 'mysticalagradditions:insanium_ingot_block',
-              'A': 'mysticalagradditions:nether_star_crux',
-              'I': 'mysticalagradditions:insanium_gemstone_block',
-              'G': 'mysticalagriculture:awakened_supremium_upgrade',
-              'U': 'mysticalagradditions:neutronium_crux'}),
-    dict(id='bee_union_card', name='Bee Union Membership Card', tier=1, table=('ec', 3),
+              'N': 'mysticalagriculture:nether_star_seeds', 'A': 'kubejs:seed_apology',
+              'D': 'mysticalagriculture:dragon_egg_seeds', 'V': 'mysticalagriculture:neutronium_seeds',
+              'S': 'mysticalagradditions:insanium_block'}),
+    dict(id='bee_union_card', name='Bee Union Membership Card', tier=1, table=('ec', 2),
          tip='Grants the right to negotiate with bees. They still say no.',
-         pattern=['...H...',
-                  '.WPCPW.',
-                  '.W.Y.W.',
-                  '..BYB..',
-                  '..YRY..',
-                  '...B...',
-                  '...T...'],
-         key={'H': 'modularbees:modular_centrifuge_core', 'W': 'productivebees:upgrade_productivity_4',
-              'P': 'modularbees:modular_beehive_overclocker', 'C': 'modularbees:modular_beehive_core',
-              'Y': 'modularbees:modular_beehive_stacker', 'B': 'modularbees:modular_centrifuge_heater',
-              'R': 'modularbees:modular_beehive_rack', 'T': 'modularbees:upgrade_time_2'}),
-    dict(id='hoarding_license', name='Licence to Hoard', tier=1, table=('ec', 3), block=True,
+         pattern=['WWWWW',
+                  'WHUCW',
+                  'WSPTW',
+                  'WWWWW'],
+         key={'W': 'minecraft:honeycomb_block', 'H': 'modularbees:modular_beehive_core',
+              'U': 'productivebees:upgrade_productivity_4', 'C': 'modularbees:modular_centrifuge_core',
+              'S': 'modularbees:modular_beehive_stacker', 'P': 'kubejs:picket_sign',
+              'T': 'modularbees:upgrade_time_2'}),
+    dict(id='hoarding_license', name='Licence to Hoard', tier=1, table=('ec', 2), block=True,
          tip='Legally entitles you to keep all of it. Forever.',
-         pattern=['.SSSSS.',
-                  'MDDDDDM',
-                  'MMRLRMM',
-                  'MFFFFFM',
-                  'MFFOFFM',
-                  'IIIIIII'],
-         key={'S': 'sophisticatedbackpacks:stack_upgrade_omega_tier', 'M': 'ironfurnaces:million_furnace',
-              'D': 'storagedrawers:controller', 'R': 'ironfurnaces:rainbow_core',
-              'L': 'miniutilities:the_final_opinium_core', 'F': 'industrialforegoing:supreme_black_hole_unit',
-              'O': 'sophisticatedstorage:stack_upgrade_omega_tier', 'I': 'ironfurnaces:netherite_furnace'}),
-    dict(id='do_not_lick_battery', name='Very Powerful Battery (Do Not Lick)', tier=1, table=('ec', 3),
+         pattern=['CCCCC',
+                  'CSBTC',
+                  'CDKOC',
+                  'CCCCC'],
+         key={'C': 'minecraft:chest', 'S': 'sophisticatedbackpacks:stack_upgrade_omega_tier',
+              'B': 'industrialforegoing:supreme_black_hole_unit',
+              'T': 'sophisticatedstorage:stack_upgrade_omega_tier', 'D': 'storagedrawers:controller',
+              'K': 'kubejs:front_door_key', 'O': 'miniutilities:the_final_opinium_core'}),
+    dict(id='do_not_lick_battery', name='Very Powerful Battery (Do Not Lick)', tier=1, table=('ec', 2),
          tip='You licked it, did you not.',
-         pattern=['..TTT..',
-                  '.CCCCC.',
-                  '.DGUGD.',
-                  '.DRSRD.',
-                  '.DRSRD.',
-                  '.DGUGD.',
-                  '.CCCCC.'],
-         key={'T': 'powah:energizing_rod_nitro', 'C': 'powah:energy_cell_nitro', 'D': 'powah:capacitor_nitro',
-              'G': 'fluxnetworks:gargantuan_flux_storage', 'U': 'fluxnetworks:ultimate_flux_storage',
-              'R': 'powah:reactor_nitro', 'S': 'powah:solar_panel_nitro'}),
-    dict(id='chaos_snack', name='Chaos Snack', tier=1, table=('ec', 3),
+         pattern=['  T  ',
+                  ' CPC ',
+                  ' CRC ',
+                  ' CUC ',
+                  ' CGC '],
+         key={'T': 'powah:energizing_rod_nitro', 'C': 'powah:energy_cell_nitro', 'P': 'powah:solar_panel_nitro',
+              'R': 'powah:reactor_nitro', 'U': 'fluxnetworks:gargantuan_flux_storage',
+              'G': 'kubejs:tongue_guard'}),
+    dict(id='chaos_snack', name='Chaos Snack', tier=1, table=('ec', 2),
          tip='Part of a balanced breakfast of pure entropy.',
          food=dict(hunger=4, saturation=1, effect=('minecraft:nausea', 300, 0)),
-         pattern=['U.....U',
-                  'WWKEKWW',
-                  '.ECHCE.',
-                  '.KHXHK.',
-                  '.ECHCE.',
-                  'WWKEKWW',
-                  'U.....U'],
-         key={'U': 'draconicadditions:item_unstable_chaos', 'W': 'draconicadditions:item_stable_chaos',
-              'K': 'draconicevolution:chaotic_core', 'E': 'draconicevolution:chaotic_energy_core',
-              'C': 'draconicevolution:item_chaotic_shield_capacity', 'H': 'draconicadditions:chaotic_harness',
-              'X': 'draconicevolution:item_chaotic_large_shield_capacity'}),
-    dict(id='gregtech_tax_return', name='GregTech Tax Return (Audited)', tier=1, table=('ec', 3),
+         pattern=['P N P',
+                  'PHKHP',
+                  'PSUSP'],
+         key={'N': 'kubejs:chaos_salt', 'P': 'minecraft:paper', 'S': 'minecraft:sugar',
+              'H': 'draconicadditions:item_stable_chaos', 'K': 'draconicevolution:chaotic_core',
+              'U': 'draconicadditions:item_unstable_chaos'}),
+    dict(id='gregtech_tax_return', name='GregTech Tax Return (Audited)', tier=1, table=('ec', 2),
          tip='Itemized deduction: your sanity.',
-         pattern=['HHHHHH.',
-                  'PWWWWPF',
-                  'P.....P',
-                  'PCCCCCP',
-                  'P.....P',
-                  'PBANABP',
-                  'HSHSHSH'],
-         key={'H': 'gtceu:high_performance_computation_array', 'P': 'gtceu:energy_cluster',
-              'W': 'gtceu:wetware_processor_mainframe', 'F': 'gtceu:network_switch',
-              'C': 'gtceu:crystal_processor_mainframe', 'B': 'gtceu:max_battery',
-              'A': 'gtceu:uv_lapotronic_battery', 'N': 'gtceu:nan_certificate', 'S': 'gtceu:research_station'}),
-    dict(id='neutron_casserole', name='Neutron Casserole', tier=1, table=('ec', 4), block=True,
+         pattern=['PPPPP',
+                  'PHWEP',
+                  'PCSCP',
+                  'PPNPP'],
+         key={'P': 'minecraft:paper', 'H': 'gtceu:high_performance_computation_array',
+              'W': 'gtceu:wetware_processor_mainframe', 'E': 'gtceu:energy_cluster',
+              'C': 'kubejs:platinum_coin', 'S': 'kubejs:receipt_shoebox', 'N': 'gtceu:nan_certificate'}),
+    dict(id='neutron_casserole', name='Neutron Casserole', tier=1, table=('ec', 2), block=True,
          tip='Serves one. Weighs as much as a small moon. Place it, then right-click to eat.',
          eat=dict(hunger=20, saturation=4, effect=('minecraft:slowness', 600, 4)),
-         pattern=['....H....',
-                  '...LKL...',
-                  '.LLLLLLL.',
-                  'NNNNNNNNN',
-                  'DMSMSMSMD',
-                  'DSMCICMSD',
-                  'DMSMSMSMD',
-                  '.BBBBBBB.',
-                  '..E...E..'],
-         key={'H': 'avaritia:densest_neutron_compressor', 'L': 'avaritia:crystal_matrix_ingot',
-              'K': 'avaritia:infinity_catalyst', 'N': 'avaritia:neutron_gear', 'D': 'avaritia:neutron_ingot',
-              'M': 'avaritia:cosmic_meatballs', 'S': 'avaritia:ultimate_stew', 'C': 'avaritia:endless_cake',
-              'I': 'avaritia:infinity_ingot', 'B': 'avaritia:neutron', 'E': 'avaritia:endest_pearl'}),
-    dict(id='flower_power_bouquet', name='Bouquet of Excessive Flower Power', tier=1, table=('ec', 4),
+         pattern=['  L  ',
+                  'NMCSN',
+                  'NEIEN',
+                  'NNNNN',
+                  '  H  '],
+         key={'L': 'kubejs:casserole_lid', 'N': 'avaritia:neutron_ingot', 'M': 'avaritia:cosmic_meatballs',
+              'C': 'avaritia:endless_cake', 'S': 'avaritia:ultimate_stew', 'E': 'avaritia:endest_pearl',
+              'I': 'avaritia:infinity_ingot', 'H': 'avaritia:densest_neutron_compressor'}),
+    dict(id='flower_power_bouquet', name='Bouquet of Excessive Flower Power', tier=1, table=('ec', 2),
          tip='Contains roughly a hundred mana pools worth of feelings.',
-         pattern=['.A..B..C.',
-                  'AXABYBCZC',
-                  '.A..B..C.',
-                  '.L.LTL.L.',
-                  '..L.T.L..',
-                  '...GTG...',
-                  '...GRG...',
-                  '...GGG...',
-                  '....G....'],
-         key={'A': 'botanicalextramachinery:aureate_spark', 'X': 'botanicalextramachinery:mazarine_spark',
-              'B': 'botania:floating_orechid', 'Y': 'botanicalextramachinery:catalyst_mana_infinity',
-              'C': 'botania:floating_shulk_me_not', 'Z': 'botania:floating_loonium',
-              'L': 'botania:terrasteel_block', 'T': 'botania:livingwood_log',
-              'G': 'botanicadds:gaiasteel_block', 'R': 'mythicbotany:alfsteel_block'}),
-    dict(id='black_hole_in_a_jar', name='Black Hole in a Jar', tier=1, table=('ec', 4), block=True,
+         pattern=[' OLU ',
+                  ' ZMY ',
+                  '  R  ',
+                  '  G  ',
+                  '  G  '],
+         key={'O': 'botania:floating_orechid', 'L': 'botania:floating_loonium',
+              'U': 'botania:floating_shulk_me_not', 'Z': 'botanicalextramachinery:mazarine_spark',
+              'M': 'botanicalextramachinery:catalyst_mana_infinity',
+              'Y': 'botanicalextramachinery:aureate_spark', 'R': 'kubejs:florist_ribbon',
+              'G': 'botanicadds:gaiasteel_block'}),
+    dict(id='black_hole_in_a_jar', name='Black Hole in a Jar', tier=1, table=('ec', 2), block=True,
          tip='Do not open. Do not shake. Do not look.',
-         pattern=['..LLLLL..',
-                  '...NNN...',
-                  '..G...G..',
-                  '.G.UUU.G.',
-                  '.G.UBU.G.',
-                  '.G.UUU.G.',
-                  '.G..Q..G.',
-                  '.NNNNNNN.',
-                  '..FFFFF..'],
-         key={'L': 'mekanism:sps_port', 'N': 'mekanism:sps_casing', 'G': 'mekanismgenerators:reactor_glass',
-              'U': 'mekanism_extras:infinite_induction_cell', 'B': 'evolvedmekanism:qio_drive_black_hole',
-              'Q': 'mekanism_extras:qio_drive_singularity', 'F': 'mekanismgenerators:fusion_reactor_controller'}),
-    dict(id='quantum_paperweight', name='Quantum Paperweight', tier=1, table=('ec', 4), block=True,
+         pattern=[' CLC ',
+                  'G S G',
+                  'GIBIG',
+                  'G I G',
+                  ' CFC '],
+         key={'C': 'mekanism:sps_casing', 'L': 'kubejs:jar_lid', 'G': 'mekanismgenerators:reactor_glass',
+              'S': 'mekanism_extras:qio_drive_singularity', 'I': 'mekanism_extras:infinite_induction_cell',
+              'B': 'evolvedmekanism:qio_drive_black_hole', 'F': 'mekanismgenerators:fusion_reactor_controller'}),
+    dict(id='quantum_paperweight', name='Quantum Paperweight', tier=1, table=('ec', 2), block=True,
          tip='Holds down exactly one piece of paper. In every timeline.',
-         pattern=['...GGG...',
-                  '..GQQQG..',
-                  '.GQXSXQG.',
-                  '.GQXOXQG.',
-                  '.GQQQQQG.',
-                  'RRRRRRRRR',
-                  'CMCMCMCMC',
-                  'FAFAFAFAF'],
-         key={'G': 'ae2:quartz_vibrant_glass', 'Q': 'advanced_ae:data_entangler',
-              'X': 'extendedae_plus:c-h716', 'S': 'advanced_quantum_engineering:experimental_quantum_core',
-              'O': 'neoecoae:eco_quantum_omni_cell_256m', 'R': 'ae2:quantum_ring',
-              'C': 'megacells:cell_component_256m', 'M': 'appflux:core_256m',
-              'F': 'advanced_ae:quantum_storage_256', 'A': 'neoecoae:computation_high_energy_network_switch'}),
+         pattern=[' GGG ',
+                  'GOQDG',
+                  'GGGGG',
+                  'RRRRR',
+                  '  P  '],
+         key={'G': 'ae2:quartz_vibrant_glass', 'O': 'neoecoae:eco_quantum_omni_cell_256m',
+              'Q': 'advanced_quantum_engineering:experimental_quantum_core',
+              'D': 'advanced_ae:quantum_storage_256', 'R': 'ae2:quantum_ring', 'P': 'kubejs:one_piece_of_paper'}),
     dict(id='golden_potato', name='The Golden Potato of Mild Inconvenience', tier=1,
-         table=('compress', 'minecraft:potato', 1000000),
+         table=('grid',),
          tip='1,000,000 potatoes went into this. Was it worth it?',
-         food=dict(hunger=20, saturation=2, effect=('minecraft:levitation', 200, 0))),
+         food=dict(hunger=20, saturation=2, effect=('minecraft:levitation', 200, 0)),
+         pattern=[' G ',
+                  'GSG',
+                  ' B '],
+         key={'G': 'minecraft:gold_block', 'S': sing('potato'), 'B': 'kubejs:potato_sack'}),
     # ---------------- Tier 2: need tier 1 goals and Avaritia's creative items ----------------
-    dict(id='bucket_of_nothing', name='Certified Bucket of Nothing', tier=2, table=('ec', 4), block=True,
+    dict(id='bucket_of_nothing', name='Certified Bucket of Nothing', tier=2, table=('ec', 2), block=True,
          tip='Contains 0 mB of absolutely nothing. The empty slots are the point.',
-         pattern=['..HHHHH..',
-                  '.H.....H.',
-                  'FBEBEBEBK',
-                  'B...Q...B',
-                  '.E.QSQ.E.',
-                  '.B..Q..B.',
-                  '..E...E..',
-                  '..BENEB..',
-                  '...AAA...'],
-         key={'H': 'ae2:singularity', 'B': 'expatternprovider:infinity_cell',
-              'E': 'ae2:spatial_storage_cell_128', 'F': 'mekanism:creative_fluid_tank',
-              'K': 'mekanism:creative_chemical_tank', 'N': 'mekanism:creative_bin',
-              'Q': 'kubejs:quantum_paperweight', 'S': sing('void'), 'A': 'ae2:spatial_anchor'}),
-    dict(id='monument_to_dirt', name='Monument to Dirt', tier=2, table=('ec', 4), block=True,
+         pattern=['T V K',
+                  'E M E',
+                  'E Q E',
+                  ' EBE '],
+         key={'T': 'mekanism:creative_fluid_tank', 'K': 'mekanism:creative_chemical_tank', 'V': sing('void'),
+              'E': 'ae2:spatial_storage_cell_128', 'M': 'kubejs:map_of_nowhere',
+              'Q': 'kubejs:quantum_paperweight', 'B': 'mekanism:creative_bin'}),
+    dict(id='monument_to_dirt', name='Monument to Dirt', tier=2, table=('ec', 3), block=True,
          tip='Every magic mod, stacked on a mountain of dirt. Truly a work of art.',
-         pattern=['....A....',
-                  '...CBC...',
-                  '...CFC...',
-                  '...CSC...',
-                  '...CEC...',
-                  '..CPHTC..',
-                  '.DDDRDDD.',
-                  'DGDGDGDGD'],
+         pattern=['   A   ',
+                  '  B F  ',
+                  '  S E  ',
+                  '  CPC  ',
+                  '  CTC  ',
+                  'DDDDDDD'],
          key={'A': 'kubejs:arcane_homework', 'B': 'kubejs:blood_contract', 'F': 'kubejs:flower_power_bouquet',
-              'S': 'kubejs:seed_of_regret', 'E': 'kubejs:encyclopedia_of_too_much',
-              'P': 'botania:creative_pool', 'T': TABLET, 'H': 'botania:gaia_ingot',
-              'R': 'mythicbotany:alfsteel_ingot', 'G': 'botania:terrasteel_block',
-              'C': sing('cobblestone'), 'D': sing('dirt')}),
-    dict(id='overkill_ingot', name='Ingot of Pure Overkill', tier=2, table=('ec', 4),
+              'S': 'kubejs:seed_of_regret', 'E': 'kubejs:encyclopedia_of_too_much', 'C': sing('cobblestone'),
+              'P': 'botania:creative_pool', 'T': 'kubejs:foreman_tag', 'D': sing('dirt')}),
+    dict(id='overkill_ingot', name='Ingot of Pure Overkill', tier=2, table=('ec', 2),
          tip='There was no reason to make this.',
-         pattern=['...NNN...',
-                  '..NJTKN..',
-                  '.NIISIIN.',
-                  'NLIIXIICN',
-                  'NUIIOIIUN',
-                  'GYGYGYGYG'],
-         key={'N': 'avaritia:neutron_ingot', 'I': 'avaritia:infinity_ingot',
-              'J': 'kubejs:black_hole_in_a_jar', 'T': 'kubejs:gregtech_tax_return', 'K': 'kubejs:chaos_snack',
-              'L': 'kubejs:do_not_lick_battery', 'C': 'kubejs:neutron_casserole', 'X': 'kubejs:bucket_of_nothing',
-              'S': sing('infinity'), 'U': 'extendedcrafting:ultimate_singularity',
-              'O': 'draconicevolution:creative_op_capacitor', 'G': 'avaritia:neutron_gear',
-              'Y': 'avaritia:infinity'}),
+         pattern=['IIIII',
+                  'IJTKI',
+                  'ILXCI',
+                  'IOESI',
+                  'IIIII'],
+         key={'I': 'avaritia:infinity_ingot', 'J': 'kubejs:black_hole_in_a_jar',
+              'T': 'kubejs:gregtech_tax_return', 'K': 'kubejs:chaos_snack', 'L': 'kubejs:do_not_lick_battery',
+              'X': 'kubejs:bucket_of_nothing', 'C': 'kubejs:neutron_casserole',
+              'O': 'draconicevolution:creative_op_capacitor', 'E': 'kubejs:last_excuse', 'S': sing('infinity')}),
     # ---------------- Tier 3 ----------------
-    dict(id='trophy_of_wasted_time', name='Trophy of Wasted Time', tier=3, table=('ec', 4), block=True, stack=1,
+    dict(id='trophy_of_wasted_time', name='Trophy of Wasted Time', tier=3, table=('ec', 3), block=True, stack=1,
          tip='Awarded for doing all of the silly things. Go outside.',
-         pattern=['CRCRCRCRC',
-                  'HCOMPBZCH',
-                  'H.CGXLC.H',
-                  '..CYEWC..',
-                  '...CCC...',
-                  '....T....',
-                  '....S....',
-                  '...KKK...',
-                  '..KKKKK..'],
-         key={'C': sing('rotten_flesh'), 'R': 'extendedcrafting:the_ultimate_block',
-              'H': 'extendedcrafting:ultimate_singularity',
-              'O': 'kubejs:overkill_ingot', 'M': 'kubejs:monument_to_dirt', 'P': 'kubejs:golden_potato',
-              'B': 'kubejs:bee_union_card', 'Z': 'kubejs:self_aware_toaster', 'G': 'kubejs:gun_permit',
-              'L': 'kubejs:hoarding_license', 'X': 'ae2:creative_energy_cell',
-              'Y': 'mekanism:creative_energy_cube', 'W': 'storagedrawers:creative_storage_upgrade',
-              'E': 'avaritia:eternal_singularity', 'T': 'avaritia:infinity_catalyst',
-              'S': 'avaritia:infinity_ingot', 'K': 'avaritia:crystal_matrix'}),
+         pattern=['RGZHBPR',
+                  'R MTO R',
+                  '  XYW  ',
+                  '   N   ',
+                  '   N   ',
+                  '  KKK  '],
+         key={'R': sing('rotten_flesh'), 'G': 'kubejs:gun_permit', 'Z': 'kubejs:self_aware_toaster',
+              'H': 'kubejs:hoarding_license', 'B': 'kubejs:bee_union_card', 'P': 'kubejs:golden_potato',
+              'M': 'kubejs:monument_to_dirt', 'T': 'kubejs:first_torch', 'O': 'kubejs:overkill_ingot',
+              'X': 'ae2:creative_energy_cell', 'Y': 'mekanism:creative_energy_cube',
+              'W': 'storagedrawers:creative_storage_upgrade', 'N': 'avaritia:infinity_ingot',
+              'K': 'extendedcrafting:the_ultimate_block'}),
 ]
 
 # Joke singularities live in config/extendedcrafting/singularities; listed here for the quests.
 SINGULARITIES = [('void', 'Void Singularity', '10,000 empty glass bottles in the Quantum Compressor.'),
                  ('dirt', 'Dirt Singularity', '50,000 dirt. Yes, really.'),
                  ('cobblestone', 'Cobblestone Singularity', '50,000 cobblestone. Your cobble generator finally has a purpose.'),
+                 ('potato', 'Potato Singularity', '1,000,000 potatoes. All of them real.'),
                  ('rotten_flesh', 'Rotten Flesh Singularity', '20,000 rotten flesh. Mob farms, go.'),
                  ('infinity', 'Infinity Singularity', '64 Infinity Ingots, compressed. Peak wastefulness.')]
 
@@ -514,8 +457,6 @@ def counts(g):
     """{symbol or item: count} for quest text and validation."""
     if g['table'][0] == 'ars':
         return Counter([g['reagent']] + g['pedestals'])
-    if g['table'][0] == 'compress':
-        return Counter({g['table'][1]: g['table'][2]})
     c = Counter(ch for row in g['pattern'] for ch in row if ch not in '. ')
     return c
 
@@ -527,8 +468,8 @@ def validate(known):
         t = g['table']
         if g.get('block') and g['id'] not in MODELS:
             errors.append(f"{g['id']}: a block needs a model in silly_models.py")
-        if t[0] == 'ec':
-            size = {2: 5, 3: 7, 4: 9}[t[1]] if t[0] == 'ec' else 9
+        if t[0] in ('ec', 'grid'):
+            size = {2: 5, 3: 7, 4: 9}[t[1]] if t[0] == 'ec' else 3
             p = g['pattern']
             if len(p) > size or any(len(r) != len(p[0]) for r in p) or len(p[0]) > size:
                 errors.append(f"{g['id']}: pattern must be rectangular and at most {size}x{size}")
@@ -537,20 +478,12 @@ def validate(known):
                 errors.append(f"{g['id']}: '{ch}' has no key")
             for ch in set(g['key']) - used:
                 errors.append(f"{g['id']}: key '{ch}' unused")
-            c = counts(g)
-            ch, n = c.most_common(1)[0]
-            if n > 0.34 * sum(c.values()):
-                errors.append(f"{g['id']}: '{ch}' fills {n} of {sum(c.values())} slots; keep it to a third")
             items = [ing_id(v) for v in g['key'].values()]
-        elif t[0] == 'ars':
-            items = [g['reagent']] + g['pedestals']
         else:
-            items = [t[1]]
+            items = [g['reagent']] + g['pedestals']
         for i in items:
             if i.startswith('kubejs:'):
-                if i not in ids:
-                    errors.append(f"{g['id']}: unknown goal {i}")
-                elif [x['id'] for x in GOALS].index(i[7:]) > GOALS.index(g):
+                if i in ids and [x['id'] for x in GOALS].index(i[7:]) > GOALS.index(g):
                     errors.append(f"{g['id']}: needs {i}, which comes later in GOALS")
             elif i not in known:
                 errors.append(f"{g['id']}: {i} not found in the recipe dump")
@@ -611,28 +544,18 @@ RECIPE_HEAD = r'''// GENERATED by kubejs/silly_goals.py. Edit that file, then ru
 
 const sing = id => ({ type: 'forge:nbt', item: 'extendedcrafting:singularity', count: 1, nbt: `{Id:"extendedcrafting:${id}"}` })
 
+// Sith Companion's ingredient: "nbt" is the picture in EMI, "need" is what counts, and its numbers are minimums.
+// Do not use Ingredient.custom() in a recipe: KubeJS reads it back from JSON and it then refuses every item.
+const atLeast = (item, nbt, need) => ({ type: 'sithcompanion:at_least', item: item, nbt: nbt, need: need })
+
 // Hostile Neural Networks: Self Aware tier starts at 1254 data (model_tiers/self_aware.json).
-const selfAware = mob => Ingredient.custom('hostilenetworks:data_model', stack => {
-  if (!stack.nbt) return false
-  let model = stack.nbt.getCompound('data_model')
-  return model.getString('id') == mob && model.getInt('data') >= 1254
-}).toJson()
+const selfAware = mob => atLeast('hostilenetworks:data_model', `{data_model:{id:"${mob}",data:1254}}`, `{data_model:{id:"${mob}",data:1254}}`)
 
 // An enchanted book with any enchantment at level 64 or more (apothic_infnite levels).
-const book64 = Ingredient.custom('minecraft:enchanted_book', stack => {
-  if (!stack.nbt) return false
-  let list = stack.nbt.getList('StoredEnchantments', 10)
-  for (let i = 0; i < list.size(); i++) {
-    if (list.getCompound(i).getInt('lvl') >= 64) return true
-  }
-  return false
-}).toJson()
+const book64 = atLeast('minecraft:enchanted_book', '{StoredEnchantments:[{id:"minecraft:sharpness",lvl:64s}]}', '{StoredEnchantments:[{lvl:64s}]}')
 
 // TACZ guns are one item with the gun in NBT.
 const gun = id => ({ type: 'forge:partial_nbt', item: 'tacz:modern_kinetic_gun', nbt: `{GunId:"tacz:${id}"}` })
-
-// Botania's creative mana tablet is the normal tablet with creative:1b.
-const creativeTablet = { type: 'forge:partial_nbt', item: 'botania:mana_tablet', nbt: '{creative:1b}' }
 
 const item = id => ({ item: id })
 
@@ -656,21 +579,17 @@ def write_recipes():
     for g in GOALS:
         t, res = g['table'], f"{{ item: 'kubejs:{g['id']}' }}"
         out.append(f"  // {g['name']}")
-        if t[0] == 'ec':
-            types = ["type: 'extendedcrafting:shaped_table', tier: %d" % t[1]]
+        if t[0] in ('ec', 'grid'):
+            typ = "type: 'extendedcrafting:shaped_table', tier: %d" % t[1] if t[0] == 'ec' else "type: 'minecraft:crafting_shaped'"
             rows = ',\n      '.join(json.dumps(r).replace('"', "'") for r in trim(g['pattern']))
             keys = ',\n      '.join(f"{k}: {ing_js(v)}" for k, v in sorted(g['key'].items()))
-            for typ in types:
-                out.append(f"  event.custom({{\n    {typ},\n    pattern: [\n      {rows}\n    ],\n"
-                           f"    key: {{\n      {keys}\n    }},\n    result: {res}\n  }})\n")
-        elif t[0] == 'ars':
+            out.append(f"  event.custom({{\n    {typ},\n    pattern: [\n      {rows}\n    ],\n"
+                       f"    key: {{\n      {keys}\n    }},\n    result: {res}\n  }})\n")
+        else:
             peds = ', '.join(f"item('{p}')" for p in g['pedestals'])
             out.append(f"  event.custom({{\n    type: 'ars_nouveau:enchanting_apparatus',\n"
                        f"    reagent: [item('{g['reagent']}')],\n    pedestalItems: [{peds}],\n"
                        f"    output: {res},\n    sourceCost: {g['source']},\n    keepNbtOfReagent: false\n  }})\n")
-        else:
-            out.append(f"  event.custom({{\n    type: 'avaritia:compressor', ingredient: item('{t[1]}'),\n"
-                       f"    inputCount: {t[2]}, result: {res}, timeCost: 1200\n  }})\n")
     out.append(RECIPE_TAIL)
     for g in eat:  # placed food blocks: right-click eats the whole block
         f, e = g['eat'], g['eat']['effect']

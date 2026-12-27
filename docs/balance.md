@@ -19,7 +19,7 @@ the mods finds shorter ways between them. Nobody has to use a mod to make progre
    that has no other recipe should use things from its own chapter or an earlier one.
 6. Power and time are a cost. A recipe that uses a lot of power can give more items for the same metal.
 7. A big recipe of late chapters makes many items at once. It saves clicks, and only a little material.
-8. Every chapter has a keepsake. It is cheap, it is silly, and it saves a large part of one goal in the last chapter.
+8. Every chapter has a keepsake. It is cheap, it is silly, and it goes into one goal or seal. Give it away, then make another for the shelf.
 9. Every mod with items has a place in a recipe or a quest. Libraries do not count.
 
 ## The chapters
@@ -62,16 +62,16 @@ The chapters 11 to 20 have no fixed order. Start the one that looks nice. Each o
 
 The Trophy of Wasted Time is the last goal. A few recipe ladders multiplied by 3 to 10 at every step, so its full tree
 needed 840,000 1k storage components and 32,768 QIO drives. Top machine tiers now shorten those ladders. Now it needs
-about 17,000 nether stars and 60,000 singularities, and no machine at its best tier needs more than eight hours for
+about 15,000 nether stars and 26,000 AE2 singularities, and no machine at its best tier needs more than eight hours for
 its share. Rule for new recipes: if a step eats three or more of the step before it, let a big machine shorten it.
 
 | Material | Before | Now |
 |---|---|---|
-| Mana | 411 billion | 0.7 billion |
-| Terrasteel | 2,018,000 | 27,000 |
-| Ender pearls | 2,283,000 | 106,000 |
-| Iron ingots | 2,551,000 | 311,000 |
-| Gaia spirits | 1,055,000 | 2,400 |
+| Mana | 411 billion | 0.5 billion |
+| Terrasteel | 2,018,000 | 23,000 |
+| Ender pearls | 2,283,000 | 82,000 |
+| Iron ingots | 2,551,000 | 15,000 |
+| Gaia spirits | 1,055,000 | 2,000 |
 
 ## Guns
 

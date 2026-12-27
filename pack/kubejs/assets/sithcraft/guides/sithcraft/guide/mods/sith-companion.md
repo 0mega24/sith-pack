@@ -46,6 +46,8 @@ You find this mod only here. It has small joys, a mailbox for quests, and a pres
 
 Hold <KeyBind id="key.sithcompanion.explain" /> on any item to see which quest wants it.
 
+The cover color and the small item on an enchanted book tell you the enchantment: a feather is Feather Falling. The Roman numeral is the level, and a gold one means the highest level. A plus sign means the book holds more than one enchantment.
+
 ## Start here
 Make the <ItemLink id="sithcompanion:matter_press" />.
 

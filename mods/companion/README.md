@@ -17,6 +17,9 @@ The mod that belongs to Sithcraft. Forge 1.20.1.
 | Oops Button | Takes back the last block you broke or placed. A broken one costs what it dropped. Five times, then sleep |
 | Friend Compass | Points at your friend, or at your bed |
 | Fortune Cookie | Says something true |
+| Enchanted books | Each enchantment has its own cover color and item. The level is in Roman numerals, gold at the highest. A plus means more than one |
+
+![Enchanted books in many colors, each with a small item and a Roman numeral](../../docs/images/enchanted-books.webp)
 
 Crouch at a friend with an empty hand for a high five. Hold **H** on an item to see which quest wants it. **F6** opens
 the Sithcraft Helper.
@@ -31,7 +34,7 @@ The keys are in Options, Controls, Key Binds, under "Sith Companion": a key, a m
 | File | What you can change |
 |---|---|
 | `config/sithcompanion-common.toml` | Experience per level, highest enchantment levels, gun parts, fountain speed, high fives, pets that come home, parties, the time of the Oops Button, crouches for a dance |
-| `config/sithcompanion-client.toml` | Floating items, names under quests, pages that open in the middle |
+| `config/sithcompanion-client.toml` | Floating items, names under quests, pages that open in the middle, enchanted book covers |
 
 ## Compressed items
 
