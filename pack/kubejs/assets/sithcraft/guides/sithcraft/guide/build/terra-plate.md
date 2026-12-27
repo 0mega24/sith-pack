@@ -13,7 +13,7 @@ item_ids:
 
 Terrasteel is 500,000 mana pressed into one ingot. The plate only works on a floor with the right pattern.
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/terra.snbt" />
   <BoxAnnotation color="#ff88cc" min="3 2 3" max="4 3 4">
     The plate, in the middle, on top of the pattern.

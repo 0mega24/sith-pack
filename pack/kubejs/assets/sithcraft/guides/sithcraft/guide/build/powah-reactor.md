@@ -19,7 +19,7 @@ item_ids:
 
 The easiest reactor of the whole pack. It builds itself, and it does not explode.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/preactor.snbt" />
   <BoxAnnotation color="#ff88cc" min="1 1 1" max="4 5 4">
     3 by 3 wide and 4 high: 36 reactor blocks.

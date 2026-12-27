@@ -19,7 +19,7 @@ item_ids:
 
 You click on an item that you do not have. The network makes it, with every part that it needs, and puts it on your screen. Four things together do this.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/tier4.snbt" />
   <BoxAnnotation color="#ffcc33" min="5 1 3" max="8 4 4">
     Pattern providers and molecular assemblers, one beside the other. The assembler is a crafting table for the network.

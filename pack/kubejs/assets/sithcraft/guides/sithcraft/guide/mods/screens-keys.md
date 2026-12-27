@@ -36,7 +36,8 @@ Mods that add no blocks, only help. Learn the first five keys and the pack becom
 | <KeyBind id="key.freecam.toggle" /> | anywhere | the camera flies, you stay |
 
 The list on the side of your inventory is **EMI**. Type a name in the search field. Click the plus in a recipe, and it puts the items in for you.
-A key does something else? Open Options, Controls, and search for its name.
+A key does something else? Open Options, Controls, **Keymap**: a keyboard shows what is on every key. Red keys have more than one use.
+Many mods sit on **Alt** and a letter: hover an Alt key there to see them.
 
 ## What you see
 - The box at the top of the screen (Jade) tells what you look at and what is inside.

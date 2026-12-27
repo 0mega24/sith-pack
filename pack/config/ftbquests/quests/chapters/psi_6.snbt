@@ -1,0 +1,1543 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "psi_6"
+	group: "6C47D32CF15B6366"
+	icon: {
+		Count: 1b
+		id: "kubejs:seal_magic"
+	}
+	id: "0A0FDF6D68391239"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/psi_6.png"
+			order: -1
+		}
+	]
+	order_index: 5
+	quest_links: [
+		{
+			id: "599AFAF569B7E2B3"
+			linked_quest: "665EE6E99C9EB33A"
+			x: 20.7d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "16DACE7DD66EC44B"
+			linked_quest: "50F27132C1F1DC9F"
+			x: 18.3d
+			y: 1.2d
+			shape: "octagon"
+		}
+		{
+			id: "4509CC00ECEA00DE"
+			linked_quest: "743F71EE91E2864C"
+			x: 15.9d
+			y: 1.2d
+			shape: "octagon"
+		}
+	]
+	quests: [
+		{
+			id: "4F2FBB524812446D"
+			title: "One Cable for All"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Run one ME cable from your network past four empty spots: mana, apparatus, altar and bees. Each spot gets a Pattern Provider on that cable. Leave room to walk."
+				""
+				"{\"text\": \"Helper page: Level 4: Make It When Asked\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-order.md\"}}"
+			]
+			rewards: [
+				{
+					id: "27D73C9AAE63869D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "28E747C19D50CE39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:blank_pattern"
+					}
+					count: 8
+				}
+				{
+					id: "332740A34521E6A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1BBB870C6E44DFD8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "594BAED56BA1C1B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:pattern_provider"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "62615B9DDB4D9F96"
+			title: "A Pool for Pipes"
+			x: 10.128d
+			y: 5.382d
+			description: [
+				"A plain mana pool cannot take items from a pipe. Botanical Machinery's Mechanical Mana Pool can. Place it next to the cable and fill it with mana from a spreader."
+				""
+				"{\"text\": \"Helper page: Botania machines\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/botania-machines.md\"}}"
+			]
+			dependencies: [
+				"4F2FBB524812446D"
+			]
+			rewards: [
+				{
+					id: "5469BD10C645C9DA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4C3F19DDF7DF4D17"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_spreader"
+					}
+				}
+				{
+					id: "2CE1F47C75BC454E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "572654EA113D8234"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0B2642160191B0A8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botanicalmachinery:mechanical_mana_pool"
+					}
+				}
+			]
+		}
+		{
+			id: "2094008FD1EBA293"
+			title: "Steel Into Manasteel"
+			x: 12.872d
+			y: 5.382d
+			description: [
+				"GregTech meets Botania: one steel ingot in mana gives two manasteel. Put a Pattern Provider against the pool and encode steel in, two manasteel out. An import bus on the pool takes them home."
+			]
+			dependencies: [
+				"62615B9DDB4D9F96"
+			]
+			rewards: [
+				{
+					id: "416EEC8D2C80E562"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2F1DF2921F7CD624"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "03A0B37F2817E09C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "119B3849C4713E62"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7B272F49467A7D39"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "398B526CC23D28C9"
+			title: "Source on the Network"
+			x: 15.518d
+			y: 6.075d
+			description: [
+				"Ars Nouveau meets AE2: ArsEng's ME Source Jar works like a source jar, but the source lives in your network. Place it within reach of the apparatus."
+				""
+				"{\"text\": \"Helper page: AE2: mana, gas, source, power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-guests.md\"}}"
+			]
+			dependencies: [
+				"2094008FD1EBA293"
+			]
+			rewards: [
+				{
+					id: "3C1945C323EAF852"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "22958B66F0322D03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8
+				}
+				{
+					id: "06F907E2F4F88DDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "42BD93041A175E98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0AAC894C07CFB77F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "arseng:me_source_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "7C8186C71307CF30"
+			title: "The Apparatus Spot"
+			x: 17.682d
+			y: 7.737d
+			description: [
+				"Place an Arcane Core, the Enchanting Apparatus on top of it, and seven Arcane Pedestals around it, within 3 blocks. Leave the block under each pedestal free for a bus."
+				""
+				"{\"text\": \"Helper page: Ars Nouveau: Enchanting Apparatus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/ars-apparatus.md\"}}"
+			]
+			dependencies: [
+				"398B526CC23D28C9"
+			]
+			rewards: [
+				{
+					id: "4853A4DB25CF16A4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4B8730B8561D0C68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
+					}
+					count: 2
+				}
+				{
+					id: "5DBCE7F024365EDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "25145D0BBEA32E03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6B2D126F28EC45AE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:arcane_core"
+					}
+				}
+				{
+					id: "3CD01315C44FF280"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:enchanting_apparatus"
+					}
+				}
+				{
+					id: "64E992852A4EE2AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:arcane_pedestal"
+					}
+					count: 7L
+				}
+			]
+		}
+		{
+			id: "2436A3A3EF4BB997"
+			title: "Apparatus on Order"
+			x: 17.702d
+			y: 10.333d
+			description: [
+				"Encode the Adept Circuit as a pattern with only the Acolyte Circuit in it. A Pattern Provider sends it to the apparatus; the buses keep the pedestals full. An import bus on the apparatus takes the result."
+				""
+				"{\"text\": \"Helper page: The Long Road\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper goal.md\"}}"
+			]
+			dependencies: [
+				"7C8186C71307CF30"
+			]
+			rewards: [
+				{
+					id: "0590C6AF253867F5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2DB58947B231F7FE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:acolyte_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "2B4FA63889F66128"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "2E54AF3BBF21199D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7063DA2CE79470AC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:adept_circuit"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "5EA55F49FF54B06E"
+			title: "Altar on Order"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"Put a Pattern Provider against the Blood Altar and turn on blocking mode, so it sends one item at a time. An import bus under the altar takes the finished item home."
+				""
+				"{\"text\": \"Helper page: Blood Altar\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/blood-altar.md\"}}"
+			]
+			dependencies: [
+				"2436A3A3EF4BB997"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "bloodmagic:altar"
+			}
+			rewards: [
+				{
+					id: "57D04C72B4407539"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "16566EE6F3C93BFE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:blankslate"
+					}
+					count: 8
+				}
+				{
+					id: "731F9558DABFFAAB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "03BE55C76283B87C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "29AD19B4E07235EE"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "06EB753BDD93C7D3"
+			title: "Slates by the Stack"
+			x: 12.872d
+			y: 12.718d
+			description: [
+				"GregTech meets Blood Magic: one steel block on the altar makes four reinforced slates. Encode it on the altar's provider. Press R on the slate to see which altar tier it needs."
+			]
+			dependencies: [
+				"5EA55F49FF54B06E"
+			]
+			rewards: [
+				{
+					id: "6DDCB07909A6AA0A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "04E4426B44ED185D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_block"
+					}
+					count: 2
+				}
+				{
+					id: "1C34C8B29637A40B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "235D730380B1FB51"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5D0C213CC4FC0D2D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:reinforcedslate"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3689FA2AB3E46C25"
+			title: "Hive to Network"
+			x: 10.128d
+			y: 12.718d
+			description: [
+				"Bees meet AE2: the ME Beehive Export, made in a GregTech Assembler, goes into your Modular Beehive and sends every comb straight to the network."
+			]
+			dependencies: [
+				"06EB753BDD93C7D3"
+			]
+			rewards: [
+				{
+					id: "2EAD21726F2CAD01"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "01FFDF63276AC2C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:modular_beehive_part"
+					}
+					count: 4
+				}
+				{
+					id: "209EE67DB00232F5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "50FF9881B4A05FD2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "472C12EF662810B5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:me_beehive_export"
+					}
+				}
+			]
+		}
+		{
+			id: "3B763838388F1E48"
+			title: "Royal Treats"
+			x: 7.482d
+			y: 12.025d
+			description: [
+				"A honey treat, two Botania mana powder and a honeycomb, anywhere in a crafting grid, make two royal treats. Bees and Botania meet. The Seal of Harvest wants two."
+				""
+				"{\"text\": \"Helper page: Modular Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/modular-bees.md\"}}"
+			]
+			dependencies: [
+				"3689FA2AB3E46C25"
+			]
+			rewards: [
+				{
+					id: "5CCD8D19BCBD0091"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0BFC2C790413AD4C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_powder"
+					}
+					count: 8
+				}
+				{
+					id: "442FD37E0CF4528B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "29BB92FA62F58E6A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2EC98A421F1258A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "modularbees:royal_treat"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0EC69A6E7D43A65A"
+			title: "Essence by Two"
+			x: 5.318d
+			y: 10.363d
+			description: [
+				"Mystical Agriculture meets Botania and Ars: on the Infusion Altar, seven imperium essence, one terrasteel and one source gem give two supremium essence. The seal wants four."
+			]
+			dependencies: [
+				"3B763838388F1E48"
+			]
+			rewards: [
+				{
+					id: "58E097A3C6450193"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "46DB0366860647A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8
+				}
+				{
+					id: "031DFDFEC7F8CAFD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "2897CBE6D8F27E8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "40BA1058F0E8D651"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "56210682B55064F5"
+			title: "Four Factories"
+			x: 5.298d
+			y: 7.767d
+			description: [
+				"Ask the terminal for manasteel, an Adept Circuit, slates and treats, one after the other, and watch them arrive. Half of two seals now makes itself."
+				""
+				"{\"text\": \"Helper page: Level 4: Make It When Asked\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-order.md\"}}"
+			]
+			dependencies: [
+				"0EC69A6E7D43A65A"
+			]
+			shape: "gear"
+			size: 1.9d
+			icon: {
+				Count: 1b
+				id: "ae2:pattern_provider"
+			}
+			rewards: [
+				{
+					id: "5E6D3594AA845CF9"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "02297970F98F8C1C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "22BCCDE2B7939905"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "67FDB6C251B6D6F6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6CFD04949064E806"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2A28A5E9D27CE896"
+			title: "Fill the Pool"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"A Mana Spreader shoots mana in a straight line. Aim it with the Wand of the Forest: use it on the spreader, then on the mechanical pool. Feed the spreader from flowers like the Endoflame."
+				""
+				"{\"text\": \"Helper page: Botania: First Mana\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/mana.md\"}}"
+			]
+			dependencies: [
+				"62615B9DDB4D9F96"
+			]
+			rewards: [
+				{
+					id: "134C2A8358EEAF51"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "481CA63D01C1B09E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:endoflame"
+					}
+				}
+				{
+					id: "3BE9DF0022D53745"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4F7CF346143E810A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_spreader"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "7CE7741F9179479E"
+			title: "Atomic by Mana"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Mekanism meets Botania: a Combiner turns reinforced alloy and a mana diamond into two atomic alloys. No refined obsidian needed."
+			]
+			dependencies: [
+				"62615B9DDB4D9F96"
+			]
+			rewards: [
+				{
+					id: "6D70EAD4A78232F6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "036476A8634E5280"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:mana_diamond"
+					}
+					count: 2
+				}
+				{
+					id: "55E8FE74962AFA31"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "24E5AC4BDDDDC2F1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "469EC1F04F03B11D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_atomic"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2B0F3A61697AFE1C"
+			title: "Mana in Cells"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"Applied Botanics: a Fluix Mana Pool joins Botania to AE2. Spreaders fill it, and the mana goes into mana cells in your drive."
+				""
+				"{\"text\": \"Helper page: AE2: mana, gas, source, power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/ae2-guests.md\"}}"
+			]
+			dependencies: [
+				"2A28A5E9D27CE896"
+			]
+			rewards: [
+				{
+					id: "490EFB0C6369E9F0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7C5BAFE244BB780B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "7576B217652FA5D0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1EF16BAF8C89CBF3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "35035D126F9AE4C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "appbot:fluix_mana_pool"
+					}
+				}
+			]
+		}
+		{
+			id: "721C487F6A0D51D6"
+			title: "Blocks at a Time"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"A GregTech steel block in mana gives two manasteel blocks: the same trade, nine times bigger. Add it as a second pattern on the pool's provider."
+			]
+			dependencies: [
+				"2094008FD1EBA293"
+			]
+			rewards: [
+				{
+					id: "18F3ED3AEEB46BA2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0C874C3866ECCDDC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_block"
+					}
+				}
+				{
+					id: "2A39D891F9997A9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "14CF89B2AD8E6E27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7D03D380CBF6E242"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_block"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3FE8AC4A912438E5"
+			title: "Fire Runes From Steel"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"The Runic Altar turns a steel plate, blaze powder and Ars fire essence into three fire runes. GregTech, Botania and Ars Nouveau in one craft."
+			]
+			dependencies: [
+				"2094008FD1EBA293"
+			]
+			rewards: [
+				{
+					id: "422940950E7252BA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4B5A847A0F2A325B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_powder"
+					}
+					count: 8
+				}
+				{
+					id: "2CAB6CC9C0A3B4C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "0F4D9D0C9409D77E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "23A9257435E57CC4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:rune_fire"
+					}
+					count: 3L
+				}
+			]
+		}
+		{
+			id: "618AF64BB481D9F7"
+			title: "Source in Cells"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"ArsEng source cells hold source the way item cells hold items. Put one in an ME Drive, and fill it from your sourcelinks with a Source Acceptor."
+			]
+			dependencies: [
+				"398B526CC23D28C9"
+			]
+			rewards: [
+				{
+					id: "50DA17AA9527AA72"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "64DA90771AA36FB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8
+				}
+				{
+					id: "18A2307F331CCE34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "14A99E5C8C58A85A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5523FBDD6CAC2B85"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "arseng:source_acceptor"
+					}
+				}
+			]
+		}
+		{
+			id: "6CE2A4CFC5E44AAA"
+			title: "One Bus per Pedestal"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Put an Export Bus under each pedestal, facing up, each set to one part: two advanced circuits, two engineering processors, a blazing crystal, infused slate and elementium. A pedestal holds one."
+				""
+				"{\"text\": \"Helper page: Level 3: Keep a Stock\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper auto/ae2-stock.md\"}}"
+			]
+			dependencies: [
+				"7C8186C71307CF30"
+			]
+			rewards: [
+				{
+					id: "55C862DF5C2F45E3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5305774EB8DFE7EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:speed_card"
+					}
+				}
+				{
+					id: "468DC4BCC902AB16"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "67983FD7E7352005"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5579170F6E957B9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:export_bus"
+					}
+					count: 7L
+				}
+			]
+		}
+		{
+			id: "7951B2FB9D923CB5"
+			title: "Keep It Full"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"The altar only works with Life Essence in it. A Well of Suffering ritual next to a mob farm keeps it full. The Omicron chapter shows how to build the ritual."
+				""
+				"{\"text\": \"Helper page: Blood Magic\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/blood-magic.md\"}}"
+			]
+			dependencies: [
+				"5EA55F49FF54B06E"
+			]
+			rewards: [
+				{
+					id: "04F9666337474BF0"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4E29386D18E63BBC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:sacrificerune"
+					}
+					count: 2
+				}
+				{
+					id: "7010EFA88210469A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "701332E97E1612C9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20C282EF0AE93F42"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:masterritualstone"
+					}
+				}
+			]
+		}
+		{
+			id: "5FAE596FBC138F66"
+			title: "Souls Like Blood"
+			x: 17.929d
+			y: 14.0d
+			description: [
+				"Mystical Agriculture meets Blood Magic: one soulium dust on the altar gives one soulium ingot, half of the usual price. Add it to the altar's provider."
+			]
+			dependencies: [
+				"7951B2FB9D923CB5"
+			]
+			rewards: [
+				{
+					id: "0C9C3AA147FEFFC0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1E2C6A8424DF3489"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_dust"
+					}
+					count: 4
+				}
+				{
+					id: "55BF97BFA39ADAE8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "50BF37BCDD704DCA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4C4AD467E69B7693"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:soulium_ingot"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "2489C6E326D8FAB1"
+			title: "Dark Gems to Slates"
+			x: 12.786d
+			y: 14.0d
+			description: [
+				"EvilCraft meets Blood Magic: a dark power gem on the altar makes two imbued slates. Press R on the slate for the tier."
+			]
+			dependencies: [
+				"06EB753BDD93C7D3"
+			]
+			rewards: [
+				{
+					id: "13C23904303A3507"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4F5C3486E7FF134C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "evilcraft:dark_gem"
+					}
+					count: 4
+				}
+				{
+					id: "33B147A539AC63CF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "71BD28A64BFFF486"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "05A756A6B330DC58"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:infusedslate"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "4E0541600CC61657"
+			title: "Demon Slate"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Mythic Botany meets Blood Magic: an alfsteel ingot on the altar makes two demon slates. The Seal of Magic and the Lord Circuit both want them."
+			]
+			dependencies: [
+				"06EB753BDD93C7D3"
+			]
+			rewards: [
+				{
+					id: "5E69E5391835E5FE"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1A0096ADB0775046"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "09B087181E1F189B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "0D7A3685FC0168B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "20C8F37CDE0A5881"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "bloodmagic:demonslate"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "509926766185C283"
+			title: "Honey Treats"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Drop one honeycomb block and one gunpowder next to TNT and light it. Six honey treats land nearby. The bees file a complaint."
+				""
+				"{\"text\": \"Helper page: Productive Bees\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper build/bees.md\"}}"
+			]
+			dependencies: [
+				"3B763838388F1E48"
+			]
+			rewards: [
+				{
+					id: "64CB9DC5291CCFB3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "794881DE85289BB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honeycomb_block"
+					}
+					count: 2
+				}
+				{
+					id: "51F7321CED6997F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "68F9BE3372489DC2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:honey_treat"
+					}
+					count: 6L
+				}
+			]
+		}
+		{
+			id: "5447F637681982C0"
+			title: "Better Hives"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"A GregTech Assembler turns an upgrade base, a GregTech circuit and two honeycomb blocks into two productivity upgrades. Put them in your Productive Bees hives."
+			]
+			dependencies: [
+				"3689FA2AB3E46C25"
+			]
+			rewards: [
+				{
+					id: "2C0EAEA1DF76A9C4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "31F87CF577C7E43D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:honeycomb"
+					}
+					count: 8
+				}
+				{
+					id: "0C8F32EEB664B1A9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "1DDBB9DB45EFE0D7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "31CD7447B4171E34"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "productivebees:upgrade_productivity"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "048CBA2F569ACA98"
+			title: "Two at Once"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"The lower step works the same: seven tertium essence, one mana diamond and one source gem make two imperium. Press R on each essence: the pedestals always hold six more of the same kind."
+			]
+			dependencies: [
+				"0EC69A6E7D43A65A"
+			]
+			rewards: [
+				{
+					id: "66C3CAEF94C20E4B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4C91FB7BD259EC8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:tertium_essence"
+					}
+					count: 4
+				}
+				{
+					id: "52F6964612FE05F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "79F0BEEF75DABD4F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "50EF72C6948A06EB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:imperium_essence"
+					}
+					count: 4L
+				}
+			]
+		}
+	]
+	title: "Four Seals"
+}

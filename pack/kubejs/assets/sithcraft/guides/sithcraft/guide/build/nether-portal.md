@@ -13,7 +13,7 @@ item_ids:
 
 A door to a hot and rude place. You need 10 obsidian and a lighter.
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/nether.snbt" />
   <BoxAnnotation color="#ffffff" min="4 1 4" max="9 7 5">
     The frame. This one is a little larger than it must be.

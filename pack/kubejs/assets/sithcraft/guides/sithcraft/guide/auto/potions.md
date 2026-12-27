@@ -12,7 +12,7 @@ item_ids:
 
 A brewing stand is a machine with three doors. Top: the ingredient. Side: bottles and blaze powder. Bottom: the potions.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/brew.snbt" />
   <BoxAnnotation color="#ffcc33" min="2 5 1" max="3 6 2">
     The ingredient: nether wart first.

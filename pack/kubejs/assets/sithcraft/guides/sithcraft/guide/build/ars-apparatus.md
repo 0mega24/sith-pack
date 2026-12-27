@@ -16,7 +16,7 @@ item_ids:
 
 The big crafting table of the wizards. Items lie on pedestals around it, one goes in the middle, and the magic comes out of a jar.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/ars.snbt" />
   <BoxAnnotation color="#ff88cc" min="6 2 6" max="7 3 7">
     The apparatus. The last item goes in here, and it starts at once.

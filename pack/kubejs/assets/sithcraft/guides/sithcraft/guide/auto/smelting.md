@@ -15,7 +15,7 @@ Raw ore in, ingots out, in four ways. Pick the one that fits what you have today
 
 ## Hoppers
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/tier1.snbt" />
   <BoxAnnotation color="#ffcc33" min="9 4 3" max="12 5 4">
     Ore.
@@ -33,7 +33,7 @@ Three furnaces, three chests. All steps are on [the hopper page](hoppers.md). Us
 
 ## Pipes
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/tier2.snbt" />
   <BoxAnnotation color="#ff88cc" min="10 3 3" max="11 4 4">
     This end pulls ore out of the barrel.
@@ -48,7 +48,7 @@ Electric smelters need no coal, so there is one thing less to carry. Give the pi
 
 ## AE2 keeps a stock
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/tier3.snbt" />
   <BoxAnnotation color="#ffcc33" min="8 3 3" max="9 4 4">
     Raw iron out of the network.

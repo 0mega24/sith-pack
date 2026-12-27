@@ -14,7 +14,7 @@ item_ids:
 
 A battery the size of a moon. The small one is one block and four stabilizers, and it already holds more than you can use this week.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/ecore.snbt" />
   <BoxAnnotation color="#ff88cc" min="5 3 5" max="6 4 6">
     The core.

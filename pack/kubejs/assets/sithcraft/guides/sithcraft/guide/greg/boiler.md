@@ -14,7 +14,7 @@ item_ids:
 
 Water and fuel in, a lot of steam out. Steam runs the first machines, and turbines that make electricity.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/boiler.snbt" />
   <BoxAnnotation color="#ff88cc" min="2 2 1" max="3 3 2">
     The controller.

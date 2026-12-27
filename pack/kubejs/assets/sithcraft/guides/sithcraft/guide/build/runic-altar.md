@@ -13,7 +13,7 @@ item_ids:
 
 Runes are the parts of all better Botania things, and of the first circuit of this pack. The altar needs mana, some items, and one last stone.
 
-<GameScene zoom="3" interactive={true}>
+<GameScene fullWidth={true} zoom="3" interactive={true}>
   <ImportStructure src="../assets/altar.snbt" />
   <BoxAnnotation color="#ff88cc" min="7 1 7" max="8 2 8">
     The altar. It needs no special floor.

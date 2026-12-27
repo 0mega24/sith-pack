@@ -13,7 +13,7 @@ item_ids:
 
 A door to the elves. You cannot go through, but your things can. Throw something in, and they send something better back.
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/portal.snbt" />
   <BoxAnnotation color="#ff88cc" min="4 1 3" max="5 2 4">
     The gateway core, in the middle of the bottom.

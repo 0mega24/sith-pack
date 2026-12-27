@@ -15,7 +15,7 @@ item_ids:
 
 Bees that make iron, diamonds or worse. They want a hive, a flower they like, and patience.
 
-<GameScene zoom="4" interactive={true}>
+<GameScene fullWidth={true} zoom="4" interactive={true}>
   <ImportStructure src="../assets/apiary.snbt" />
   <BoxAnnotation color="#ffcc33" min="10 1 6" max="11 4 7">
     An advanced hive. Three bees live in it, five when an expansion box sits on it.

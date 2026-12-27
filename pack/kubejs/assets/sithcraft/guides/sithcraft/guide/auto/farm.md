@@ -13,7 +13,7 @@ item_ids:
 
 A botany pot is a field with the size of one block. It needs soil, one seed, and nothing else: no water, no walking.
 
-<GameScene zoom="7" interactive={true}>
+<GameScene fullWidth={true} zoom="7" interactive={true}>
   <ImportStructure src="../assets/pots1.snbt" />
   <BoxAnnotation color="#ffcc33" min="1 2 1" max="4 3 2">
     Three hopper pots: wheat, cane and pumpkin. Click a pot with soil, then with a seed.

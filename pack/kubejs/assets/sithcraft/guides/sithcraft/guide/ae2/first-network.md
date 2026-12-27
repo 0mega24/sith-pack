@@ -19,7 +19,7 @@ item_ids:
 
 Six blocks, and forty chests become one screen. Build this one first. Everything else in the mod is added to it later.
 
-<GameScene zoom="6" interactive={true}>
+<GameScene fullWidth={true} zoom="6" interactive={true}>
   <ImportStructure src="../assets/firstme.snbt" />
   <BoxAnnotation color="#7fe07f" min="5 1 1" max="6 2 2">
     Power. Any FE source is good.

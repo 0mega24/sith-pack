@@ -15,7 +15,7 @@ item_ids:
 
 Every video about AE2 talks about channels: 8 on a cable, 32 on a thick cable, and long tears. **In this pack channels are unlimited.** Put as many devices on one cable as you like.
 
-<GameScene zoom="5" interactive={true}>
+<GameScene fullWidth={true} zoom="5" interactive={true}>
   <ImportStructure src="../assets/channels.snbt" />
   <BoxAnnotation color="#ff88cc" min="0 1 1" max="1 3 2">
     A controller. It is not necessary in this pack, but it gives a network a good center.
