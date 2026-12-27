@@ -32,18 +32,26 @@ public final class EmiDiet {
         return known != null ? known : own;
     }
 
-    /** Does this recipe use up all its items? EMI asks the recipe once for each item of each slot. A plain recipe only gives back what the item itself leaves, like a bucket. */
-    public static boolean nothingLeft(List<EmiIngredient> input, CraftingRecipe recipe) {
+    /**
+     * What does each item of this recipe leave in the grid? EMI asks the recipe, with all its slots filled, once for each item of each slot.
+     * A plain recipe only gives back what the item itself leaves, like a bucket, so the item is asked here. Returns false for other recipes.
+     */
+    public static boolean remainders(List<EmiIngredient> input, CraftingRecipe recipe) {
         boolean plain = recipe.getClass() == ShapedRecipe.class || recipe.getClass() == ShapelessRecipe.class;
-        if (plain && input.stream().noneMatch(i -> i.getEmiStacks().stream().anyMatch(EmiDiet::leaves))) return true;
-        // What is left is written into the stacks, so this recipe needs its own.
-        for (EmiIngredient i : input)
+        for (EmiIngredient i : input) {
+            if (plain && i.getEmiStacks().stream().noneMatch(EmiDiet::leaves)) continue;
+            // What is left is written into the stacks, so this recipe needs its own.
             if (i instanceof TagEmiIngredient) ((TagEmiIngredientAccessor) i).sithcompanion$stacks(i.getEmiStacks().stream().map(EmiStack::copy).toList());
-        return false;
+            if (!plain) continue;
+            for (EmiStack s : i.getEmiStacks()) {
+                ItemStack left = leaves(s) ? s.getItemStack().getCraftingRemainingItem() : ItemStack.EMPTY;
+                if (!left.isEmpty()) s.setRemainder(EmiStack.of(left));
+            }
+        }
+        return plain;
     }
 
     private static boolean leaves(EmiStack s) {
-        ItemStack stack = s.getItemStack();
-        return stack.hasCraftingRemainingItem();
+        return s.getItemStack().hasCraftingRemainingItem();
     }
 }

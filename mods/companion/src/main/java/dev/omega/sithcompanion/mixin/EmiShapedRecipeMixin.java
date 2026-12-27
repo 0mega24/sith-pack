@@ -14,6 +14,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public class EmiShapedRecipeMixin {
     @Inject(method = "setRemainders", at = @At("HEAD"), cancellable = true)
     private static void sithcompanion$left(List<EmiIngredient> input, CraftingRecipe recipe, CallbackInfo c) {
-        if (EmiDiet.nothingLeft(input, recipe)) c.cancel();
+        if (EmiDiet.remainders(input, recipe)) c.cancel();
     }
 }
