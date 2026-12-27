@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev.legacyforge'
 }
 
-version = '0.7.1'
+version = '0.8.0'
 group = 'dev.omega'
 base { archivesName = 'sithcompanion-1.20.1' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -53,6 +53,8 @@ dependencies {
     modImplementation 'curse.maven:curios-309927:6418456'
     modRuntimeOnly 'curse.maven:apothic-attributes-898963:5634071'
     modRuntimeOnly 'curse.maven:apothic-infinite-1494222:8569361'
+    modCompileOnly 'curse.maven:geckolib-388172:8285794'
+    modCompileOnly 'maven.modrinth:GchcoXML:iQ1SwGc3'
     modCompileOnly 'curse.maven:guideme-1173950:8204776'
     modCompileOnly 'curse.maven:botania-225643:8901969'
     modCompileOnly 'maven.modrinth:TKB6INcv:Hw2aD01e'

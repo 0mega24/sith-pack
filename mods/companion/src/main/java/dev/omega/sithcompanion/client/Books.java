@@ -75,8 +75,9 @@ public final class Books implements ResourceManagerReloadListener, IItemDecorato
 
     @SubscribeEvent
     public static void model(ModelEvent.ModifyBakingResult e) {
+        if (Minecraft.getInstance().getResourceManager().getResource(LIST).isEmpty()) return;
         BakedModel book = e.getModels().get(MODEL);
-        if (book != null && Minecraft.getInstance().getResourceManager().getResource(LIST).isPresent()) e.getModels().put(new ModelResourceLocation("minecraft", "enchanted_book", "inventory"), book);
+        if (book != null) e.getModels().put(new ModelResourceLocation("minecraft", "enchanted_book", "inventory"), book);
     }
 
     @SubscribeEvent
