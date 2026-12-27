@@ -15,6 +15,8 @@ What is new for players. The version is in `pack/pack.toml`. `make release` take
 - Four infinite loops for blood and iron are closed.
 - Powah's better solar panels give more power. Evolved Mekanism's top generators give less.
 - GregTech machines need maintenance a tenth as often.
+- **Four new gun quests**: Stronger Guns (upgrades at the Smithing Table), Daffa's Arsenal, Batter Up and Things to
+  Throw.
 - Vein mining reaches 128 blocks and costs less hunger.
 - Bullets no longer break glass.
 - No more guide books in your inventory on first join. The quests show how to make them.
