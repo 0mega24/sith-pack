@@ -28,10 +28,10 @@ def used(files):
     out = {"quest": set(), "item": set(), "mod": set()}
     for name, text in files:
         if "/quests/chapters/" in name:
-            out["quest"] |= set(QUEST.findall(text))
+            out["quest"] |= set(QUEST.findall(text.partition("\n\tquests: [")[2]))  # the links before it hold no progress
         elif "/startup_scripts/" in name:
             out["item"] |= set(ITEM.findall(text))
-        elif name.startswith("pack/mods/"):
+        elif name.startswith("pack/mods/") and "side = 'client'" not in text.replace('"', "'"):  # those add no blocks
             out["mod"].add(Path(name).name.removesuffix(".pw.toml"))
     return out
 
@@ -67,8 +67,7 @@ def main(tag=None):
                 errors.append(f"{f.name}: {e}")
     if tag:
         names = [n for n in git("ls-tree", "-r", "--name-only", tag, "pack").splitlines() if re.search(r"/quests/chapters/|/startup_scripts/|^pack/mods/", n)]
-        text = lambda n: "" if n.startswith("pack/mods/") else git("show", f"{tag}:{n}")  # noqa: E731
-        old = used((n, text(n)) for n in names)
+        old = used((n, git("show", f"{tag}:{n}")) for n in names)
         new = used((str(p.relative_to(ROOT)), p.read_text()) for p in PACK.rglob("*") if p.suffix in {".snbt", ".js", ".toml"} and p.is_file())
         for kind in old:
             if gone := sorted(old[kind] - new[kind]):
