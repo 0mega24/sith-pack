@@ -60,6 +60,27 @@ loaded while it is the same, so a client reloads textures only when the pack cha
 names or packs changed and the packs were not uploaded again. Run `make packs` with the next N, then commit the new
 addresses.
 
+## The list of classes
+
+`pack/config/sithcompanion-classes.txt.gz` names the classes that Sith Companion loads ahead at the start.
+A name that no longer exists is skipped, so an old list does no harm; it only helps less. Record a new list after
+many mods changed or when the start got slower.
+
+To record a list, build the recorder (first command below). On a test instance, add the `-javaagent` argument to the
+Java arguments, delete `config/sithcompanion-classes.txt.gz` there, start the game, join a world, wait until the
+recipe viewer is ready and close the game. Then write the list from A.txt. Start twice more with the new list
+in place to record B.txt and C.txt, then write the list from all three. The extra starts find classes that must not
+be loaded ahead because they could freeze the start; the tool leaves them out. Before you publish, start the game
+several times, also with few processor cores.
+
+```
+python3 tools/classes.py agent                            # builds out/recorder.jar
+# Java argument for the test instance, with full paths:
+-javaagent:/full/path/out/recorder.jar=/full/path/A.txt
+python3 tools/classes.py list A.txt
+python3 tools/classes.py list A.txt B.txt C.txt
+```
+
 ## Move an old copy over
 
 For everybody who has the pack as a folder or a zip from before it updated itself. It is done once. Keys, the map,
