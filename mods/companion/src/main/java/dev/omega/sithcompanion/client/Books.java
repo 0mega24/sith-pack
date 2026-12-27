@@ -3,7 +3,6 @@ package dev.omega.sithcompanion.client;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import dev.omega.sithcompanion.Companion;
-import dev.omega.sithcompanion.Config;
 import dev.shadowsoffire.apotheosis.ench.asm.EnchHooks;
 import java.io.Reader;
 import java.util.HashMap;
@@ -34,7 +33,7 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.ForgeRegistries;
 
-/** Enchanted books: each enchantment has its own cover color and a small item, and the level stands on the book. The list is assets/sithcompanion/enchanted_books.json. */
+/** Enchanted books: each enchantment has its own cover color and a small item, and the level stands on the book. The list, the model and the textures are the resource pack packs/books: without it the books are the vanilla ones. */
 @Mod.EventBusSubscriber(modid = Companion.ID, value = Dist.CLIENT, bus = Mod.EventBusSubscriber.Bus.MOD)
 public final class Books implements ResourceManagerReloadListener, IItemDecorator {
     private static final int BROWN = 0x654B17, WHITE = 0xFFFFFFFF, GOLD = 0xFFFFD746, SHADOW = 0xFF1A1420;
@@ -52,7 +51,7 @@ public final class Books implements ResourceManagerReloadListener, IItemDecorato
     private static final int[] VALUES = {1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1};
     private static final String[] SIGNS = {"M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"};
 
-    private static final ResourceLocation MODEL = Companion.id("item/enchanted_book");
+    private static final ResourceLocation MODEL = Companion.id("item/enchanted_book"), LIST = Companion.id("enchanted_books.json");
 
     private record Look(ItemStack item, int color) {}
 
@@ -71,13 +70,13 @@ public final class Books implements ResourceManagerReloadListener, IItemDecorato
     /** The book in two layers, so that only the cover takes the color. By code: a model for a vanilla item would lose to the vanilla resources in this pack. */
     @SubscribeEvent
     public static void model(ModelEvent.RegisterAdditional e) {
-        e.register(MODEL);
+        if (Minecraft.getInstance().getResourceManager().getResource(LIST).isPresent()) e.register(MODEL);
     }
 
     @SubscribeEvent
     public static void model(ModelEvent.ModifyBakingResult e) {
         BakedModel book = e.getModels().get(MODEL);
-        if (book != null) e.getModels().put(new ModelResourceLocation("minecraft", "enchanted_book", "inventory"), book);
+        if (book != null && Minecraft.getInstance().getResourceManager().getResource(LIST).isPresent()) e.getModels().put(new ModelResourceLocation("minecraft", "enchanted_book", "inventory"), book);
     }
 
     @SubscribeEvent
@@ -88,7 +87,7 @@ public final class Books implements ResourceManagerReloadListener, IItemDecorato
     @Override
     public void onResourceManagerReload(ResourceManager manager) {
         LOOKS.clear();
-        manager.getResource(Companion.id("enchanted_books.json")).ifPresent(r -> {
+        manager.getResource(LIST).ifPresent(r -> {
             try (Reader in = r.openAsReader()) {
                 JsonParser.parseReader(in).getAsJsonObject().asMap().forEach((id, v) -> {
                     JsonObject o = v.getAsJsonObject();
@@ -101,13 +100,19 @@ public final class Books implements ResourceManagerReloadListener, IItemDecorato
         });
     }
 
+    /** Is a pack with the list loaded? */
+    public static boolean on() {
+        return !LOOKS.isEmpty();
+    }
+
     private static ResourceLocation id(ListTag books) {
         return EnchantmentHelper.getEnchantmentId(books.getCompound(0));
     }
 
     private static int cover(ItemStack stack) {
+        if (!on()) return -1;
         ListTag l = EnchantedBookItem.getEnchantments(stack);
-        if (l.isEmpty() || !Config.ENCHANTED_BOOKS.get() || id(l) == null) return BROWN;
+        if (l.isEmpty() || id(l) == null) return BROWN;
         Look look = LOOKS.get(id(l));
         return look != null ? look.color : id(l).hashCode() & 0x7F7F7F | 0x404040; // a mod that is not in the list still gets a color
     }
@@ -150,7 +155,7 @@ public final class Books implements ResourceManagerReloadListener, IItemDecorato
     @Override
     public boolean render(GuiGraphics g, Font font, ItemStack stack, int x, int y) {
         ListTag l = EnchantedBookItem.getEnchantments(stack);
-        if (l.isEmpty() || !Config.ENCHANTED_BOOKS.get()) return false;
+        if (l.isEmpty() || !on()) return false;
         CompoundTag first = l.getCompound(0);
         Look look = LOOKS.get(id(l));
         if (look != null && !look.item.isEmpty()) {

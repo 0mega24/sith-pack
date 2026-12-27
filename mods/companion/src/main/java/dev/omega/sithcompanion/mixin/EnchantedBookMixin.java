@@ -1,6 +1,6 @@
 package dev.omega.sithcompanion.mixin;
 
-import dev.omega.sithcompanion.Config;
+import dev.omega.sithcompanion.client.Books;
 import net.minecraft.world.item.EnchantedBookItem;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -12,6 +12,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public class EnchantedBookMixin {
     @Inject(method = "isFoil", at = @At("HEAD"), cancellable = true)
     private void sithcompanion$plain(CallbackInfoReturnable<Boolean> c) {
-        if (Config.ENCHANTED_BOOKS.get()) c.setReturnValue(false);
+        if (Books.on()) c.setReturnValue(false);
     }
 }

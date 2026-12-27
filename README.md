@@ -170,6 +170,14 @@ you set them. You played an older copy? [Move your things over](docs/releases.md
 The builds in the quest book are lit with
 [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined), which you add yourself.
 
+## Resource packs
+
+The server sends a required resource pack (about 1 MB) with the item textures, item names and enchanted books. Accept
+it once. You download it again only when it changes, and Sith Companion keeps it loaded, so joining and leaving the
+server does not reload the textures. The enchanted books look is also the resource pack "sithcraft-books". In single
+player, switch it on in Options, Resource Packs. Other packs can change colors and items in
+assets/sithcompanion/enchanted_books.json.
+
 ## Run a server
 
 In an empty folder with a Forge 47.4.0 server and Java 17:
@@ -180,6 +188,9 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 
 It fetches the 264 mods a server needs. Run it before each start, so the server has the same version as the players. Give
 it 8 GB.
+
+The installer also fetches server-pack.properties. Copy its three settings into server.properties so that players get
+the resource pack of the server, and do it again after each pack update.
 
 ## Change it
 

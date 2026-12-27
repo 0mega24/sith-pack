@@ -2,6 +2,18 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.6.1
+
+- The server now sends a resource pack when you join. It holds the item textures, item names and enchanted books of
+  the pack. It is required: if you decline it, you cannot join. You only have to accept it once.
+- The pack is about 1 MB. You download it again only when it has changed.
+- Joining and leaving are faster. Minecraft normally reloads all textures on every join and every leave, which takes
+  about 15 seconds here. Sith Companion now keeps the pack loaded, so joining, leaving or restarting the game does not
+  reload while the pack is the same. A changed pack costs one reload.
+- The enchanted books look is now its own resource pack, "sithcraft-books", and comes with the modpack. On the server
+  it is always on. In single player, switch it on in Options, Resource Packs. The setting "enchantedBooks" in
+  sithcompanion-client.toml is gone.
+
 ## 0.6.0
 
 - Enchanted books look different now: each of the 111 enchantments has its own cover color and a small item on the

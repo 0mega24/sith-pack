@@ -35,10 +35,15 @@ test: ## Build the Java mods and play through their tests
 	cd mods && ./gradlew build && ./gradlew :companion:runGameTestServer
 
 ##@ Release
-.PHONY: jar release
+.PHONY: jar packs release
 jar: ## Before the merge: upload Sith Companion as mods-N and point the pack at it (N=number)
 	@[ -n "$(N)" ] || { echo "usage: make jar N=3"; exit 2; }
 	python3 tools/jar.py $(N)
+	cd pack && packwiz refresh
+
+packs: ## Before the merge: upload the resource packs as packs-N and point the pack and the server at them (N=number)
+	@[ -n "$(N)" ] || { echo "usage: make packs N=2"; exit 2; }
+	python3 tools/respack.py $(N)
 	cd pack && packwiz refresh
 
 release: check instance ## After the merge: tag main with the notes from CHANGELOG.md
