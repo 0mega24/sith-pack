@@ -22,24 +22,25 @@ Turns blood into slates, mob drops, mana and source.
   <IsometricCamera yaw="215" pitch="25" />
 </GameScene>
 
-**I/O:** Life Essence in. Items in, items out. No power.
+**I/O:** Life Essence in. Items in, items out. Energy Hatch optional, adds speed.
 
 **Hatches:** in place of any <ItemLink id="bloodmagic:largebloodstonebrick" />, up to 24.
 
 **First recipe:** <ItemLink id="minecraft:stone" /> + 800 mB Life Essence = <ItemLink id="bloodmagic:blankslate" />
 
 * Mob heads are not consumed.
+* Place two slate blocks at the root of each tooth, on the outside.
 * Rotten flesh and beef turn back into Life Essence.
 
 ## Tiers
 
 | Tier | Tier blocks | Parallels |
 | --- | --- | --- |
-| 1 | 12 x <ItemLink id="sithcompanion:slate_block_1" /> | 4 |
-| 2 | 12 x <ItemLink id="sithcompanion:slate_block_2" /> | 8 |
-| 3 | 12 x <ItemLink id="sithcompanion:slate_block_3" /> | 16 |
-| 4 | 12 x <ItemLink id="sithcompanion:slate_block_4" /> | 32 |
-| 5 | 12 x <ItemLink id="sithcompanion:slate_block_5" /> | 64 |
+| 1 | 20 x <ItemLink id="sithcompanion:slate_block_1" /> | 4 |
+| 2 | 20 x <ItemLink id="sithcompanion:slate_block_2" /> | 8 |
+| 3 | 20 x <ItemLink id="sithcompanion:slate_block_3" /> | 16 |
+| 4 | 20 x <ItemLink id="sithcompanion:slate_block_4" /> | 32 |
+| 5 | 20 x <ItemLink id="sithcompanion:slate_block_5" /> | 64 |
 
 To change the tier, see [Upgrade a machine](index.md#tiers).
 
@@ -47,12 +48,11 @@ To change the tier, see [Upgrade a machine](index.md#tiers).
 
 | Block | Amount |
 | --- | --- |
-| <ItemLink id="sithcompanion:fang" /> | 712 |
-| <ItemLink id="sithcompanion:hide" /> | 524 |
-| <ItemLink id="bloodmagic:largebloodstonebrick" /> | 269 |
-| <ItemLink id="minecraft:nether_wart_block" /> | 161 |
-| <ItemLink id="sithcompanion:bloodcrystal" /> | 92 |
-| <ItemLink id="sithcompanion:slate_block_1" /> | 12 |
+| <ItemLink id="sithcompanion:fang" /> | 910 |
+| <ItemLink id="sithcompanion:hide" /> | 502 |
+| <ItemLink id="bloodmagic:largebloodstonebrick" /> | 351 |
+| <ItemLink id="minecraft:nether_wart_block" /> | 221 |
+| <ItemLink id="sithcompanion:slate_block_1" /> | 20 |
 
 ## Crafting
 

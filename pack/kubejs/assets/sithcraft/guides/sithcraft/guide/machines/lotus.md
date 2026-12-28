@@ -17,7 +17,7 @@ Mana infusion, runes and elven trade in bulk.
   <IsometricCamera yaw="215" pitch="25" />
 </GameScene>
 
-**I/O:** Mana in. Items in, items out. No power.
+**I/O:** Mana in. Items in, items out. Energy Hatch optional, adds speed.
 
 **Hatches:** in place of any <ItemLink id="botania:livingrock_bricks" />, up to 24.
 
@@ -25,6 +25,7 @@ Mana infusion, runes and elven trade in bulk.
 
 * Spreaders and sparks fill the Mana Input Hatch.
 * Makes Botanical Extra Machinery ingots for about a quarter of the usual metal.
+* Burns coal, wool, lava, nether stars, supremium essence to mana. Needs Mana Output Hatch.
 
 ## Tiers
 

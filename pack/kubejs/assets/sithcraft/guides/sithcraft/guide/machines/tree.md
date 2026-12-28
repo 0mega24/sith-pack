@@ -17,7 +17,7 @@ Grows crops, trees and essences.
   <IsometricCamera yaw="215" pitch="25" />
 </GameScene>
 
-**I/O:** Water in. Seed in, harvest out. No power.
+**I/O:** Water in. Seed in, harvest out. Energy Hatch optional, adds speed.
 
 **Hatches:** in place of any <ItemLink id="botania:livingwood_log" />, up to 24.
 
@@ -25,6 +25,7 @@ Grows crops, trees and essences.
 
 * The seed is not consumed.
 * Some crops also need mana, source or Life Essence.
+* Fill a mana or source input hatch to multiply harvests that use only a seed by 4, or by 16 with both. Each parallel uses 1,000 mana from the mana hatch and 200 source from the source hatch, and both hatches are optional.
 
 ## Tiers
 

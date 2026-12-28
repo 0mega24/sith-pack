@@ -140,7 +140,7 @@ public class Companion {
     public static final RegistryObject<Item> ASPECT_VOID = ITEMS.register("aspect_of_the_void", () -> new AspectItem(Tiers.NETHERITE, true));
 
     /** Machine: what it sounds like while it waits, and while it works. */
-    public static final Map<String, List<RegistryObject<SoundEvent>>> MACHINE_SOUNDS = Stream.of("storm", "horizon", "core", "drill", "crown", "maw", "lotus", "spire", "conf")
+    public static final Map<String, List<RegistryObject<SoundEvent>>> MACHINE_SOUNDS = Stream.of("storm", "horizon", "core", "wringer", "crown", "maw", "lotus", "spire", "conf")
         .collect(Collectors.toMap(m -> m, m -> List.of(sound("machine_" + m + "_idle"), sound("machine_" + m + "_work"))));
     public static final RegistryObject<SoundEvent> BLADE_ON = sound("blade_on");
     public static final RegistryObject<SoundEvent> BLADE_OFF = sound("blade_off");

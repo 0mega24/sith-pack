@@ -36,6 +36,9 @@ const WORK = [
   ["storm", "core_l6", 4, 7680, 15, [], ["4x neoecoae:computation_parallel_core_l4", "2x neoecoae:superconducting_processor"], [], ["2x neoecoae:computation_parallel_core_l6"], [], {}, 0],
   ["storm", "core_l9", 6, 30720, 20, [], ["4x neoecoae:computation_parallel_core_l6", "2x neoecoae:superconducting_processor"], [], ["2x neoecoae:computation_parallel_core_l9"], [], {}, 0],
   ["storm", "crystal_matrix", 6, 30720, 20, [], ["8x avaritia:diamond_lattice", "2x minecraft:nether_star", "ae2:singularity"], [], ["5x avaritia:crystal_matrix_ingot"], [], {}, 0],
+  ["storm", "spark", 1, 120, 5, [], ["4x minecraft:blaze_powder", "8x minecraft:gold_nugget", "botania:pixie_dust"], [], ["4x botania:spark"], [], {"mana": 5000}, 0],
+  ["storm", "corporea_spark", 2, 480, 5, [], ["4x botania:spark", "2x botania:pixie_dust", "4x minecraft:ender_pearl"], [], ["4x botania:corporea_spark"], [], {"mana": 10000}, 0],
+  ["storm", "trident", 3, 1920, 20, [], ["4x minecraft:prismarine_shard", "2x minecraft:diamond", "2x ars_nouveau:water_essence"], [], ["minecraft:trident"], [], {"source": 5000}, 0],
   ["horizon", "matter", 1, 480, 5, [], ["64x minecraft:cobblestone"], [], ["ae2:matter_ball"], [], {}, 0],
   ["horizon", "sky_stone", 1, 480, 10, [], ["16x minecraft:obsidian", "ae2:matter_ball"], [], ["16x ae2:sky_stone_block"], [], {}, 0],
   ["horizon", "netherite", 1, 480, 10, [], ["6x minecraft:netherite_scrap", "6x minecraft:gold_ingot"], [], ["2x minecraft:netherite_ingot"], [], {}, 0],
@@ -82,6 +85,9 @@ const WORK = [
   ["horizon", "induction_infinite", 7, 122880, 30, [], ["6x mekanism_extras:supreme_induction_cell", "mekanism_extras:infinite_energy_cube", "8x ae2:singularity"], [], ["mekanism_extras:infinite_induction_cell"], [], {}, 0],
   ["horizon", "quantum_alloy", 5, 30720, 15, [], ["4x advanced_ae:shattered_singularity", "2x ae2:singularity", "4x minecraft:copper_ingot"], [], ["2x advanced_ae:quantum_alloy"], [], {}, 0],
   ["horizon", "neutron_ingot", 8, 491520, 30, [], ["gtceu:neutronium_ingot", "2x ae2:singularity"], [], ["4x avaritia:neutron_ingot"], [], {}, 0],
+  ["horizon", "void_jar", 2, 1920, 10, [], ["ars_nouveau:source_jar", "2x ae2:matter_ball"], [], ["ars_nouveau:void_jar"], [], {"source": 2000}, 0],
+  ["horizon", "black_hole", 4, 7680, 20, [], ["3x botania:elementium_ingot", "botania:gaia_ingot", "ae2:singularity"], [], ["botania:black_hole_talisman"], [], {"mana": 100000}, 0],
+  ["horizon", "magic_singularity", 4, 7680, 20, [], [], [], ["ae2:singularity"], [], {"mana": 5000000, "source": 250000}, 4],
   ["core", "glowstone", 1, -8192, 10, [], ["8x minecraft:glowstone"], [], [], [], {}, 0],
   ["core", "blazing", 1, -16384, 10, [], ["4x powah:crystal_blazing"], [], [], [], {}, 0],
   ["core", "coal", 1, -16384, 10, [], ["sithcompanion:coal_1"], [], [], [], {}, 0],
@@ -114,36 +120,57 @@ const WORK = [
   ["core", "antimatter", 7, -2097152, 60, [], ["mekanism:pellet_antimatter"], [], [], [], {}, 0],
   ["core", "neutronium", 7, -1048576, 60, [], ["avaritia:neutron_ingot"], [], [], [], {}, 0],
   ["core", "chaos", 8, -4194304, 120, [], ["draconicevolution:small_chaos_frag"], [], ["8x draconicevolution:draconium_dust"], [], {}, 0],
-  ["drill", "iron", 1, 120, 20, ["minecraft:raw_iron"], [], ["1000 gtceu:drilling_fluid"], ["24x minecraft:raw_iron", "8x gtceu:raw_nickel", "2x mekanism:raw_tin"], [], {}, 0],
-  ["drill", "copper", 1, 120, 20, ["minecraft:raw_copper"], [], ["1000 gtceu:drilling_fluid"], ["24x minecraft:raw_copper", "8x gtceu:raw_malachite", "2x minecraft:raw_gold"], [], {}, 0],
-  ["drill", "coal", 1, 120, 20, ["minecraft:coal"], [], ["1000 gtceu:drilling_fluid"], ["32x minecraft:coal", "8x gtceu:raw_graphite", "minecraft:diamond"], [], {}, 0],
-  ["drill", "tin", 1, 120, 20, ["mekanism:raw_tin"], [], ["1000 gtceu:drilling_fluid"], ["24x mekanism:raw_tin", "8x gtceu:raw_cassiterite", "2x mekanism:raw_osmium"], [], {}, 0],
-  ["drill", "redstone", 1, 120, 20, ["minecraft:redstone"], [], ["1000 gtceu:drilling_fluid"], ["32x minecraft:redstone", "8x gtceu:raw_ruby", "4x gtceu:raw_cinnabar"], [], {}, 0],
-  ["drill", "lapis", 1, 120, 20, ["minecraft:lapis_lazuli"], [], ["1000 gtceu:drilling_fluid"], ["32x minecraft:lapis_lazuli", "8x gtceu:raw_sodalite", "4x gtceu:raw_lazurite"], [], {}, 0],
-  ["drill", "certus", 1, 120, 20, ["ae2:certus_quartz_crystal"], [], ["1000 gtceu:drilling_fluid"], ["16x ae2:certus_quartz_crystal", "8x ae2:sky_stone_block", "4x minecraft:quartz"], [], {}, 0],
-  ["drill", "amethyst", 1, 120, 20, ["minecraft:amethyst_shard"], [], ["1000 gtceu:drilling_fluid"], ["16x minecraft:amethyst_shard", "4x ars_nouveau:source_gem", "16x minecraft:calcite"], [], {}, 0],
-  ["drill", "inferium", 1, 120, 20, ["mysticalagriculture:inferium_essence"], [], ["1000 gtceu:drilling_fluid"], ["24x mysticalagriculture:inferium_essence", "6x mysticalagriculture:prosperity_shard", "8x minecraft:cobbled_deepslate"], [], {}, 0],
-  ["drill", "salt", 1, 120, 20, ["gtceu:raw_salt"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_salt", "12x gtceu:raw_rock_salt", "4x gtceu:raw_lepidolite"], [], {}, 0],
-  ["drill", "gold", 2, 480, 20, ["minecraft:raw_gold"], [], ["1000 gtceu:drilling_fluid"], ["16x minecraft:raw_gold", "8x gtceu:raw_magnetite", "4x minecraft:raw_copper"], [], {}, 0],
-  ["drill", "lead", 2, 480, 20, ["mekanism:raw_lead"], [], ["1000 gtceu:drilling_fluid"], ["16x mekanism:raw_lead", "8x gtceu:raw_galena", "6x gtceu:raw_silver"], [], {}, 0],
-  ["drill", "osmium", 2, 480, 20, ["mekanism:raw_osmium"], [], ["1000 gtceu:drilling_fluid"], ["24x mekanism:raw_osmium", "8x mekanism:fluorite_gem", "4x mekanism:raw_uranium"], [], {}, 0],
-  ["drill", "fluorite", 2, 480, 20, ["mekanism:fluorite_gem"], [], ["1000 gtceu:drilling_fluid"], ["16x mekanism:fluorite_gem", "8x mekanism:raw_lead", "4x gtceu:raw_barite"], [], {}, 0],
-  ["drill", "quartz", 2, 480, 20, ["minecraft:quartz"], [], ["1000 gtceu:drilling_fluid"], ["32x minecraft:quartz", "8x gtceu:raw_nether_quartz", "4x minecraft:glowstone_dust"], [], {}, 0],
-  ["drill", "sulfur", 2, 480, 20, ["gtceu:raw_sulfur"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_sulfur", "8x gtceu:raw_pyrite", "4x minecraft:blaze_powder"], [], {}, 0],
-  ["drill", "aluminium", 2, 480, 20, ["gtceu:raw_bauxite"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_bauxite", "8x gtceu:raw_ilmenite", "4x gtceu:raw_aluminium"], [], {}, 0],
-  ["drill", "diamond", 2, 480, 20, ["minecraft:diamond"], [], ["1000 gtceu:drilling_fluid"], ["4x minecraft:diamond", "12x gtceu:raw_graphite", "16x minecraft:coal"], [], {}, 0],
-  ["drill", "emerald", 2, 480, 20, ["minecraft:emerald"], [], ["1000 gtceu:drilling_fluid"], ["4x minecraft:emerald", "8x gtceu:raw_beryllium", "4x gtceu:raw_thorium"], [], {}, 0],
-  ["drill", "demonite", 2, 480, 20, ["bloodmagic:rawdemonite"], [], ["1000 gtceu:drilling_fluid"], ["8x bloodmagic:rawdemonite", "8x minecraft:raw_iron", "4x minecraft:netherrack"], [], {}, 0],
-  ["drill", "uranium", 2, 480, 20, ["powah:uraninite_raw"], [], ["1000 gtceu:drilling_fluid"], ["12x powah:uraninite_raw", "8x mekanism:raw_uranium", "4x gtceu:raw_pitchblende"], [], {}, 0],
-  ["drill", "manganese", 2, 480, 20, ["gtceu:raw_pyrolusite"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_pyrolusite", "8x gtceu:raw_tantalite", "4x gtceu:raw_grossular"], [], {}, 0],
-  ["drill", "chromium", 3, 1920, 20, ["gtceu:raw_chromite"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_chromite", "8x gtceu:raw_bastnasite", "4x gtceu:raw_vanadium_magnetite"], [], {}, 0],
-  ["drill", "molybdenum", 3, 1920, 20, ["gtceu:raw_molybdenite"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_molybdenite", "8x gtceu:raw_wulfenite", "4x gtceu:raw_powellite"], [], {}, 0],
-  ["drill", "tungsten", 3, 1920, 20, ["gtceu:raw_scheelite"], [], ["1000 gtceu:drilling_fluid"], ["12x gtceu:raw_scheelite", "6x gtceu:raw_tungstate", "4x gtceu:raw_lithium"], [], {}, 0],
-  ["drill", "rare_earth", 3, 1920, 20, ["gtceu:raw_monazite"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_monazite", "8x gtceu:raw_neodymium", "4x gtceu:raw_bastnasite"], [], {}, 0],
-  ["drill", "debris", 3, 1920, 30, ["minecraft:ancient_debris"], [], ["1000 gtceu:drilling_fluid"], ["minecraft:ancient_debris", "8x minecraft:raw_gold", "16x minecraft:quartz"], [], {}, 0],
-  ["drill", "draconium", 3, 1920, 30, ["draconicevolution:draconium_dust"], [], ["1000 gtceu:drilling_fluid"], ["4x draconicevolution:draconium_dust", "16x minecraft:end_stone", "2x minecraft:ender_pearl"], [], {}, 0],
-  ["drill", "platinum", 4, 7680, 20, ["gtceu:raw_cooperite"], [], ["1000 gtceu:drilling_fluid"], ["12x gtceu:raw_cooperite", "6x gtceu:raw_bornite", "3x gtceu:raw_palladium"], [], {}, 0],
-  ["drill", "naquadah", 4, 30720, 30, ["gtceu:raw_naquadah"], [], ["1000 gtceu:drilling_fluid"], ["8x gtceu:raw_naquadah", "4x gtceu:raw_plutonium", "2x draconicevolution:draconium_dust"], [], {}, 0],
+  ["wringer", "iron", 1, 120, 20, ["minecraft:raw_iron"], [], ["1000 gtceu:drilling_fluid"], ["24x minecraft:raw_iron", "8x gtceu:raw_nickel", "2x mekanism:raw_tin"], [], {}, 0, {"2": ["8x gtceu:raw_hematite", "8x gtceu:raw_yellow_limonite"], "3": ["4x gtceu:raw_pentlandite", "2x gtceu:raw_vanadium_magnetite"], "4": ["4x gtceu:raw_cobaltite", "2x bloodmagic:rawdemonite"]}],
+  ["wringer", "copper", 1, 120, 20, ["minecraft:raw_copper"], [], ["1000 gtceu:drilling_fluid"], ["24x minecraft:raw_copper", "8x gtceu:raw_malachite", "2x minecraft:raw_gold"], [], {}, 0, {"2": ["8x gtceu:raw_chalcopyrite", "8x gtceu:raw_tetrahedrite"], "3": ["8x gtceu:raw_chalcocite", "4x gtceu:raw_bornite"], "4": ["4x gtceu:raw_stibnite", "2x gtceu:raw_cooperite"]}],
+  ["wringer", "coal", 1, 120, 20, ["minecraft:coal"], [], ["1000 gtceu:drilling_fluid"], ["32x minecraft:coal", "8x gtceu:raw_graphite", "minecraft:diamond"], [], {}, 0, {"2": ["8x gtceu:raw_apatite", "4x gtceu:raw_sulfur"], "3": ["2x gtceu:raw_opal", "minecraft:emerald"], "4": ["2x evilcraft:dark_gem", "2x powah:uraninite_raw"]}],
+  ["wringer", "tin", 1, 120, 20, ["mekanism:raw_tin"], [], ["1000 gtceu:drilling_fluid"], ["24x mekanism:raw_tin", "8x gtceu:raw_cassiterite", "2x mekanism:raw_osmium"], [], {}, 0, {"2": ["8x gtceu:raw_cassiterite_sand", "8x gtceu:raw_sphalerite"], "3": ["4x gtceu:raw_spodumene", "4x gtceu:raw_lithium"], "4": ["4x gtceu:raw_tantalite", "2x gtceu:raw_scheelite"]}],
+  ["wringer", "redstone", 1, 120, 20, ["minecraft:redstone"], [], ["1000 gtceu:drilling_fluid"], ["32x minecraft:redstone", "8x gtceu:raw_ruby", "4x gtceu:raw_cinnabar"], [], {}, 0, {"2": ["8x minecraft:glowstone_dust", "4x gtceu:raw_almandine"], "3": ["8x gtceu:raw_bauxite", "4x gtceu:raw_pyrope"], "4": ["4x gtceu:raw_chromite", "4x gtceu:raw_red_garnet"]}],
+  ["wringer", "lapis", 1, 120, 20, ["minecraft:lapis_lazuli"], [], ["1000 gtceu:drilling_fluid"], ["32x minecraft:lapis_lazuli", "8x gtceu:raw_sodalite", "4x gtceu:raw_lazurite"], [], {}, 0, {"2": ["8x gtceu:raw_calcite", "4x gtceu:raw_sapphire"], "3": ["4x gtceu:raw_kyanite", "2x minecraft:diamond"], "4": ["4x gtceu:raw_beryllium", "2x gtceu:raw_thorium"]}],
+  ["wringer", "certus", 1, 120, 20, ["ae2:certus_quartz_crystal"], [], ["1000 gtceu:drilling_fluid"], ["16x ae2:certus_quartz_crystal", "8x ae2:sky_stone_block", "4x minecraft:quartz"], [], {}, 0, {"2": ["8x gtceu:raw_quartzite", "4x ae2:charged_certus_quartz_crystal"], "3": ["4x gtceu:raw_barite", "4x gtceu:raw_zeolite"], "4": ["4x ae2:fluix_crystal", "2x minecraft:ender_pearl"]}],
+  ["wringer", "amethyst", 1, 120, 20, ["minecraft:amethyst_shard"], [], ["1000 gtceu:drilling_fluid"], ["16x minecraft:amethyst_shard", "4x ars_nouveau:source_gem", "16x minecraft:calcite"], [], {}, 0, {"2": ["8x minecraft:quartz", "4x gtceu:raw_opal"], "3": ["4x gtceu:raw_yellow_garnet", "minecraft:emerald"], "4": ["4x gtceu:raw_topaz", "minecraft:echo_shard"]}],
+  ["wringer", "inferium", 1, 120, 20, ["mysticalagriculture:inferium_essence"], [], ["1000 gtceu:drilling_fluid"], ["24x mysticalagriculture:inferium_essence", "6x mysticalagriculture:prosperity_shard", "8x minecraft:cobbled_deepslate"], [], {}, 0, {"2": ["4x mysticalagriculture:prudentium_essence"], "3": ["2x mysticalagriculture:tertium_essence"], "4": ["mysticalagriculture:imperium_essence"]}],
+  ["wringer", "salt", 1, 120, 20, ["gtceu:raw_salt"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_salt", "12x gtceu:raw_rock_salt", "4x gtceu:raw_lepidolite"], [], {}, 0, {"2": ["8x gtceu:raw_saltpeter", "4x gtceu:raw_spodumene"], "3": ["4x gtceu:raw_trona", "2x gtceu:raw_pollucite"], "4": ["8x gtceu:raw_gypsum", "4x gtceu:raw_lithium"]}],
+  ["wringer", "zinc", 1, 120, 20, ["gtceu:raw_sphalerite"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_sphalerite", "8x gtceu:raw_sulfur", "4x gtceu:raw_pyrite"], [], {}, 0, {"2": ["8x gtceu:raw_galena", "4x gtceu:raw_chalcopyrite"], "3": ["4x gtceu:raw_stibnite", "4x gtceu:raw_silver"], "4": ["8x gtceu:raw_bauxite", "2x minecraft:raw_gold"]}],
+  ["wringer", "nickel", 1, 120, 20, ["gtceu:raw_garnierite"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_garnierite", "8x gtceu:raw_pentlandite", "4x gtceu:raw_nickel"], [], {}, 0, {"2": ["8x minecraft:raw_iron", "4x gtceu:raw_cobaltite"], "3": ["2x gtceu:raw_chromite", "2x gtceu:raw_cobalt"], "4": ["4x gtceu:raw_cooperite", "2x gtceu:raw_platinum"]}],
+  ["wringer", "apatite", 1, 120, 20, ["gtceu:raw_apatite"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_apatite", "12x gtceu:raw_tricalcium_phosphate", "4x gtceu:raw_pyrochlore"], [], {}, 0, {"2": ["8x gtceu:raw_saltpeter", "4x mekanism:fluorite_gem"], "3": ["4x gtceu:raw_monazite", "2x gtceu:raw_bastnasite"], "4": ["4x gtceu:raw_neodymium", "2x gtceu:raw_thorium"]}],
+  ["wringer", "saltpeter", 1, 120, 20, ["gtceu:raw_saltpeter"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_saltpeter", "8x gtceu:raw_diatomite", "8x gtceu:raw_electrotine"], [], {}, 0, {"2": ["8x gtceu:raw_alunite", "8x minecraft:coal"], "3": ["8x gtceu:raw_trona", "4x gtceu:raw_lepidolite"], "4": ["2x gtceu:raw_pollucite"]}],
+  ["wringer", "sapphire", 1, 120, 20, ["gtceu:raw_sapphire"], [], ["1000 gtceu:drilling_fluid"], ["8x gtceu:raw_sapphire", "8x gtceu:raw_green_sapphire", "8x gtceu:raw_almandine"], [], {}, 0, {"2": ["8x gtceu:raw_pyrope", "8x gtceu:raw_ruby"], "3": ["8x gtceu:raw_bauxite", "4x gtceu:raw_blue_topaz"], "4": ["4x minecraft:diamond", "2x minecraft:emerald"]}],
+  ["wringer", "garnet", 1, 120, 20, ["gtceu:raw_red_garnet"], [], ["1000 gtceu:drilling_fluid"], ["12x gtceu:raw_red_garnet", "12x gtceu:raw_yellow_garnet", "8x gtceu:raw_garnet_sand"], [], {}, 0, {"2": ["8x gtceu:raw_spessartine", "8x gtceu:raw_grossular"], "3": ["4x gtceu:raw_opal", "4x gtceu:raw_topaz"], "4": ["8x gtceu:raw_pyrolusite", "4x gtceu:raw_chromite"]}],
+  ["wringer", "olivine", 1, 120, 20, ["gtceu:raw_olivine"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_olivine", "8x gtceu:raw_bentonite", "8x gtceu:raw_magnesite"], [], {}, 0, {"2": ["8x gtceu:raw_glauconite_sand", "8x gtceu:raw_asbestos"], "3": ["8x gtceu:raw_garnierite", "4x gtceu:raw_chromite"], "4": ["2x minecraft:diamond", "gtceu:raw_platinum"]}],
+  ["wringer", "talc", 1, 120, 20, ["gtceu:raw_soapstone"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_soapstone", "8x gtceu:raw_talc", "8x gtceu:raw_glauconite_sand"], [], {}, 0, {"2": ["8x gtceu:raw_mica", "8x gtceu:raw_fullers_earth"], "3": ["4x gtceu:raw_kyanite", "4x gtceu:raw_pentlandite"], "4": ["4x gtceu:raw_cobaltite", "2x gtceu:raw_lithium"]}],
+  ["wringer", "sand", 1, 120, 20, ["gtceu:raw_basaltic_mineral_sand"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_basaltic_mineral_sand", "16x gtceu:raw_granitic_mineral_sand", "8x gtceu:raw_gypsum"], [], {}, 0, {"2": ["8x gtceu:raw_fullers_earth", "8x gtceu:raw_cassiterite_sand"], "3": ["8x gtceu:raw_garnet_sand", "4x gtceu:raw_ilmenite"], "4": ["4x gtceu:raw_vanadium_magnetite", "4x gtceu:raw_tungstate"]}],
+  ["wringer", "oil", 1, 120, 20, ["gtceu:raw_oilsands"], [], ["1000 gtceu:drilling_fluid"], ["32x gtceu:raw_oilsands", "8x minecraft:coal", "4x gtceu:raw_gypsum"], [], {}, 0, {"2": ["8x gtceu:raw_sulfur", "4x gtceu:raw_bentonite"], "3": ["4x gtceu:raw_zeolite", "4x gtceu:raw_saltpeter"], "4": ["4x gtceu:raw_graphite", "2x minecraft:diamond"]}],
+  ["wringer", "deepslate", 1, 120, 20, ["minecraft:deepslate"], [], ["1000 gtceu:drilling_fluid"], ["8x minecraft:raw_iron", "8x minecraft:raw_copper", "8x minecraft:coal"], [], {}, 0, {"2": ["8x minecraft:redstone", "6x mekanism:raw_tin"], "3": ["4x minecraft:raw_gold", "4x mekanism:raw_lead"], "4": ["4x mekanism:raw_osmium", "2x minecraft:diamond"]}],
+  ["wringer", "gold", 2, 480, 20, ["minecraft:raw_gold"], [], ["1000 gtceu:drilling_fluid"], ["16x minecraft:raw_gold", "8x gtceu:raw_magnetite", "4x minecraft:raw_copper"], [], {}, 0, {"3": ["8x gtceu:raw_silver", "4x gtceu:raw_cinnabar"], "4": ["2x gtceu:raw_platinum", "2x gtceu:raw_cooperite"]}],
+  ["wringer", "lead", 2, 480, 20, ["mekanism:raw_lead"], [], ["1000 gtceu:drilling_fluid"], ["16x mekanism:raw_lead", "8x gtceu:raw_galena", "6x gtceu:raw_silver"], [], {}, 0, {"3": ["4x gtceu:raw_stibnite", "4x gtceu:raw_barite"], "4": ["4x gtceu:raw_thorium", "4x gtceu:raw_molybdenite"]}],
+  ["wringer", "osmium", 2, 480, 20, ["mekanism:raw_osmium"], [], ["1000 gtceu:drilling_fluid"], ["24x mekanism:raw_osmium", "8x mekanism:fluorite_gem", "4x mekanism:raw_uranium"], [], {}, 0, {"3": ["4x gtceu:raw_tungstate", "2x gtceu:raw_platinum"], "4": ["4x gtceu:raw_cooperite", "2x gtceu:raw_palladium"]}],
+  ["wringer", "fluorite", 2, 480, 20, ["mekanism:fluorite_gem"], [], ["1000 gtceu:drilling_fluid"], ["16x mekanism:fluorite_gem", "8x mekanism:raw_lead", "4x gtceu:raw_barite"], [], {}, 0, {"3": ["8x gtceu:raw_apatite", "4x gtceu:raw_bastnasite"], "4": ["4x gtceu:raw_pollucite", "2x gtceu:raw_neodymium"]}],
+  ["wringer", "quartz", 2, 480, 20, ["minecraft:quartz"], [], ["1000 gtceu:drilling_fluid"], ["32x minecraft:quartz", "8x gtceu:raw_nether_quartz", "4x minecraft:glowstone_dust"], [], {}, 0, {"3": ["4x minecraft:blaze_powder", "4x minecraft:raw_gold"], "4": ["4x gtceu:raw_topaz", "4x ae2:certus_quartz_crystal"]}],
+  ["wringer", "sulfur", 2, 480, 20, ["gtceu:raw_sulfur"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_sulfur", "8x gtceu:raw_pyrite", "4x minecraft:blaze_powder"], [], {}, 0, {"3": ["8x gtceu:raw_sphalerite", "8x gtceu:raw_realgar"], "4": ["4x gtceu:raw_cinnabar", "2x gtceu:raw_molybdenite"]}],
+  ["wringer", "aluminium", 2, 480, 20, ["gtceu:raw_bauxite"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_bauxite", "8x gtceu:raw_ilmenite", "4x gtceu:raw_aluminium"], [], {}, 0, {"3": ["8x gtceu:raw_alunite", "4x gtceu:raw_sodalite"], "4": ["4x gtceu:raw_vanadium_magnetite", "4x gtceu:raw_sapphire"]}],
+  ["wringer", "diamond", 2, 480, 20, ["minecraft:diamond"], [], ["1000 gtceu:drilling_fluid"], ["4x minecraft:diamond", "12x gtceu:raw_graphite", "16x minecraft:coal"], [], {}, 0, {"3": ["4x gtceu:raw_sapphire", "2x minecraft:emerald"], "4": ["4x gtceu:raw_topaz", "4x gtceu:raw_blue_topaz"]}],
+  ["wringer", "emerald", 2, 480, 20, ["minecraft:emerald"], [], ["1000 gtceu:drilling_fluid"], ["4x minecraft:emerald", "8x gtceu:raw_beryllium", "4x gtceu:raw_thorium"], [], {}, 0, {"3": ["4x gtceu:raw_green_sapphire", "2x minecraft:diamond"], "4": ["4x powah:uraninite_raw", "4x gtceu:raw_spodumene"]}],
+  ["wringer", "demonite", 2, 480, 20, ["bloodmagic:rawdemonite"], [], ["1000 gtceu:drilling_fluid"], ["8x bloodmagic:rawdemonite", "8x minecraft:raw_iron", "4x minecraft:netherrack"], [], {}, 0, {"3": ["4x evilcraft:dark_gem", "4x gtceu:raw_cinnabar"], "4": ["minecraft:ancient_debris", "minecraft:ghast_tear"]}],
+  ["wringer", "uranium", 2, 480, 20, ["powah:uraninite_raw"], [], ["1000 gtceu:drilling_fluid"], ["12x powah:uraninite_raw", "8x mekanism:raw_uranium", "4x gtceu:raw_pitchblende"], [], {}, 0, {"3": ["4x gtceu:raw_thorium", "4x gtceu:raw_cobaltite"], "4": ["4x gtceu:raw_beryllium", "2x gtceu:raw_plutonium"]}],
+  ["wringer", "manganese", 2, 480, 20, ["gtceu:raw_pyrolusite"], [], ["1000 gtceu:drilling_fluid"], ["24x gtceu:raw_pyrolusite", "8x gtceu:raw_tantalite", "4x gtceu:raw_grossular"], [], {}, 0, {"3": ["8x gtceu:raw_spessartine", "4x gtceu:raw_pyrochlore"], "4": ["4x gtceu:raw_cobalt", "4x gtceu:raw_chromite"]}],
+  ["wringer", "topaz", 2, 480, 20, ["gtceu:raw_topaz"], [], ["1000 gtceu:drilling_fluid"], ["12x gtceu:raw_topaz", "12x gtceu:raw_blue_topaz", "8x gtceu:raw_chalcocite"], [], {}, 0, {"3": ["8x gtceu:raw_bornite", "4x mekanism:fluorite_gem"], "4": ["4x gtceu:raw_beryllium", "4x gtceu:raw_lithium"]}],
+  ["wringer", "antimony", 2, 480, 20, ["gtceu:raw_stibnite"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_stibnite", "8x gtceu:raw_tetrahedrite", "8x minecraft:raw_copper"], [], {}, 0, {"3": ["8x gtceu:raw_realgar", "4x gtceu:raw_silver"], "4": ["8x minecraft:raw_gold", "gtceu:raw_palladium"]}],
+  ["wringer", "mica", 2, 480, 20, ["gtceu:raw_mica"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_mica", "8x gtceu:raw_kyanite", "4x gtceu:raw_pollucite"], [], {}, 0, {"3": ["8x gtceu:raw_bauxite", "8x gtceu:raw_alunite"], "4": ["4x gtceu:raw_lepidolite", "4x gtceu:raw_tantalite"]}],
+  ["wringer", "lithium", 2, 480, 20, ["gtceu:raw_spodumene"], [], ["1000 gtceu:drilling_fluid"], ["12x gtceu:raw_spodumene", "8x gtceu:raw_lepidolite", "4x gtceu:raw_lithium"], [], {}, 0, {"3": ["4x gtceu:raw_tantalite", "2x gtceu:raw_pollucite"], "4": ["8x gtceu:raw_cassiterite", "4x gtceu:raw_scheelite"]}],
+  ["wringer", "cobalt", 2, 480, 20, ["gtceu:raw_cobaltite"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_cobaltite", "8x gtceu:raw_garnierite", "4x gtceu:raw_cobalt"], [], {}, 0, {"3": ["8x gtceu:raw_silver", "8x gtceu:raw_pyrolusite"], "4": ["4x mekanism:raw_uranium", "2x gtceu:raw_platinum"]}],
+  ["wringer", "dark", 2, 480, 20, ["evilcraft:dark_gem"], [], ["1000 gtceu:drilling_fluid"], ["12x evilcraft:dark_gem", "16x minecraft:coal", "4x minecraft:obsidian"], [], {}, 0, {"3": ["4x bloodmagic:rawdemonite", "4x minecraft:amethyst_shard"], "4": ["evilcraft:dark_power_gem", "minecraft:echo_shard"]}],
+  ["wringer", "netherrack", 2, 480, 20, ["minecraft:netherrack"], [], ["1000 gtceu:drilling_fluid"], ["8x minecraft:quartz", "8x gtceu:raw_sulfur", "4x minecraft:raw_gold"], [], {}, 0, {"3": ["8x gtceu:raw_tetrahedrite", "4x gtceu:raw_cinnabar"], "4": ["4x gtceu:raw_topaz", "minecraft:ancient_debris"]}],
+  ["wringer", "chromium", 3, 1920, 20, ["gtceu:raw_chromite"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_chromite", "8x gtceu:raw_bastnasite", "4x gtceu:raw_vanadium_magnetite"], [], {}, 0, {"4": ["4x gtceu:raw_cobalt", "2x gtceu:raw_platinum"]}],
+  ["wringer", "molybdenum", 3, 1920, 20, ["gtceu:raw_molybdenite"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_molybdenite", "8x gtceu:raw_wulfenite", "4x gtceu:raw_powellite"], [], {}, 0, {"4": ["4x gtceu:raw_molybdenum", "4x gtceu:raw_tungstate"]}],
+  ["wringer", "tungsten", 3, 1920, 20, ["gtceu:raw_scheelite"], [], ["1000 gtceu:drilling_fluid"], ["12x gtceu:raw_scheelite", "6x gtceu:raw_tungstate", "4x gtceu:raw_lithium"], [], {}, 0, {"4": ["4x gtceu:raw_molybdenum", "4x gtceu:raw_tantalite"]}],
+  ["wringer", "rare_earth", 3, 1920, 20, ["gtceu:raw_monazite"], [], ["1000 gtceu:drilling_fluid"], ["16x gtceu:raw_monazite", "8x gtceu:raw_neodymium", "4x gtceu:raw_bastnasite"], [], {}, 0, {"4": ["4x gtceu:raw_thorium", "4x gtceu:raw_pollucite"]}],
+  ["wringer", "thorium", 3, 1920, 20, ["gtceu:raw_thorium"], [], ["1000 gtceu:drilling_fluid"], ["12x gtceu:raw_thorium", "6x powah:uraninite_raw", "4x gtceu:raw_beryllium"], [], {}, 0, {"4": ["8x gtceu:raw_monazite", "4x gtceu:raw_plutonium"]}],
+  ["wringer", "debris", 3, 1920, 30, ["minecraft:ancient_debris"], [], ["1000 gtceu:drilling_fluid"], ["minecraft:ancient_debris", "8x minecraft:raw_gold", "16x minecraft:quartz"], [], {}, 0, {"4": ["16x minecraft:glowstone_dust", "8x gtceu:raw_cinnabar"]}],
+  ["wringer", "draconium", 3, 1920, 30, ["draconicevolution:draconium_dust"], [], ["1000 gtceu:drilling_fluid"], ["4x draconicevolution:draconium_dust", "16x minecraft:end_stone", "2x minecraft:ender_pearl"], [], {}, 0, {"4": ["8x minecraft:chorus_fruit", "gtceu:raw_naquadah"]}],
+  ["wringer", "elementium", 3, 1920, 20, ["mythicbotany:raw_elementium"], [], ["1000 gtceu:drilling_fluid"], ["12x mythicbotany:raw_elementium", "8x minecraft:raw_gold", "2x botania:dragonstone"], [], {}, 0, {"4": ["4x botania:pixie_dust", "4x botania:mana_diamond"]}],
+  ["wringer", "end_stone", 3, 1920, 30, ["minecraft:end_stone"], [], ["1000 gtceu:drilling_fluid"], ["8x gtceu:raw_bauxite", "4x gtceu:raw_scheelite", "2x draconicevolution:draconium_dust"], [], {}, 0, {"4": ["4x gtceu:raw_pitchblende", "2x gtceu:raw_naquadah"]}],
+  ["wringer", "platinum", 4, 7680, 20, ["gtceu:raw_cooperite"], [], ["1000 gtceu:drilling_fluid"], ["12x gtceu:raw_cooperite", "6x gtceu:raw_bornite", "3x gtceu:raw_palladium", "4x gtceu:raw_platinum", "4x gtceu:raw_nickel"], [], {}, 0],
+  ["wringer", "naquadah", 4, 30720, 30, ["gtceu:raw_naquadah"], [], ["1000 gtceu:drilling_fluid"], ["8x gtceu:raw_naquadah", "4x gtceu:raw_plutonium", "2x draconicevolution:draconium_dust", "4x gtceu:raw_thorium", "2x gtceu:raw_platinum"], [], {}, 0],
   ["tree", "oak", 1, 0, 10, ["minecraft:oak_sapling"], [], ["1000 minecraft:water"], ["32x minecraft:oak_log", "4x minecraft:apple"], [], {}, 0],
   ["tree", "cherry", 1, 0, 10, ["minecraft:cherry_sapling"], [], ["1000 minecraft:water"], ["32x minecraft:cherry_log", "8x minecraft:pink_petals"], [], {}, 0],
   ["tree", "mangrove", 1, 0, 10, ["minecraft:mangrove_propagule"], [], ["1000 minecraft:water"], ["32x minecraft:mangrove_log", "8x minecraft:moss_block"], [], {}, 0],
@@ -280,6 +307,15 @@ const WORK = [
   ["lotus", "crimson", 4, 0, 20, [], ["2x botanicalextramachinery:shadow_ingot", "4x botania:gaia_ingot", "5x botanicalextramachinery:saffron_ingot"], [], ["2x botanicalextramachinery:crimson_ingot"], [], {"mana": 2500000}, 0],
   ["lotus", "aureate", 4, 0, 30, [], ["5x botanicalextramachinery:crimson_ingot", "4x botania:gaia_ingot"], [], ["2x botanicalextramachinery:aureate_ingot"], [], {"mana": 3000000}, 0],
   ["lotus", "mazarine", 4, 0, 30, [], ["5x botanicalextramachinery:aureate_ingot", "4x botania:gaia_ingot"], [], ["2x botanicalextramachinery:mazarine_ingot"], [], {"mana": 6000000}, 0],
+  ["lotus", "burn_coal", 1, 0, 5, [], ["32x minecraft:coal"], [], [], [], {"mana_out": 60000}, 0],
+  ["lotus", "wool", 1, 0, 5, [], ["32x #minecraft:wool"], [], [], [], {"mana_out": 40000}, 0],
+  ["lotus", "cake", 1, 0, 5, [], ["4x minecraft:cake"], [], [], [], {"mana_out": 60000}, 0],
+  ["lotus", "lava", 1, 0, 5, [], [], ["4000 minecraft:lava"], [], [], {"mana_out": 60000}, 0],
+  ["lotus", "tnt", 2, 0, 5, [], ["16x minecraft:tnt"], [], [], [], {"mana_out": 150000}, 0],
+  ["lotus", "carrot", 2, 0, 5, [], ["32x minecraft:golden_carrot"], [], [], [], {"mana_out": 250000}, 0],
+  ["lotus", "experience", 2, 0, 5, [], ["32x minecraft:experience_bottle"], [], [], [], {"mana_out": 150000}, 0],
+  ["lotus", "star", 3, 0, 20, [], ["minecraft:nether_star"], [], [], [], {"mana_out": 2000000}, 9],
+  ["lotus", "supremium", 4, 0, 10, [], ["16x mysticalagriculture:supremium_essence"], [], [], [], {"mana_out": 4000000}, 0],
   ["spire", "source_gem", 1, 0, 5, [], ["4x minecraft:amethyst_shard", "4x minecraft:lapis_lazuli"], [], ["8x ars_nouveau:source_gem"], [], {"source": 400}, 0],
   ["spire", "sourcestone", 1, 0, 5, [], ["32x minecraft:deepslate", "ars_nouveau:source_gem"], [], ["32x ars_nouveau:sourcestone"], [], {}, 0],
   ["spire", "fiber", 1, 0, 5, [], ["4x ars_nouveau:magebloom"], [], ["20x ars_nouveau:magebloom_fiber"], [], {"source": 200}, 0],
@@ -311,6 +347,10 @@ const WORK = [
   ["spire", "tribute", 3, 0, 30, [], ["4x ars_nouveau:wilden_horn", "4x ars_nouveau:wilden_spike", "4x ars_nouveau:wilden_wing", "minecraft:nether_star"], [], ["2x ars_nouveau:wilden_tribute"], [], {"source": 20000}, 0],
   ["spire", "totem", 3, 0, 30, [], ["2x minecraft:gold_block", "2x minecraft:emerald", "4x ars_nouveau:abjuration_essence"], [], ["minecraft:totem_of_undying"], [], {"source": 10000}, 0],
   ["spire", "entangled", 3, 0, 20, [], ["2x ae2:singularity", "4x ars_nouveau:manipulation_essence"], [], ["4x ae2:quantum_entangled_singularity"], [], {"source": 5000}, 0],
+  ["spire", "berries", 1, 0, 5, [], ["32x ars_nouveau:sourceberry_bush"], [], [], [], {"source_out": 4000}, 0],
+  ["spire", "archwood", 1, 0, 5, [], ["32x #forge:logs/archwood"], [], [], [], {"source_out": 8000}, 0],
+  ["spire", "carrot", 2, 0, 5, [], ["32x minecraft:golden_carrot"], [], [], [], {"source_out": 12000}, 0],
+  ["spire", "star", 3, 0, 20, [], ["minecraft:nether_star"], [], [], [], {"source_out": 100000}, 9],
   ["conf", "trio", 1, 0, 10, [], ["botania:mana_powder", "ars_nouveau:source_gem", "bloodmagic:blankslate"], [], ["4x bloodmagic:arcaneashes", "2x botania:pixie_dust"], [], {}, 0],
   ["conf", "mana", 1, 0, 10, [], ["bloodmagic:weakbloodshard", "2x ars_nouveau:source_gem"], ["1000 bloodmagic:life_essence_fluid"], [], [], {"mana_out": 80000}, 0],
   ["conf", "source", 1, 0, 10, [], ["bloodmagic:weakbloodshard", "2x botania:mana_powder"], [], [], [], {"mana": 20000, "source_out": 8000}, 0],
@@ -349,9 +389,11 @@ const WORK = [
 const fluid = s => { let p = s.split(' '); return Fluid.of(p[1], Number(p[0])) }
 ServerEvents.recipes(e => {
   WORK.forEach(w => {
-    let [m, id, tier, eu, time, keep, items, fluids, out, outFluids, tanks, circuit] = w
+    let [m, id, tier, eu, time, keep, items, fluids, out, outFluids, tanks, circuit, more] = w
+    // what higher tiers add. out1, out2...: how many of the outputs a tier gives
+    let upTo = more ? [1, 2, 3, 4].map(t => t < tier ? 0 : (out = out.concat(more[t] || [])).length) : []
     // one mod taken out of the pack must not take all other recipes with it
-    let gone = keep.concat(items, out).find(i => Item.of(i).isEmpty()) || fluids.concat(outFluids).find(f => fluid(f).isEmpty())
+    let gone = keep.concat(items, out).find(i => i.includes('#') ? Ingredient.of(i.split(' ').pop()).isEmpty() : Item.of(i).isEmpty()) || fluids.concat(outFluids).find(f => fluid(f).isEmpty())
     if (gone) return console.warn('Big machines: no ' + gone + ', skipped ' + m + '/' + id)
     let r = e.recipes.gtceu['sith_' + m]('sith:' + m + '/' + id).duration(time * 20)
     keep.forEach(i => r.notConsumable(i))
@@ -362,6 +404,7 @@ ServerEvents.recipes(e => {
     if (outFluids.length) r.outputFluids(outFluids.map(fluid))
     if (eu) r.EUt(eu)
     if (tier > 1) r.addData('tier', tier)
+    upTo.forEach((n, i) => { if (n) r.addData('out' + (i + 1), n) })
     Object.keys(tanks).forEach(k => r.addData(k, tanks[k]))
   })
 })
@@ -374,7 +417,7 @@ ServerEvents.recipes(e => {
   c('storm', ['LEL', 'CHC', 'NKN'], { L: 'minecraft:lightning_rod', E: G + 'hv_emitter', C: C('hv'), H: G + 'hv_machine_hull', N: 'neoecoae:energized_crystal_block', K: 'powah:capacitor_niotic' })
   c('horizon', ['SES', 'CHC', 'PKP'], { S: 'ae2:singularity', E: G + 'ev_field_generator', C: C('ev'), H: G + 'ev_machine_hull', P: G + 'dense_steel_plate', K: 'megacells:cell_component_1m' })
   c('core', ['NFN', 'CHC', 'KAK'], { N: 'minecraft:nether_star', F: G + 'iv_field_generator', C: C('iv'), H: G + 'iv_machine_hull', K: 'powah:capacitor_nitro', A: 'draconicevolution:awakened_draconium_block' })
-  c('drill', ['MRM', 'CHC', 'PDP'], { M: G + 'hv_electric_motor', R: G + 'hv_robot_arm', C: C('hv'), H: G + 'hv_machine_hull', P: G + 'hv_electric_pump', D: 'mekanism:atomic_disassembler' })
+  c('wringer', ['MEM', 'CHC', 'PDP'], { M: G + 'hv_electric_motor', E: G + 'hv_emitter', C: C('hv'), H: G + 'hv_machine_hull', P: G + 'hv_electric_pump', D: 'mekanism:atomic_disassembler' })
   c('tree', ['ETE', 'SGS', 'RPR'], { E: 'mysticalagriculture:prudentium_block', T: 'botania:terrasteel_ingot', S: 'botania:rune_spring', G: 'botania:glimmering_livingwood_log', R: 'ars_nouveau:earth_essence', P: G + 'mv_electric_pump' })
   c('crown', ['DGD', 'CHC', 'FAF'], { D: 'botania:mana_diamond', G: 'ae2:growth_accelerator', C: C('hv'), H: 'ae2:controller', F: 'ae2:fluix_block', A: 'ars_nouveau:source_gem_block' })
   c('maw', ['WEW', 'SAS', 'DOD'], { W: 'minecraft:wither_skeleton_skull', E: 'evilcraft:dark_power_gem', S: 'bloodmagic:infusedslate', A: 'bloodmagic:altar', D: 'minecraft:diamond_block', O: 'bloodmagic:magicianbloodorb' })
@@ -386,7 +429,7 @@ ServerEvents.recipes(e => {
   let ring = (n, id, edge, mid) => e.shaped(n + 'x ' + K + id, ['EEE', 'EME', 'EEE'], { E: edge, M: mid })
   ring(8, 'bark', 'botania:livingwood_log', 'mysticalagriculture:prudentium_essence'); ring(8, 'leaf', '#minecraft:leaves', 'mysticalagriculture:inferium_essence'); ring(8, 'blossom', 'minecraft:cherry_leaves', 'botania:mana_pearl')
   ring(8, 'crownglass', 'ae2:quartz_glass', 'botania:mana_diamond'); ring(8, 'crystal', 'minecraft:amethyst_block', 'ae2:fluix_block')
-  ring(8, 'fang', 'minecraft:bone_block', 'bloodmagic:reinforcedslate'); ring(8, 'hide', 'minecraft:red_nether_bricks', 'bloodmagic:reinforcedslate'); ring(8, 'bloodcrystal', 'minecraft:nether_wart_block', 'bloodmagic:infusedslate')
+  ring(8, 'fang', 'minecraft:bone_block', 'bloodmagic:reinforcedslate'); ring(8, 'hide', 'minecraft:red_nether_bricks', 'bloodmagic:reinforcedslate')
   ring(4, 'petal', '#botania:petals', 'botania:mana_pearl')
   ring(8, 'trim', 'ars_nouveau:sourcestone_large_bricks', 'minecraft:gold_block'); ring(8, 'seam', 'ars_nouveau:sourcestone_large_bricks', 'ars_nouveau:source_gem_block'); ring(4, 'gem', 'ars_nouveau:source_gem', 'botania:mana_diamond')
   ring(8, 'cftrim', 'ae2:smooth_sky_stone_block', 'draconicevolution:draconium_ingot')
@@ -397,17 +440,19 @@ ServerEvents.recipes(e => {
   asm('8x ' + K + 'storm_line', 480, ['8x gtceu:black_large_metal_sheet', '4x gtceu:electrum_double_wire', '4x powah:steel_energized', '2x neoecoae:energized_crystal'])
   asm('8x ' + K + 'plasma', 1920, ['8x gtceu:black_large_metal_sheet', '8x powah:crystal_blazing', '4x ae2:sky_stone_block', '2x mekanism:ingot_refined_obsidian'])
   asm('4x ' + K + 'winding', 1920, ['4x gtceu:black_large_metal_sheet', '8x gtceu:annealed_copper_double_wire', '2x powah:steel_energized'])
-  asm('2x ' + K + 'dlamp', 120, ['2x gtceu:yellow_large_metal_sheet', '2x minecraft:sea_lantern', '2x gtceu:steel_plate'])
-  asm('4x ' + K + 'dline', 120, ['4x gtceu:yellow_large_metal_sheet', '2x powah:crystal_blazing', '4x gtceu:annealed_copper_double_wire'])
+  asm('8x ' + K + 'coil_casing', 480, ['8x gtceu:black_large_metal_sheet', '8x gtceu:annealed_copper_double_wire'])
+  asm('8x ' + K + 'umbral_casing', 120, ['8x gtceu:black_large_metal_sheet', '2x minecraft:obsidian', 'gtceu:steel_plate'])
+  ;['plate', 'trim', 'ribs'].forEach(k => e.stonecutting(K + 'umbral_' + k, K + 'umbral_casing'))
+  asm('8x ' + K + 'umbral_edge', 120, ['8x ' + K + 'umbral_casing', '2x powah:crystal_blazing', '4x gtceu:annealed_copper_double_wire'])
   // two casings of GregTech without a recipe of their own
   asm('2x gtceu:industrial_steam_casing', 120, ['2x gtceu:solid_machine_casing', '4x gtceu:gold_plate'])
   asm('2x gtceu:atomic_casing', 1920, ['gtceu:tungsten_steel_frame', '4x gtceu:tungsten_steel_plate', '2x mekanism:alloy_atomic'])
 
   // the tier blocks: each one is made from the one before it
   let motors = ['mv', 'hv', 'ev', 'iv'], steel = ['steel', 'stainless_steel', 'titanium', 'tungsten_steel'], bit = ['minecraft:diamond', 'powah:crystal_niotic', 'draconicevolution:draconium_ingot', 'draconicevolution:awakened_draconium_ingot']
-  motors.forEach((v, i) => asm(K + 'drill_motor_' + (i + 1), 120 * Math.pow(4, i), [i ? K + 'drill_motor_' + i : 'gtceu:solid_machine_casing', G + v + '_electric_motor', '4x gtceu:' + steel[i] + '_plate', '2x ' + bit[i]]))
+  motors.forEach((v, i) => asm(K + 'umbral_lens_' + (i + 1), 120 * Math.pow(4, i), [i ? K + 'umbral_lens_' + i : K + 'umbral_casing', G + v + '_electric_motor', '4x gtceu:' + steel[i] + '_plate', '2x ' + bit[i]]))
   let up = (id, first, corner, side) => corner.forEach((m, i) => e.shaped(K + id + '_' + (i + 1), ['CSC', 'SMS', 'CSC'], { C: m, S: side[i], M: i ? K + id + '_' + i : first }))
-  up('slate_block', 'minecraft:polished_blackstone', ['blank', 'reinforced', 'infused', 'demon', 'ethereal'].map(s => 'bloodmagic:' + s + 'slate'), ['minecraft:redstone', 'minecraft:gold_ingot', 'evilcraft:dark_gem', 'botania:mana_diamond', 'botania:gaia_ingot'])
+  up('slate_block', 'minecraft:polished_blackstone', ['blank', 'reinforced', 'infused', 'demon', 'ethereal'].map(s => 'bloodmagic:' + s + 'slate'), ['minecraft:redstone', 'minecraft:gold_ingot', 'evilcraft:dark_gem', 'botania:mana_diamond', 'mythicbotany:alfsteel_ingot'])
   up('rune_core', 'ars_nouveau:smooth_sourcestone', ['ars_nouveau:source_gem', 'ars_nouveau:manipulation_essence', 'ars_elemental:mark_of_mastery'], ['botania:manasteel_ingot', 'botania:elementium_ingot', 'ars_nouveau:source_gem_block'])
 
   // hatches for mana and source. An input hatch becomes an output hatch, and back

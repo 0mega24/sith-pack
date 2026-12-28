@@ -629,6 +629,25 @@ public class CompanionTests {
         h.succeed();
     }
 
+    /** The swap of tier blocks: nothing is lost and nothing is made. */
+    @GameTest(template = "box")
+    public static void tierSwapKeepsTheCount(GameTestHelper h) {
+        Block[] parts = {Blocks.IRON_BLOCK, Blocks.GOLD_BLOCK, Blocks.DIAMOND_BLOCK};
+        java.util.List<BlockPos> at = java.util.stream.IntStream.range(0, 5).mapToObj(i -> h.absolutePos(MID.offset(i % 3 - 1, i / 3, 0))).toList();
+        Block[] was = {Blocks.IRON_BLOCK, Blocks.IRON_BLOCK, Blocks.GOLD_BLOCK, Blocks.DIAMOND_BLOCK, Blocks.STONE};
+        for (int i = 0; i < 5; i++) h.getLevel().setBlockAndUpdate(at.get(i), was[i].defaultBlockState());
+        ServerPlayer p = player(h);
+        p.getInventory().add(new ItemStack(Items.GOLD_BLOCK, 1));
+        int[] n = dev.omega.sithcompanion.machine.BigMachine.swap(h.getLevel(), at, parts, 1, p);
+        check(h, n[0] == 1 && n[1] == 1 && p.getInventory().countItem(Items.GOLD_BLOCK) == 0 && p.getInventory().countItem(Items.IRON_BLOCK) == 1, "one gold block swaps one of two, got " + n[0] + " and " + n[1]);
+        p.getInventory().add(new ItemStack(Items.DIAMOND_BLOCK, 9));
+        n = dev.omega.sithcompanion.machine.BigMachine.swap(h.getLevel(), at, parts, 2, p);
+        check(h, n[0] == 3 && n[1] == 0 && p.getInventory().countItem(Items.DIAMOND_BLOCK) == 6 && p.getInventory().countItem(Items.IRON_BLOCK) == 2 && p.getInventory().countItem(Items.GOLD_BLOCK) == 2, "a mixed machine gives back what it had");
+        check(h, h.getLevel().getBlockState(at.get(4)).is(Blocks.STONE), "foreign blocks stay");
+        check(h, dev.omega.sithcompanion.machine.BigMachine.swap(h.getLevel(), at, parts, 1, p)[0] == 0, "never a downgrade");
+        h.succeed();
+    }
+
     @GameTest(template = "box")
     public static void fountainKeepsPointsWhenMoved(GameTestHelper h) {
         h.setBlock(MID, Companion.FOUNTAIN.get());

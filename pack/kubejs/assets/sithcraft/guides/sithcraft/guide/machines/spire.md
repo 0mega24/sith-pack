@@ -20,7 +20,7 @@ Imbuement and essences in bulk.
   <IsometricCamera yaw="215" pitch="25" />
 </GameScene>
 
-**I/O:** Source in. Items in, items out. No power.
+**I/O:** Source in. Items in, items out. Energy Hatch optional, adds speed.
 
 **Hatches:** in place of any <ItemLink id="ars_nouveau:sourcestone_large_bricks" />, up to 24.
 
@@ -28,6 +28,7 @@ Imbuement and essences in bulk.
 
 * Relays and sourcelinks fill the Source Input Hatch.
 * Recolors Kyber Crystals.
+* Turns sourceberries, archwood logs, golden carrots, nether stars into source. Needs Source Output Hatch.
 
 ## Tiers
 

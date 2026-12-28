@@ -78,7 +78,7 @@
 			description: [
 				"Tier blocks set the tier of a big machine, and the lowest one counts."
 				"A higher tier runs more recipes at once and unlocks more recipes."
-				"To upgrade, break the old tier blocks, carry only the new ones, and sneak + right-click the controller with the Terminal."
+				"Hold higher tier blocks and right-click a controller to upgrade the machine in place. You get the old blocks back."
 			]
 			dependencies: [
 				"44F4E2F8FF70ACB0"
@@ -598,13 +598,13 @@
 		}
 		{
 			id: "166D812DB89C873F"
-			title: "World Drill"
+			title: "Starwringer"
 			x: 18.4d
 			y: 12.55d
 			description: [
-				"Mines the vein of the ore you insert. Power and Drilling Fluid in. One ore in, three ores out."
+				"Pulls raw ores from a star held in four blades. Power and Drilling Fluid in. One sample in, raw ores out. The sample stays."
 				""
-				"{\"text\": \"Helper page: World Drill\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/drill.md\"}}"
+				"{\"text\": \"Helper page: Starwringer\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/wringer.md\"}}"
 			]
 			dependencies: [
 				"46966E015B1F41EC"
@@ -651,18 +651,18 @@
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:sith_drill"
+						id: "gtceu:sith_wringer"
 					}
 				}
 			]
 		}
 		{
 			id: "01B3E1A07A40ADAA"
-			title: "Show It a Rock"
+			title: "Ore from Ore"
 			x: 17.929d
 			y: 15.0d
 			description: [
-				"Insert one raw iron. The drill keeps it and mines iron, nickel and tin."
+				"Insert one raw iron. You get iron, nickel and tin, and the raw iron stays."
 			]
 			dependencies: [
 				"166D812DB89C873F"
@@ -715,13 +715,13 @@
 		}
 		{
 			id: "4725785F51A4AF1E"
-			title: "All the Way Down"
+			title: "The Deep Vein"
 			x: 15.357d
 			y: 15.0d
 			description: [
-				"Netherite Bore Heads reach ancient debris, draconium and tungsten."
+				"Fit 27 Netherite Star Lenses. Tier 3 reaches ancient debris, draconium and tungsten."
 				""
-				"{\"text\": \"Helper page: World Drill\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/drill.md\"}}"
+				"{\"text\": \"Helper page: Starwringer\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/wringer.md\"}}"
 			]
 			dependencies: [
 				"01B3E1A07A40ADAA"
@@ -766,9 +766,9 @@
 					type: "item"
 					item: {
 						Count: 1b
-						id: "sithcompanion:drill_motor_3"
+						id: "sithcompanion:umbral_lens_3"
 					}
-					count: 30L
+					count: 27L
 				}
 			]
 		}
@@ -778,7 +778,7 @@
 			x: 12.786d
 			y: 15.0d
 			description: [
-				"Grows crops, trees and essences. Water in. Seed in, harvest out. No power."
+				"Grows crops, trees and essences. Water in. Seed in, harvest out. Energy Hatch optional, adds speed."
 				""
 				"{\"text\": \"Helper page: Harvest Tree\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/tree.md\"}}"
 			]
@@ -1013,7 +1013,7 @@
 			x: 15.357d
 			y: 4.0d
 			description: [
-				"Turns blood into slates, mob drops, mana and source. Life Essence in. Items in, items out. No power."
+				"Turns blood into slates, mob drops, mana and source. Life Essence in. Items in, items out. Energy Hatch optional, adds speed."
 				""
 				"{\"text\": \"Helper page: Blood Maw\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/maw.md\"}}"
 			]
@@ -1132,7 +1132,7 @@
 			x: 7.643d
 			y: 4.0d
 			description: [
-				"Mana infusion, runes and elven trade in bulk. Mana in. Items in, items out. No power."
+				"Mana infusion, runes and elven trade in bulk. Mana in. Items in, items out. Energy Hatch optional, adds speed."
 				""
 				"{\"text\": \"Helper page: Mana Lotus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/lotus.md\"}}"
 			]
@@ -1249,7 +1249,7 @@
 			x: 10.214d
 			y: 4.0d
 			description: [
-				"Imbuement and essences in bulk. Source in. Items in, items out. No power."
+				"Imbuement and essences in bulk. Source in. Items in, items out. Energy Hatch optional, adds speed."
 				""
 				"{\"text\": \"Helper page: Fractured Spire\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/spire.md\"}}"
 			]

@@ -26,10 +26,14 @@ import java.util.concurrent.ConcurrentHashMap;
 
 /** The plan of one big machine. Places are counted from the controller of a machine that faces north. */
 public final class Design {
-    /** Blocks of one kind. b: one block, or one for each tier. p: places, x y z in a row. k: hatch, part, frame, world, upgrade or nothing. l: the look of a frame in each tier. */
-    public record Role(String[] b, int[] p, String k, int[] l) {
+    /** Blocks of one kind. b: one block, or one for each tier. p: places, x y z in a row. k: hatch, part, frame, world, upgrade or nothing. l: the look of a frame in each tier. alt: what else may stand there, without an effect. */
+    public record Role(String[] b, int[] p, String k, int[] l, String[] alt) {
         public Block[] blocks() {
-            return Arrays.stream(b).map(n -> BuiltInRegistries.BLOCK.getOptional(new ResourceLocation(n)).orElseThrow(() -> new IllegalStateException("No block " + n))).toArray(Block[]::new);
+            return find(b);
+        }
+
+        private static Block[] find(String[] names) {
+            return Arrays.stream(names).map(n -> BuiltInRegistries.BLOCK.getOptional(new ResourceLocation(n)).orElseThrow(() -> new IllegalStateException("No block " + n))).toArray(Block[]::new);
         }
     }
 
@@ -91,6 +95,15 @@ public final class Design {
         return out;
     }
 
+    /** The auto-builder and the preview would show these too: without candidates they do not. */
+    private static TraceabilityPredicate quiet(TraceabilityPredicate p) {
+        p.limited.forEach(q -> {
+            q.candidates = null;
+            q.previewCount = 0;
+        });
+        return p;
+    }
+
     /** What GregTech checks. hatches: what may stand in place of the plain casing. */
     public BlockPattern pattern(MultiblockMachineDefinition d, TraceabilityPredicate hatches, int most) {
         int[] lo = {0, 0, 0}, hi = {0, 0, 0};
@@ -112,6 +125,7 @@ public final class Design {
         for (int k = 0; k < roles.size(); k++) {
             Role r = roles.get(k);
             TraceabilityPredicate p = Predicates.blocks(r.blocks());
+            if (r.alt != null) p = p.or(quiet(Predicates.blocks(Role.find(r.alt)).setMaxGlobalLimited(r.p.length / 3)));
             f.where((char) ('A' + k), "hatch".equals(r.k) ? p.setMinGlobalLimited(r.p.length / 3 - most).or(hatches) : p);
         }
         return f.build();

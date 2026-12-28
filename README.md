@@ -103,8 +103,8 @@ shorten the long recipe ladders of the endgame.
 | **Event Horizon** | **Fusion Core** | **Blood Maw** |
 | ![Mana Lotus](docs/images/machines/lotus.webp) | ![Harvest Tree](docs/images/machines/tree.webp) | ![Storm Spire](docs/images/machines/storm.webp) |
 | **Mana Lotus** | **Harvest Tree** | **Storm Spire** |
-| ![World Drill](docs/images/machines/drill.webp) | ![Crystal Crown](docs/images/machines/crown.webp) | ![Fractured Spire](docs/images/machines/spire.webp) |
-| **World Drill** | **Crystal Crown** | **Fractured Spire** |
+| ![Starwringer](docs/images/machines/wringer.webp) | ![Crystal Crown](docs/images/machines/crown.webp) | ![Fractured Spire](docs/images/machines/spire.webp) |
+| **Starwringer** | **Crystal Crown** | **Fractured Spire** |
 
 ![Confluence](docs/images/machines/conf.webp)
 

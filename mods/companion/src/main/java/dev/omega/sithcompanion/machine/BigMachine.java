@@ -1,10 +1,12 @@
 package dev.omega.sithcompanion.machine;
 
 import com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
+import com.gregtechceu.gtceu.api.machine.feature.IInteractedMachine;
 import com.gregtechceu.gtceu.api.machine.feature.IMachineLife;
 import com.gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
 import com.gregtechceu.gtceu.api.machine.trait.RecipeLogic;
 import com.gregtechceu.gtceu.api.pattern.util.RelativeDirection;
+import com.gregtechceu.gtceu.common.machine.owner.MachineOwner;
 import com.lowdragmc.lowdraglib.syncdata.annotation.DescSynced;
 import com.lowdragmc.lowdraglib.syncdata.annotation.Persisted;
 import com.lowdragmc.lowdraglib.syncdata.field.ManagedFieldHolder;
@@ -14,11 +16,21 @@ import it.unimi.dsi.fastutil.longs.LongOpenHashSet;
 import it.unimi.dsi.fastutil.longs.LongSet;
 import it.unimi.dsi.fastutil.longs.LongSets;
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
 import net.minecraft.server.TickTask;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraftforge.items.ItemHandlerHelper;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -26,8 +38,11 @@ import java.util.Map;
 import java.util.WeakHashMap;
 
 /** One controller for all big machines. The shape never changes: the weakest of the tier blocks decides the tier, and the frame shows it. */
-public class BigMachine extends WorkableElectricMultiblockMachine implements IMachineLife {
+public class BigMachine extends WorkableElectricMultiblockMachine implements IMachineLife, IInteractedMachine {
     protected static final ManagedFieldHolder MANAGED_FIELD_HOLDER = new ManagedFieldHolder(BigMachine.class, WorkableElectricMultiblockMachine.MANAGED_FIELD_HOLDER);
+
+    /** The order of the casings in the block state of a hatch. */
+    private static final List<String> IDS = List.of("storm", "horizon", "core", "wringer", "tree", "crown", "maw", "lotus", "spire", "conf");
 
     public final Design design;
     @Persisted
@@ -84,6 +99,67 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
         return weakest;
     }
 
+    /** With better tier blocks in the hand: a click swaps them in, as many as the inventory has. Everything else opens the screen as always. */
+    @Override
+    public InteractionResult onUse(BlockState state, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+        int to = List.of(design.parts()).indexOf(Block.byItem(player.getItemInHand(hand).getItem()));
+        if (to < 1 || isFormed() && to < look || player.isShiftKeyDown() || !MachineOwner.canOpenOwnerMachine(player, this)) return InteractionResult.PASS;
+        if (!(world instanceof ServerLevel level)) return InteractionResult.SUCCESS;
+        int[] n = swap(level, places("part"), design.parts(), to, player);
+        if (n[0] + n[1] == 0) return InteractionResult.PASS;
+        measured = -1;
+        grade();
+        level.playSound(null, pos, design.parts()[to].defaultBlockState().getSoundType().getPlaceSound(), SoundSource.BLOCKS, 1, .8F);
+        player.displayClientMessage(Component.translatable(n[1] == 0 ? "sithcompanion.swap.all" : "sithcompanion.swap.some", n[0], n[0] + n[1], n[1]), true);
+        return InteractionResult.CONSUME;
+    }
+
+    /** One new block out of the inventory, one old block into it. Never a downgrade, never a gap. Gives: how many it swapped, how many are left. */
+    public static int[] swap(ServerLevel level, List<BlockPos> places, Block[] parts, int to, Player player) {
+        List<Block> lower = List.of(parts).subList(0, to);
+        int done = 0, left = 0;
+        for (BlockPos p : places) {
+            if (!level.isLoaded(p)) continue;
+            Block old = level.getBlockState(p).getBlock();
+            if (!lower.contains(old)) continue;
+            if (!level.mayInteract(player, p) || !player.isCreative() && !take(player.getInventory(), parts[to])) {
+                left++;
+                continue;
+            }
+            quietly(level, p, parts[to].defaultBlockState());
+            if (!player.isCreative()) ItemHandlerHelper.giveItemToPlayer(player, new ItemStack(old));
+            done++;
+        }
+        return new int[] {done, left};
+    }
+
+    /** Past Level.setBlock: there GregTech would break up the machine and lose what it works on. */
+    private static void quietly(ServerLevel level, BlockPos p, BlockState now) {
+        BlockState was = level.getBlockState(p);
+        level.getChunkAt(p).setBlockState(p, now, false);
+        level.sendBlockUpdated(p, was, now, Block.UPDATE_CLIENTS);
+    }
+
+    /** Hatches for mana and source take the casing of the machine, as those of GregTech do. */
+    private void clothe(ServerLevel level, boolean on) {
+        int casing = on ? IDS.indexOf(design.id) + 1 : 0;
+        for (BlockPos p : places("hatch")) {
+            if (!level.isLoaded(p)) continue;
+            BlockState s = level.getBlockState(p);
+            if (s.hasProperty(Tank.CASING) && s.getValue(Tank.CASING) != casing) quietly(level, p, s.setValue(Tank.CASING, casing));
+        }
+    }
+
+    private static boolean take(Inventory from, Block what) {
+        for (int i = 0; i < from.getContainerSize(); i++) {
+            ItemStack s = from.getItem(i);
+            if (!s.is(what.asItem()) || s.hasTag()) continue;
+            s.shrink(1);
+            return true;
+        }
+        return false;
+    }
+
     private void dress(ServerLevel level, int look) {
         for (Design.Role r : design.roles) {
             if (!"frame".equals(r.k())) continue;
@@ -121,7 +197,9 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
 
     @Override
     public void onMachineRemoved() {
-        if (getLevel() instanceof ServerLevel level) field(level, false);
+        if (!(getLevel() instanceof ServerLevel level)) return;
+        field(level, false);
+        clothe(level, false);
     }
 
     /** Where hatches for mana and source stand: any place of the plain casing. Looked up when the machine is complete. */
@@ -181,6 +259,7 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
         look = measure(level);
         dress(level, look);
         field(level, true);
+        clothe(level, true);
         tanks = places("hatch").stream().filter(p -> level.getBlockEntity(p) instanceof Tank).toList();
     }
 
@@ -193,6 +272,7 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
             if (isFormed()) return;
             field(level, false);
             if (level.isLoaded(getPos())) dress(level, 0);
+            clothe(level, false);
         }));
     }
 
@@ -204,7 +284,7 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
             level.getServer().tell(new TickTask(level.getServer().getTickCount() + 1, () -> recipeLogic.setWorkingEnabled(true)));
     }
 
-    /** GregTech sleeps until an item changes. Mana, source and a drill that starts are no items: look again four times a second. */
+    /** GregTech sleeps until an item changes. Mana and source are no items: look again four times a second. */
     @Override
     public boolean keepSubscribing() {
         return true;

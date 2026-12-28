@@ -17,7 +17,7 @@ item_ids:
 
 # Mana and Source Hatches
 
-Mana and source I/O for the big machines. They replace casing blocks, like any GregTech hatch.
+Mana and source I/O for the big machines. They replace casing blocks, like any GregTech hatch. In a complete machine, mana and source hatches take the look of its casing.
 
 | Hatch | Capacity |
 | --- | --- |

@@ -2,6 +2,42 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.9.0
+
+- **Starwringer** replaces the World Drill. Each tier now accepts more samples and gives more outputs.
+- The World Drill is removed. Its controller becomes a Starwringer controller, Bore Heads become Star Lenses of the
+  same tier, line blocks become Umbral Cutting Edge, lamps become Ashen Blade Trim. Other blocks stay. Blood crystal
+  blocks from old Blood Maws become hide blocks.
+- The Confluence has a new shape: a closing flower bud on an octagonal base. Eight pointed petals in two layers of four
+  curl their tips inward. In the middle floats a folded skin that flows slowly, in two colors that change with the tier.
+  Each tier needs 24 tier blocks (was 48). Recipes and tiers are unchanged.
+- The Blood Maw has a new shape: ten curved teeth around a pool of blood, open in front. It takes 20 slate blocks (was
+  12).
+- A Confluence or Blood Maw built before this version does not match the new shape. Break it and build it again; you
+  can reuse the controller and hatches. The GregTech Terminal builds the new shape if you carry the blocks.
+- Right-click a big multiblock controller with higher tier blocks to swap them in from your inventory. You get the old
+  blocks back. Works while the machine runs, never downgrades, and swaps what it can if you have too few.
+- The Harvest Tree takes optional mana and source. Each one makes seed-only harvests 4 times as large.
+- All big machines except the Fusion Core run faster at each tier, up to 4x. The Fusion Core makes fuel last up to 4x
+  longer instead.
+- Storm Spire, Event Horizon, Crystal Crown and Starwringer overclock perfectly: 4x the power gives 4x the speed, so
+  power per item stays the same.
+- Magic machines take an optional Energy Hatch for more speed.
+- Substation and Laser hatches fit all big machines.
+- Fewer coils per tier: Storm Spire 48 (was 140), Event Horizon 64 (was 184), Fusion Core 60 (was 91). The other coil
+  places take the new Cold Coil Casing. Machines built with coils everywhere still work.
+- The best Blood Maw tier costs about a quarter of what it did.
+- 9 new Mana Lotus recipes make mana; 4 new Fractured Spire recipes make source. New Storm Spire and Event Horizon
+  recipes use mana or source: Spark, Corporea Spark, Trident, Void Jar, Black Hole Talisman, and a singularity from
+  mana and source alone.
+- The Starwringer takes optional mana and source, and each doubles the output.
+- Mana and source hatches take the look of the machine they are in.
+- Server list shows a Holocron icon and a colored message with a second line that changes each day.
+- When you join, chat now shows the Sithcraft name and a new tip or thing to try each day.
+- Redrawn light effects for the Event Horizon, Fusion Core, Storm Spire, Blood Maw, Confluence and Starwringer.
+- Machine effects no longer show before the blocks around them have loaded.
+- Fixed: the game could sometimes crash at startup because of Mindful Darkness, the dark menus mod.
+
 ## 0.8.6
 
 - The sun and moon dark mode buttons are hidden above inventories, in the pause menu and on the title screen.

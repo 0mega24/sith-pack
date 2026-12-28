@@ -12,7 +12,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-/** Makes the parts of a machine solid that are only drawn: a black hole, a drill that turns. The machine puts it there and takes it away. */
+/** Makes the parts of a machine solid that are only drawn: a black hole, a ball full of stars. The machine puts it there and takes it away. */
 public class FieldBlock extends Block {
     public FieldBlock() {
         super(Properties.of().strength(-1, 3600000).noLootTable().noOcclusion().randomTicks().pushReaction(PushReaction.BLOCK)

@@ -25,19 +25,21 @@ Compresses matter under extreme gravity.
 
 * Nothing can be placed inside the horizon.
 * Combines storage components, QIO drives and energy cells, skipping a size each step.
+* Tier 4 (RTM Alloy coils): makes a singularity from mana and source alone.
+* <ItemLink id="sithcompanion:coil_casing" /> fills coil places outside the tier count. Complete machine: it glows like the tier coils.
 
 ## Tiers
 
 | Tier | Tier blocks | Parallels |
 | --- | --- | --- |
-| 1 | 184 x <ItemLink id="gtceu:cupronickel_coil_block" /> | 2 |
-| 2 | 184 x <ItemLink id="gtceu:kanthal_coil_block" /> | 4 |
-| 3 | 184 x <ItemLink id="gtceu:nichrome_coil_block" /> | 8 |
-| 4 | 184 x <ItemLink id="gtceu:rtm_alloy_coil_block" /> | 16 |
-| 5 | 184 x <ItemLink id="gtceu:hssg_coil_block" /> | 32 |
-| 6 | 184 x <ItemLink id="gtceu:naquadah_coil_block" /> | 64 |
-| 7 | 184 x <ItemLink id="gtceu:trinium_coil_block" /> | 128 |
-| 8 | 184 x <ItemLink id="gtceu:tritanium_coil_block" /> | 256 |
+| 1 | 64 x <ItemLink id="gtceu:cupronickel_coil_block" /> | 2 |
+| 2 | 64 x <ItemLink id="gtceu:kanthal_coil_block" /> | 4 |
+| 3 | 64 x <ItemLink id="gtceu:nichrome_coil_block" /> | 8 |
+| 4 | 64 x <ItemLink id="gtceu:rtm_alloy_coil_block" /> | 16 |
+| 5 | 64 x <ItemLink id="gtceu:hssg_coil_block" /> | 32 |
+| 6 | 64 x <ItemLink id="gtceu:naquadah_coil_block" /> | 64 |
+| 7 | 64 x <ItemLink id="gtceu:trinium_coil_block" /> | 128 |
+| 8 | 64 x <ItemLink id="gtceu:tritanium_coil_block" /> | 256 |
 
 To change the tier, see [Upgrade a machine](index.md#tiers).
 
@@ -48,7 +50,8 @@ To change the tier, see [Upgrade a machine](index.md#tiers).
 | <ItemLink id="gtceu:clean_machine_casing" /> | 712 |
 | <ItemLink id="sithcompanion:plasma" /> | 356 |
 | <ItemLink id="gtceu:black_large_metal_sheet" /> | 190 |
-| <ItemLink id="gtceu:cupronickel_coil_block" /> | 184 |
+| <ItemLink id="sithcompanion:coil_casing" /> | 120 |
+| <ItemLink id="gtceu:cupronickel_coil_block" /> | 64 |
 | <ItemLink id="gtceu:assembly_line_grating" /> | 40 |
 
 ## Crafting
