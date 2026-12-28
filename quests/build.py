@@ -117,6 +117,8 @@ class Book:
             t = {"type": "item", "item": self.item(target)}
             if n:
                 t["count"] = Raw(n + "L")
+            if target.endswith("}"):  # without this any potion finishes every potion quest
+                t |= {"match_nbt": True, "weak_nbt_match": True}
             return t | ({"consume_items": True} if kind == "consume" else {})
         if kind == "kill":
             return {"type": "kill", "entity": target, "value": Raw(f"{n or 1}L")}

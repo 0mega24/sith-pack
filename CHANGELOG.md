@@ -2,6 +2,16 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.10.0
+
+- New mod Ancient Forgemastery: ten gilded artifacts to find, craft and upgrade at a Forging Altar. Remnant Temples
+  stand on plains, only in land nobody has explored yet.
+- New mod More Relics: 25 and more relics in chests. They level like the other relics.
+- New mod Gateways to Eternity: craft a pearl, open a portal, and beat waves of mobs for rewards.
+- 18 new quests in Artifacts and Relics (chapter Zeta) and Arena Day (chapter Phi).
+- Fixed: any potion finished every potion quest. Now it must be the right one.
+- The new mods are needed on both the server and the client. The launcher gets them by itself.
+
 ## 0.9.0
 
 - **Starwringer** replaces the World Drill. Each tier now accepts more samples and gives more outputs.
