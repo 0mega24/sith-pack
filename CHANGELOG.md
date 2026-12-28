@@ -5,7 +5,7 @@ What is new for players. The version is in `pack/pack.toml`. `make release` take
 ## 0.8.3
 
 - New land is made faster: ModernFix is updated from 5.27.93 to 5.29.2. On the same computer with 6 processor threads,
-  two areas of 1,089 chunks each: 57 s -> 36 to 41 s, and 71 s -> 46 s. This helps the server and single player.
+  two areas of 1,089 chunks each: 57 to 63 s -> 36 to 43 s, and 70 s -> 47 s. This helps the server and single player.
 - The land is the same: same heights and same biomes. An existing world gets no seams.
 - Entity Culling is updated from 1.12.1 to 1.12.3. It fixes a crash with very fast entities.
 - You and the server now get an update only when a version is released, not with each change on GitHub. The server
