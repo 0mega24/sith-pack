@@ -15,12 +15,13 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 OWN = ROOT / "mods/companion/src/main/resources/assets/sithcompanion/textures/block/m"
-LAMP = {n: 3 for n in ("dlamp1", "dlamp2", "dlamp3", "dlamp4", "dlamp_off")} | {n: 5 for n in ("dline1", "dline2", "dline3", "dline4", "dline_off")}
+UMBRAL = {"umbral_casing": 4, "umbral_plate": 4, "umbral_trim": 3, "umbral_ribs": 2} | {f"umbral_edge{i}": 3 for i in (1, 2, 3, 4, "_off")} | {f"umbral_lens{i}": 2 for i in (1, 2, 3, 4)}
 # How wide the frame of each casing is
-FRAME = {n: 2 for n in ("cftrim1", "cftrim2", "cftrim_off", "cfv", "inlay_off", "dbit1", "dbit2", "dbit4", "void", "gem1", "gem2", "gem3", "gem_off", "dtooth")}
-FRAME |= {f"storm{i}": 3 for i in range(1, 9)} | {"storm_line_off": 3} | {f"crglass{i}": 1 for i in range(1, 6)} | {"crownglass_off": 1} | LAMP
+FRAME = {n: 2 for n in ("cftrim1", "cftrim2", "cftrim_off", "cfr", "cfg", "cfv", "cfo", "cfwhite", "inlay_off", "void", "gem1", "gem2", "gem3", "gem_off")}
+FRAME |= {f"maw{k}{i}": 2 for k in ("fang", "root") for i in range(1, 6)} | {f"hide{i}": 2 for i in range(1, 6)}
+FRAME |= {f"storm{i}": 3 for i in range(1, 9)} | {"storm_line_off": 3} | {f"crglass{i}": 1 for i in range(1, 6)} | {"crownglass_off": 1} | UMBRAL
 # The line of light around a part: the color of its tier
-LIGHT = {"cftrim1": (196, 140, 255), "cftrim2": (255, 170, 80), "cfv": (196, 140, 255), "dbit1": (220, 235, 255), "dbit2": (255, 236, 150), "dbit4": (214, 150, 255)}
+LIGHT = {"cftrim1": (196, 140, 255), "cftrim2": (255, 170, 80)}
 LIGHT |= {f"storm{i}": c for i, c in enumerate([(255, 170, 60), (150, 180, 220), (240, 150, 190), (90, 140, 255), (80, 240, 170), (220, 220, 220), (220, 110, 255), (255, 90, 90)], 1)}
 
 
@@ -83,15 +84,15 @@ def lit(im, w, color):
     return out
 
 
-def connected(im, edge, w, deep=False):
+def connected(im, edge, w, deep=False, corners=True, inside=None):
     """Four tiles, as LDLib reads them: no edge, left and right, top and bottom, only the inner corners"""
-    middle, sheet = field(im, w, deep), Image.new("RGBA", (32, 32))
+    middle, sheet = inside or field(im, w, deep), Image.new("RGBA", (32, 32))
     for k in range(4):
         t = middle.copy()
         for y in range(16):
             for x in range(16):
                 side, end = not w <= x <= 15 - w, not w <= y <= 15 - w
-                if k == 1 and side or k == 2 and end or k == 3 and side and end:
+                if k == 1 and side or k == 2 and end or k == 3 and corners and side and end:
                     t.putpixel((x, y), edge.getpixel((x, 8) if k == 1 else (8, y) if k == 2 else (x, y)))
         sheet.paste(t, (k % 2 * 16, k // 2 * 16))
     return sheet
@@ -103,14 +104,21 @@ def casings(gregtech):
     for n, w in FRAME.items():
         im = Image.open(OWN / f"{n}.png").convert("RGBA")
         edge = lit(im, w, LIGHT[n]) if n in LIGHT else im
+        plain = OWN / f"{n}_in.png"  # a skin that joins as it is, without its rim
+        plain = Image.open(plain).convert("RGBA") if plain.exists() else None
         at = f"sithcompanion/textures/block/m/{n}"
-        put("casings", f"{at}_ctm.png", connected(im, edge, w, n.startswith(("cftrim", "dbit", "dtooth"))))
+        put("casings", f"{at}_ctm.png", connected(im, edge, w, n.startswith(("cftrim", "umbral_casing", "umbral_plate", "umbral_trim", "umbral_lens", "umbral_edge")), inside=plain))
         put("casings", f"{at}.png.mcmeta", {"ldlib": {"connection": f"sithcompanion:block/m/{n}_ctm"}})
         put("casings", f"{at}.png", edge)
-    # The other casings of GregTech connect already. This glass keeps a bar in every block.
+    # The other casings of GregTech connect already. Its glass keeps a bar in every block, and its frame falls apart on steps: one thin line instead.
     glass = "block/casings/transparent/laminated_glass"
     im = picture(gregtech, f"assets/gtceu/textures/{glass}.png").crop((0, 0, 16, 16))
-    put("casings", f"gtceu/textures/{glass}_ctm.png", connected(im, im, 3, True))
+    pane = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    for n in range(16):
+        for at in ((n, 0), (n, 15), (0, n), (15, n)):
+            pane.putpixel(at, im.getpixel(at))
+    put("casings", f"gtceu/textures/{glass}_ctm.png", connected(pane, pane, 1, corners=False))
+    put("casings", f"gtceu/textures/{glass}.png", pane)
     put("casings", f"gtceu/textures/{glass}.png.mcmeta", {"ldlib": {"connection": f"gtceu:{glass}_ctm"}})
 
 

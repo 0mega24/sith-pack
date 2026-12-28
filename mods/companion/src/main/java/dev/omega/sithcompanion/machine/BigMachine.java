@@ -204,7 +204,7 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
             level.getServer().tell(new TickTask(level.getServer().getTickCount() + 1, () -> recipeLogic.setWorkingEnabled(true)));
     }
 
-    /** GregTech sleeps until an item changes. Mana, source and a drill that starts are no items: look again four times a second. */
+    /** GregTech sleeps until an item changes. Mana and source are no items: look again four times a second. */
     @Override
     public boolean keepSubscribing() {
         return true;
