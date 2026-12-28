@@ -200,7 +200,7 @@ The four Tier4 numbers cut the work during the game start by a quarter, so the g
 
 ![Small marks on potions, machines and gear](docs/images/item-marks.webp)
 
-The server sends a required resource pack (about 1.2 MB) with the item textures, item names and the three looks below.
+The server sends a required resource pack (about 1.5 MB) with the item textures, item names and the four looks below.
 Accept it once. You download it again only when it changes, and Sith Companion keeps it loaded, so joining and leaving
 the server does not reload the textures.
 
@@ -210,6 +210,8 @@ Each look is also a separate resource pack:
   assets/sithcompanion/enchanted_books.json.
 - sithcraft-clear: a smaller, lower shield and totem in the hand, and a see-through pumpkin.
 - sithcraft-casings: joined casings on the big machines.
+- sithcraft-ae2-dark: dark blocks, cable parts and terminals for AE2 and 13 add-ons. Lights, screens, crystals and
+  cable colors stay. Made after AE2 Dark Mode by Ridanisaurus (CC BY-NC-SA 4.0).
 
 In single player, switch each pack on separately in Options, Resource Packs. The small marks on items have switches in
 config/sithcompanion-client.toml.
