@@ -11,6 +11,8 @@ What is new for players. The version is in `pack/pack.toml`. `make release` take
 - In this version, switch it on once in Options, Resource Packs. With the next server update, it is part of the
   server's resource pack and is on for everybody there.
 - Made after AE2 Dark Mode by Ridanisaurus (Minecraft 1.21, CC BY-NC-SA 4.0), fitted to AE2 for 1.20.1.
+- Bounties and shop trades no longer show a pop-up in the corner each time you finish one; other quests still do.
+  On the server this starts with its next update.
 
 ## 0.8.4
 
