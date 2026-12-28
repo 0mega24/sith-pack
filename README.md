@@ -7,7 +7,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 290 (264 on a server) | 3,347 | 4,252 | 1.20.1, Forge 47.4.0 | up to 6 GB for the game |
+| 293 (267 on a server) | 3,365 | 4,252 | 1.20.1, Forge 47.4.0 | up to 6 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
