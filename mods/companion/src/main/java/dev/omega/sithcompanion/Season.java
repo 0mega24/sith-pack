@@ -24,7 +24,7 @@ public final class Season {
         if (md == 703 || md == 704) return "july";
         if (md >= 1029 && md <= 1031) return "halloween";
         if (day.equals(day.with(Month.NOVEMBER).with(TemporalAdjusters.dayOfWeekInMonth(4, DayOfWeek.THURSDAY)))) return "thanksgiving";
-        return md >= 1224 && md <= 1226 ? "christmas" : null;
+        return md >= 1224 || md <= 106 ? "christmas" : null; // until Epiphany
     }
 
     /** Every chest asks for this in every frame; the look is worked out once a day. */

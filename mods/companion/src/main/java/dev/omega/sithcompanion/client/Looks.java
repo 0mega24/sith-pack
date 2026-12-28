@@ -5,6 +5,7 @@ import com.google.common.cache.CacheBuilder;
 import com.gregtechceu.gtceu.api.GTValues;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.BufferBuilder;
+import com.mojang.logging.LogUtils;
 import dev.omega.sithcompanion.Companion;
 import dev.omega.sithcompanion.Config;
 import dev.shadowsoffire.apotheosis.adventure.affix.AffixHelper;
@@ -107,6 +108,14 @@ public final class Looks {
         @SubscribeEvent
         public static void layer(FMLClientSetupEvent e) {
             e.enqueueWork(() -> ItemBlockRenderTypes.setRenderLayer(ForgeRegistries.BLOCKS.getValue(Companion.id("crownglass")), RenderType.translucent()));
+            // McJtyLib has a setting for each color of its screens but never applies them: it forgot to register the listener.
+            if (ModList.get().isLoaded("mcjtylib")) e.enqueueWork(() -> {
+                try {
+                    Class.forName("mcjty.lib.base.StyleConfig").getMethod("updateColors").invoke(null);
+                } catch (ReflectiveOperationException x) {
+                    LogUtils.getLogger().warn("The screens of McJtyLib keep their own colors", x);
+                }
+            });
         }
     }
 

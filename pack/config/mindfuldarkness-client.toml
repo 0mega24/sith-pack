@@ -1,0 +1,30 @@
+#Print menu type to game chat whenever a new menu screen is opened. Intended for finding menu types to be added to "menu_blacklist".
+debug_container_types = false
+#Print screen identifier to game chat or log file whenever a new screen is opened. Intended for finding screens to be added to "font_color_blacklist".
+debug_all_screens = false
+#Exclude certain menus from showing the dark mode switcher. Useful when the box intersects other screen elements.
+menu_blacklist = []
+#Specifies gui paths and resources to darken.
+#End a path using '*' as a wildcard char to include every file (no nested directories) from that directory.
+#Begin with a namespace or skip namespace to apply to all namespaces.
+#Begin with '!' to exclude matches, list those exclusions after entries that would otherwise include them.
+paths = ["textures/gui/*", "!minecraft:textures/gui/icons.png", "!minecraft:textures/gui/options_background.png", "!minecraft:textures/gui/book.png", "textures/gui/container/*", "minecraft:textures/gui/container/creative_inventory/*", "trinkets:textures/gui/slots/*", "craftingtweaks:gui.png", "dankstorage:textures/container/gui/*", "!modmenu:textures/gui/mod_configuration.png", "!dynamiccrosshair:textures/gui/crosshairs.png", "quark:textures/misc/backpack_gui.png", "quark:textures/misc/matrix_enchanting.png", "quark:textures/misc/shulker_widget.png", "advanced_ae:textures/guis/*", "ae2:textures/guis/megacells/*", "ae2:textures/wtlib/guis/*", "appliedtacz:textures/guis/*", "expatternprovider:textures/guis/*", "avaritia:textures/gui/chest/*", "avaritia:textures/gui/craft/*", "avaritia:textures/gui/jei/*", "avaritia:textures/gui/machine/*", "avaritia:textures/gui/portable/*", "botanicalextramachinery:textures/gui/inventory_modules/*", "brandonscore:textures/gui/light/*", "codechickenlib:textures/gui/dynamic/*", "draconicevolution:textures/gui/light/*", "gtceu:textures/gui/base/*", "gtceu:textures/gui/tab/*", "jei:textures/gui/sprites/*", "minecraft:textures/gui/advancements/*", "neoecoae:textures/gui/jei/*", "neoecoae:textures/gui/storage/*", "polylib:textures/*", "polylib:textures/gui/dynamic/*", "polylib:textures/gui/widgets/*", "productivebees:textures/gui/jei/*", "relics:textures/gui/description/ability/*", "relics:textures/gui/description/relic/*", "simplemagnets:textures/*", "trashcans:textures/*", "waystones:textures/gui/jei/*", "waystones:textures/gui/menu/*", "mekanism:gui/*", "mekanism:gui/bar/*", "mekanism:gui/button/*", "mekanism:gui/progress/*", "mekanism:gui/slot/*", "mekanism:gui/switch/*", "mekanism:gui/tabs/*", "mekanismgenerators:gui/button/*", "evolvedmekanism:gui/slot/*", "bloodmagic:gui/jei/*", "brandonscore:textures/gui/slots/*", "polylib:textures/gui/slots/*", "ae2:textures/guis/*", "justdirethings:textures/gui/sprites/*", "brandonscore:textures/gui/dark/slot.png", "brandonscore:textures/gui/dark/slot_large.png", "!ftbquests:textures/gui/*", "!ftblibrary:textures/gui/*", "!ftbteams:textures/gui/*", "!sithcompanion:textures/gui/*", "!minecraft:textures/gui/bars.png", "!botania:textures/gui/boss_bar.png", "!botania:textures/gui/hud_icons.png", "!botania:textures/gui/mana_hud.png", "!ars_nouveau:textures/gui/manabar_gui_border.png", "!ars_nouveau:textures/gui/manabar_gui_grayscale.png", "!ars_nouveau:textures/gui/manabar_gui_mana.png", "!artifacts:textures/gui/icons.png", "!draconicevolution:textures/gui/hud.png", "!hostilenetworks:textures/gui/deep_learner_hud.png", "!ironjetpacks:textures/gui/hud.png", "!moreartifacts:textures/gui/fill_bar.png", "!moreartifacts:textures/gui/teleport_bar.png", "!evilcraft:textures/gui/overlay.png"]
+#Do not add the dark mode toggle buttons to the top of every menu.
+hide_in_game_switcher = false
+#Screens to add a dark mode toggle button to, so that toggling is possible outside of inventory menus.
+#Allowed Values: NONE, TITLE_SCREEN, PAUSE_SCREEN, BOTH
+dark_mode_toggle_screens = "BOTH"
+#Exclude certain screens from being affected by any text color alterations.
+font_color_blacklist = ["chat_screen.title", "sign.edit", "hanging_sign.edit", "book.edit", "book.view"]
+#Use a dark theme for the configuration screens.
+dark_theme = true
+#Percentage of original interface brightness to apply.
+#Range: 0.0 ~ 1.0
+texture_darkness = 0.5
+#The minimum brightness value of font while dark mode is enabled.
+#Range: 0.0 ~ 1.0
+font_brightness = 0.75
+#Algorithm selector for darkening interface pixels.
+#Allowed Values: GRAYSCALE_AND_HSP, HSP, GRAYSCALE_AND_HSL, HSL, GRAYSCALE_AND_LINEAR, LINEAR
+darkening_algorithm = "GRAYSCALE_AND_HSP"
+

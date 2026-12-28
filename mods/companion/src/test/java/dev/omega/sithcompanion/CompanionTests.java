@@ -117,7 +117,7 @@ public class CompanionTests {
 
     @GameTest(template = "box")
     public static void chestsKnowTheDay(GameTestHelper t) {
-        for (String line : List.of("2026-12-25 christmas", "2026-12-23 null", "2026-12-31 new_year", "2027-01-01 new_year", "2027-02-14 valentine",
+        for (String line : List.of("2026-12-25 christmas", "2026-12-23 null", "2026-12-30 christmas", "2027-01-02 christmas", "2027-01-06 christmas", "2027-01-07 null", "2026-12-31 new_year", "2027-01-01 new_year", "2027-02-14 valentine",
             "2027-03-28 easter", "2027-03-26 easter", "2027-03-25 null", "2028-04-16 easter", "2029-04-01 fools", "2027-05-04 sith", "2027-07-04 july",
             "2027-10-31 halloween", "2026-11-26 thanksgiving", "2027-11-25 thanksgiving", "2027-11-26 null", "2027-08-10 null")) {
             String[] p = line.split(" ");
