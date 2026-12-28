@@ -41,11 +41,11 @@ To change the tier, see [Upgrade a machine](index.md#tiers).
 
 | Block | Amount |
 | --- | --- |
-| <ItemLink id="ae2:smooth_sky_stone_block" /> | 618 |
-| <ItemLink id="minecraft:polished_blackstone" /> | 574 |
-| <ItemLink id="sithcompanion:cftrim" /> | 340 |
-| <ItemLink id="sithcompanion:inlay" /> | 321 |
-| <ItemLink id="gtceu:atomic_casing" /> | 62 |
+| <ItemLink id="ae2:smooth_sky_stone_block" /> | 786 |
+| <ItemLink id="minecraft:polished_blackstone" /> | 670 |
+| <ItemLink id="sithcompanion:cftrim" /> | 416 |
+| <ItemLink id="sithcompanion:inlay" /> | 305 |
+| <ItemLink id="gtceu:atomic_casing" /> | 78 |
 | <ItemLink id="draconicevolution:draconium_block" /> | 24 |
 
 ## Crafting

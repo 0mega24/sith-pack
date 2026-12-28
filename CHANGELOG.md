@@ -8,8 +8,9 @@ What is new for players. The version is in `pack/pack.toml`. `make release` take
 - The World Drill is removed. Its controller becomes a Starwringer controller, Bore Heads become Star Lenses of the
   same tier, line blocks become Umbral Cutting Edge, lamps become Ashen Blade Trim. Other blocks stay. Blood crystal
   blocks from old Blood Maws become hide blocks.
-- The Confluence has a new shape: a flower with four wide petals and four upright petals around a floating seed head.
-  The lowest tier needs 24 draconium blocks (was 48). Recipes and tiers are unchanged.
+- The Confluence has a new shape: a closing flower bud on an octagonal base. Eight pointed petals in two layers of four
+  curl their tips inward. In the middle floats a folded skin that flows slowly, in two colors that change with the tier.
+  Each tier needs 24 tier blocks (was 48). Recipes and tiers are unchanged.
 - The Blood Maw has a new shape: ten curved teeth around a pool of blood, open in front. It takes 20 slate blocks (was
   12).
 - A Confluence or Blood Maw built before this version does not match the new shape. Break it and build it again; you
