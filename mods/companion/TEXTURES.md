@@ -38,6 +38,7 @@ Mekanism, Powah, Extended Crafting and Mojang. The originals keep their licenses
 | Powah blazing crystal | hplas1, hplas2, hplas3, hplas4, hplas5, hplas6, hplas7, hplas8 |
 | Powah blazing crystal in a dark GregTech casing, tier color | umbral_edge1, umbral_edge2, umbral_edge3, umbral_edge4, umbral_lens1, umbral_lens2, umbral_lens3, umbral_lens4 |
 | Powah blazing crystal, orange | cfo |
+| the middle and the arrows of the hatch it belongs to, without its frame | block/hatch/*_on |
 | a darker copy of the block it belongs to | bark_off, blossom_off, cftrim_off, crownglass_off, crystal_off, etdy_top, etlh_top, etly_top, etmh_top, etmy_top, fang_off, gem_off, hide_off, inlay_off, leaf_off, petal_off, plasma_off, seam_off, storm_line_off, trim_off, umbral_edge_off, winding_off |
 | bone block, stained with blood | mawroot1, mawroot2, mawroot3, mawroot4, mawroot5 |
 | bone block, tinted by the slate | mawfang1, mawfang2, mawfang3, mawfang4, mawfang5 |

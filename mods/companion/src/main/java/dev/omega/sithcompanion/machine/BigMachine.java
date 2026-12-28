@@ -41,6 +41,9 @@ import java.util.WeakHashMap;
 public class BigMachine extends WorkableElectricMultiblockMachine implements IMachineLife, IInteractedMachine {
     protected static final ManagedFieldHolder MANAGED_FIELD_HOLDER = new ManagedFieldHolder(BigMachine.class, WorkableElectricMultiblockMachine.MANAGED_FIELD_HOLDER);
 
+    /** The order of the casings in the block state of a hatch. */
+    private static final List<String> IDS = List.of("storm", "horizon", "core", "wringer", "tree", "crown", "maw", "lotus", "spire", "conf");
+
     public final Design design;
     @Persisted
     @DescSynced
@@ -123,14 +126,28 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
                 left++;
                 continue;
             }
-            // past Level.setBlock: there GregTech would break up the machine and lose what it works on
-            BlockState was = level.getBlockState(p), now = parts[to].defaultBlockState();
-            level.getChunkAt(p).setBlockState(p, now, false);
-            level.sendBlockUpdated(p, was, now, Block.UPDATE_CLIENTS);
+            quietly(level, p, parts[to].defaultBlockState());
             if (!player.isCreative()) ItemHandlerHelper.giveItemToPlayer(player, new ItemStack(old));
             done++;
         }
         return new int[] {done, left};
+    }
+
+    /** Past Level.setBlock: there GregTech would break up the machine and lose what it works on. */
+    private static void quietly(ServerLevel level, BlockPos p, BlockState now) {
+        BlockState was = level.getBlockState(p);
+        level.getChunkAt(p).setBlockState(p, now, false);
+        level.sendBlockUpdated(p, was, now, Block.UPDATE_CLIENTS);
+    }
+
+    /** Hatches for mana and source take the casing of the machine, as those of GregTech do. */
+    private void clothe(ServerLevel level, boolean on) {
+        int casing = on ? IDS.indexOf(design.id) + 1 : 0;
+        for (BlockPos p : places("hatch")) {
+            if (!level.isLoaded(p)) continue;
+            BlockState s = level.getBlockState(p);
+            if (s.hasProperty(Tank.CASING) && s.getValue(Tank.CASING) != casing) quietly(level, p, s.setValue(Tank.CASING, casing));
+        }
     }
 
     private static boolean take(Inventory from, Block what) {
@@ -180,7 +197,9 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
 
     @Override
     public void onMachineRemoved() {
-        if (getLevel() instanceof ServerLevel level) field(level, false);
+        if (!(getLevel() instanceof ServerLevel level)) return;
+        field(level, false);
+        clothe(level, false);
     }
 
     /** Where hatches for mana and source stand: any place of the plain casing. Looked up when the machine is complete. */
@@ -240,6 +259,7 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
         look = measure(level);
         dress(level, look);
         field(level, true);
+        clothe(level, true);
         tanks = places("hatch").stream().filter(p -> level.getBlockEntity(p) instanceof Tank).toList();
     }
 
@@ -252,6 +272,7 @@ public class BigMachine extends WorkableElectricMultiblockMachine implements IMa
             if (isFormed()) return;
             field(level, false);
             if (level.isLoaded(getPos())) dress(level, 0);
+            clothe(level, false);
         }));
     }
 
