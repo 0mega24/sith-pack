@@ -219,7 +219,7 @@ config/sithcompanion-client.toml.
 In an empty folder with a Forge 47.4.0 server and Java 17:
 
 ```sh
-java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/0mega24/sithcraft/main/pack/pack.toml
+java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/0mega24/sithcraft/release/pack/pack.toml
 ```
 
 It fetches the 264 mods a server needs. Run it before each start, so the server has the same version as the players. Give
