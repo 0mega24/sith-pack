@@ -15,7 +15,7 @@ from pathlib import Path
 PACK = "https://raw.githubusercontent.com/0mega24/sithcraft/main/pack/pack.toml"
 BOOT = "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
 BOOT_SHA256 = "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c"
-MEMORY = 4096  # MB
+MEMORY = 2048, 6144  # MB, what Java takes at the start and the most it may take
 # The second compiler of Java waits for code that is really busy: a quarter less work at the start. Equal texts share memory.
 JAVA_ARGS = (
     "-XX:+UseStringDeduplication -XX:Tier4InvocationThreshold=20000 -XX:Tier4MinInvocationThreshold=2400"
@@ -37,8 +37,8 @@ InstanceType=OneSix
 name=Sithcraft
 iconKey=sithcraft
 OverrideMemory=true
-MinMemAlloc={MEMORY}
-MaxMemAlloc={MEMORY}
+MinMemAlloc={MEMORY[0]}
+MaxMemAlloc={MEMORY[1]}
 OverrideJavaArgs=true
 JvmArgs={JAVA_ARGS}
 OverrideCommands=true

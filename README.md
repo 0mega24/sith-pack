@@ -7,7 +7,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 290 (264 on a server) | 3,347 | 4,252 | 1.20.1, Forge 47.4.0 | 4 GB for the game |
+| 290 (264 on a server) | 3,347 | 4,252 | 1.20.1, Forge 47.4.0 | up to 6 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
@@ -172,24 +172,29 @@ The builds in the quest book are lit with
 
 ### Memory
 
-| Where you play            | Maximum memory |
-|---------------------------|----------------|
-| Server, on a small laptop | 3072 MB        |
-| Server                    | 4096 MB        |
-| Single player             | 5120 MB        |
+A new install sets minimum memory to 2048 MB and maximum memory to 6144 MB. That fits both a server and single player,
+so most players change nothing.
 
-4 GB for the game is enough on a server. For single player, use 5 GB (5120 MB). On a laptop with 16 GB or less,
-3 GB (3072 MB) is enough if you play on a server. The start is only a few seconds slower. Do not go below 3 GB.
+In a test, 4 GB was enough on a server; single player wants 5 GB. On a laptop with 16 GB or less whose memory is
+usually quite full, set the maximum to 3072 MB if you only play on a server. Never go below 3 GB. Java and the graphics
+driver use memory on top of the maximum. Measured with shaders off: with 3 GB the whole game takes about 5.5 GB, with
+4 GB about 7 GB.
 
-Set the minimum memory to 512 MB, so the game takes only what it needs. Java and the graphics driver use memory
-outside of the maximum: with 3 GB and shaders off the whole game takes about 5.5 GB, with 4 GB about 7 GB.
-
-Older installs keep their own setting: in Prism, right click the instance, Edit, Settings, Java. Set maximum memory
-to the size from the table, set minimum memory to 512 MB, and add these Java arguments, which make the start faster:
+Older installs keep their own setting. Change it in Prism: right click the instance, Edit, Settings, Java. Set the
+memory as above and add these Java arguments:
 
 ```
 -XX:+UseStringDeduplication -XX:Tier4InvocationThreshold=20000 -XX:Tier4MinInvocationThreshold=2400 -XX:Tier4CompileThreshold=60000 -XX:Tier4BackEdgeThreshold=160000
 ```
+
+| Argument                      | What it does                                                                         |
+|-------------------------------|--------------------------------------------------------------------------------------|
+| `-Xms`                        | Minimum memory, set by Prism. What Java reserves at the start.                       |
+| `-Xmx`                        | Maximum memory, set by Prism. The most the game's data may use.                      |
+| `-XX:+UseStringDeduplication` | Java keeps equal texts only once. Saves memory.                                      |
+| `-XX:Tier4...` (4 numbers)    | Java translates busy code fast, later with more effort. These delay the second time. |
+
+The four Tier4 numbers cut the work during the game start by a quarter, so the game starts faster.
 
 ## Resource packs
 
