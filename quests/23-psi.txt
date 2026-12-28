@@ -158,9 +158,9 @@ core_make | Fusion Core | Burns the fuels of every mod for power. Power out. Fue
 core_use | First Light | Fuel for the Fusion Core. At tier 1, four blazing crystals burn for 10 seconds at 16,384 EU/t. At tier 3, a nether star gives 65,536 EU/t. A stronger energy output hatch lets more fuel burn at once. | check | minecraft:experience_bottle*4 | xp=5 from=core_make icon=gtceu:sith_core
 core_fuse | Stellar Netherite | At tier 5, 16 scrap and 64 glowstone dust fuse into 5 netherite ingots. No gold, and it pays you in power. | minecraft:netherite_ingot*5 | minecraft:nether_star | xp=30 from=core_use
 -~ Under the ground
-wringer_make | Starwringer | Pulls raw ores from a star held in four blades. Power and Drilling Fluid in. One sample in, raw ores out. The sample stays. | gtceu:sith_wringer | gtceu:hv_electric_motor*2 | xp=16 shape=gear size=1.5 from=bigm_tier
-wringer_use | Ore from Ore | Insert one raw iron. You get iron, nickel and tin, and the raw iron stays. | minecraft:raw_iron*64 | minecraft:experience_bottle*4 | xp=5 from=wringer_make
-wringer_deep | The Deep Vein | Fit 27 Netherite Star Lenses. Tier 3 reaches ancient debris, draconium and tungsten. | sithcompanion:umbral_lens_3*27 | minecraft:ancient_debris*4 | xp=20 from=wringer_use
+drill_make | Starwringer | Pulls raw ores from a star held in four blades. Power and Drilling Fluid in. One sample in, raw ores out. The sample stays. | gtceu:sith_wringer | gtceu:hv_electric_motor*2 | xp=16 shape=gear size=1.5 from=bigm_tier
+drill_use | Ore from Ore | Insert one raw iron. You get iron, nickel and tin, and the raw iron stays. | minecraft:raw_iron*64 | minecraft:experience_bottle*4 | xp=5 from=drill_make
+drill_deep | The Deep Vein | Fit 27 Netherite Star Lenses. Tier 3 reaches ancient debris, draconium and tungsten. | sithcompanion:umbral_lens_3*27 | minecraft:ancient_debris*4 | xp=20 from=drill_use
 -~ Things that grow
 tree_make | Harvest Tree | Grows crops, trees and essences. Water in. Seed in, harvest out. No power. | gtceu:sith_tree | mysticalagriculture:inferium_essence*32 | xp=10 shape=gear size=1.5 from=bigm_tier
 tree_use | Low-Hanging Fruit | Insert an oak sapling and add water. | minecraft:oak_log*64 | minecraft:experience_bottle*4 | xp=5 from=tree_make
