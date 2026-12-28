@@ -36,6 +36,9 @@ const WORK = [
   ["storm", "core_l6", 4, 7680, 15, [], ["4x neoecoae:computation_parallel_core_l4", "2x neoecoae:superconducting_processor"], [], ["2x neoecoae:computation_parallel_core_l6"], [], {}, 0],
   ["storm", "core_l9", 6, 30720, 20, [], ["4x neoecoae:computation_parallel_core_l6", "2x neoecoae:superconducting_processor"], [], ["2x neoecoae:computation_parallel_core_l9"], [], {}, 0],
   ["storm", "crystal_matrix", 6, 30720, 20, [], ["8x avaritia:diamond_lattice", "2x minecraft:nether_star", "ae2:singularity"], [], ["5x avaritia:crystal_matrix_ingot"], [], {}, 0],
+  ["storm", "spark", 1, 120, 5, [], ["4x minecraft:blaze_powder", "8x minecraft:gold_nugget", "botania:pixie_dust"], [], ["4x botania:spark"], [], {"mana": 5000}, 0],
+  ["storm", "corporea_spark", 2, 480, 5, [], ["4x botania:spark", "2x botania:pixie_dust", "4x minecraft:ender_pearl"], [], ["4x botania:corporea_spark"], [], {"mana": 10000}, 0],
+  ["storm", "trident", 3, 1920, 20, [], ["4x minecraft:prismarine_shard", "2x minecraft:diamond", "2x ars_nouveau:water_essence"], [], ["minecraft:trident"], [], {"source": 5000}, 0],
   ["horizon", "matter", 1, 480, 5, [], ["64x minecraft:cobblestone"], [], ["ae2:matter_ball"], [], {}, 0],
   ["horizon", "sky_stone", 1, 480, 10, [], ["16x minecraft:obsidian", "ae2:matter_ball"], [], ["16x ae2:sky_stone_block"], [], {}, 0],
   ["horizon", "netherite", 1, 480, 10, [], ["6x minecraft:netherite_scrap", "6x minecraft:gold_ingot"], [], ["2x minecraft:netherite_ingot"], [], {}, 0],
@@ -82,6 +85,9 @@ const WORK = [
   ["horizon", "induction_infinite", 7, 122880, 30, [], ["6x mekanism_extras:supreme_induction_cell", "mekanism_extras:infinite_energy_cube", "8x ae2:singularity"], [], ["mekanism_extras:infinite_induction_cell"], [], {}, 0],
   ["horizon", "quantum_alloy", 5, 30720, 15, [], ["4x advanced_ae:shattered_singularity", "2x ae2:singularity", "4x minecraft:copper_ingot"], [], ["2x advanced_ae:quantum_alloy"], [], {}, 0],
   ["horizon", "neutron_ingot", 8, 491520, 30, [], ["gtceu:neutronium_ingot", "2x ae2:singularity"], [], ["4x avaritia:neutron_ingot"], [], {}, 0],
+  ["horizon", "void_jar", 2, 1920, 10, [], ["ars_nouveau:source_jar", "2x ae2:matter_ball"], [], ["ars_nouveau:void_jar"], [], {"source": 2000}, 0],
+  ["horizon", "black_hole", 4, 7680, 20, [], ["3x botania:elementium_ingot", "botania:gaia_ingot", "ae2:singularity"], [], ["botania:black_hole_talisman"], [], {"mana": 100000}, 0],
+  ["horizon", "magic_singularity", 4, 7680, 20, [], [], [], ["ae2:singularity"], [], {"mana": 5000000, "source": 250000}, 4],
   ["core", "glowstone", 1, -8192, 10, [], ["8x minecraft:glowstone"], [], [], [], {}, 0],
   ["core", "blazing", 1, -16384, 10, [], ["4x powah:crystal_blazing"], [], [], [], {}, 0],
   ["core", "coal", 1, -16384, 10, [], ["sithcompanion:coal_1"], [], [], [], {}, 0],
@@ -301,6 +307,15 @@ const WORK = [
   ["lotus", "crimson", 4, 0, 20, [], ["2x botanicalextramachinery:shadow_ingot", "4x botania:gaia_ingot", "5x botanicalextramachinery:saffron_ingot"], [], ["2x botanicalextramachinery:crimson_ingot"], [], {"mana": 2500000}, 0],
   ["lotus", "aureate", 4, 0, 30, [], ["5x botanicalextramachinery:crimson_ingot", "4x botania:gaia_ingot"], [], ["2x botanicalextramachinery:aureate_ingot"], [], {"mana": 3000000}, 0],
   ["lotus", "mazarine", 4, 0, 30, [], ["5x botanicalextramachinery:aureate_ingot", "4x botania:gaia_ingot"], [], ["2x botanicalextramachinery:mazarine_ingot"], [], {"mana": 6000000}, 0],
+  ["lotus", "burn_coal", 1, 0, 5, [], ["32x minecraft:coal"], [], [], [], {"mana_out": 60000}, 0],
+  ["lotus", "wool", 1, 0, 5, [], ["32x #minecraft:wool"], [], [], [], {"mana_out": 40000}, 0],
+  ["lotus", "cake", 1, 0, 5, [], ["4x minecraft:cake"], [], [], [], {"mana_out": 60000}, 0],
+  ["lotus", "lava", 1, 0, 5, [], [], ["4000 minecraft:lava"], [], [], {"mana_out": 60000}, 0],
+  ["lotus", "tnt", 2, 0, 5, [], ["16x minecraft:tnt"], [], [], [], {"mana_out": 150000}, 0],
+  ["lotus", "carrot", 2, 0, 5, [], ["32x minecraft:golden_carrot"], [], [], [], {"mana_out": 250000}, 0],
+  ["lotus", "experience", 2, 0, 5, [], ["32x minecraft:experience_bottle"], [], [], [], {"mana_out": 150000}, 0],
+  ["lotus", "star", 3, 0, 20, [], ["minecraft:nether_star"], [], [], [], {"mana_out": 2000000}, 9],
+  ["lotus", "supremium", 4, 0, 10, [], ["16x mysticalagriculture:supremium_essence"], [], [], [], {"mana_out": 4000000}, 0],
   ["spire", "source_gem", 1, 0, 5, [], ["4x minecraft:amethyst_shard", "4x minecraft:lapis_lazuli"], [], ["8x ars_nouveau:source_gem"], [], {"source": 400}, 0],
   ["spire", "sourcestone", 1, 0, 5, [], ["32x minecraft:deepslate", "ars_nouveau:source_gem"], [], ["32x ars_nouveau:sourcestone"], [], {}, 0],
   ["spire", "fiber", 1, 0, 5, [], ["4x ars_nouveau:magebloom"], [], ["20x ars_nouveau:magebloom_fiber"], [], {"source": 200}, 0],
@@ -332,6 +347,10 @@ const WORK = [
   ["spire", "tribute", 3, 0, 30, [], ["4x ars_nouveau:wilden_horn", "4x ars_nouveau:wilden_spike", "4x ars_nouveau:wilden_wing", "minecraft:nether_star"], [], ["2x ars_nouveau:wilden_tribute"], [], {"source": 20000}, 0],
   ["spire", "totem", 3, 0, 30, [], ["2x minecraft:gold_block", "2x minecraft:emerald", "4x ars_nouveau:abjuration_essence"], [], ["minecraft:totem_of_undying"], [], {"source": 10000}, 0],
   ["spire", "entangled", 3, 0, 20, [], ["2x ae2:singularity", "4x ars_nouveau:manipulation_essence"], [], ["4x ae2:quantum_entangled_singularity"], [], {"source": 5000}, 0],
+  ["spire", "berries", 1, 0, 5, [], ["32x ars_nouveau:sourceberry_bush"], [], [], [], {"source_out": 4000}, 0],
+  ["spire", "archwood", 1, 0, 5, [], ["32x #forge:logs/archwood"], [], [], [], {"source_out": 8000}, 0],
+  ["spire", "carrot", 2, 0, 5, [], ["32x minecraft:golden_carrot"], [], [], [], {"source_out": 12000}, 0],
+  ["spire", "star", 3, 0, 20, [], ["minecraft:nether_star"], [], [], [], {"source_out": 100000}, 9],
   ["conf", "trio", 1, 0, 10, [], ["botania:mana_powder", "ars_nouveau:source_gem", "bloodmagic:blankslate"], [], ["4x bloodmagic:arcaneashes", "2x botania:pixie_dust"], [], {}, 0],
   ["conf", "mana", 1, 0, 10, [], ["bloodmagic:weakbloodshard", "2x ars_nouveau:source_gem"], ["1000 bloodmagic:life_essence_fluid"], [], [], {"mana_out": 80000}, 0],
   ["conf", "source", 1, 0, 10, [], ["bloodmagic:weakbloodshard", "2x botania:mana_powder"], [], [], [], {"mana": 20000, "source_out": 8000}, 0],
@@ -374,7 +393,7 @@ ServerEvents.recipes(e => {
     // what higher tiers add. out1, out2...: how many of the outputs a tier gives
     let upTo = more ? [1, 2, 3, 4].map(t => t < tier ? 0 : (out = out.concat(more[t] || [])).length) : []
     // one mod taken out of the pack must not take all other recipes with it
-    let gone = keep.concat(items, out).find(i => Item.of(i).isEmpty()) || fluids.concat(outFluids).find(f => fluid(f).isEmpty())
+    let gone = keep.concat(items, out).find(i => i.includes('#') ? Ingredient.of(i.split(' ').pop()).isEmpty() : Item.of(i).isEmpty()) || fluids.concat(outFluids).find(f => fluid(f).isEmpty())
     if (gone) return console.warn('Big machines: no ' + gone + ', skipped ' + m + '/' + id)
     let r = e.recipes.gtceu['sith_' + m]('sith:' + m + '/' + id).duration(time * 20)
     keep.forEach(i => r.notConsumable(i))
@@ -421,6 +440,7 @@ ServerEvents.recipes(e => {
   asm('8x ' + K + 'storm_line', 480, ['8x gtceu:black_large_metal_sheet', '4x gtceu:electrum_double_wire', '4x powah:steel_energized', '2x neoecoae:energized_crystal'])
   asm('8x ' + K + 'plasma', 1920, ['8x gtceu:black_large_metal_sheet', '8x powah:crystal_blazing', '4x ae2:sky_stone_block', '2x mekanism:ingot_refined_obsidian'])
   asm('4x ' + K + 'winding', 1920, ['4x gtceu:black_large_metal_sheet', '8x gtceu:annealed_copper_double_wire', '2x powah:steel_energized'])
+  asm('8x ' + K + 'coil_casing', 480, ['8x gtceu:black_large_metal_sheet', '8x gtceu:annealed_copper_double_wire'])
   asm('8x ' + K + 'umbral_casing', 120, ['8x gtceu:black_large_metal_sheet', '2x minecraft:obsidian', 'gtceu:steel_plate'])
   ;['plate', 'trim', 'ribs'].forEach(k => e.stonecutting(K + 'umbral_' + k, K + 'umbral_casing'))
   asm('8x ' + K + 'umbral_edge', 120, ['8x ' + K + 'umbral_casing', '2x powah:crystal_blazing', '4x gtceu:annealed_copper_double_wire'])
@@ -432,7 +452,7 @@ ServerEvents.recipes(e => {
   let motors = ['mv', 'hv', 'ev', 'iv'], steel = ['steel', 'stainless_steel', 'titanium', 'tungsten_steel'], bit = ['minecraft:diamond', 'powah:crystal_niotic', 'draconicevolution:draconium_ingot', 'draconicevolution:awakened_draconium_ingot']
   motors.forEach((v, i) => asm(K + 'umbral_lens_' + (i + 1), 120 * Math.pow(4, i), [i ? K + 'umbral_lens_' + i : K + 'umbral_casing', G + v + '_electric_motor', '4x gtceu:' + steel[i] + '_plate', '2x ' + bit[i]]))
   let up = (id, first, corner, side) => corner.forEach((m, i) => e.shaped(K + id + '_' + (i + 1), ['CSC', 'SMS', 'CSC'], { C: m, S: side[i], M: i ? K + id + '_' + i : first }))
-  up('slate_block', 'minecraft:polished_blackstone', ['blank', 'reinforced', 'infused', 'demon', 'ethereal'].map(s => 'bloodmagic:' + s + 'slate'), ['minecraft:redstone', 'minecraft:gold_ingot', 'evilcraft:dark_gem', 'botania:mana_diamond', 'botania:gaia_ingot'])
+  up('slate_block', 'minecraft:polished_blackstone', ['blank', 'reinforced', 'infused', 'demon', 'ethereal'].map(s => 'bloodmagic:' + s + 'slate'), ['minecraft:redstone', 'minecraft:gold_ingot', 'evilcraft:dark_gem', 'botania:mana_diamond', 'mythicbotany:alfsteel_ingot'])
   up('rune_core', 'ars_nouveau:smooth_sourcestone', ['ars_nouveau:source_gem', 'ars_nouveau:manipulation_essence', 'ars_elemental:mark_of_mastery'], ['botania:manasteel_ingot', 'botania:elementium_ingot', 'ars_nouveau:source_gem_block'])
 
   // hatches for mana and source. An input hatch becomes an output hatch, and back
