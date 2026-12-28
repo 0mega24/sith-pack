@@ -2,6 +2,12 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.8.6
+
+- The sun and moon dark mode buttons are hidden above inventories, in the pause menu and on the title screen.
+- Blocks that set a big machine's tier, like Block of Alfsteel, no longer show an extra tooltip line. The tiers are in the
+  guide, the multiblock preview and the controller screen.
+
 ## 0.8.5
 
 - New resource pack: sithcraft-ae2-dark. AE2 blocks, cable parts and terminals are dark now, to go with the dark
