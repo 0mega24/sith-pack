@@ -25,19 +25,20 @@ Burns the fuels of every mod for power.
 
 * Some fuels leave metals behind.
 * The output hatches limit how many fuels burn at once. Laser Source Hatches work too.
+* <ItemLink id="sithcompanion:coil_casing" /> fills coil places outside the tier count. Complete machine: it glows like the tier coils.
 
 ## Tiers
 
 | Tier | Tier blocks | Parallels |
 | --- | --- | --- |
-| 1 | 91 x <ItemLink id="gtceu:cupronickel_coil_block" /> | 2 |
-| 2 | 91 x <ItemLink id="gtceu:kanthal_coil_block" /> | 4 |
-| 3 | 91 x <ItemLink id="gtceu:nichrome_coil_block" /> | 8 |
-| 4 | 91 x <ItemLink id="gtceu:rtm_alloy_coil_block" /> | 16 |
-| 5 | 91 x <ItemLink id="gtceu:hssg_coil_block" /> | 32 |
-| 6 | 91 x <ItemLink id="gtceu:naquadah_coil_block" /> | 64 |
-| 7 | 91 x <ItemLink id="gtceu:trinium_coil_block" /> | 128 |
-| 8 | 91 x <ItemLink id="gtceu:tritanium_coil_block" /> | 256 |
+| 1 | 60 x <ItemLink id="gtceu:cupronickel_coil_block" /> | 2 |
+| 2 | 60 x <ItemLink id="gtceu:kanthal_coil_block" /> | 4 |
+| 3 | 60 x <ItemLink id="gtceu:nichrome_coil_block" /> | 8 |
+| 4 | 60 x <ItemLink id="gtceu:rtm_alloy_coil_block" /> | 16 |
+| 5 | 60 x <ItemLink id="gtceu:hssg_coil_block" /> | 32 |
+| 6 | 60 x <ItemLink id="gtceu:naquadah_coil_block" /> | 64 |
+| 7 | 60 x <ItemLink id="gtceu:trinium_coil_block" /> | 128 |
+| 8 | 60 x <ItemLink id="gtceu:tritanium_coil_block" /> | 256 |
 
 To change the tier, see [Upgrade a machine](index.md#tiers).
 
@@ -50,7 +51,8 @@ To change the tier, see [Upgrade a machine](index.md#tiers).
 | <ItemLink id="gtceu:laminated_glass" /> | 754 |
 | <ItemLink id="gtceu:robust_machine_casing" /> | 514 |
 | <ItemLink id="gtceu:assembly_line_grating" /> | 102 |
-| <ItemLink id="gtceu:cupronickel_coil_block" /> | 91 |
+| <ItemLink id="gtceu:cupronickel_coil_block" /> | 60 |
+| <ItemLink id="sithcompanion:coil_casing" /> | 31 |
 
 ## Crafting
 

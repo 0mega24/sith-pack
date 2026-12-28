@@ -26,19 +26,20 @@ Charges, magnetizes and inscribes with lightning.
 * Runs twice as fast in a thunderstorm.
 * Prints AE2 processors without presses.
 * Lightning takes the color of the coils.
+* <ItemLink id="sithcompanion:coil_casing" /> fills coil places outside the tier count. Complete machine: it glows like the tier coils.
 
 ## Tiers
 
 | Tier | Tier blocks | Parallels |
 | --- | --- | --- |
-| 1 | 140 x <ItemLink id="gtceu:cupronickel_coil_block" /> | 2 |
-| 2 | 140 x <ItemLink id="gtceu:kanthal_coil_block" /> | 4 |
-| 3 | 140 x <ItemLink id="gtceu:nichrome_coil_block" /> | 8 |
-| 4 | 140 x <ItemLink id="gtceu:rtm_alloy_coil_block" /> | 16 |
-| 5 | 140 x <ItemLink id="gtceu:hssg_coil_block" /> | 32 |
-| 6 | 140 x <ItemLink id="gtceu:naquadah_coil_block" /> | 64 |
-| 7 | 140 x <ItemLink id="gtceu:trinium_coil_block" /> | 128 |
-| 8 | 140 x <ItemLink id="gtceu:tritanium_coil_block" /> | 256 |
+| 1 | 48 x <ItemLink id="gtceu:cupronickel_coil_block" /> | 2 |
+| 2 | 48 x <ItemLink id="gtceu:kanthal_coil_block" /> | 4 |
+| 3 | 48 x <ItemLink id="gtceu:nichrome_coil_block" /> | 8 |
+| 4 | 48 x <ItemLink id="gtceu:rtm_alloy_coil_block" /> | 16 |
+| 5 | 48 x <ItemLink id="gtceu:hssg_coil_block" /> | 32 |
+| 6 | 48 x <ItemLink id="gtceu:naquadah_coil_block" /> | 64 |
+| 7 | 48 x <ItemLink id="gtceu:trinium_coil_block" /> | 128 |
+| 8 | 48 x <ItemLink id="gtceu:tritanium_coil_block" /> | 256 |
 
 To change the tier, see [Upgrade a machine](index.md#tiers).
 
@@ -49,9 +50,10 @@ To change the tier, see [Upgrade a machine](index.md#tiers).
 | <ItemLink id="gtceu:black_large_metal_sheet" /> | 444 |
 | <ItemLink id="sithcompanion:storm_line" /> | 309 |
 | <ItemLink id="gtceu:clean_machine_casing" /> | 191 |
-| <ItemLink id="gtceu:cupronickel_coil_block" /> | 140 |
+| <ItemLink id="sithcompanion:coil_casing" /> | 92 |
 | <ItemLink id="gtceu:solid_machine_casing" /> | 91 |
 | <ItemLink id="gtceu:filter_casing" /> | 72 |
+| <ItemLink id="gtceu:cupronickel_coil_block" /> | 48 |
 
 ## Crafting
 

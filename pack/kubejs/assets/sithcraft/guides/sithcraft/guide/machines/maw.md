@@ -22,7 +22,7 @@ Turns blood into slates, mob drops, mana and source.
   <IsometricCamera yaw="215" pitch="25" />
 </GameScene>
 
-**I/O:** Life Essence in. Items in, items out. No power.
+**I/O:** Life Essence in. Items in, items out. Energy Hatch optional, adds speed.
 
 **Hatches:** in place of any <ItemLink id="bloodmagic:largebloodstonebrick" />, up to 24.
 

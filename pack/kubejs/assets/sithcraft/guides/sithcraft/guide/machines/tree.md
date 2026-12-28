@@ -17,7 +17,7 @@ Grows crops, trees and essences.
   <IsometricCamera yaw="215" pitch="25" />
 </GameScene>
 
-**I/O:** Water in. Seed in, harvest out. No power.
+**I/O:** Water in. Seed in, harvest out. Energy Hatch optional, adds speed.
 
 **Hatches:** in place of any <ItemLink id="botania:livingwood_log" />, up to 24.
 

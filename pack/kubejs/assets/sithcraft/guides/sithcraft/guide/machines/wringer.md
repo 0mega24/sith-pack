@@ -31,6 +31,7 @@ Pulls raw ores from a star held in four blades.
 * Deepslate gives Overworld ores, netherrack Nether ores (tier 2), end stone End ores (tier 3).
 * Each tier adds rarer outputs of the same vein and accepts more samples.
 * Make lenses in a GregTech Assembler.
+* Mana and source are optional. Each doubles output. Cost per parallel: 2,000 mana, 400 source.
 
 ## Tiers
 

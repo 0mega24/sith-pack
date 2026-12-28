@@ -162,17 +162,17 @@ drill_make | Starwringer | Pulls raw ores from a star held in four blades. Power
 drill_use | Ore from Ore | Insert one raw iron. You get iron, nickel and tin, and the raw iron stays. | minecraft:raw_iron*64 | minecraft:experience_bottle*4 | xp=5 from=drill_make
 drill_deep | The Deep Vein | Fit 27 Netherite Star Lenses. Tier 3 reaches ancient debris, draconium and tungsten. | sithcompanion:umbral_lens_3*27 | minecraft:ancient_debris*4 | xp=20 from=drill_use
 -~ Things that grow
-tree_make | Harvest Tree | Grows crops, trees and essences. Water in. Seed in, harvest out. No power. | gtceu:sith_tree | mysticalagriculture:inferium_essence*32 | xp=10 shape=gear size=1.5 from=bigm_tier
+tree_make | Harvest Tree | Grows crops, trees and essences. Water in. Seed in, harvest out. Energy Hatch optional, adds speed. | gtceu:sith_tree | mysticalagriculture:inferium_essence*32 | xp=10 shape=gear size=1.5 from=bigm_tier
 tree_use | Low-Hanging Fruit | Insert an oak sapling and add water. | minecraft:oak_log*64 | minecraft:experience_bottle*4 | xp=5 from=tree_make
 crown_make | Crystal Crown | Grows crystals from dust and seeds. Power and water in. Items in, crystals out. | gtceu:sith_crown | minecraft:amethyst_shard*32 | xp=12 shape=gear size=1.5 from=tree_use
 crown_use | Crystal Clear | Two certus dust grow into three crystals. | ae2:certus_quartz_crystal*64 | minecraft:experience_bottle*4 | xp=5 from=crown_make
 -~ Blood and mana
-maw_make | Blood Maw | Turns blood into slates, mob drops, mana and source. Life Essence in. Items in, items out. No power. | gtceu:sith_maw | bloodmagic:reinforcedslate*2 | xp=12 shape=gear size=1.5 from=bigm_tier
+maw_make | Blood Maw | Turns blood into slates, mob drops, mana and source. Life Essence in. Items in, items out. Energy Hatch optional, adds speed. | gtceu:sith_maw | bloodmagic:reinforcedslate*2 | xp=12 shape=gear size=1.5 from=bigm_tier
 maw_use | Feeding Time | Stone and 800 Life Essence make a blank slate. | bloodmagic:blankslate*8 | minecraft:experience_bottle*4 | xp=5 from=maw_make
-lotus_make | Mana Lotus | Mana infusion, runes and elven trade in bulk. Mana in. Items in, items out. No power. | gtceu:sith_lotus | botania:mana_pearl*4 | xp=12 shape=gear size=1.5 from=maw_use
+lotus_make | Mana Lotus | Mana infusion, runes and elven trade in bulk. Mana in. Items in, items out. Energy Hatch optional, adds speed. | gtceu:sith_lotus | botania:mana_pearl*4 | xp=12 shape=gear size=1.5 from=maw_use
 lotus_use | Pool Party | 8 iron and 20,000 mana make 8 manasteel. | botania:manasteel_ingot*32 | minecraft:experience_bottle*4 | xp=5 from=lotus_make
 -~ Source, and all of it together
-spire_make | Fractured Spire | Imbuement and essences in bulk. Source in. Items in, items out. No power. | gtceu:sith_spire | minecraft:amethyst_shard*32 | xp=12 shape=gear size=1.5 from=bigm_tier
+spire_make | Fractured Spire | Imbuement and essences in bulk. Source in. Items in, items out. Energy Hatch optional, adds speed. | gtceu:sith_spire | minecraft:amethyst_shard*32 | xp=12 shape=gear size=1.5 from=bigm_tier
 spire_use | Held by Nothing | 4 amethyst, 4 lapis and 400 source make 8 source gems. | ars_nouveau:source_gem*32 | minecraft:experience_bottle*4 | xp=5 from=spire_make
 conf_make | Confluence | Fuses Botania, Ars Nouveau and Blood Magic. Items in, items out. Some recipes use mana, source or Life Essence. | gtceu:sith_conf | botania:terrasteel_ingot | xp=30 shape=gear size=1.5 from=spire_use
 conf_use | Two for One | Terrasteel, a demonic slate, 4 source gem blocks and a nether star make 2 gaia ingots at tier 2. | botania:gaia_ingot*2 | minecraft:experience_bottle*4 | xp=5 from=conf_make
