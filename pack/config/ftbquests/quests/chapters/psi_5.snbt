@@ -78,7 +78,7 @@
 			description: [
 				"Tier blocks set the tier of a big machine, and the lowest one counts."
 				"A higher tier runs more recipes at once and unlocks more recipes."
-				"To upgrade, break the old tier blocks, carry only the new ones, and sneak + right-click the controller with the Terminal."
+				"Hold higher tier blocks and right-click a controller to upgrade the machine in place. You get the old blocks back."
 			]
 			dependencies: [
 				"44F4E2F8FF70ACB0"
@@ -597,14 +597,14 @@
 			]
 		}
 		{
-			id: "166D812DB89C873F"
-			title: "World Drill"
+			id: "075200C3BB7D62AA"
+			title: "Starwringer"
 			x: 18.4d
 			y: 12.55d
 			description: [
-				"Mines the vein of the ore you insert. Power and Drilling Fluid in. One ore in, three ores out."
+				"Pulls raw ores from a star held in four blades. Power and Drilling Fluid in. One sample in, raw ores out. The sample stays."
 				""
-				"{\"text\": \"Helper page: World Drill\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/drill.md\"}}"
+				"{\"text\": \"Helper page: Starwringer\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/wringer.md\"}}"
 			]
 			dependencies: [
 				"46966E015B1F41EC"
@@ -613,12 +613,12 @@
 			size: 1.5d
 			rewards: [
 				{
-					id: "23C9C2E03B128627"
+					id: "53978A28315CF592"
 					type: "xp_levels"
 					xp_levels: 16
 				}
 				{
-					id: "4825EC59AE70061D"
+					id: "591FCA6AA00F2AE9"
 					type: "item"
 					item: {
 						Count: 1b
@@ -627,7 +627,7 @@
 					count: 2
 				}
 				{
-					id: "07C8A871E84BC4E0"
+					id: "0848EAE3F7D659BD"
 					type: "item"
 					item: {
 						Count: 1b
@@ -636,7 +636,7 @@
 					count: 4
 				}
 				{
-					id: "305932970839EB9F"
+					id: "7538BFC12D09296C"
 					type: "item"
 					item: {
 						Count: 1b
@@ -647,34 +647,34 @@
 			]
 			tasks: [
 				{
-					id: "3FA1CB25134569D1"
+					id: "4E34FBD790A8321B"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "gtceu:sith_drill"
+						id: "gtceu:sith_wringer"
 					}
 				}
 			]
 		}
 		{
-			id: "01B3E1A07A40ADAA"
-			title: "Show It a Rock"
+			id: "697FD951906AED47"
+			title: "Ore from Ore"
 			x: 17.929d
 			y: 15.0d
 			description: [
-				"Insert one raw iron. The drill keeps it and mines iron, nickel and tin."
+				"Insert one raw iron. You get iron, nickel and tin, and the raw iron stays."
 			]
 			dependencies: [
-				"166D812DB89C873F"
+				"075200C3BB7D62AA"
 			]
 			rewards: [
 				{
-					id: "68E32A8B67B0EF57"
+					id: "57A5E093B0C04912"
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
-					id: "43B2AFDF08C992D9"
+					id: "3AB0940740753A32"
 					type: "item"
 					item: {
 						Count: 1b
@@ -683,7 +683,7 @@
 					count: 4
 				}
 				{
-					id: "3A3BFA300228A4BC"
+					id: "30B7EC0F7988FB2A"
 					type: "item"
 					item: {
 						Count: 1b
@@ -692,7 +692,7 @@
 					count: 5
 				}
 				{
-					id: "4C67BAE79D314001"
+					id: "3D58464EA623196C"
 					type: "item"
 					item: {
 						Count: 1b
@@ -703,7 +703,7 @@
 			]
 			tasks: [
 				{
-					id: "6D5E02A5A82B1A24"
+					id: "3AC4CA74F42FBA61"
 					type: "item"
 					item: {
 						Count: 1b
@@ -714,26 +714,26 @@
 			]
 		}
 		{
-			id: "4725785F51A4AF1E"
-			title: "All the Way Down"
+			id: "12688759F3F22A7D"
+			title: "The Deep Vein"
 			x: 15.357d
 			y: 15.0d
 			description: [
-				"Netherite Bore Heads reach ancient debris, draconium and tungsten."
+				"Fit 27 Netherite Star Lenses. Tier 3 reaches ancient debris, draconium and tungsten."
 				""
-				"{\"text\": \"Helper page: World Drill\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/drill.md\"}}"
+				"{\"text\": \"Helper page: Starwringer\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper machines/wringer.md\"}}"
 			]
 			dependencies: [
-				"01B3E1A07A40ADAA"
+				"697FD951906AED47"
 			]
 			rewards: [
 				{
-					id: "7243883C2330A0C1"
+					id: "2ADA8E4C7C382939"
 					type: "xp_levels"
 					xp_levels: 20
 				}
 				{
-					id: "50A135DAA17B3796"
+					id: "3C5716706141A069"
 					type: "item"
 					item: {
 						Count: 1b
@@ -742,7 +742,7 @@
 					count: 4
 				}
 				{
-					id: "3FE1B5B25CCB226F"
+					id: "22E644B489640E05"
 					type: "item"
 					item: {
 						Count: 1b
@@ -751,7 +751,7 @@
 					count: 5
 				}
 				{
-					id: "6EE70846430A78E6"
+					id: "635C5BC1B8C5AB54"
 					type: "item"
 					item: {
 						Count: 1b
@@ -762,13 +762,13 @@
 			]
 			tasks: [
 				{
-					id: "349B0BD55D0CDFF7"
+					id: "52D92FA5CA5B31DD"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "sithcompanion:drill_motor_3"
+						id: "sithcompanion:umbral_lens_3"
 					}
-					count: 30L
+					count: 27L
 				}
 			]
 		}

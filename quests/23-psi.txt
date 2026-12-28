@@ -146,7 +146,7 @@ linepress | Press the Ingots | The Matter Press meets AE2: an export bus feeds i
 == Machines as Big as Houses | gtceu:sith_storm | Ten multiblocks, many mods | shape=ring scene=giants
 -- How it works
 bigm_read | Big Machines | Place a controller, then Sneak + right-click it with the GregTech Terminal while you carry the blocks. EMI shows the build: press U on the controller. | gtceu:terminal | minecraft:cookie*8 | xp=3 shape=gear size=1.5
-bigm_tier | Tier Blocks | Tier blocks set the tier of a big machine, and the lowest one counts. // A higher tier runs more recipes at once and unlocks more recipes. // To upgrade, break the old tier blocks, carry only the new ones, and sneak + right-click the controller with the Terminal. | check | minecraft:cookie*8 | xp=2 icon=gtceu:kanthal_coil_block
+bigm_tier | Tier Blocks | Tier blocks set the tier of a big machine, and the lowest one counts. // A higher tier runs more recipes at once and unlocks more recipes. // Hold higher tier blocks and right-click a controller to upgrade the machine in place. You get the old blocks back. | check | minecraft:cookie*8 | xp=2 icon=gtceu:kanthal_coil_block
 bigm_hatch | Mana on Tap | Mana and source enter the big machines through their own hatches: Mana Input Hatch and Source Input Hatch. Aim a mana spreader at one, or link a source relay. A Parallel Control Hatch (GregTech) multiplies work done at once. | sithcompanion:mana_input_hatch ; sithcompanion:source_input_hatch | botania:mana_pearl*4 | xp=5
 -~ Power
 storm_make | Storm Spire | Charges, magnetizes and inscribes with lightning. Power in. Items in, items out. | gtceu:sith_storm | powah:steel_energized*16 | xp=12 shape=gear size=1.5 from=bigm_tier
@@ -158,9 +158,9 @@ core_make | Fusion Core | Burns the fuels of every mod for power. Power out. Fue
 core_use | First Light | Fuel for the Fusion Core. At tier 1, four blazing crystals burn for 10 seconds at 16,384 EU/t. At tier 3, a nether star gives 65,536 EU/t. A stronger energy output hatch lets more fuel burn at once. | check | minecraft:experience_bottle*4 | xp=5 from=core_make icon=gtceu:sith_core
 core_fuse | Stellar Netherite | At tier 5, 16 scrap and 64 glowstone dust fuse into 5 netherite ingots. No gold, and it pays you in power. | minecraft:netherite_ingot*5 | minecraft:nether_star | xp=30 from=core_use
 -~ Under the ground
-drill_make | World Drill | Mines the vein of the ore you insert. Power and Drilling Fluid in. One ore in, three ores out. | gtceu:sith_drill | gtceu:hv_electric_motor*2 | xp=16 shape=gear size=1.5 from=bigm_tier
-drill_use | Show It a Rock | Insert one raw iron. The drill keeps it and mines iron, nickel and tin. | minecraft:raw_iron*64 | minecraft:experience_bottle*4 | xp=5 from=drill_make
-drill_deep | All the Way Down | Netherite Bore Heads reach ancient debris, draconium and tungsten. | sithcompanion:drill_motor_3*30 | minecraft:ancient_debris*4 | xp=20 from=drill_use
+wringer_make | Starwringer | Pulls raw ores from a star held in four blades. Power and Drilling Fluid in. One sample in, raw ores out. The sample stays. | gtceu:sith_wringer | gtceu:hv_electric_motor*2 | xp=16 shape=gear size=1.5 from=bigm_tier
+wringer_use | Ore from Ore | Insert one raw iron. You get iron, nickel and tin, and the raw iron stays. | minecraft:raw_iron*64 | minecraft:experience_bottle*4 | xp=5 from=wringer_make
+wringer_deep | The Deep Vein | Fit 27 Netherite Star Lenses. Tier 3 reaches ancient debris, draconium and tungsten. | sithcompanion:umbral_lens_3*27 | minecraft:ancient_debris*4 | xp=20 from=wringer_use
 -~ Things that grow
 tree_make | Harvest Tree | Grows crops, trees and essences. Water in. Seed in, harvest out. No power. | gtceu:sith_tree | mysticalagriculture:inferium_essence*32 | xp=10 shape=gear size=1.5 from=bigm_tier
 tree_use | Low-Hanging Fruit | Insert an oak sapling and add water. | minecraft:oak_log*64 | minecraft:experience_bottle*4 | xp=5 from=tree_make

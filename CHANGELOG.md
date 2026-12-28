@@ -2,6 +2,25 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.9.0
+
+- **Starwringer** replaces the World Drill. Each tier now accepts more samples and gives more outputs.
+- The World Drill is removed. Its controller becomes a Starwringer controller, Bore Heads become Star Lenses of the
+  same tier, line blocks become Umbral Cutting Edge, lamps become Ashen Blade Trim. Other blocks stay. Blood crystal
+  blocks from old Blood Maws become hide blocks.
+- The Confluence has a new shape: a flower with four wide petals and four upright petals around a floating seed head.
+  The lowest tier needs 24 draconium blocks (was 48). Recipes and tiers are unchanged.
+- The Blood Maw has a new shape: ten curved teeth around a pool of blood, open in front. It takes 20 slate blocks (was
+  12).
+- A Confluence or Blood Maw built before this version does not match the new shape. Break it and build it again; you
+  can reuse the controller and hatches. The GregTech Terminal builds the new shape if you carry the blocks.
+- Right-click a big multiblock controller with higher tier blocks to swap them in from your inventory. You get the old
+  blocks back. Works while the machine runs, never downgrades, and swaps what it can if you have too few.
+- The Harvest Tree takes optional mana and source. Each one makes seed-only harvests 4 times as large.
+- Redrawn light effects for the Event Horizon, Fusion Core, Storm Spire, Blood Maw, Confluence and Starwringer.
+- Machine effects no longer show before the blocks around them have loaded.
+- Fixed: the game could sometimes crash at startup because of Mindful Darkness, the dark menus mod.
+
 ## 0.8.6
 
 - The sun and moon dark mode buttons are hidden above inventories, in the pause menu and on the title screen.

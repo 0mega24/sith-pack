@@ -24,15 +24,16 @@ Fuses Botania, Ars Nouveau and Blood Magic.
 **First recipe:** <ItemLink id="botania:mana_powder" /> + <ItemLink id="ars_nouveau:source_gem" /> + <ItemLink id="bloodmagic:blankslate" /> = 4 x <ItemLink id="bloodmagic:arcaneashes" /> + 2 x <ItemLink id="botania:pixie_dust" />
 
 * Makes awakened draconium without the ritual.
+* Place the tier blocks on the four small leaves under the petals.
 * A second route to Wyvern, Awakened and Chaotic Cores.
 
 ## Tiers
 
 | Tier | Tier blocks | Parallels |
 | --- | --- | --- |
-| 1 | 48 x <ItemLink id="draconicevolution:draconium_block" /> | 4 |
-| 2 | 48 x <ItemLink id="draconicevolution:awakened_draconium_block" /> | 16 |
-| 3 | 48 x <ItemLink id="extendedcrafting:the_ultimate_block" /> | 64 |
+| 1 | 24 x <ItemLink id="draconicevolution:draconium_block" /> | 4 |
+| 2 | 24 x <ItemLink id="draconicevolution:awakened_draconium_block" /> | 16 |
+| 3 | 24 x <ItemLink id="extendedcrafting:the_ultimate_block" /> | 64 |
 
 To change the tier, see [Upgrade a machine](index.md#tiers).
 
@@ -40,12 +41,12 @@ To change the tier, see [Upgrade a machine](index.md#tiers).
 
 | Block | Amount |
 | --- | --- |
-| <ItemLink id="ae2:smooth_sky_stone_block" /> | 2,707 |
-| <ItemLink id="sithcompanion:inlay" /> | 547 |
-| <ItemLink id="gtceu:atomic_casing" /> | 494 |
-| <ItemLink id="sithcompanion:cftrim" /> | 312 |
-| <ItemLink id="minecraft:polished_blackstone" /> | 311 |
-| <ItemLink id="draconicevolution:draconium_block" /> | 48 |
+| <ItemLink id="ae2:smooth_sky_stone_block" /> | 618 |
+| <ItemLink id="minecraft:polished_blackstone" /> | 574 |
+| <ItemLink id="sithcompanion:cftrim" /> | 340 |
+| <ItemLink id="sithcompanion:inlay" /> | 321 |
+| <ItemLink id="gtceu:atomic_casing" /> | 62 |
+| <ItemLink id="draconicevolution:draconium_block" /> | 24 |
 
 ## Crafting
 

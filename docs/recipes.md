@@ -38,7 +38,7 @@ In the game, press **R** on an item for all of its recipes.
 |---|---|
 | Storm Spire | AE2 processors with no presses, 8 at a time |
 | Event Horizon | Storage parts: two 16k parts and four engineering processors become one 64k part. Later on it folds parts two sizes at a time |
-| World Drill | Iron, nickel and tin from one raw iron, for as long as it has power |
+| Starwringer | Iron, nickel and tin from one raw iron, for as long as it has power |
 | Mana Lotus | 8 manasteel from 8 iron and mana |
 | Confluence | Two gaia ingots from terrasteel, a demonic slate, source gem blocks and a nether star |
 | Blood Maw | Slates and mob drops from blood |
