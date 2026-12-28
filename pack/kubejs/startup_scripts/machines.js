@@ -6,7 +6,7 @@ const MACHINES = [
   {"id": "wringer", "title": "Starwringer", "tip": ["Wrings raw ores from a caged star", "Needs an ore sample and Drilling Fluid", "Higher lenses: more and rarer outputs"], "names": ["Steel", "Electrum", "Netherite", "Draconium"], "io": [1, 9, 1, 1], "hull": "sithcompanion:umbral_casing", "casing": "sithcompanion:block/m/umbral_casing", "overlay": "gtceu:block/multiblock/bedrock_ore_miner", "times": [2, 8, 32, 128], "magic": false},
   {"id": "tree", "title": "Harvest Tree", "tip": ["Grows crops, trees and essences", "The seed is not consumed. Uses water", "Higher essence blocks: more parallels, higher tiers", "Optional mana/source: seed-only output x4 each"], "names": ["Inferium", "Prudentium", "Tertium", "Imperium", "Supremium"], "io": [6, 6, 2, 2], "hull": "botania:livingwood_log", "casing": "botania:block/livingwood_log", "overlay": "gtceu:block/multiblock/gcym/large_brewer", "times": [4, 8, 16, 32, 64], "magic": true},
   {"id": "crown", "title": "Crystal Crown", "tip": ["Grows crystals from dust and seeds", "Uses water", "Higher crystal blocks: more parallels, higher tiers"], "names": ["Quartz", "Fluix", "Niotic", "Spirited", "Nitro"], "io": [6, 6, 2, 2], "hull": "gtceu:industrial_steam_casing", "casing": "gtceu:block/casings/gcym/industrial_steam_casing", "overlay": "gtceu:block/multiblock/gcym/large_autoclave", "times": [4, 8, 16, 32, 64], "magic": false},
-  {"id": "maw", "title": "Blood Maw", "tip": ["Slates, mob drops, mana and source from blood", "Uses Life Essence", "Higher gaskets: more parallels, higher tiers"], "names": ["Blank", "Reinforced", "Imbued", "Demonic", "Ethereal"], "io": [6, 6, 2, 2], "hull": "bloodmagic:largebloodstonebrick", "casing": "bloodmagic:block/largebloodstonebrick", "overlay": "gtceu:block/multiblock/research_station", "times": [4, 8, 16, 32, 64], "magic": true},
+  {"id": "maw", "title": "Blood Maw", "tip": ["Slates, mob drops, mana and source from blood", "Uses Life Essence", "Higher slate blocks: more parallels, higher tiers"], "names": ["Blank", "Reinforced", "Imbued", "Demonic", "Ethereal"], "io": [6, 6, 2, 2], "hull": "bloodmagic:largebloodstonebrick", "casing": "bloodmagic:block/largebloodstonebrick", "overlay": "gtceu:block/multiblock/research_station", "times": [4, 8, 16, 32, 64], "magic": true},
   {"id": "lotus", "title": "Mana Lotus", "tip": ["Mana infusion, runes and elven trade in bulk", "Uses mana from an input hatch", "Higher metal blocks: more parallels, higher tiers"], "names": ["Manasteel", "Elementium", "Terrasteel", "Alfsteel"], "io": [6, 6, 2, 2], "hull": "botania:livingrock_bricks", "casing": "botania:block/livingrock_bricks", "overlay": "gtceu:block/multiblock/gcym/large_brewer", "times": [4, 16, 32, 64], "magic": true},
   {"id": "spire", "title": "Fractured Spire", "tip": ["Imbuement and essences in bulk", "Uses source from an input hatch", "Higher keystones: more parallels, higher tiers"], "names": ["Novice", "Apprentice", "Archmage"], "io": [6, 6, 2, 2], "hull": "ars_nouveau:sourcestone_large_bricks", "casing": "ars_nouveau:block/sourcestone_large_bricks", "overlay": "gtceu:block/multiblock/research_station", "times": [4, 16, 64], "magic": true},
   {"id": "conf", "title": "Confluence", "tip": ["Fuses Botania, Ars Nouveau and Blood Magic", "For parts no single mod can make", "Higher metal blocks: more parallels, higher tiers"], "names": ["Draconium", "Awakened Draconium", "Ultimate"], "io": [6, 6, 2, 2], "hull": "ae2:smooth_sky_stone_block", "casing": "ae2:block/smooth_sky_stone_block", "overlay": "gtceu:block/multiblock/fusion_reactor", "times": [4, 16, 64], "magic": true}
@@ -110,11 +110,15 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', event => MACHINES.forEach(m => 
     .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
 }))
 
+// two or more lines, one by one: GregTech takes no list here, and says nothing about it
+const tell = (b, m) => {
+  let a = Text.of(m.tip[0]).white(), c = Text.of(m.tip[1]).gray(), d = Text.of(m.tip[2]).aqua(), up = Text.translatable('sith.swap').gray(), hull = Text.translatable('sith.hatches', Text.translatable('block.' + m.hull.replace(':', '.'))).gray()
+  return m.tip[3] ? b.tooltips(a, c, d, Text.of(m.tip[3]).lightPurple(), hull, up) : b.tooltips(a, c, d, hull, up)
+}
 GTCEuStartupEvents.registry('gtceu:machine', event => MACHINES.forEach(m => {
   let mods = [(a, r) => boost(m, a, r)]
   if (!m.magic && m.id != 'core') mods.push(GTRecipeModifiers.OC_NON_PERFECT)
-  let b = event.create('sith_' + m.id, 'multiblock').machine(h => new $Big(h, m.id)).rotationState(RotationState.ALL).allowExtendedFacing(true).allowFlip(false).recipeTypes('sith_' + m.id).langValue(m.title)
-    .tooltips(Text.of(m.tip[0]).white(), Text.of(m.tip[1]).gray(), Text.of(m.tip[2]).aqua(), Text.translatable('sith.hatches', Text.translatable('block.' + m.hull.replace(':', '.'))).gray())
+  let b = tell(event.create('sith_' + m.id, 'multiblock').machine(h => new $Big(h, m.id)).rotationState(RotationState.ALL).allowExtendedFacing(true).allowFlip(false).recipeTypes('sith_' + m.id).langValue(m.title), m)
     .appearanceBlock(() => Block.getBlock(m.hull))
     .recipeModifiers(mods).beforeWorking((a, r) => start(a, r)).afterWorking(a => finish(a))
     .pattern(d => $Design.of(m.id).pattern(d, HATCHES(m), 24))
@@ -132,7 +136,6 @@ GTCEuStartupEvents.registry('gtceu:machine', event => MACHINES.forEach(m => {
       Object.keys(TANKS).forEach(k => { let n = a.stock(k); if (n > 0) l.add(Text.of(cap(k) + ': ' + num(n)).lightPurple()) })
     })
   if (m.id == 'core') b.generator(true)
-  if (m.tip[3]) b.tooltips(Text.of(m.tip[3]).lightPurple())
 }))
 StartupEvents.postInit(() => MACHINES.forEach(m => {
   let t = $Types.get(new ResourceLocation('gtceu', 'sith_' + m.id))

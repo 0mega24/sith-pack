@@ -82,9 +82,12 @@ public final class MachineShow {
     private static final class State {
         /** IDLE: waits, 1: at work. run: seconds of motion. rest: seconds without work. */
         float power, run, last, rest = 9;
-        /** shown: 0 until the blocks around it are drawn, then up to 1. waits: seconds that it stood in view without them. */
-        float shown, waits;
+        /** shown: 0 until the blocks around it are drawn, then up to 1. */
+        float shown;
+        /** The pieces of the world it stands in, how many are drawn, and since when that number is the same. */
         long[] parts;
+        int drawn;
+        long since;
         long told;
     }
 
@@ -325,13 +328,18 @@ public final class MachineShow {
     private static boolean built(Minecraft mc, BigMachine m, State s, RenderLevelStageEvent e, double far, boolean solid) {
         if (!solid || far > mc.options.getEffectiveRenderDistance() * 16) return false;
         if (s.parts == null) s.parts = m.design.roles.stream().flatMapToLong(r -> IntStream.range(0, r.p().length / 3).mapToLong(i -> SectionPos.asLong(m.place(r.p()[i * 3], r.p()[i * 3 + 1], r.p()[i * 3 + 2])))).distinct().toArray();
+        int seen = 0, done = 0;
         for (long l : s.parts) {
             BlockPos at = SectionPos.of(l).origin();
-            if (!e.getFrustum().isVisible(new AABB(at, at.offset(16, 16, 16))) || mc.levelRenderer.isChunkCompiled(at)) continue;
-            s.waits += .02F;
-            return s.waits > 10; // a piece that nothing can see is never drawn
+            if (!e.getFrustum().isVisible(new AABB(at, at.offset(16, 16, 16)))) continue;
+            seen++;
+            if (mc.levelRenderer.isChunkCompiled(at)) done++;
         }
-        return true;
+        if (done != s.drawn) {
+            s.drawn = done;
+            s.since = Util.getMillis();
+        }
+        return seen > 0 && done == seen || done > 0 && Util.getMillis() - s.since > 700; // the game leaves out a piece that something hides
     }
 
     /** How the machine is turned, from the same rule that places its blocks. */
@@ -593,14 +601,14 @@ public final class MachineShow {
         float beat = .94F + .04F * Mth.sin(now * 2.3F) + .02F * Mth.sin(now * 5.1F + 1), v = run * q.speed;
         boolean ring = q.r > 0;
         if (solid) { // the ball is dark below its cells, so the gaps between them stay deep. The ring is only light
-            if (!ring) tint(sized(p, q.w * .9F), mesh(q, 8, m -> ball(m, 1, null)), RenderType.entitySolid(tex("white")), q.c, .1F + .16F * k);
+            if (!ring) tint(sized(p, q.w * .9F), mesh(q, 8, m -> ball(m, 1, null)), RenderType.entitySolid(tex("white")), q.c, .16F + .36F * k);
             return;
         }
         float[] pale = mix(q.c2, WHITE, .7F);
         if (!ring) {
-            cap(p, b.getBuffer(light("plasma_cell")), e, q.w * .91F, 2, v * .22F, v * .05F, pale, 1.05F * k * beat, .55F, 0);
+            cap(p, b.getBuffer(light("plasma_cell")), e, q.w * .91F, 2, v * .22F, v * .05F, mix(q.c2, WHITE, .72F), 1.2F * k * beat, .5F, 0);
             cap(p, b.getBuffer(light("plasma_cell")), e, q.w * .93F, 3, -v * .17F, -v * .08F, q.c2, .5F * k, .8F, 0);
-            cap(p, b.getBuffer(light("plasma_hot")), e, q.w * .95F, 1, v * .12F, v * .1F, q.c2, .4F * k, 1.8F, 0);
+            cap(p, b.getBuffer(light("plasma_hot")), e, q.w * .95F, 1, v * .12F, v * .1F, pale, .55F * k, 1.4F, 0);
         } else {
             skin(p, q, 2, .6F, q.n, Eyes.flow("plasma_web", v * 1.6F, -v * .33F), q.c2, .85F * k);
             skin(p, q, 1, .72F, q.n * .75F, Eyes.flow("plasma_web", v * .9F, v * .21F), q.c, .6F * k);
@@ -626,7 +634,8 @@ public final class MachineShow {
             }
             return;
         }
-        sprite(p, soft, new Vector3f(), e, q.w * 1.9F * beat, q.c, .55F * k);
+        sprite(p, soft, new Vector3f(), e, q.w * 2.4F * beat, q.c, .9F * k);
+        sprite(p, soft, new Vector3f(), e, q.w * 1.45F, q.c2, .45F * k * beat);
         for (int i = 0; i < 9; i++) { // flames that lean out of the edge and fall back
             float t = now * (.12F + .1F * chance(i, 12.9)) + chance(i, 78.2), u = Mth.frac(t), light = Mth.sin(u * Mth.PI) * k;
             int seed = i * 131 + (int) t * 17;
@@ -669,7 +678,7 @@ public final class MachineShow {
         float flat = 1 - Math.abs(d.y); // from above the disk itself is the ring
         int n = 72, m = 6;
         for (int pass = 0; pass < 2; pass++) {
-            VertexConsumer v = b.getBuffer(pass == 0 ? light("white") : Eyes.flow("jet", run * .11F, 0));
+            VertexConsumer v = b.getBuffer(pass == 0 ? veil("white") : Eyes.flow("jet", run * .11F, 0));
             for (int i = 0; i < n; i++)
                 for (int j = 0; j < m; j++)
                     for (int[] o : SQUARE) {
@@ -677,7 +686,7 @@ public final class MachineShow {
                         float g = (1 - u) * (1 - u) * Mth.clamp(u * 9 + .35F, 0, 1) * (.4F + .6F * arch) * q.a * k * (pass == 0 ? .62F : .8F) * (.45F + .55F * flat);
                         float[] c = mix(q.c2, q.c, Math.min(1, u * 1.7F));
                         Vector3f at = new Vector3f(side).mul(Mth.cos(a) * wide).add(new Vector3f(rise).mul(Mth.sin(a) * wide));
-                        vert(v, p.last().pose(), at.x, at.y, at.z, u * .7F, (i + o[0]) * 3F / n, byt(c[0] * g), byt(c[1] * g), byt(c[2] * g));
+                        vert(v, p.last().pose(), at.x, at.y, at.z, u * .7F, (i + o[0]) * 3F / n, pass == 0 ? byt(c[0]) : byt(c[0] * g), pass == 0 ? byt(c[1]) : byt(c[1] * g), pass == 0 ? byt(c[2]) : byt(c[2] * g), pass == 0 ? byt(255 * g) : 255);
                     }
         }
     }
@@ -692,8 +701,19 @@ public final class MachineShow {
         Vector3f rise = new Vector3f(d).cross(side);
         float r = q.r * D / Mth.sqrt(D * D - q.r * q.r), hot = q.w * .22F;
         boolean poles = q.mode.equals("poles");
-        VertexConsumer v = b.getBuffer(light("white"));
+        VertexConsumer v = b.getBuffer(veil("white"));
         int n = 96;
+        if (q.halo != null) { // an aura in tongues that breathe and creep around the ball. hr: how far it reaches
+            float wide = q.r * q.hr * (1 + .06F * Mth.sin(now * .9F));
+            for (int i = 0; i < n; i++)
+                for (int j = 0; j < 7; j++)
+                    for (int[] o : SQUARE) {
+                        float u = (j + o[1]) / 7F, a = (i + o[0]) * Mth.TWO_PI / n, x = Mth.cos(a), y = Mth.sin(a);
+                        float tongue = .62F + .38F * Mth.sin(a * 5 + now * .5F + 1.5F * Mth.sin(a * 2 - now * .31F)) * Mth.sin(a * 3 - now * .37F);
+                        float R = r * .985F + wide * u * tongue, g = .75F * (float) Math.pow(1 - u, 2.2) * (.6F + .4F * tongue) * q.a * k;
+                        vert(v, p.last().pose(), (side.x * x + rise.x * y) * R, (side.y * x + rise.y * y) * R, (side.z * x + rise.z * y) * R, .5F, .5F, byt(q.halo[0]), byt(q.halo[1]), byt(q.halo[2]), byt(255 * g));
+                    }
+        }
         float[] at = {r - q.w * .12F, r + hot * .4F, r + hot, r + q.w * .5F, r + q.w}, lit = {0, 1, .45F, .13F, 0};
         for (int i = 0; i < n; i++)
             for (int j = 0; j < 4; j++)
@@ -704,7 +724,7 @@ public final class MachineShow {
                     g *= lit[j + o[1]] * q.a * k;
                     float[] c = mix(q.c2, q.c, (j + o[1]) / 4F);
                     float R = at[j + o[1]];
-                    vert(v, p.last().pose(), (side.x * x + rise.x * y) * R, (side.y * x + rise.y * y) * R, (side.z * x + rise.z * y) * R, .5F, .5F, byt(c[0] * g), byt(c[1] * g), byt(c[2] * g));
+                    vert(v, p.last().pose(), (side.x * x + rise.x * y) * R, (side.y * x + rise.y * y) * R, (side.z * x + rise.z * y) * R, .5F, .5F, byt(c[0]), byt(c[1]), byt(c[2]), byt(255 * g));
                 }
     }
 
@@ -715,13 +735,13 @@ public final class MachineShow {
         side.normalize();
         Vector3f rise = new Vector3f(side).cross(way).normalize();
         Matrix4f m = p.last().pose();
-        VertexConsumer v = b.getBuffer(light("white"));
+        VertexConsumer v = b.getBuffer(veil("white"));
         for (int i = 0; i < 4; i++)
             for (int[] o : SQUARE) {
                 int[] c = CORNER[(i + o[0]) % 4];
-                float r = o[1] == 0 ? q.r : q.r2, g = (o[1] == 0 ? .02F : .16F) * q.a * k;
+                float r = o[1] == 0 ? q.r : q.r2, g = (o[1] == 0 ? .04F : .2F) * q.a * k;
                 Vector3f at = new Vector3f(way).mul(o[1]).add(from).add(new Vector3f(side).mul(c[0] * r)).add(new Vector3f(rise).mul(c[1] * r));
-                vert(v, m, at.x, at.y, at.z, .5F, .5F, byt(q.c[0] * g), byt(q.c[1] * g), byt(q.c[2] * g));
+                vert(v, m, at.x, at.y, at.z, .5F, .5F, byt(q.c[0]), byt(q.c[1]), byt(q.c[2]), byt(255 * g));
             }
         VertexConsumer soft = b.getBuffer(light("blur"));
         for (int i = 0; i < 3; i++) {
@@ -730,8 +750,8 @@ public final class MachineShow {
             for (int j = 0; j < 4; j++) {
                 int[] c = CORNER[j], d = CORNER[(j + 1) % 4];
                 Vector3f s0 = new Vector3f(mid).add(new Vector3f(side).mul(c[0] * r)).add(new Vector3f(rise).mul(c[1] * r)), s1 = new Vector3f(mid).add(new Vector3f(side).mul(d[0] * r)).add(new Vector3f(rise).mul(d[1] * r));
-                soft(p, soft, e, s0, s1, .05F, q.c2, g, g);
-                soft(p, soft, e, s0, s1, .16F, q.c, .5F * g, .5F * g);
+                soft(p, soft, e, s0, s1, .1F, q.c2, g, g);
+                soft(p, soft, e, s0, s1, .3F, q.c, .7F * g, .7F * g);
             }
         }
     }
