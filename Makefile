@@ -51,4 +51,5 @@ release: check instance ## After the merge: tag main with the notes from CHANGEL
 	git fetch -q origin main && git diff --quiet origin/main
 	awk '/^## /{on = ($$2 == "$(VERSION)"); next} on' CHANGELOG.md > out/notes.md
 	@grep -q . out/notes.md || { echo "CHANGELOG.md says nothing about $(VERSION)"; exit 1; }
+	git push -q origin main:release # the launchers read this branch, the server the tag of the newest release
 	gh release create "v$(VERSION)" out/Sithcraft.zip --title "Sithcraft $(VERSION)" --notes-file out/notes.md --latest

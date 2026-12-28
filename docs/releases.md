@@ -2,18 +2,25 @@
 
 How a change reaches the players and the server, and how to move an old copy of the pack over.
 
-## One branch, two readers
+## One release, two readers
 
-The launcher of each player and the server read `pack/pack.toml` on the **main** branch. A merge to main is the update:
-there is no second step that somebody can forget.
+A merge to main reaches nobody. `make release` is the update: it moves the branch **release** to main and publishes
+the GitHub release (tag `vX.Y.Z`). The launcher of each player reads `pack/pack.toml` on the **release** branch. The
+server reads the newest GitHub release.
 
 | Who | When it looks | What it does |
 |---|---|---|
 | A player | each time they press Launch | fetches the files that changed, removes what left the pack |
-| The server | every 5 minutes | fetches the new version beside the old one. Nobody online: restarts. Somebody online: a message in the chat, and 10 minutes |
+| The server | every minute | asks GitHub for the newest release and fetches the files of its tag beside the old version. Nobody online: restarts at once. Somebody online: a message in the chat, and 10 minutes |
+
+The releases mods-N and packs-N (the jar and the resource packs) are not marked "latest", so the server ignores them.
 
 A player with the old version open can play on until the server restarts. Then they close the game and press Launch.
-GitHub shows a new version up to 5 minutes late. A launch in that time can stop with a hash error: press Launch again.
+GitHub shows a moved branch to launchers up to 5 minutes late. A launch in that time can stop with a hash error: press
+Launch again.
+
+An instance made before 0.8.3 still has main in its pre-launch command, so it gets merges before they are released. To
+fix it in Prism: Edit, Settings, Custom commands, Pre-launch command: replace `/main/` with `/release/`.
 
 ## What an update keeps
 
@@ -35,9 +42,10 @@ Work on a branch. Nothing on it reaches a player.
    must be online before the pack points at it.
 3. `make book`, then `make check`.
 4. Start the game once with the branch. In the pre-launch command of a test instance, write the name of the branch
-   instead of `main`.
-5. Merge. Players and the server have it within minutes.
-6. `make release` tags main as `v0.3.0` and puts `Sithcraft.zip` and the notes on the release page.
+   instead of `release`.
+5. Merge. Players and the server get nothing yet.
+6. `make release` moves the branch `release` to main, tags main as `v0.3.0` and puts `Sithcraft.zip` and the notes on
+   the release page. Players and the server have it within minutes.
 
 | The version goes from | when |
 |---|---|
@@ -45,8 +53,9 @@ Work on a branch. Nothing on it reaches a player.
 | 0.3.0 to 0.4.0 | new quests, new mods, new items |
 | 0.x to 1.0 | the first version that somebody finished |
 
-**Undo.** `git revert` the merge and push: everybody goes back at their next start. The server keeps a copy of the world
-from before each of the last three updates. It is only needed when the bad version added blocks.
+**Undo.** `git revert` the merge, raise the version, then `make release`: everybody goes back at their next start. The
+server keeps a copy of the world from before each of the last three updates. It is only needed when the bad version
+added blocks.
 
 **Another Forge version.** The server refuses it until its own setup changes. Each player changes it once in Prism:
 Edit, Version, Forge.

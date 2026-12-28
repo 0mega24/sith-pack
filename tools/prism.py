@@ -12,7 +12,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-PACK = "https://raw.githubusercontent.com/0mega24/sithcraft/main/pack/pack.toml"
+PACK = "https://raw.githubusercontent.com/0mega24/sithcraft/release/pack/pack.toml"
 BOOT = "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
 BOOT_SHA256 = "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c"
 MEMORY = 2048, 6144  # MB, what Java takes at the start and the most it may take
