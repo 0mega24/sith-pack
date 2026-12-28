@@ -32,7 +32,7 @@ What is new for players. The version is in `pack/pack.toml`. `make release` take
   mana and source alone.
 - The Starwringer takes optional mana and source, and each doubles the output.
 - Mana and source hatches take the look of the machine they are in.
-- Server list shows a Holocron icon and a colored message with a changing second line.
+- Server list shows a Holocron icon and a colored message with a second line that changes each day.
 - When you join, chat now shows the Sithcraft name and a new tip or thing to try each day.
 - Redrawn light effects for the Event Horizon, Fusion Core, Storm Spire, Blood Maw, Confluence and Starwringer.
 - Machine effects no longer show before the blocks around them have loaded.

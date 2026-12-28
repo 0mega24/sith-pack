@@ -6,8 +6,8 @@ import java.io.IOException;
 import java.io.Reader;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.time.LocalDate;
 import java.util.Optional;
-import java.util.concurrent.ThreadLocalRandom;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.status.ServerStatus;
 import net.minecraft.server.MinecraftServer;
@@ -23,8 +23,8 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 /**
- * What a server shows in the server list: config/sithcompanion-list.json has a title and a list of lines, one of them at random
- * under it, and config/sithcompanion-list.png is the icon. A server-icon.png of the server itself wins. No files: as in vanilla.
+ * What a server shows in the server list: config/sithcompanion-list.json has a title and a list of lines, one of them
+ * under it, the next one each day, and config/sithcompanion-list.png is the icon. A server-icon.png of the server itself wins. No files: as in vanilla.
  */
 @Mixin(MinecraftServer.class)
 public abstract class ServerListMixin {
@@ -40,7 +40,7 @@ public abstract class ServerListMixin {
         if (sithcompanion$list == null) return Component.nullToEmpty(own);
         JsonArray lines = sithcompanion$list.getAsJsonArray("lines");
         return Component.Serializer.fromJson(sithcompanion$list.get("title")).append("\n")
-            .append(Component.Serializer.fromJson(lines.get(ThreadLocalRandom.current().nextInt(lines.size()))));
+            .append(Component.Serializer.fromJson(lines.get((int) (LocalDate.now().toEpochDay() % lines.size()))));
     }
 
     @Inject(method = "loadStatusIcon", at = @At("RETURN"), cancellable = true)
