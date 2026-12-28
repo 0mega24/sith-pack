@@ -2,6 +2,20 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.8.4
+
+- New mod: Mindful Darkness. Nearly every inventory and machine screen is dark now: Minecraft, EMI, AE2 and its
+  add-ons, Mekanism, GregTech, RFTools and many more. The mod darkens the textures when the game loads, so it works
+  for all mods.
+- Dark mode is on by default. The sun and moon buttons above an inventory switch it off and on. The same buttons are
+  also in the pause menu and on the title screen.
+- RFTools and XNet screens get their dark colors from config/mcjtylib-client.toml, so they stay dark when you switch
+  to light.
+- Some boxes stay gray: the lists in the RFTools Crafter and the XNet Controller, and the slots of Draconic Evolution.
+- The quest book keeps its look. The screens to darken are listed in config/mindfuldarkness-client.toml.
+- Only clients need the mod. The server does not. The game takes about as long to start as before.
+- Christmas chests now stay until January 6 (Epiphany). December 31 and January 1 keep their New Year look.
+
 ## 0.8.3
 
 - New land is made faster: ModernFix is updated from 5.27.93 to 5.29.2. On the same computer with 6 processor threads,
