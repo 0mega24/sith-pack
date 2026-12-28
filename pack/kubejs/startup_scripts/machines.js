@@ -40,7 +40,7 @@ const HATCHES = m => {
 // the tier gives the parallels, a Parallel Control Hatch multiplies them
 const hatched = a => { let h = a.getParallelHatch(); return h.isPresent() ? h.get().getCurrentParallel() : 1 }
 const atOnce = (m, a) => m.times[a.grade() - 1] * hatched(a)
-global.sithMachines = { list: MACHINES, atOnce: atOnce, parts: m => $Design.of(m.id).parts() }
+global.sithMachines = { list: MACHINES, atOnce: atOnce }
 
 const boost = (m, a, recipe) => {
   let no = s => $Mod.cancel(Text.of(s).red()), tier = a.grade(), x = atOnce(m, a), need = recipe.data.getInt('tier')

@@ -217,10 +217,11 @@ In single player, switch each pack on separately in Options, Resource Packs. The
 config/sithcompanion-client.toml.
 
 ### Dark mode
-Mindful Darkness makes nearly every inventory and machine screen dark, for all mods. It is on by default.
-The sun and moon buttons above an inventory switch it off and on.
-They are also in the pause menu and on the title screen.
-RFTools and XNet get their dark colors from config/mcjtylib-client.toml, so they stay dark when you switch to light.
+Mindful Darkness makes nearly every inventory and machine screen dark, for all mods.
+Dark mode is always on, and its sun and moon buttons are hidden.
+To switch it off, close the game and set dark_theme = false in config/mindfuldarkness-client.toml.
+To get the buttons back, set hide_in_game_switcher = false in the same file.
+RFTools and XNet get their dark colors from config/mcjtylib-client.toml, so they stay dark when you switch it off.
 The screens to darken are listed in config/mindfuldarkness-client.toml. The quest book keeps its look.
 Only clients need the mod. The server does not.
 
