@@ -2,6 +2,18 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.8.5
+
+- New resource pack: sithcraft-ae2-dark. AE2 blocks, cable parts and terminals are dark now, to go with the dark
+  screens of 0.8.4.
+- It also covers 13 AE2 add-ons: MEGA Cells, ExtendedAE, Advanced AE, Applied Flux, ME Requester, Insane AE and others.
+- Lights, screens, crystals and cable colors stay as they are.
+- In this version, switch it on once in Options, Resource Packs. With the next server update, it is part of the
+  server's resource pack and is on for everybody there.
+- Made after AE2 Dark Mode by Ridanisaurus (Minecraft 1.21, CC BY-NC-SA 4.0), fitted to AE2 for 1.20.1.
+- Bounties and shop trades no longer show a pop-up in the corner each time you finish one; other quests still do.
+  On the server this starts with its next update.
+
 ## 0.8.4
 
 - New mod: Mindful Darkness. Nearly every inventory and machine screen is dark now: Minecraft, EMI, AE2 and its

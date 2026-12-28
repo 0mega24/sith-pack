@@ -209,6 +209,8 @@ class Book:
             if not all(t["type"] in ("kill", "xp", "fluid") or t.get("consume_items") for t in tasks):
                 self.errors.append(f"{base}: a repeatable quest must take something")
             out["can_repeat"] = True
+            for o in (out, *tasks):
+                o["disable_toast"] = True  # a pop-up each time is too much
             if q["deps"]:
                 out["progression_mode"] = "linear"  # a locked offer must not take the coins
             for r in rewards:
@@ -674,6 +676,7 @@ def main(pack):
             if len(quests) < 24 and c["name"] != "Market":
                 short.append(f"{name} {len(quests)}")
             pages.append([c, n, page, height, images / f"{name}.png"])
+            made = [book.quest(q, page["side"]) for q in quests]
             files[f"chapters/{name}.snbt"] = {
                 "default_hide_dependency_lines": False,
                 "default_quest_shape": "rsquare",
@@ -692,12 +695,13 @@ def main(pack):
                         "order": -1,
                     }
                 ],
+                **({"disable_toast": True} if any("can_repeat" in q for q in made) else {}),  # it is done again with every bounty
                 "order_index": n - 1,
                 "quest_links": [
                     {"id": qid(f"link:{name}:{key}"), "linked_quest": qid(key), "x": x, "y": y, "shape": "octagon"}
                     for key, (x, y) in zip(page["links"], link_places(page))
                 ],
-                "quests": [book.quest(q, page["side"]) for q in quests],
+                "quests": made,
                 "title": page["title"],
             }
     for order, (name, entries) in enumerate(book.tables.items()):

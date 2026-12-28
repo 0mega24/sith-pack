@@ -146,7 +146,7 @@ linepress | Press the Ingots | The Matter Press meets AE2: an export bus feeds i
 == Machines as Big as Houses | gtceu:sith_storm | Ten multiblocks, many mods | shape=ring scene=giants
 -- How it works
 bigm_read | Big Machines | Place a controller, then Sneak + right-click it with the GregTech Terminal while you carry the blocks. EMI shows the build: press U on the controller. | gtceu:terminal | minecraft:cookie*8 | xp=3 shape=gear size=1.5
-bigm_tier | Tier Blocks | The shape never changes, the tier blocks do. The lowest one sets the tier. | check | minecraft:cookie*8 | xp=2 icon=gtceu:kanthal_coil_block
+bigm_tier | Tier Blocks | Tier blocks set the tier of a big machine, and the lowest one counts. // A higher tier runs more recipes at once and unlocks more recipes. // To upgrade, break the old tier blocks, carry only the new ones, and sneak + right-click the controller with the Terminal. | check | minecraft:cookie*8 | xp=2 icon=gtceu:kanthal_coil_block
 bigm_hatch | Mana on Tap | Mana and source enter the big machines through their own hatches: Mana Input Hatch and Source Input Hatch. Aim a mana spreader at one, or link a source relay. A Parallel Control Hatch (GregTech) multiplies work done at once. | sithcompanion:mana_input_hatch ; sithcompanion:source_input_hatch | botania:mana_pearl*4 | xp=5
 -~ Power
 storm_make | Storm Spire | Charges, magnetizes and inscribes with lightning. Power in. Items in, items out. | gtceu:sith_storm | powah:steel_energized*16 | xp=12 shape=gear size=1.5 from=bigm_tier
