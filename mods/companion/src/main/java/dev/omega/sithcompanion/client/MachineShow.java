@@ -350,7 +350,7 @@ public final class MachineShow {
     }
 
     private static void one(PoseStack p, MultiBufferSource b, Fx q, Vector3f eye, float now, State s, float k, boolean solid, boolean far, BigMachine m) {
-        boolean both = q.type.equals("sphere") || q.type.equals("plasma") || q.type.equals("stars") || q.type.equals("gem");
+        boolean both = q.type.equals("sphere") || q.type.equals("plasma") || q.type.equals("stars") || q.type.equals("gem") || q.type.equals("seed");
         if (!both && solid != q.type.equals("vox")) return;
         float spin = q.spin * s.run, glow = k * Config.MACHINE_LIGHT.get().floatValue();
         Quaternionf t = new Quaternionf().rotationXYZ(q.tilt[0], q.tilt[1] + spin, q.tilt[2]);
@@ -376,6 +376,7 @@ public final class MachineShow {
             case "pull" -> pull(p, b, q, e, s.run, glow);
             case "rim" -> rim(p, b, q, e, now, glow);
             case "gem" -> gem(p, b, q, e, now, (.45F + .55F * s.power) * (solid ? 1 : glow), solid, m);
+            case "seed" -> seed(p, b, q, e, now, s, solid ? 1 : glow, solid, far);
             case "glow" -> glow(p, q, now, glow);
             case "motes" -> { if (!far) motes(p, b, q, e, now, glow); }
             case "sphere" -> sphere(p, b, q, e, now, glow, solid);
@@ -897,6 +898,74 @@ public final class MachineShow {
         p.popPose();
         if (solid) return;
         sprite(p, b.getBuffer(light("blur")), new Vector3f(), e, q.h * (.6F + .08F * hit), q.c, q.a * (.12F + .3F * hit) * k);
+    }
+
+    /** How wide the seed is at a height from 0 to 1. */
+    private static Vector3f skin(Fx q, float u, float a) {
+        float w = q.r * (float) Math.pow(Mth.sin(Mth.PI * (float) Math.pow(u, .82)), .8);
+        return new Vector3f(Mth.cos(a) * w, (u - .5F) * q.h, Mth.sin(a) * w);
+    }
+
+    /**
+     * A seed head. Its scales sit in the spirals of a sunflower and open from the foot to the top, wave after wave. Light comes out of the gaps, and pollen out of the top.
+     * r: half its width, h: its height, n: scales, star: threads around it, c and c2: the two kinds of scale, halo: the light inside.
+     */
+    private static void seed(PoseStack p, MultiBufferSource b, Fx q, Vector3f e, float now, State s, float k, boolean solid, boolean far) {
+        float wave = Mth.frac(s.run * q.speed) * 1.5F - .2F, golden = 2.3999632F;
+        if (solid) mesh(q, 0, v -> pipe(v, java.util.stream.IntStream.rangeClosed(0, 14).mapToObj(i -> new Vector3f(0, (i / 14F - .5F) * q.h, 0)).toList(), u -> skin(q, Mth.clamp(u, .001F, .999F), 0).x * .93F, u -> 1F, 14, 3, .3F)).draw(p, RenderType.entityCutoutNoCull(tex("seed")), .1F, .09F, .13F, 1);
+        VertexConsumer body = solid ? b.getBuffer(RenderType.entityCutoutNoCull(tex("seed"))) : null;
+        for (int pass = 0; pass < (solid ? 1 : 2); pass++) {
+            VertexConsumer v = solid ? body : b.getBuffer(light(pass == 0 ? "white" : "gem_edge"));
+            for (int i = 0; i < q.n; i++) {
+                float u = .03F + .92F * (i + .5F) / q.n, a = i * golden, d = (u - wave) / .13F, open = .07F + .03F * Mth.sin(now * .8F + u * 5) + .85F * s.power * (float) Math.exp(-d * d);
+                Vector3f at = skin(q, u, a), rise = skin(q, u + .02F, a).sub(skin(q, u - .02F, a)).normalize(), side = new Vector3f(-Mth.sin(a), 0, Mth.cos(a)), out = new Vector3f(side).cross(rise).normalize();
+                if (out.x * at.x + out.z * at.z < 0) out.negate();
+                float o = .16F + open, len = 2.9F * Mth.sqrt(q.r * q.h / q.n) * (.55F + .45F * Mth.sin(Mth.PI * u)), half = len * .42F;
+                Vector3f way = new Vector3f(rise).mul(Mth.cos(o)).add(new Vector3f(out).mul(Mth.sin(o))), top = new Vector3f(out).mul(Mth.cos(o)).sub(new Vector3f(rise).mul(Mth.sin(o)));
+                at.sub(new Vector3f(rise).mul(len * .35F));
+                Vector3f tip = new Vector3f(way).mul(len).add(at), mid = new Vector3f(way).mul(len * .42F).add(at), ridge = new Vector3f(top).mul(half * .32F).add(mid);
+                float[] c = i % 2 == 0 ? q.c : q.c2;
+                float lit = solid ? 1 : pass == 0 ? open * 1.1F - .1F : .3F + .7F * open;
+                if (!solid && pass == 0) c = mix(q.halo, c, .35F);
+                Vector3f off = new Vector3f(top).mul(solid ? 0 : pass == 0 ? -.03F : .015F);
+                for (int w = -1; w < 2; w += 2) {
+                    Vector3f edge = new Vector3f(side).mul(half * w).add(mid);
+                    float sun = solid ? Mth.clamp(.5F + .4F * (top.y * .7F + (top.x - top.z) * .4F) + .1F * w * side.x, .16F, 1) : lit * k;
+                    Vector3f[] f = {at, edge, tip, ridge};
+                    float[] deep = solid ? new float[] {.16F, .7F, 1.15F, .58F} : pass == 0 ? new float[] {1, .7F, .12F, .8F} : new float[] {.3F, .8F, 1, .6F};
+                    for (int j = 0; j < 4; j++) vert(v, p.last().pose(), f[j].x + off.x, f[j].y + off.y, f[j].z + off.z, j == 0 || j == 1 ? 0 : 1, j == 1 || j == 2 ? 0 : 1, byt(c[0] * sun * deep[j]), byt(c[1] * sun * deep[j]), byt(c[2] * sun * deep[j]));
+                }
+            }
+        }
+        for (int i = 0; i < q.star; i++) { // threads that grow from the foot, bend out and carry a grain each
+            float a = (i + .5F) * Mth.TWO_PI / q.star, sway = Mth.sin(now * .55F + i * 2.1F) * .3F, R = q.r * (1.75F + .15F * (i % 2)), high = q.h * (.18F + .2F * (i % 2));
+            float[] c = i % 2 == 0 ? q.c : q.c2;
+            Vector3f foot = new Vector3f(Mth.cos(a) * .4F, -q.h * .56F, Mth.sin(a) * .4F), knee = new Vector3f(Mth.cos(a) * R * 1.15F, -q.h * .4F, Mth.sin(a) * R * 1.15F), end = new Vector3f(Mth.cos(a + sway * .3F) * R, high + sway * .5F, Mth.sin(a + sway * .3F) * R), last = foot;
+            if (solid) for (int j = 1; j <= 10; j++) {
+                float u = j / 10F, w = .085F - .045F * u;
+                Vector3f now_ = new Vector3f(foot).mul((1 - u) * (1 - u)).add(new Vector3f(knee).mul(2 * u * (1 - u))).add(new Vector3f(end).mul(u * u));
+                strip(p, body, e, last, now_, w, c, .25F + .4F * u);
+                last = now_;
+            }
+            float ripe = s.power * (float) Math.exp(-Math.pow((wave - .95F) / .2F, 2));
+            if (solid) for (int j = 0; j < 8; j++) {
+                float g = .2F, x0 = j * Mth.HALF_PI + now * .4F + i, y = j < 4 ? .34F : -.34F, sun = (j < 4 ? .95F : .5F) * (j % 2 == 0 ? 1 : .8F);
+                float[][] f = {{0, y, 0}, {Mth.cos(x0) * g, 0, Mth.sin(x0) * g}, {Mth.cos(x0 + Mth.HALF_PI) * g, 0, Mth.sin(x0 + Mth.HALF_PI) * g}, {0, y, 0}};
+                for (float[] w : f) vert(body, p.last().pose(), end.x + w[0], end.y + w[1], end.z + w[2], w[1] == 0 ? .2F : .5F, .5F, byt(c[0] * sun), byt(c[1] * sun), byt(c[2] * sun));
+            }
+            else sprite(p, b.getBuffer(light("blur")), end, e, .75F, c, (.3F + .6F * ripe) * k);
+        }
+        if (solid) return;
+        VertexConsumer blur = b.getBuffer(light("blur"));
+        sprite(p, blur, new Vector3f(0, 0, 0), e, q.h * .85F, q.halo, .22F * k);
+        sprite(p, blur, new Vector3f(0, (wave - .5F) * q.h, 0), e, q.r * 2.4F, q.halo, .4F * k * s.power * Mth.clamp(wave * 4, 0, 1) * Mth.clamp((1.15F - wave) * 4, 0, 1));
+        if (far) return;
+        VertexConsumer v = b.getBuffer(light("spark"));
+        for (int i = 0; i < 90; i++) { // pollen: thrown out where the wave ends, then it sinks slowly onto the wide petals
+            float s1 = chance(i, 12.9), s2 = chance(i, 78.2), t = Mth.frac(s.run * q.speed * .5F + i % 2 * .5F - .39F - .05F * s1), a = i * golden + t * (.6F + s2), go = 1 - (float) Math.exp(-t * 5), R = (2 + 11 * Mth.sqrt(s2)) * go;
+            float y = q.h * .5F + (2 + 3 * s1) * go - 11 * t * t * (.6F + .4F * s2);
+            sprite(p, v, new Vector3f(Mth.cos(a) * R, y, Mth.sin(a) * R), e, .09F + .06F * s1, mix(i % 3 == 0 ? q.halo : i % 3 == 1 ? q.c : q.c2, WHITE, .2F), Mth.clamp(t * 20, 0, 1) * Mth.clamp((1 - t) * 3, 0, 1) * k * s.power);
+        }
     }
 
     /** The faces of the crystal. Each one keeps its own shade, so the light seems to come from one side. */
