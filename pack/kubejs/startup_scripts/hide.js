@@ -24,3 +24,6 @@ StartupEvents.modifyCreativeTab('ae2:facades', event => event.remove('ae2:facade
 
 // Their recipes are on the Extended Crafting tables (server_scripts/avaritia_tables.js).
 StartupEvents.modifyCreativeTab('avaritia:avaritia_group', event => ['compressed', 'double_compressed', 'sculk', 'nether', 'end', 'extreme'].forEach(n => event.remove(`avaritia:${n}_crafting_table`)))
+
+// It has no recipe here: GregTech and Cyclic make the same block.
+StartupEvents.modifyCreativeTab('supplementaries:supplementaries', event => event.remove('supplementaries:flint_block'))

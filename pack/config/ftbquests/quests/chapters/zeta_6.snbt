@@ -1,0 +1,1642 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "zeta_6"
+	group: "4D413C49984E7DB3"
+	icon: {
+		Count: 1b
+		id: "twilightforest:naga_scale"
+	}
+	id: "1E7E2EBA2AFA194F"
+	images: [
+		{
+			x: 11.5d
+			y: 8.0d
+			width: 26.833d
+			height: 18.667d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/zeta_6.png"
+			order: -1
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2FFE0F8FAAEE0F5C"
+			title: "Diamond in the Pond"
+			x: 7.437d
+			y: 6.095d
+			description: [
+				"Dig a 2x2 hole one deep in grass and fill it with water. Put flowers or plants on every block around it. Throw in a diamond, step back for the lightning, then jump in."
+			]
+			rewards: [
+				{
+					id: "7D99C3D33DB31898"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0F12D7F42A782A9C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 64
+				}
+				{
+					id: "35C61D9CCB899C54"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bread"
+					}
+					count: 16
+				}
+				{
+					id: "22B1DBFD2E0719EC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "720CFC947C62140C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2E82A7B498091197"
+					type: "dimension"
+					dimension: "twilightforest:twilight_forest"
+					icon: {
+						Count: 1b
+						id: "twilightforest:twilight_portal_miniature_structure"
+					}
+				}
+			]
+		}
+		{
+			id: "3C67784647EA4214"
+			title: "Snake in the Yard"
+			x: 10.696d
+			y: 5.328d
+			description: [
+				"The Naga is a giant snake in a walled courtyard. Meet its charge with a raised shield and it stands there dizzy. It drops Naga Scales and lifts the barrier around the Lich Tower."
+			]
+			dependencies: [
+				"2FFE0F8FAAEE0F5C"
+			]
+			rewards: [
+				{
+					id: "655DD9513C6CA69D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "523DFADE02716669"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "09C100DF66658366"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:charm_of_life_1"
+					}
+				}
+				{
+					id: "0B9CC5B28D5B2F7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "3E0A8CA0F3472932"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3632DDC4EED5F4C8"
+					type: "advancement"
+					advancement: "twilightforest:progress_naga"
+					icon: {
+						Count: 1b
+						id: "twilightforest:naga_scale"
+					}
+				}
+			]
+		}
+		{
+			id: "087DAFD5124554E8"
+			title: "Return to Sender"
+			x: 13.972d
+			y: 5.573d
+			description: [
+				"The Twilight Lich waits on top of his tower. Hit his bolts back to break his shields, then fight up close. He leaves a scepter, and the swamp, dark forest and snowy forest open."
+			]
+			dependencies: [
+				"3C67784647EA4214"
+			]
+			rewards: [
+				{
+					id: "5FC401CF56B7884B"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "4C646C9F64B6003D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "2E912868921A61BF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:charm_of_life_1"
+					}
+				}
+				{
+					id: "29728361FE877D09"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "432AA7014CA4A4D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "30A427C8EEDEB5AB"
+					type: "advancement"
+					advancement: "twilightforest:progress_lich"
+					icon: {
+						Count: 1b
+						id: "twilightforest:twilight_scepter"
+					}
+				}
+			]
+		}
+		{
+			id: "140D82C329B848BC"
+			title: "Beef With a Bull"
+			x: 16.939d
+			y: 6.926d
+			description: [
+				"The Minoshroom waits at the lowest level of the labyrinth under the swamp. Its loot has Meef Stroganoff. Eat it and the Fire Swamp heat stops hurting."
+			]
+			dependencies: [
+				"087DAFD5124554E8"
+			]
+			rewards: [
+				{
+					id: "5F79209AED50F3D3"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "59CDB5B5F8A7DBC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 4
+				}
+				{
+					id: "068A346E73178A1F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 16
+				}
+				{
+					id: "4DC86EB884BBB604"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "52B3027CCB293E05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "281CB05B4685948F"
+					type: "advancement"
+					advancement: "twilightforest:progress_labyrinth"
+					icon: {
+						Count: 1b
+						id: "twilightforest:meef_stroganoff"
+					}
+				}
+			]
+		}
+		{
+			id: "25E053166A60CC23"
+			title: "Heads Will Roll"
+			x: 17.944d
+			y: 9.862d
+			description: [
+				"The Hydra lives in the Fire Swamp. Hit the heads while their mouths are open, and accept that they grow back. Drops Fiery Blood and Hydra Chops."
+			]
+			dependencies: [
+				"140D82C329B848BC"
+			]
+			rewards: [
+				{
+					id: "17D32D050E1AF653"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					id: "0EABE586D68A143D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+				{
+					id: "4CDA068AA9012E7F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "597BB3805D1F521A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+				}
+				{
+					id: "3F5B4A61768F0BCB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "65FD9780601A7CE4"
+					type: "advancement"
+					advancement: "twilightforest:progress_hydra"
+					icon: {
+						Count: 1b
+						id: "twilightforest:hydra_chop"
+					}
+				}
+			]
+		}
+		{
+			id: "5CBA714EB0C44158"
+			title: "Bring a Trophy"
+			x: 15.563d
+			y: 12.005d
+			description: [
+				"The Goblin Knight Stronghold lies under the Dark Forest. Place a boss trophy on the entrance pedestal. Six Knight Phantoms wait at the bottom."
+			]
+			dependencies: [
+				"25E053166A60CC23"
+			]
+			rewards: [
+				{
+					id: "15EC6864C6A24DBA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "37197F064C349A24"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 6
+				}
+				{
+					id: "551C3421E01F5003"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "57F83C7CEEB456B2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0C4FBB836AFC1320"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "4C6D4B560A66E6AE"
+					type: "advancement"
+					advancement: "twilightforest:progress_knights"
+					icon: {
+						Count: 1b
+						id: "twilightforest:phantom_helmet"
+					}
+				}
+			]
+		}
+		{
+			id: "204E8239CD7967CC"
+			title: "Grounded"
+			x: 12.304d
+			y: 12.772d
+			description: [
+				"The Ur-Ghast floats over the Dark Tower. Kill the small ghasts around a Ghast Trap, then activate it to pull him down from the sky. He leaves Fiery Tears."
+			]
+			dependencies: [
+				"5CBA714EB0C44158"
+			]
+			rewards: [
+				{
+					id: "77E88C9CA477AAEB"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "6636833F010A7667"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+				{
+					id: "19F8642736ED72FF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ghast_tear"
+					}
+					count: 4
+				}
+				{
+					id: "6E5D0E032F60943D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "04C8F3738DD5BEF6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "00F32FBE4EF04EE7"
+					type: "advancement"
+					advancement: "twilightforest:progress_ur_ghast"
+					icon: {
+						Count: 1b
+						id: "twilightforest:fiery_tears"
+					}
+				}
+			]
+		}
+		{
+			id: "055DF7A26898BBAA"
+			title: "Borrowed Fur"
+			x: 9.028d
+			y: 12.527d
+			description: [
+				"The Alpha Yeti lives in a cave in the Snowy Forest. Its fur keeps the glacier cold off you."
+			]
+			dependencies: [
+				"204E8239CD7967CC"
+			]
+			rewards: [
+				{
+					id: "675758EE7CC8B34B"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "3B2271E05F3DAF05"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 4
+				}
+				{
+					id: "7BA9D7C8A38195D1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blue_ice"
+					}
+					count: 8
+				}
+				{
+					id: "2A5C3F77EFAE0DC1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "24928E52DE83C410"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "75B1D446A2E2327D"
+					type: "advancement"
+					advancement: "twilightforest:progress_yeti"
+					icon: {
+						Count: 1b
+						id: "twilightforest:alpha_yeti_fur"
+					}
+				}
+			]
+		}
+		{
+			id: "7423718C9618AD9F"
+			title: "Ice Royalty"
+			x: 6.061d
+			y: 11.174d
+			description: [
+				"The Snow Queen rules from the top of the Aurora Palace on the glacier. Start climbing."
+			]
+			dependencies: [
+				"055DF7A26898BBAA"
+			]
+			rewards: [
+				{
+					id: "72803EE33A5CD877"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "308E33717FEE8E26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+				{
+					id: "46E549633EEC22A1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_golden_apple"
+					}
+				}
+				{
+					id: "700283255E0D0E89"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 5
+				}
+				{
+					id: "44E6775303476CFB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "251D9C553D8D3507"
+					type: "advancement"
+					advancement: "twilightforest:progress_glacier"
+					icon: {
+						Count: 1b
+						id: "twilightforest:ice_bow"
+					}
+				}
+			]
+		}
+		{
+			id: "6E6990E371EDAD7F"
+			title: "Lamp of Cinders"
+			x: 5.056d
+			y: 8.238d
+			description: [
+				"Beat the Hydra, Ur-Ghast and Snow Queen and the highlands open. Get the Lamp of Cinders in the troll caves to burn the thorns. The castle behind is unfinished: no final boss yet."
+			]
+			dependencies: [
+				"7423718C9618AD9F"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "64B44790ECC6D791"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "6621D8C494BC79C7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_ingot"
+					}
+				}
+				{
+					id: "06F1D18B36484125"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "10361AABB3EBA90B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 3
+				}
+				{
+					id: "4E566E0C9EACE5A7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:platinum_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "6F710DE43A9FFDAE"
+					type: "advancement"
+					advancement: "twilightforest:progress_troll"
+					icon: {
+						Count: 1b
+						id: "twilightforest:lamp_of_cinders"
+					}
+				}
+			]
+		}
+		{
+			id: "3C38E0F1D9B3FF34"
+			title: "Map Focus"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Craft it from a raven feather, torchberries and glowstone dust. Ravens live in the forest, and torchberries hang in caves and hollow hills."
+			]
+			dependencies: [
+				"2FFE0F8FAAEE0F5C"
+			]
+			rewards: [
+				{
+					id: "66B472C262184231"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7515307B1AA3C6C1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+				{
+					id: "4F6EC407B696FC38"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0D944510DDE37539"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:magic_map_focus"
+					}
+				}
+			]
+		}
+		{
+			id: "6C5DE6AB5A92439A"
+			title: "Make This First"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Put the focus in the middle of eight paper. The Magic Map shows the boss places as icons."
+			]
+			dependencies: [
+				"3C38E0F1D9B3FF34"
+			]
+			rewards: [
+				{
+					id: "1588150D7B496C7D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0ED701895FC8B3B9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "50365AFB62CB193C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "455554DA4EC57B9B"
+					type: "advancement"
+					advancement: "twilightforest:magic_map"
+					icon: {
+						Count: 1b
+						id: "twilightforest:magic_map"
+					}
+				}
+			]
+		}
+		{
+			id: "51689D00C002E314"
+			title: "Hollow Hills"
+			x: 2.3d
+			y: 9.0d
+			description: [
+				"Round hills with a cave inside, full of ores and chests. The bigger the hill, the worse the company."
+			]
+			dependencies: [
+				"2FFE0F8FAAEE0F5C"
+			]
+			rewards: [
+				{
+					id: "3FF578B5FA7A3633"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6BD52034AF1EAFC3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "663E28EE122DA68E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4BD22AED5F4399A0"
+					type: "advancement"
+					advancement: "twilightforest:hill1"
+					icon: {
+						Count: 1b
+						id: "minecraft:mossy_cobblestone"
+					}
+				}
+			]
+		}
+		{
+			id: "1EC7539FDC5834D3"
+			title: "Do Not Punch Hedge"
+			x: 2.3d
+			y: 11.5d
+			description: [
+				"A hedge maze holds spiders and chests. The hedge has thorns and hurts anyone who breaks it by hand."
+			]
+			dependencies: [
+				"51689D00C002E314"
+			]
+			rewards: [
+				{
+					id: "453D48C629B60B36"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "658AFB7E6ED0906D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:shears"
+					}
+				}
+				{
+					id: "38806745143ADD68"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "19DC8EA121FFAF3C"
+					type: "advancement"
+					advancement: "twilightforest:hedge"
+					icon: {
+						Count: 1b
+						id: "twilightforest:hedge"
+					}
+				}
+			]
+		}
+		{
+			id: "4C5CE6842EB17AFE"
+			title: "Sixteen Shades of Wool"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"The Questing Ram lives in a small grove and wants one wool of each of the 16 colors. It pays in metal blocks and the Crumble Horn."
+			]
+			dependencies: [
+				"6C5DE6AB5A92439A"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "1F1520871CD66DFE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6737ECB6F4B257DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:white_wool"
+					}
+					count: 16
+				}
+				{
+					id: "231032259A55E90D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "19AA07A60161BC3A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "62EA868E83A09392"
+					type: "advancement"
+					advancement: "twilightforest:quest_ram"
+					icon: {
+						Count: 1b
+						id: "twilightforest:crumble_horn"
+					}
+				}
+			]
+		}
+		{
+			id: "63FF525173A2D375"
+			title: "Ironwood"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Liveroot, raw iron and a gold nugget make raw ironwood. Smelt it. Ironwood gear comes out of the crafting table already enchanted."
+			]
+			dependencies: [
+				"2FFE0F8FAAEE0F5C"
+			]
+			rewards: [
+				{
+					id: "4466203A32613A87"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "68D93AB0FC1F5E26"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:gold_nugget"
+					}
+					count: 16
+				}
+				{
+					id: "38070D219D9167C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "692BB712507E012F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:ironwood_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "0E0100CD57AC15E8"
+			title: "Steeleaf"
+			x: 2.3d
+			y: 6.5d
+			description: [
+				"Found in chests around the forest. A Steeleaf sword comes out of the crafting table with Looting II."
+			]
+			dependencies: [
+				"51689D00C002E314"
+			]
+			rewards: [
+				{
+					id: "239916721DC732B2"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "34089FEE90E4F205"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:stick"
+					}
+					count: 16
+				}
+				{
+					id: "55AF940D2E3B3D50"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "721AC9D5662B22CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:steeleaf_ingot"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "24AF117AC624FFE5"
+			title: "Scale Mail"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Naga Scales make a tunic and leggings. The tunic comes with Fire Protection III, the leggings with Protection III."
+			]
+			dependencies: [
+				"3C67784647EA4214"
+			]
+			rewards: [
+				{
+					id: "55A1BF6EEAB7E4FA"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3BCBAD11A6FFC4CA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+				{
+					id: "6D87BC109F9A2748"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "2CBA4082ED8994DF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "218B0181BD8FBE61"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:naga_chestplate"
+					}
+				}
+				{
+					id: "2995D02CDD9F5140"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:naga_leggings"
+					}
+				}
+			]
+		}
+		{
+			id: "24A3DE850C288919"
+			title: "Knightmetal"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"Nine armor shards from goblin knights make a cluster. Smelt the cluster into an ingot."
+			]
+			dependencies: [
+				"0E0100CD57AC15E8"
+			]
+			rewards: [
+				{
+					id: "0BD40B33D3B98348"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "38A1BC48A6A4F52B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "0314F6AEFFB198DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "78AD0AC0F9463D27"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "173D35E0C98D7B1B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:knightmetal_ingot"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "6C46530342D215A6"
+			title: "Hot Metal"
+			x: 20.7d
+			y: 9.0d
+			description: [
+				"Fiery blood or fiery tears plus an iron ingot make a fiery ingot. The sword sets things on fire, and the pickaxe smelts what it digs."
+			]
+			dependencies: [
+				"25E053166A60CC23"
+			]
+			rewards: [
+				{
+					id: "21C67B27E7E0FCD4"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "2D13B882D8FDF8B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 4
+				}
+				{
+					id: "4CFAA2DF82739F49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "7868860762312643"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "03BA9DE1C23C20E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:fiery_ingot"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "45B9E3AAC21C5E66"
+			title: "Dressed for Snow"
+			x: 10.214d
+			y: 14.0d
+			description: [
+				"Arctic armor is made from the arctic fur of ordinary yetis. Warm, and you can dye it."
+			]
+			dependencies: [
+				"055DF7A26898BBAA"
+			]
+			rewards: [
+				{
+					id: "7528F281D0C6F30D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "74054DCAB49C4D90"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blue_dye"
+					}
+					count: 8
+				}
+				{
+					id: "3A5F97AD7ADD00D4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1F512D9B5BBA5D2E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "00474CD7985F727B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:arctic_chestplate"
+					}
+				}
+			]
+		}
+		{
+			id: "5F21E8A7080F1D91"
+			title: "Firefly Jar"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"A firefly in a jar. A lamp that never asks for fuel."
+			]
+			dependencies: [
+				"2FFE0F8FAAEE0F5C"
+			]
+			rewards: [
+				{
+					id: "6B17513426D85E1D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "106F31D57A844F69"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glass_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "2C48871522133136"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6C82AA20E3F454D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:firefly_jar"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "02375158C289A9FE"
+			title: "Charm of Keeping"
+			x: 5.071d
+			y: 14.0d
+			description: [
+				"Found in chests. In this pack you keep your things on death anyway, so it is a souvenir. The Charm of Life is the useful one."
+			]
+			dependencies: [
+				"51689D00C002E314"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "79B92BCCD8722F67"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "20E5FB7F0EADDFEA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+				{
+					id: "28B8C1AFEEF55C1E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "41363A108D625618"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:charm_of_keeping_1"
+					}
+				}
+			]
+		}
+		{
+			id: "38E091024CBD7E64"
+			title: "Charm of Life"
+			x: 7.643d
+			y: 14.0d
+			description: [
+				"Carry it and it saves you from one death. Four of them make Charm of Life II."
+			]
+			dependencies: [
+				"02375158C289A9FE"
+			]
+			rewards: [
+				{
+					id: "0D335DA57DCE0B11"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1F2E34AFAB970966"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "620EDB74303BCBE3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "490006D3309025B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "2AD58718EC1106B4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:charm_of_life_1"
+					}
+				}
+			]
+		}
+		{
+			id: "55114A9BBB16CE8E"
+			title: "Moonworm Queen"
+			x: 2.5d
+			y: 14.0d
+			description: [
+				"Found in large hollow hills and in the Lich Tower. It shoots glowing worms that stick to the wall as light."
+			]
+			dependencies: [
+				"51689D00C002E314"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "73121B2E7FB59BB0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "504031E24C748658"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:torchberries"
+					}
+					count: 8
+				}
+				{
+					id: "3ED02814305F90C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "5AFFB4A2AC86089D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "477C550EE13D66C4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:moonworm_queen"
+					}
+				}
+			]
+		}
+		{
+			id: "6484DAEAD5DCBFA0"
+			title: "Experiment 115"
+			x: 15.357d
+			y: 14.0d
+			description: [
+				"A cake from the Dark Tower. Better not ask what is in it."
+			]
+			dependencies: [
+				"5CBA714EB0C44158"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0975AE06D9022E2A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "355A173C48D60985"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "35486BC6B9FA6E4D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "160EDB564F4AA936"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "68A040288C957CC8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:experiment_115"
+					}
+				}
+			]
+		}
+		{
+			id: "34E34FCCD695D798"
+			title: "Magic Trees"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Timewood speeds up plants nearby, Minewood pulls ores out of the ground, Sortingwood sorts items into chests, and Transwood changes the biome. Their saplings lie in chests inside large hollow trees."
+			]
+			dependencies: [
+				"2FFE0F8FAAEE0F5C"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "78E419D62D4C6D60"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "6E9A3F99328B6DF2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 32
+				}
+				{
+					id: "4E15CC3C3E28165A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 8
+				}
+				{
+					id: "2091FC1BF74B7929"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4597C568D666E3E3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:time_sapling"
+					}
+				}
+			]
+		}
+		{
+			id: "2C5FE1F3970F3A90"
+			title: "Uncrafting Table"
+			x: 20.7d
+			y: 6.5d
+			description: [
+				"Taking things apart is switched off in this pack, but it still repairs gear and changes it to another recipe shape. Crafting it needs a maze map focus from the labyrinth."
+			]
+			dependencies: [
+				"140D82C329B848BC"
+			]
+			rewards: [
+				{
+					id: "203FA8C20AD3A6D8"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "3CFCF1166E4243F0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:anvil"
+					}
+				}
+				{
+					id: "29D6FB51CA90044E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "432D67FF175B4F93"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "5CF741D8738F555F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "twilightforest:uncrafting_table"
+					}
+				}
+			]
+		}
+	]
+	title: "The Twilight Forest"
+}

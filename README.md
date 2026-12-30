@@ -7,7 +7,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 293 (267 on a server) | 3,365 | 4,252 | 1.20.1, Forge 47.4.0 | up to 6 GB for the game |
+| 299 (272 on a server) | 3,431 | 4,252 | 1.20.1, Forge 47.4.0 | up to 6 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
@@ -233,7 +233,7 @@ In an empty folder with a Forge 47.4.0 server and Java 17:
 java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/0mega24/sithcraft/release/pack/pack.toml
 ```
 
-It fetches the 267 mods a server needs. Run it before each start, so the server has the same version as the players. Give
+It fetches the 272 mods a server needs. Run it before each start, so the server has the same version as the players. Give
 it 8 GB.
 
 The installer also fetches server-pack.properties. Copy its three settings into server.properties so that players get

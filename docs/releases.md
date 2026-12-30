@@ -28,6 +28,8 @@ fix it in Prism: Edit, Settings, Custom commands, Pre-launch command: replace `/
 | Keys, video settings, shader packs | Scripts, recipes, the quest book, the guide |
 | Quest progress: it hangs on the key of a quest, not on its place or its text | Mod settings |
 
+A new install starts with lighter video settings, from `OPTIONS` in `tools/prism.py`. An update never writes them.
+
 So these never change in a normal version: the key of a quest, the order of its tasks and rewards, the id of an item, and
 the list of mods that add blocks. `make check` compares them with the last version and stops when one is gone.
 
@@ -67,6 +69,13 @@ added blocks.
 
 **Another Forge version.** The server refuses it until its own setup changes. Each player changes it once in Prism:
 Edit, Version, Forge.
+
+## Land around spawn
+
+`pack/kubejs/server_scripts/pregenerate.js` tells Chunky to make the land within 1,500 blocks of spawn. It starts 10
+seconds after the server, pauses when somebody joins and goes on when the last player leaves. Land that exists is
+skipped. It takes about 15 minutes on 8 cores and 670 MB of disk. A mod that adds plants or buildings must come in
+before the land is made: they show up only in new land.
 
 ## Resource packs
 
@@ -121,7 +130,7 @@ recipes and settings would stay and mix with the new ones. Make a new instance a
    - `saves`: your single player worlds
 4. Select the new instance, choose **Folder**, open `minecraft` and paste them there.
 5. Set the memory as shown in [Memory](../README.md#memory).
-6. Press **Launch**. The first start downloads about 290 mods. Later starts only download what changed.
+6. Press **Launch**. The first start downloads about 300 mods. Later starts only download what changed.
 7. When everything works, you can delete the old instance. Keep it until then.
 
 Do not copy anything else. Do not copy `mods`, `config` or `kubejs`.

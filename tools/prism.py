@@ -21,6 +21,15 @@ JAVA_ARGS = (
     "-XX:+UseStringDeduplication -XX:Tier4InvocationThreshold=20000 -XX:Tier4MinInvocationThreshold=2400"
     " -XX:Tier4CompileThreshold=60000 -XX:Tier4BackEdgeThreshold=160000"
 )
+# The first video settings, for a laptop. Only the import has them, so an update never touches what a player has set.
+OPTIONS = """version:3465
+renderDistance:8
+simulationDistance:6
+entityDistanceScaling:0.75
+entityShadows:false
+biomeBlendRadius:1
+renderClouds:"fast"
+"""
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -54,6 +63,7 @@ PreLaunchCommand="{command}"
         z.writestr("mmc-pack.json", json.dumps({"components": parts, "formatVersion": 1}, indent=2))
         z.write(ROOT / "art/icon.png", "sithcraft.png")
         z.writestr("minecraft/packwiz-installer-bootstrap.jar", boot)
+        z.writestr("minecraft/options.txt", OPTIONS)
     print(out)
 
 

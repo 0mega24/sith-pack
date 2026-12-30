@@ -63,6 +63,7 @@ fortress | Nether Fortress | Dark red brick halls in the Nether. Blazes live the
 villages | New Villages | This pack adds many new villages and towns. Each biome builds its own kind. The Explorer's Compass lists them all. | check | minecraft:emerald*4 | icon=minecraft:bell from=exploration:dungeon
 outpost | Watchtower | Pillagers stand on tall wooden towers. Kill the one with the banner and you get Bad Omen: the next village you walk into gets a raid. Drink milk first if you are not ready. | kill:minecraft:pillager*5 | minecraft:arrow*32 | xp=3 from=exploration:dungeon
 bell | Ring the Bell | Ring a village bell and the villagers run inside. Mine it with a pickaxe and take it home. | minecraft:bell | minecraft:emerald*2 | xp=1 from=zeta:villages
+lootchest | Your Own Loot | Gold-trimmed chests in dungeons and temples give each player their own loot, so nobody was there before you. Leave the chest for the others. To break it, sneak. | stat:lootr:looted_stat*5|minecraft:chest | minecraft:torch*32 | xp=3 from=exploration:dungeon
 @start:stronghold
 @bosses:city
 @bosses:monument
@@ -107,7 +108,7 @@ gauntlet | Ironbound Gauntlet | Hits on a mob or a block fill it with charges. L
 spectral | Spectral Boots | Glide in midair. Phantoms leave you alone, which is fair, since the recipe needs a phantom membrane. | ancient_forgemastery:spectral_boots | minecraft:phantom_membrane*2 | xp=6 optional from=zeta:remnant
 howling | Howling Helmet | A deadly hit gives you a few more seconds instead of killing you at once. Use them to get away. Skeletons are afraid of you. It needs Wolf Fur, which a wolf drops when it shakes itself dry. | ancient_forgemastery:howling_helmet | minecraft:bone*16 | xp=6 optional from=zeta:remnant
 -~ More treasure
-medallion | Piggy Bank | The Collection Medallion stores experience. Hold it in your left hand and it also multiplies the experience you pick up. | ancient_forgemastery:collector_medallion | minecraft:experience_bottle*8 | xp=6 optional from=zeta:remnant
+medallion | Collection Medallion | The Collection Medallion stores experience. Hold it in your left hand and it also multiplies the experience you pick up. | ancient_forgemastery:collector_medallion | minecraft:experience_bottle*8 | xp=6 optional from=zeta:remnant
 epoch | Apple, Again | The Epoch Apple is a relic from More Relics, sometimes found in dungeon chests. Eat it and it grows back after some minutes. | morerelics:epoch_apple | minecraft:apple*8 | xp=4 optional from=zeta:reltable
 gravglove | Gravitum Glove | A relic from More Relics, found in chests. Each hit does much more damage, but you swing much slower. | morerelics:gravitum_glove | minecraft:iron_ingot*8 | xp=5 optional from=zeta:reltable
 opal | Opal Necklace | A relic from More Relics, found in chests. It blocks one hit completely, then it needs a rest. | morerelics:opal_necklace | minecraft:amethyst_shard*8 | xp=5 optional from=zeta:reltable
@@ -185,3 +186,37 @@ sniffer | Sniffer Egg | Brush the suspicious sand in warm ocean ruins. Now and t
 @beta:dog
 @gamma:fur
 @gamma:turtle
+
+== The Twilight Forest | twilightforest:naga_scale | Always dusk, and the bosses insist on an order | shape=ring scene=twilight
+-- The Road Through Bosses
+tfportal | Diamond in the Pond | Dig a 2x2 hole one deep in grass and fill it with water. Put flowers or plants on every block around it. Throw in a diamond, step back for the lightning, then jump in. | dim:twilightforest:twilight_forest|twilightforest:twilight_portal_miniature_structure | minecraft:torch*64 ; minecraft:bread*16 | xp=5
+tfnaga | Snake in the Yard | The Naga is a giant snake in a walled courtyard. Meet its charge with a raised shield and it stands there dizzy. It drops Naga Scales and lifts the barrier around the Lich Tower. | adv:twilightforest:progress_naga|twilightforest:naga_scale | minecraft:golden_apple*2 ; twilightforest:charm_of_life_1 | xp=8
+tflich | Return to Sender | The Twilight Lich waits on top of his tower. Hit his bolts back to break his shields, then fight up close. He leaves a scepter, and the swamp, dark forest and snowy forest open. | adv:twilightforest:progress_lich|twilightforest:twilight_scepter | minecraft:ender_pearl*8 ; twilightforest:charm_of_life_1 | xp=12
+tflab | Beef With a Bull | The Minoshroom waits at the lowest level of the labyrinth under the swamp. Its loot has Meef Stroganoff. Eat it and the Fire Swamp heat stops hurting. | adv:twilightforest:progress_labyrinth|twilightforest:meef_stroganoff | minecraft:diamond*4 ; minecraft:golden_carrot*16 | xp=12
+tfhydra | Heads Will Roll | The Hydra lives in the Fire Swamp. Hit the heads while their mouths are open, and accept that they grow back. Drops Fiery Blood and Hydra Chops. | adv:twilightforest:progress_hydra|twilightforest:hydra_chop | minecraft:netherite_scrap*2 ; minecraft:golden_apple*4 | xp=18
+tfknights | Bring a Trophy | The Goblin Knight Stronghold lies under the Dark Forest. Place a boss trophy on the entrance pedestal. Six Knight Phantoms wait at the bottom. | adv:twilightforest:progress_knights|twilightforest:phantom_helmet | minecraft:diamond*6 ; minecraft:golden_apple*4 | xp=15
+tfghast | Grounded | The Ur-Ghast floats over the Dark Tower. Kill the small ghasts around a Ghast Trap, then activate it to pull him down from the sky. He leaves Fiery Tears. | adv:twilightforest:progress_ur_ghast|twilightforest:fiery_tears | minecraft:netherite_scrap*2 ; minecraft:ghast_tear*4 | xp=20
+tfyeti | Borrowed Fur | The Alpha Yeti lives in a cave in the Snowy Forest. Its fur keeps the glacier cold off you. | adv:twilightforest:progress_yeti|twilightforest:alpha_yeti_fur | minecraft:diamond*4 ; minecraft:blue_ice*8 | xp=12
+tfqueen | Ice Royalty | The Snow Queen rules from the top of the Aurora Palace on the glacier. Start climbing. | adv:twilightforest:progress_glacier|twilightforest:ice_bow | minecraft:netherite_scrap*2 ; minecraft:enchanted_golden_apple | xp=20
+tfend | Lamp of Cinders | Beat the Hydra, Ur-Ghast and Snow Queen and the highlands open. Get the Lamp of Cinders in the troll caves to burn the thorns. The castle behind is unfinished: no final boss yet. | adv:twilightforest:progress_troll|twilightforest:lamp_of_cinders | minecraft:netherite_ingot ; kubejs:gold_coin*2 | xp=25 shape=gear size=1.35
+-~ Finding Your Way Around
+tffocus | Map Focus | Craft it from a raven feather, torchberries and glowstone dust. Ravens live in the forest, and torchberries hang in caves and hollow hills. | twilightforest:magic_map_focus | minecraft:paper*8 | xp=2 from=zeta:tfportal
+tfmap | Make This First | Put the focus in the middle of eight paper. The Magic Map shows the boss places as icons. | adv:twilightforest:magic_map|twilightforest:magic_map | minecraft:cooked_beef*16 | xp=3 from=zeta:tffocus
+tfhill | Hollow Hills | Round hills with a cave inside, full of ores and chests. The bigger the hill, the worse the company. | adv:twilightforest:hill1|minecraft:mossy_cobblestone | minecraft:torch*32 | xp=4 from=zeta:tfportal
+tfhedge | Do Not Punch Hedge | A hedge maze holds spiders and chests. The hedge has thorns and hurts anyone who breaks it by hand. | adv:twilightforest:hedge|twilightforest:hedge | minecraft:shears | xp=4 from=zeta:tfhill
+tfram | Sixteen Shades of Wool | The Questing Ram lives in a small grove and wants one wool of each of the 16 colors. It pays in metal blocks and the Crumble Horn. | adv:twilightforest:quest_ram|twilightforest:crumble_horn | minecraft:white_wool*16 | xp=8 optional from=zeta:tfmap
+-~ Twilight Metals and Armor
+tfironwood | Ironwood | Liveroot, raw iron and a gold nugget make raw ironwood. Smelt it. Ironwood gear comes out of the crafting table already enchanted. | twilightforest:ironwood_ingot*4 | minecraft:gold_nugget*16 | xp=4 from=zeta:tfportal
+tfsteeleaf | Steeleaf | Found in chests around the forest. A Steeleaf sword comes out of the crafting table with Looting II. | twilightforest:steeleaf_ingot*4 | minecraft:stick*16 | xp=4 from=zeta:tfhill
+tfnagaarmor | Scale Mail | Naga Scales make a tunic and leggings. The tunic comes with Fire Protection III, the leggings with Protection III. | twilightforest:naga_chestplate ; twilightforest:naga_leggings | minecraft:golden_carrot*8 | xp=6 from=zeta:tfnaga
+tfknight | Knightmetal | Nine armor shards from goblin knights make a cluster. Smelt the cluster into an ingot. | twilightforest:knightmetal_ingot*2 | minecraft:diamond*2 | xp=8 from=zeta:tfsteeleaf
+tffiery | Hot Metal | Fiery blood or fiery tears plus an iron ingot make a fiery ingot. The sword sets things on fire, and the pickaxe smelts what it digs. | twilightforest:fiery_ingot*2 | minecraft:blaze_rod*4 | xp=12 from=zeta:tfhydra
+tfarctic | Dressed for Snow | Arctic armor is made from the arctic fur of ordinary yetis. Warm, and you can dye it. | twilightforest:arctic_chestplate | minecraft:blue_dye*8 | xp=6 from=zeta:tfyeti
+-~ Odd Finds and Trinkets
+tffirefly | Firefly Jar | A firefly in a jar. A lamp that never asks for fuel. | twilightforest:firefly_jar*2 | minecraft:glass_bottle*8 | xp=2 from=zeta:tfportal
+tfkeep | Charm of Keeping | Found in chests. In this pack you keep your things on death anyway, so it is a souvenir. The Charm of Life is the useful one. | twilightforest:charm_of_keeping_1 | kubejs:bronze_coin*4 | xp=3 optional from=zeta:tfhill
+tflife | Charm of Life | Carry it and it saves you from one death. Four of them make Charm of Life II. | twilightforest:charm_of_life_1 | minecraft:golden_apple*2 | xp=5 from=zeta:tfkeep
+tfmoon | Moonworm Queen | Found in large hollow hills and in the Lich Tower. It shoots glowing worms that stick to the wall as light. | twilightforest:moonworm_queen | twilightforest:torchberries*8 | xp=5 optional from=zeta:tfhill
+tfcake | Experiment 115 | A cake from the Dark Tower. Better not ask what is in it. | twilightforest:experiment_115 | minecraft:cake | xp=5 optional from=zeta:tfknights
+tftrees | Magic Trees | Timewood speeds up plants nearby, Minewood pulls ores out of the ground, Sortingwood sorts items into chests, and Transwood changes the biome. Their saplings lie in chests inside large hollow trees. | twilightforest:time_sapling | minecraft:bone_meal*32 | xp=8 optional from=zeta:tfportal
+tftable | Uncrafting Table | Taking things apart is switched off in this pack, but it still repairs gear and changes it to another recipe shape. Crafting it needs a maze map focus from the labyrinth. | twilightforest:uncrafting_table | minecraft:anvil | xp=6 from=zeta:tflab

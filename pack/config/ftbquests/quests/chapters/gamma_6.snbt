@@ -1,0 +1,1487 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "gamma_6"
+	group: "565C076B63C6F30D"
+	icon: {
+		Count: 1b
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "67E44DC9D96BE560"
+	images: [
+		{
+			x: 11.5d
+			y: 8.5d
+			width: 26.833d
+			height: 19.833d
+			rotation: 0.0d
+			image: "kubejs:textures/quests/gamma_6.png"
+			order: -1
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6DDB841CD4195B80"
+			title: "Sharp Start"
+			x: 7.437d
+			y: 6.201d
+			description: [
+				"An iron ingot on a stick, or flint if you are broke. It cuts straw from grass and gets extra from animals, like ham from pigs."
+			]
+			rewards: [
+				{
+					id: "5CD193CB8BF6CD35"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "17099663C7A4E5E7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:porkchop"
+					}
+					count: 4
+				}
+				{
+					id: "55ABF6398C367902"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6E9EF64AD44E0573"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:iron_knife"
+					}
+				}
+			]
+		}
+		{
+			id: "421B16F5104F369F"
+			title: "Straw Harvest"
+			x: 12.247d
+			y: 5.327d
+			description: [
+				"Cut grass, wheat or rice with the knife. You get straw."
+			]
+			dependencies: [
+				"6DDB841CD4195B80"
+			]
+			rewards: [
+				{
+					id: "5F3933BB80AD5382"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "26B105E1C22B112E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:wheat"
+					}
+					count: 16
+				}
+				{
+					id: "756AC3AF08D95187"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3F1F557F404B0441"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:straw"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "2F9A7716D63C2907"
+			title: "Cutting Board"
+			x: 16.805d
+			y: 7.022d
+			description: [
+				"Put an item on it and click with the right tool. A knife turns meat into slices, an axe strips logs."
+			]
+			dependencies: [
+				"421B16F5104F369F"
+			]
+			rewards: [
+				{
+					id: "0B24FAD37EA155E3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0FAFDFEA6A6B8790"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:beef"
+					}
+					count: 8
+				}
+				{
+					id: "4ABD869A33D894E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "265604790451D08C"
+					type: "advancement"
+					advancement: "farmersdelight:main/use_cutting_board"
+					icon: {
+						Count: 1b
+						id: "farmersdelight:cutting_board"
+					}
+				}
+			]
+		}
+		{
+			id: "735971160999A9F2"
+			title: "The Stove"
+			x: 17.457d
+			y: 11.38d
+			description: [
+				"Made from bricks, iron and a campfire. It cooks on top and heats a pot or skillet set on it. If it goes out, use flint and steel."
+			]
+			dependencies: [
+				"2F9A7716D63C2907"
+			]
+			rewards: [
+				{
+					id: "5303B5590DB38EC6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "54FAE3A5817DEFE1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "09FCA9FE15395431"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1D976A1179CAC334"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:stove"
+					}
+				}
+			]
+		}
+		{
+			id: "2F887CEBA0F38073"
+			title: "Cooking Pot"
+			x: 13.208d
+			y: 13.655d
+			description: [
+				"It needs heat below: a stove, campfire, fire or lava. Ingredients in, a bowl in its own slot, and a meal comes out."
+			]
+			dependencies: [
+				"735971160999A9F2"
+			]
+			rewards: [
+				{
+					id: "7C9C3858C98602A5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5757BFC71884A476"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bowl"
+					}
+					count: 16
+				}
+				{
+					id: "46843C4EAACD7FC7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "18A00470BF713385"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:cooking_pot"
+					}
+				}
+			]
+		}
+		{
+			id: "2D606174C8650D69"
+			title: "Beef Stew"
+			x: 8.351d
+			y: 13.285d
+			description: [
+				"Raw beef, carrot and potato. Your first pot meal. Pot meals fill more than plain food and keep you fed for minutes."
+			]
+			dependencies: [
+				"2F887CEBA0F38073"
+			]
+			rewards: [
+				{
+					id: "1A0B938A4FB4F5F8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "7C0F5D19DFEF5AE6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carrot"
+					}
+					count: 16
+				}
+				{
+					id: "711512BBBB27803B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "4F1E6E7B53A95D20"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:beef_stew"
+					}
+				}
+			]
+		}
+		{
+			id: "49B4AACD19F04C06"
+			title: "Roast Chicken Feast"
+			x: 4.942d
+			y: 10.031d
+			description: [
+				"A block you place on the table. Everybody takes a plate with a bowl. Bring friends, or at least bowls."
+			]
+			dependencies: [
+				"2D606174C8650D69"
+			]
+			shape: "gear"
+			size: 1.9d
+			rewards: [
+				{
+					id: "303B9DE627F04FE6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "382765A8B1AC6318"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bowl"
+					}
+					count: 8
+				}
+				{
+					id: "45B2A0B968E0B054"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cake"
+					}
+				}
+				{
+					id: "486CC7DFACAF7A65"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+				}
+				{
+					id: "01324A302ECCFF03"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "68D0EE0C54C510D5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:roast_chicken_block"
+					}
+				}
+			]
+		}
+		{
+			id: "70BC935F451D5131"
+			title: "Wild Onions"
+			x: 4.6d
+			y: 6.55d
+			description: [
+				"They grow wild in plains-like places. Plant the onion itself."
+			]
+			dependencies: [
+				"6DDB841CD4195B80"
+			]
+			rewards: [
+				{
+					id: "388AAA27B8D58847"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "44FC1598B8AFAE1C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone_meal"
+					}
+					count: 8
+				}
+				{
+					id: "15DA843078474819"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "50950B0F6BE922F2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:onion"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "2DEF8228122713C5"
+			title: "Climbing Tomatoes"
+			x: 2.5d
+			y: 4.0d
+			description: [
+				"Find them on a shrub in dry land. Hang rope above the plant and it climbs."
+			]
+			dependencies: [
+				"70BC935F451D5131"
+			]
+			rewards: [
+				{
+					id: "2F70BB81CBD5E717"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6A24EB89B8C2B37E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:rope"
+					}
+					count: 8
+				}
+				{
+					id: "02E4736EB9358DA6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3BF031C4F7632BB9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:tomato"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "68EC0E7D325CCAFF"
+			title: "Beach Cabbage"
+			x: 2.3d
+			y: 6.75d
+			description: [
+				"Cabbage grows wild on beaches. Nobody asked why."
+			]
+			dependencies: [
+				"70BC935F451D5131"
+			]
+			rewards: [
+				{
+					id: "24DF999E849378EE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5620AB1A39F811D3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:cabbage_seeds"
+					}
+					count: 4
+				}
+				{
+					id: "1A100BABE1A37625"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "64466BD11E3125AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:cabbage"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "4C05569AC6DA79EF"
+			title: "Wet Feet Rice"
+			x: 2.3d
+			y: 9.5d
+			description: [
+				"It grows wild at swamps and rivers. Plant it in water exactly one block deep."
+			]
+			dependencies: [
+				"68EC0E7D325CCAFF"
+			]
+			rewards: [
+				{
+					id: "29A65DC755AA99A6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7E33F93DF6AC5EB5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:water_bucket"
+					}
+				}
+				{
+					id: "3F6DECA4CECF7EFA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "15075AEB4A5852C8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:rice"
+					}
+					count: 8L
+				}
+			]
+		}
+		{
+			id: "3F72BD22161E7D34"
+			title: "Organic Compost"
+			x: 15.357d
+			y: 4.0d
+			description: [
+				"Leave it lying and it slowly turns into rich soil. Sun, water and mushrooms speed it up."
+			]
+			dependencies: [
+				"421B16F5104F369F"
+			]
+			rewards: [
+				{
+					id: "0CB767BAB7E1B8FB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4C19C3EEBD6CEAE4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:brown_mushroom"
+					}
+					count: 4
+				}
+				{
+					id: "2D7510C81FACB9DC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "71AF30C476F666AF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:organic_compost"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "56BB0AF7E07963BE"
+			title: "Rich Soil"
+			x: 17.929d
+			y: 4.0d
+			description: [
+				"Plants on it sometimes get a free push of growth. Mushrooms on it grow into big colonies."
+			]
+			dependencies: [
+				"3F72BD22161E7D34"
+			]
+			rewards: [
+				{
+					id: "42419502FF1850DA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3E2C11C75133A907"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:red_mushroom"
+					}
+					count: 4
+				}
+				{
+					id: "659E4FD7A7218CEC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1AA0116470AD90B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:rich_soil"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "56FBD31DF29CC1FD"
+			title: "Skillet"
+			x: 18.4d
+			y: 6.55d
+			description: [
+				"Hold it near a fire with food in the other hand and it fries. Also a very good thing to hit people with."
+			]
+			dependencies: [
+				"2F9A7716D63C2907"
+			]
+			rewards: [
+				{
+					id: "34CD2BD7C9D20915"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "18383866492A9454"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:egg"
+					}
+					count: 8
+				}
+				{
+					id: "67E6D445DD679892"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1BDF3936DA8F15F4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:skillet"
+					}
+				}
+			]
+		}
+		{
+			id: "0A856FCAE2FB21F3"
+			title: "Bacon and Eggs"
+			x: 20.7d
+			y: 6.75d
+			description: [
+				"Cut pork on the board for bacon. Two fried slices, two fried eggs, one bowl. Breakfast, sorted."
+			]
+			dependencies: [
+				"56FBD31DF29CC1FD"
+			]
+			rewards: [
+				{
+					id: "4572E801C069FC3D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1E9DCDFDE7A8BB1D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:porkchop"
+					}
+					count: 8
+				}
+				{
+					id: "08358C5AD5C4F793"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "5595EBD20EA3FDBC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:bacon_and_eggs"
+					}
+				}
+			]
+		}
+		{
+			id: "0CF5196A5420538A"
+			title: "Hamburger"
+			x: 20.5d
+			y: 4.0d
+			description: [
+				"Bread, beef patty, salad, tomato and onion. Assembly required."
+			]
+			dependencies: [
+				"0A856FCAE2FB21F3"
+			]
+			rewards: [
+				{
+					id: "45EF0C40EBF8E8C3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1CF2186593950D19"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:beef"
+					}
+					count: 8
+				}
+				{
+					id: "5EF02E39DFE0B80A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "320242191DF316A0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:hamburger"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "3FC301E2EAC088F0"
+			title: "Dough to Pasta"
+			x: 20.7d
+			y: 9.5d
+			description: [
+				"Make wheat dough, then let the knife turn it into raw pasta."
+			]
+			dependencies: [
+				"2F9A7716D63C2907"
+			]
+			rewards: [
+				{
+					id: "65462758E84F96BA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1B64598A70C8FF74"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:egg"
+					}
+					count: 4
+				}
+				{
+					id: "6E197CEBA17920C2"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0720235126DC7721"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:raw_pasta"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "21EEF083678D321E"
+			title: "Tomato Sauce"
+			x: 10.214d
+			y: 15.0d
+			description: [
+				"Two tomatoes in the pot. It goes on pasta."
+			]
+			dependencies: [
+				"2F887CEBA0F38073"
+			]
+			rewards: [
+				{
+					id: "5932505FD6F17803"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "19EC4B1268C0BE98"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:tomato_seeds"
+					}
+					count: 4
+				}
+				{
+					id: "059AD1C214E34947"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "1F56543751831C1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:tomato_sauce"
+					}
+				}
+			]
+		}
+		{
+			id: "369C54CCDA8372AA"
+			title: "Pasta with Meatballs"
+			x: 7.643d
+			y: 15.0d
+			description: [
+				"Minced beef, pasta and tomato sauce. Everything you just made, in one dish."
+			]
+			dependencies: [
+				"21EEF083678D321E"
+			]
+			rewards: [
+				{
+					id: "71A882CEA507636C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "4E0F2AE0171E7258"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bowl"
+					}
+					count: 8
+				}
+				{
+					id: "4888684DC36DE46A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "082B2A11B3095742"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+				}
+			]
+		}
+		{
+			id: "43CF885B536ED158"
+			title: "Fried Rice"
+			x: 15.357d
+			y: 15.0d
+			description: [
+				"Rice, egg, carrot and onion. Uses half your farm."
+			]
+			dependencies: [
+				"2F887CEBA0F38073"
+			]
+			rewards: [
+				{
+					id: "3C2FD5DFCB0C1E73"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "1F4FA42146A9035B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:carrot"
+					}
+					count: 8
+				}
+				{
+					id: "4B4ED5D2059CB0DE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2FD0DBCA3A44E7BC"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:fried_rice"
+					}
+				}
+			]
+		}
+		{
+			id: "4BE5176C89BC2E1C"
+			title: "Dumplings"
+			x: 18.4d
+			y: 12.55d
+			description: [
+				"Dough, cabbage, onion, and some meat or a mushroom. You get two at a time."
+			]
+			dependencies: [
+				"3FC301E2EAC088F0"
+			]
+			rewards: [
+				{
+					id: "4B51E527D236B5B1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "19B8762721DC965E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:onion"
+					}
+					count: 8
+				}
+				{
+					id: "74E7C1B96A3522A3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "6742961BBDE27259"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:dumplings"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "1E07C4FC6BED23A6"
+			title: "Hot Cocoa"
+			x: 12.786d
+			y: 15.0d
+			description: [
+				"Milk, sugar and two cocoa beans. It takes away one bad effect."
+			]
+			dependencies: [
+				"2F887CEBA0F38073"
+			]
+			rewards: [
+				{
+					id: "3E18F74CC42775F7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3F34BD850349E194"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:cocoa_beans"
+					}
+					count: 8
+				}
+				{
+					id: "703A241780B693B0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0476BF6C30697ACE"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:hot_cocoa"
+					}
+				}
+			]
+		}
+		{
+			id: "68758060BCF32C8F"
+			title: "Apple Pie"
+			x: 20.7d
+			y: 12.25d
+			description: [
+				"A block like a cake, cut into four slices. Sharing optional."
+			]
+			dependencies: [
+				"3FC301E2EAC088F0"
+			]
+			rewards: [
+				{
+					id: "290450604CDF0C01"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "42852F5ED1AC11E9"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:apple"
+					}
+					count: 8
+				}
+				{
+					id: "083AA8ED745D0337"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "31DA3AB88440A881"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:apple_pie"
+					}
+				}
+			]
+		}
+		{
+			id: "63E895BB2D321BB4"
+			title: "Berry Cheesecake"
+			x: 20.5d
+			y: 15.0d
+			description: [
+				"Sweet berry cheesecake, eaten one slice at a time. Pace yourself."
+			]
+			dependencies: [
+				"68758060BCF32C8F"
+			]
+			rewards: [
+				{
+					id: "1A86335912C8CA72"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "267C258CE8FA9CF0"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:sweet_berries"
+					}
+					count: 16
+				}
+				{
+					id: "611797F1CCE90C12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "2487CF9C2FC9F81F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:sweet_berry_cheesecake"
+					}
+				}
+			]
+		}
+		{
+			id: "1109B76AE846050E"
+			title: "Horse Feed"
+			x: 12.786d
+			y: 4.0d
+			description: [
+				"Hay, two apples and a golden carrot. Good for a tamed horse for a while."
+			]
+			dependencies: [
+				"421B16F5104F369F"
+			]
+			rewards: [
+				{
+					id: "296D3831BA55A038"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "25DC36E433A16FDB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:saddle"
+					}
+				}
+				{
+					id: "2A9A7C467DFF7DB4"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3418E6E454504FFF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:horse_feed"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "23076BF8A5EE8E61"
+			title: "Dog Food"
+			x: 17.929d
+			y: 15.0d
+			description: [
+				"Rotten flesh, bone meal, raw meat and rice. Dogs love it. You would not."
+			]
+			dependencies: [
+				"2F887CEBA0F38073"
+			]
+			rewards: [
+				{
+					id: "01D54125EF074C9F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3072322A47AB18B1"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bone"
+					}
+					count: 8
+				}
+				{
+					id: "48DD49C2FBF9BB92"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "1434CEF360C36D7E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:dog_food"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "29F86FF9FFED3F16"
+			title: "Cabinets"
+			x: 5.071d
+			y: 4.0d
+			description: [
+				"27 slots like a barrel, but made to stand in a kitchen. One for each wood."
+			]
+			dependencies: [
+				"6DDB841CD4195B80"
+			]
+			rewards: [
+				{
+					id: "5F7C15F7A433EB75"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7FA0467E039D8752"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:oak_planks"
+					}
+					count: 32
+				}
+				{
+					id: "362A5C996055427C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4257A43CF88DB370"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:oak_cabinet"
+					}
+					count: 2L
+				}
+			]
+		}
+		{
+			id: "36866413FAA3E29E"
+			title: "Safety Net"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Catches whoever falls on it. No damage."
+			]
+			dependencies: [
+				"421B16F5104F369F"
+			]
+			rewards: [
+				{
+					id: "13CE0003BB433D8C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "361FC4F6049378B6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:feather"
+					}
+					count: 8
+				}
+				{
+					id: "2CB5733CB0E2C227"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6E8A6F908FB1B090"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:safety_net"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "07FC7194833AA64F"
+			title: "Tatami"
+			x: 7.643d
+			y: 4.0d
+			description: [
+				"Canvas and straw. A floor for bare feet."
+			]
+			dependencies: [
+				"36866413FAA3E29E"
+			]
+			rewards: [
+				{
+					id: "6167A93B199A0167"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "18CC5F267D1AF607"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:bamboo"
+					}
+					count: 16
+				}
+				{
+					id: "31D7B845CAE0C74C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "6604D3D1AB0C6B12"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "farmersdelight:tatami"
+					}
+					count: 4L
+				}
+			]
+		}
+		{
+			id: "5D92AF90DAFA16A1"
+			title: "Master Chef"
+			x: 4.6d
+			y: 12.55d
+			description: [
+				"Eat one of every Farmer's Delight meal. Long list, entirely optional."
+			]
+			dependencies: [
+				"49B4AACD19F04C06"
+			]
+			size: 0.85d
+			optional: true
+			rewards: [
+				{
+					id: "0B39F3B624929F94"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "2C3C7E4B7E975EDD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:enchanted_golden_apple"
+					}
+				}
+				{
+					id: "26540E777D2FAD3C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+				{
+					id: "7604B0F118D45ACD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+				}
+				{
+					id: "0F5EEEE25D7BD271"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "24FF216359C9A870"
+					type: "advancement"
+					advancement: "farmersdelight:main/master_chef"
+					icon: {
+						Count: 1b
+						id: "farmersdelight:netherite_knife"
+					}
+				}
+			]
+		}
+	]
+	title: "Knife, Pot and Pan"
+}
