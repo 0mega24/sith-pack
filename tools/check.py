@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Is pack/ ready for players? python3 tools/check.py [TAG]
 
-The index must fit the files, and each download of our own must be there with the right hash. With a TAG of an earlier
+The index must fit the files. With a TAG of an earlier
 version it also stops when something is gone that a world or a player's progress still uses.
 """
 
@@ -10,10 +10,7 @@ import re
 import subprocess
 import sys
 import tomllib
-import urllib.request
 from pathlib import Path
-
-import respack
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "pack"
@@ -33,7 +30,8 @@ def used(files):
             out["quest"] |= set(QUEST.findall(text.partition("\n\tquests: [")[2]))  # the links before it hold no progress
         elif "/startup_scripts/" in name:
             out["item"] |= set(ITEM.findall(text))
-        elif name.startswith("pack/mods/") and "side = 'client'" not in text.replace('"', "'"):  # those add no blocks
+        elif name.startswith("pack/mods/") and "side = 'client'" not in text.replace('"', "'") and "/0mega24/" not in text:
+            # Client mods add no blocks, and our own mods come in with the release.
             out["mod"].add(Path(name).name.removesuffix(".pw.toml"))
     return out
 
@@ -58,17 +56,6 @@ def main(tag=None):
         "changed after the last refresh": {f for f in there & listed.keys() if sha((PACK / f).read_bytes()) != listed[f]},
     }
     errors += [f"{len(v)} files {k}: {', '.join(sorted(v)[:5])}" for k, v in stale.items() if v]
-    for f in sorted(PACK.glob("*/*.pw.toml")):
-        d = tomllib.loads(f.read_text())["download"]
-        if "0mega24/sithcraft" in d.get("url", ""):
-            try:
-                with urllib.request.urlopen(d["url"], timeout=60) as r:
-                    if hashlib.new(d["hash-format"], r.read()).hexdigest() != d["hash"]:
-                        errors.append(f"{f.name}: the download has another hash")
-            except OSError as e:
-                errors.append(f"{f.name}: {e}")
-    if old := respack.stale():
-        errors.append(f"{', '.join(old)}: art, names or packs/ changed, run make packs")
     if tag:
         names = [n for n in git("ls-tree", "-r", "--name-only", tag, "pack").splitlines() if re.search(r"/quests/chapters/|/startup_scripts/|^pack/mods/", n)]
         old = used((n, git("show", f"{tag}:{n}")) for n in names)

@@ -32,7 +32,10 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 
 legacyForge {
-    version = project.forge_version
+    enable {
+        forgeVersion = project.forge_version
+        disableRecompilation = false // the shortcut for CI gives constructors two parameters of one name, and javac stops
+    }
 
     parchment {
         mappingsVersion = project.parchment_mappings_version

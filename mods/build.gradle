@@ -1,3 +1,11 @@
 plugins {
     id 'net.neoforged.moddev.legacyforge' version '2.0.151' apply false
 }
+
+// The same source gives the same bytes, so a release leaves a mod that did not change alone.
+subprojects {
+    tasks.withType(AbstractArchiveTask).configureEach {
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+    }
+}
