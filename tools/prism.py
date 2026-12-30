@@ -20,9 +20,6 @@ MEMORY = 2048, 6144  # MB, what Java takes at the start and the most it may take
 JAVA_ARGS = (
     "-XX:+UseStringDeduplication -XX:Tier4InvocationThreshold=20000 -XX:Tier4MinInvocationThreshold=2400"
     " -XX:Tier4CompileThreshold=60000 -XX:Tier4BackEdgeThreshold=160000"
-    # shorter and fewer stops to clean the memory: measured with 3 GB, see README
-    " -XX:MaxGCPauseMillis=20 -XX:G1MixedGCCountTarget=16 -XX:-G1UseAdaptiveIHOP"
-    " -XX:InitiatingHeapOccupancyPercent=70 -XX:G1HeapWastePercent=12"
 )
 # The first video settings, for a laptop. Only the import has them, so an update never touches what a player has set.
 OPTIONS = """version:3465

@@ -184,7 +184,7 @@ Older installs keep their own setting. Change it in Prism: right click the insta
 memory as above and add these Java arguments:
 
 ```
--XX:+UseStringDeduplication -XX:Tier4InvocationThreshold=20000 -XX:Tier4MinInvocationThreshold=2400 -XX:Tier4CompileThreshold=60000 -XX:Tier4BackEdgeThreshold=160000 -XX:MaxGCPauseMillis=20 -XX:G1MixedGCCountTarget=16 -XX:-G1UseAdaptiveIHOP -XX:InitiatingHeapOccupancyPercent=70 -XX:G1HeapWastePercent=12
+-XX:+UseStringDeduplication -XX:Tier4InvocationThreshold=20000 -XX:Tier4MinInvocationThreshold=2400 -XX:Tier4CompileThreshold=60000 -XX:Tier4BackEdgeThreshold=160000
 ```
 
 | Argument                      | What it does                                                                         |
@@ -193,10 +193,17 @@ memory as above and add these Java arguments:
 | `-Xmx`                        | Maximum memory, set by Prism. The most the game's data may use.                      |
 | `-XX:+UseStringDeduplication` | Java keeps equal texts only once. Saves memory.                                      |
 | `-XX:Tier4...` (4 numbers)    | Java translates busy code fast, later with more effort. These delay the second time. |
-| `-XX:...G1...` (5 options)    | Java stops the game briefly to clean memory. These make the stops shorter and fewer. |
 
 The four Tier4 numbers cut the work during the game start by about 15%, so the game starts faster.
-The memory options roughly halved the longest of these stops, from 40 to 21 ms in our test flights.
+
+Add these five Java arguments only if you set the game's maximum memory to 3072 MB. They make Java clean up its memory
+later and in smaller steps, so the game pauses less often and for less time: when we flew over new land, the longest
+pause was 40 ms without them and 21 ms with them. With more memory they make things worse: at 6 GB the game used 1.5 GB
+more of your computer's memory.
+
+```
+-XX:MaxGCPauseMillis=20 -XX:G1MixedGCCountTarget=16 -XX:-G1UseAdaptiveIHOP -XX:InitiatingHeapOccupancyPercent=70 -XX:G1HeapWastePercent=12
+```
 
 ## Resource packs
 
