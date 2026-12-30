@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev.legacyforge'
 }
 
-version = '0.13.1'
+version = (file('../../pack/pack.toml').text =~ /(?m)^version = "(.+)"/)[0][1] // one number for the pack and its mod
 group = 'dev.omega'
 base { archivesName = 'sithcompanion-1.20.1' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
