@@ -11,9 +11,9 @@
 	images: [
 		{
 			x: 11.5d
-			y: 10.0d
+			y: 11.0d
 			width: 26.833d
-			height: 23.333d
+			height: 25.667d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/zeta_3.png"
 			order: -1
@@ -582,8 +582,8 @@
 		{
 			id: "519DD8AA668227DC"
 			title: "Hands On"
-			x: 9.225d
-			y: 13.45d
+			x: 2.4d
+			y: 4.0d
 			description: [
 				"Digging Claws let bare hands dig faster and break harder blocks. Find them in chests, or make them from an iron pickaxe on the apparatus."
 				""
@@ -642,8 +642,8 @@
 		{
 			id: "438822A3AA178F5C"
 			title: "Everlasting Beef"
-			x: 4.675d
-			y: 13.45d
+			x: 5.643d
+			y: 15.567d
 			description: [
 				"Eat it and it is still there. It needs a short rest between bites."
 			]
@@ -691,8 +691,8 @@
 		{
 			id: "753D0C8BB7963FED"
 			title: "Umbrella"
-			x: 3.3d
-			y: 15.625d
+			x: 4.675d
+			y: 17.683d
 			description: [
 				"Hold it and you fall slowly. It also keeps the rain off, which matters to nobody but you."
 			]
@@ -741,7 +741,7 @@
 			id: "01E81497400C2527"
 			title: "Night Goggles"
 			x: 2.4d
-			y: 13.45d
+			y: 6.0d
 			description: [
 				"Night Vision Goggles go on your head in a Curios slot. Caves look like noon."
 			]
@@ -789,8 +789,8 @@
 		{
 			id: "1C8FCD505CB86B3F"
 			title: "Lucky Scarf"
-			x: 2.4d
-			y: 6.0d
+			x: 4.675d
+			y: 13.45d
 			description: [
 				"Wear it around your neck, and your tools get one more level of Fortune."
 			]
@@ -839,7 +839,7 @@
 			id: "147AAA358F3849CB"
 			title: "Whoopee Cushion"
 			x: 2.4d
-			y: 4.0d
+			y: 13.45d
 			description: [
 				"Wear it and sneak. That is the whole power. Everyone laughs anyway."
 			]
@@ -886,8 +886,8 @@
 		{
 			id: "7C1DFECBF9226D84"
 			title: "Choose, Do Not Hope"
-			x: 19.7d
-			y: 15.625d
+			x: 17.357d
+			y: 15.567d
 			description: [
 				"Chests are luck. The apparatus and the Blood Altar are choice. Press U on epic material for every artifact you can make, and on the altar for every relic. Pick one below."
 			]
@@ -934,7 +934,7 @@
 		{
 			id: "7F3634E4D5787839"
 			title: "Universal Attractor"
-			x: 20.6d
+			x: 18.325d
 			y: 13.45d
 			description: [
 				"A Simple Magnets basic magnet on the apparatus becomes this. Wear it and dropped items fly to you. Simple Magnets meets Artifacts."
@@ -993,7 +993,7 @@
 			id: "26130141652B4663"
 			title: "Running Shoes"
 			x: 20.6d
-			y: 17.8d
+			y: 13.45d
 			description: [
 				"A redstone block on the apparatus makes them. You run faster and step up whole blocks without a jump."
 				""
@@ -1053,7 +1053,7 @@
 			id: "3E621438A6486D05"
 			title: "Crystal Heart"
 			x: 18.325d
-			y: 17.8d
+			y: 17.683d
 			description: [
 				"A glistering melon slice on the apparatus makes it. More hearts, all the time."
 			]
@@ -1110,8 +1110,8 @@
 		{
 			id: "546ECC59AC2FC990"
 			title: "Magma Walker"
-			x: 17.357d
-			y: 15.625d
+			x: 15.014d
+			y: 15.567d
 			description: [
 				"Magma cream in a tier 3 Blood Altar calls these boots. Point at it and hold the key that its text shows to read what it can do."
 			]
@@ -1168,7 +1168,7 @@
 		{
 			id: "7B065DC95F76FA3C"
 			title: "Aqua Walker"
-			x: 18.325d
+			x: 16.05d
 			y: 13.45d
 			description: [
 				"A lily pad in a tier 3 Blood Altar calls these boots for walking on water. Point at it and hold the key that its text shows to read what it can do."
@@ -1224,10 +1224,188 @@
 			]
 		}
 		{
+			id: "6A9362E042FB248B"
+			title: "Plugged In"
+			x: 3.3d
+			y: 19.8d
+			description: [
+				"Craft your first tech curio and put it on in the Curios screen. Charge it in any charger first, or it will just sit there looking shiny."
+				""
+				"{\"text\": \"Helper page: Your Curio Kit\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/curio-kit.md\"}}"
+			]
+			hide_dependency_lines: true
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "sithcompanion:curio_gyro"
+			}
+			rewards: [
+				{
+					id: "792783AE08286BE8"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "1B7DB736C4A50501"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:basic_control_circuit"
+					}
+					count: 2
+				}
+				{
+					id: "3A37AB08607CA0A6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "3B66B12692E919FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "16C7218FE92CFAC8"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "03120ADF11539483"
+			title: "A Little Magic"
+			x: 3.3d
+			y: 15.567d
+			description: [
+				"Craft your first magic curio and put it on in the Curios screen. It runs on your spell mana, so no charger needed."
+				""
+				"{\"text\": \"Helper page: Your Curio Kit\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/curio-kit.md\"}}"
+			]
+			dependencies: [
+				"6A9362E042FB248B"
+			]
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "sithcompanion:curio_moon"
+			}
+			rewards: [
+				{
+					id: "738C398FE5F396F3"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2C3100C4020D0ED5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 4
+				}
+				{
+					id: "5881A90E35B9E715"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 6
+				}
+				{
+					id: "1679623A54FC3260"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "767666C9222D7694"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "587DF8C0AD3BB1B5"
+			title: "Raise the Grade"
+			x: 2.4d
+			y: 17.683d
+			description: [
+				"Every curio has five grades. Get the next part it shows, hold the curio, crouch and right-click a smithing table. The part stays in for good."
+				""
+				"{\"text\": \"Helper page: Your Curio Kit\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/curio-kit.md\"}}"
+			]
+			dependencies: [
+				"6A9362E042FB248B"
+				"03120ADF11539483"
+			]
+			dependency_requirement: "one_completed"
+			shape: "circle"
+			size: 1.1d
+			icon: {
+				Count: 1b
+				id: "sithcompanion:curio_lens"
+			}
+			rewards: [
+				{
+					id: "3623393B7F8B12B7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "74B30DFCB6D06602"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+				}
+				{
+					id: "0C9BF134857A659F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+				}
+				{
+					id: "5C4A011B45CC20B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+				}
+			]
+			tasks: [
+				{
+					id: "253F620559916845"
+					type: "checkmark"
+				}
+			]
+		}
+		{
 			id: "580B67DA2ADC1749"
 			title: "Mirror, Mirror"
-			x: 13.775d
-			y: 13.45d
+			x: 10.329d
+			y: 15.567d
 			description: [
 				"Use it to go back to your respawn point, if that is within its range. Leveling it makes the range bigger. It keeps its opinions to itself."
 				""
@@ -1286,15 +1464,14 @@
 		{
 			id: "6CD85C672F4AF59B"
 			title: "Roller Skates"
-			x: 20.6d
-			y: 6.0d
+			x: 13.775d
+			y: 13.45d
 			description: [
 				"A relic from chests, for going fast. Point at it and hold the key that its text shows to read what it can do."
 			]
 			dependencies: [
 				"4D5C5B4A28F36C24"
 			]
-			hide_dependency_lines: true
 			size: 0.85d
 			optional: true
 			rewards: [
@@ -1336,8 +1513,8 @@
 		{
 			id: "38DA910D7B1FC42A"
 			title: "Midnight Robe"
-			x: 11.5d
-			y: 13.45d
+			x: 9.225d
+			y: 17.683d
 			description: [
 				"A relic from chests that hides you in the dark. Point at it and hold the key that its text shows to read what it can do."
 			]
@@ -1394,8 +1571,8 @@
 		{
 			id: "0C49A67FA9799DEF"
 			title: "Remnant Temple"
-			x: 5.643d
-			y: 15.625d
+			x: 6.95d
+			y: 17.683d
 			description: [
 				"A building from Ancient Forgemastery. It stands only on plains, and only in land nobody has explored yet. An Explorer's Compass finds it. Its chests can hold a Remnant Artifact."
 			]
@@ -1440,8 +1617,8 @@
 		{
 			id: "1AB4AD284DE1FEA8"
 			title: "Remnant Artifact"
-			x: 7.986d
-			y: 15.625d
+			x: 12.671d
+			y: 19.8d
 			description: [
 				"Every gilded artifact is made of a Remnant Artifact. Find one in Remnant Temples, bastion treasure chests, buried treasure, or by brushing suspicious sand in desert ruins. Press U on it to see what it makes."
 			]
@@ -1498,8 +1675,8 @@
 		{
 			id: "5107D2C04F769636"
 			title: "Forging Altar"
-			x: 13.775d
-			y: 17.8d
+			x: 15.014d
+			y: 19.8d
 			description: [
 				"Made of gold ingots and polished basalt. It upgrades gilded artifacts. Each upgrade takes a netherite scrap and one more item, which depends on the artifact."
 			]
@@ -1546,8 +1723,8 @@
 		{
 			id: "69282368E2D3E4C7"
 			title: "One Level Up"
-			x: 16.05d
-			y: 17.8d
+			x: 17.357d
+			y: 19.8d
 			description: [
 				"Upgrade one artifact at the altar. Put it in and the screen shows what it wants. Keep both items in your bag and press the button. Artifacts have three to five levels."
 			]
@@ -1605,8 +1782,8 @@
 		{
 			id: "757ECE65C06A7827"
 			title: "Warping Lantern"
-			x: 4.675d
-			y: 17.8d
+			x: 10.329d
+			y: 19.8d
 			description: [
 				"Look at a mob or a player and use it: you teleport to them or swap places with them. Place it on the ground and it is an anchor for ender pearls."
 			]
@@ -1663,8 +1840,8 @@
 		{
 			id: "5D8E4DCA50C4B199"
 			title: "Ironbound Gauntlet"
-			x: 2.4d
-			y: 17.8d
+			x: 11.5d
+			y: 17.683d
 			description: [
 				"Hits on a mob or a block fill it with charges. Let go on a mob and the mob flies away. Let go on a block and you fly the other way. It needs Iron Roots, which iron golems sometimes drop."
 			]
@@ -1721,8 +1898,8 @@
 		{
 			id: "73D4B9B63AC49524"
 			title: "Spectral Boots"
-			x: 9.225d
-			y: 17.8d
+			x: 13.775d
+			y: 17.683d
 			description: [
 				"Glide in midair. Phantoms leave you alone, which is fair, since the recipe needs a phantom membrane."
 			]
@@ -1779,8 +1956,8 @@
 		{
 			id: "442D26198BB3B5A8"
 			title: "Howling Helmet"
-			x: 11.5d
-			y: 17.8d
+			x: 7.986d
+			y: 19.8d
 			description: [
 				"A deadly hit gives you a few more seconds instead of killing you at once. Use them to get away. Skeletons are afraid of you. It needs Wolf Fur, which a wolf drops when it shakes itself dry."
 			]
@@ -1837,8 +2014,8 @@
 		{
 			id: "2668EA4C437CCB1D"
 			title: "Collection Medallion"
-			x: 6.95d
-			y: 17.8d
+			x: 16.05d
+			y: 17.683d
 			description: [
 				"The Collection Medallion stores experience. Hold it in your left hand and it also multiplies the experience you pick up."
 			]
@@ -1895,8 +2072,8 @@
 		{
 			id: "01786452E972A74C"
 			title: "Apple, Again"
-			x: 15.014d
-			y: 15.625d
+			x: 12.671d
+			y: 15.567d
 			description: [
 				"The Epoch Apple is a relic from More Relics, sometimes found in dungeon chests. Eat it and it grows back after some minutes."
 			]
@@ -1944,7 +2121,7 @@
 		{
 			id: "558FA139504BDC41"
 			title: "Gravitum Glove"
-			x: 16.05d
+			x: 11.5d
 			y: 13.45d
 			description: [
 				"A relic from More Relics, found in chests. Each hit does much more damage, but you swing much slower."
@@ -2002,8 +2179,8 @@
 		{
 			id: "7E33BA68BDC50055"
 			title: "Opal Necklace"
-			x: 12.671d
-			y: 15.625d
+			x: 7.986d
+			y: 15.567d
 			description: [
 				"A relic from More Relics, found in chests. It blocks one hit completely, then it needs a rest."
 			]
@@ -2060,8 +2237,8 @@
 		{
 			id: "2DD099F6841B9F93"
 			title: "Eject Button"
-			x: 10.329d
-			y: 15.625d
+			x: 9.225d
+			y: 13.45d
 			description: [
 				"A relic from More Relics, found in chests. You run faster when your health is low, which is when you want to."
 			]

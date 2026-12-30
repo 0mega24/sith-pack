@@ -14,6 +14,10 @@ public record HighFive(int player, boolean clap) {
     public static final int WAIT = 100;
     static final SimpleChannel NET = NetworkRegistry.newSimpleChannel(Companion.id("main"), () -> "1", "1"::equals, "1"::equals);
 
+    public static SimpleChannel net() {
+        return NET;
+    }
+
     static void register() {
         NET.registerMessage(0, HighFive.class, HighFive::write, b -> new HighFive(b.readVarInt(), b.readBoolean()), (m, c) -> {
             c.get().enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> dev.omega.sithcompanion.client.Hands.show(m)));
@@ -22,6 +26,7 @@ public record HighFive(int player, boolean clap) {
         Force.register(NET);
         Blades.register(NET);
         ToolTuning.register(NET);
+        dev.omega.sithcompanion.curio.Abilities.register(NET);
     }
 
     private void write(FriendlyByteBuf b) {

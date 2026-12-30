@@ -3,6 +3,7 @@ package dev.omega.sithcompanion;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import dev.omega.sithcompanion.curio.CurioItem;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
@@ -121,7 +122,7 @@ public final class ToolTuning {
     }
 
     public static Item next(ItemStack s) {
-        return GunTuning.material(Config.GUN_TIERS.get(), level(s));
+        return s.getItem() instanceof CurioItem ? CurioItem.next(s) : GunTuning.material(Config.GUN_TIERS.get(), level(s));
     }
 
     public static boolean isTool(ItemStack s) {
@@ -145,13 +146,15 @@ public final class ToolTuning {
         HighFive.NET.sendToServer(new Do(table, what));
     }
 
-    static boolean change(ServerPlayer p, BlockPos table, int what) {
+    public static boolean change(ServerPlayer p, BlockPos table, int what) {
         ItemStack s = p == null ? ItemStack.EMPTY : p.getMainHandItem();
-        if (!isTool(s) || !p.canReach(table, 3) || !p.level().getBlockState(table).is(Blocks.SMITHING_TABLE)) return false;
+        if (!isTool(s) && !(s.getItem() instanceof CurioItem) || !p.canReach(table, 3) || !p.level().getBlockState(table).is(Blocks.SMITHING_TABLE)) return false;
+        if (s.getItem() instanceof CurioItem && what != UPGRADE) return false;
         if (what == UPGRADE) {
             Item need = next(s);
             if (need == Items.AIR || !p.getAbilities().instabuild && p.getInventory().clearOrCountMatchingItems(i -> i.is(need), 1, new SimpleContainer(0)) < 1) return false;
-            s.getOrCreateTagElement(TAG).putInt("Level", level(s) + 1);
+            if (s.getItem() instanceof CurioItem) CurioItem.raise(s);
+            else s.getOrCreateTagElement(TAG).putInt("Level", level(s) + 1);
             p.level().playSound(null, table, SoundEvents.SMITHING_TABLE_USE, SoundSource.BLOCKS, 1, 1);
         } else if (what == RESET) {
             CompoundTag t = data(s);
@@ -168,7 +171,7 @@ public final class ToolTuning {
 
     @SubscribeEvent
     public static void open(PlayerInteractEvent.RightClickBlock e) {
-        if (e.getHand() != InteractionHand.MAIN_HAND || !e.getEntity().isShiftKeyDown() || !e.getLevel().getBlockState(e.getPos()).is(Blocks.SMITHING_TABLE) || !isTool(e.getItemStack())) return;
+        if (e.getHand() != InteractionHand.MAIN_HAND || !e.getEntity().isShiftKeyDown() || !e.getLevel().getBlockState(e.getPos()).is(Blocks.SMITHING_TABLE) || !isTool(e.getItemStack()) && !(e.getItemStack().getItem() instanceof CurioItem)) return;
         if (e.getLevel().isClientSide) DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> dev.omega.sithcompanion.client.ToolScreen.open(e.getPos()));
         e.setCanceled(true);
         e.setCancellationResult(InteractionResult.SUCCESS);
@@ -236,6 +239,12 @@ public final class ToolTuning {
         @Override
         protected ObjectArrayList<ItemStack> doApply(ObjectArrayList<ItemStack> loot, LootContext c) {
             BlockState b = c.getParamOrNull(LootContextParams.BLOCK_STATE);
+            loot = tuned(loot, c, b);
+            if (b != null && c.getParamOrNull(LootContextParams.THIS_ENTITY) instanceof Player p) dev.omega.sithcompanion.curio.Tech.condense(p, loot);
+            return loot;
+        }
+
+        private static ObjectArrayList<ItemStack> tuned(ObjectArrayList<ItemStack> loot, LootContext c, BlockState b) {
             ItemStack s = b == null ? null : c.getParamOrNull(LootContextParams.TOOL);
             if (s == null || data(s) == null) return loot;
             Entity by = c.getParamOrNull(LootContextParams.THIS_ENTITY);

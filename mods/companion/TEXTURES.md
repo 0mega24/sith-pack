@@ -55,3 +55,27 @@ Mekanism, Powah, Extended Crafting and Mojang. The originals keep their licenses
 | the same bark, turned | etlh, etmh |
 
 Names that end in `_in` are the same picture without its frame: the inside of connected textures.
+
+The curios are vanilla shapes in the colors of these items, with a small part of another item on top:
+
+| Made from | Pictures |
+|---|---|
+| Mekanism ingots, module, filter upgrade, dosimeter, MekaSuit helmet | curio_gyro, curio_sorter, curio_badge, curio_lens, curio_range, curio_arc |
+| AE2 crystals, cells and processors | curio_restock, curio_lens, curio_condenser, curio_pendant |
+| GregTech circuits and tape | curio_overclock, curio_maint, curio_piezo |
+| Powah energized steel and spirited crystal | curio_dynamo |
+| Flux Networks flux core | curio_balancer |
+| Industrial Foregoing laser lens | curio_herder |
+| Hostile Neural Networks matrix and learner | curio_headset |
+| CC: Tweaked pocket computer | curio_handler |
+| Just Dire Things blazegold and totem | curio_hourglass |
+| NeoECO alloy and cryotheum | curio_coil |
+| LaserIO redstone card | curio_range |
+| Draconic Evolution wyvern core | curio_arc |
+| Ars Nouveau source gem and magebloom | curio_echo, curio_ascend |
+| Blood Magic slates, orb and tartaric gem | curio_martyr, curio_transfusion, curio_will |
+| EvilCraft gems and garmonbozia | curio_tithe, curio_ambush, curio_stillness |
+| Twilight Forest naga scale, steeleaf and raven feather | curio_pack, curio_quiver, curio_veil |
+| Mystical Agriculture inferium | curio_harvest |
+| Botania elementium, terrasteel and life essence | curio_crowd, curio_faerie, curio_bond, curio_feast |
+| Minecraft only | curio_moon, curio_tables, curio_loupe |

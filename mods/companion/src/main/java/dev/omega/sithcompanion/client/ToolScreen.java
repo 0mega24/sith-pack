@@ -3,6 +3,7 @@ package dev.omega.sithcompanion.client;
 import dev.omega.sithcompanion.Config;
 import dev.omega.sithcompanion.ToolTuning;
 import dev.omega.sithcompanion.ToolTuning.Perk;
+import dev.omega.sithcompanion.curio.CurioItem;
 import java.util.List;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
@@ -20,7 +21,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.registries.ForgeRegistries;
 
-/** The tool in the hand: its ten upgrades on top, the next material on the left, the perks on the right. */
+/** The tool in the hand, or a curio with one slot for its next part. For a tool: its ten upgrades on top, the next material on the left, the perks on the right. */
 public class ToolScreen extends Screen {
     private static final int W = 278, H = 186, LEFT = 82;
     private static final int STEEL = 0xFF2B2F36, STEEL_LIGHT = 0xFF4A505B, STEEL_DARK = 0xFF16181C, WELL = 0xFF1D2025, GLOW = 0xFFFFB347, READY = 0xFF7FE0A0, TEXT = 0xFFE8E6E1, DIM = 0xFF9BA1AB;
@@ -42,6 +43,10 @@ public class ToolScreen extends Screen {
         return minecraft.player.getMainHandItem();
     }
 
+    private boolean curio() {
+        return tool().getItem() instanceof CurioItem;
+    }
+
     private int have(Item i) {
         return minecraft.player.getInventory().countItem(i);
     }
@@ -51,14 +56,15 @@ public class ToolScreen extends Screen {
         left = (width - W) / 2;
         top = (height - H) / 2;
         upgrade = addRenderableWidget(Button.builder(Component.translatable("sithcompanion.tool.upgrade"), b -> ToolTuning.ask(table, ToolTuning.UPGRADE)).bounds(left + 8, top + H - 27, LEFT - 10, 20).build());
-        for (Perk p : Perk.values()) addRenderableWidget(new PerkButton(p, left + LEFT + 6 + p.ordinal() % 2 * 93, top + 64 + p.ordinal() / 2 * 24));
+        if (!curio()) for (Perk p : Perk.values()) addRenderableWidget(new PerkButton(p, left + LEFT + 6 + p.ordinal() % 2 * 93, top + 64 + p.ordinal() / 2 * 24));
         reset = addRenderableWidget(Button.builder(Component.translatable("sithcompanion.tool.reset"), b -> ToolTuning.ask(table, ToolTuning.RESET)).bounds(left + W - 58, top + H - 22, 50, 16).build());
+        reset.visible = !curio();
         tick();
     }
 
     @Override
     public void tick() {
-        if (!ToolTuning.isTool(tool()) || minecraft.player.distanceToSqr(Vec3.atCenterOf(table)) > 100) {
+        if (!ToolTuning.isTool(tool()) && !curio() || reset.visible == curio() || minecraft.player.distanceToSqr(Vec3.atCenterOf(table)) > 100) {
             onClose();
             return;
         }
@@ -71,13 +77,14 @@ public class ToolScreen extends Screen {
     public void render(GuiGraphics g, int mx, int my, float part) {
         renderBackground(g);
         ItemStack s = tool();
-        int level = ToolTuning.level(s), points = ToolTuning.points(s);
+        boolean curio = curio();
+        int level = curio ? CurioItem.grade(s) - 1 : ToolTuning.level(s), points = ToolTuning.points(s);
         plate(g, left, top, W, H, STEEL, STEEL_LIGHT, STEEL_DARK);
         g.drawString(font, font.plainSubstrByWidth(s.getHoverName().getString(), W - 90), left + 9, top + 8, TEXT, false);
-        Component l = Component.translatable("sithcompanion.tool.speed", String.format("%.1f", ToolTuning.speed(s)));
+        Component l = curio ? Component.translatable("sithcompanion.curio.grade", level + 1, tiers(s).size() + 1) : Component.translatable("sithcompanion.tool.speed", String.format("%.1f", ToolTuning.speed(s)));
         g.drawString(font, l, left + W - 9 - font.width(l), top + 8, GLOW, false);
 
-        List<? extends String> tiers = Config.GUN_TIERS.get();
+        List<? extends String> tiers = tiers(s);
         int step = Math.min(26, (W - 16) / Math.max(1, tiers.size()));
         ItemStack under = ItemStack.EMPTY;
         for (int i = 0; i < tiers.size(); i++) {
@@ -100,19 +107,40 @@ public class ToolScreen extends Screen {
         g.renderItem(s, 0, 0);
         g.pose().popPose();
         Item next = ToolTuning.next(s);
-        if (next == Items.AIR) g.drawCenteredString(font, Component.translatable("sithcompanion.tool.top"), left + 8 + (LEFT - 10) / 2, top + 130, GLOW);
+        if (next == Items.AIR) g.drawCenteredString(font, Component.translatable(curio ? "sithcompanion.curio.full" : "sithcompanion.tool.top"), left + 8 + (LEFT - 10) / 2, top + 130, GLOW);
         else {
             int have = have(next), x = left + 10, y = top + 126;
-            g.drawString(font, Component.translatable("sithcompanion.tool.next"), x, top + 116, DIM, false);
+            g.drawString(font, Component.translatable(curio ? "sithcompanion.curio.part" : "sithcompanion.tool.next"), x, top + 116, DIM, false);
             plate(g, x, y, 20, 20, WELL, STEEL_DARK, STEEL_LIGHT);
             g.renderItem(next.getDefaultInstance(), x + 2, y + 2);
             g.drawString(font, Component.translatable("sithcompanion.tool.have", have), x + 25, y + 6, have > 0 ? READY : 0xFFFF8A73, false);
             if (mx >= x && mx < x + 20 && my >= y && my < y + 20) under = next.getDefaultInstance();
         }
         Component p = Component.translatable("sithcompanion.tool.points", points);
-        g.drawString(font, p, left + LEFT + 6, top + 51, points > 0 ? READY : DIM, false);
+        if (curio) compare(g, s);
+        else g.drawString(font, p, left + LEFT + 6, top + 51, points > 0 ? READY : DIM, false);
         super.render(g, mx, my, part);
         if (!under.isEmpty()) g.renderTooltip(font, under, mx, my);
+    }
+
+    private static List<? extends String> tiers(ItemStack s) {
+        return s.getItem() instanceof CurioItem c ? c.kind.parts.items : Config.GUN_TIERS.get();
+    }
+
+    /** What the curio does now, and with the next part in it. */
+    private void compare(GuiGraphics g, ItemStack s) {
+        int x = left + LEFT + 6, y = top + 51, w = W - LEFT - 15;
+        ItemStack then = s.copy();
+        CurioItem.raise(then);
+        for (ItemStack i : CurioItem.next(s) == Items.AIR ? List.of(s) : List.of(s, then)) {
+            g.drawString(font, Component.translatable(i == s ? "sithcompanion.curio.now" : "sithcompanion.curio.then"), x, y, i == s ? DIM : READY, false);
+            y += 11;
+            for (Component c : ((CurioItem) i.getItem()).facts(i)) for (var row : font.split(c, w)) {
+                g.drawString(font, row, x, y, TEXT, false);
+                y += 9;
+            }
+            y += 6;
+        }
     }
 
     private static void plate(GuiGraphics g, int x, int y, int w, int h, int in, int light, int dark) {

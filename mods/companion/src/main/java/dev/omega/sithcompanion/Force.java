@@ -95,7 +95,7 @@ public final class Force {
             (m, c) -> on(c, () -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> dev.omega.sithcompanion.client.ForceClient.show(m))));
     }
 
-    static void on(Supplier<NetworkEvent.Context> c, Runnable what) {
+    public static void on(Supplier<NetworkEvent.Context> c, Runnable what) {
         c.get().enqueueWork(what);
         c.get().setPacketHandled(true);
     }
@@ -136,6 +136,21 @@ public final class Force {
     static float meter(CompoundTag f, long now) {
         float left = f.contains("Meter") ? f.getFloat("Meter") : max(f);
         return Mth.clamp(left + (now - f.getLong("At")) / 20F * Config.FORCE_REGEN.get().floatValue(), 0, max(f));
+    }
+
+    /** Is a power not ready yet? Only the server knows. */
+    public static boolean waits(Player p) {
+        if (p.level().isClientSide) return false;
+        CompoundTag f = data(p);
+        for (Power w : Power.values()) if (f.getLong(w.id()) > p.level().getGameTime()) return true;
+        return false;
+    }
+
+    /** Every power is ready one tick earlier. */
+    public static void hurry(ServerPlayer p) {
+        if (!waits(p)) return;
+        for (Power w : Power.values()) if (data(p).getLong(w.id()) > p.level().getGameTime()) data(p).putLong(w.id(), data(p).getLong(w.id()) - 1);
+        send(p, false);
     }
 
     private static void send(ServerPlayer p, boolean used) {
