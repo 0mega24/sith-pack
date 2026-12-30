@@ -1,6 +1,7 @@
 package dev.omega.sithcompanion.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
+import dev.ftb.mods.ftbchunks.client.map.MapManager;
 import dev.ftb.mods.ftbquests.client.ClientQuestFile;
 import dev.ftb.mods.ftbquests.client.FTBQuestsClient;
 import dev.ftb.mods.ftbquests.quest.Quest;
@@ -27,6 +28,7 @@ import net.minecraftforge.client.settings.KeyModifier;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.player.ItemTooltipEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.lwjgl.glfw.GLFW;
@@ -67,6 +69,14 @@ public final class Client {
         InputConstants.Key key = EXPLAIN.getKey();
         if (EXPLAIN.isUnbound() || !EXPLAIN.getKeyModifier().isActive(KeyConflictContext.GUI)) return false;
         return key.getType() == InputConstants.Type.MOUSE ? GLFW.glfwGetMouseButton(window, key.getValue()) == GLFW.GLFW_PRESS : InputConstants.isKeyDown(window, key.getValue());
+    }
+
+    /** FTB Chunks keeps each part of its map for five minutes: 4 MB each, 80 of them after a flight. The map on the screen is JourneyMap's. */
+    @SubscribeEvent
+    public static void forgetClaimMap(TickEvent.ClientTickEvent e) {
+        var mc = Minecraft.getInstance();
+        if (e.phase == TickEvent.Phase.START || mc.player == null || mc.screen != null || mc.player.tickCount % 200 != 0 || !ModList.get().isLoaded("ftbchunks")) return;
+        MapManager.getInstance().ifPresent(m -> m.releaseStaleRegionData(30_000));
     }
 
     @SubscribeEvent
