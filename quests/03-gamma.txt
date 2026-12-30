@@ -158,3 +158,40 @@ bigpot | For the Whole Village | A hundred steaks. Someone is having a party. | 
 eternal | Eternal Steak | It is in old chests, or in the back room of the shop. It is never empty. | artifacts:eternal_steak | minecraft:cooked_beef*32 | xp=5 optional from=gamma:bigpot
 thanks | Thanks for Dinner | Give something you cooked to somebody else. | check | minecraft:sunflower | icon=minecraft:sunflower shape=heart size=1.35 from=gamma:pie
 @start:brew
+
+== Knife, Pot and Pan | farmersdelight:cooking_pot | A knife, a pot, new crops and actual meals | shape=ring scene=cookshop
+-- From Knife to Feast
+fdknife | Sharp Start | An iron ingot on a stick, or flint if you are broke. It cuts straw from grass and gets extra from animals, like ham from pigs. | farmersdelight:iron_knife | minecraft:porkchop*4 | xp=2
+fdstraw | Straw Harvest | Cut grass, wheat or rice with the knife. You get straw. | farmersdelight:straw*8 | minecraft:wheat*16 | xp=2
+fdboard | Cutting Board | Put an item on it and click with the right tool. A knife turns meat into slices, an axe strips logs. | adv:farmersdelight:main/use_cutting_board|farmersdelight:cutting_board | minecraft:beef*8 | xp=2
+fdstove | The Stove | Made from bricks, iron and a campfire. It cooks on top and heats a pot or skillet set on it. If it goes out, use flint and steel. | farmersdelight:stove | minecraft:coal*16 | xp=3
+fdpot | Cooking Pot | It needs heat below: a stove, campfire, fire or lava. Ingredients in, a bowl in its own slot, and a meal comes out. | farmersdelight:cooking_pot | minecraft:bowl*16 | xp=3
+fdstew | Beef Stew | Raw beef, carrot and potato. Your first pot meal. Pot meals fill more than plain food and keep you fed for minutes. | farmersdelight:beef_stew | minecraft:carrot*16 | xp=3
+fdfeast | Roast Chicken Feast | A block you place on the table. Everybody takes a plate with a bowl. Bring friends, or at least bowls. | farmersdelight:roast_chicken_block | minecraft:bowl*8 ; minecraft:cake | xp=5 shape=gear size=1.35
+-~ New Things to Plant
+fdonion | Wild Onions | They grow wild in plains-like places. Plant the onion itself. | farmersdelight:onion*4 | minecraft:bone_meal*8 | from=gamma:fdknife
+fdtomato | Climbing Tomatoes | Find them on a shrub in dry land. Hang rope above the plant and it climbs. | farmersdelight:tomato*4 | farmersdelight:rope*8 | from=gamma:fdonion
+fdcabbage | Beach Cabbage | Cabbage grows wild on beaches. Nobody asked why. | farmersdelight:cabbage*2 | farmersdelight:cabbage_seeds*4 | from=gamma:fdonion
+fdrice | Wet Feet Rice | It grows wild at swamps and rivers. Plant it in water exactly one block deep. | farmersdelight:rice*8 | minecraft:water_bucket | from=gamma:fdcabbage
+fdcompost | Organic Compost | Leave it lying and it slowly turns into rich soil. Sun, water and mushrooms speed it up. | farmersdelight:organic_compost*2 | minecraft:brown_mushroom*4 | xp=2 from=gamma:fdstraw
+fdrich | Rich Soil | Plants on it sometimes get a free push of growth. Mushrooms on it grow into big colonies. | farmersdelight:rich_soil*2 | minecraft:red_mushroom*4 | xp=3 from=gamma:fdcompost
+-~ Pan and Board Dishes
+fdskillet | Skillet | Hold it near a fire with food in the other hand and it fries. Also a very good thing to hit people with. | farmersdelight:skillet | minecraft:egg*8 | xp=3 from=gamma:fdboard
+fdbacon | Bacon and Eggs | Cut pork on the board for bacon. Two fried slices, two fried eggs, one bowl. Breakfast, sorted. | farmersdelight:bacon_and_eggs | minecraft:porkchop*8 | xp=3 from=gamma:fdskillet
+fdburger | Hamburger | Bread, beef patty, salad, tomato and onion. Assembly required. | farmersdelight:hamburger*2 | minecraft:beef*8 | xp=4 from=gamma:fdbacon
+fddough | Dough to Pasta | Make wheat dough, then let the knife turn it into raw pasta. | farmersdelight:raw_pasta*4 | minecraft:egg*4 | xp=2 from=gamma:fdboard
+fdsauce | Tomato Sauce | Two tomatoes in the pot. It goes on pasta. | farmersdelight:tomato_sauce | farmersdelight:tomato_seeds*4 | xp=2 from=gamma:fdpot
+fdpasta | Pasta with Meatballs | Minced beef, pasta and tomato sauce. Everything you just made, in one dish. | farmersdelight:pasta_with_meatballs | minecraft:bowl*8 | xp=4 from=gamma:fdsauce
+fdfried | Fried Rice | Rice, egg, carrot and onion. Uses half your farm. | farmersdelight:fried_rice | minecraft:carrot*8 | xp=4 from=gamma:fdpot
+fddump | Dumplings | Dough, cabbage, onion, and some meat or a mushroom. You get two at a time. | farmersdelight:dumplings*4 | farmersdelight:onion*8 | xp=4 from=gamma:fddough
+-~ Sweets, Drinks and Animals
+fdcocoa | Hot Cocoa | Milk, sugar and two cocoa beans. It takes away one bad effect. | farmersdelight:hot_cocoa | minecraft:cocoa_beans*8 | xp=2 from=gamma:fdpot
+fdpie | Apple Pie | A block like a cake, cut into four slices. Sharing optional. | farmersdelight:apple_pie | minecraft:apple*8 | xp=3 from=gamma:fddough
+fdcheese | Berry Cheesecake | Sweet berry cheesecake, eaten one slice at a time. Pace yourself. | farmersdelight:sweet_berry_cheesecake | minecraft:sweet_berries*16 | xp=3 from=gamma:fdpie
+fdhorse | Horse Feed | Hay, two apples and a golden carrot. Good for a tamed horse for a while. | farmersdelight:horse_feed*2 | minecraft:saddle | xp=3 from=gamma:fdstraw
+fddog | Dog Food | Rotten flesh, bone meal, raw meat and rice. Dogs love it. You would not. | farmersdelight:dog_food*2 | minecraft:bone*8 | xp=3 from=gamma:fdpot
+-~ Furnish the Kitchen
+fdcabinet | Cabinets | 27 slots like a barrel, but made to stand in a kitchen. One for each wood. | farmersdelight:oak_cabinet*2 | minecraft:oak_planks*32 | from=gamma:fdknife
+fdnet | Safety Net | Catches whoever falls on it. No damage. | farmersdelight:safety_net*4 | minecraft:feather*8 | xp=2 from=gamma:fdstraw
+fdtatami | Tatami | Canvas and straw. A floor for bare feet. | farmersdelight:tatami*4 | minecraft:bamboo*16 | xp=2 from=gamma:fdnet
+fdchef | Master Chef | Eat one of every Farmer's Delight meal. Long list, entirely optional. | adv:farmersdelight:main/master_chef|farmersdelight:netherite_knife | minecraft:enchanted_golden_apple ; kubejs:gold_coin*2 | xp=15 optional from=gamma:fdfeast

@@ -65,6 +65,14 @@ path | A Path | Use a shovel on grass. You also walk faster on it. | stat:minecr
 pond | A Pond | Two buckets of water in a hole of two by two never run dry. | minecraft:water_bucket*2 | minecraft:lily_pad*4 | from=beta:concrete
 bench | A Bench | A stair with a sign on each side. Sit down in your mind. | check | minecraft:oak_stairs*8 | icon=minecraft:oak_stairs from=beta:concrete
 bell | A Bell | Hang it up, then ring it for dinner. | stat:minecraft:bell_ring|minecraft:bell | minecraft:cake | from=beta:bench
+-~ Small things that move
+spsign | This Way, Probably | Put a Sign Post on any fence post and point it where you want. You can write on it like a sign. | supplementaries:sign_post_oak*2 | minecraft:oak_fence*8 | from=beta:path
+spjar | Jar of Things | It holds liquids, cookies or a small fish. Looks good on a shelf. | supplementaries:jar | minecraft:cookie*16 | from=beta:shelf
+spblackboard | Chalk Talk | Click it with an empty hand and draw, pixel by pixel. Shopping lists count as art. | supplementaries:blackboard | minecraft:white_dye*4 | from=beta:painting
+spflag | Flying Colors | Flags in all colors. They move in the wind, so at least something in your base does. | supplementaries:flag_red | minecraft:white_wool*8 | from=beta:banner
+spclock | Wall Time | A large clock for the wall, with real hands. Being late is now a choice. | supplementaries:clock_block | minecraft:gold_ingot*2 | xp=2 from=beta:shelf
+spfaucet | Turn the Tap | Put a Faucet on a cauldron or a barrel of liquid. Click it and it runs into whatever stands below. | supplementaries:faucet | minecraft:cauldron | xp=2 from=beta:pond
+spglobe | Spin the World | An old thing from chests or the wandering trader. Click it and it spins. Geography made easy. | supplementaries:globe | minecraft:map | xp=3 optional from=beta:spjar
 @gamma:potflower
 
 == Boxes and Drawers | storagedrawers:upgrade_template | Everything has a place. You will even know which | shape=stage scene=store

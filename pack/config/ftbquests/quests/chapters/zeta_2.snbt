@@ -977,7 +977,7 @@
 		{
 			id: "1893454C5F0D1029"
 			title: "A Little Helper"
-			x: 10.214d
+			x: 2.5d
 			y: 4.0d
 			description: [
 				"Allays sit in cages in mansions and pillager towers. Free one, give it an item, and it brings you more of the same from the ground."
@@ -1073,7 +1073,7 @@
 		{
 			id: "2BACA90DB9597ACF"
 			title: "Old Mines"
-			x: 5.071d
+			x: 7.643d
 			y: 4.0d
 			description: [
 				"YUNG's mineshafts have rails, carts with chests and cave spiders. Cut the cobwebs with a sword or shears, they slow you down."
@@ -1221,7 +1221,7 @@
 		{
 			id: "05A29F1BA861E8AA"
 			title: "Watchtower"
-			x: 7.643d
+			x: 5.071d
 			y: 4.0d
 			description: [
 				"Pillagers stand on tall wooden towers. Kill the one with the banner and you get Bad Omen: the next village you walk into gets a raid. Drink milk first if you are not ready."
@@ -1312,6 +1312,55 @@
 					item: {
 						Count: 1b
 						id: "minecraft:bell"
+					}
+				}
+			]
+		}
+		{
+			id: "301EBD6C913D266A"
+			title: "Your Own Loot"
+			x: 10.214d
+			y: 4.0d
+			description: [
+				"Gold-trimmed chests in dungeons and temples give each player their own loot, so nobody was there before you. Leave the chest for the others. To break it, sneak."
+			]
+			dependencies: [
+				"154DDD5C13E1177D"
+			]
+			rewards: [
+				{
+					id: "40FDA35DBFC0C08E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "78E88798120D2577"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+				{
+					id: "7D0BD0E26FB2EA8A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 3
+				}
+			]
+			tasks: [
+				{
+					id: "517EF9340AE29C36"
+					type: "stat"
+					stat: "lootr:looted_stat"
+					value: 5
+					icon: {
+						Count: 1b
+						id: "minecraft:chest"
 					}
 				}
 			]

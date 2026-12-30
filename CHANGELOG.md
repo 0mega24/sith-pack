@@ -2,6 +2,25 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.11.0
+
+- New mod The Twilight Forest: a new dimension with bosses in a fixed order. Portal: 2x2 water in grass, flowers
+  around, throw in a diamond. Its Uncrafting Table repairs gear but does not take things apart in this pack.
+- New mod Farmer's Delight: knife, cutting board, cooking pot, stove, skillet, new crops and dozens of meals.
+- New mod Lootr: each player gets their own loot from chests in dungeons and temples. Leave those chests standing
+  for the others.
+- New mod Supplementaries: signs, jars, flags, faucets, globes and more for your house.
+- New mod Crash Assistant (client only): after a crash a window opens that can upload the logs and copy the link
+  for whoever helps you. Nothing is uploaded until you click.
+- 66 new quests: new pages The Twilight Forest (chapter Zeta) and Knife, Pot and Pan (chapter Gamma), plus
+  additions in Beta and Zeta.
+- The server now makes the land within 1,500 blocks of spawn ahead of time, while nobody is online.
+  Exploring there is smoother.
+- New installs start with lighter video settings (render distance 8). Existing installs keep theirs;
+  to do the same by hand: Options, Video Settings.
+- The list of files that the game loads ahead at the start now covers the new mods.
+- Wild crops and road signs of the new mods show up only in land nobody has explored yet.
+
 ## 0.10.0
 
 - New mod Ancient Forgemastery: ten gilded artifacts to find, craft and upgrade at a Forging Altar. Remnant Temples

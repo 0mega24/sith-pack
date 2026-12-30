@@ -24,7 +24,7 @@ Every page of the book, as it looks in the game before the first quest is done.
 |---|---|
 | ![The First Field: Seeds, water and a little patience](images/pages/gamma_1.webp)<br>**The First Field** | ![Pots That Farm: One pot, no walking, food forever](images/pages/gamma_2.webp)<br>**Pots That Farm** |
 | ![The Kitchen: One big machine that looks like a room](images/pages/gamma_3.webp)<br>**The Kitchen** | ![Animals: Milk, wool, eggs and one pig with a saddle](images/pages/gamma_4.webp)<br>**Animals** |
-| ![A Full Menu: Food you eat because you want to](images/pages/gamma_5.webp)<br>**A Full Menu** |  |
+| ![A Full Menu: Food you eat because you want to](images/pages/gamma_5.webp)<br>**A Full Menu** | ![Knife, Pot and Pan: A knife, a pot, new crops and actual meals](images/pages/gamma_6.webp)<br>**Knife, Pot and Pan** |
 
 ## Delta: Digging and Metals
 
@@ -48,7 +48,7 @@ Every page of the book, as it looks in the game before the first quest is done.
 |---|---|
 | ![Off the Map: Find the place, mark it, and come back for free](images/pages/zeta_1.webp)<br>**Off the Map** | ![Places With Walls: Dungeons, temples and a city that listens](images/pages/zeta_2.webp)<br>**Places With Walls** |
 | ![Artifacts and Relics: Lucky finds you wear, and how to make the one you want](images/pages/zeta_3.webp)<br>**Artifacts and Relics** | ![Wear Everything: Charms that join up, and powers you can carry](images/pages/zeta_4.webp)<br>**Wear Everything** |
-| ![Wild Animals: Pets that follow, hats with ears, and the deep sea](images/pages/zeta_5.webp)<br>**Wild Animals** |  |
+| ![Wild Animals: Pets that follow, hats with ears, and the deep sea](images/pages/zeta_5.webp)<br>**Wild Animals** | ![The Twilight Forest: Always dusk, and the bosses insist on an order](images/pages/zeta_6.webp)<br>**The Twilight Forest** |
 
 ## Eta: Enchanting and Gems
 

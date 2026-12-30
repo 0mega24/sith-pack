@@ -13,4 +13,9 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'gtceu:shapeless/bamboo_chest_raft' })
   ;['cyclic:crafting/quartz', 'cyclic:flint_block_rev', 'cyclic:eye_teleport_rev', 'cyclic:eye_redstone_rev', 'mekanism:charcoal', 'terralith:dispenser_alt',
     'productivebees:botanicadds/terrasteel_bee', 'productivebees:mythicbotany/terrasteel_bee', 'productivebees:mythicbotany/gaiasteel_bee'].forEach(id => event.remove({ id: id }))
+  // GregTech and Cyclic have a block of flint already
+  event.remove({ id: 'supplementaries:flint_block' })
+  // flint above a stick is the knife of GregTech, so the one of Farmer's Delight lies across
+  event.remove({ id: 'farmersdelight:flint_knife' })
+  event.shaped('farmersdelight:flint_knife', [' F', 'S '], { F: 'minecraft:flint', S: 'minecraft:stick' }).id('farmersdelight:flint_knife')
 })
