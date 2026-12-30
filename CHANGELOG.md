@@ -10,6 +10,7 @@ What is new for players. The version is in `pack/pack.toml`. `make release` take
 - 10 Apotheosis gems now have an extra line for these curios.
 - Fixed: walking through a portal could freeze the game for good, because the map mod JourneyMap was waiting on
   itself.
+- Apotheosis rarity color behind gear in inventory and hotbar is now a round disc instead of a square gradient.
 
 ## 0.12.0
 
