@@ -7,7 +7,7 @@ A Minecraft 1.20.1 Forge modpack: tech, magic, bees, bosses and guns, joined by 
 
 | Mods | Quests | Recipes of its own | Minecraft | Memory |
 |---|---|---|---|---|
-| 299 (272 on a server) | 3,431 | 4,252 | 1.20.1, Forge 47.4.0 | up to 6 GB for the game |
+| 299 (272 on a server) | 3,459 | 4,252 | 1.20.1, Forge 47.4.0 | up to 6 GB for the game |
 
 - **Good for a first modpack.** You keep your things when you die, one player can sleep for everyone, and the first
   chapter explains the keyboard.
@@ -194,7 +194,7 @@ memory as above and add these Java arguments:
 | `-XX:+UseStringDeduplication` | Java keeps equal texts only once. Saves memory.                                      |
 | `-XX:Tier4...` (4 numbers)    | Java translates busy code fast, later with more effort. These delay the second time. |
 
-The four Tier4 numbers cut the work during the game start by a quarter, so the game starts faster.
+The four Tier4 numbers cut the work during the game start by about 15%, so the game starts faster.
 
 ## Resource packs
 

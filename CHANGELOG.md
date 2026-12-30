@@ -2,6 +2,14 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.12.0
+
+- The Akashic Tome now comes filled with 25 guide books. Craft an old tome with a plain book to fill it. Anything
+  already inside stays.
+- New shop page Powers for Sale with 27 powers, flight among them. Each power costs coins plus goods.
+- Moving a power into yourself now costs half the experience it did before.
+- Fixed: Ability Totems did not count levels that came from quests, so a power looked too expensive.
+
 ## 0.11.0
 
 - New mod The Twilight Forest: a new dimension with bosses in a fixed order. Portal: 2x2 water in grass, flowers

@@ -5,15 +5,15 @@
 	group: "3663FEC8F877E8AA"
 	icon: {
 		Count: 1b
-		id: "mekanism:ultimate_control_circuit"
+		id: "minecraft:blaze_powder"
 	}
 	id: "28490F5E9B3A6B3D"
 	images: [
 		{
 			x: 11.5d
-			y: 11.0d
+			y: 11.5d
 			width: 26.833d
-			height: 25.667d
+			height: 26.833d
 			rotation: 0.0d
 			image: "kubejs:textures/quests/market_8.png"
 			order: -1
@@ -24,29 +24,145 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "2EE63404F07094BA"
-			title: "Wither Again"
-			x: 2.725d
+			id: "6FC16CA1F47EC3E1"
+			title: "Fire Brigade"
+			x: 2.562d
 			y: 8.9d
-			description: [
-				"Once was not enough. Fight it underground, far from home."
-			]
 			dependencies: [
-				"0DF4388B8745132B"
+				"00A0D98DFFDB73E6"
 			]
 			hide_dependency_lines: true
-			shape: "gear"
+			shape: "hexagon"
 			optional: true
 			can_repeat: true
 			disable_toast: true
 			progression_mode: "linear"
 			rewards: [
 				{
-					id: "25941B4D9535FB00"
+					id: "207A5E6FE91FE104"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "134414E4E5C5909E"
+					type: "kill"
+					entity: "minecraft:blaze"
+					value: 5L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:blaze"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "435362053A17AD33"
+			title: "Hot Jelly"
+			x: 5.488d
+			y: 8.9d
+			dependencies: [
+				"00A0D98DFFDB73E6"
+			]
+			hide_dependency_lines: true
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "123EEB4AC9324C8C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "2FAF065329893BA4"
+					type: "kill"
+					entity: "minecraft:magma_cube"
+					value: 15L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:magma_cube"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "0ED34D369BE80905"
+			title: "Dark Bones"
+			x: 8.413d
+			y: 8.9d
+			dependencies: [
+				"3C82F5E43090ABF7"
+			]
+			hide_dependency_lines: true
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "331AC88A2B764396"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1B33AC6E8BEB085B"
+					type: "kill"
+					entity: "minecraft:wither_skeleton"
+					value: 10L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:wither_skeleton"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "69C868E80A83E698"
+			title: "Fish Fry"
+			x: 11.338d
+			y: 8.9d
+			hide_dependency_lines: true
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			rewards: [
+				{
+					id: "397A4880BFD45968"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
 					}
 					count: 2
 					team_reward: true
@@ -54,43 +170,81 @@
 			]
 			tasks: [
 				{
-					id: "4658C11370F7BC0E"
+					id: "18F599078EC28021"
 					type: "kill"
-					entity: "minecraft:wither"
-					value: 1L
+					entity: "minecraft:guardian"
+					value: 10L
 					icon: {
 						Count: 1b
 						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:wither"}
+						tag: {EntityName:"minecraft:guardian"}
 					}
 					disable_toast: true
 				}
 			]
 		}
 		{
-			id: "57DB8FAB22BC971D"
-			title: "Dragon Again"
-			x: 5.975d
-			y: 8.9d
-			description: [
-				"Four end crystals on the portal bring it back."
-			]
+			id: "28309BC54A66BEB2"
+			title: "Stop Crying"
+			x: 2.562d
+			y: 11.1d
 			dependencies: [
-				"4C3473B4215E4642"
+				"00A0D98DFFDB73E6"
 			]
 			hide_dependency_lines: true
-			shape: "gear"
+			shape: "hexagon"
 			optional: true
 			can_repeat: true
 			disable_toast: true
 			progression_mode: "linear"
 			rewards: [
 				{
-					id: "23D4812EAA02FBDC"
+					id: "78233D8B59C47257"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "4DCD82B62AF9E495"
+					type: "kill"
+					entity: "minecraft:ghast"
+					value: 4L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:ghast"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "6562C361E9D7CF7B"
+			title: "Lift Service"
+			x: 5.488d
+			y: 11.1d
+			dependencies: [
+				"7B06B06DB038137F"
+			]
+			hide_dependency_lines: true
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "03F09AE494E06D5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
 					}
 					count: 4
 					team_reward: true
@@ -98,823 +252,32 @@
 			]
 			tasks: [
 				{
-					id: "188599A86D5B7306"
+					id: "09EFAFD8EB3AFB5F"
 					type: "kill"
-					entity: "minecraft:ender_dragon"
-					value: 1L
+					entity: "minecraft:shulker"
+					value: 8L
 					icon: {
 						Count: 1b
 						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:ender_dragon"}
+						tag: {EntityName:"minecraft:shulker"}
 					}
 					disable_toast: true
 				}
 			]
 		}
 		{
-			id: "0CD49C6A232DECC6"
-			title: "Quiet, Please"
-			x: 2.725d
+			id: "3FA549314B6DAF8D"
+			title: "Bad Neighbors"
+			x: 8.413d
 			y: 11.1d
-			dependencies: [
-				"706FD312DAE9855F"
-			]
 			hide_dependency_lines: true
-			shape: "gear"
+			shape: "hexagon"
 			optional: true
 			can_repeat: true
 			disable_toast: true
-			progression_mode: "linear"
 			rewards: [
 				{
-					id: "78556D261CEBD896"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "353A63A79C02AE50"
-					type: "kill"
-					entity: "minecraft:warden"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:warden"}
-					}
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "2438A5D609512CC3"
-			title: "Tea with Gaia"
-			x: 5.975d
-			y: 11.1d
-			dependencies: [
-				"6258E51AEB0BED3F"
-			]
-			hide_dependency_lines: true
-			shape: "gear"
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "47C940783316FEDF"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 5
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "0A824F8FE09F6A9C"
-					type: "kill"
-					entity: "botania:doppleganger"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"botania:doppleganger"}
-					}
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "7F8A7FC0154FD8E2"
-			title: "Zoo Escape"
-			x: 2.725d
-			y: 13.3d
-			dependencies: [
-				"377DA071B189444F"
-			]
-			hide_dependency_lines: true
-			shape: "gear"
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "1825E6FFDFC680EC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "1D0B96D34F77A909"
-					type: "kill"
-					entity: "ars_nouveau:wilden_boss"
-					value: 1L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"ars_nouveau:wilden_boss"}
-					}
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "4ACAD4AA0A06933C"
-			title: "Fang Collection"
-			x: 5.975d
-			y: 13.3d
-			dependencies: [
-				"59E8B59D8519898F"
-			]
-			hide_dependency_lines: true
-			shape: "gear"
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "1FB8508105CC5E06"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "6DCC711D70DD123F"
-					type: "kill"
-					entity: "minecraft:evoker"
-					value: 5L
-					icon: {
-						Count: 1b
-						id: "draconicevolution:mob_soul"
-						tag: {EntityName:"minecraft:evoker"}
-					}
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "0C7109A89D1ACF10"
-			title: "Reinforced Order"
-			x: 9.117d
-			y: 8.9d
-			dependencies: [
-				"5950C25C5517346F"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "6DC316C9D142B757"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "79E6DAFC2EDEC0A1"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:alloy_reinforced"
-					}
-					count: 32L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "30C0065392539B58"
-			title: "Circuit Order"
-			x: 12.15d
-			y: 8.9d
-			dependencies: [
-				"619EF3743433441D"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "5C7C350D7D6B5C42"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "63A4E788B187104B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:advanced_control_circuit"
-					}
-					count: 32L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "7B4A8966923F99EE"
-			title: "Elite Order"
-			x: 15.183d
-			y: 8.9d
-			dependencies: [
-				"5950C25C5517346F"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "31F2E3C7F31BEE3C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 5
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "54D5E43DAC0FEC9E"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:elite_control_circuit"
-					}
-					count: 32L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "081DB43D1C9F73C2"
-			title: "Atomic Order"
-			x: 9.117d
-			y: 11.1d
-			dependencies: [
-				"365D5F0539EF1852"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "7EE4083E7C8AEDB2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "68B78C8BA4BF258A"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:alloy_atomic"
-					}
-					count: 32L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "04CF47E0A6D72FE3"
-			title: "Plastic Pellets"
-			x: 12.15d
-			y: 11.1d
-			dependencies: [
-				"5686217DAA83679E"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "04EF9E121330F931"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "526D613AD4DA1628"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mekanism:hdpe_pellet"
-					}
-					count: 64L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "74FE1D3124F2672A"
-			title: "Niotic Order"
-			x: 15.183d
-			y: 11.1d
-			dependencies: [
-				"7998633360BE2485"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "07D361920259C90D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "3BD3A33E6FC0D8B0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "powah:crystal_niotic"
-					}
-					count: 16L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "422E2F3EA372F89F"
-			title: "Pink Plastic"
-			x: 12.15d
-			y: 13.3d
-			dependencies: [
-				"662F5C0A41B81DAA"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "537E361F52ED7BB0"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "467440D8F95EC330"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "industrialforegoing:plastic"
-					}
-					count: 64L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "22D1628774605D6A"
-			title: "LV Contract"
-			x: 18.0d
-			y: 8.9d
-			dependencies: [
-				"708E561E34961197"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "65E2DFBBE3C46996"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "646F118A2C4427B2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:basic_electronic_circuit"
-					}
-					count: 32L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "4F3072C744D79627"
-			title: "MV Contract"
-			x: 20.6d
-			y: 8.9d
-			dependencies: [
-				"65DBB86A973CEF1F"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "647D8A216A7AEDDD"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 5
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "2D9A5A2B63CF26DB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:good_electronic_circuit"
-					}
-					count: 32L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "3BF84FEAA92AFD8D"
-			title: "HV Contract"
-			x: 18.0d
-			y: 11.1d
-			dependencies: [
-				"44BA98999D8961C0"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "0BF6A8A7109AABAB"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:platinum_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "604DC203553D3563"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:micro_processor_assembly"
-					}
-					count: 16L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "27F090B27A8B83AD"
-			title: "Aluminium"
-			x: 20.6d
-			y: 11.1d
-			dependencies: [
-				"7E419AAFE1B0C52B"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "43EAD0859BBF2961"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "6E2E3061492881C4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:aluminium_ingot"
-					}
-					count: 128L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "5697649B49FA6564"
-			title: "Stainless Steel"
-			x: 18.0d
-			y: 13.3d
-			dependencies: [
-				"0671E93111DA5E5F"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "432A67266EC1E038"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 5
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "73F32CC8ECFFF073"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:stainless_steel_ingot"
-					}
-					count: 128L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "0A29EA8FE312D0C9"
-			title: "Polyethylene"
-			x: 20.6d
-			y: 13.3d
-			dependencies: [
-				"484E3F8788FD4821"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "3AE782D79B874C3F"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 3
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "0ACB973CD2B40D56"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "gtceu:polyethylene_plate"
-					}
-					count: 128L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "36BEFB92BEBAAFE7"
-			title: "Processors"
-			x: 2.4d
-			y: 16.45d
-			dependencies: [
-				"5F8B30E59B216500"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "6A69C63F420D7E23"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 5
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "45A94379355FAC00"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2:engineering_processor"
-					}
-					count: 64L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "5EDDE5A3D7B36D1E"
-			title: "Fluix Order"
-			x: 5.0d
-			y: 16.45d
-			dependencies: [
-				"4AB40D1999DEFD87"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "491A6FDCC34BDFCE"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "4A22FC4806BAD0AC"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "ae2:fluix_crystal"
-					}
-					count: 128L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "1B919F628FCBF547"
-			title: "Flux Order"
-			x: 2.4d
-			y: 18.65d
-			dependencies: [
-				"2D029B06C20E976B"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "5E906664C8793CF4"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:silver_coin"
-					}
-					count: 3
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "6A501F2A45FA5432"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "fluxnetworks:flux_dust"
-					}
-					count: 64L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "7D8320FD2CAB3038"
-			title: "Pretend Loot"
-			x: 5.0d
-			y: 18.65d
-			dependencies: [
-				"5E754B12349A0F41"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "2C3D8578E1B0DD80"
+					id: "20390453CCE48A72"
 					type: "item"
 					item: {
 						Count: 1b
@@ -926,11 +289,328 @@
 			]
 			tasks: [
 				{
-					id: "3A1ED12654EDE2F0"
+					id: "2966A892742F50D9"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 15L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:pillager"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "1A94597989AC098E"
+			title: "Axe to Grind"
+			x: 11.338d
+			y: 11.1d
+			hide_dependency_lines: true
+			shape: "hexagon"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			rewards: [
+				{
+					id: "34B376F43A9DEFB2"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "hostilenetworks:prediction_matrix"
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "134818FD4864D565"
+					type: "kill"
+					entity: "minecraft:vindicator"
+					value: 8L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:vindicator"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "2D28BEA727E750ED"
+			title: "Big Zombie"
+			x: 14.317d
+			y: 8.9d
+			description: [
+				"It gets back up. Burn the body or keep hitting until it stays down."
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			rewards: [
+				{
+					id: "6A5BAE74258282B3"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 6
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "78D0BCAD6FD45BAF"
+					type: "kill"
+					entity: "mutantmonsters:mutant_zombie"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"mutantmonsters:mutant_zombie"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "2F9613F9D46D28F4"
+			title: "Rib Cage Match"
+			x: 17.35d
+			y: 8.9d
+			description: [
+				"It shoots back with interest. Close the distance fast."
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			rewards: [
+				{
+					id: "6793DC40776485E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 6
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "627088FB433712D1"
+					type: "kill"
+					entity: "mutantmonsters:mutant_skeleton"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"mutantmonsters:mutant_skeleton"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "033F27C7A506D404"
+			title: "Boom Boss"
+			x: 20.383d
+			y: 8.9d
+			description: [
+				"Jumps, charges and explodes. Do not fight it near your base."
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			rewards: [
+				{
+					id: "7CA6A7FFB819D18A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 6
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "7423C0FA24296607"
+					type: "kill"
+					entity: "mutantmonsters:mutant_creeper"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"mutantmonsters:mutant_creeper"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "60F2C26CB379BFF7"
+			title: "Block Thrower"
+			x: 15.833d
+			y: 11.1d
+			description: [
+				"It throws your landscape at you. Courage required."
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			rewards: [
+				{
+					id: "62D9D77AD5EFB637"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "47B818CC1F1CEE26"
+					type: "kill"
+					entity: "mutantmonsters:mutant_enderman"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"mutantmonsters:mutant_enderman"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "4556FA57D410FF08"
+			title: "Old Fish"
+			x: 18.867d
+			y: 11.1d
+			dependencies: [
+				"3EF69D8DD7FAD3A5"
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "0F365280AFB76E1A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:gold_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "34BCE71C9827E82B"
+					type: "kill"
+					entity: "minecraft:elder_guardian"
+					value: 1L
+					icon: {
+						Count: 1b
+						id: "draconicevolution:mob_soul"
+						tag: {EntityName:"minecraft:elder_guardian"}
+					}
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "21F239DDA288618B"
+			title: "Blaze Rods"
+			x: 2.4d
+			y: 14.25d
+			dependencies: [
+				"3497016488543072"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "4FEBD7F01B92D12C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5226CFD8307A172C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:blaze_rod"
+					}
+					count: 16L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "74FFD553553DD860"
+			title: "Wart Removal"
+			x: 5.0d
+			y: 14.25d
+			dependencies: [
+				"10FC9C81E3E83A52"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "5D1F2C1EBBCDE320"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "595A99098F0B0C5A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:nether_wart"
 					}
 					count: 64L
 					consume_items: true
@@ -939,12 +619,12 @@
 			]
 		}
 		{
-			id: "11D93E82E004A851"
-			title: "Terrasteel"
+			id: "0AF3D986D2429DFF"
+			title: "Glow Up"
 			x: 7.6d
-			y: 16.45d
+			y: 14.25d
 			dependencies: [
-				"15DED650A920D586"
+				"00A0D98DFFDB73E6"
 			]
 			hide_dependency_lines: true
 			optional: true
@@ -953,11 +633,89 @@
 			progression_mode: "linear"
 			rewards: [
 				{
-					id: "257A346564312B12"
+					id: "6484EAE91818006C"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0A5C999465E6FD0D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:glowstone_dust"
+					}
+					count: 64L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "2FDA810DD4BD31C4"
+			title: "Quartz Order"
+			x: 10.2d
+			y: 14.25d
+			dependencies: [
+				"00A0D98DFFDB73E6"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "71C09E29AA8D1C0B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 5
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "64BE5C5F38731262"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:quartz"
+					}
+					count: 64L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "6E7E4AFD16BE78D0"
+			title: "Purple Lunch"
+			x: 3.7d
+			y: 16.45d
+			dependencies: [
+				"4731B49CBBCA15EE"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "157A4FFE38269EC6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
 					}
 					count: 2
 					team_reward: true
@@ -965,11 +723,473 @@
 			]
 			tasks: [
 				{
-					id: "3B9798A8308AA9EE"
+					id: "32554BD6ADED69B0"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "botania:terrasteel_ingot"
+						id: "minecraft:chorus_fruit"
+					}
+					count: 64L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "5756E43B96A5CE3B"
+			title: "Pearl Diver"
+			x: 6.3d
+			y: 16.45d
+			dependencies: [
+				"0DEA944619858CAE"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "67CC7A54DE60682A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 3
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "5C60B6D7836FE2FB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:ender_pearl"
+					}
+					count: 32L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "2A4244F8D381504B"
+			title: "Scrap Dealer"
+			x: 8.9d
+			y: 16.45d
+			dependencies: [
+				"7DDA8C792DC42859"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "22F3B7B70F4AD9B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "563F0A634A013D44"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:netherite_scrap"
+					}
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "100199F70D9F1275"
+			title: "Steel Order"
+			x: 12.8d
+			y: 14.25d
+			dependencies: [
+				"21342C1801BB98A6"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "5C83E7D73494E1E6"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6E4104145BAC1B37"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:steel_ingot"
+					}
+					count: 64L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "43C2E340FEAB1F2B"
+			title: "Bronze Order"
+			x: 15.4d
+			y: 14.25d
+			dependencies: [
+				"0F62ED47F964EC21"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "23C32CA2D2DD456D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "559144411841020C"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:bronze_ingot"
+					}
+					count: 64L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "4B8AD6A46704245E"
+			title: "Rubber Order"
+			x: 18.0d
+			y: 14.25d
+			dependencies: [
+				"1E1CD6BE99612152"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "70BD06A23A82C09B"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "29270784AE7F5203"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "gtceu:rubber_ingot"
+					}
+					count: 64L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "45B02D8C72FEF6ED"
+			title: "Alloy Order"
+			x: 20.6d
+			y: 14.25d
+			dependencies: [
+				"17C2126159C3CAAB"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "440CCBF6E9FB0FEB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 6
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "734E2913100E788E"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
+					count: 32L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "214B8E09311BC550"
+			title: "Certus Order"
+			x: 12.8d
+			y: 16.45d
+			dependencies: [
+				"342B319E2C1F972E"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "3B083DCBBA26124D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "00504AB36DDF59F7"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ae2:certus_quartz_crystal"
+					}
+					count: 64L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "46E456D4085E7D40"
+			title: "Bloom Order"
+			x: 15.4d
+			y: 16.45d
+			dependencies: [
+				"3B10FA0932C01B8B"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "412E3621292BCD79"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6F6E4AFC9E666811"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "botania:manasteel_ingot"
+					}
+					count: 16L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "1DCC336E6B209E63"
+			title: "Source Order"
+			x: 18.0d
+			y: 16.45d
+			dependencies: [
+				"1BD2E8E27C01043A"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2E6DCFEE245518AA"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "1E6335CACBBD898F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "ars_nouveau:source_gem"
+					}
+					count: 64L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "5F71FB88E67F73C7"
+			title: "Essence Order"
+			x: 20.6d
+			y: 16.45d
+			dependencies: [
+				"0B87643241BBB7A1"
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "51FD9EBE923148BB"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0C87AA122EEA9DDF"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 64L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "03CADC380F9F857B"
+			title: "Emeralds"
+			x: 2.617d
+			y: 19.6d
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			rewards: [
+				{
+					id: "6A8D431FA806A31F"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 1
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "0A5A5E85BA6EAF56"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:emerald"
+					}
+					count: 16L
+					consume_items: true
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "3BEEB4CDFB8F0C6C"
+			title: "Diamonds"
+			x: 5.65d
+			y: 19.6d
+			description: [
+				"Spare diamonds for coins, at half the shop price. The house always wins."
+			]
+			hide_dependency_lines: true
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			rewards: [
+				{
+					id: "46E5A8EFD7FBD1B8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:silver_coin"
+					}
+					count: 2
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "6B20D01AF1FAA945"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
 					}
 					count: 4L
 					consume_items: true
@@ -978,64 +1198,21 @@
 			]
 		}
 		{
-			id: "3A4D565A093D3F5B"
-			title: "Elf Metal"
-			x: 10.2d
-			y: 16.45d
-			dependencies: [
-				"74F9066624B8B01E"
-			]
+			id: "33C1DDBC26E34A78"
+			title: "Gold Buyback"
+			x: 8.683d
+			y: 19.6d
 			hide_dependency_lines: true
 			optional: true
 			can_repeat: true
 			disable_toast: true
-			progression_mode: "linear"
 			rewards: [
 				{
-					id: "56B35E2C8AD70723"
+					id: "12A41DC938DBC229"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "5AE10844BD507779"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "botania:elementium_ingot"
-					}
-					count: 32L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "15E8A87ED1DE38F6"
-			title: "Slate Order"
-			x: 12.8d
-			y: 16.45d
-			dependencies: [
-				"296406B6716CFB69"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "631E373A57149D0D"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:silver_coin"
 					}
 					count: 3
 					team_reward: true
@@ -1043,11 +1220,11 @@
 			]
 			tasks: [
 				{
-					id: "2F67F1548F33585B"
+					id: "7C7D25EEFCE9A3E8"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "bloodmagic:infusedslate"
+						id: "minecraft:gold_ingot"
 					}
 					count: 32L
 					consume_items: true
@@ -1056,25 +1233,57 @@
 			]
 		}
 		{
-			id: "49250CE39A9E0F52"
-			title: "Red Harvest"
-			x: 8.9d
-			y: 18.65d
-			dependencies: [
-				"54E61A7DFA27C38A"
+			id: "6801845951B7D714"
+			title: "Hot Delivery"
+			x: 11.662d
+			y: 19.6d
+			description: [
+				"Eight buckets of lava. Hand in buckets or a tank. Do not drink."
 			]
 			hide_dependency_lines: true
+			shape: "circle"
 			optional: true
 			can_repeat: true
 			disable_toast: true
-			progression_mode: "linear"
 			rewards: [
 				{
-					id: "3777EE3E7736D660"
+					id: "37FFD44689D1362A"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+					team_reward: true
+				}
+			]
+			tasks: [
+				{
+					id: "42AB744DC3B7D979"
+					type: "fluid"
+					fluid: "minecraft:lava"
+					amount: 8000L
+					disable_toast: true
+				}
+			]
+		}
+		{
+			id: "58F170B8F57C219D"
+			title: "Latex Tap"
+			x: 14.587d
+			y: 19.6d
+			hide_dependency_lines: true
+			shape: "circle"
+			optional: true
+			can_repeat: true
+			disable_toast: true
+			rewards: [
+				{
+					id: "5ABD30CF2EA68971"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
 					}
 					count: 5
 					team_reward: true
@@ -1082,38 +1291,31 @@
 			]
 			tasks: [
 				{
-					id: "43E9DFBCF7181666"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "mysticalagriculture:supremium_essence"
-					}
-					count: 16L
-					consume_items: true
+					id: "2FB56D4938C96366"
+					type: "fluid"
+					fluid: "industrialforegoing:latex"
+					amount: 4000L
 					disable_toast: true
 				}
 			]
 		}
 		{
-			id: "37C11216D68E29CB"
-			title: "Dark Gems"
-			x: 11.5d
-			y: 18.65d
-			dependencies: [
-				"4B107504D4ED39BD"
-			]
+			id: "6637FCE6AABC68E2"
+			title: "Green Fuel"
+			x: 17.512d
+			y: 19.6d
 			hide_dependency_lines: true
+			shape: "circle"
 			optional: true
 			can_repeat: true
 			disable_toast: true
-			progression_mode: "linear"
 			rewards: [
 				{
-					id: "72B3072C5A8DEFA5"
+					id: "79E764D2B2CDE439"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:silver_coin"
 					}
 					count: 1
 					team_reward: true
@@ -1121,38 +1323,31 @@
 			]
 			tasks: [
 				{
-					id: "144F2B8C3535BE46"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "evilcraft:dark_gem"
-					}
-					count: 32L
-					consume_items: true
+					id: "4261D701EE41177D"
+					type: "fluid"
+					fluid: "industrialforegoing:biofuel"
+					amount: 8000L
 					disable_toast: true
 				}
 			]
 		}
 		{
-			id: "5B56CD7456C2583A"
-			title: "Pressed Cobble"
-			x: 15.4d
-			y: 16.45d
-			dependencies: [
-				"6069038F8F02B61B"
-			]
+			id: "3F6B3A5A8F452BA9"
+			title: "Liquid XP"
+			x: 20.437d
+			y: 19.6d
 			hide_dependency_lines: true
+			shape: "circle"
 			optional: true
 			can_repeat: true
 			disable_toast: true
-			progression_mode: "linear"
 			rewards: [
 				{
-					id: "04BB7262A8353A4F"
+					id: "09A8E27D01620290"
 					type: "item"
 					item: {
 						Count: 1b
-						id: "kubejs:gold_coin"
+						id: "kubejs:silver_coin"
 					}
 					count: 1
 					team_reward: true
@@ -1160,174 +1355,14 @@
 			]
 			tasks: [
 				{
-					id: "51FECA417507220B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sithcompanion:cobblestone_1"
-					}
-					count: 16L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "52208683CF80B5F0"
-			title: "Pressed Iron"
-			x: 18.0d
-			y: 16.45d
-			dependencies: [
-				"6069038F8F02B61B"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "02BEEA9B7D0B7790"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "75A8190C28ABB999"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sithcompanion:iron_ingot_1"
-					}
-					count: 2L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "4E82CE103D4826E6"
-			title: "Pressed Gold"
-			x: 20.6d
-			y: 16.45d
-			dependencies: [
-				"6069038F8F02B61B"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "2C3586CAD291683C"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "3BE0DBE2835CEBF2"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sithcompanion:gold_ingot_1"
-					}
-					count: 2L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "39494FE427445E69"
-			title: "Pressed Wheat"
-			x: 16.7d
-			y: 18.65d
-			dependencies: [
-				"6069038F8F02B61B"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "45D30133EE3DD198"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 2
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "326959E10FA94EFA"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sithcompanion:wheat_1"
-					}
-					count: 16L
-					consume_items: true
-					disable_toast: true
-				}
-			]
-		}
-		{
-			id: "7BA81BAF00D51F77"
-			title: "Pressed Rods"
-			x: 19.3d
-			y: 18.65d
-			dependencies: [
-				"6069038F8F02B61B"
-			]
-			hide_dependency_lines: true
-			optional: true
-			can_repeat: true
-			disable_toast: true
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "6A9672EB5975540B"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "kubejs:gold_coin"
-					}
-					count: 1
-					team_reward: true
-				}
-			]
-			tasks: [
-				{
-					id: "492418390F47EA45"
-					type: "item"
-					item: {
-						Count: 1b
-						id: "sithcompanion:blaze_rod_1"
-					}
-					count: 2L
-					consume_items: true
+					id: "1593C37A22CA349A"
+					type: "fluid"
+					fluid: "industrialforegoing:essence"
+					amount: 16000L
 					disable_toast: true
 				}
 			]
 		}
 	]
-	title: "Bounties: Big Orders"
+	title: "Bounties: Skilled Work"
 }
