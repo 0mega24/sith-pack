@@ -9,6 +9,17 @@ What is new for players. The version is in `pack/pack.toml`. `make release` take
 - New shop page Powers for Sale with 27 powers, flight among them. Each power costs coins plus goods.
 - Moving a power into yourself now costs half the experience it did before.
 - Fixed: Ability Totems did not count levels that came from quests, so a power looked too expensive.
+- On a test computer with the 3 GB memory setting, the game now uses about 700 MB less right after joining
+  (1.6 to 1.7 GB instead of 2.3 GB). After a long flight it is 800 MB less.
+- The short freezes while exploring got much shorter. In the same 36 second flight the longest one dropped
+  from 50 ms to 17 ms, and Java's memory clean-up pauses now add up to about a fifth of what they were
+  (881 ms down to 184 ms).
+- Fixed: the map (JourneyMap) saved its pictures between two frames, which froze the game for up to 0.14 seconds.
+  It now saves in the background. The FTB Chunks claim map did the same, for up to 0.07 seconds,
+  and kept old map parts in memory for five minutes. Now it is 30 seconds.
+- Holding an Akashic Tome no longer drags the frame rate down. Before, it cost a lot of frames.
+- While nobody is online, the server now also makes land ahead of time in the Nether,
+  around where the portals near spawn lead, and in the Twilight Forest around where your portal came out.
 
 ## 0.11.0
 

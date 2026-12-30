@@ -45,7 +45,9 @@ nothing else.
 3. `make book`, then `make check`.
 4. Start the game once before the merge: `make files URL=http://localhost:8000/files`, then
    `python3 -m http.server -d out/release 8000`. In the pre-launch command of a test instance, write
-   `http://localhost:8000/pack/pack.toml` as the address.
+   `http://localhost:8000/pack/pack.toml` as the address. With a new mod that has blocks or items, put the authors' mod
+   `mods/devkit` in that instance and run `/devkit sheet`. The sheet of all pictures is 4096x4096 and was 76% full in
+   0.12.0. A full sheet doubles, and so does its video memory.
 5. Merge. Players and the server get nothing yet.
 6. `make release` needs the merge and a clean, newest main. It stops when `CHANGELOG.md` has no section for the
    version or the version was released before. It starts the GitHub workflow `.github/workflows/release.yml` on
