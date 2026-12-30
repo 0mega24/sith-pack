@@ -5,8 +5,8 @@ How a change reaches the players and the server, and how to move an old copy of 
 ## One release, two readers
 
 A merge to main reaches nobody. `make release` is the update: GitHub builds our own mods, publishes the release (tag
-`vX.Y.Z`) and moves the branch **release** to it. The launcher of each player reads `pack/pack.toml` on the **release** branch. The
-server reads the newest GitHub release.
+`vX.Y.Z`) and moves the branch **release** to it. The launcher of each player reads `pack/pack.toml` on the
+**release** branch. The server reads the newest GitHub release.
 
 | Who | When it looks | What it does |
 |---|---|---|
