@@ -4,16 +4,14 @@ How a change reaches the players and the server, and how to move an old copy of 
 
 ## One release, two readers
 
-A merge to main reaches nobody. `make release` is the update: it moves the branch **release** to main and publishes
-the GitHub release (tag `vX.Y.Z`). The launcher of each player reads `pack/pack.toml` on the **release** branch. The
+A merge to main reaches nobody. `make release` is the update: GitHub builds our own mods, publishes the release (tag
+`vX.Y.Z`) and moves the branch **release** to it. The launcher of each player reads `pack/pack.toml` on the **release** branch. The
 server reads the newest GitHub release.
 
 | Who | When it looks | What it does |
 |---|---|---|
 | A player | each time they press Launch | fetches the files that changed, removes what left the pack |
 | The server | every minute | asks GitHub for the newest release and fetches the files of its tag beside the old version. Nobody online: restarts at once. Somebody online: a message in the chat, and 10 minutes |
-
-The releases mods-N and packs-N (the jar and the resource packs) are not marked "latest", so the server ignores them.
 
 A player with the old version open can play on until the server restarts. Then they close the game and press Launch.
 GitHub shows a moved branch to launchers up to 5 minutes late. A launch in that time can stop with a hash error: press
@@ -35,17 +33,27 @@ the list of mods that add blocks. `make check` compares them with the last versi
 
 ## Publish a version
 
-Work on a branch. Nothing on it reaches a player.
+Work on a branch. Nothing on it reaches a player. Each pull request runs the same build as a release, without
+publishing.
 
 1. Raise `version` in `pack/pack.toml` and write the section in `CHANGELOG.md`.
-2. If Java code changed: raise `version` in `mods/companion/build.gradle`, then `make test` and `make jar N=3`. The file
-   must be online before the pack points at it.
+2. If Java code changed: `make test`. Sith Companion has the version of the pack, from `pack/pack.toml`.
+   Nobody raises a second number.
 3. `make book`, then `make check`.
-4. Start the game once with the branch. In the pre-launch command of a test instance, write the name of the branch
-   instead of `release`.
+4. Start the game once before the merge: `make files URL=http://localhost:8000/files`, then
+   `python3 -m http.server -d out/release 8000`. In the pre-launch command of a test instance, write
+   `http://localhost:8000/pack/pack.toml` as the address.
 5. Merge. Players and the server get nothing yet.
-6. `make release` moves the branch `release` to main, tags main as `v0.3.0` and puts `Sithcraft.zip` and the notes on
-   the release page. Players and the server have it within minutes.
+6. `make release` needs the merge and a clean, newest main. It stops when `CHANGELOG.md` has no section for the
+   version or the version was released before. It starts the GitHub workflow `.github/workflows/release.yml` on
+   main and shows its progress. GitHub builds Sith Companion, Just Dire Things, Modular Bees and the resource packs
+   from main, plays the mod tests and writes the download links and hashes into the pack. It makes one commit beside
+   main with them. That commit gets the tag `v0.3.0` and the release page with `Sithcraft.zip` and the notes. Then the
+   branch `release` moves to it. The server reads the tag, launchers read the branch. Players and the server have it
+   within minutes.
+
+`pack/` on main has no links to our own files: the three mods, the resource packs and `server-pack.properties`. Never
+add them by hand. A file that is the same as in the last version keeps its old link, so nobody downloads it again.
 
 | The version goes from | when |
 |---|---|
@@ -62,12 +70,11 @@ Edit, Version, Forge.
 
 ## Resource packs
 
-Each folder in packs/ is one resource pack. `make packs N=2` uploads all of them and the server pack as release
-packs-2. It then writes their addresses into pack/resourcepacks/ and pack/server-pack.properties. At each start, the
+Each folder in packs/ is one resource pack. At each release, GitHub builds all of them and the server pack and writes
+their addresses into pack/resourcepacks/ and pack/server-pack.properties in the release commit. At each start, the
 server copies the lines of server-pack.properties into its server.properties. Sith Companion keeps the server pack
-loaded while it is the same, so a client reloads textures only when the pack changes. `make check` fails when art,
-names or packs changed and the packs were not uploaded again. Run `make packs` with the next N, then commit the new
-addresses.
+loaded while it is the same, so a client reloads textures only when the pack changes. Older versions still link to
+the releases mods-N and packs-N, so never delete those releases.
 
 ## The list of classes
 

@@ -125,7 +125,7 @@ def publish():
         if git("rev-parse", f"{tag}^{{tree}}", f"{tag}^").split() != [tree, head]:
             sys.exit(f"{tag} is released already: raise the version in pack/pack.toml")
     else:
-        git("tag", tag, git(*BOT, "commit-tree", tree, "-p", head, "-m", f"chore(release): sithcraft {version()}"))
+        git("update-ref", f"refs/tags/{tag}", git(*BOT, "commit-tree", tree, "-p", head, "-m", f"chore(release): sithcraft {version()}"))
         git("push", "-q", "origin", f"refs/tags/{tag}")
     if subprocess.run(["gh", "release", "view", tag], cwd=ROOT, stdout=subprocess.DEVNULL).returncode:
         words = ("--verify-tag", "--title", f"Sithcraft {version()}", "--notes-file", OUT / "notes.md", "--latest")
