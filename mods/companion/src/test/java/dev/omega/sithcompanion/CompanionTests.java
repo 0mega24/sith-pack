@@ -362,6 +362,46 @@ public class CompanionTests {
         h.succeed();
     }
 
+    @GameTest(template = "box")
+    public static void toolsTune(GameTestHelper h) {
+        Config.GUN_TIERS.set(java.util.List.of("minecraft:copper_ingot", "minecraft:diamond", "minecraft:diamond", "minecraft:diamond", "minecraft:diamond"));
+        ServerPlayer p = player(h);
+        p.setGameMode(net.minecraft.world.level.GameType.SURVIVAL);
+        BlockPos at = new BlockPos(3, 2, 3), table = h.absolutePos(at), rock = h.absolutePos(new BlockPos(2, 2, 3));
+        h.setBlock(at, Blocks.SMITHING_TABLE);
+        h.setBlock(2, 2, 3, Blocks.IRON_ORE);
+        p.moveTo(table.getX() + 0.5, table.getY() + 1, table.getZ() + 0.5);
+        p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.IRON_PICKAXE));
+        ItemStack s = p.getMainHandItem();
+        check(h, !ToolTuning.change(p, table, ToolTuning.UPGRADE), "no material, no upgrade");
+        p.getInventory().add(new ItemStack(Items.COPPER_INGOT, 2));
+        check(h, ToolTuning.change(p, table, ToolTuning.UPGRADE) && ToolTuning.level(s) == 1, "level 1");
+        check(h, p.getInventory().countItem(Items.COPPER_INGOT) == 1, "takes one");
+        check(h, !ToolTuning.change(p, table, ToolTuning.UPGRADE), "tiers go in order");
+        check(h, !ToolTuning.change(p, table, ToolTuning.Perk.SMELT.ordinal()), "one point does not buy a perk for three");
+        p.getInventory().add(new ItemStack(Items.DIAMOND, 4));
+        for (int i = 0; i < 4; i++) check(h, ToolTuning.change(p, table, ToolTuning.UPGRADE), "level " + (i + 2));
+        check(h, !ToolTuning.change(p, h.absolutePos(new BlockPos(1, 2, 1)), ToolTuning.RESET) && !ToolTuning.change(p, table, 99), "only at a table, only real perks");
+        var stone = Blocks.STONE.defaultBlockState();
+        p.setOnGround(true);
+        check(h, Math.abs(p.getDigSpeed(stone, rock) - 6 * Math.pow(1.35, 5)) < 0.01, "five times x1.35, got " + p.getDigSpeed(stone, rock));
+        check(h, ToolTuning.change(p, table, ToolTuning.Perk.SMELT.ordinal()) && ToolTuning.change(p, table, ToolTuning.Perk.SILK.ordinal()) && ToolTuning.points(s) == 0, "five points spent");
+        var ore = Blocks.IRON_ORE.defaultBlockState();
+        check(h, net.minecraft.world.level.block.Block.getDrops(ore, h.getLevel(), rock, null, p, s).get(0).is(Items.IRON_INGOT), "comes out smelted");
+        p.setShiftKeyDown(true);
+        var whole = net.minecraft.world.level.block.Block.getDrops(ore, h.getLevel(), rock, null, p, s);
+        check(h, whole.size() == 1 && whole.get(0).is(Items.IRON_ORE), "crouching keeps the block, got " + whole);
+        p.setShiftKeyDown(false);
+        check(h, ToolTuning.change(p, table, ToolTuning.RESET) && ToolTuning.points(s) == 5 && ToolTuning.level(s) == 5, "points come back");
+        for (int i = 0; i < 3; i++) check(h, ToolTuning.change(p, table, ToolTuning.Perk.LASTING.ordinal()), "lasting " + i);
+        check(h, !ToolTuning.change(p, table, ToolTuning.Perk.LASTING.ordinal()), "three ranks at most");
+        s.hurt(50, h.getLevel().random, p);
+        check(h, s.getDamageValue() == 0, "does not wear out");
+        check(h, ToolTuning.change(p, table, ToolTuning.Perk.VERSATILE.ordinal()), "versatile");
+        check(h, Math.abs(p.getDigSpeed(Blocks.DIRT.defaultBlockState(), rock) - p.getDigSpeed(stone, rock)) < 0.01, "dirt like stone");
+        h.succeed();
+    }
+
     // ---- fun
 
     @GameTest(template = "box")

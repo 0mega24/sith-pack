@@ -14,16 +14,23 @@ const KEYS = {
   'key.mekanism.key_hud': '', 'key.logisticsnetworks.toggle_wrench_hud': '', 'key.curiotiab.hide': '', 'iris.keybind.reload': '', 'quark.keybind.lock_rotation': '', 'key.toastcontrol.clear': '',
   'key.journeymap.toggle_waypoints': '', 'key.journeymap.minimap_preset': '', 'key.journeymap.minimap_type': '', 'key.ftbchunks.minimap.zoomIn': '', 'key.ftbchunks.minimap.zoomOut': ''
 }
+// what came after the first set, for games that have that one
+const LATER = {
+  'prsm.key.toggle': 'alt grave.accent',
+  'keymap.keyOpenKeymap': '' // had the key of FTB Ultimine. The screen is in Options, Controls
+}
 const KEYS_DONE = 'kubejs/config/sith_keys.json'
 let keysSet = false
 ClientEvents.tick(event => {
   if (keysSet) return
   keysSet = true
-  if (JsonIO.read(KEYS_DONE)) return
+  let done = JsonIO.read(KEYS_DONE)
+  if (done && done.version >= 2) return
   let Mapping = Java.loadClass('net.minecraft.client.KeyMapping'), Input = Java.loadClass('com.mojang.blaze3d.platform.InputConstants'), Mod = Java.loadClass('net.minecraftforge.client.settings.KeyModifier')
   let options = Java.loadClass('net.minecraft.client.Minecraft').getInstance().options, n = 0
   options.keyMappings.forEach(k => {
-    let want = KEYS[String(k.getName())]
+    let want = LATER[String(k.getName())]
+    if (want === undefined && !done) want = KEYS[String(k.getName())]
     if (want === undefined || !k.isDefault()) return
     let [mod, key] = want.startsWith('alt ') ? [Mod.ALT, want.substring(4)] : [Mod.NONE, want]
     k.setKeyModifierAndCode(mod, key ? Input.getKey('key.keyboard.' + key) : Input.UNKNOWN)
@@ -31,11 +38,12 @@ ClientEvents.tick(event => {
   })
   Mapping.resetMapping()
   options.save()
+  JsonIO.write(KEYS_DONE, { version: 2, changed: n })
+  if (done) return
   // two mods draw a map in the corner: JourneyMap keeps it, M still opens the claims
   try {
     let C = Java.loadClass('dev.ftb.mods.ftbchunks.client.FTBChunksClientConfig')
     C.MINIMAP_ENABLED.set(false)
     C.saveConfig()
   } catch (x) { console.warn('keys.js: minimap stays: ' + x) }
-  JsonIO.write(KEYS_DONE, { version: 1, changed: n })
 })

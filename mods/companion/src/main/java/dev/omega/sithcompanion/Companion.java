@@ -1,5 +1,6 @@
 package dev.omega.sithcompanion;
 
+import com.mojang.serialization.Codec;
 import dev.omega.sithcompanion.block.CannonBlock;
 import dev.omega.sithcompanion.block.DuplicatorBlock;
 import dev.omega.sithcompanion.block.FountainBlock;
@@ -49,6 +50,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.common.crafting.CraftingHelper;
+import net.minecraftforge.common.loot.IGlobalLootModifier;
 import net.minecraftforge.registries.RegisterEvent;
 import net.minecraftforge.event.server.ServerStartedEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -73,6 +75,7 @@ public class Companion {
     private static final DeferredRegister<RecipeSerializer<?>> SERIALIZERS = DeferredRegister.create(ForgeRegistries.RECIPE_SERIALIZERS, ID);
     private static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(ForgeRegistries.SOUND_EVENTS, ID);
     private static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, ID);
+    private static final DeferredRegister<Codec<? extends IGlobalLootModifier>> LOOT = DeferredRegister.create(ForgeRegistries.Keys.GLOBAL_LOOT_MODIFIER_SERIALIZERS, ID);
     private static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
 
     /** Blocks that a piston can squeeze items against. */
@@ -161,6 +164,7 @@ public class Companion {
     public static final RegistryObject<BlockEntityType<PressBlock.Tile>> PRESS_TILE = tile("matter_press", PressBlock.Tile::new, PRESS_BLOCK);
 
     static {
+        LOOT.register("tools", () -> ToolTuning.Drops.CODEC);
         TABS.register("main", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.sithcompanion"))
             .icon(() -> COOKIE.get().getDefaultInstance())
@@ -175,7 +179,7 @@ public class Companion {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         Compression.register(ITEMS);
         if (ModList.get().isLoaded("botania") && ModList.get().isLoaded("ars_nouveau")) Hatches.register(BLOCKS, ITEMS, TILES);
-        for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, TILES, TYPES, SERIALIZERS, SOUNDS, ENTITIES, TABS)) r.register(bus);
+        for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, TILES, TYPES, SERIALIZERS, SOUNDS, ENTITIES, LOOT, TABS)) r.register(bus);
         HighFive.register();
         bus.addListener((RegisterEvent e) -> e.register(ForgeRegistries.Keys.RECIPE_SERIALIZERS, h -> CraftingHelper.register(id("at_least"), AtLeast.SERIALIZER)));
         bus.addListener((FMLLoadCompleteEvent e) -> {
