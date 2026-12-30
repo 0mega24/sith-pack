@@ -1,0 +1,25 @@
+# A pull request gets the quick check only. The mods are built in the release, and their game tests run on the dev machine.
+name: check
+
+on:
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # The check compares with the tag of the last version.
+          fetch-depth: 0
+      - run: make check

@@ -41,6 +41,7 @@ files: ## What players would get, in out/release (URL=http://localhost:8000/file
 
 release: ## After the merge: GitHub builds our mods from main and gives them to the players and the server
 	@git fetch -q origin main && [ "$$(git rev-parse HEAD)" = "$$(git rev-parse origin/main)" ] || { echo "only from the newest main"; exit 1; }
+	git diff --quiet $(LAST) HEAD -- mods || $(MAKE) test
 	gh workflow run release.yml --ref main
 	@sleep 5
 	gh run watch --exit-status "$$(gh run list -w release.yml -e workflow_dispatch -L 1 --json databaseId --jq '.[0].databaseId')"
