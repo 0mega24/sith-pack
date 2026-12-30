@@ -35,11 +35,12 @@ the list of mods that add blocks. `make check` compares them with the last versi
 
 ## Publish a version
 
-Work on a branch. Nothing on it reaches a player. Each pull request runs the same build as a release, without
-publishing.
+Work on a branch. Nothing on it reaches a player. Each pull request runs `make check` and
+nothing else.
 
 1. Raise `version` in `pack/pack.toml` and write the section in `CHANGELOG.md`.
-2. If Java code changed: `make test`. Sith Companion has the version of the pack, from `pack/pack.toml`.
+2. If Java code changed: `make test`, on your own machine. It starts a game server, so it is not in CI. `make release`
+   runs it again when `mods/` changed since the last version. Sith Companion has the version of the pack, from `pack/pack.toml`.
    Nobody raises a second number.
 3. `make book`, then `make check`.
 4. Start the game once before the merge: `make files URL=http://localhost:8000/files`, then
@@ -49,7 +50,7 @@ publishing.
 6. `make release` needs the merge and a clean, newest main. It stops when `CHANGELOG.md` has no section for the
    version or the version was released before. It starts the GitHub workflow `.github/workflows/release.yml` on
    main and shows its progress. GitHub builds Sith Companion, Just Dire Things, Modular Bees and the resource packs
-   from main, plays the mod tests and writes the download links and hashes into the pack. It makes one commit beside
+   from main, writes the download links and hashes into the pack. It makes one commit beside
    main with them. That commit gets the tag `v0.3.0` and the release page with `Sithcraft.zip` and the notes. Then the
    branch `release` moves to it. The server reads the tag, launchers read the branch. Players and the server have it
    within minutes.
