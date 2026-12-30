@@ -196,6 +196,15 @@ memory as above and add these Java arguments:
 
 The four Tier4 numbers cut the work during the game start by about 15%, so the game starts faster.
 
+Add these five Java arguments only if you set the game's maximum memory to 3072 MB. They make Java clean up its memory
+later and in smaller steps, so the game pauses less often and for less time: when we flew over new land, the longest
+pause was 40 ms without them and 21 ms with them. With more memory they make things worse: at 6 GB the game used 1.5 GB
+more of your computer's memory.
+
+```
+-XX:MaxGCPauseMillis=20 -XX:G1MixedGCCountTarget=16 -XX:-G1UseAdaptiveIHOP -XX:InitiatingHeapOccupancyPercent=70 -XX:G1HeapWastePercent=12
+```
+
 ## Resource packs
 
 ![Small marks on potions, machines and gear](docs/images/item-marks.webp)

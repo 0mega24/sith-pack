@@ -63,7 +63,14 @@ public class Devkit {
                     .then(Commands.argument("yaw", FloatArgumentType.floatArg()).then(Commands.argument("pitch", FloatArgumentType.floatArg())
                         .executes(Devkit::scene)))))))
             .then(Commands.literal("book").executes(c -> Book.shoot(JOBS)))
+            .then(Commands.literal("frames").then(Commands.argument("name", StringArgumentType.word())
+                .then(Commands.argument("seconds", IntegerArgumentType.integer(1, 600))
+                    .executes(c -> frames(c, Frames.Move.STILL, 0))
+                    .then(Commands.literal("spin").executes(c -> frames(c, Frames.Move.SPIN, 0)))
+                    .then(Commands.literal("fly").then(Commands.argument("speed", FloatArgumentType.floatArg(0, 200))
+                        .executes(c -> frames(c, Frames.Move.FLY, FloatArgumentType.getFloat(c, "speed"))))))))
             .then(Commands.literal("missing").executes(c -> Missing.list()))
+            .then(Commands.literal("sheet").executes(c -> Sheet.show()))
             .then(Commands.literal("day").then(Commands.argument("date", StringArgumentType.greedyString()).executes(Devkit::day)))
             .then(Commands.literal("cut").then(Commands.argument("name", StringArgumentType.word())
                 .then(Commands.argument("blocks", FloatArgumentType.floatArg(1)).executes(c -> {
@@ -104,6 +111,11 @@ public class Devkit {
         p.moveTo(eye.x, eye.y - p.getEyeHeight(), eye.z, (float) Math.toDegrees(a) + 90,
             (float) Math.toDegrees(Math.atan2(orbit.height, orbit.radius)));
         p.setDeltaMovement(Vec3.ZERO);
+    }
+
+    private static int frames(CommandContext<CommandSourceStack> c, Frames.Move move, double speed) {
+        Frames.start(StringArgumentType.getString(c, "name"), IntegerArgumentType.getInteger(c, "seconds"), move, speed);
+        return 1;
     }
 
     private static int items(CommandContext<CommandSourceStack> c, List<ResourceLocation> ids) {

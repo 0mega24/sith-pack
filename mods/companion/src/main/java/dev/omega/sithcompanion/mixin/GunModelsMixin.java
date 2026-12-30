@@ -1,17 +1,17 @@
 package dev.omega.sithcompanion.mixin;
 
-import java.util.concurrent.CompletableFuture;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-/** TaCZ stops the game until all gun models are read, at the start and again in each world. It can draw without them, so they are read behind it. */
+/** TaCZ stops the game until all its own gun models are read, and keeps them. It can load each when it is first seen, as it does for gun packs. */
 @Pseudo
 @Mixin(targets = "com.tacz.guns.client.resource.ClientIndexManager", remap = false)
 public class GunModelsMixin {
-    @Redirect(method = "preloadExternalModels", at = @At(value = "INVOKE", target = "Ljava/util/concurrent/CompletableFuture;join()Ljava/lang/Object;"))
-    private static Object sithcompanion$behind(CompletableFuture<?> all) {
-        return null;
+    @Inject(method = "preloadExternalModels", at = @At("HEAD"), cancellable = true)
+    private static void sithcompanion$later(CallbackInfo c) {
+        c.cancel();
     }
 }

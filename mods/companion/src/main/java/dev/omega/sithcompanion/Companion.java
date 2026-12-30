@@ -181,6 +181,7 @@ public class Companion {
         bus.addListener((FMLLoadCompleteEvent e) -> {
             Quiet.report();
             e.enqueueWork(JarDiet::close);
+            e.enqueueWork(EventDiet::share);
         });
         MinecraftForge.EVENT_BUS.addListener((ServerStartedEvent e) -> Quiet.report());
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
