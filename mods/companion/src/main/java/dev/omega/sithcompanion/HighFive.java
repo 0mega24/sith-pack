@@ -21,6 +21,7 @@ public record HighFive(int player, boolean clap) {
         });
         Force.register(NET);
         Blades.register(NET);
+        ToolTuning.register(NET);
     }
 
     private void write(FriendlyByteBuf b) {

@@ -31,7 +31,10 @@ check: ## Is pack/ complete, and is nothing gone that a saved world uses?
 	python3 tools/check.py $(LAST)
 
 test: ## Build the Java mods and play through their tests
-	cd mods && ./gradlew build && ./gradlew :companion:runGameTestServer
+	cd mods && ./gradlew build
+	@# Gradle calls it a success when a mod does not load and no test runs
+	cd mods && ./gradlew :companion:runGameTestServer | tee build/game-tests.log
+	@grep -aq "required tests passed" mods/build/game-tests.log || { echo "the game tests did not run or did not pass"; exit 1; }
 
 ##@ Release
 .PHONY: files release release/publish

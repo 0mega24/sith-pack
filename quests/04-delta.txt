@@ -92,6 +92,7 @@ power:drill | Something From Nothing | Power the Laser Drill and it makes ores f
 utility:quarry | Quantum Dig | Give it power and collect the mined resources from its top face. Opinium cores gate the recipe. | miniutilities:quantum_quarry | choice:utility:quarry | xp=18 shape=gear size=1.5 from=power:miner
 mdebris | The Best Metal | Ancient debris hides at height 15 in the Nether. Beds explode there. People use that. | minecraft:ancient_debris | minecraft:gold_ingot*4 | xp=5 from=start:diapick
 nether9 | Netherite Pickaxe | A diamond pickaxe, a netherite ingot and a template on a smithing table. The template is in Epsilon. It does not burn in lava. You do. | minecraft:netherite_pickaxe | minecraft:diamond*4 | xp=6 from=delta:mdebris
+oneblock | One Block at a Time | A very fast pickaxe breaks a row before you can let go. Hold the tool and press Alt and ` (left of 1): now each click breaks one block. Same keys turn it off. Each tool remembers it; after new enchantments, turn it on again. | check | minecraft:diamond | xp=2 icon=minecraft:diamond_pickaxe optional from=start:diapick
 @start:nether
 @power:cube
 @psi:drill_make

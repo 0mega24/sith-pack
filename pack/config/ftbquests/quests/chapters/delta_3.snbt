@@ -446,8 +446,8 @@
 		{
 			id: "2CE91589D087549C"
 			title: "TNT"
-			x: 6.6d
-			y: 7.96d
+			x: 10.4d
+			y: 9.94d
 			description: [
 				"Light it, count to three from far away."
 			]
@@ -549,8 +549,8 @@
 		{
 			id: "653FDF380535B86A"
 			title: "A Bigger Boom"
-			x: 6.0d
-			y: 5.98d
+			x: 11.0d
+			y: 11.92d
 			description: [
 				"Obsidian TNT, for obsidian problems."
 			]
@@ -648,7 +648,7 @@
 		{
 			id: "0467B52CE6936236"
 			title: "Magnet"
-			x: 11.0d
+			x: 6.6d
 			y: 11.92d
 			description: [
 				"What you mine flies to you."
@@ -695,8 +695,8 @@
 		{
 			id: "14D4C97058669344"
 			title: "No Cobblestone"
-			x: 13.1d
-			y: 13.9d
+			x: 6.0d
+			y: 9.94d
 			description: [
 				"Choose what the laser should forget."
 			]
@@ -744,8 +744,8 @@
 		{
 			id: "2A9A552D38CF3BC6"
 			title: "Light Behind You"
-			x: 10.4d
-			y: 9.94d
+			x: 6.6d
+			y: 7.96d
 			description: [
 				"It leaves small lights where you mined. Needs glowstone, see Theta."
 			]
@@ -793,14 +793,15 @@
 		{
 			id: "351EDA71F6C1343E"
 			title: "Fortune"
-			x: 10.4d
-			y: 13.9d
+			x: 8.8d
+			y: 11.92d
 			description: [
 				"More metal from each ore block you mine."
 			]
 			dependencies: [
 				"0467B52CE6936236"
 			]
+			hide_dependency_lines: true
 			shape: "diamond"
 			size: 1.1d
 			rewards: [
@@ -842,8 +843,8 @@
 		{
 			id: "23F06819BEF7CB02"
 			title: "Silk Touch"
-			x: 8.8d
-			y: 11.92d
+			x: 6.0d
+			y: 13.9d
 			description: [
 				"The block as it is: glass stays glass."
 			]
@@ -891,7 +892,7 @@
 		{
 			id: "612C4B7F8E43BD43"
 			title: "Freeze"
-			x: 6.6d
+			x: 4.4d
 			y: 11.92d
 			description: [
 				"Lava turns to stone before it reaches you."
@@ -899,7 +900,6 @@
 			dependencies: [
 				"0467B52CE6936236"
 			]
-			hide_dependency_lines: true
 			shape: "diamond"
 			size: 1.1d
 			rewards: [
@@ -1053,7 +1053,7 @@
 		{
 			id: "4F6A0BD31219328D"
 			title: "Something From Nothing"
-			x: 3.8d
+			x: 6.0d
 			y: 5.98d
 			description: [
 				"Power the Laser Drill and it makes ores from the void. The void has not complained yet. Needs Plastic and an advanced frame, see Upsilon."
@@ -1111,8 +1111,8 @@
 		{
 			id: "631C73C09132F451"
 			title: "Quantum Dig"
-			x: 6.6d
-			y: 4.0d
+			x: 3.8d
+			y: 5.98d
 			description: [
 				"Give it power and collect the mined resources from its top face. Opinium cores gate the recipe."
 				""
@@ -1273,6 +1273,54 @@
 						Count: 1b
 						id: "minecraft:netherite_pickaxe"
 					}
+				}
+			]
+		}
+		{
+			id: "71FC815B91AE3E9C"
+			title: "One Block at a Time"
+			x: 6.6d
+			y: 4.0d
+			description: [
+				"A very fast pickaxe breaks a row before you can let go. Hold the tool and press Alt and ` (left of 1): now each click breaks one block. Same keys turn it off. Each tool remembers it; after new enchantments, turn it on again."
+			]
+			dependencies: [
+				"1B38937B8A92305C"
+			]
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:diamond_pickaxe"
+			}
+			optional: true
+			rewards: [
+				{
+					id: "07679C986C7F99A0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3A42678139DE0A49"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "minecraft:diamond"
+					}
+				}
+				{
+					id: "7D4917054165F02D"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0B797EB6B107FDB7"
+					type: "checkmark"
 				}
 			]
 		}

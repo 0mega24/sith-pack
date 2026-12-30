@@ -232,6 +232,8 @@
 			y: 9.15d
 			description: [
 				"Two iron ingots over four planks. Here you upgrade gear, and it keeps its enchantments."
+				""
+				"{\"text\": \"Helper page: Tool Tuning\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/tool-tuning.md\"}}"
 			]
 			dependencies: [
 				"19D19AF1100455DE"
@@ -815,8 +817,8 @@
 		{
 			id: "4BF9324EDD14AD3C"
 			title: "One Set per Metal"
-			x: 10.329d
-			y: 15.8d
+			x: 13.775d
+			y: 13.45d
 			description: [
 				"Mekanism Tools has a full set for each metal: sword, tools, paxel, armor and a shield. Pick the one your metal pile allows."
 				""
@@ -866,8 +868,8 @@
 		{
 			id: "7BF62D638BD086E3"
 			title: "Bronze Armor"
-			x: 17.357d
-			y: 15.8d
+			x: 18.325d
+			y: 13.45d
 			description: [
 				"Bronze is copper and tin. Press R on a bronze ingot to see where it comes from, then make the chestplate."
 			]
@@ -964,7 +966,7 @@
 		{
 			id: "226698AEE28CE89F"
 			title: "Refined Obsidian"
-			x: 11.5d
+			x: 9.225d
 			y: 13.45d
 			description: [
 				"The toughest set here. Mekanism's Osmium Compressor makes the ingot, so one mod's machine feeds the other mod's armor. See Mu."
@@ -1024,8 +1026,8 @@
 		{
 			id: "4B7F62B61E50E032"
 			title: "Refined Glowstone"
-			x: 13.775d
-			y: 13.45d
+			x: 10.329d
+			y: 15.8d
 			description: [
 				"Also made in the Osmium Compressor, from glowstone and osmium. See Mu."
 			]
@@ -1140,7 +1142,7 @@
 		{
 			id: "55CFA1162B68C3E3"
 			title: "Steel Shield"
-			x: 9.225d
+			x: 11.5d
 			y: 13.45d
 			description: [
 				"A shield of steel works like the wooden one, but it breaks much later."
@@ -1365,8 +1367,8 @@
 		{
 			id: "22F6792D76FA04DA"
 			title: "A Really Big Arrow"
-			x: 18.325d
-			y: 13.45d
+			x: 17.357d
+			y: 15.8d
 			description: [
 				"It is exactly as silly as it sounds. Press R to see what it costs."
 			]
@@ -1456,6 +1458,57 @@
 					id: "61A45DADC9980157"
 					type: "advancement"
 					advancement: "minecraft:adventure/trim_with_any_armor_pattern"
+				}
+			]
+		}
+		{
+			id: "7BA8B645BD3FFA87"
+			title: "Sharpen Your Tools"
+			x: 20.6d
+			y: 6.0d
+			description: [
+				"Crouch and right-click a smithing table with a tool in your hand. Each gun upgrade material, in order, makes the tool 1.35 times as fast and gives 1 point. Spend points on perks. Reset is free and keeps the upgrades."
+				""
+				"{\"text\": \"Helper page: Tool Tuning\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/helper mods/tool-tuning.md\"}}"
+			]
+			dependencies: [
+				"71816C56FCC899C7"
+			]
+			hide_dependency_lines: true
+			shape: "circle"
+			icon: {
+				Count: 1b
+				id: "minecraft:smithing_table"
+			}
+			rewards: [
+				{
+					id: "78D24977703939E6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "062468C89A6FD25A"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "mekanism:alloy_infused"
+					}
+					count: 2
+				}
+				{
+					id: "0F1EA2DA283914E5"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "kubejs:bronze_coin"
+					}
+					count: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0BD0463531F39830"
+					type: "checkmark"
 				}
 			]
 		}

@@ -8,7 +8,9 @@ import dev.emi.emi.EmiRenderHelper;
 import dev.emi.emi.api.EmiApi;
 import dev.emi.emi.api.recipe.EmiRecipe;
 import dev.emi.emi.runtime.EmiDrawContext;
+import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.MouseHandler;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.ResourceLocationArgument;
@@ -26,11 +28,14 @@ import net.minecraftforge.client.event.ViewportEvent;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.util.ObfuscationReflectionHelper;
 
 import java.time.DateTimeException;
 import java.time.LocalDate;
 import java.util.ArrayDeque;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import java.util.Queue;
 
@@ -40,6 +45,7 @@ import java.util.Queue;
 public class Devkit {
     public static final String ID = "devkit";
     private static final Queue<Runnable> JOBS = new ArrayDeque<>();
+    private static final Map<KeyMapping, Integer> HELD = new HashMap<>();
     private static Orbit orbit;
     private static float lens;
 
@@ -81,15 +87,50 @@ public class Devkit {
                 lens = FloatArgumentType.getFloat(c, "degrees");
                 return 1;
             })))
+            .then(Commands.literal("key").then(Commands.argument("name", StringArgumentType.word()).then(Commands.argument("ticks", IntegerArgumentType.integer(1, 600)).executes(Devkit::key))))
+            .then(Commands.literal("click").then(Commands.argument("x", IntegerArgumentType.integer()).then(Commands.argument("y", IntegerArgumentType.integer()).executes(Devkit::click))))
             .then(Commands.literal("orbit").then(Commands.argument("seconds", IntegerArgumentType.integer(1, 600)).executes(Devkit::orbit))));
     }
 
     @SubscribeEvent
     static void tick(TickEvent.ClientTickEvent e) {
+        if (e.phase == TickEvent.Phase.END) HELD.entrySet().removeIf(h -> {
+            h.getKey().setDown(h.getValue() > 1);
+            return h.setValue(h.getValue() - 1) <= 1;
+        });
         if (e.phase == TickEvent.Phase.END && !JOBS.isEmpty()) {
             JOBS.poll().run();
             if (JOBS.isEmpty()) say("pictures done");
         }
+    }
+
+    /** Holds a key of the game for a player without a keyboard, such as key.sneak. */
+    private static int key(CommandContext<CommandSourceStack> c) {
+        String name = StringArgumentType.getString(c, "name");
+        for (KeyMapping k : Minecraft.getInstance().options.keyMappings) {
+            if (!k.getName().equals(name)) continue;
+            k.setDown(true);
+            HELD.put(k, IntegerArgumentType.getInteger(c, "ticks"));
+            ObfuscationReflectionHelper.setPrivateValue(KeyMapping.class, k, 1, "f_90818_"); // KeyMapping.click would miss one with Alt
+            // a window without a mouse does not count as grabbed, and then nothing gets mined
+            if (Minecraft.getInstance().screen == null) ObfuscationReflectionHelper.setPrivateValue(MouseHandler.class, Minecraft.getInstance().mouseHandler, true, "f_91520_");
+            return 1;
+        }
+        return fail(c, "no key " + name);
+    }
+
+    /** A left click on the open screen, in its own coordinates from the middle. */
+    private static int click(CommandContext<CommandSourceStack> c) {
+        var s = Minecraft.getInstance().screen;
+        if (s == null) return fail(c, "no screen");
+        double x = s.width / 2 + IntegerArgumentType.getInteger(c, "x"), y = s.height / 2 + IntegerArgumentType.getInteger(c, "y");
+        var mc = Minecraft.getInstance(); // the pointer goes there too, so tooltips follow
+        double size = mc.getWindow().getGuiScale();
+        ObfuscationReflectionHelper.setPrivateValue(MouseHandler.class, mc.mouseHandler, x * size, "f_91507_");
+        ObfuscationReflectionHelper.setPrivateValue(MouseHandler.class, mc.mouseHandler, y * size, "f_91508_");
+        s.mouseClicked(x, y, 0);
+        s.mouseReleased(x, y, 0);
+        return 1;
     }
 
     /** A long lens from far away takes the perspective out of a picture. 0: the setting of the game. */

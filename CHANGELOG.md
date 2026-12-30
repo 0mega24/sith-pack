@@ -20,6 +20,13 @@ What is new for players. The version is in `pack/pack.toml`. `make release` take
 - Holding an Akashic Tome no longer drags the frame rate down. Before, it cost a lot of frames.
 - While nobody is online, the server now also makes land ahead of time in the Nether,
   around where the portals near spawn lead, and in the Twilight Forest around where your portal came out.
+- Tools can be upgraded: crouch and right-click a smithing table with a tool in your hand. The ten gun upgrade
+  materials each make it 1.35 times as fast and give 1 point for perks like reach, auto smelting and a longer
+  life. Reset is free.
+- Added Precision Mining (client only). If a fast pickaxe breaks a whole row, hold it and press Alt and ` to
+  break one block per click. Same keys turn it off.
+- Holding ` for FTB Ultimine no longer opens the Keymap screen too. Keymap now has no default key, and existing
+  installs get the same fix.
 
 ## 0.11.0
 
