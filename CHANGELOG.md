@@ -2,6 +2,15 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.13.0
+
+- Added 38 new curios, 19 tech and 19 magic. Each has five grades, raised at a smithing table. You can wear six at
+  once.
+- The new curios work in the Apotheosis tables, with 10 affixes of their own for each set.
+- 10 Apotheosis gems now have an extra line for these curios.
+- Fixed: walking through a portal could freeze the game for good, because the map mod JourneyMap was waiting on
+  itself.
+
 ## 0.12.0
 
 - The Akashic Tome now comes filled with 25 guide books. Craft an old tome with a plain book to fill it. Anything

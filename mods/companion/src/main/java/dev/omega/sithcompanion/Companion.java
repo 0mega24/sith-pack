@@ -19,6 +19,9 @@ import dev.omega.sithcompanion.item.ScrapbookItem;
 import dev.omega.sithcompanion.machine.Design;
 import dev.omega.sithcompanion.machine.FieldBlock;
 import dev.omega.sithcompanion.machine.FrameBlock;
+import dev.omega.sithcompanion.curio.Abilities;
+import dev.omega.sithcompanion.curio.CurioItem;
+import dev.omega.sithcompanion.curio.Kind;
 import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
@@ -58,6 +61,7 @@ import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.config.ModConfig;
+import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLLoadCompleteEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.DeferredRegister;
@@ -147,6 +151,12 @@ public class Companion {
         .collect(Collectors.toMap(m -> m, m -> List.of(sound("machine_" + m + "_idle"), sound("machine_" + m + "_work"))));
     public static final RegistryObject<SoundEvent> BLADE_ON = sound("blade_on");
     public static final RegistryObject<SoundEvent> BLADE_OFF = sound("blade_off");
+    public static final Map<Kind, RegistryObject<CurioItem>> CURIOS = new EnumMap<>(Kind.class);
+
+    static {
+        for (Kind k : Kind.values()) CURIOS.put(k, ITEMS.register("curio_" + k.id(), () -> new CurioItem(k)));
+    }
+
     public static final RegistryObject<SoundEvent> BLADE_HUM = sound("blade_hum");
     public static final RegistryObject<SoundEvent> BLADE_SWING = sound("blade_swing");
     public static final RegistryObject<SoundEvent> BLADE_CLASH = sound("blade_clash");
@@ -181,6 +191,7 @@ public class Companion {
         if (ModList.get().isLoaded("botania") && ModList.get().isLoaded("ars_nouveau")) Hatches.register(BLOCKS, ITEMS, TILES);
         for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, TILES, TYPES, SERIALIZERS, SOUNDS, ENTITIES, LOOT, TABS)) r.register(bus);
         HighFive.register();
+        bus.addListener((FMLCommonSetupEvent e) -> e.enqueueWork(Abilities::setup));
         bus.addListener((RegisterEvent e) -> e.register(ForgeRegistries.Keys.RECIPE_SERIALIZERS, h -> CraftingHelper.register(id("at_least"), AtLeast.SERIALIZER)));
         bus.addListener((FMLLoadCompleteEvent e) -> {
             Quiet.report();

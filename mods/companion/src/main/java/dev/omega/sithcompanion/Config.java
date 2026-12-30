@@ -30,6 +30,7 @@ public final class Config {
             "botania:terrasteel_block", "gtceu:nano_processor_mainframe", "draconicevolution:wyvern_core", "gtceu:neutronium_ingot",
             "draconicevolution:awakened_core", "avaritia:infinity_ingot"), o -> o instanceof String);
     public static final ForgeConfigSpec.DoubleValue GUN_TIER_POWER = B.defineInRange("gunTierPower", 1.7, 1, 10);
+    public static final ForgeConfigSpec.IntValue CURIO_LIMIT = B.comment("How many tech and magic curios of this pack work at the same time").defineInRange("curioLimit", 6, 1, 38);
     public static final ForgeConfigSpec.DoubleValue TOOL_TIER_SPEED = B
         .comment("Tools use the same items as guns. Each one multiplies the mining speed by this and gives a point for a perk").defineInRange("toolTierSpeed", 1.35, 1, 10);
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> TOOLS_ALSO = B
