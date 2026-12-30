@@ -88,8 +88,8 @@ public final class Looks {
     private static final Text NO_TIER = new Text(FormattedCharSequence.EMPTY, 0), PLUS = new Text("+", 0xFFFFFF), BETTER = new Text("\u25B2", 0x55FF55);
     private static final Map<Item, Text> TIERS = new HashMap<>();
 
-    /** A circle of 16 pixels in strips: free on each side, from row, to row. */
-    private static final int[][] DISC = {{5, 0, 1}, {3, 1, 2}, {2, 2, 3}, {1, 3, 5}, {0, 5, 11}, {1, 11, 13}, {2, 13, 14}, {3, 14, 15}, {5, 15, 16}};
+    /** White, solid in the middle, gone at the edge. */
+    private static final ResourceLocation GLOW = Companion.id("textures/gui/rarity.png");
 
     /** What is drawn on one stack. rarity: 0 for none. sockets: the color of each gem, 0 for an empty one. */
     private record Marks(TextureAtlasSprite effect, Text level, ItemStack longer, boolean more, int rarity, int[] sockets, ItemStack inside, boolean better) {}
@@ -234,9 +234,10 @@ public final class Looks {
         slot = stack;
         Marks m = Config.GEAR_MARKS.get() ? marks(stack) : null;
         if (m == null || m.rarity == 0) return;
-        g.drawManaged(() -> {
-            for (int[] r : DISC) g.fill(x + r[0], y + r[1], x + 16 - r[0], y + r[2], 0xB0000000 | m.rarity);
-        });
+        RenderSystem.enableBlend();
+        g.setColor((m.rarity >> 16 & 255) / 255F, (m.rarity >> 8 & 255) / 255F, (m.rarity & 255) / 255F, 1);
+        g.blit(GLOW, x, y, 16, 16, 0, 0, 64, 64, 64, 64);
+        g.setColor(1, 1, 1, 1);
     }
 
     public static void onTop(GuiGraphics g, Font font, ItemStack stack, int x, int y) {
