@@ -2,6 +2,11 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.13.1
+
+- LittleTiles hammer, chisel and other tools now start at the finest grid (32nd of a block) instead of 16. You can
+  still pick a coarser grid, and things you already built stay the same.
+
 ## 0.13.0
 
 - Added 38 new curios, 19 tech and 19 magic. Each has five grades, raised at a smithing table. You can wear six at
