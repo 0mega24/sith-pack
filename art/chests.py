@@ -329,6 +329,8 @@ def sheet(look, half=None):
     im.paste(top, (D + w, 0))
     im.paste(ramp(look[0])[1], (D, LID + D, D + w, LID + 2 * D))
     im.paste(inside(look, w, True), (D + w, LID + D))
+    for one in (side, back, front):  # the lid sinks one pixel into the base, so both draw this row: two pictures of it would flicker
+        one.paste(one.crop((0, LID - 1, one.width, LID)), (0, LID))
     for x, one in ((0, side), (D, back), (D + w, side), (2 * D + w, front)):
         im.paste(ImageOps.flip(one.crop((0, 0, one.width, LID))), (x, D))
         im.paste(ImageOps.flip(one.crop((0, LID, one.width, LID + BASE))), (x, LID + 2 * D))

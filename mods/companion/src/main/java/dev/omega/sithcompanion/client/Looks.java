@@ -224,6 +224,8 @@ public final class Looks {
     /** The letters of a whole EMI list are drawn at once: 90 single ones took 4 ms of each frame. */
     private static final MultiBufferSource.BufferSource LIST = MultiBufferSource.immediate(new BufferBuilder(4096));
     private static boolean list;
+    /** The buffer that gets a flat item of the EMI list right now. Other threads fill other buffers. */
+    public static volatile BufferBuilder flat;
 
     public static void list(boolean start) {
         list = start;

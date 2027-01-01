@@ -2,6 +2,13 @@
 
 What is new for players. The version is in `pack/pack.toml`. `make release` takes the notes from here.
 
+## 0.13.2
+
+- Fixed: with a shader pack on, flat items like ingots, rings, doors and tools looked dim in the EMI list beside the
+  inventory. They are at full brightness again.
+- Fixed: holiday chests (New Year, Valentine's Day, Halloween and others) no longer flicker at the seam between lid
+  and base.
+
 ## 0.13.1
 
 - LittleTiles hammer, chisel and other tools now start at the finest grid (32nd of a block) instead of 16. You can
